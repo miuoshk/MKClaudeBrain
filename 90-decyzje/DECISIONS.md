@@ -5,7 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
-| 2026-11-29 | meta | Założony `claude-brain` jako jedyne źródło prawdy dla wszystkich kont Claude | |
+| 2026-11-29 | meta | Założony `MKClaudeBrain` jako jedyne źródło prawdy dla wszystkich kont Claude | |
 | 2026-11-28 | LDEK/anatomia | ANA-OGL zlikwidowany → ANA-KON; podręcznik tylko z Bochenka, bez "Uzupełnień"; ryciny wycinane, nic od zera | |
 | 2026-11-28 | LDEK | Dedup: wyłączamy tylko duplikaty toczka w toczkę | |
 | 2026-11-28 | LDEK | Karty haseł bez cytatów/bibliografii | |

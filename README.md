@@ -1,4 +1,4 @@
-# claude-brain
+# MKClaudeBrain
 
 Wspólny mózg dla wszystkich kont i sesji Claude Miłosza: Kurs na LDEK + Zenit Stomatologia.
 

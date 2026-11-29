@@ -15,7 +15,7 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 - [ ] Na NOWYM koncie: wgraj każdy skill.
 
 ## 4. Konektory (każdy od zera, OAuth)
-- [ ] GitHub (dostęp do `miuoshk/KursNaLDEK` i `claude-brain`)
+- [ ] GitHub (dostęp do `miuoshk/KursNaLDEK` i `MKClaudeBrain`)
 - [ ] Supabase (org "Zenit Labs" i "Zenit Stomatologia")
 - [ ] Vercel
 - [ ] Google Drive (folder "Zenit Labs")
@@ -29,7 +29,7 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 
 ## 6. Desktop / Claude Code
 - [ ] Zainstaluj aplikację desktop, zaloguj się NOWYM kontem, podłącz foldery na Macu (Desktop, Pobrane, Zenit Stomatologia).
-- [ ] Sklonuj `claude-brain` lokalnie (np. `~/claude-brain`). Claude Code czyta `CLAUDE.md` automatycznie, gdy pracuje w tym folderze.
+- [ ] Sklonuj `MKClaudeBrain` lokalnie (np. `~/MKClaudeBrain`). Claude Code czyta `CLAUDE.md` automatycznie, gdy pracuje w tym folderze.
 
 ## 7. Rytuał utrzymania (najważniejsze, bez tego mózgi się rozjadą)
 - Koniec sesji z decyzjami → "zaktualizuj mózg" → Claude dopisuje do `DECISIONS.md` i plików domeny → commit.

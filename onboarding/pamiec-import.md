@@ -21,7 +21,7 @@ Wklej wszystko poniżej linii.
 - Gdy proszę o radę: najpierw opcje; budujesz po moim "tak". Przy wykonaniu: konkretne propozycje, bez multiple choice.
 
 ## Mój system pracy
-- Moim źródłem prawdy jest prywatne repo GitHub `claude-brain` (CLAUDE.md jako punkt wejścia). Przy pracy nad Kursem na LDEK lub Zenit Stomatologią najpierw czytaj repo. Nowe trwałe decyzje dopisujemy do `90-decyzje/DECISIONS.md`.
+- Moim źródłem prawdy jest prywatne repo GitHub `miuoshk/MKClaudeBrain` (CLAUDE.md jako punkt wejścia). Przy pracy nad Kursem na LDEK lub Zenit Stomatologią najpierw czytaj repo. Nowe trwałe decyzje dopisujemy do `90-decyzje/DECISIONS.md`.
 
 ## Kurs na LDEK (kursnaldek.pl)
 - Adaptacyjna platforma do LDEK/LEK i egzaminów na studiach; cel: cała stomatologia w jednym miejscu. Każdy przedmiot = Pytania + Podręcznik (+ Hasła w Atlasie).
