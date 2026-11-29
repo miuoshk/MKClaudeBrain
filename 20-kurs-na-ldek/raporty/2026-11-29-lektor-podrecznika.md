@@ -39,3 +39,12 @@ Licznik ElevenLabs po nagraniu: 70 860 z 248 302 kredytów. eleven_v3 liczy ok. 
 - ~~Merge PR #347~~ zmergowany 29.11.2026 (9adcba4), CI 16/16.
 - Klucz API ElevenLabs był wklejony w czacie: wygenerować nowy.
 - Kolejne rozdziały: `--dry`, potem wersje mówione tabel w `.audio/<TEMAT>.json`, potem nagranie.
+
+## Aktualizacja 30.11.2026: biochemia BCH-09
+
+- Nagrane 13/13 części (98 min, 850 zdań), manifest zgodny z treścią w bazie. PR [#348](https://github.com/miuoshk/KursNaLDEK/pull/348).
+- Plik `content/biochemia/podrecznik/.audio/BCH-09.json`: 17 tabel i 177 zamian wymowy. To dobry wzór do kolejnych rozdziałów biochemii (te same akronimy).
+- Poprawki generatora: tytuł ramki to osobne zdanie, odsyłacze „(s. 85; Bańkowski)” są wycinane. Nagrania ZAC bez zmian.
+- Licznik ElevenLabs: 102 928 z 248 302. Koszt BCH-09: ok. 32 tys. kredytów za ok. 71 tys. znaków.
+- Ramki `:::lekarski` i „Pogłębienie” nie są nagrywane. Na kierunku lekarskim są w tekście, lektor je pomija.
+- Do odsłuchu: „fosforylaza a/b”, „kinaza białkowa A”, nazwiska McArdle i von Gierke.
