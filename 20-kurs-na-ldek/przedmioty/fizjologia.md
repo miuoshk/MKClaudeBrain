@@ -2,8 +2,8 @@
 
 - Od 27.11.2026 zakładana od nowa. Tracki mają zupełnie różny zakres; wspólne tylko nazwa i ilustracja (`anat-mozg-przekroj.svg`, rytowy przekrój mózgu z anatomii).
 - Na lekarskim (lek-fizjologia) ukryta od 22.11.2026, dopóki nie zostanie przerobiona.
-- Źródła: `Desktop/physio/` (pliki Valkyrii + Traczyk i Górski; równorzędne, kolokwia biorą zdania dosłownie raz z jednego, raz z drugiego). Ryciny wycinane z Traczyka/Górskiego bez zmian.
-- Spory i niejednoznaczne pytania: rozstrzygamy wg wiedzy medycznej (nie podręcznika ani klucza katedry); duplikaty usuwamy (28.11.2026).
+- Źródła: `~/Desktop/physio/` (pliki Valkyrii + Traczyk i Górski; równorzędne, kolokwia biorą zdania dosłownie raz z jednego, raz z drugiego). Ryciny wycinane z Traczyka/Górskiego bez zmian.
+- Spory i niejednoznaczne pytania: rozstrzygamy wg wiedzy medycznej (nie podręcznika ani klucza katedry); duplikaty wyłączamy (`is_active = false`, nigdy `DELETE`), tylko identyczne co do joty, zgodnie z regułą dedupu (28.11.2026).
 - Tematy stoma z Valkyrii: S-1…S-9 + CX.
 
 ## Systemy oceniania
