@@ -1,8 +1,8 @@
 # Lustro wiedzy projektu claude.ai "Kurs na LDEK"
 
-Kopia dokumentów z wiedzy projektu (208 plików, ~2 MB, stan 29.11.2026). Ścieżka w lustrze = ścieżka w projekcie bez prefiksu `claude/`; pliki spoza `claude/` są w `_root/`.
+Kopia dokumentów z wiedzy projektu (210 plików, ~2 MB, stan 29.11.2026). Ścieżka w lustrze = ścieżka w projekcie bez prefiksu `claude/`; pliki spoza `claude/` są w `_root/`.
 
-Status: **18 skopiowane**, **21 są już w innym repo** (nie dublujemy), **169 do skopiowania**.
+Status: **21 skopiowane**, **21 są już w innym repo** (nie dublujemy), **168 do skopiowania**.
 
 Kolejność ważności przy czytaniu: `ufo3/` (karty i prompty agentów) → `cem/` → karty i stany fabryki (`KARTA-*`, `WORKFLOW-LEAN`, `STAN-SRODOWISKA-FABRYKA`) → raporty przedmiotów (`RAPORT-*`, `STAN-*`) → reszta (historia). `BRANDBOOK-KURS-NA-LDEK.md` i `STANDARD-WYJASNIEN.md` są zastąpione (brand 1.0 z 26.11.2026, UFO 3.0).
 
@@ -26,7 +26,7 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 
 | # | Dokument w projekcie | Status | W lustrze / gdzie indziej |
 |---|---|---|---|
-| 0 | `claude/podrecznik/01-KONTRAKT-ZENIT-MD-v2.md` | gdzie indziej | KursNaLDEK `docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md` |
+| 0 | `claude/podrecznik/01-KONTRAKT-ZENIT-MD-v2.md` | kopia | `podrecznik/01-KONTRAKT-ZENIT-MD-v2.md` |
 | 1 | `claude/podrecznik/00-README.md` | gdzie indziej | KursNaLDEK `docs/podrecznik/00-README.md` |
 | 2 | `claude/RAPORT-KONCOWY-CEM-UFO-ARKUSZE.md` | kopia | `RAPORT-KONCOWY-CEM-UFO-ARKUSZE.md` |
 | 3 | `claude/RAPORT-IMPORT-ARKUSZY-CEM.md` | kopia | `RAPORT-IMPORT-ARKUSZY-CEM.md` |
@@ -44,7 +44,7 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 | 15 | `claude/cem/migracje/02_cem_dedup_v2_import.sql` | DO SKOPIOWANIA | `cem/migracje/02_cem_dedup_v2_import.sql` |
 | 16 | `claude/cem/migracje/01_cem_sessions_occurrences_meta.sql` | DO SKOPIOWANIA | `cem/migracje/01_cem_sessions_occurrences_meta.sql` |
 | 17 | `claude/PROMPTY-CURSOR-ARKUSZE-CEM.md` | DO SKOPIOWANIA | `PROMPTY-CURSOR-ARKUSZE-CEM.md` |
-| 18 | `claude/RAPORT-ANATOMIA-UCZELNIA-UFO3.md` | DO SKOPIOWANIA | `RAPORT-ANATOMIA-UCZELNIA-UFO3.md` |
+| 18 | `claude/RAPORT-ANATOMIA-UCZELNIA-UFO3.md` | kopia | `RAPORT-ANATOMIA-UCZELNIA-UFO3.md` |
 | 19 | `claude/RAPORT-CEM-ZP-MR-ORZ-BIP.md` | DO SKOPIOWANIA | `RAPORT-CEM-ZP-MR-ORZ-BIP.md` |
 | 20 | `claude/end/BLEDY-KSIAZKI-END.md` | DO SKOPIOWANIA | `end/BLEDY-KSIAZKI-END.md` |
 | 21 | `claude/RAPORT-END-OWN-UFO3.md` | DO SKOPIOWANIA | `RAPORT-END-OWN-UFO3.md` |
@@ -234,3 +234,5 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 | 205 | `claude/STAN-SRODOWISKA-FABRYKA.md` | DO SKOPIOWANIA | `STAN-SRODOWISKA-FABRYKA.md` |
 | 206 | `INSTRUKCJA-OPERATORA.md` | DO SKOPIOWANIA | `_root/INSTRUKCJA-OPERATORA.md` |
 | 207 | `ARCHITECTURE.md` | gdzie indziej | KursNaLDEK `docs/ARCHITECTURE.md` |
+| 208 | `claude/SCHEMATY-SVG.md` | gdzie indziej | mózg `25-ryciny-i-schematy-svg/ZASADY.md` (ta sama treść, v2 29.11.2026) |
+| 209 | `claude/START-IMMUNOLOGIA.md` | kopia | `START-IMMUNOLOGIA.md` |
