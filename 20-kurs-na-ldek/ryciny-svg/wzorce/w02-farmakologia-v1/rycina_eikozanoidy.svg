@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" style="max-width:100%;height:auto">
+<title id="t">Kaskada kwasu arachidonowego i punkty działania leków</title><desc id="d">Fosfolipidy błon przez fosfolipazę A2 dają kwas arachidonowy i lizo-PAF. Kwas arachidonowy przechodzi szlakiem COX do prostanoidów, szlakiem 5-LOX do leukotrienów i lipoksyn, szlakiem cytochromu P450 do EET i HETE, a nieenzymatycznie do izoprostanów. Glikokortykosteroidy hamują PLA2, NLPZ i ASA hamują COX, zyleuton hamuje 5-LOX, montelukast blokuje receptor CysLT1, rupatadyna blokuje receptor PAF.</desc>
+
+<style>
+.bx{fill:var(--d-box,#FFFFFF);stroke:var(--d-line,#15314B);stroke-width:1.2}
+.en{fill:var(--d-enz,#E3F4F2);stroke:var(--d-enz-line,#2E8C85);stroke-width:1.2}
+.pr{fill:var(--d-prod,#FBF1DC);stroke:var(--d-prod-line,#B8892A);stroke-width:1.2}
+.dr{fill:var(--d-drug,#F6E3DE);stroke:var(--d-drug-line,#B85042);stroke-width:1.2}
+.zone{fill:var(--d-zone,#EFEBE2);stroke:none}
+.t{fill:var(--d-ink,#1C2A37);font:13px Carlito,Calibri,'Segoe UI',sans-serif}
+.tb{fill:var(--d-ink,#1C2A37);font:600 13px Carlito,Calibri,'Segoe UI',sans-serif}
+.ts{fill:var(--d-ink-2,#4A5A68);font:11.5px Carlito,Calibri,'Segoe UI',sans-serif}
+.td{fill:var(--d-drug-line,#B85042);font:600 12px Carlito,Calibri,'Segoe UI',sans-serif}
+.tz{fill:var(--d-ink-2,#4A5A68);font:600 12px Carlito,Calibri,'Segoe UI',sans-serif;letter-spacing:.06em}
+.ln{stroke:var(--d-line,#15314B);stroke-width:1.3;fill:none}
+.lb{stroke:var(--d-drug-line,#B85042);stroke-width:1.6;fill:none}
+.ld{stroke:var(--d-line,#15314B);stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--d-line,#15314B)"/></marker>
+<marker id="tb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0 L5,10" style="stroke:var(--d-drug-line,#B85042);stroke-width:2.4"/></marker>
+</defs>
+
+<rect class="bx" x="250" y="14" width="280" height="40" rx="7"/>
+<text class="tb" x="390.0" y="38.5" text-anchor="middle">Fosfolipidy błon komórkowych</text>
+<line class="ln" x1="390" y1="54" x2="390" y2="96" marker-end="url(#ah)"/>
+<text class="ts" x="382" y="80" text-anchor="end">fosfolipaza A₂ (PLA₂)</text>
+<rect class="dr" x="452" y="64" width="214" height="24" rx="12"/>
+<text class="td" x="559.0" y="80" text-anchor="middle">glikokortykosteroidy (lipokortyna)</text>
+<line class="lb" x1="452" y1="76" x2="392" y2="76" marker-end="url(#tb)"/>
+<line class="ln" x1="250" y1="34" x2="120" y2="34" marker-end="url(#ah)"/>
+<rect class="en" x="14" y="14" width="104" height="40" rx="7"/>
+<text class="tb" x="66.0" y="31.0" text-anchor="middle">lizo-PAF</text>
+<text class="ts" x="66.0" y="46.0" text-anchor="middle">acetylotransferaza</text>
+<line class="ln" x1="66" y1="54" x2="66" y2="86" marker-end="url(#ah)"/>
+<rect class="pr" x="14" y="88" width="104" height="34" rx="7"/>
+<text class="tb" x="66.0" y="109.5" text-anchor="middle">PAF</text>
+<rect class="dr" x="130" y="104" width="140" height="24" rx="12"/>
+<text class="td" x="200.0" y="120" text-anchor="middle">rupatadyna, apafant</text>
+<line class="lb" x1="130" y1="116" x2="120" y2="110" marker-end="url(#tb)"/>
+<text class="ts" x="130" y="144" text-anchor="start">blokada receptora PAF</text>
+<rect class="bx" x="290" y="98" width="200" height="38" rx="7"/>
+<text class="tb" x="390.0" y="121.5" text-anchor="middle">Kwas arachidonowy (20 C)</text>
+<path class="ln" d="M390,136 L390,160 L96,160 L96,186" marker-end="url(#ah)"/>
+<rect class="en" x="18" y="188" width="156" height="40" rx="7"/>
+<text class="tb" x="96.0" y="205.0" text-anchor="middle">COX-1 / COX-2</text>
+<text class="ts" x="96.0" y="220.0" text-anchor="middle">syntaza PGH</text>
+<path class="ln" d="M390,136 L390,160 L312,160 L312,186" marker-end="url(#ah)"/>
+<rect class="en" x="234" y="188" width="156" height="40" rx="7"/>
+<text class="tb" x="312.0" y="212.5" text-anchor="middle">5-LOX + FLAP</text>
+<path class="ln" d="M390,136 L390,160 L590,160 L590,186" marker-end="url(#ah)"/>
+<rect class="en" x="512" y="188" width="156" height="40" rx="7"/>
+<text class="tb" x="590.0" y="205.0" text-anchor="middle">cytochrom P450</text>
+<text class="ts" x="590.0" y="220.0" text-anchor="middle">epoksygenazy, hydroksylazy</text>
+<path class="ln" d="M390,136 L390,160 L738,160 L738,186" marker-end="url(#ah)"/>
+<rect class="en" x="678" y="188" width="120" height="40" rx="7"/>
+<text class="tb" x="738.0" y="205.0" text-anchor="middle">wolne rodniki</text>
+<text class="ts" x="738.0" y="220.0" text-anchor="middle">bez enzymu</text>
+<rect class="dr" x="110" y="246" width="84" height="24" rx="12"/>
+<text class="td" x="152.0" y="262" text-anchor="middle">NLPZ, ASA</text>
+<line class="lb" x1="110" y1="258" x2="98" y2="258" marker-end="url(#tb)"/>
+<rect class="dr" x="326" y="246" width="76" height="24" rx="12"/>
+<text class="td" x="364.0" y="262" text-anchor="middle">zyleuton</text>
+<line class="lb" x1="326" y1="258" x2="314" y2="258" marker-end="url(#tb)"/>
+<line class="ln" x1="96" y1="228" x2="96" y2="288" marker-end="url(#ah)"/>
+<rect class="bx" x="30" y="290" width="132" height="34" rx="7"/>
+<text class="tb" x="96.0" y="311.5" text-anchor="middle">PGG₂ → PGH₂</text>
+<path class="ln" d="M96,324 L96,357 L120,357" marker-end="url(#ah)"/>
+<rect class="pr" x="122" y="340" width="156" height="34" rx="7"/>
+<text class="tb" x="200.0" y="354.0" text-anchor="middle">TXA₂</text>
+<text class="ts" x="200.0" y="369.0" text-anchor="middle">płytki: agregacja</text>
+<path class="ln" d="M96,324 L96,399 L120,399" marker-end="url(#ah)"/>
+<rect class="pr" x="122" y="382" width="156" height="34" rx="7"/>
+<text class="tb" x="200.0" y="396.0" text-anchor="middle">PGI₂</text>
+<text class="ts" x="200.0" y="411.0" text-anchor="middle">śródbłonek: antyagregacja</text>
+<path class="ln" d="M96,324 L96,441 L120,441" marker-end="url(#ah)"/>
+<rect class="pr" x="122" y="424" width="156" height="34" rx="7"/>
+<text class="tb" x="200.0" y="438.0" text-anchor="middle">PGE₂</text>
+<text class="ts" x="200.0" y="453.0" text-anchor="middle">gorączka, żołądek, nerki</text>
+<path class="ln" d="M96,324 L96,483 L120,483" marker-end="url(#ah)"/>
+<rect class="pr" x="122" y="466" width="156" height="34" rx="7"/>
+<text class="tb" x="200.0" y="480.0" text-anchor="middle">PGF₂α</text>
+<text class="ts" x="200.0" y="495.0" text-anchor="middle">skurcz macicy</text>
+<path class="ln" d="M96,324 L96,525 L120,525" marker-end="url(#ah)"/>
+<rect class="pr" x="122" y="508" width="156" height="34" rx="7"/>
+<text class="tb" x="200.0" y="522.0" text-anchor="middle">PGD₂</text>
+<text class="ts" x="200.0" y="537.0" text-anchor="middle">mastocyty, sen</text>
+<line class="ln" x1="312" y1="228" x2="312" y2="288" marker-end="url(#ah)"/>
+<rect class="bx" x="262" y="290" width="100" height="34" rx="7"/>
+<text class="tb" x="312.0" y="311.5" text-anchor="middle">LTA₄</text>
+<path class="ln" d="M312,324 L312,350 L332,350 L332,368" marker-end="url(#ah)"/>
+<rect class="pr" x="290" y="370" width="84" height="40" rx="7"/>
+<text class="tb" x="332.0" y="387.0" text-anchor="middle">LTB₄</text>
+<text class="ts" x="332.0" y="402.0" text-anchor="middle">chemotaksja</text>
+<path class="ln" d="M332,350 L459,350 L459,368" marker-end="url(#ah)"/>
+<rect class="pr" x="384" y="370" width="150" height="52" rx="7"/>
+<text class="tb" x="459.0" y="385.5" text-anchor="middle">LTC₄ → LTD₄ → LTE₄</text>
+<text class="ts" x="459.0" y="400.5" text-anchor="middle">cysteinylowe (SRS-A)</text>
+<text class="ts" x="459.0" y="415.5" text-anchor="middle">skurcz oskrzeli</text>
+<rect class="dr" x="384" y="444" width="150" height="24" rx="12"/>
+<text class="td" x="459.0" y="460" text-anchor="middle">montelukast (CysLT₁)</text>
+<line class="lb" x1="459" y1="444" x2="459" y2="424" marker-end="url(#tb)"/>
+<path class="ld" d="M362,307 L410,307 L410,288 L420,288" marker-end="url(#ah)"/>
+<rect class="pr" x="422" y="270" width="96" height="38" rx="7"/>
+<text class="tb" x="470.0" y="286.0" text-anchor="middle">lipoksyny</text>
+<text class="ts" x="470.0" y="301.0" text-anchor="middle">przeciwzapalne</text>
+<text class="ts" x="424" y="322" text-anchor="start">12-LOX z LTA₄</text>
+<line class="ln" x1="590" y1="228" x2="590" y2="470" marker-end="url(#ah)"/>
+<rect class="pr" x="526" y="472" width="128" height="48" rx="7"/>
+<text class="tb" x="590.0" y="493.0" text-anchor="middle">EET, DHET, HETE</text>
+<text class="ts" x="590.0" y="508.0" text-anchor="middle">nerki, EDHF</text>
+<line class="ln" x1="738" y1="228" x2="738" y2="288" marker-end="url(#ah)"/>
+<rect class="pr" x="672" y="290" width="124" height="52" rx="7"/>
+<text class="tb" x="734.0" y="305.5" text-anchor="middle">izoprostany</text>
+<text class="ts" x="734.0" y="320.5" text-anchor="middle">skurcz naczyń</text>
+<text class="ts" x="734.0" y="335.5" text-anchor="middle">NLPZ nie działają</text>
+</svg>

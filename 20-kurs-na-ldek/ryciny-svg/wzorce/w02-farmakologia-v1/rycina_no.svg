@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="t d" style="max-width:100%;height:auto">
+<title id="t">Szlak tlenku azotu od śródbłonka do mięśnia gładkiego i miejsca działania leków</title><desc id="d">W śródbłonku bodźce zwiększają wapń, kalmodulina aktywuje eNOS, która z L-argininy wytwarza NO. NO dyfunduje do miocytu i aktywuje rozpuszczalną cyklazę guanylową, rośnie cGMP, kinaza białkowa G powoduje rozkurcz. PDE5 rozkłada cGMP. Azotany, molsydomina i nitroprusydek dostarczają NO, riocyguat stymuluje cyklazę, syldenafil hamuje PDE5.</desc>
+
+<style>
+.bx{fill:var(--d-box,#FFFFFF);stroke:var(--d-line,#15314B);stroke-width:1.2}
+.en{fill:var(--d-enz,#E3F4F2);stroke:var(--d-enz-line,#2E8C85);stroke-width:1.2}
+.pr{fill:var(--d-prod,#FBF1DC);stroke:var(--d-prod-line,#B8892A);stroke-width:1.2}
+.dr{fill:var(--d-drug,#F6E3DE);stroke:var(--d-drug-line,#B85042);stroke-width:1.2}
+.zone{fill:var(--d-zone,#EFEBE2);stroke:none}
+.t{fill:var(--d-ink,#1C2A37);font:13px Carlito,Calibri,'Segoe UI',sans-serif}
+.tb{fill:var(--d-ink,#1C2A37);font:600 13px Carlito,Calibri,'Segoe UI',sans-serif}
+.ts{fill:var(--d-ink-2,#4A5A68);font:11.5px Carlito,Calibri,'Segoe UI',sans-serif}
+.td{fill:var(--d-drug-line,#B85042);font:600 12px Carlito,Calibri,'Segoe UI',sans-serif}
+.tz{fill:var(--d-ink-2,#4A5A68);font:600 12px Carlito,Calibri,'Segoe UI',sans-serif;letter-spacing:.06em}
+.ln{stroke:var(--d-line,#15314B);stroke-width:1.3;fill:none}
+.lb{stroke:var(--d-drug-line,#B85042);stroke-width:1.6;fill:none}
+.ld{stroke:var(--d-line,#15314B);stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--d-line,#15314B)"/></marker>
+<marker id="tb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0 L5,10" style="stroke:var(--d-drug-line,#B85042);stroke-width:2.4"/></marker>
+</defs>
+
+<rect class="zone" x="14" y="10" width="330" height="410" rx="10"/>
+<text class="tz" x="26" y="30">KOMÓRKA ŚRÓDBŁONKA</text>
+<rect class="zone" x="436" y="10" width="330" height="410" rx="10"/>
+<text class="tz" x="448" y="30">KOMÓRKA MIĘŚNIA GŁADKIEGO</text>
+<rect class="bx" x="34" y="40" width="290" height="52" rx="7"/>
+<text class="tb" x="179.0" y="63.0" text-anchor="middle">bradykinina (B₂), ACh (M₃), histamina (H₁),</text>
+<text class="ts" x="179.0" y="78.0" text-anchor="middle">ADP, 5-HT, trombina, subst. P, shear stress</text>
+<line class="ln" x1="179" y1="92" x2="179" y2="124" marker-end="url(#ah)"/>
+<rect class="bx" x="104" y="126" width="150" height="34" rx="7"/>
+<text class="tb" x="179.0" y="147.5" text-anchor="middle">↑ Ca²⁺ – kalmodulina</text>
+<line class="ln" x1="179" y1="160" x2="179" y2="192" marker-end="url(#ah)"/>
+<rect class="en" x="74" y="194" width="210" height="54" rx="7"/>
+<text class="tb" x="179.0" y="210.5" text-anchor="middle">eNOS (NOS-3)</text>
+<text class="ts" x="179.0" y="225.5" text-anchor="middle">hamują: kaweolina 1, ADMA</text>
+<text class="ts" x="179.0" y="240.5" text-anchor="middle">statyny odrywają ją od kaweoliny</text>
+<line class="ln" x1="179" y1="248" x2="179" y2="276" marker-end="url(#ah)"/>
+<text class="ts" x="187" y="266" text-anchor="start">L-arginina + O₂</text>
+<rect class="pr" x="129" y="278" width="100" height="34" rx="7"/>
+<text class="tb" x="179.0" y="299.5" text-anchor="middle">NO</text>
+<path class="ln" d="M229,295 L470,295" marker-end="url(#ah)"/>
+<text class="ts" x="300" y="287" text-anchor="start">dyfuzja</text>
+<rect class="en" x="472" y="274" width="274" height="44" rx="7"/>
+<text class="tb" x="609.0" y="293.0" text-anchor="middle">sGC (hem z Fe²⁺)</text>
+<text class="ts" x="609.0" y="308.0" text-anchor="middle">rozpuszczalna cyklaza guanylowa</text>
+<line class="ln" x1="609" y1="274" x2="609" y2="232" marker-end="url(#ah)"/>
+<text class="ts" x="617" y="256" text-anchor="start">GTP → cGMP</text>
+<rect class="pr" x="534" y="192" width="150" height="38" rx="7"/>
+<text class="tb" x="609.0" y="215.5" text-anchor="middle">cGMP</text>
+<line class="ln" x1="609" y1="192" x2="609" y2="152" marker-end="url(#ah)"/>
+<rect class="en" x="500" y="112" width="218" height="38" rx="7"/>
+<text class="tb" x="609.0" y="135.5" text-anchor="middle">kinaza białkowa G (PKG)</text>
+<line class="ln" x1="609" y1="112" x2="609" y2="80" marker-end="url(#ah)"/>
+<rect class="pr" x="500" y="40" width="218" height="38" rx="7"/>
+<text class="tb" x="609.0" y="56.0" text-anchor="middle">↓Ca²⁺, defosforylacja MLC</text>
+<text class="ts" x="609.0" y="71.0" text-anchor="middle">ROZKURCZ</text>
+<line class="ln" x1="534" y1="211" x2="470" y2="211" marker-end="url(#ah)"/>
+<rect class="en" x="380" y="194" width="88" height="34" rx="7"/>
+<text class="tb" x="424.0" y="208.0" text-anchor="middle">PDE5</text>
+<text class="ts" x="424.0" y="223.0" text-anchor="middle">→ 5′-GMP</text>
+<rect class="dr" x="370" y="150" width="128" height="24" rx="12"/>
+<text class="td" x="434.0" y="166" text-anchor="middle">syldenafil (PDE5-i)</text>
+<line class="lb" x1="424" y1="174" x2="424" y2="192" marker-end="url(#tb)"/>
+<rect class="dr" x="560" y="340" width="176" height="24" rx="12"/>
+<text class="td" x="648.0" y="356" text-anchor="middle">riocyguat (stymulator sGC)</text>
+<line class="ln" x1="648" y1="340" x2="648" y2="320" marker-end="url(#ah)"/>
+<rect class="dr" x="256" y="340" width="140" height="24" rx="12"/>
+<text class="td" x="326.0" y="356" text-anchor="middle">azotany (pośrednio)</text>
+<rect class="dr" x="256" y="372" width="176" height="24" rx="12"/>
+<text class="td" x="344.0" y="388" text-anchor="middle">molsydomina, nitroprusydek</text>
+<text class="ts" x="256" y="410" text-anchor="start">bezpośrednie donory NO</text>
+<path class="ln" d="M396,352 L470,352"/>
+<path class="ln" d="M432,384 L470,384"/>
+<path class="ln" d="M470,384 L470,320" marker-end="url(#ah)"/>
+</svg>

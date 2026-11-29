@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 706" role="img" aria-labelledby="t d" style="max-width:100%;height:auto">
+<title id="t">Nefron: gdzie wchłania się sód i gdzie działają diuretyki</title><desc id="d">Mocz płynie od kłębuszka przez kanalik proksymalny (ok. 65% Na⁺, anhydraza węglanowa), ramię zstępujące, grubą część ramienia wstępującego pętli Henlego (25–35% Na⁺, NKCC2), kanalik dystalny (do 10% Na⁺, NCC) do kanalika zbiorczego (ok. 3% Na⁺, ENaC pod kontrolą receptora mineralokortykoidowego; woda przez receptor V₂ i akwaporynę 2). Acetazolamid hamuje anhydrazę węglanową, mannitol osmotycznie zatrzymuje wodę, diuretyki pętlowe blokują NKCC2, tiazydy NCC, amiloryd i triamteren ENaC, spironolakton, eplerenon i finerenon receptor mineralokortykoidowy, tolwaptan receptor V₂. W kanaliku zbiorczym Na⁺ wymienia się na K⁺, dlatego diuretyki działające wcześniej powodują utratę potasu.</desc>
+<style>
+.bx{fill:var(--d-box,#FFFFFF);stroke:var(--d-line,#173A2A);stroke-width:1.2}
+.en{fill:var(--d-enz,#E4ECE5);stroke:var(--d-enz-line,#2F5A33);stroke-width:1.2}
+.pr{fill:var(--d-prod,#EDE6D6);stroke:var(--d-prod-line,#8A5A12);stroke-width:1.2}
+.dr{fill:var(--d-drug,#F3D9D2);stroke:var(--d-drug-line,#8F2F22);stroke-width:1.2}
+.zone{fill:var(--d-zone,#F7F3E8);stroke:none}
+.zl{fill:none;stroke:var(--d-ink-2,#4A6E52);stroke-width:1;stroke-dasharray:3 3}
+.t{fill:var(--d-ink,#173A2A);font:13px 'Hanken Grotesk',Arial,sans-serif}
+.tb{fill:var(--d-ink,#173A2A);font:600 13px 'Hanken Grotesk',Arial,sans-serif}
+.ts{fill:var(--d-ink-2,#4A6E52);font:11.5px 'Hanken Grotesk',Arial,sans-serif}
+.td{fill:var(--d-drug-line,#8F2F22);font:600 12px 'Hanken Grotesk',Arial,sans-serif}
+.tz{fill:var(--d-ink-2,#4A6E52);font:600 12px 'Hanken Grotesk',Arial,sans-serif;letter-spacing:.06em}
+.ln{stroke:var(--d-line,#173A2A);stroke-width:1.3;fill:none}
+.lb{stroke:var(--d-drug-line,#8F2F22);stroke-width:1.6;fill:none}
+.ld{stroke:var(--d-line,#173A2A);stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.lbd{stroke:var(--d-drug-line,#8F2F22);stroke-width:1.4;fill:none;stroke-dasharray:4 3}
+.mem{fill:none;stroke:var(--d-prod-line,#8A5A12);stroke-width:5;stroke-opacity:.45}
+.cur{fill:none;stroke:var(--d-enz-line,#2F5A33);stroke-width:2.2}
+.ax{stroke:var(--d-ink-2,#4A6E52);stroke-width:1;fill:none}
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--d-line,#173A2A)"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--d-drug-line,#8F2F22)"/></marker>
+<marker id="tb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M5,0 L5,10" style="stroke:var(--d-drug-line,#8F2F22);stroke-width:2.4"/></marker>
+</defs>
+<rect class="zone" x="8" y="8" width="216" height="690" rx="10"/>
+<text class="tz" x="20" y="28">NEFRON (MOCZ PŁYNIE W DÓŁ)</text>
+<rect class="zone" x="250" y="8" width="208" height="690" rx="10"/>
+<text class="tz" x="262" y="28">TRANSPORTER / RECEPTOR</text>
+<rect class="zone" x="466" y="8" width="346" height="690" rx="10"/>
+<text class="tz" x="478" y="28">LEKI</text>
+<rect class="bx" x="20" y="40" width="192" height="46" rx="7"/>
+<text class="tb" x="116.0" y="59.5" text-anchor="middle">Kłębuszek</text>
+<text class="ts" x="116.0" y="74.5" text-anchor="middle">przesączanie → mocz pierwotny</text>
+<line class="ln" x1="116.0" y1="86" x2="116.0" y2="104" marker-end="url(#ah)"/>
+<rect class="bx" x="20" y="106" width="192" height="52" rx="7"/>
+<text class="tb" x="116.0" y="128.5" text-anchor="middle">Kanalik proksymalny</text>
+<text class="ts" x="116.0" y="143.5" text-anchor="middle">ok. 65% Na⁺</text>
+<rect class="en" x="262" y="106" width="184" height="40" rx="7"/>
+<text class="tb" x="354.0" y="122.5" text-anchor="middle">anhydraza węglanowa</text>
+<text class="ts" x="354.0" y="137.5" text-anchor="middle">odzysk HCO₃⁻ razem z Na⁺</text>
+<line class="ln" x1="212" y1="126" x2="260" y2="126" marker-end="url(#ah)"/>
+<text class="ts" x="236.0" y="119" text-anchor="middle">Na⁺</text>
+<g class="lek" data-leki="acetazolamid"><rect class="dr" x="490" y="114" width="104" height="24" rx="12.0"/><text class="td" x="542.0" y="130.3" text-anchor="middle">acetazolamid</text></g>
+<line class="lb" x1="490" y1="126" x2="448" y2="126" marker-end="url(#tb)"/>
+<text class="ts" x="598" y="130" text-anchor="start">słaby, samowygasza się</text>
+<path class="ln" d="M212,148 L238,148 L238,200"/>
+<line class="ln" x1="116.0" y1="158" x2="116.0" y2="176" marker-end="url(#ah)"/>
+<rect class="bx" x="20" y="178" width="192" height="44" rx="7"/>
+<text class="tb" x="116.0" y="196.5" text-anchor="middle">Ramię zstępujące</text>
+<text class="ts" x="116.0" y="211.5" text-anchor="middle">pętli Henlego</text>
+<rect class="bx" x="262" y="180" width="184" height="40" rx="7"/>
+<text class="tb" x="354.0" y="196.5" text-anchor="middle">wchłanianie wody</text>
+<text class="ts" x="354.0" y="211.5" text-anchor="middle">za osmolalnością (osmoza)</text>
+<line class="ln" x1="212" y1="200" x2="260" y2="200" marker-end="url(#ah)"/>
+<text class="ts" x="238" y="216" text-anchor="middle">H₂O</text>
+<g class="lek" data-leki="mannitol"><rect class="dr" x="490" y="188" width="76" height="24" rx="12.0"/><text class="td" x="528.0" y="204.3" text-anchor="middle">mannitol</text></g>
+<line class="lb" x1="490" y1="200" x2="448" y2="200" marker-end="url(#tb)"/>
+<text class="ts" x="572" y="197" text-anchor="start">ładunek osmotyczny trzyma wodę</text>
+<text class="ts" x="572" y="212" text-anchor="start">w świetle (głównie k. proksymalny)</text>
+<line class="ln" x1="116.0" y1="222" x2="116.0" y2="240" marker-end="url(#ah)"/>
+<rect class="bx" x="20" y="242" width="192" height="62" rx="7"/>
+<text class="tb" x="116.0" y="261.0" text-anchor="middle">Gruba część ramienia</text>
+<text class="tb" x="116.0" y="278.0" text-anchor="middle">wstępującego pętli Henlego</text>
+<text class="ts" x="116.0" y="293.0" text-anchor="middle">25–35% Na⁺</text>
+<rect class="en" x="262" y="253" width="184" height="40" rx="7"/>
+<text class="tb" x="354.0" y="269.5" text-anchor="middle">NKCC2</text>
+<text class="ts" x="354.0" y="284.5" text-anchor="middle">symport Na⁺–K⁺–2Cl⁻</text>
+<line class="ln" x1="212" y1="273" x2="260" y2="273" marker-end="url(#ah)"/>
+<text class="ts" x="236.0" y="266" text-anchor="middle">Na⁺</text>
+<g class="lek" data-leki="furosemid;torazemid;bumetanid"><rect class="dr" x="490" y="261" width="233" height="24" rx="12.0"/><text class="td" x="606.5" y="277.3" text-anchor="middle">furosemid, torazemid, bumetanid</text></g>
+<line class="lb" x1="490" y1="273" x2="448" y2="273" marker-end="url(#tb)"/>
+<text class="ts" x="494" y="302" text-anchor="start">najsilniejsze; Ca²⁺ i Mg²⁺ uciekają z moczem</text>
+<line class="ln" x1="116.0" y1="304" x2="116.0" y2="322" marker-end="url(#ah)"/>
+<rect class="bx" x="20" y="324" width="192" height="46" rx="7"/>
+<text class="tb" x="116.0" y="343.5" text-anchor="middle">Kanalik dystalny</text>
+<text class="ts" x="116.0" y="358.5" text-anchor="middle">do 10% Na⁺</text>
+<rect class="en" x="262" y="327" width="184" height="40" rx="7"/>
+<text class="tb" x="354.0" y="343.5" text-anchor="middle">NCC</text>
+<text class="ts" x="354.0" y="358.5" text-anchor="middle">symport Na⁺–Cl⁻</text>
+<line class="ln" x1="212" y1="347" x2="260" y2="347" marker-end="url(#ah)"/>
+<text class="ts" x="236.0" y="340" text-anchor="middle">Na⁺</text>
+<g class="lek" data-leki="hydrochlorotiazyd;indapamid;chlortalidon"><rect class="dr" x="490" y="335" width="308" height="24" rx="12.0"/><text class="td" x="644.0" y="351.3" text-anchor="middle">hydrochlorotiazyd, indapamid, chlortalidon</text></g>
+<line class="lb" x1="490" y1="347" x2="448" y2="347" marker-end="url(#tb)"/>
+<text class="ts" x="494" y="376" text-anchor="start">umiarkowane; Ca²⁺ zostaje w organizmie</text>
+<line class="ln" x1="116.0" y1="370" x2="116.0" y2="400" marker-end="url(#ah)"/>
+<rect class="bx" x="20" y="402" width="192" height="206" rx="7"/>
+<text class="tb" x="116.0" y="486.5" text-anchor="middle">Kanalik zbiorczy</text>
+<text class="ts" x="116.0" y="501.5" text-anchor="middle">ok. 3% Na⁺</text>
+<text class="ts" x="116.0" y="516.5" text-anchor="middle">Na⁺ wymieniany na K⁺</text>
+<text class="ts" x="116.0" y="531.5" text-anchor="middle">woda pod kontrolą wazopresyny</text>
+<rect class="en" x="262" y="402" width="184" height="60" rx="7"/>
+<text class="tb" x="354.0" y="421.0" text-anchor="middle">ENaC</text>
+<text class="ts" x="354.0" y="436.0" text-anchor="middle">kanał Na⁺ w błonie szczytowej</text>
+<text class="ts" x="354.0" y="451.0" text-anchor="middle">napędza wydzielanie K⁺, H⁺</text>
+<line class="ln" x1="212" y1="418" x2="260" y2="418" marker-end="url(#ah)"/>
+<text class="ts" x="237" y="413" text-anchor="middle">Na⁺</text>
+<line class="ln" x1="262" y1="446" x2="214" y2="446" marker-end="url(#ah)"/>
+<text class="ts" x="237" y="441" text-anchor="middle">K⁺, H⁺</text>
+<rect class="en" x="262" y="486" width="184" height="62" rx="7"/>
+<text class="tb" x="354.0" y="505.0" text-anchor="middle">receptor</text>
+<text class="tb" x="354.0" y="522.0" text-anchor="middle">mineralokortykoidowy</text>
+<text class="ts" x="354.0" y="537.0" text-anchor="middle">aldosteron → ↑ ENaC i ATP-azy</text>
+<line class="ln" x1="354.0" y1="486" x2="354.0" y2="464" marker-end="url(#ah)"/>
+<rect class="en" x="262" y="566" width="184" height="42" rx="7"/>
+<text class="tb" x="354.0" y="583.5" text-anchor="middle">receptor V₂</text>
+<text class="ts" x="354.0" y="598.5" text-anchor="middle">→ akwaporyna 2 (woda)</text>
+<line class="ln" x1="212" y1="587" x2="260" y2="587" marker-end="url(#ah)"/>
+<text class="ts" x="236.0" y="580" text-anchor="middle">H₂O</text>
+<g class="lek" data-leki="amiloryd;triamteren"><rect class="dr" x="490" y="420" width="158" height="24" rx="12.0"/><text class="td" x="569.0" y="436.3" text-anchor="middle">amiloryd, triamteren</text></g>
+<line class="lb" x1="490" y1="432" x2="448" y2="432" marker-end="url(#tb)"/>
+<g class="lek" data-leki="spironolakton;eplerenon;finerenon"><rect class="dr" x="490" y="505" width="260" height="24" rx="12.0"/><text class="td" x="620.0" y="521.3" text-anchor="middle">spironolakton, eplerenon, finerenon</text></g>
+<line class="lb" x1="490" y1="517" x2="448" y2="517" marker-end="url(#tb)"/>
+<text class="ts" x="494" y="464" text-anchor="start">oszczędzają K⁺; słabe, łączone z innymi</text>
+<g class="lek" data-leki="tolwaptan"><rect class="dr" x="490" y="575" width="151" height="24" rx="12.0"/><text class="td" x="565.5" y="591.3" text-anchor="middle">tolwaptan (waptany)</text></g>
+<line class="lb" x1="490" y1="587" x2="448" y2="587" marker-end="url(#tb)"/>
+<text class="ts" x="494" y="616" text-anchor="start">akwareza: wydala samą wodę</text>
+<line class="ln" x1="116.0" y1="608" x2="116.0" y2="630" marker-end="url(#ah)"/>
+<rect class="pr" x="20" y="632" width="192" height="56" rx="7"/>
+<text class="tb" x="116.0" y="649.0" text-anchor="middle">Utrata K⁺ z moczem</text>
+<text class="ts" x="116.0" y="664.0" text-anchor="middle">więcej Na⁺ z pętli i k. dystalnego</text>
+<text class="ts" x="116.0" y="679.0" text-anchor="middle">→ więcej K⁺ i H⁺ w moczu</text>
+<text class="ts" x="494" y="656" text-anchor="start">Leki działające przed kanalikiem zbiorczym</text>
+<text class="ts" x="494" y="671" text-anchor="start">(pętlowe, tiazydy) → hipokaliemia.</text>
+<text class="ts" x="494" y="686" text-anchor="start">Blokada ENaC lub receptora MR → hiperkaliemia.</text>
+</svg>

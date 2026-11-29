@@ -37,6 +37,7 @@
   - lege artis; ilustracje są nasze, ze znakiem wodnym;
   - GPT ok do anatomii (styl Black), histologii; NIE do scen technik klinicznych (test chwytu kleszczy oblał), więc zdjęcia kliniczne bierzemy z otwartych licencji.
 - Ryciny marki: skany domeny publicznej → potrace, nigdy obrazy AI ani ścieżki pisane ręcznie.
+- **Schematy własne (SVG):** standard i pakiet w `ryciny-svg/` (start: `ryciny-svg/SCHEMATY-SVG.md`). Najpierw `::schemat` / `::szlak` / `::algorytm` / KaTeX; własny SVG tylko, gdy nic z tego nie pasuje, rysowany `zsvg.py` v2 (marka 1.0) z `qa.py` i niezależną recenzją (29.11.2026).
 
 ## Przedmioty i tracki
 

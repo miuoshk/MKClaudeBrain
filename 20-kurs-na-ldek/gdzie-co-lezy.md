@@ -22,6 +22,7 @@ Trzy miejsca, w tej kolejności ważności:
 | Next 16: zasady cache/route handlerów | `docs/podrecznik/NEXT16.md` + `AGENTS.md` (czytaj `node_modules/next/dist/docs`) |
 | Prompt startowy nowego czatu wdrożeniowego | `docs/podrecznik/START-NOWY-CZAT.md` |
 | Ryciny: wytyczne GPT, zamówienia, harvester zdjęć | `docs/podrecznik/ryciny/` (`WYTYCZNE-GPT-RYCINY.md`, `ZAMOWIENIA/`, `HARVEST/`) |
+| Schematy SVG własne: standard, biblioteka `zsvg.py`, QA, briefy (ten mózg) | `20-kurs-na-ldek/ryciny-svg/` (`SCHEMATY-SVG.md`) |
 | Migracje schematu podręcznika (+ down) | `docs/podrecznik/migracje/` |
 | Rozdziały (źródło prawdy treści) | `content/<przedmiot>/podrecznik/<TEMAT>.md` (+ `.solver/`) |
 | Skrypty | `scripts/podrecznik/`; komendy npm: `podrecznik:compile`, `:check` (walidator, bramki E-/W-), `:solver` (bramka ≥ 0,85), `:import`, `:publish`, `:figures`, `:link`, `:term-links`, `:schematy`, `:prepare`, `:pull`, `:digest` |
