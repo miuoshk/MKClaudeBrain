@@ -1,10 +1,10 @@
 # Schematy SVG: pakiet dla każdego konta Claude
 
-Stan na 29.11.2026. Wszystko, czego potrzeba, żeby narysować schemat do podręcznika albo hasła Kurs na LDEK tak samo jak poprzednie. Krótka wersja zasad leży też w Projekcie „Kurs na LDEK” jako `claude/SCHEMATY-SVG.md`.
+Stan na 29.11.2026. Wszystko, czego potrzeba, żeby narysować schemat do podręcznika albo hasła Kurs na LDEK tak samo jak poprzednie. Zasady: `../ZASADY.md` (kopia w Projekcie „Kurs na LDEK” jako `claude/SCHEMATY-SVG.md`).
 
 ## Zanim zaczniesz rysować
 
-Przeczytaj `SCHEMATY-SVG.md` (leży obok). W skrócie: w podręczniku najpierw sprawdzasz `::schemat` (bloki z wykładów), `::szlak` (szlaki metaboliczne z JSON), `::algorytm` i KaTeX, a w anatomii i fizjologii wycinasz z książek. Własny SVG rysujesz tym pakietem tylko wtedy, gdy nic z tego nie pasuje.
+Przeczytaj `../ZASADY.md`. W skrócie: w podręczniku najpierw sprawdzasz `::schemat` (bloki z wykładów), `::szlak` (szlaki metaboliczne z JSON), `::algorytm` i KaTeX, a w anatomii i fizjologii wycinasz z książek. Własny SVG rysujesz tym pakietem tylko wtedy, gdy nic z tego nie pasuje.
 
 ## Trzy różne rzeczy nazywane „SVG”
 

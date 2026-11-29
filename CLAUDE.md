@@ -22,6 +22,7 @@ Miłosz Krysiak, founder i CEO ZENIT (Zenit Labs, Zenit Stomatologia). Student 3
 | `00-ja/` | profil, styl pracy | zawsze |
 | `10-zenit/` | architektura marki ZENIT, zasady wspólne | branding, strony, nazwy |
 | `20-kurs-na-ldek/` | kursnaldek.pl: produkt, stack, fabryka pytań, zasady treści, przedmioty; `gdzie-co-lezy.md` (mapa źródeł), `wiedza-projektu/` (lustro projektu claude.ai) | wszystko o Kursie na LDEK / LDEW |
+| `25-ryciny-i-schematy-svg/` | ryciny i schematy: zasady generowania (`ZASADY.md`), biblioteka zsvg, kit_v2 wykładów, inne systemy grafiki, test dla nowego czatu | przed każdym schematem, ryciną, rysunkiem |
 | `30-zenit-stomatologia/` | przejęcie gabinetów we Wrocławiu, Crux, marka zenit.stomatologia | wszystko o gabinetach i Crux |
 | `90-decyzje/DECISIONS.md` | log decyzji z datami | przed zmianą ustalonej rzeczy |
 | `skills/` | moje skille (ldek-fabryka, ldek-eksport, hasla-fabryka, diagram-design, anatomia-konstrukcji) | instalacja na nowym koncie |

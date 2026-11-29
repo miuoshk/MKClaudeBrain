@@ -1,6 +1,6 @@
 # Schematy w podręczniku i hasłach: standard (v2, 29.11.2026)
 
-Czytaj, zanim narysujesz jakikolwiek schemat. Pełny pakiet (biblioteka `zsvg.py`, `qa.py`, briefy, wzorce) leży w repo `miuoshk/MKClaudeBrain`, w folderze `20-kurs-na-ldek/ryciny-svg/`. Jak powstały wykłady i ich schematy (kit_v2): `20-kurs-na-ldek/kit-v2/README.md`, źródła na Macu w `~/Downloads/Claude prezentacje/KursLDEW_zrodla/`.
+Czytaj, zanim narysujesz jakikolwiek schemat. Wszystko o rycinach i schematach leży w repo `miuoshk/MKClaudeBrain`, w folderze `25-ryciny-i-schematy-svg/`: ten plik, biblioteka `zsvg/` (`zsvg.py`, `qa.py`, briefy, wzorce), `kit-v2/` (jak powstały wykłady i ich schematy) i `inne-systemy/` (mapa ciała, ryciny GPT, ryciny marki). Jak powstały wykłady: `kit-v2/README.md`, źródła na Macu w `~/Downloads/Claude prezentacje/KursLDEW_zrodla/`.
 
 ## Jedna gramatyka w całym kursie
 
@@ -43,7 +43,7 @@ Nigdy nie przerysowujemy ryciny z książki 1:1 i nie generujemy zdjęć klinicz
 
 **Ważne:** w podręczniku SVG jest obrazkiem, a nie wstawką inline. Motyw `var(--d-*)` tam nie działa, więc uczeń widzi kolory zapasowe z pliku (w v2 są z marki 1.0). Tekst renderuje się fontem z maszyny, na której działa skrypt. Jeśli nie ma tam Hanken Grotesk, będzie to Arial albo podobny font, dlatego ostrzeżenia `~ UWAGA (Arial)` muszą zejść do zera. Inline z `var(--d-*)` działa tylko w notatkach farmakologii (`![podpis](plik.svg)`).
 
-## Zasady rysowania (skrót; całość w BRIEF-RYCINY.md)
+## Zasady rysowania (skrót; całość w `zsvg/BRIEF-RYCINY.md`)
 
 - Kolory tylko klasami `zsvg` (wyżej: gramatyka), bez żadnego koloru wpisanego na sztywno i bez bursztynu. Biała plansza.
 - Strzałki:
@@ -55,7 +55,7 @@ Nigdy nie przerysowujemy ryciny z książki 1:1 i nie generujemy zdjęć klinicz
 - Wymiary: viewBox szeroki na 780–820 px, siatka 8 px, tekst co najmniej 11,5 px, linie pod kątem prostym, grot na krawędzi pudełka.
 - Język: polski, nazwy z książki bazowej, indeksy w Unicode. Każda rycina ma `title` i `desc` na 2–4 zdania.
 - Treść musi zgadzać się z rozdziałem. Błąd w rozdziale zgłaszasz, nie poprawiasz go w rycinie.
-- Recenzję robi agent, który nie rysował (BRIEF-RECENZJA.md).
+- Recenzję robi agent, który nie rysował (`zsvg/BRIEF-RECENZJA.md`).
 - Podpis: najpierw co pokazuje. Własna rycina nie ma podpisu źródła.
 
 ## Czego nie brać za wzór
@@ -63,4 +63,4 @@ Nigdy nie przerysowujemy ryciny z książki 1:1 i nie generujemy zdjęć klinicz
 - 236 automatycznych schematów blokowych w Hanken (`content/ryciny/<kliniczne>/`, status draft) zdjęto 16.11 jako nieczytelne.
 - Schematy biochemii (84) powstały innym skryptem, w DM Sans i starej palecie.
 - Ryciny farmakologii (77) są w `zsvg` v1 (Carlito, stare kolory). Poprawiasz je tylko v1, a nowe rysujesz w v2.
-- Węzły mapy ciała (Kontrakt SVG v1.1, Servier) i ryciny marki (potrace z domeny publicznej, `docs/ryciny/`, maska `rycina-ink`) to osobne systemy.
+- Węzły mapy ciała (Kontrakt SVG v1.1, Servier: `inne-systemy/MAPA-CIALA-HANDOFF.md`), ryciny zamawiane u GPT (`inne-systemy/WYTYCZNE-GPT-RYCINY.md`) i ryciny marki (potrace z domeny publicznej, `inne-systemy/RYCINY-MARKI-POTRACE-README.md`, maska `rycina-ink`) to osobne systemy.

@@ -10,8 +10,7 @@ Czytaj przed każdą pracą przy kursnaldek.pl, pytaniach, podręczniku, hasłac
 - `architektura.md`: stack, repo, konwencje kodu, usługi, dostęp do narzędzi
 - `fabryka-pytan.md`: generowanie pytań, styl CEM, konwencje SQL/Supabase (**obowiązkowe przed każdym batchem**)
 - `zasady-tresci.md`: podręcznik, hasła, ryciny, co widzi student
-- `ryciny-svg/`: standard schematów SVG + pakiet narzędzi (`SCHEMATY-SVG.md` czytaj przed rysowaniem)
-- `kit-v2/`: jak powstały wykłady LDEW i ich schematy (builder kit_v2, INSTRUKCJA kursu z gramatyką schematów §8)
+- ryciny i schematy: osobny folder `../25-ryciny-i-schematy-svg/` (`ZASADY.md` czytaj przed rysowaniem)
 - `kurs-na-ldew.md`: gałąź LDEW i kursnaldew.pl
 - `przedmioty/*.md`: ustalenia per przedmiot (biochemia, fizjologia, anatomia, farmakologia, kliniczne)
 

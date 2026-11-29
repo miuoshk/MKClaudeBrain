@@ -36,6 +36,9 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 - [ ] Sprawdź: w trybie Code zapytaj "jakie pliki CLAUDE.md masz wczytane?" i czy widzi skille `ldek-*`.
 - Uwaga: podfoldery (`20-kurs-na-ldek/CLAUDE.md` itd.) nie wczytują się same, główny `CLAUDE.md` każe je czytać przed pracą w domenie.
 
+## 6b. Test zasad rycin
+- [ ] Wklej do nowego czatu prompt z `25-ryciny-i-schematy-svg/TEST-NOWEGO-CZATU.md`. Wynik ma być 13/13 i 10/10; inaczej czat jeszcze raz czyta `ZASADY.md`.
+
 ## 7. Rytuał utrzymania (najważniejsze, bez tego mózgi się rozjadą)
 - Koniec sesji z decyzjami → "zaktualizuj mózg" → Claude dopisuje do `DECISIONS.md` i plików domeny → commit.
 - Raz w tygodniu: re-import pamięci na obu kontach z aktualnego `pamiec-import.md` (albo tylko nowych linii).
