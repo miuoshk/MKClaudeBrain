@@ -2,7 +2,7 @@
 
 Kopia dokumentów z wiedzy projektu (208 plików, ~2 MB, stan 29.11.2026). Ścieżka w lustrze = ścieżka w projekcie bez prefiksu `claude/`; pliki spoza `claude/` są w `_root/`.
 
-Status: **10 skopiowane**, **21 są już w innym repo** (nie dublujemy), **177 do skopiowania**.
+Status: **18 skopiowane**, **21 są już w innym repo** (nie dublujemy), **169 do skopiowania**.
 
 Kolejność ważności przy czytaniu: `ufo3/` (karty i prompty agentów) → `cem/` → karty i stany fabryki (`KARTA-*`, `WORKFLOW-LEAN`, `STAN-SRODOWISKA-FABRYKA`) → raporty przedmiotów (`RAPORT-*`, `STAN-*`) → reszta (historia). `BRANDBOOK-KURS-NA-LDEK.md` i `STANDARD-WYJASNIEN.md` są zastąpione (brand 1.0 z 26.11.2026, UFO 3.0).
 
@@ -28,15 +28,15 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 |---|---|---|---|
 | 0 | `claude/podrecznik/01-KONTRAKT-ZENIT-MD-v2.md` | gdzie indziej | KursNaLDEK `docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md` |
 | 1 | `claude/podrecznik/00-README.md` | gdzie indziej | KursNaLDEK `docs/podrecznik/00-README.md` |
-| 2 | `claude/RAPORT-KONCOWY-CEM-UFO-ARKUSZE.md` | DO SKOPIOWANIA | `RAPORT-KONCOWY-CEM-UFO-ARKUSZE.md` |
-| 3 | `claude/RAPORT-IMPORT-ARKUSZY-CEM.md` | DO SKOPIOWANIA | `RAPORT-IMPORT-ARKUSZY-CEM.md` |
-| 4 | `claude/cem/migracje/13_cem_order_canon_mapkey.sql` | DO SKOPIOWANIA | `cem/migracje/13_cem_order_canon_mapkey.sql` |
+| 2 | `claude/RAPORT-KONCOWY-CEM-UFO-ARKUSZE.md` | kopia | `RAPORT-KONCOWY-CEM-UFO-ARKUSZE.md` |
+| 3 | `claude/RAPORT-IMPORT-ARKUSZY-CEM.md` | kopia | `RAPORT-IMPORT-ARKUSZY-CEM.md` |
+| 4 | `claude/cem/migracje/13_cem_order_canon_mapkey.sql` | kopia | `cem/migracje/13_cem_order_canon_mapkey.sql` |
 | 5 | `claude/cem/narzedzia/prep_ldek_crawler.py` | DO SKOPIOWANIA | `cem/narzedzia/prep_ldek_crawler.py` |
-| 6 | `claude/cem/narzedzia/parse_ldep.py` | DO SKOPIOWANIA | `cem/narzedzia/parse_ldep.py` |
-| 7 | `claude/cem/migracje/12_cem_knn_index_and_stats_payload.sql` | DO SKOPIOWANIA | `cem/migracje/12_cem_knn_index_and_stats_payload.sql` |
-| 8 | `claude/cem/migracje/11_cem_subject_knn_fast.sql` | DO SKOPIOWANIA | `cem/migracje/11_cem_subject_knn_fast.sql` |
-| 9 | `claude/cem/migracje/09_cem_variants_subject_gaps.sql` | DO SKOPIOWANIA | `cem/migracje/09_cem_variants_subject_gaps.sql` |
-| 10 | `claude/cem/migracje/07_cem_fingerprint_v3.sql` | DO SKOPIOWANIA | `cem/migracje/07_cem_fingerprint_v3.sql` |
+| 6 | `claude/cem/narzedzia/parse_ldep.py` | kopia | `cem/narzedzia/parse_ldep.py` |
+| 7 | `claude/cem/migracje/12_cem_knn_index_and_stats_payload.sql` | kopia | `cem/migracje/12_cem_knn_index_and_stats_payload.sql` |
+| 8 | `claude/cem/migracje/11_cem_subject_knn_fast.sql` | kopia | `cem/migracje/11_cem_subject_knn_fast.sql` |
+| 9 | `claude/cem/migracje/09_cem_variants_subject_gaps.sql` | kopia | `cem/migracje/09_cem_variants_subject_gaps.sql` |
+| 10 | `claude/cem/migracje/07_cem_fingerprint_v3.sql` | kopia | `cem/migracje/07_cem_fingerprint_v3.sql` |
 | 11 | `claude/cem/migracje/06_cem_stats_offline_match.sql` | DO SKOPIOWANIA | `cem/migracje/06_cem_stats_offline_match.sql` |
 | 12 | `claude/cem/migracje/05_cem_exam_subjects_only.sql` | DO SKOPIOWANIA | `cem/migracje/05_cem_exam_subjects_only.sql` |
 | 13 | `claude/cem/migracje/04_cem_official_key_mapping.sql` | DO SKOPIOWANIA | `cem/migracje/04_cem_official_key_mapping.sql` |
