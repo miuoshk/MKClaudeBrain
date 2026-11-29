@@ -1,0 +1,212 @@
+# Kolos 1 (biochemia LEK) — raport wsadu, 27.11.2026
+
+Stan bazy: 815 pytań w zakresie „Kolokwium zbiorcze 1” (626 nowych + 189 już istniejących, oznaczonych wystąpieniem). Nowe pytania: 628, wszystkie z blokami UFO 3.0 (status draft, źródło writer). Rejestr wystąpień: 1436 wpisów. Kontrola sum (treść, opcje, klucz, bloki, źródło, temat): 0 rozbieżności po naprawie 9 błędów przepisania.
+
+## Wycofane przed wgraniem (ślepa recenzja: dwuznaczne albo bez obronnego klucza)
+
+- BIOCHEMLEK-k_weglowodany-2024-2-161
+- BIOCHEMLEK-k_weglowodany-2022-1-29
+- BIOCHEMLEK-k_weglowodany-2022-1-96
+- BIOCHEMLEK-k_weglowodany-STARE-1-565
+- BIOCHEMLEK-k_weglowodany-STARE-1-575
+- BIOCHEMLEK-k_weglowodany-STARE-1-553
+- BIOCHEMLEK-k_weglowodany-STARE-1-324
+- BIOCHEMLEK-k_weglowodany-STARE-1-330
+- BIOCHEMLEK-k_weglowodany-STARE-1-474
+- BIOCHEMLEK-k_bialka-STARE-1-364
+- BIOCHEMLEK-k_weglowodany-STARE-1-478
+- BIOCHEMLEK-k_bialka-STARE-1-272
+
+## Odrzucone przez autorów (szczątki, brak obrazka, klucz nie do ustalenia, duplikaty w paczce)
+
+- BIOCHEMLEK-k_bialka-2025-1-106 — szczątek „Jakie aminokwasy destabilizują strukturę alfa helisy”: brak opcji i dopisków; ten sam temat z tego samego kolosu (2025-1, druga tura) pokrywa BIOCHEMLEK-k_bialka-2025-1-102, a z 2026 — BIOCHEMLEK-k_bialka-2026-1-150
+- BIOCHEMLEK-k_bialka-2022-1-48 — szczątek „Które z poniższych to rola białek” („tam chyba wszystkie były”): brak stwierdzeń i opcji, nie da się odtworzyć treści; temat pokrywa BIOCHEMLEK-k_bialka-2026-1-152
+- BIOCHEMLEK-k_bialka-2026-1-156 — szczątek „Pytanie o methemoglobinę”: brak trzonu, stwierdzeń i opcji; nie da się ustalić, o co pytano (temat pokrywają -176 i -190)
+- BIOCHEMLEK-k_bialka-2026-1-160 — szczątek „Wskaż zdanie prawdziwe — o syntezie kolagenu”: brak opcji i dopisków merytorycznych; nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_bialka-2026-1-162 — szczątek „Efekt Bohra”: brak trzonu i opcji, jest tylko notatka studencka o mechanizmie; nie wiadomo, o co pytano (temat pokrywa -193 i pytanie bchl-0047 w bazie)
+- BIOCHEMLEK-k_bialka-2026-2-166 — duplikat w paczce: to samo pytanie co BIOCHEMLEK-k_bialka-2026-1-153 (zapalenie: albuminy/CRP, klucz „I, IV”), oba zapisy połączono w -153
+- BIOCHEMLEK-k_bialka-2026-3-183 — duplikat w paczce: to samo pytanie co BIOCHEMLEK-k_bialka-2026-1-158 (powinowactwo form T i R, równoważny zestaw 5 opcji)
+- BIOCHEMLEK-k_bialka-2026-3-185 — szczątek „Efekt Bohra”: zachowało się tylko stwierdzenie I (identyczne z -193), brak pozostałych stwierdzeń i opcji
+- BIOCHEMLEK-k_bialka-2025-1-114 — duplikat w paczce: to samo pytanie co BIOCHEMLEK-k_bialka-2025-1-96 (ceruloplazmina, te same 5 stwierdzeń; tu zapis jako opcje z czterema podświetlonymi)
+- BIOCHEMLEK-k_bialka-2025-2-130 — „Zaznacz zdanie prawdziwe na temat hemoglobiny”: opcja D to opis studenta („efekt Bohra opisany bardzo ładnie”), a nie treść; autor zaznacza możliwe pomieszanie dwóch pytań; prawdziwe są co najmniej trzy opcje (B, C, E), a ocena opcji A i B zależy od przyjętych norm laboratoryjnych spoza podręcznika (dopisek: skrypt podaje 12–16 g/dl) — nie da się ustalić jednoznacznego klucza
+- BIOCHEMLEK-k_bialka-2024-1-63 — duplikat w paczce: to samo pytanie co BIOCHEMLEK-k_bialka-2024-1-62 (mioglobina, te same 5 stwierdzeń, odpowiedź „II, IV, V”), oba zapisy połączono w -62
+- BIOCHEMLEK-k_bialka-2022-1-49 — szczątek „Połączyć poszczególne proteiny z funkcją”: zachowały się tylko dwie pary (hemoglobina, mioglobina), reszta urwana; nie da się odtworzyć pozostałych par i opcji (temat pokrywa pytanie bch-03-005 w bazie)
+- BIOCHEMLEK-k_weglowodany-2026-1-257 — szczątek („Coś o działaniu dodatniego enzymu allosterycznego”), brak opcji i treści; zagadnienie pokrywa odtworzone pytanie BIOCHEMLEK-k_weglowodany-2026-3-305
+- BIOCHEMLEK-k_weglowodany-2026-1-265 — szczątek („Zdanie nieprawdziwe na temat enzymów”), nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-2026-3-300 — sam trzon („Wskaż zdanie/a fałszywe dotyczące enzymów allosterycznych”) bez żadnej opcji; nie da się ustalić sprawdzanego faktu
+- BIOCHEMLEK-k_weglowodany-2025-3-210 — szczątek („Która para enzym - inhibitor jest prawidłowa”) bez par i opcji; student nie pamiętał par i wskazał, że to pytanie z tury 2 terminu I 24/25, które opracowano jako BIOCHEMLEK-k_weglowodany-2025-1-191
+- BIOCHEMLEK-k_weglowodany-2022-1-60 — szczątek („Wykres podwójnej odwrotności przy różnym stężeniu enzymu – trzy przykłady”), bez wykresów i opcji; to samo zagadnienie pokrywa odtworzone pytanie BIOCHEMLEK-k_weglowodany-2022-1-79
+- BIOCHEMLEK-k_weglowodany-2022-1-61 — szczątek („Doświadczenie z szybkością reakcji z inhibitorem i bez – wskazać typ inhibicji”), brak danych doświadczenia i opcji; nie da się ustalić klucza
+- BIOCHEMLEK-k_weglowodany-2026-1-260 — szczątek „Czym jest bilans”: nie wiadomo, bilansu czego dotyczyło pytanie, brak opcji
+- BIOCHEMLEK-k_weglowodany-2026-1-263 — szczątek „Kompleksy łańcucha oddechowego”: brak treści i opcji, nie da się ustalić sprawdzanego faktu
+- BIOCHEMLEK-k_weglowodany-2026-2-295 — szczątek z niepełnym trzonem i 3 opcjami, sprawdza ten sam fakt (E₀ NAD⁺/NADH bardziej ujemny niż FMN/FMNH₂) co BIOCHEMLEK-k_weglowodany-2026-1-244 w tej paczce
+- BIOCHEMLEK-k_weglowodany-2026-3-297 — zniekształcony zapis pytania BIOCHEMLEK-k_weglowodany-2026-5-316 (H₂O₂ zapisane jako „woda”); w tej postaci klucz „woda” nieobronny, bo woda jest produktem reakcji kompleksu IV
+- BIOCHEMLEK-k_weglowodany-2025-1-182 — szczątek „Cząsteczki bogate w energię”: brak opcji, a ten fakt pokrywają już pytania 2026-1-261 i 2026-2-282
+- BIOCHEMLEK-k_weglowodany-2025-1-184 — szczątek „Mostek jabłczanowo asparaginowy”: brak treści i opcji, nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-2025-1-199 — szczątek w parafrazie studenta („Czynnik zwiększający temperaturę ciała”, opcje 2,4-dinitrofenol / tokoferol); sprawdza ten sam fakt z tymi samymi opcjami co BIOCHEMLEK-k_weglowodany-2025-1-171 z paczki W1-BCH-07-1
+- BIOCHEMLEK-k_weglowodany-2025-3-216 — szczątek „Cytochrom c” to ucięty zrzut tego samego fragmentu co BIOCHEMLEK-k_weglowodany-2025-1-203 w tej paczce (odtworzone tam)
+- BIOCHEMLEK-k_weglowodany-2024-2-141 — szczątek z 3 opcjami („Enzymy antyoksydacyjne”), autor niepewny brzmienia opcji C, brak klucza; opcje B (katalaza w nowotworach) i C (antybiotyki) nierozstrzygalne, nie da się ustalić jedynej obronnej odpowiedzi
+- BIOCHEMLEK-k_weglowodany-2022-1-73 — szczątek „Pytanie o funkcję białek rozprzęgających”: brak treści i opcji; ten fakt pokrywa pytanie BIOCHEMLEK-k_weglowodany-2022-1-86 w tej paczce
+- BIOCHEMLEK-k_weglowodany-2022-1-85 — „Uzupełnij schemat” (A–G): schemat był obrazem i go brak; bez niego nie da się jednoznacznie ustalić klucza (opcje różnią się tylko przypisaniem symboli do pól schematu)
+- BIOCHEMLEK-k_weglowodany-2026-1-266 — szczątek „Cykl Krebsa –ADP + CO2”: nie da się ustalić, o co pytano ani jakie były opcje
+- BIOCHEMLEK-k_weglowodany-2024-2-142 — szczątek z 2 opcjami („pirogronian łatwo przechodzi w PEP”, „szczawiooctan wchodzi do CK”), trzon bez podanych przykładów i z mylną nazwą enzymu; nie da się ustalić sprawdzanego faktu ani klucza
+- BIOCHEMLEK-k_weglowodany-2024-2-156 — szczątek („niedobór akonitazy występuje tylko u osób dorosłych” jako opcja jakiegoś pytania); brak trzonu i pozostałych opcji
+- BIOCHEMLEK-k_weglowodany-2024-2-158 — trzon „znów coś o enzymach cyklu Krebsa”, 2 opcje, brak polecenia (prawdziwe/fałszywe) i klucza; nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-2024-2-165 — szczątek („cykl Krebsa, wybierz prawidłowe”; opcje „było coś o hemie” i urwane zdanie o cytrynianie i purynach/pirymidynach); nie da się odtworzyć opcji ani pewnie ustalić klucza
+- BIOCHEMLEK-k_weglowodany-2024-2-167 — szczątek „Błędne pytanie o cykl Krebsa” bez opcji; dopisek o FMNH₂ niepewny i niezgodny z cyklem; nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-2022-1-58 — szczątek „Pytanie o akonitazę” bez treści i opcji; nie da się ustalić sprawdzanego faktu
+- BIOCHEMLEK-k_weglowodany-2026-1-267 — szczątek („coś z glukozo-1-fosforan … podczas rozkładu glikogenu”), brak opcji i sprawdzanego faktu; nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-2026-2-292 — szczątek („Pytanie o nie wiem o co”), jedna opcja bez trzonu; nie da się ustalić pytania
+- BIOCHEMLEK-k_weglowodany-2026-3-306 — ten sam szczątek co BIOCHEMLEK-k_weglowodany-2026-1-272 (identyczny trzon „Co wpływa na regulację aktywności PFK2” i ta sama notatka, bez opcji); odtworzony raz jako -272, drugi egzemplarz byłby duplikatem w batchu
+- BIOCHEMLEK-k_weglowodany-2025-1-195 — duplikat w paczce: to samo pytanie (narząd z aktywną glukozo-6-fosfatazą, klucz „wątroba”) co BIOCHEMLEK-k_weglowodany-2025-1-179; napisane raz, w grupie 179
+- BIOCHEMLEK-k_weglowodany-2024-1-129 — duplikat w paczce: inny zapis pytania BIOCHEMLEK-k_weglowodany-2025-4-232 (monosacharydy: rozpuszczalność w tłuszczach, RNA, stosunek C:O, przechodzenie przez błony; klucz „RNA”); napisane raz, w grupie 232
+- BIOCHEMLEK-k_weglowodany-2024-1-130 — szczątek tego samego pytania co BIOCHEMLEK-k_weglowodany-2024-1-136 (amylaza ślinowa w żołądku, druga opcja „coś ze skrobią 1-6α”); odtworzone raz, w grupie 136
+- BIOCHEMLEK-k_weglowodany-2024-1-131 — szczątek pytania BIOCHEMLEK-k_weglowodany-2025-1-205 (nietolerancja laktozy w Afryce i Azji, leczenie bez ograniczania mleka, „coś o trawieniu celulozy”); napisane raz, w grupie 205
+- BIOCHEMLEK-k_weglowodany-2024-1-132 — szczątek z jedną opcją („celuloza wiąże ksenobiotyki”) pytania BIOCHEMLEK-k_weglowodany-2025-1-205; napisane raz, w grupie 205
+- BIOCHEMLEK-k_weglowodany-2024-1-133 — szczątek z 2 opcjami (2 ATP na start glikolizy, NADPH i pentozy ze szlaku pentozofosforanowego), bez polecenia i pozostałych opcji; te same fakty sprawdza pełne pytanie BIOCHEMLEK-k_weglowodany-2025-4-239
+- BIOCHEMLEK-k_weglowodany-2024-1-134 — szczątek z jedną opcją („celuloza wiąże ksenobiotyki”) pytania BIOCHEMLEK-k_weglowodany-2025-1-205; napisane raz, w grupie 205
+- BIOCHEMLEK-k_weglowodany-2024-1-137 — szczątek „coś z glikolizą” z dopiskiem „11 enzymów”: brak opcji i polecenia, nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-2024-2-140 — duplikat między paczkami: to samo pytanie (dlaczego glukoza nie przechodzi z mięśni do krwi; brak glukozo-6-fosfatazy, Ca²⁺, iloraz ATP/ADP) co pełna grupa BIOCHEMLEK-k_weglowodany-2026-1-253 z paczki W1-BCH-09-1; napisane raz, tam
+- BIOCHEMLEK-k_weglowodany-2024-2-166 — szczątek („Choroba Pompego”), bez trzonu i opcji; nie da się ustalić, o co pytano (choroba Pompego jest w bazie jako bchl-0833 i w tym batchu jako zestaw -2022-1-90)
+- BIOCHEMLEK-k_weglowodany-2022-1-15 — szczątek („Pytanie o gluko i heksokinaze”), tylko dopisek o krążących odpowiedziach; brak trzonu, opcji i sprawdzanego faktu (cechy glukokinazy w tym batchu jako -2022-1-65)
+- BIOCHEMLEK-k_weglowodany-2022-1-56 — szczątek („Pytanie o enolaze”), brak trzonu i opcji; nie da się ustalić pytania (enolaza w bazie jako bchl-1238)
+- BIOCHEMLEK-k_weglowodany-2022-1-57 — szczątek („o kinaze pirogronianową”), brak trzonu i opcji; nie da się ustalić pytania
+- BIOCHEMLEK-k_weglowodany-2022-1-59 — szczątek („Co powoduje insulina”), brak opcji; nie da się ustalić zestawu (zagadnienie w bazie jako bch-09-018)
+- BIOCHEMLEK-k_weglowodany-2022-1-64 — szczątek („Regulacja glikogenolizy – fosforylacja/defosforylacja i enzymy”), tylko temat, brak sprawdzanego faktu i opcji
+- BIOCHEMLEK-k_weglowodany-2022-1-67 — szczątek („Pytanie na temat wszystkich właściwości heksokinaz I-III”), brak stwierdzeń i opcji
+- BIOCHEMLEK-k_weglowodany-2022-1-87 — szczątek („Pytanie o insulinę na co wpływa”), dopisek studencki fragmentaryczny (receptory, białko G); nie da się ustalić pytania ani klucza
+- BIOCHEMLEK-k_weglowodany-2022-1-91 — szczątek („czym różni się aktywacja pfk1 od pfk2”), bez opcji; zagadnienie odtworzone w tym batchu jako -2024-2-153, drugi egzemplarz byłby duplikatem
+- BIOCHEMLEK-k_weglowodany-2025-1-176 — szczątek bez trzonu i bez stwierdzeń 1, 2, 4 (zachowane tylko 2 z 5 stwierdzeń: bariera krew-mózg i aldolaza B); nie da się ustalić, o co dokładnie pytano ani odtworzyć zestawu
+- BIOCHEMLEK-k_weglowodany-2025-1-200 — trzon niespójny („po owocach duże stężenie glukozy”), żadna z 3 zachowanych opcji nie wyjaśnia hiperglikemii (niedobór aldolazy B daje hipoglikemię); nie da się ustalić obronnego klucza
+- BIOCHEMLEK-k_weglowodany-2025-3-215 — ten sam szczątek („Zdania o ketolazie — wszystko prawdziwe”) co grupa BIOCHEMLEK-k_weglowodany-2025-1-202 (zrzut z opracowania 2025-1); pytanie odtworzone raz, w grupie 202
+- BIOCHEMLEK-k_weglowodany-2025-3-217 — ten sam szczątek („Galaktoza — tylko w formie UDP”) co grupa BIOCHEMLEK-k_weglowodany-2025-1-204 (zrzut z opracowania 2025-1); pytanie odtworzone raz, w grupie 204
+- BIOCHEMLEK-k_weglowodany-2022-1-66 — szczątek („Bardzo rozbudowane pytanie na temat dysfunkcji glukokinazy”); znany tylko jeden fakt (MODY-2), nie da się odtworzyć treści ani stwierdzeń; fakt pokrywają grupy 2022-1-7 i 2022-1-74
+- BIOCHEMLEK-k_weglowodany-2022-1-92 — to samo pytanie (enzym D-glukoza → D-sorbitol) bez opcji co grupa BIOCHEMLEK-k_weglowodany-2023-1-101; napisane raz, w grupie 101
+- BIOCHEMLEK-k_weglowodany-2022-1-93 — to samo pytanie (enzym, którego mutacja daje MODY 2) co grupa BIOCHEMLEK-k_weglowodany-2022-1-74; napisane raz, w grupie 74
+- BIOCHEMLEK-k_weglowodany-2024-2-154 — to samo pytanie (główna przyczyna hipoglikemii po alkoholu, 3 opcje częściowo zbieżne) co pełna grupa BIOCHEMLEK-k_weglowodany-2026-1-242; napisane raz, w grupie 242
+- BIOCHEMLEK-k_bialka-STARE-1-287 — zestaw „Wskaż zdania błędne” (pepsyna, trypsyna, chymotrypsyna, dehydrogenaza glutaminianowa): stwierdzenie I zgubione w zapisie („Oczywista oczywistość”), a żadna z opcji nie odpowiada wynikowi z pozostałych stwierdzeń (błędne II, IV, V; prawdziwe III) — nie da się ustalić klucza bez przebudowy opcji; temat poza BCH-02 (trawienie białek / przemiany aminokwasów)
+- BIOCHEMLEK-k_bialka-STARE-1-271 — „Role białek osocza: (przyporządkować)”: brak jednoznacznego klucza; przyporządkowanie znane tylko z dopisków studenta, „beta-2 makroglobulina” nie istnieje (β₂-mikroglobulina? α₂-makroglobulina?), a role się nakładają (CRP pasuje i do reakcji zapalnej, i do aktywacji dopełniacza; kwaśna glikoproteina do reakcji zapalnej, nie do odpowiedzi immunologicznej)
+- BIOCHEMLEK-k_bialka-STARE-1-453 — zestaw o karboksyhemoglobinie: nie da się ustalić jednoznacznego klucza; trzy z pięciu stwierdzeń są niejednoznaczne (podmiot „karboksyhemoglobina łączy się z hemoglobiną/mioglobiną” zamiast CO; „powstaje w wyniku hemolizy” — tylko endogenny CO z rozpadu hemu, poza podręcznikiem; metoda Drabkina obejmuje HbCO w pomiarze Hb całkowitej, ale jej nie wyróżnia)
+- BIOCHEMLEK-k_weglowodany-STARE-1-568 — zadanie na przyporządkowanie ról białek osocza bez opcji odpowiedzi; role niejednoznaczne (sam dopisek studencki zaznacza, że „udział w reakcji zapalnej pasuje prawie do wszystkich”), „beta-2-makroglobulina” prawdopodobnie zniekształcone
+- BIOCHEMLEK-k_weglowodany-STARE-1-350 — klucz (zestaw I, III, IV, V) daje się wskazać tylko przez eliminację; stwierdzenia o ATP i 2,3-bisfosfoglicerynianie jako inhibitorach kompetycyjnych nie mają oparcia w podręczniku ani jednoznacznego potwierdzenia (nie wiadomo, wobec jakiego enzymu), więc nie da się rzetelnie ocenić P/F każdego stwierdzenia
+- BIOCHEMLEK-k_weglowodany-STARE-1-494 — „Azatiopryna, 5-jododeoksyurydyna, 6-tioguanina”: poza podręcznikiem; opcje wzajemnie sprzeczne (kolorowy klucz „a, b” = jednocześnie kompetycyjne i niekompetycyjne), a „a, c” obronne tylko dla jododeoksyurydyny (opryszczka rogówki); brak jednoznacznego klucza (dopisek: „znalazłem w jakichś fiszkach”)
+- BIOCHEMLEK-k_weglowodany-STARE-1-557 — szczątek z 2 opcjami („acetylo-CoA, ATP, NAD+” / „cAMP, ADP”), z których żadna nie jest poprawna; nie wiadomo, czy pytano o kinazę, czy karboksylazę pirogronianową, ani czy o aktywator, czy inhibitor — nie da się ustalić sprawdzanego faktu (zagadnienie aktywatora kinazy pirogronianowej pokrywa już bchl-0912)
+- BIOCHEMLEK-k_weglowodany-STARE-1-489 — pytanie o rozpoznanie związku ze wzoru strukturalnego (obraz nieprzepisany); trzon to tylko dopisek studenta, bez wzoru nie da się ustalić treści ani klucza (podświetlenie AMP niesprawdzalne)
+- BIOCHEMLEK-k_weglowodany-STARE-1-578 — „Poniższa reakcja katalizowana jest przez” — reakcja w obrazie nieprzepisana; nie wiadomo, o jaką reakcję pytano, klucz (peroksydazy) niesprawdzalny
+- BIOCHEMLEK-k_weglowodany-STARE-1-528 — trzon „Przejście I związku w II” odwołuje się do wzorów z obrazka, których nie przepisano; nie da się ustalić, o które związki chodzi, a klucz z podświetlenia nie wystarcza
+- BIOCHEMLEK-k_weglowodany-STARE-1-538 — pytanie-pułapka z kluczem „żadna odpowiedź nie jest prawidłowa” (w cyklu powstają formy zredukowane NADH i FADH₂); format nie dopuszcza opcji „żadne”, a zmiana „utlenione” → „zredukowane” zmieniłaby sens pytania
+- BIOCHEMLEK-k_weglowodany-STARE-1-564 — pytanie otwarte bez opcji („Dehydrogenaza pirogronianowa i glikoliza hamowana jest przez?”), łączy dwa różne zagadnienia; brak podstaw do odtworzenia opcji katedry
+- BIOCHEMLEK-k_weglowodany-STARE-1-571 — szczątek spisany z pamięci: 3 z 5 stwierdzeń (jedno zniekształcone: „tioforaza przenosi CoA … na coś”), brak opcji; stwierdzenie o dekarboksylacji szczawiooctanu z GTP niejednoznaczne (prawdziwe dla PEPCK), nie da się ustalić zestawu ani klucza
+- BIOCHEMLEK-k_weglowodany-STARE-1-434 — wzór związku nieprzepisany; warianty różnią się co do związku (cGMP vs cAMP) i kluczem; dla cAMP obronne są co najmniej trzy pary procesów (PKA reguluje i glikolizę/glukoneogenezę, i metabolizm glikogenu), a w wariancie D dwie opcje są identyczne („glikogenolizy i glukoneogenezy” = „glukoneogenezy i glikogenolizy”); nie da się ustalić jednoznacznego klucza
+- BIOCHEMLEK-k_weglowodany-STARE-1-539 — zestaw o insulinie („nieprawidłowy zestaw”): fakty (odsetek komórek β, okres półtrwania peptydu C) poza podręcznikiem, a żadna kombinacja nie odpowiada wartościom P/F (fałszywe 1 i 4 albo prawdziwe 2, 3, 5 — brak takiej opcji); dopiski sprzeczne (klucz B vs „Odpowiedź: I”); klucza nie da się ustalić
+- BIOCHEMLEK-k_weglowodany-STARE-1-543 — zestaw o sekrecji insuliny: prawdziwe są tylko 2 i 4 (sulfonylomocznik zamyka kanały K⁺, kinaza tyrozynowa w podjednostkach β, sekrecja kontrolowana głównie przez glukozę), a takiej kombinacji brak; klucz studentów (2, 4, 5) wymaga uznania fałszywego stwierdzenia 5; treść poza podręcznikiem
+- BIOCHEMLEK-k_weglowodany-STARE-1-567 — szczątek „Choroba von Gierkego - (glukozo-6-fosfataza)”: samo hasło z notatką o hiperurykemii, nie wiadomo, o co pytano (pokrewne pytanie o enzym odtworzone z grupy 573)
+- BIOCHEMLEK-k_weglowodany-STARE-1-569 — „Błędne o przemianach glukozy”: spisane z pamięci, bez opcji; wszystkie trzy zachowane stwierdzenia są prawdziwe, więc fałszywe stwierdzenie (klucz) zaginęło
+- BIOCHEMLEK-k_weglowodany-STARE-1-574 — „Substancje hamujące glikolizę”: tylko 3 opcje, a klucz studentów (ATP, NADH, acetylo-CoA) nie ma oparcia w podręczniku (glikolizę hamują ATP, cytrynian, H⁺, alanina, glukozo-6-fosforan); opcje A i B różnią się tylko acetylo-CoA — klucza nie da się ustalić bez zmiany sensu opcji
+- BIOCHEMLEK-k_weglowodany-STARE-1-648 — szczątek spisany z pamięci („Pytanie o insulinę – na co wpływa…”), bez opcji i bez wskazanej odpowiedzi; luźne fragmenty dystraktorów (receptory insulinowe w hepatocytach, białko G) pokrywa pytanie -650
+- BIOCHEMLEK-k_weglowodany-STARE-1-649 — klucz nieustalalny: stwierdzenia 1 (Gα → uwolnienie Ca²⁺ z ER) i 4 (GPCR → cyklaza adenylanowa → cAMP) są równie uogólnione i prawdziwe tylko dla części receptorów (Gq vs Gs); podręcznik opisuje obie drogi (α1 → Ca²⁺ z ER, Gs → cAMP), więc zestaw katedry „2 i 4” nie jest jedyną obronną odpowiedzią, a poprawka wymagałaby przepisania dwóch stwierdzeń; temat (sygnalizacja GPCR) poza zakresem rozdziału
+- BIOCHEMLEK-k_weglowodany-STARE-1-472 — „Kwas hialuronowy występuje głównie w”: lokalizacja glikozoaminoglikanów poza podręcznikiem (BCH-10 jej nie podaje), dwie opcje obronne (skóra — dopisek/podświetlenie; sznur pępowinowy — klasyczne zestawienie Lippincotta), klucza nie da się ustalić jednoznacznie
+- BIOCHEMLEK-k_weglowodany-STARE-1-529 — trzon „Aktywatorami fosfofruktokinazy są” nie pasuje do opcji, które są błędnie skopiowane z pytania o przyczynę hipoglikemii w HFI (gid -428); prawdziwych opcji pytania nie da się odtworzyć
+- BIOCHEMLEK-k_weglowodany-STARE-1-570 — szczątek („Cykl pentozofosforanowy, długie odpowiedzi, jedna dotyczyła transketolazy, wpływu insuliny…”): brak trzonu i opcji, nie da się ustalić, o co pytano
+- BIOCHEMLEK-k_weglowodany-STARE-1-522 — „Duże dawki etanolu u osób sytych” (zestaw I–V): brak klucza; według dopisku z wykładu wszystkie pięć stwierdzeń jest prawdziwych, a wśród opcji katedry nie ma takiej kombinacji; trzy stwierdzenia (obwodowe zużycie glukozy, hamowanie glikolizy, hamowanie glikacji białek) wykraczają poza podręcznik, a „hamowanie glikacji białek” jest wątpliwe merytorycznie — nie da się ustalić obronnego klucza
+- BIOCHEMLEK-k_weglowodany-STARE-1-572 — szczątek tego samego pytania co STARE-1-522 („Co się dzieje po spożyciu alkoholu u osoby sytej?”): wymienione elementy bez opcji i liter, sprzeczne dopiski studenckie („nie bo etanol hamuje glukoneogenezę” vs podświetlone „hamowanie glukoneogenezy”); nie da się ustalić klucza
+
+## Spory klucza (pytania wgrane; klucz zgodny z podręcznikiem, ale temat sporny)
+
+- BIOCHEMLEK-k_bialka-2026-1-150: [siła: niska] część tabel skłonności helikalnej (Chou-Fasman) zalicza serynę do reszt słabo niesprzyjających helisie; Lippincott i nasz rozdział jej nie wymieniają, dopisek studencki „I, II, IV” zgodny
+- BIOCHEMLEK-k_bialka-2026-3-176: [siła: niska] stwierdzenie 5 — część źródeł laboratoryjnych opisuje próbę z błękitem metylenowym do różnicowania z sulfhemoglobiną; podręcznik podaje błękit tylko jako lek; nawet przy uznaniu 5 za P każda opcja z 5 zawiera fałszywe 2
+- BIOCHEMLEK-k_bialka-2026-4-188: [siła: średnia] stwierdzenie 3 — Harper podaje wzrost CRP od 1,5 do ponad 1000 razy, podręcznik i skrypt katedry: nawet 100-krotnie; przy uznaniu 3 za P kluczem byłoby „3 i 5” (opcja pogrubiona w jednym zapisie); klucz wg podręcznika i zielonego zaznaczenia w kolosie
+- BIOCHEMLEK-k_bialka-2026-4-193: [siła: średnia] stwierdzenia 2 i 3 — „interakcja hem–hem” ściśle opisuje kooperację, a protony w tkankach pochodzą głównie z dysocjacji H₂CO₃; jako opis allosterii tetrameru i uwalniania protonów Bohra przy zrywaniu mostków solnych oba obronne, a „2, 3 i 5” to jedyna opcja bez jednoznacznie fałszywy
+- BIOCHEMLEK-k_bialka-2025-1-107: [siła: niska] stwierdzenie 3 — albumina „w niewielkim stopniu” jednak lepkość zwiększa; w zestawie opcji nie ma kombinacji „1, 2, 3 i 5”, a każda opcja z 3 zawiera fałszywe 4
+- BIOCHEMLEK-k_bialka-2025-2-125: [siła: średnia] podświetlone były tylko C i D (stwierdzenia 3, 4), a dopisek uznawał sekwencję za „bubel” z powodu argininy; w przybliżonym zapisie sekwencja spełnia wzór –Gly–X–Y–, więc uznana za prawdziwą; zestaw „3 i 4” zostawiono jako dystraktor
+- BIOCHEMLEK-k_bialka-2022-1-5: [siła: średnia] w oryginale katedry (Fe³⁺) pytanie nie miało poprawnej odpowiedzi; zielone zaznaczenie w zapisie 2019/2020 wskazywało „III, IV, V”, sprzeczne z podręcznikiem (glicyna w translacji)
+- BIOCHEMLEK-k_bialka-2022-1-6: [siła: średnia] dopisek studencki (Harper) uznawał D za fałszywe z powodu Fe²⁺; w rzeczywistości ferrytyna gromadzi żelazo jako Fe³⁺ (wiedza ogólna), dlatego opcję przeredagowano; klucz C zgodny z zaznaczeniem w zapisie 2019/2020
+- BIOCHEMLEK-k_weglowodany-2025-1-177: [siła: niska] stwierdzenie 3 — „niska swoistość” rozumiana jako swoistość względna (grupowa); enzymy jako grupa są wysoce swoiste
+- BIOCHEMLEK-k_weglowodany-2025-1-191: [siła: średnia] katedra wskazywała acetazolamid–anhydraza węglanowa jako parę kompetycyjną; rozdział podaje tylko, że acetazolamid hamuje anhydrazę, bez typu hamowania
+- BIOCHEMLEK-k_weglowodany-2024-2-146: [siła: niska] allopurynol bywa opisywany jako inhibitor samobójczy lub mieszany; tu zaliczony do kompetycyjnych, a niekompetycyjnie działa jego metabolit
+- BIOCHEMLEK-k_weglowodany-2024-2-147: [siła: średnia] oryginalny wykres nie zachował się; typ inhibicji na wykresie przyjęto z treści zachowanych opcji
+- BIOCHEMLEK-k_weglowodany-2023-1-112: [siła: niska] stwierdzenie 6 — monooksygenazy redukują drugi atom tlenu do wody, więc „redukują tlen” bywa częściowo prawdą; definicyjną cechą oksygenaz jest wbudowanie tlenu do substratu, a kombinacja „1, 2, 3 i 6” nie występuje w opcjach
+- BIOCHEMLEK-k_weglowodany-2023-1-122: [siła: niska] położenie krzywej na oryginalnym wykresie nieznane; opis dobrany do wskazania katedry (podświetlone stwierdzenie III)
+- BIOCHEMLEK-k_weglowodany-2023-1-126: [siła: średnia] brak wskazania klucza w pliku, a opcje B i C odtworzono ze zniekształceń; przy dosłownym „nieaktywne” zdanie B nie miałoby sensu, a typowym fałszem katedry jest „enzym zmienia stan równowagi”
+- BIOCHEMLEK-k_weglowodany-2022-1-6: [siła: średnia] stwierdzenie 2 — Vₘₐₓ = k_cat·[E], więc stężenie enzymu pośrednio występuje w równaniu Michaelisa-Menten; przy uznaniu 2 za prawdziwe kluczem byłoby „1, 2 i 5”; rozstrzyga definicja obu równań jako zależności v₀ od [S] i zgodne wskazanie z dwóch plików (E)
+- BIOCHEMLEK-k_weglowodany-2022-1-18: [siła: niska] stwierdzenie 1 — v₀ przy inhibicji produktem także maleje (wtórnie); każda opcja z 1 zawiera też stwierdzenie fałszywe (3 lub 5), więc klucz „2 i 4” pozostaje jedyny obronny
+- BIOCHEMLEK-k_weglowodany-2022-1-24: [siła: niska] stwierdzenie 4 — dotyczy ściśle efektorów dodatnich (efektor ujemny stabilizuje formę T); katedra i dopiski uznają je za prawdziwe, a jedyna opcja bez fałszywego 5 to „1, 2, 3 i 4”
+- BIOCHEMLEK-k_weglowodany-2025-1-183: [siła: niska] stw. 3 — „pochodna cholesterolu” wobec „pośrednika syntezy cholesterolu”; podświetlenie i dopisek studencki (1 i 4) zgodne z oceną F
+- BIOCHEMLEK-k_weglowodany-2022-1-26: [siła: średnia] część podręczników (Harper) wymienia zależną od FAD „dehydrogenazę aldehydową” wśród oksydaz flawoproteinowych (właściwie oksydaza aldehydowa); klucz zgodny z podręcznikiem (ALDH zależna od NAD⁺) i z zaznaczeniem w dwóch plikach
+- BIOCHEMLEK-k_weglowodany-2025-4-223: [siła: średnia] klucz z kolosa 1, 3 i 5 (syntaza cytrynianowa traktowana jako hamowana głównie cytrynianem); podręcznik podaje hamowanie syntazy cytrynianowej także przez ATP i NADH, więc stwierdzenie 2 jest prawdziwe
+- BIOCHEMLEK-k_weglowodany-2022-1-68: [siła: średnia] warianty studenckie wskazywały C (z dopiskiem „????”) i E; stwierdzenie 3 jest prawdziwe, więc kluczem jest brak fałszywych (E); „wysycenie akonitazy” w 5 nie ma odpowiednika w podręczniku, który wiąże wypływ cytrynianu z zahamowaniem cyklu za syntazą cytrynianową
+- BIOCHEMLEK-k_weglowodany-2022-1-69: [siła: średnia] warianty studenckie wskazywały C albo C i D jednocześnie; w formie jednokrotnego wyboru pytanie miało co najmniej dwie poprawne opcje
+- BIOCHEMLEK-k_weglowodany-2026-5-308: [siła: niska] stwierdzenie 5 jest nieprecyzyjne („wymaga ATP” — w kierunku glikolizy substratem jest ADP); przyjęte jako prawdziwe, bo kinaza wiąże ATP/ADP i w glukoneogenezie zużywa ATP, a E to jedyny zestaw zawierający 1 i 3 bez fałszywych 2 i 4; zgodne z kluczem pliku (kolor czerwony)
+- BIOCHEMLEK-k_weglowodany-2026-5-318: [siła: niska] stwierdzenie 4 — holoenzym ma strukturę (αβγδ)₄, więc „tetramer” jest uproszczeniem; przyjęte jako prawdziwe (cztery różne podjednostki), a E to jedyny zestaw z 1 i 5 bez fałszywych 2 i 3
+- BIOCHEMLEK-k_weglowodany-2025-1-197: [siła: średnia] podświetlenie wskazywało 1, 2, 4 i 5 (bez makrofagów); podręcznik wymienia leukocyty, a makrofagi do nich należą, więc zestaw bez 3 byłby niepełny
+- BIOCHEMLEK-k_weglowodany-2025-3-213: [siła: niska] trzon zachował się tylko w parafrazie; przy samym „rozdzielaniu szlaków” można by bronić każdej z trzech kinaz reakcji nieodwracalnych, dlatego dodano kryterium etapu ograniczającego szybkość
+- BIOCHEMLEK-k_weglowodany-2025-4-229: [siła: średnia] podręcznik opisuje wejście glukozy do enterocytu tylko przez SGLT-1 i nie rozstrzyga słowa „wyłącznie”; cztery pozostałe zdania są wprost zgodne z podręcznikiem, więc jedynym obronnym kluczem jest zdanie z kwalifikatorem
+- BIOCHEMLEK-k_weglowodany-2023-1-120: [siła: niska] stwierdzenie 4 („niezbędny”): rybozo-5-fosforan może powstać w fazie nieoksydacyjnej z fruktozo-6-fosforanu i aldehydu 3-fosfoglicerynowego, oba jednak pochodzą z glukozo-6-fosforanu; przyjęto P zgodnie z zaznaczeniami we wszystkich trzech wariantach; kombinacji „1 i 2” celowo nie ma
+- BIOCHEMLEK-k_weglowodany-2022-1-22: [siła: niska] stwierdzenie 3 — dopisek studencki „raczej tak”; fosfokreatyna odtwarza ATP beztlenowo pojedynczą reakcją, nie szlakiem
+- BIOCHEMLEK-k_weglowodany-2022-1-39: [siła: średnia] wariant STARE-1 podświetla tylko zdania A i D (= 1 i 4), a dopiski kwestionują 2 (tłuszcz „w tkankach pozawątrobowych”) i 3 („CO₂ dopiero z przekształceń pirogronianu”); oba zdania opisują prawdziwe kierunki przemian (lipogeneza wątrobowa po posiłku, tlenowe utlenianie glukozy w mięś
+- BIOCHEMLEK-k_weglowodany-2026-2-276: [siła: niska] aldolaza B występuje też w nerkach; „najczęściej” rozstrzyga na rzecz wątroby jako głównego narządu przemiany fruktozy
+- BIOCHEMLEK-k_weglowodany-2024-2-159: [siła: niska] część podręczników mówi o dwóch nieodwracalnych reakcjach fazy oksydacyjnej (pomija spontanicznie zachodzącą hydrolizę laktonu); po korekcie opcji A klucz jednoznaczny
+- BIOCHEMLEK-k_weglowodany-2022-1-7: [siła: niska] homozygotyczne inaktywujące mutacje glukokinazy rzadko dają utrwaloną cukrzycę noworodkową; typowym skutkiem (mutacja heterozygotyczna) i odpowiedzią katedry jest MODY 2
+- BIOCHEMLEK-k_bialka-STARE-1-217: [siła: niska] stwierdzenie 3 — „mniej niż 10” jest prawdziwe, choć typowa granica dla białek globularnych to ok. 3; kto uzna je za fałszywe, wybierze „2 i 4”
+- BIOCHEMLEK-k_bialka-STARE-1-221: [siła: niska] część źródeł opisuje spadek powinowactwa pozostałych hemów do O₂ po związaniu CO; przyjęto wersję z formą R i przesunięciem krzywej w lewo
+- BIOCHEMLEK-k_bialka-STARE-1-270: [siła: niska] w zapisie studenta para „inhibitory antytrombiny” może być zniekształceniem „inhibitorów proteaz/trombiny”; w obecnym brzmieniu jest jednoznacznie fałszywa
+- BIOCHEMLEK-k_bialka-STARE-1-301: [siła: niska] Bańkowski opisuje spadek powinowactwa pozostałych hemów do O₂, Lippincott wzrost (forma R); przyjęto wersję z formą R jak w rozdziale
+- BIOCHEMLEK-k_weglowodany-STARE-1-339: [siła: niska] opcja D jest uproszczeniem z wykładu: efektor ujemny przypomina inhibitor kompetycyjny tylko skutkiem (spadek powinowactwa), nie miejscem wiązania; jedynym jednoznacznie fałszywym zdaniem pozostaje B
+- BIOCHEMLEK-k_weglowodany-STARE-1-342: [siła: niska] część podręczników (dopisek: Brinker) podaje liczbę obrotów na minutę; Lippincott, Bańkowski i jednostka s⁻¹ — na sekundę
+- BIOCHEMLEK-k_weglowodany-STARE-1-344: [siła: średnia] dopisek studencki wskazywał zestaw 1, 3, 4 (stwierdzenie 2 jako fałszywe), ale takiej opcji nie ma, a hydroksylazy jako monooksygenazy wbudowują atom tlenu do substratu; jedynym obronnym zestawem jest 1, 2, 3 i 4
+- BIOCHEMLEK-k_weglowodany-STARE-1-377: [siła: średnia] kolor w pliku wskazywał „wszystkie zdania prawidłowe” (zdanie 4 jako prawdziwe — kinetyczne podobieństwo wzrostu K₀,₅ do wzrostu Kₘ); podręcznik wprost: efektor ujemny nie jest inhibitorem kompetycyjnym, może zmieniać też Vₘₐₓ
+- BIOCHEMLEK-k_weglowodany-STARE-1-504: [siła: niska] lipaza lipoproteinowa działa związana ze śródbłonkiem, nie w samym osoczu; część źródeł pomija ją w podziale enzymów osocza — wśród opcji jedyna obronna
+- BIOCHEMLEK-k_weglowodany-STARE-1-602: [siła: niska] przy rekonstrukcji z pamięci nie wiadomo, czy oryginalne zdanie o salicylanach było prawdziwe; tu ułożone jednoznacznie fałszywie, by klucz był jedyny
+- BIOCHEMLEK-k_weglowodany-STARE-1-610: [siła: średnia] dopisek studencki wskazywał d (1 i 2), czyli uznawał stwierdzenie 4 za fałszywe; kationy metali ciężkich bywają zaliczane do inhibitorów niekompetycyjnych (5.5.3), ale ołów wiążący kowalencyjnie –SH podręcznik klasyfikuje jako inhibitor nieodwracalny, odrębny od podziału inhibitorów 
+- BIOCHEMLEK-k_weglowodany-STARE-1-612: [siła: niska] dopisek studencki przy 4 sugerował, że zmienia się enzym, a nie substrat; chemicznie zmienia się substrat, a enzym zmienia tylko konformację
+- BIOCHEMLEK-k_weglowodany-STARE-1-348: [siła: niska] klucz katedry (oligomycyna nie jest inhibitorem łańcucha) utrzymany po doprecyzowaniu treści opcji E
+- BIOCHEMLEK-k_weglowodany-STARE-1-443: [siła: niska] rozdział łączy PEP, 1,3-bisfosfoglicerynian i fosfokreatynę w jedną grupę (ok. 42 kJ/mol) i nie różnicuje ich; klucz rozstrzyga standardowa wartość dla PEP (ok. −62 kJ/mol), zgodna z dopiskiem studenckim
+- BIOCHEMLEK-k_weglowodany-STARE-1-460: [siła: średnia] stw. 2 bywa uznawane za fałszywe (enolaza tworzy PEP bez reakcji redoks, a sam transfer fosforanu nie jest redoks); przy takim odczycie prawdziwe byłyby tylko 1 i 3, czego nie ma wśród opcji katedry; jedyną obronną kombinacją jest 1, 2 i 3 (energia 1,3-BPG i bursztynylo-CoA z utlenia
+- BIOCHEMLEK-k_weglowodany-STARE-1-327: [siła: niska] stwierdzenie 5 można czytać jako pośredni skutek (NADH → ATP w łańcuchu); kombinacji „2, 3, 4 i 5” brak, więc kluczem jest „2, 3 i 4” (zgodnie z wyróżnieniem w pliku)
+- BIOCHEMLEK-k_weglowodany-STARE-1-352: [siła: średnia] w wątrobie PEPCK działa głównie kataplerotycznie (szczawiooctan → PEP w glukoneogenezie); jako anaplerotyczną klasyfikuje się ją w kierunku karboksylacji PEP; pozostałe opcje jednoznacznie fałszywe, więc klucz z pliku utrzymany
+- BIOCHEMLEK-k_weglowodany-STARE-1-374: [siła: niska] dehydrogenaza jabłczanowa przez iloraz NADH/NAD⁺ wpływa na dostępność szczawiooctanu, ale nie należy do trzech kluczowych enzymów regulatorowych; klucz zgodny z dopiskiem studenckim (I, II, III)
+- BIOCHEMLEK-k_weglowodany-STARE-1-413: [siła: średnia] stw. 2 zależy od przedziału: NADH macierzy (β-oksydacja) sprzyja glukoneogenezie, nadmiar NADH cytozolowego ją hamuje; trzon mówi o mitochondriach, więc 2 = P; dopisek studencki wskazywał „1 i 5” (brak takiej opcji u katedry)
+- BIOCHEMLEK-k_weglowodany-STARE-1-435: [siła: średnia] stw. 4 — „4 H₂O” to woda tworzona brutto w łańcuchu; netto (po odjęciu 2 H₂O zużywanych w cyklu) powstają 2 H₂O; klucz zgodny z kolorem katedry („I, II, III”) i dopiskiem „bez wody”
+- BIOCHEMLEK-k_weglowodany-STARE-1-446: [siła: średnia] brzmienie stw. 4 odtworzone z fragmentu „p… glicerolu w procesie lipolizy”; kolor katedry wskazywał „wszystkie prawdziwe”, co pasowałoby tylko do innego brzmienia (np. przemiana glicerolu przez glikolizę do acetylo-CoA); przy odtworzonym brzmieniu kluczem jest 1, 2 i 3
+- BIOCHEMLEK-k_weglowodany-STARE-1-532: [siła: średnia] Lippincott numeruje kroki inaczej (utlenienie reszty i przeniesienie na lipoamid jako krok 2), Bańkowski przypisuje drugi etap transacetylazie przenoszącej acetyl na CoA; przyjęto podział według enzymów E1–E3
+- BIOCHEMLEK-k_weglowodany-STARE-1-618: [siła: niska] klucz katedry (pirogronian i α-ketoglutaran) zakłada węższe rozumienie „oksydacyjnej dekarboksylacji” jako reakcji kompleksów α-ketokwasów; doprecyzowanie trzonu usuwa niejednoznaczność
+- BIOCHEMLEK-k_weglowodany-STARE-1-390: [siła: niska] opcja D podaje FADH₂, czyli formę zredukowaną; grupą prostetyczną enzymu jest FAD, więc D odrzucona
+- BIOCHEMLEK-k_weglowodany-STARE-1-405: [siła: średnia] podświetlenie i dopisek studencki wskazywały 4 i 6; glukozo-6-fosfataza jest białkiem błony siateczki endoplazmatycznej z centrum aktywnym od strony jej światła, nie enzymem cytozolowym, więc kluczem jest „tylko 4”
+- BIOCHEMLEK-k_weglowodany-STARE-1-436: [siła: niska] w szlaku pentozofosforanowym występuje rybulozo-5-fosforan, nie wolna D-rybuloza; stwierdzenie 1 uznane za prawdziwe jak u katedry
+- BIOCHEMLEK-k_weglowodany-STARE-1-442: [siła: niska] fosforylacja syntazy glikogenowej nie pobudza rozkładu glikogenu bezpośrednio, ale towarzyszy mu w tej samej kaskadzie cAMP; zgodnie z intencją katedry uznana za związaną z glikogenolizą
+- BIOCHEMLEK-k_weglowodany-STARE-1-448: [siła: średnia] ketonemii nie ma w tabeli glikogenoz podręcznika, a część źródeł klinicznych opisuje w typie Ia ketozę słabo nasiloną; klucz wg Harpera, który wymienia ketozę
+- BIOCHEMLEK-k_weglowodany-STARE-1-462: [siła: niska] przy współczesnych wartościach P/O (2,5 i 1,5) wszystkie liczby są niższe; klucz liczony przy 3 ATP na NADH, jak w tabeli bilansu
+- BIOCHEMLEK-k_weglowodany-STARE-1-486: [siła: niska] sumarycznie przemiana 3-fosfoglicerynianu w PEP też daje wiązanie wysokoenergetyczne; rozstrzyga pojęcie pojedynczej reakcji wprowadzone do trzonu
+- BIOCHEMLEK-k_weglowodany-STARE-1-517: [siła: średnia] dopisek studencki (podświetlenie) wskazywał parę z kinazą białkową zależną od cAMP; PKA aktywuje cAMP, a nie Ca²⁺–kalmodulina, więc jedyną obronną parą jest kinaza syntazy glikogenowej z kinazą fosforylazy
+- BIOCHEMLEK-k_weglowodany-STARE-1-521: [siła: niska] klucz zależy od odtworzenia „AMP” w stwierdzeniu 3
+- BIOCHEMLEK-k_weglowodany-STARE-1-524: [siła: średnia] dopisek studencki wskazywał dwie odpowiedzi (C wg wykładu i E); kluczem jest E, zgodnie z rolą enzymu w glukoneogenezie
+- BIOCHEMLEK-k_weglowodany-STARE-1-541: [siła: niska] stwierdzenie 2 — podręcznik wymienia wątrobę i nerki, jelito cienkie tylko w dopisku Lippincotta; zestaw bez 2 (1 i 4) nie istnieje wśród opcji, klucz zgodny z kluczem katedry (III, V fałszywe)
+- BIOCHEMLEK-k_weglowodany-STARE-1-595: [siła: średnia] stwierdzenie 5 — Harper uznaje glukokinazę za swoistą wobec glukozy, Lippincott podaje swoistość podobną do innych izoenzymów heksokinazy; podręcznik nie rozstrzyga; zestaw bez 5 (1 i 2) nie istnieje wśród opcji, klucz zgodny z kluczem katedry
+- BIOCHEMLEK-k_weglowodany-STARE-1-616: [siła: średnia] studenci zaznaczali B i E; doprecyzowanie trzonu rozstrzyga na korzyść E
+- BIOCHEMLEK-k_weglowodany-STARE-1-625: [siła: średnia] stwierdzenie 2 jest fałszywe wyłącznie przez „UTP-glukozę”; zapis powtarza się w stwierdzeniach 2 i 3, co wskazuje celowy błąd, a nie literówkę; przy odczycie „UDP-glukoza” kluczem byłoby „2 i 4”; klucz zgodny z dopiskiem studenckim
+- BIOCHEMLEK-k_weglowodany-STARE-1-628: [siła: niska] kwalifikator „jedyny” — przy szerokim rozumieniu (fosfokreatyna) stwierdzenie 3 można kwestionować; klucz zgodny z dopiskiem studenckim i ujęciem szlaków metabolicznych
+- BIOCHEMLEK-k_weglowodany-STARE-1-635: [siła: średnia] w oryginalnym brzmieniu stwierdzenie 5 bywa uznawane za prawdziwe (dopisek studencki „V chyba też”); po doprecyzowaniu jednoznacznie fałszywe
+- BIOCHEMLEK-k_weglowodany-STARE-1-638: [siła: niska] stwierdzenie 5 pomija ATP; dopisek studencki uznawał je za fałszywe, ale katedra nie miała opcji z fałszywymi 4 i 5, a wyliczenie bez fałszywego elementu jest prawdziwe
+- BIOCHEMLEK-k_weglowodany-STARE-1-650: [siła: niska] element „jonów wapniowych” nie należy do klasycznych działań insuliny; klucz ustalony przez eliminację — pozostałe opcje są jednoznacznie fałszywe; zgodny z dopiskiem studenckim
+- BIOCHEMLEK-k_weglowodany-STARE-1-394: [siła: średnia] jeśli katedra rzeczywiście napisała „aldolazy A”, pytanie miało dwie fałszywe opcje; po korekcie jedynym fałszem jest laktoza jako główne źródło fruktozy
+- BIOCHEMLEK-k_weglowodany-STARE-1-463: [siła: niska] przy pełnym powrocie pentoz do heksoz glukoneogeneza używa DHAP do złożenia piątej heksozy, ale to reakcja glukoneogenezy, a nie enzymu szlaku
+- BIOCHEMLEK-k_weglowodany-STARE-1-516: [siła: niska] stwierdzenie 4 opiera się na wiedzy spoza tekstu, ale klucz wynika jednoznacznie z pozostałych: tylko jedna kombinacja zawiera 1 i 3 bez 2 i 5
+- BIOCHEMLEK-k_weglowodany-STARE-1-591: [siła: niska] w brzmieniu katedry stw. 1 dotyczyło tkanki tłuszczowej; uznane za fałszywe nie dałoby żadnej poprawnej kombinacji katedry
+
+## Pytania poza podręcznikiem (klucz z wiedzy ogólnej)
+
+- BIOCHEMLEK-k_weglowodany-2026-1-264
+- BIOCHEMLEK-k_weglowodany-2024-2-163
+- BIOCHEMLEK-k_bialka-STARE-1-249
+- BIOCHEMLEK-k_weglowodany-STARE-1-343
+- BIOCHEMLEK-k_weglowodany-STARE-1-504
+- BIOCHEMLEK-k_weglowodany-STARE-1-360
+- BIOCHEMLEK-k_weglowodany-STARE-1-545
+- BIOCHEMLEK-k_weglowodany-STARE-1-549
+- BIOCHEMLEK-k_weglowodany-STARE-1-598
+- BIOCHEMLEK-k_weglowodany-STARE-1-613
+
+## Do decyzji
+
+- bchl-1325 (skleroproteiny) jest nieaktywne w bazie, a padło na kolosie 2022 (BIOCHEMLEK-k_bialka-2022-1-24). Włączyć?
+- Pytania odtworzone ze szczątków mają w PROJEKT wiersz `odtworzone:` (pliki batchy w sesji); w bazie nie są osobno oznaczone.

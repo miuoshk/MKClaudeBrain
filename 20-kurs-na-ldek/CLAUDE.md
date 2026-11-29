@@ -2,10 +2,19 @@
 
 Czytaj przed każdą pracą przy kursnaldek.pl, pytaniach, podręczniku, hasłach albo Kursie na LDEW.
 
+## Protokół sesji (od 29.11.2026, każde konto, każdy czat)
+
+1. **Przed nowym zadaniem: skan repo.** Dołącz repo `miuoshk/MKClaudeBrain` (add_repo, prawo zapisu), sklonuj albo `git pull`, przejrzyj `git log` od ostatniego wpisu w `DZIENNIK.md` i przeczytaj nowe/zmienione pliki dotyczące zadania. Nowości, które zmieniają sposób pracy, zgłoś na starcie w 1–2 zdaniach.
+2. **Po zadaniu: raport do repo.** Wpis w `DZIENNIK.md` (najnowszy na górze), dłuższy raport w `raporty/RRRR-MM-DD-<temat>.md`, trwałe ustalenia w pliku domeny (`przedmioty/*.md` itd.) i linia w `90-decyzje/DECISIONS.md`. Commit z opisem i push na `main` (przy odrzuceniu: fetch + rebase).
+3. Raporty i ustalenia nie idą już do „00_Baza Wiedzy” na Dysku (archiwum w `drive-00-baza-wiedzy/`). Materiały źródłowe (PDF-y, batche) zostają na Dysku.
+
 ## Pliki
 
 - **`gdzie-co-lezy.md`: mapa źródeł (kontrakt podręcznika, fabryka haseł, UFO, ryciny). Czytaj najpierw.**
-- `wiedza-projektu/`: lustro dokumentów z projektu claude.ai "Kurs na LDEK" (karty agentów, prompty, narzędzia, raporty)
+- **`DZIENNIK.md`: dziennik prac (co, kiedy, kto, wynik) + `raporty/`.**
+- `wiedza-projektu/`: lustro dokumentów z projektu claude.ai "Kurs na LDEK" na koncie Miłosza (karty agentów, prompty, narzędzia, raporty)
+- `projekt-darek/`: projekt claude.ai "Kurs na LDEK" na koncie Darka: 44 dokumenty (biochemia/fizjologia/immunologia LEK, mapa przedmiotów, zasoby), historia czatów
+- `drive-00-baza-wiedzy/`: lustro folderu Dysku Zenit Labs / 00_Baza Wiedzy (archiwum, rejestr w `_REJESTR.md`)
 - `produkt-i-stan.md`: czym jest produkt, oferta, cennik, zespół, stan prac
 - `architektura.md`: stack, repo, konwencje kodu, usługi, dostęp do narzędzi
 - `fabryka-pytan.md`: generowanie pytań, styl CEM, konwencje SQL/Supabase (**obowiązkowe przed każdym batchem**)

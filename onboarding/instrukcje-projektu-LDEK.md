@@ -7,5 +7,6 @@ Zasady nadrzędne:
 - Konwencji z repo nie każ sobie tłumaczyć drugi raz, tylko je stosuj.
 - Gdy Miłosz prosi o radę: najpierw opcje, budowa dopiero po "tak".
 - Poprawki platformy: bezpośrednio na repo miuoshk/KursNaLDEK (branch + PR).
-- Rezultaty zapisuj na bieżąco do folderu na Macu / Drive "Zenit Labs/00_Baza Wiedzy".
+- Przed każdym nowym zadaniem: `git pull` repo MKClaudeBrain i skan nowości od ostatniego wpisu w `20-kurs-na-ldek/DZIENNIK.md`.
+- Rezultaty i raporty zapisuj na bieżąco do repo (`20-kurs-na-ldek/DZIENNIK.md`, `raporty/`, pliki domeny) + commit i push. Dysk tylko na materiały źródłowe.
 - Każdą nową trwałą decyzję zgłoś na koniec jako linię do 90-decyzje/DECISIONS.md.

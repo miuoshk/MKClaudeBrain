@@ -27,7 +27,7 @@
 ## Dostępy i narzędzia Claude
 
 - Konektory do podpięcia na każdym koncie: Supabase, Vercel, GitHub, Google Drive, Resend, Stripe, Gmail.
-- Google Drive: jedyny folder dla Claude to **"Zenit Labs"** (właściciel dadik942@gmail.com). Baza wiedzy Claude: podfolder **"00_Baza Wiedzy"**. Pliki zapisuj w natywnych formatach Google (Docs/Sheets). Istniejących folderów (Kurs na LDEK/LDEW/Nauki Podstawowe, Prezentacje, Repozytorium) nie przenosimy.
+- Google Drive: jedyny folder dla Claude to **"Zenit Labs"** (właściciel dadik942@gmail.com). ~~Baza wiedzy Claude: podfolder **"00_Baza Wiedzy"**~~ (od 29.11.2026 baza wiedzy i raporty = to repo; lustro folderu w `drive-00-baza-wiedzy/`). Pliki zapisuj w natywnych formatach Google (Docs/Sheets). Istniejących folderów (Kurs na LDEK/LDEW/Nauki Podstawowe, Prezentacje, Repozytorium) nie przenosimy.
 - Wbudowana przeglądarka aplikacji desktop jest zalogowana na koncie admina kursnaldek.pl. Wolno nią audytować żywą aplikację.
 - Mail: info@zenitlabs.pl (Zimbra na OVH).
 

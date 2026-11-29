@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-11-29 | LDEK/meta | Raporty, ustalenia i dziennik prac z projektu „Kurs na LDEK” (oba konta) idą do tego repo (`20-kurs-na-ldek/DZIENNIK.md`, `raporty/`, pliki domeny), a nie do Dysku „00_Baza Wiedzy” (przeniesiona do `drive-00-baza-wiedzy/` jako archiwum). Przed każdym nowym zadaniem skan repo (`git pull` + nowości od ostatniego wpisu dziennika). Materiały źródłowe zostają na Dysku | „baza wiedzy w 00_Baza Wiedzy” (10.2026), „rezultaty zapisuj do Drive 00_Baza Wiedzy” (onboarding) |
 | 2026-11-29 | LDEK/immunologia | Immunologia tylko lekarski (kanon `immunologia` + powłoka `lek-immunologia`), wszystko a–e bez kolokwiów P/F, UFO 3.0, wspominki naprawiane fabryką | |
 | 2026-11-29 | LDEK/anatomia | Oprócz wycinków z Nettera (topografia) w anatomii wchodzą nasze schematy SVG `zsvg` v2 tam, gdzie schemat tłumaczy lepiej: sploty (ramienny, lędźwiowy, krzyżowy), drzewa gałęzi nerwów i naczyń, unerwienie, drogi. Nigdy przerysowana tablica | „nic nie rysujemy od zera” (28.11) |
 | 2026-11-29 | LDEK/anatomia | Ryciny anatomii: główne źródło = atlas Nettera (polskie mianownictwo, wyd. 7), Bochenek tylko tam, gdzie Netter nie ma czytelnej ryciny. Licencja `quote`, cała tablica/rycina bez przeróbek, limit startowy 120 na przedmiot. Wgrane 116 (106 Netter, 10 Bochenek) | Bochenek jako pierwsze źródło (prompt 29.11) |
@@ -37,5 +38,5 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 | 2026-11-13 | ZENIT | Kurs na LDEK i Zenit Labs mogą wejść pod branding zenit.stomatologia | osobna marka wizualna |
 | 2026-11-13 | LDEK | Jednostka pojęciowa = "Hasła" w "Atlasie"; perio = pilot | |
 | 2026-10 | LDEK | Wyjaśnienia bez "klucz mówi X, ale…": poprawiamy pytanie | "nigdy nie zmieniaj klucza katedry" |
-| 2026-10 | LDEK | Pliki na Drive w formatach natywnych Google, baza wiedzy w "00_Baza Wiedzy" | |
+| 2026-10 | LDEK | Pliki na Drive w formatach natywnych Google, ~~baza wiedzy w "00_Baza Wiedzy"~~ (zastąpione 29.11.2026: baza wiedzy = repo) | |
 | 2026-10 | LDEK/farma | Nazwy leków wg Olszaneckiego, nie ChPL | |
