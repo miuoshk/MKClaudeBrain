@@ -3,7 +3,7 @@ Uruchom: python3 /home/claude/w/src/W04.py  -> pliki SVG w /home/claude/w/notatk
 """
 import sys, shutil, os
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, tw
+from zsvg_v1_carlito import D, tw
 
 OUT = '/home/claude/w/notatki/W04'
 SCH = '/home/claude/w/schematy'

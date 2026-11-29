@@ -2,7 +2,7 @@
 Uruchom: python3 /home/claude/w/src/W01b.py"""
 import sys
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, esc, tw
+from zsvg_v1_carlito import D, esc, tw
 
 OUT = '/home/claude/w/notatki/W01b'
 

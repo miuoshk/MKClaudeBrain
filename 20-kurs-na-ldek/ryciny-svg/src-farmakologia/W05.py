@@ -1,7 +1,7 @@
 """Ryciny W05: krew, płytki, krzepnięcie. Uruchom: python3 /home/claude/w/src/W05.py"""
 import sys, shutil
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D
+from zsvg_v1_carlito import D
 
 OUT = '/home/claude/w/notatki/W05'
 SCH = '/home/claude/w/schematy'

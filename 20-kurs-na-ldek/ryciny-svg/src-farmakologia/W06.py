@@ -1,7 +1,7 @@
 """Ryciny do notatki W06 (diuretyki, CCB, nadciśnienie). Uruchom: python3 /home/claude/w/src/W06.py"""
 import sys, shutil, os
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, esc
+from zsvg_v1_carlito import D, esc
 
 OUT = '/home/claude/w/notatki/W06'
 SCHEMATY = '/home/claude/w/schematy'

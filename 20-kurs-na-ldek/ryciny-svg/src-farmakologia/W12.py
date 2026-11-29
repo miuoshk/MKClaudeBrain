@@ -1,7 +1,7 @@
 """Ryciny W12: witaminy. Uruchom: python3 /home/claude/w/src/W12.py"""
 import sys, shutil
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D
+from zsvg_v1_carlito import D
 
 OUT = '/home/claude/w/notatki/W12'
 

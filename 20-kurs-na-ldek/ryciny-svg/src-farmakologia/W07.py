@@ -2,7 +2,7 @@
 Uruchom: python3 /home/claude/w/src/W07.py"""
 import sys, os, re, shutil
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, esc, tw
+from zsvg_v1_carlito import D, esc, tw
 
 OUT = '/home/claude/w/notatki/W07'
 SCHEMATY = '/home/claude/w/schematy'

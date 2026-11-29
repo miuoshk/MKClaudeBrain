@@ -1,7 +1,7 @@
 """Ryciny do notatki L05 (hormony). Uruchom: python3 /home/claude/w/src/L05.py"""
 import sys, shutil, os
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, tw
+from zsvg_v1_carlito import D, tw
 
 OUT = '/home/claude/w/notatki/L05'
 SCH = '/home/claude/w/schematy'

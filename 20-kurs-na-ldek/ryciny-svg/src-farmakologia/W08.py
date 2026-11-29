@@ -1,7 +1,7 @@
 """Ryciny do notatki W08 (psychofarmakologia). Uruchom: python3 /home/claude/w/src/W08.py"""
 import sys, os, json, shutil
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D
+from zsvg_v1_carlito import D
 
 OUT = '/home/claude/w/notatki/W08'
 SHARED = '/home/claude/w/schematy'

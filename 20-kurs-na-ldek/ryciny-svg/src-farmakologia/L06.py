@@ -3,7 +3,7 @@ Uruchom: python3 /home/claude/w/src/L06.py  -> zapisuje SVG do /home/claude/w/no
 """
 import sys, shutil
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D
+from zsvg_v1_carlito import D
 
 OUT = '/home/claude/w/notatki/L06'
 SCH = '/home/claude/w/schematy'

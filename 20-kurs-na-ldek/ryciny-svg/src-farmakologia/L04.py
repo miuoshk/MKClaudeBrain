@@ -1,7 +1,7 @@
 """Ryciny do notatki L04 (układ pokarmowy). Uruchom: python3 /home/claude/w/src/L04.py"""
 import sys
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, tw
+from zsvg_v1_carlito import D, tw
 
 OUT = '/home/claude/w/notatki/L04'
 

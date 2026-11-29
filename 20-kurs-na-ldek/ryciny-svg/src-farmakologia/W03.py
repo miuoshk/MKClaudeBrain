@@ -1,7 +1,7 @@
 """Ryciny do notatki W03 (NLPZ, opioidy, RZS, dna). Uruchom: python3 /home/claude/w/src/W03.py"""
 import sys, shutil
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D as _D
+from zsvg_v1_carlito import D as _D
 
 
 class D(_D):

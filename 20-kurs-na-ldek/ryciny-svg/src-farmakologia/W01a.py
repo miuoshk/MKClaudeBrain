@@ -1,7 +1,7 @@
 """Ryciny do notatki W01a (farmakologia ogólna I). Uruchom: python3 /home/claude/w/src/W01a.py"""
 import sys, shutil, math
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D, esc
+from zsvg_v1_carlito import D, esc
 
 OUT = '/home/claude/w/notatki/W01a'
 SCHEMATY = '/home/claude/w/schematy'

@@ -1,6 +1,6 @@
 import sys
 sys.path.insert(0, '/home/claude/w/tools')
-from zsvg import D
+from zsvg_v1_carlito import D
 
 OUT = '/home/claude/w/notatki/L03'
 
