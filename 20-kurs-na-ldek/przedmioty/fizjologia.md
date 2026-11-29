@@ -17,3 +17,9 @@
 1. UFO dla pytań egzaminacyjnych + równolegle kompilacja pytań kolokwialnych (to samo UFO + oznaczenie prawdziwych zdań).
 2. Podręcznik.
 3. Biblioteka haseł.
+
+## Podręcznik (29.11.2026)
+
+- Bez odwołań do Traczyka i Górskiego w prozie (decyzja w `90-decyzje/DECISIONS.md`). Spory: aktualna fizjologia, „Starsze ujęcie: …” najwyżej jednym zdaniem.
+- Audyt 29.11.2026 (5 recenzentów): ok. 10 błędów krytycznych i ok. 40 ważnych, poprawiane na branchu `fizjologia/bez-odwolan-zrodel` w KursNaLDEK. Rozdziały były `published` bez ręcznej recenzji (`recenzja: auto`), a solver sprawdza tylko 20 pytań na rozdział.
+- Klucze w bazie poprawione pod nowy podręcznik (29.11.2026, 50 pytań, m.in. kolby Krausego/Ruffini i 4 smaki jako nieaktualne → fałsz). Hasła atlasu fizjologii mają jeszcze stare błędy i odwołania do książek.

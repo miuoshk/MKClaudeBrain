@@ -36,6 +36,6 @@ Licznik ElevenLabs po nagraniu: 70 860 z 248 302 kredytów. eleven_v3 liczy ok. 
 
 ## Otwarte
 
-- Merge PR #347 po akceptacji Miłosza.
+- ~~Merge PR #347~~ zmergowany 29.11.2026 (9adcba4), CI 16/16.
 - Klucz API ElevenLabs był wklejony w czacie: wygenerować nowy.
 - Kolejne rozdziały: `--dry`, potem wersje mówione tabel w `.audio/<TEMAT>.json`, potem nagranie.
