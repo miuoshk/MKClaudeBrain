@@ -32,7 +32,7 @@ Rysujesz własne schematy SVG mechanizmów do notatek ZENIT-MD z farmakologii (p
 ## Zasady rysowania (twarde)
 
 - **Kolory tylko przez klasy z zsvg** (var(--d-*, fallback)); zero kolorów wpisanych na sztywno. `write()` to sprawdza.
-- Klasy pudełek: `bx` (biały) = substrat, struktura, narząd, stan; `en` (zielony) = enzym, receptor, kanał, transporter, cel molekularny; `pr` (złoty) = produkt, mediator, efekt końcowy; pigułka `drug()` = lek/grupa leków.
+- Klasy pudełek (gramatyka kursu, INSTRUKCJA-KURSU §8): `bx` (białe) = substrat, struktura, narząd, stan; `en` (szron) = proces: enzym, receptor, kanał, transporter, cel molekularny; `pr` (ciepłe pole) = skutek, produkt, mediator, objaw; `po` (butelka, tekst krem) = postępowanie, decyzja kliniczna; pigułka `drug()` = lek/grupa leków, czynnik szkodliwy.
 - Strzałki: ciemny grot = przemiana / przepływ / skutek; `block()` czerwona poprzeczka = lek HAMUJE/blokuje; `stim()` czerwony grot = lek POBUDZA/aktywuje; `inhib()` / `dashed=True` = hamowanie fizjologiczne lub sprzężenie zwrotne (z etykietą „(−)”).
 - Każda pigułka leku musi być połączona linią `block`/`stim` z DOKŁADNYM punktem uchwytu (enzym, receptor, przejście między etapami). Linia blokady kończy się NA strzałce/pudełku, które lek hamuje, nie w powietrzu. Wiele leków na jeden cel → jedna pigułka z kilkoma nazwami („furosemid, torazemid”) albo kilka pigułek, każda z własną linią.
 - Szerokość viewBox: 780–820 px (tak jak W02), wysokość wg potrzeby (zwykle 360–620). Tekst ≥ 11,5 px (klasy zsvg), nie skaluj w dół.

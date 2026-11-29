@@ -12,8 +12,8 @@ import sys, asyncio, os, json, base64
 from playwright.async_api import async_playwright
 
 # motyw ciemny marki 1.0 (tokeny Kurs na LDEK: butelka, krem, porost)
-CIEMNY = ('--d-box:#204A37;--d-line:#EFE4C6;--d-enz:#2A5231;--d-enz-line:#AFC2B3;--d-prod:#19392A;--d-prod-line:#E9C27A;'
-          '--d-drug:#552B24;--d-drug-line:#F0A08C;--d-zone:#12301F;--d-ink:#EFE4C6;--d-ink-2:#D6D9BF;')
+CIEMNY = ('--d-box:#204A37;--d-box-line:#456A4D;--d-post:#EFE4C6;--d-post-ink:#173A2A;--d-line:#EFE4C6;--d-enz:#2A5231;--d-enz-line:#AFC2B3;--d-prod:#3A3A26;--d-prod-line:#C9B37F;'
+          '--d-drug:#552B24;--d-drug-line:#F0A08C;--d-zone:#19392A;--d-ink:#EFE4C6;--d-ink-2:#D6D9BF;')
 
 # Hanken Grotesk (OFL) wczytany lokalnie z tools/fonts, żeby render i pomiar były jak w aplikacji
 _F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')

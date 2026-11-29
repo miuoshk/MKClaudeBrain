@@ -23,6 +23,7 @@ Trzy miejsca, w tej kolejności ważności:
 | Prompt startowy nowego czatu wdrożeniowego | `docs/podrecznik/START-NOWY-CZAT.md` |
 | Ryciny: wytyczne GPT, zamówienia, harvester zdjęć | `docs/podrecznik/ryciny/` (`WYTYCZNE-GPT-RYCINY.md`, `ZAMOWIENIA/`, `HARVEST/`) |
 | Schematy SVG własne: standard, biblioteka `zsvg.py`, QA, briefy (ten mózg) | `20-kurs-na-ldek/ryciny-svg/` (`SCHEMATY-SVG.md`) |
+| Wykłady LDEW: builder kit_v2, INSTRUKCJA kursu, standardy rund (kopia; oryginał i 38 wykładów na Macu w `~/Downloads/Claude prezentacje/KursLDEW_zrodla/`) | `20-kurs-na-ldek/kit-v2/` |
 | Migracje schematu podręcznika (+ down) | `docs/podrecznik/migracje/` |
 | Rozdziały (źródło prawdy treści) | `content/<przedmiot>/podrecznik/<TEMAT>.md` (+ `.solver/`) |
 | Skrypty | `scripts/podrecznik/`; komendy npm: `podrecznik:compile`, `:check` (walidator, bramki E-/W-), `:solver` (bramka ≥ 0,85), `:import`, `:publish`, `:figures`, `:link`, `:term-links`, `:schematy`, `:prepare`, `:pull`, `:digest` |

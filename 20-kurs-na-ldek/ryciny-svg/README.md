@@ -42,13 +42,14 @@ src-farmakologia/                    17 skryptów, z których powstały 74 rycin
 
 ## Co się zmieniło w v2 (29.11.2026)
 
-- Kolory zapasowe z marki 1.0 (tokeny z systemu projektowego „Kurs na LDEK”):
-  - tekst i linie: butelka `#173A2A`, tekst drugi: las `#4A6E52`;
-  - enzym, receptor: szron `#E4ECE5` z obrysem zieleni `#2F5A33`;
-  - produkt: beż `#EDE6D6` z obrysem `#8A5A12`;
-  - lek: `#F3D9D2` z `#8F2F22`;
-  - strefa: kość `#F7F3E8`.
-  Bursztyn `#E9A53A` nie wchodzi do rycin, bo marka zabrania go jako tła i serii danych.
+- Kolory zapasowe = gramatyka schematów całego kursu (`../kit-v2/INSTRUKCJA-KURSU.md` §8, kit_v2 `KIND`), ta sama, którą aplikacja rysuje bloki `::schemat`:
+  - `bx` = stan, struktura: białe pole, obwódka mgła `#CFDBD1`;
+  - `en` = proces (enzym, receptor, przemiana): szron `#E4ECE5`, obwódka mech `#5E7F6A`;
+  - `pr` = skutek, objaw: `#F6F1E1`, obwódka `#C9B37F`;
+  - `drug()` = lek, czynnik: `#F3D9D2`, tekst `#8F2F22`;
+  - `po` (nowe) = postępowanie, decyzja: butelka `#173A2A`, tekst krem;
+  - `zone` = strefa `#F1ECDD`; tekst i strzałki butelka `#173A2A`, tekst drugi las `#4A6E52`.
+  Wzór wszystkich pól: `wzorce/v2-przyklad/gram.png`.
 - Krój: Hanken Grotesk (wcześniej Carlito). `tw()` ma nowe współczynniki z zapasem na Arial/Helvetica.
 - `qa.py`: jasny render na białej planszy (token `paper`), ciemny na butelce. Wczytuje Hanken z `tools/fonts`. Drugi pomiar z Arialem pokazuje, co się rozjedzie w przeglądarce bez fontu marki.
 - Stare skrypty farmakologii (`src-farmakologia/`) przebudowane biblioteką v2 dają błędy QA, bo szersze pigułki nachodzą na linie. Do zmian w starych rycinach używaj `zsvg_v1_carlito.py` i `qa_v1.py`, a v2 tylko do nowych.

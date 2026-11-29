@@ -1,6 +1,18 @@
 # Schematy w podręczniku i hasłach: standard (v2, 29.11.2026)
 
-Czytaj, zanim narysujesz jakikolwiek schemat. Pełny pakiet (biblioteka `zsvg.py`, `qa.py`, briefy, wzorce) leży w repo `miuoshk/MKClaudeBrain`, w folderze `20-kurs-na-ldek/ryciny-svg/`. Kontrakt formatu jest w repo KursNaLDEK: `docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md` §4.2, §5, §13.
+Czytaj, zanim narysujesz jakikolwiek schemat. Pełny pakiet (biblioteka `zsvg.py`, `qa.py`, briefy, wzorce) leży w repo `miuoshk/MKClaudeBrain`, w folderze `20-kurs-na-ldek/ryciny-svg/`. Jak powstały wykłady i ich schematy (kit_v2): `20-kurs-na-ldek/kit-v2/README.md`, źródła na Macu w `~/Downloads/Claude prezentacje/KursLDEW_zrodla/`.
+
+## Jedna gramatyka w całym kursie
+
+Wykłady (kit_v2), schematy w podręczniku (`::schemat`) i `zsvg.py` v2 używają tych samych rodzajów pól (INSTRUKCJA kursu §8):
+- stan, struktura: białe pole, obwódka mgła (`bx`);
+- proces (enzym, receptor, przemiana): szron, obwódka mech (`en`);
+- skutek, objaw: ciepłe pole `#F6F1E1` (`pr`);
+- lek, czynnik szkodliwy: pigułka `#F3D9D2` z tekstem `#8F2F22` (`drug()`);
+- postępowanie, decyzja: butelka, tekst krem (`po`);
+- strefa `#F1ECDD` z etykietą wersalikami (`zone`).
+
+Strzałka ciągła = prowadzi do, kreska poprzeczna = hamuje, przerywana = sprzężenie zwrotne. Bursztyn tylko jako złota kropka. Kontrakt formatu jest w repo KursNaLDEK: `docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md` §4.2, §5, §13.
 
 ## Najpierw sprawdź, czy w ogóle trzeba rysować SVG
 
@@ -10,10 +22,12 @@ Czytaj, zanim narysujesz jakikolwiek schemat. Pełny pakiet (biblioteka `zsvg.py
 4. Wzór, reakcja: KaTeX z mhchem (`$\ce{…}$`), nie SVG.
 5. Dopiero gdy nic z tego nie pasuje (mechanizm, punkt uchwytu leku, wykres, oś), rysujesz własny SVG i wstawiasz go przez `::rycina{id}`.
 
-Przedmioty, w których nic nie rysujemy:
+Nowy schemat w przedmiocie klinicznym: najlepiej jako nowy slajd `schemat` (graf na siatce 12 × 6, `kit-v2/kit_v2/SCHEMA.md`) w `part*.mjs` wykładu. Dopisz go w repo `content/<przedmiot>/wyklad/<W>/` i w źródle na Macu, potem `npm run podrecznik:schematy` i `::schemat{wyklad czesc blok}`. Wtedy rysuje go ten sam silnik co resztę przedmiotu. `zsvg` zostaw dla farmakologii, biochemii i schematów z punktami uchwytu leków.
+
+Wyjątki przedmiotowe:
 - anatomia: wycinamy z Bochenka i polskiego Nettera;
 - fizjologia: wycinamy z Traczyka albo Górskiego;
-- kliniczne: najpierw schematy i skany z prezentacji Miłosza.
+- kliniczne: najpierw schematy i skany z prezentacji Miłosza, brakujący schemat jako slajd `schemat` (wyżej).
 
 Nigdy nie przerysowujemy ryciny z książki 1:1 i nie generujemy zdjęć klinicznych.
 
@@ -31,12 +45,7 @@ Nigdy nie przerysowujemy ryciny z książki 1:1 i nie generujemy zdjęć klinicz
 
 ## Zasady rysowania (skrót; całość w BRIEF-RYCINY.md)
 
-- Kolory tylko klasami `zsvg`, bez żadnego koloru wpisanego na sztywno i bez bursztynu. Biała plansza.
-- Pudełka:
-  - `bx`: struktura, substrat;
-  - `en`: enzym, receptor, kanał;
-  - `pr`: produkt, efekt;
-  - `drug()`: lek.
+- Kolory tylko klasami `zsvg` (wyżej: gramatyka), bez żadnego koloru wpisanego na sztywno i bez bursztynu. Biała plansza.
 - Strzałki:
   - ciemny grot: przemiana, przepływ;
   - czerwona poprzeczka: lek hamuje;

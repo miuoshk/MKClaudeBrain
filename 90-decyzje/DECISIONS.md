@@ -5,7 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
-| 2026-11-29 | LDEK/ryciny | Jeden standard schematów SVG (`20-kurs-na-ldek/ryciny-svg/`): kolejność `::schemat` → `::szlak` → `::algorytm` → KaTeX → własny SVG; własne rysuje `zsvg.py` v2 w marce 1.0 (Hanken Grotesk, butelka/zieleń/kość, bez bursztynu); stare ryciny farmakologii tylko v1 | zsvg v1 (Carlito, granat/turkus) jako wzór; rozjazd stylów biochemia/kliniczne |
+| 2026-11-29 | LDEK/ryciny | Jedna gramatyka schematów w całym kursie (INSTRUKCJA kursu §8 = kit_v2 `KIND` = `::schemat` w aplikacji = `zsvg.py` v2). Kolejność: `::schemat` → `::szlak` → `::algorytm` → KaTeX → własny SVG `zsvg` v2 (Hanken, kolory z gramatyki, bez bursztynu). Nowy schemat kliniczny = slajd `schemat` w `part*.mjs`; `zsvg` dla farmakologii, biochemii i punktów uchwytu leków; stare ryciny farmakologii tylko v1 | zsvg v1 (Carlito, granat/turkus) jako wzór; rozjazd stylów biochemia/kliniczne |
 | 2026-11-29 | meta | Skrypty pipeline'u (`make_update_sql`, `skan_meta_odwolan`, `fix_meta`, runner `fabryka.py`) i cała fabryka haseł przeniesione do repo; kopie na Macu są historyczne | rozrzucone kopie w Documents/Downloads/Desktop |
 | 2026-11-29 | meta | Mózg podpięty do Claude Code na Macu: `~/.claude/CLAUDE.md` importuje repo, skille przez symlinki, auto-pull na starcie sesji (`onboarding/podepnij-mozg.sh`); wspólne dla obu kont Desktop | sklonuj i otwieraj folder ręcznie |
 | 2026-11-29 | LDEK/fizjo | Doprecyzowanie: "duplikaty usuwamy" = wyłączamy (`is_active=false`), nigdy `DELETE` | brzmienie z 28.11 |

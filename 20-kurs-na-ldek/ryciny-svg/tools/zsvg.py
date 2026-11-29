@@ -1,5 +1,8 @@
 """zsvg v2 — biblioteka schematów SVG Kurs na LDEK (marka 1.0: Hanken Grotesk, butelka/zieleń/kość).
-Układ i konwencje jak ryciny W02 farmakologii (rycina_raa/no/eikozanoidy); v1 (Carlito, stare kolory) = zsvg_v1_carlito.py.
+Układ i konwencje jak ryciny W02 farmakologii; kolory = gramatyka kursu (KursLDEW_zrodla/INSTRUKCJA.md §8, kit_v2 theme.mjs KIND),
+ta sama, którą aplikacja rysuje bloki ::schemat: bx = stan/struktura, en = proces (enzym, receptor, przemiana),
+pr = skutek/objaw, drug() = lek/czynnik, po = postępowanie/decyzja (butelka, tekst krem), zone = strefa.
+v1 (Carlito, stare kolory) = zsvg_v1_carlito.py.
 
 Kolory WYŁĄCZNIE przez klasy CSS z var(--d-*, fallback) -> plik przełącza się z motywem aplikacji.
 Współrzędne podajesz ręcznie (siatka ~8 px). Szerokość tekstu szacuje tw(); QA mierzy prawdziwe bboxy.
@@ -9,8 +12,9 @@ Użycie:
     d = D(780, 430, 'Tytuł (dostępność)', 'Opis pełnym zdaniem: co, skąd, dokąd, gdzie działają leki.')
     d.zone(14, 10, 330, 410, 'KOMÓRKA ŚRÓDBŁONKA')
     d.box(104, 126, 150, 34, ['↑ Ca²⁺ – kalmodulina'])            # bx = struktura/substrat (biały)
-    d.box(74, 194, 210, 54, ['eNOS', 'opis'], 'en')               # en = enzym/receptor/kanał/transporter (zielony)
-    d.box(129, 278, 100, 34, ['NO'], 'pr')                        # pr = produkt/efekt (beż, obrys ochra)
+    d.box(74, 194, 210, 54, ['eNOS', 'opis'], 'en')               # en = proces: enzym/receptor/kanał/przemiana (szron)
+    d.box(129, 278, 100, 34, ['NO'], 'pr')                        # pr = skutek/objaw (ciepłe pole)
+    d.box(300, 340, 180, 34, ['leczenie kanałowe'], 'po')        # po = postępowanie/decyzja (butelka)
     d.arrow(179, 160, 179, 192)                                   # strzałka (grot na końcu)
     d.arrow(179, 248, 179, 276, 'L-arginina', lx=187, ly=266)     # z etykietą
     d.drug(370, 150, 'syldenafil (PDE5-i)', leki='syldenafil')    # pigułka leku; leki = ';'-lista nazw do atlasu
@@ -24,23 +28,26 @@ czerwony grot = lek pobudza/aktywuje; linia przerywana (dashed=True) = hamowanie
 import html, os, re
 
 STYLE = """<style>
-.bx{fill:var(--d-box,#FFFFFF);stroke:var(--d-line,#173A2A);stroke-width:1.2}
-.en{fill:var(--d-enz,#E4ECE5);stroke:var(--d-enz-line,#2F5A33);stroke-width:1.2}
-.pr{fill:var(--d-prod,#EDE6D6);stroke:var(--d-prod-line,#8A5A12);stroke-width:1.2}
+.bx{fill:var(--d-box,#FFFFFF);stroke:var(--d-box-line,#CFDBD1);stroke-width:1.4}
+.en{fill:var(--d-enz,#E4ECE5);stroke:var(--d-enz-line,#5E7F6A);stroke-width:1.2}
+.pr{fill:var(--d-prod,#F6F1E1);stroke:var(--d-prod-line,#C9B37F);stroke-width:1.2}
+.po{fill:var(--d-post,#173A2A);stroke:var(--d-post,#173A2A);stroke-width:1.2}
 .dr{fill:var(--d-drug,#F3D9D2);stroke:var(--d-drug-line,#8F2F22);stroke-width:1.2}
-.zone{fill:var(--d-zone,#F7F3E8);stroke:none}
+.zone{fill:var(--d-zone,#F1ECDD);stroke:none}
 .zl{fill:none;stroke:var(--d-ink-2,#4A6E52);stroke-width:1;stroke-dasharray:3 3}
 .t{fill:var(--d-ink,#173A2A);font:13px 'Hanken Grotesk',Arial,sans-serif}
 .tb{fill:var(--d-ink,#173A2A);font:600 13px 'Hanken Grotesk',Arial,sans-serif}
 .ts{fill:var(--d-ink-2,#4A6E52);font:11.5px 'Hanken Grotesk',Arial,sans-serif}
 .td{fill:var(--d-drug-line,#8F2F22);font:600 12px 'Hanken Grotesk',Arial,sans-serif}
 .tz{fill:var(--d-ink-2,#4A6E52);font:600 12px 'Hanken Grotesk',Arial,sans-serif;letter-spacing:.06em}
+.tbo{fill:var(--d-post-ink,#EFE4C6);font:600 13px 'Hanken Grotesk',Arial,sans-serif}
+.tso{fill:var(--d-post-ink,#EFE4C6);font:11.5px 'Hanken Grotesk',Arial,sans-serif}
 .ln{stroke:var(--d-line,#173A2A);stroke-width:1.3;fill:none}
 .lb{stroke:var(--d-drug-line,#8F2F22);stroke-width:1.6;fill:none}
 .ld{stroke:var(--d-line,#173A2A);stroke-width:1.2;fill:none;stroke-dasharray:4 3}
 .lbd{stroke:var(--d-drug-line,#8F2F22);stroke-width:1.4;fill:none;stroke-dasharray:4 3}
-.mem{fill:none;stroke:var(--d-prod-line,#8A5A12);stroke-width:5;stroke-opacity:.45}
-.cur{fill:none;stroke:var(--d-enz-line,#2F5A33);stroke-width:2.2}
+.mem{fill:none;stroke:var(--d-prod-line,#C9B37F);stroke-width:5;stroke-opacity:.45}
+.cur{fill:none;stroke:var(--d-enz-line,#5E7F6A);stroke-width:2.2}
 .ax{stroke:var(--d-ink-2,#4A6E52);stroke-width:1;fill:none}
 </style>
 <defs>
@@ -50,7 +57,7 @@ STYLE = """<style>
 </defs>"""
 
 # szacunkowa szerokość znaku (Hanken Grotesk, z zapasem ok. 15% na Arial/Helvetica) dla klas
-CW = {'t': 7.1, 'tb': 7.3, 'ts': 6.3, 'td': 6.8, 'tz': 7.4}
+CW = {'t': 7.1, 'tb': 7.3, 'ts': 6.3, 'td': 6.8, 'tz': 7.4, 'tbo': 7.3, 'tso': 6.3}
 
 
 def tw(s, cls='t'):
@@ -84,6 +91,8 @@ class D:
         tx = x + w / 2 if align == 'middle' else x + 10
         for i, ln in enumerate(lines):
             cls = 'tb' if (i == 0 and bold_first) else 'ts'
+            if kind == 'po':
+                cls += 'o'
             base = cy + lh[i] - 4.5
             self.parts.append(f'<text class="{cls}" x="{tx:.1f}" y="{base:.1f}" text-anchor="{"middle" if align == "middle" else "start"}">{esc(ln)}</text>')
             cy += lh[i]
