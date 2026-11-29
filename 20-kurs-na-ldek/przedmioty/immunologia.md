@@ -7,7 +7,7 @@
 - Tematy IMM-01…IMM-13 wg rozpiski katedry ŚUM (mikroimm.sum.edu.pl), 1 temat = 1 rozdział. Mapa podtematów i rozdziałów Gołąba: `~/Downloads/Immunologia/PROGRAM-IMM.md`.
 - Podręcznik bazowy: Gołąb J., Jakóbisiak M., Lasek W., Stokłosa T. (red.), *Immunologia*, wyd. 8, PWN 2023 (`~/Downloads/Immunologia/Immunologia-Golab-searchable.pdf`). Brak rozdziału o immunodiagnostyce (IMM-13): rozsiane w 18.6, 3.1, 10 + instrukcje do ćwiczeń katedry.
 - Gdy podręcznik nie pokrywa faktu (zwłaszcza IMM-13): wyjaśnienie UFO na wiedzy ogólnej, bez pozornych cytatów (29.11.2026). Instrukcje katedry (mikroimm.sum.edu.pl) za logowaniem studenckim, nie używamy.
-- Rycina przedmiotu: `anat-thorax` (była już w `rycinaCatalog`).
+- Rycina przedmiotu (30.11.2026): `imm-granulocyty` (trzy granulocyty, tura 12), w `rycinaCatalog.ts` i `bookPlate.ts`; PR [#352](https://github.com/miuoshk/KursNaLDEK/pull/352), na prodzie po merge. ~~`anat-thorax`~~ (zastąpione 30.11.2026).
 - Dedup: duble „toczka w toczkę” (dedup1) + bliskie duplikaty ≥ 0,85 przy tych samych opcjach (dedup2, precedens anatomii). Warianty z innymi dystraktorami zostają.
 
 ## Źródła pytań (`~/Downloads/Immunologia/`)
