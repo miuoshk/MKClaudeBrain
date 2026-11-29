@@ -25,7 +25,7 @@ Strzałka ciągła = prowadzi do, kreska poprzeczna = lek albo czynnik hamuje, p
 Nowy schemat w przedmiocie klinicznym: zawsze jako nowy slajd `schemat` (graf na siatce 12 × 6, `kit-v2/kit_v2/SCHEMA.md`) w `part*.mjs` wykładu. Dopisz go w repo `content/<przedmiot>/wyklad/<W>/` i w źródle na Macu, potem `npm run podrecznik:schematy` i `::schemat{wyklad czesc blok}`. Wtedy rysuje go ten sam silnik co resztę przedmiotu. Jedyny wyjątek w klinicznych: schemat, którego sednem są punkty uchwytu leków. `zsvg` służy więc do: farmakologii, biochemii poza szlakami (wykres, oś, mechanizm, którego nie da się zapisać jako szlak) i punktów uchwytu leków.
 
 Wyjątki przedmiotowe:
-- anatomia: wycinamy z polskiego Nettera (wyd. 7, główne źródło), z Bochenka tylko wtedy, gdy Netter nie ma czytelnej ryciny; cała tablica bez przeróbek, licencja `quote` (decyzja 29.11.2026);
+- anatomia: ryciny topograficzne wycinamy z polskiego Nettera (wyd. 7, główne źródło), z Bochenka tylko wtedy, gdy Netter nie ma czytelnej ryciny; cała tablica bez przeróbek, licencja `quote` (decyzja 29.11.2026). Do tego nasze schematy SVG (`zsvg` v2) tam, gdzie schemat tłumaczy lepiej niż tablica: rozgałęzienia i składowe (splot ramienny, lędźwiowy, krzyżowy), drzewa gałęzi nerwów (V, VII) i naczyń, unerwienie mięśni, połączenia i drogi. Schemat to własny układ logiczny, nigdy przerysowana tablica (decyzja 29.11.2026, wieczór);
 - fizjologia: wycinamy z Traczyka albo Górskiego;
 - kliniczne: najpierw schematy i skany z prezentacji Miłosza, brakujący schemat jako slajd `schemat` (wyżej).
 
