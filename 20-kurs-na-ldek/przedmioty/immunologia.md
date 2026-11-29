@@ -20,7 +20,7 @@
 
 - Szkielet: subject + powłoka + 13 tematów na prod; PR miuoshk/KursNaLDEK#338 zmergowany.
 - **Pytania 100% na prodzie**: 2521 aktywnych (1850 katedry + 671 z fabryki) + 142 duble nieaktywne, UFO 3.0, weryfikacja 1:1 2663/2663, ślepa recenzja + rozjemcy.
-- **Podręcznik 13/13, hasła 634 (1144 karty, 7 szkiców), ryciny (103 wycinki Gołąba, 14 zsvg, szlak eikozanoidy, 3 algorytmy)**: wszystko w PR #343 (zawiera pilota #342), czeka na merge Miłosza i import.
+- **Na prodzie od 29.11.2026**: podręcznik 13/13 (published, 5 części), 627 haseł published (7 szkiców poza importem), 1132 karty, 117 rycin (103 wycinki Gołąba + 14 zsvg), szlak eikozanoidy, 3 algorytmy. PR #343 zmergowany, #342 zamknięty. Bloki kart `study_blocks` IMM-01…13 trzeba było założyć ręcznie (skrypt w repo) — przy nowym przedmiocie z hasłami pamiętać przed `hasla:cards`.
 - Stan szczegółowy: repo `docs/immunologia/STAN-IMMUNOLOGIA.md`; sprawy do decyzji: `DO-DECYZJI.md` (pytania), `DO-DECYZJI-HASLA.md` + `-IMM11.md` (z recenzji haseł).
 - Prawa autorskie: rozdziały pisane z otwartym Gołąbem bywały zatrzymywane przez filtr (IMM-10, IMM-11, 2 hasła HIV w IMM-12). Działa: pisanie z wiedzy ogólnej / konspektu + wąska weryfikacja faktów (grep), bramka zbieżności ośmiogramów z `golab-all.txt` (rozdziały 0–0,5%, IMM-11 1,5% zaakceptowane). Skrypt `_blizkosc.py` (IMM-11/hasla) warto wciągnąć do fabryki haseł.
 - Strony w hasłach = numeracja PDF Gołąba (druk = PDF − 41) — do ustalenia, co widzi student.
