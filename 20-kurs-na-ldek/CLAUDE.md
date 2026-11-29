@@ -12,7 +12,7 @@ Czytaj przed każdą pracą przy kursnaldek.pl, pytaniach, podręczniku, hasłac
 - `zasady-tresci.md`: podręcznik, hasła, ryciny, co widzi student
 - ryciny i schematy: osobny folder `../25-ryciny-i-schematy-svg/` (`ZASADY.md` czytaj przed rysowaniem)
 - `kurs-na-ldew.md`: gałąź LDEW i kursnaldew.pl
-- `przedmioty/*.md`: ustalenia per przedmiot (biochemia, fizjologia, anatomia, farmakologia, kliniczne)
+- `przedmioty/*.md`: ustalenia per przedmiot (biochemia, fizjologia, anatomia, farmakologia, immunologia, kliniczne)
 
 ## Twarde reguły (łamanie = błąd systemowy)
 
