@@ -1,0 +1,188 @@
+-- ============================================================
+-- HISLEK-e2017-1c | Q819–Q841 | 23 pytania | Part C/4
+-- source: 'LDEK 2017 sesja 1'
+-- ============================================================
+
+-- Q819 → HIST-12-049 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-049','HIST-12','Jakie receptory występują na powierzchni komórek tucznych?',
+'[{"id":"a","text":"IgA"},{"id":"b","text":"IgG"},{"id":"c","text":"IgM"},{"id":"d","text":"IgE"},{"id":"e","text":"IgD"}]'::jsonb,'d',
+$E$**Komórki tuczne (mastocyty)** mają **wysokopowinowate receptory dla IgE** — **FcεRI** (receptor Fc epsilon I). Mechanizm reakcji nadwrażliwości typu I: (1) **uczulenie** — limfocyty B produkują IgE; IgE wiąże się z FcεRI na mastocytach; (2) **ponowny kontakt z alergenem** — cross-linking IgE na receptorach → aktywacja → **degranulacja**: histamina (rozszerzenie naczyń, skurcz oskrzeli), heparyna, proteazy (tryptaza, chymaza), leukotrieny (LTC4, LTD4), prostaglandyny (PGD2), cytokiny (IL-4, IL-5, TNF-α). Skutki: alergiczny nieżyt nosa, astma, pokrzywka, wstrząs anafilaktyczny. Podobne receptory FcεRI mają **bazofile** krwi. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-819','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q820 → HIST-05-032 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-032','HIST-05','Wybierz zdanie prawidłowe o tkance galaretowatej niedojrzałej:',
+'[{"id":"a","text":"cechuje się obecnością fibroblastów"},{"id":"b","text":"w substancji międzykomórkowej obecne są włókna kolagenowe"},{"id":"c","text":"występuje w niej bezpostaciowa substancja międzykomórkowa"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'e',
+$E$**Tkanka galaretowata niedojrzała (mezenchymalna)** to embrionalna tkanka łączna — prekursor większości tkanek łącznych dorosłego. Cechy: (A) **Fibroblasty (mezenchymocyty)** — komórki wielokątne z licznymi wypustkami, aktywnie syntetyzujące macierz. POPRAWNE. (B) **Włókna kolagenowe** w substancji międzykomórkowej — pojedyncze, cienkie (głównie kolagen III — retikulinowy). POPRAWNE. (C) **Bezpostaciowa substancja międzykomórkowa** — dominuje, bogata w **kwas hialuronowy** i proteoglikany — stąd „galaretowata" konsystencja. POPRAWNE. **Tkanka galaretowata DOJRZAŁA** = galareta Whartona pępowiny (Q783/HIST-05-028) — pokrewna histologicznie. Wszystkie A, B, C prawidłowe — klucz E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-820','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q821 → HIST-20-043 (T20=Zmysły)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-20-043','HIST-20','W twardówce występuje:',
+'[{"id":"a","text":"tkanka siateczkowata"},{"id":"b","text":"tkanka włóknista zbita regularna"},{"id":"c","text":"tkanka włóknista zbita nieregularna"},{"id":"d","text":"tkanka włóknista wiotka"},{"id":"e","text":"tkanka tłuszczowa żółta"}]'::jsonb,'c',
+$E$**Twardówka (sclera)** to zewnętrzna, biaława, nieprzezroczysta warstwa **błony włóknistej oka (tunica fibrosa)** — 5/6 obwodu gałki ocznej. Zbudowana z **TKANKI ŁĄCZNEJ WŁÓKNISTEJ ZBITEJ NIEREGULARNEJ** — gęste pęczki **kolagenu I** biegnące w **różnych kierunkach** (stąd „nieregularna"), zapewniające: mechaniczną ochronę, stabilizację kształtu gałki (z ciśnieniem śródgałkowym), przyczep mięśni okoruchowych, **nieprzezroczystość** (niezorganizowane włókna rozpraszają światło). Komórki: fibroblasty, melanocyty. **Rogówka** — tkanka włóknista zbita **regularna** (włókna równoległe) → przezroczystość. **Tkanka regularna** (B) — ścięgna, więzadła. **Wiotka** (D) — błony podśluzowe. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-821','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q822 → HIST-05-033 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-033','HIST-05','Komórki tkanki tłuszczowej żółtej wydzielają:',
+'[{"id":"a","text":"leptynę"},{"id":"b","text":"rezystynę"},{"id":"c","text":"czynnik aktywujący płytki krwi"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$**Adipocyty białe (WAT)** są aktywnym narządem endokrynnym wydzielającym **adipokiny**: (A) **LEPTYNA** — hormon sytości, działa na podwzgórze (jądro łukowate, neurony POMC i NPY/AgRP) hamując apetyt; mutacje LEP → ciężka otyłość z hiperfagią. (B) **REZYSTYNA** — u ludzi wydzielana głównie przez makrofagi tkanki tłuszczowej, działa prozapalnie, koreluje z otyłością i cukrzycą t. 2 (u myszy — induktor insulinooporności z adipocytów). Inne adipokiny: adiponektyna (antydiabetyczna), TNF-α, IL-6, angiotensynogen. **Czynnik aktywujący płytki (PAF)** (C) — wydzielany głównie przez **leukocyty, śródbłonek, mastocyty** w odpowiedzi na bodźce zapalne — NIE klasyczna adipokina. Klucz: D (A i B).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-822','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q823 → HIST-08-018 (T8=Kości)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-08-018','HIST-08','Czynność osteoklastów hamuje / hamują:',
+'[{"id":"a","text":"kalcytonina"},{"id":"b","text":"estrogeny"},{"id":"c","text":"metabolity witaminy D3"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$Klucz autora **D (kalcytonina + estrogeny)** — metabolity wit. D3 (C) nie hamują, lecz stymulują osteoklasty. (A) **KALCYTONINA** z komórek C tarczycy — **bezpośrednio hamuje osteoklasty** przez receptory kalcytoniny na ich powierzchni → zatrzymanie resorpcji kości, hipokalcemia. (B) **ESTROGENY** — hamują osteoklastogenezę i aktywność osteoklastów (zmniejszenie RANKL/OPG ratio, indukcja apoptozy); ich spadek w menopauzie → osteoporoza pomenopauzalna. (C) **Metabolity witaminy D3 (kalcytriol)** — głównie **stymulują osteoklastogenezę** przez RANKL z osteoblastów (potrzeba Ca²⁺ z kości) + wchłanianie Ca²⁺ z jelita i reabsorpcję w nerce. Na poziomie podręcznikowym: wit. D3 = pobudza osteoklasty, NIE hamuje. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-823','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q824 → HIST-12-050 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-050','HIST-12','Wybierz zdanie prawidłowe o erytroblaście wielobarwliwym:',
+'[{"id":"a","text":"w cytoplazmie obecne są syderosomy"},{"id":"b","text":"w cytoplazmie obecne są ciałka Howella-Jolly''ego"},{"id":"c","text":"jądro zajmuje większą część cytoplazmy"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$Klucz autora A (syderosomy). **Erytroblast polichromatyczny (wielobarwliwy)** — etap pośredni erytropoezy: proerytroblast → bazofilny → **polichromatyczny** → oksyfilny → retikulocyt → erytrocyt. Cechy: cytoplazma **mieszanej barwliwości** (różowofioletowa) — bazofilna (rybosomy syntetyzujące hemoglobinę) + eozynofilna (hemoglobina). Jądro zagęszczone, mniejsze niż w poprzednich stadiach. (A) **SYDEROSOMY** — pęcherzyki z **żelazem** (ferrytyna), dostarczane do mitochondriów na syntezę hemu. Obecne w erytroblastach — POPRAWNE. (B) **Ciałka Howella-Jolly'ego** — pozostałości jądra w **erytrocytach** (nie erytroblastach); fizjologicznie usuwane przez śledzionę; po splenektomii lub w niedokrwistości megaloblastycznej. NIE w erytroblaście polichromatofilnym. (C) Jądro zajmuje mniejszą część — zagęszcza się i kurczy w tym stadium. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-824','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q825 → HIST-12-051 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-051','HIST-12','Neutrofile mają średnicę o wymiarze:',
+'[{"id":"a","text":"7–9 μm"},{"id":"b","text":"12–15 μm"},{"id":"c","text":"10–20 μm"},{"id":"d","text":"10–12 μm"},{"id":"e","text":"40–50 μm"}]'::jsonb,'d',
+$E$**Neutrofile (granulocyty obojętnochłonne)** — średnica **10–12 μm** w rozmazie krwi; stanowią **50–70% leukocytów** (najliczniejsze). Morfologia: **jądro segmentowane** (3–5 płatów połączonych cienkimi mostkami); cytoplazma różowofioletowa z drobnymi ziarnistościami (pierwotne azurofilne — mieloperoksydaza, elastaza, defensyny; wtórne swoiste — laktoferyna, kolagenaza, lizozym; trzeciorzędowe — żelatynaza). Funkcja: **fagocytoza** (chemotaksja → fagosom → wybuch oddechowy NADPH-oksydaza → ROS + mieloperoksydaza), **NETs** (pułapki zewnątrzkomórkowe). Porównanie: erytrocyt ~7–8 μm, eozynofil ~12–14 μm, monocyt ~15–20 μm, limfocyt mały ~6–8 μm. Klucz: D (10–12 μm).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-825','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q826 → HIST-12-052 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-052','HIST-12','Ziarnistości eozynofilów zawierają:',
+'[{"id":"a","text":"fosfatazę zasadową"},{"id":"b","text":"fosfatazę kwaśną"},{"id":"c","text":"arylosulfatazę"},{"id":"d","text":"B i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$**Ziarnistości eozynofilów** — kwasochłonne (barwią się eozyną różowoczerwono). Dwa typy: (1) **Pierwotne (azurofilne)** — lizosomy z: **kwaśną fosfatazą** (B), **arylosulfatazą** (C), β-glukuronidazą, mieloperoksydazą, lizozymem. (2) **Wtórne (swoiste)** — z **rdzeniem krystalicznym (MBP = major basic protein)** i macierzą: **ECP**, **EDN**, **EPO** — kationowe, toksyczne dla pasożytów i tkanek. **Fosfataza ZASADOWA** (A) — enzym markerowy **NEUTROFILI** (LAP — leukocyte alkaline phosphatase; podwyższona w polycythemia vera i CML-neutrofilii, niska w CML). NIE eozynofilów. Klucz: D (B i C — lizosomalne enzymy eozynofilów).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-826','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q827 → HIST-10-026 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-026','HIST-10','Jakie białka budują filamenty pośrednie mięśni gładkich?',
+'[{"id":"a","text":"tytina"},{"id":"b","text":"nebulina i miomezyna"},{"id":"c","text":"desmina i wimentyna"},{"id":"d","text":"kaldesmon i kalponina"},{"id":"e","text":"aktyna i miozyna"}]'::jsonb,'c',
+$E$**Filamenty pośrednie mięśniówki gładkiej** — dwa białka: (1) **DESMINA** — filament pośredni **typu III** (~53 kDa), główny składnik filamentów pośrednich **wszystkich typów miocytów** (gładkich, sercowych, szkieletowych — w sercu i mięśniach łączą sarkomery w linii Z); (2) **WIMENTYNA** — filament pośredni **typu III** (~57 kDa), klasyczny marker mezenchymalny (fibroblasty, śródbłonek). W miocytach gładkich filamenty pośrednie tworzą sieć łączącą **ciałka gęste cytoplazmatyczne** i **błonowe** (odpowiedniki linii Z) — przekazuje siłę skurczu. **Tytina** (A) — sarkomer szkieletowego/sercowego. **Nebulina + miomezyna** (B) — mięsień szkieletowy. **Kaldesmon + kalponina** (D) — białka **regulacyjne** aparatu kurczliwego mięśni gładkich (nie filamenty pośrednie). Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-827','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q828 → HIST-10-027 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-027','HIST-10','Co wchodzi w skład triady?',
+'[{"id":"a","text":"2 kanaliki T i 1 cysterna brzeżna"},{"id":"b","text":"komórki satelitarne, kanalik T i cysterna brzeżna"},{"id":"c","text":"1 kanalik T i 2 cysterny brzeżne"},{"id":"d","text":"brak danych w PDF"},{"id":"e","text":"brak danych w PDF"}]'::jsonb,'c',
+$E$**TRIADA mięśnia szkieletowego** — klasyczna struktura sprzężenia elektromechanicznego zlokalizowana na pograniczu **prążka A i I** (granica disku A/I): (1) **JEDEN KANALIK T** — wpuklenie sarkolemy biegnące poprzecznie, propaguje depolaryzację do wnętrza włókna; (2) **DWIE CYSTERNY BRZEŻNE** — poszerzenia siateczki sarkoplazmatycznej po obu stronach kanalika T, magazynują **Ca²⁺** (z kalsekwestryną). Mechanizm: depolaryzacja → kanalik T → **DHPR** → **RyR1** w cysternie → wyrzut Ca²⁺ → skurcz. W **mięśniu sercowym**: **DIADA** (1 kanalik T + 1 cysterna), kanaliki T na poziomie linii Z. Klucz: C. Opcje D i E „brak danych w PDF" — autor nie podał dalszych odpowiedzi.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-828','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q829 → HIST-09-043 (T9=Nerwowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-043','HIST-09','Zdolności neurosekrecyjne ma / mają:',
+'[{"id":"a","text":"jądro nadwzrokowe"},{"id":"b","text":"jądro przykomorowe"},{"id":"c","text":"jądro drobnokomórkowe"},{"id":"d","text":"A i B"},{"id":"e","text":"żadne z powyższych"}]'::jsonb,'d',
+$E$**Neurosekrecja** — wydzielanie hormonów peptydowych przez neurony podwzgórza. System **MAGNOKOMÓRKOWY**: neurony **JĄDRA NADWZROKOWEGO (SON)** i **JĄDRA PRZYKOMOROWEGO (PVN)** produkują **wazopresyny (ADH)** (głównie SON) i **oksytocynę** (głównie PVN) — transportowane aksonalnie do **tylnego płata przysadki**, magazynowane w **ciałkach Herringa** i uwalniane. System **PARWOKOMÓRKOWY**: neurony jądra przykomorowego i innych produkują **hormony uwalniające** (TRH, CRH, GnRH, GHRH, somatostatyna, dopamina) → wyniosłość pośrodkowa → krążenie wrotne → przedni płat. Klucz D (A i B) — klasyczny system magnokomórkowy SON + PVN. Opcja C (drobnokomórkowy) też ma zdolności neurosekrecyjne — niejednoznaczność pytania, klucz D zachowany egzaminacyjnie.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-829','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q830 → HIST-09-044 (T9=Nerwowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-044','HIST-09','Wybierz zdanie prawidłowe o włóknach nerwowych:',
+'[{"id":"a","text":"włókna typu A mają charakter ruchowy bądź czuciowy"},{"id":"b","text":"włókna typu B to w większości włókna zazwojowe AUN"},{"id":"c","text":"włókna typu C przewodzą bodziec z prędkością do 15 m/s"},{"id":"d","text":"A i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$**Klasyfikacja Erlangera-Gassera** (A, B, C): (A) **WŁÓKNA TYPU A** — grube (1–22 µm), grubo mielinizowane, najszybsze (5–120 m/s); podtypy: **Aα** (ruchowe szkieletowe, propriocepcja Ia/Ib), **Aβ** (dotyk, ucisk), **Aγ** (motoryczne wrzecion), **Aδ** (ból szybki, temperatura). Charakter **ruchowy LUB czuciowy** — POPRAWNE. (B) **Włókna B** — cienkie (1–3 µm), cienko mielinizowane, ~3–15 m/s; to **PRZEDZWOJOWE (preganglionic)** włókna AUN — NIE zazwojowe. BŁĄD w B. (C) **Włókna C** — najcieńsze (<1 µm), niemyelinizowane, najwolniejsze (~0.5–2 m/s) — NIE do 15 m/s. To ból przewlekły (tępy), temperatura, **pozazwojowe (postganglionic) współczulne**. BŁĄD w C (liczbowo). Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-830','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q831 → HIST-20-044 (T20=Zmysły) [DO WERYFIKACJI → klucz 'd']
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-20-044','HIST-20','Wybierz prawidłowe zestawienie receptorów czucia:',
+'[{"id":"a","text":"ciałko blaszkowate — wrażenia dotyku"},{"id":"b","text":"ciałko buławkowate — ucisk i rozciąganie"},{"id":"c","text":"ciałko Ruffiniego — wrażenie zimna"},{"id":"d","text":"kolba końcowa — wrażenie ciepła"},{"id":"e","text":"ciałko Merkla — ból"}]'::jsonb,'d',
+$E$Klucz autora „DO WERYFIKACJI" — wszystkie zestawienia są problematyczne podręcznikowo. Klasyczne (Sawicki): ciałka **Pacciniego (blaszkowate)** → wibracje/głęboki ucisk; ciałka **Meissnera (buławkowate)** → dotyk subtelny; ciałka **Ruffiniego** → rozciąganie, ciepło; **kolby Krausego** → zimno; ciałka **Merkla** → stały dotyk/nacisk. Analiza opcji: (A) blaszkowate/ucisk nie = dotyk — błąd; (B) buławkowate/Meissner nie = ucisk i rozciąganie — błąd; (C) Ruffini nie = zimno — błąd; (D) kolba końcowa/ciepło — w części starszych polskich podręczników kolba końcowa wiązana z ciepłem lub ciałkami Ruffiniego z ciepłem, kolba Krausego z zimnem (D jest najbliższe jakiejkolwiek tradycji podręcznikowej); (E) Merkel nie = ból — błąd. Przyjęto klucz D jako „najmniej błędny" egzaminacyjnie.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-831','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q832 → HIST-13-053 (T13=Limf./odpornościowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-13-053','HIST-13','Specyficzne markery komórek NK to receptory:',
+'[{"id":"a","text":"TCR"},{"id":"b","text":"CD4+"},{"id":"c","text":"CD8+"},{"id":"d","text":"B i C"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'e',
+$E$**Komórki NK (Natural Killer)** — limfocyty cytotoksyczne odporności **wrodzonej**, **bez TCR, bez CD4, bez CD8**. **Specyficzne markery NK**: **CD56** (NCAM — główny marker fenotypowy), **CD16 (FcγRIII)** — wiąże Fc IgG → ADCC; **NKp46, NKp44, NKp30** — naturalne receptory cytotoksyczności; **NKG2D** — receptor aktywujący (MICA/B); **receptory KIR** — hamujące (rozpoznają MHC I na zdrowych komórkach — „missing self hypothesis"). NK zabijają komórki **zakażone wirusem** i **nowotworowe** bez wcześniejszego uczulenia. Opcje A–D zawierają wyłącznie markery limfocytów T (TCR, CD4, CD8) lub kombinacje — wszystkie błędne. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-832','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q833 → HIST-13-054 (T13=Limf./odpornościowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-13-054','HIST-13','Prawdą jest, że migdałek podniebienny:',
+'[{"id":"a","text":"zawiera komórki M"},{"id":"b","text":"ma 1 kryptę"},{"id":"c","text":"pokryty jest nabłonkiem wielowarstwowym płaskim"},{"id":"d","text":"A i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'c',
+$E$**Migdałek podniebienny (tonsilla palatina)** — skupiony narząd limfatyczny w łuku podniebiennym. (C) **POKRYTY NABŁONKIEM WIELOWARSTWOWYM PŁASKIM NIEROGOWACIEJĄCYM** — kontynuacja nabłonka gardła ustnego — POPRAWNE (klucz). (B) Ma **~10–20 KRYPT** — głębokie wpuklenia nabłonka w głąb miąższu, zwiększające powierzchnię kontaktu z antygenami; w kryptach: bakterie, komórki nabłonka, limfocyty. NIE 1 krypta — B błąd. (A) **Komórki M** — klasycznie opisywane w kępkach Peyera; w migdałkach opisano komórki M-podobne (transport antygenów z krypt do grudek), ale niejednoznacznie. Pod nabłonkiem: **grudki z ośrodkami rozmnażania** (limfocyty B) + strefy T parafolikularne (pierścień Waldeyera). Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-833','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q834 → HIST-17-047 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-047','HIST-17','Wskaż zdanie nieprawidłowe o rdzeniu nerki:',
+'[{"id":"a","text":"występują przewody zbiorcze"},{"id":"b","text":"występują pętle Henlego"},{"id":"c","text":"występują komórki mioepitelialne"},{"id":"d","text":"dochodzą do niego tętniczki proste"},{"id":"e","text":"brak danych w PDF"}]'::jsonb,'c',
+$E$**Rdzeń nerki** — piramidy Malpighiego z brodawkami nerkowymi. Cechy histologiczne: (A) **PRZEWODY ZBIORCZE (Belliniego)** — nabłonek sześcienny, komórki główne (ADH) i wstawkowe (kwasowo-zasadowe); POPRAWNE. (B) **PĘTLE HENLEGO** — szczególnie długie pętle nefronów przyrdzeniowych, kluczowe dla mechanizmu przeciwprądowego zagęszczania moczu; POPRAWNE. (D) **TĘTNICZKI PROSTE (vasa recta)** — od tętniczek odprowadzających, równoległe do pętli Henlego, mechanizm przeciwprądowy wymiany (nie wypłukują gradientu); POPRAWNE. (C) **KOMÓRKI MIOEPITELIALNE** — NIE występują w rdzeniu nerki. Są w **gruczołach zewnątrzwydzielniczych** (ślinianki, sutek, gruczoły potowe, łzowe). W nerce ich brak. Klucz: C (błędne twierdzenie).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-834','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q835 → HIST-17-048 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-048','HIST-17','Mezangium pozakłębuszkowe znajduje się:',
+'[{"id":"a","text":"między tętniczką doprowadzającą a odprowadzającą"},{"id":"b","text":"w świetle kanalika bliższego"},{"id":"c","text":"w torebce włóknistej nerki"},{"id":"d","text":"w rdzeniu nerki"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'a',
+$E$**Mezangium pozakłębuszkowe (extraglomerular mesangium, komórki Goormaghtigha/Lacisa)** — część **aparatu przykłębkowego (JGA)**. Lokalizacja: **trójkątna przestrzeń między tętniczką doprowadzającą (a. afferens), tętniczką odprowadzającą (a. efferens) i plamką gęstą** — klucz A. Komórki stanowią **pomost komunikacyjny** między plamką gęstą (sensor Na+ w kanaliku dystalnym) a komórkami mioidalnymi tętniczki doprowadzającej (produkującymi reninę). Funkcja: **sprzężenie tubuloglomerularne** (autoregulacja nerkowa). **Mezangium śródkłębuszkowe** — wewnątrz kłębuszka (podpora kapilar, fagocytoza złogów). Rdzeń (D) — błąd; JGA jest w korze. Kanalik bliższy (B) — brak kontaktu. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-835','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q836 → HIST-19-092 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-092','HIST-19','Komórki Leydiga wydzielają:',
+'[{"id":"a","text":"testosteron"},{"id":"b","text":"oksytocynę"},{"id":"c","text":"transformujący czynnik wzrostu beta"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$**Komórki Leydiga (śródmiąższowe)** — między kanalikami nasiennymi jądra, skupiska wokół naczyń. Morfologia: **duże, wielokątne**, cytoplazma pęcherzykowa (bogata w SER, mitochondria z tubularnym typem grzebieni — cechy steroidogenne), **kryształy Reinkego** (białkowe inkluzje). Produkują **TESTOSTERON** — ze szlaku: cholesterol → pregnenolon → DHEA → androstendion → testosteron. Regulacja: **LH z przysadki** → receptor LH → cAMP → STAR → transport cholesterolu do mitochondriów. Testosteron działa parakrynnie na komórki Sertolego (spermatogeneza) i endokrynnie na tkanki obwodowe. Leydiga produkują też estradiol (aromatyzacja), INSL3 (zstępowanie jąder). **Oksytocyna** (B) — tylny płat przysadki. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-836','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q837 → HIST-19-093 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-093','HIST-19','Gruczoł śródmiąższowy jajnika wydziela:',
+'[{"id":"a","text":"estrogeny"},{"id":"b","text":"androgeny"},{"id":"c","text":"progesteron"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'b',
+$E$**Gruczoł śródmiąższowy jajnika** — skupisko komórek steroidogennych w podścielisku korowym, z atrezjujących pęcherzyków i mezenchymy. Morfologia podobna do komórek Leydiga. Pod wpływem **LH** produkuje głównie **ANDROGENY** — androstendion, testosteron. Następnie komórki ziarniste sąsiednich pęcherzyków **aromatyzują** androgeny (enzym aromataza indukowana przez FSH) → **ESTROGENY**. To **dwukomórkowa teoria steroidogenezy jajnikowej** (two-cell, two-gonadotropin). Sam gruczoł śródmiąższowy NIE produkuje estrogenów bezpośrednio. **Progesteron** (C) — głównie **ciałko żółte** po owulacji (z komórek ziarnistych i osłonki). Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-837','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q838 → HIST-18-084 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-084','HIST-18','W skład płata tylnego przysadki nie wchodzi:',
+'[{"id":"a","text":"część guzowa"},{"id":"b","text":"szypułka"},{"id":"c","text":"wyniosłość pośrodkowa"},{"id":"d","text":"A i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$**Przysadka** dzieli się na: (1) **Adenohypophysis (część gruczołowa)** — pochodzenie z kieszonki Rathkego (ektoderma), obejmuje: **część dystalną (pars distalis)** = przedni płat, **część pośrednią (pars intermedia)**, **CZĘŚĆ GUZOWĄ (pars tuberalis)** — otacza lejek; (2) **Neurohypophysis (część nerwowa)** — z dna międzymózgowia, obejmuje: **część nerwową (pars nervosa)** = tylny płat (ciałka Herringa), **LEJEK/SZYPUŁKA (infundibulum)** (B), **WYNIOSŁOŚĆ POŚRODKOWA (eminentia mediana)** (C) — gdzie kończą się aksony parwokomórkowych neuronów uwalniających hormony → krążenie wrotne. Klucz A: **część guzowa NALEŻY do adenohypofizy**, NIE do tylnego płata. Szypułka (B) i wyniosłość pośrodkowa (C) — neurohypophysis. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-838','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q839 → HIST-18-085 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-085','HIST-18','Wybierz prawidłowe zestawienie:',
+'[{"id":"a","text":"TSH i LPH — tyreotropy"},{"id":"b","text":"prolaktyna i FSH — gonadotropy"},{"id":"c","text":"STH — kortykotrop"},{"id":"d","text":"MSH i LH — gonadotropy"},{"id":"e","text":"MSH i ACTH — kortykotropy"}]'::jsonb,'e',
+$E$**Klucz E (MSH + ACTH = KORTYKOTROPY)** — POPRAWNE. **Komórki kortykotropowe** produkują **POMC (pro-opiomelanokortyna)** → cięcie na: **ACTH** (kora nadnerczy → glikokortykoidy), **α/β-MSH** (melanogeneza, apetyt), **β-LPH (lipotropina)** → endorfiny. Jedna komórka kortykotropowa produkuje ACTH, MSH, LPH i endorfiny. Inne komórki: **TYREOTROPY** → TSH (nie LPH — A błąd); **GONADOTROPY** → FSH i LH (B błąd: prolaktyna = laktotropy; D błąd: MSH = kortykotropy); **SOMATOTROPY** → STH/GH (C błąd: STH ≠ kortykotropy); **LAKTOTROPY (mammotropy)** → prolaktyna. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-839','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q840 → HIST-09-045 (T9=Nerwowa) [DO WERYFIKACJI → klucz 'e']
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-045','HIST-09','W neurosekrecji biorą udział:',
+'[{"id":"a","text":"jądra drobnokomórkowe dwubiegunowe nagie"},{"id":"b","text":"jądra wielkokomórkowe rzekomobiegunowe jednoosłonkowe"},{"id":"c","text":"jądra wielkokomórkowe dwubiegunowe dwuosłonkowe"},{"id":"d","text":"jądra drobnokomórkowe jednobiegunowe dwuosłonkowe"},{"id":"e","text":"jądra wielkokomórkowe jednobiegunowe dwuosłonkowe"}]'::jsonb,'e',
+$E$Klucz autora „DO WERYFIKACJI" — pytanie stosuje archaiczną polską terminologię klasyfikacji neuronów, niejednoznaczną. **Neurony neurosekrecyjne** podwzgórza (SON, PVN) są **wielobiegunowe, wielkokomórkowe** — aksony transportują oksytocynę i wazopresynę do tylnego płata przysadki. Z podanych opcji E (wielkokomórkowe jednobiegunowe dwuosłonkowe) najbliżej opisuje neurony MAGNOKOMÓRKOWE — „wielkokomórkowe" jest właściwe (magnokomórkowe = wielkokomórkowe). „Jednobiegunowe" i „dwuosłonkowe" to archaiczne terminy, nie pasujące w ścisłym sensie. Klucz E przyjęty jako „najmniej błędny" spośród dostępnych opcji. System parwokomórkowy (neurony drobnokomórkowe PVN) też uczestniczy w neurosekrecji (hormony uwalniające) — pytanie niejednoznaczne.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-840','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q841 → HIST-18-086 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-086','HIST-18','Szyszynka:',
+'[{"id":"a","text":"jest gruczołem wpływającym na okołodobowe i sezonowe rytmy biologiczne"},{"id":"b","text":"pinealocyty umożliwiają odkładanie piasku szyszynkowego"},{"id":"c","text":"komórki śródmiąższowe wytwarzają melatoninę"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$**Szyszynka (epifiza, glandula pinealis)** — mały gruczoł nadwzgórza. (A) **REGULACJA RYTMÓW OKOŁODOBOWYCH I SEZONOWYCH** — klucz. Pinealocyty produkują **MELATONINĘ** z tryptofanu (przez serotoninę) pod kontrolą sygnałów świetlnych: siatkówka → SCN (jądro nadskrzyżowaniowe podwzgórza = zegar biologiczny) → szlak wieloneuronowy → szyszynka. **Ciemność stymuluje melatoninę** (peak nocą), światło hamuje. Melatonina reguluje sen, dojrzewanie płciowe (hamuje), funkcje immunologiczne. (B) **Piasek szyszynkowy (acervulus)** — złogi wapnia i fosforanów w **macierzy zewnątrzkomórkowej** szyszynki, NIE w pinealocytach. B — błąd. (C) **Melatoniną produkują PINEALOCYTY**, nie komórki śródmiąższowe (glejopodobne — funkcja podporowa). C — błąd. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-841','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;

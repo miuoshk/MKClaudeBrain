@@ -1,0 +1,256 @@
+# BATCH FARM-02 (autakoidy) · pilotaż 5 pytań · seed=FARM-W02-pilot-2026
+# Źródło: Olszanecki, Wołkow, Jawień, Farmakologia t. 1 (PZWL 2023), podrozdz. 4.1–4.7 (material.txt)
+# Zamiany względem planu: pyt. 1 — otwarcie „czasowe” zrealizowane jako „Po podaniu doustnym…”.
+
+ID: FARM-02-070
+TEMAT: FARM-02
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Po podaniu doustnym tykagrelor hamuje aktywację płytek krwi, ponieważ:
+
+A. po aktywacji przez CYP2C19 w wątrobie nieodwracalnie blokuje receptor P2Y₁₂
+B. działa bezpośrednio i nieodwracalnie blokuje receptor P2Y₁₂
+C. po aktywacji w wątrobie odwracalnie blokuje receptor P2Y₁₂
+D. działa bezpośrednio i nieodwracalnie blokuje kompleks glikoproteinowy IIb/IIIa, czyli receptor dla fibrynogenu na płytkach
+E. działa bezpośrednio i odwracalnie blokuje receptor P2Y₁₂
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Rozstrzyga sposób wiązania: tykagrelor jest **odwracalnym** antagonistą P2Y₁₂, a trwale wiążą receptor aktywne metabolity tienopirydyn, czyli klopidogrelu i prasugrelu. Tykagrelor **nie jest tienopirydyną**, więc działa bezpośrednio, bez metabolicznej aktywacji w wątrobie.
+
+Blokada P2Y₁₂, receptora wzmacniającego agregację wywołaną przez ADP, upośledza aktywację GP IIb/IIIa; tykagrelor hamuje płytki szybciej i skuteczniej niż klopidogrel.
+ZASADA: Tykagrelor to bezpośredni i odwracalny antagonista P2Y₁₂; klopidogrel i prasugrel działają przez metabolit wiążący receptor trwale.
+PIVOT: b | wiązanie odwracalne; trwale wiążą receptor tylko aktywne metabolity tienopirydyn
+DLACZEGO-NIE:
+a: Profil klopidogrelu: aktywacja przez CYP2C19 i nieodwracalne wiązanie; tykagrelor nie wymaga aktywacji i wiąże receptor odwracalnie.
+b: Działa bezpośrednio, ale nie blokuje receptora nieodwracalnie; trwała blokada P2Y₁₂ cechuje aktywne metabolity tienopirydyn.
+c: Wiązanie odwracalne się zgadza, ale tykagrelor nie jest tienopirydyną i nie wymaga aktywacji w wątrobie.
+d: Upośledzona aktywacja GP IIb/IIIa to skutek blokady P2Y₁₂, a nie punkt uchwytu; tykagrelor nie wiąże też niczego nieodwracalnie.
+PUŁAPKA: Leki blokujące P2Y₁₂ różnią się na dwóch niezależnych osiach: czy wymagają aktywacji w wątrobie i czy wiążą receptor trwale.
+
+PROJEKT:
+encja: tykagrelor — mechanizm (aktywacja × wiązanie × receptor)
+dowód: [s.58] Najnowszy doustny lek niebędący tienopirydyną i w związku z tym działający bezpośrednio na receptor P2Y₁₂ (nie wymaga metabolicznej aktywacji w wątrobie)
+dowód: [s.58] Jest odwracalnym antagonistą receptora P2Y₁₂, powodującym szybsze i skuteczniejsze hamowanie aktywności płytek krwi niż KLOPIDOGREL
+dowód: [s.58] Pełne działanie tych substancji pojawia się po pewnym czasie, ponieważ właściwym lekiem jest metabolit wątrobowy, uzyskany poprzez działanie CYP2C19
+dowód: [s.58] Tienopirydyny hamują agregację płytek krwi poprzez selektywne i nieodwracalne połączenie się z receptorami ADP typu P2Y₁₂
+dowód: [s.58] Indukowana przez ADP agregacja płytek jest zapoczątkowana przez receptor P2Y₁, a następnie wzmacniana przez receptor P2Y₁₂
+dowód: [s.58] Po zastosowaniu tienopirydyn w płytkach krwi dochodzi do upośledzenia aktywacji kompleksu glikoproteina (GP) IIb/IIIa, będącego receptorem dla fibrynogenu
+dowód: [s.58] Aktywny metabolit PRASUGRELU hamuje aktywację i agregację płytek krwi poprzez trwałe wiązanie z klasą P2Y₁₂ receptorów ADP
+A: mutacja=aktywacja+wiązanie (pełny profil klopidogrelu) | kotwica=klopidogrel aktywowany przez CYP2C19 to najbardziej znany fakt o lekach P2Y₁₂ | granica=tykagrelor nie jest tienopirydyną i wiąże odwracalnie
+B: mutacja=wiązanie | kotwica=tienopirydyny wiążą P2Y₁₂ nieodwracalnie | granica=tykagrelor jest odwracalnym antagonistą
+C: mutacja=aktywacja | kotwica=większość leków P2Y₁₂ to proleki | granica=tykagrelor nie wymaga aktywacji w wątrobie
+D: mutacja=cel+wiązanie | kotwica=GP IIb/IIIa jest końcowym etapem, który blokada P2Y₁₂ upośledza | granica=to skutek, nie punkt uchwytu
+uwaga: rozkład cech ułożony tak, by strategia „wartość większościowa na każdej osi” wskazywała b (pivot), a nie klucz — poprawka po ślepej recenzji
+wiedza-ogólna: tykagrelor jest metabolizowany przez CYP3A4 (także do aktywnego metabolitu), ale nie wymaga aktywacji — dlatego bloki mówią „nie wymaga aktywacji”, a nie „bez przemian w wątrobie”
+E: KLUCZ
+
+---
+
+ID: FARM-02-071
+TEMAT: FARM-02
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących histaminy i leków działających na jej receptory:
+
+1) Receptor H₁ działa przez białko Gq, a jego pobudzenie w mięśniach gładkich oskrzeli wywołuje skurcz.
+2) Betahistyna, stosowana w chorobie Ménière’a, pobudza presynaptyczny autoreceptor H₃.
+3) Receptor H₂ działa przez białko Gs, a jego pobudzenie zwiększa wydzielanie soku żołądkowego i przyspiesza akcję serca.
+4) Rozszerzenie naczyń przez histaminę działającą na receptor H₁ zachodzi z udziałem tlenku azotu wytwarzanego w śródbłonku.
+5) Leki przeciwhistaminowe I generacji działają sedatywnie, ponieważ jako lipofilne przenikają do ośrodkowego układu nerwowego i blokują tam receptory H₁.
+
+A. 2, 3, 4 i 5
+B. 1, 3, 4 i 5
+C. 1, 2, 4 i 5
+D. 1 i 3
+E. tylko 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Fałszem jest kierunek działania betahistyny na receptor H₃: lek go blokuje, a nie pobudza.
+ZASADA: Betahistyna blokuje hamujący autoreceptor H₃, przez co zwiększa uwalnianie histaminy.
+STWIERDZENIA:
+1 | P | H₁: Gq, skurcz mięśni gładkich oskrzeli | W miocycie oskrzela IP₃ uwalnia jony wapnia z siateczki, wapń z kalmoduliną aktywuje kinazę łańcuchów lekkich miozyny i dochodzi do skurczu.
+2 | F | betahistyna pobudza autoreceptor H₃ | Betahistyna blokuje autoreceptor H₃, a nie go pobudza; zdejmuje w ten sposób hamulec uwalniania histaminy. | Betahistyna blokuje autoreceptor H₃ i zwiększa uwalnianie histaminy.
+3 | P | H₂: Gs, wydzielanie żołądkowe i akcja serca | Gs aktywuje cyklazę adenylanową i zwiększa cAMP; skutkiem jest większe wydzielanie soku żołądkowego oraz szybsza i silniejsza praca serca.
+4 | P | rozkurcz naczyń przez H₁ z udziałem NO | Wapń w śródbłonku aktywuje eNOS, a tlenek azotu dyfunduje do mięśnia gładkiego naczynia i przez cGMP wywołuje rozkurcz.
+5 | P | sedacja I generacji: lipofilność i ośrodkowe H₁ | Lipofilne leki I generacji łatwo przenikają do OUN i wiążąc się z receptorami H₁ działają sedatywnie oraz upośledzają sprawność psychofizyczną.
+PIVOT: 2 | betahistyna blokuje autoreceptor H₃, nie jest jego agonistą
+PUŁAPKA: Presynaptyczny receptor hamujący działa jak hamulec: jego blokada nasila uwalnianie przekaźnika, a pobudzenie je zmniejsza.
+
+PROJEKT:
+encja: receptory histaminowe H₁–H₃, betahistyna, antagoniści H₁ I generacji
+prawda: 1, 3, 4, 5
+fałsz: 2 — [s.46] BETAHISTYNA – pobudza uwalnianie histaminy, blokując autoreceptor histaminowy H₃
+dowód: [s.46] Receptor H₁ – to receptor metabotropowy, działający przez białko Gq
+dowód: [s.47] skurcz mięśni gładkich oskrzeli i jelit wywołany przez pobudzenie receptora H₁ polega na wzroście w tych komórkach IP₃
+dowód: [s.47] Receptor H₂ – receptor metabotropowy, działający przez białko Gs
+dowód: [s.47] Stymulacja tego receptora odpowiada za wzrost wydzielania soku żołądkowego oraz przyspieszenie akcji i wzmożenie siły skurczów serca
+dowód: [s.46] Mechanizm rozkurczu naczyń polega na zwiększeniu stężenia wewnątrzkomórkowego jonów wapnia (Ca²⁺) w śródbłonku i aktywacji wapniowo zależnej endotelialnej syntazy tlenku azotu
+dowód: [s.47] Leki przeciwhistaminowe o właściwościach lipofilnych (I generacja) łatwo przenikają do ośrodkowego układu nerwowego i – wiążąc się z receptorami H₁ – działają sedatywnie
+dowód: [s.47] Receptor H₃ – receptor metabotropowy, działający przez białko Gi. Jest receptorem presynaptycznym, którego pobudzenie hamuje uwalnianie histaminy z neuronów
+A: mutacja=podmiana pozycji 1 na 2 | kotwica=betahistyna kojarzona z histaminą jako „analog” | granica=betahistyna blokuje H₃
+B: KLUCZ
+C: mutacja=podmiana pozycji 3 na 2 | kotwica=H₂ kojarzony z żołądkiem, nie z sercem | granica=H₂ występuje w żołądku i w sercu
+D: mutacja=usunięcie pozycji 4, 5 | kotwica=rozkurcz naczyń przypisywany bezpośrednio miocytowi; sedacja przypisywana blokadzie M | granica=rozkurcz idzie przez eNOS i NO; sedacja przez ośrodkowe H₁
+E: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=pewność tylko co do sedacji | granica=zdania o receptorach są prawdziwe
+uwaga: zdanie 5 zmienione po ślepej recenzji (poprzednia wersja była tautologią)
+
+---
+
+ID: FARM-02-072
+TEMAT: FARM-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pacjent z nadciśnieniem tętniczym i nefropatią cukrzycową, leczony enalaprylem z dobrą kontrolą ciśnienia i zmniejszeniem albuminurii, od kilku tygodni zgłasza suchy, uporczywy kaszel bez cech infekcji. Najwłaściwszym postępowaniem jest:
+
+A. zamiana enalaprylu na peryndopryl, inhibitor ACE o powinowactwie tkankowym
+B. zamiana enalaprylu na kaptopryl, inhibitor ACE działający bez aktywacji metabolicznej
+C. zamiana enalaprylu na walsartan, bloker receptora AT₁
+D. dołączenie do enalaprylu antagonisty receptora H₁ drugiej generacji
+E. dołączenie do enalaprylu sakubitrylu, inhibitora neprylizyny
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rozstrzyga przyczyna kaszlu: konwertaza angiotensyny jest tożsama z **kininazą II**, więc każdy inhibitor ACE hamuje rozkład bradykininy i zwiększa jej stężenie w oskrzelach. Zamiana na inny inhibitor ACE nie usuwa przyczyny, a nefropatia wymaga dalszej blokady osi RAA.
+
+**Sartan** blokuje receptor AT₁, a nie enzym, więc ACE nadal rozkłada bradykininę i kaszel zwykle ustępuje. Zastosowanie sartanów jest podobne jak inhibitorów ACE, a działają one także nefroprotekcyjnie.
+ZASADA: Kaszel po inhibitorze ACE przy wskazaniu do blokady RAA → sartan, który nie zwiększa stężenia bradykininy.
+PIVOT: a | każdy inhibitor ACE hamuje kininazę II i rozkład bradykininy
+DLACZEGO-NIE:
+a: Inhibitor tkankowy ma szersze wskazania, ale tak samo hamuje kininazę II, więc bradykinina i kaszel pozostają.
+b: Kaptopryl działa bez aktywacji metabolicznej, lecz jako inhibitor ACE także zwiększa stężenie bradykininy w oskrzelach.
+d: Kaszel wywołuje bradykinina, a nie histamina, więc antagonista H₁ drugiej generacji nie usuwa jego przyczyny.
+e: Sakubitryl z inhibitorem ACE hamuje oba główne enzymy rozkładające bradykininę, ACE i neprylizynę, co zwiększa ryzyko obrzęku naczynioruchowego.
+PUŁAPKA: Działanie niepożądane wynikające z mechanizmu całej grupy nie mija po zamianie na inny lek z tej samej grupy.
+
+PROJEKT:
+encja: kaszel po inhibitorze ACE u chorego z nefropatią cukrzycową
+szum: wiek i płeć nie podane celowo — decyzja zależy od mechanizmu kaszlu i potrzeby dalszej blokady RAA
+dowód: [s.50] Kininaza II jest tożsama z konwertazą angiotensyny (angiotensin converting enzyme, ACE). Jej zahamowanie prowadzi zatem do zwiększenia stężenia bradykininy
+dowód: [s.55] suchy kaszel (spowodowany zwiększeniem stężenia bradykininy w oskrzelach)
+dowód: [s.54] inhibitory ACE zmniejszają albuminurię, obniżają ciśnienie wewnątrznerkowe, poprawiają filtrację kłębuszkową i tolerancję węglowodanów
+dowód: [s.55] Zastosowanie kliniczne sartanów jest podobne jak w przypadku inhibitorów ACE
+dowód: [s.56] przejawiają działanie nefroprotekcyjne, m.in. zmniejszają mikroalbuminurię u chorych na cukrzycę typu 2
+dowód: [s.53] zostało wprowadzone do kliniki ze względu na istotną redukcję ryzyka wystąpienia obrzęku naczynioruchowego (angioedema), ponieważ hamuje tylko jeden enzym odpowiedzialny za rozpad bradykinin (z dwóch: ACE i NEP)
+dowód: [s.54] Do tej grupy leków zalicza się: CHINAPRYL, FOZYNOPRYL, PERYNDOPRYL, RAMIPRYL i TRANDOLAPRYL
+wiedza-ogólna: sartan nie hamuje ACE, więc rozkład bradykininy jest zachowany (w źródle jako tabela „stężenie bradykininy: bez wpływu” dla sartanów, s.56); kaszel po odstawieniu ACEI zwykle ustępuje w ciągu tygodni
+wiedza-ogólna: połączenie ACEI z inhibitorem neprylizyny jest przeciwwskazane (ChPL); w źródle tylko uzasadnienie przez dwa enzymy rozkładające bradykininę
+A: mutacja=wybór w obrębie grupy | kotwica=inhibitory tkankowe mają „nowe” wskazania, w tym powikłania cukrzycy | granica=każdy inhibitor ACE hamuje kininazę II
+B: mutacja=wybór w obrębie grupy | kotwica=kaptopryl jako lek bezpośrednio działający różni się farmakokinetyką | granica=kaszel nie zależy od farmakokinetyki
+C: KLUCZ
+D: mutacja=mechanizm | kotwica=kaszel i skurcz oskrzeli kojarzone z histaminą | granica=kaszel po ACEI to bradykinina
+E: mutacja=kierunek | kotwica=sakubitryl jest składnikiem nowoczesnego leczenia osi RAA | granica=ACEI + inhibitor NEP zwiększa bradykininę i ryzyko obrzęku
+
+---
+
+ID: FARM-02-073
+TEMAT: FARM-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który opis leku lub grupy leków związanych z działaniem tlenku azotu jest nieprawdziwy?
+
+A. molsydomina – azotan, z którego tlenek azotu powstaje w biotransformacji z udziałem reduktaz i kofaktorów
+B. nitroprusydek sodu – bezpośredni donor tlenku azotu stosowany w przełomie nadciśnieniowym
+C. riocyguat – bezpośredni stymulator rozpuszczalnej cyklazy guanylowej stosowany w nadciśnieniu płucnym
+D. syldenafil – inhibitor fosfodiesterazy typu 5, który potęguje działanie tlenku azotu
+E. azotany – leki, z których w procesie redukcji powstaje S-nitrozotiol, będący następnie dawcą tlenku azotu dla cyklazy guanylowej mięśni gładkich
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Molsydomina nie jest azotanem, tylko **bezpośrednim donorem** tlenku azotu: do jego uwolnienia nie potrzebuje reduktaz ani kofaktorów. Tych wymagają azotany, z których donor NO, S-nitrozotiol, powstaje dopiero w procesie redukcji.
+
+Molsydomina jest prolekiem, ale ostatni etap, rozpad SIN-1A z uwolnieniem NO, zachodzi nieenzymatycznie. Stosuje się ją w przerwie w podawaniu azotanów, która zapobiega tolerancji.
+ZASADA: Molsydomina i nitroprusydek sodu uwalniają NO bez reduktaz i kofaktorów; azotany ich wymagają.
+PIVOT: e | azotany wymagają reduktaz i kofaktorów; molsydomina ich nie potrzebuje
+DLACZEGO-NIE:
+b: Trafne: nitroprusydek sodu uwalnia NO bezpośrednio i służy do szybkiego obniżenia ciśnienia w przełomie nadciśnieniowym.
+c: Trafne: riocyguat bezpośrednio stymuluje rozpuszczalną cyklazę guanylową; wskazaniem jest nadciśnienie płucne.
+d: Trafne: PDE5 rozkłada cGMP, więc jej zahamowanie przez syldenafil potęguje działanie tlenku azotu.
+e: Trafne: azotany to donory pośrednie; S-nitrozotiol powstaje w procesie redukcji i dopiero on oddaje NO.
+
+PROJEKT:
+encja: leki związane z NO — donory bezpośrednie i pośrednie, stymulatory sGC, inhibitory PDE5
+dowód: [s.61] Istnieją tylko dwa leki, będące bezpośrednimi donorami tlenku azotu: MOLSYDOMINA i NITROPRUSYDEK SODU
+dowód: [s.62] W przeciwieństwie do powstawania tlenku azotu przy podawaniu azotanów, w przypadku MOLSYDOMINY nie są konieczne enzymy (reduktazy) ani kofaktory
+dowód: [s.61] stosowana w celu zapobiegania bólom wieńcowym w okresie przerwy w podawaniu azotanów (która ma zapobiec wystąpieniu tolerancji)
+dowód: [s.62] Wskutek nieenzymatycznego otwarcia pierścienia SIN-1 ulega przekształceniu w postać z otwartym pierścieniem (SIN-1A), od której zostaje odszczepiona właściwa substancja czynna – tlenek azotu
+dowód: [s.61] Zatem nie bezpośrednio, lecz w procesie biotransformacji, powstaje S-nitrozotiol, który jest następnie „dawcą” tlenku azotu
+dowód: [s.62] lek stosowany do szybkiego obniżenia ciśnienia tętniczego krwi w przypadku przełomu nadciśnieniowego
+dowód: [s.63] to bezpośrednie stymulatory rozpuszczalnej cyklazy guanylowej (sGC), stosowane kolejno w nadciśnieniu płucnym oraz w przewlekłej niewydolności serca
+dowód: [s.63] Ponieważ cGMP jest rozkładany przez swoiste fosfodiesterazy (PDE), przede wszystkim jej typ 5., stąd zahamowanie aktywności PDE5 będzie potęgowało działanie tlenku azotu
+uwaga: Pułapka pominięta — każda heurystyka o donorach NO wychodzi jako Zasada od drugiej strony
+spór-klucza: [siła: niska] współczesny opis bioaktywacji nitrogliceryny obejmuje ALDH2; opis przez S-nitrozotiol jest podręcznikowy i nie czyni E fałszywym na poziomie egzaminu
+wiedza-ogólna: NO wziewny to także egzogenny NO — dlatego z Zasady usunięto „tylko”
+A: KLUCZ
+uwaga: pytanie z przeczeniem — klucz to fałszywa tożsamość (mechanizm azotanów przypisany molsydominie)
+B: mutacja=brak (zdanie prawdziwe) | kotwica=nitroprusydek kojarzony z toksycznością, więc „podejrzany” | granica=opis zgodny z mechanizmem i wskazaniem
+C: mutacja=brak (zdanie prawdziwe) | kotwica=riocyguat działa na cyklazę, a nie przez NO | granica=bezpośredni stymulator sGC to trafny opis
+D: mutacja=brak (zdanie prawdziwe) | kotwica=syldenafil nie uwalnia NO, więc „związek z NO” wydaje się naciągany | granica=hamowanie PDE5 potęguje działanie NO
+E: mutacja=brak (zdanie prawdziwe, długa pułapka) | kotwica=najdłuższy i najbardziej szczegółowy opis | granica=to dokładny mechanizm azotanów
+
+---
+
+ID: FARM-02-074
+TEMAT: FARM-02
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących eikozanoidów:
+
+1) Tromboksan A₂ powstaje w płytkach krwi przy udziale COX-1 i nasila ich agregację.
+2) Kwas acetylosalicylowy hamuje cyklooksygenazę w sposób odwracalny.
+3) Leukotrieny cysteinylowe powstają z kwasu arachidonowego szlakiem cyklooksygenazy.
+4) Izoprostany powstają nieenzymatycznie, dlatego niesteroidowe leki przeciwzapalne nie hamują ich wytwarzania.
+5) Selektywne inhibitory COX-2 nie upośledzają czynności płytek krwi, ale mogą sprzyjać zakrzepicy.
+
+A. 1, 3 i 5
+B. 1, 2 i 5
+C. wszystkie wymienione
+D. 1, 4 i 5
+E. 2 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Fałszywe są dwa zdania: kwas acetylosalicylowy hamuje COX-1 nieodwracalnie, a leukotrieny powstają szlakiem 5-lipooksygenazy, nie cyklooksygenazy.
+ZASADA: Izoprostany powstają z kwasu arachidonowego nieenzymatycznie, dlatego NLPZ nie hamują ich wytwarzania.
+STWIERDZENIA:
+1 | P | TXA₂ z płytek (COX-1) nasila agregację | Płytki wytwarzają tromboksan głównie przy udziale COX-1; TXA₂ nasila agregację i aktywację płytek.
+2 | F | ASA hamuje COX odwracalnie | Kwas acetylosalicylowy jest preferencyjnym, nieodwracalnym inhibitorem COX-1; płytka bez jądra nie odtworzy enzymu. | Kwas acetylosalicylowy hamuje COX-1 nieodwracalnie.
+3 | F | leukotrieny cysteinylowe ze szlaku COX | Leukotrieny powstają szlakiem 5-lipooksygenazy (z białkiem FLAP), a cyklooksygenaza daje prostanoidy. | Leukotrieny cysteinylowe powstają szlakiem 5-lipooksygenazy.
+4 | P | izoprostany bez enzymów, NLPZ nie działają | Izoprostany powstają przez peroksydację kwasu arachidonowego wolnymi rodnikami, więc zahamowanie cyklooksygenazy ich nie dotyczy.
+5 | P | koksyby: płytki bez zmian, ryzyko zakrzepicy | COX-2 odpowiada za fizjologiczną produkcję prostacykliny w śródbłonku; jej zahamowanie przy działającej COX-1 płytek może sprzyjać zakrzepicy.
+PIVOT: 4 | izoprostany powstają przez peroksydację wolnorodnikową, bez udziału cyklooksygenazy
+PUŁAPKA: Produkty wolnorodnikowej peroksydacji powstają bez enzymu, więc ich nie zatrzymuje lek hamujący jakikolwiek enzym szlaku.
+
+PROJEKT:
+encja: eikozanoidy — szlaki COX i 5-LOX, ASA, izoprostany, koksyby
+prawda: 1, 4, 5
+fałsz: 2 — [s.74] KWAS ACETYLOSALICYLOWY jest preferencyjnym, nieodwracalnym inhibitorem COX-1; 3 — [s.71] Na pierwszym etapie syntezy leukotrienów, po odszczepieniu arachidonianu z fosfolipidów błonowych (głównie otoczki jądrowej) przez PLA₂, działa enzym – 5-lipooksygenaza (5-LOX)
+dowód: [s.73] TXA₂ wytwarzany w płytkach krwi przy udziale COX-1 nasila ich agregację i aktywację
+dowód: [s.73] Izoprostany, stereoizomery prostaglandyn, tworzą się nieenzymatycznie (NLPZ nie wpływają na ich wytwarzanie)
+dowód: [s.70] Selektywne inhibitory COX-2 nie uszkadzają wprawdzie błony śluzowej żołądka i nie upośledzają czynności płytek krwi, ale mogą zmniejszać filtrację kłębuszkową, powodować retencję sodu i wody oraz sprzyjać schorzeniom układu krążenia: nadciśnieniu tętniczemu czy zakrzepicy
+dowód: [s.70] Potwierdzono również ważną rolę COX-2 w fizjologicznej produkcji prostacykliny w komórkach śródbłonka naczyniowego
+dowód: [s.74] Płytki krwi nie mają jądra komórkowego i nie mogą zsyntetyzować nowych, aktywnych cząsteczek COX-1 w większej ilości
+dowód: [s.73] PGI₂ silnie hamuje agregację płytek krwi
+A: mutacja=podmiana pozycji 4 na 3 | kotwica=leukotrieny i prostaglandyny wrzucane do jednego worka „COX” | granica=leukotrieny to szlak 5-LOX
+B: mutacja=podmiana pozycji 4 na 2 | kotwica=NLPZ jako grupa hamują COX odwracalnie | granica=ASA acetyluje COX-1 nieodwracalnie
+C: mutacja=dodanie pozycji 2, 3 | kotwica=wszystkie zdania brzmią podręcznikowo | granica=2 i 3 są fałszywe
+D: KLUCZ
+E: mutacja=podmiana pozycji 1, 5 na 2 | kotwica=koksyby uchodzą za bezpieczne dla układu krążenia | granica=TXA₂ i ryzyko zakrzepicy po koksybach to fakty
+
+---

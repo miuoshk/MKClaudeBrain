@@ -1,0 +1,52 @@
+Hej, w drugim pliku .txt załączę Ci listę słówek i zwrotów z przedmiotu "Język angielski w medycynie i stomatologii" wymaganych do egzaminu z tego przedmiotu na kierunku lekarsko-dentystycznym na mojej uczelni.
+
+Taki będzie format tego pliku .txt:
+
+"
+słówko/zwrot po angielsku
+polskie tłumaczenie linijki wyżej
+
+
+
+następne słówko/następny zwrot po angielsku
+polskie tłumaczenie linijki wyżej
+".
+
+
+
+Dokładnie tak, czyli dwie linijki (wiersze w pliku .txt) tekstu (angielska i polska) i potem trzy linijki (wiersze w pliku .txt) puste.
+
+
+
+
+Przerób mi to proszę na egzamin zamknięty zawierający każdą pozycję z tłumaczeniem słowo w słowo z załączonego pliku (jeżeli plik zawiera np. 250 pozycji angielsko-polskich, w zrobionym przez Ciebie egzaminie ma być 250 pytań, każde z następnym słówkiem/zwrotem, jedno unikalne dla każdego) w formie:
+
+"
+NR_PYTANIA. Słówko/zwrot po polsku:
+A. słówko/zwrot po angielsku
+B. słówko/zwrot po angielsku
+C. słówko/zwrot po angielsku
+D. słówko/zwrot po angielsku
+E. słówko/zwrot po angielsku
+Poprawna: A
+---------------------------------------
+NR_PYTANIA+1. Następne słówko/zwrot po polsku:
+[...]
+".
+
+
+
+Oczywiście poprawna odpowiedź A (wyżej) to tylko przykład. Rozkładaj poprawną odpowiedź w ten sposób, żeby równomiernie okupowała każdą z pięciu pozycji w zestawie odpowiedzi (A-E) w skali całego pliku, jak na każdym poprawnie skonstruowanym egzaminie testowym. Resztę zestawu odpowiedzi wypełnij mądrze dobranymi przez Ciebie dystraktorami.
+
+
+Dorabianie dystraktorów (zasady):
+- wiarygodne, językowo jakkolwiek sensowne — nie absurdy;
+- merytorycznie często mylone z poprawną odpowiedzią - jednak niebędące poprawną odpowiedzią;
+- z tej samej kategorii pojęciowej (jeśli klucz to rzeczownik z grupy X, dystraktory też z grupy X lub mylonej z X; jeśli czasownik — inne czasowniki z tego samego rodzaju wykonywanych czynności, to samo tyczy się innych części mowy i zwrotów);
+- klasyczne dystraktory egzaminacyjne — często konfundowane w egzaminach;
+- brak duplikatów z innymi opcjami i z poprawną odpowiedzią.
+
+Jeżeli znalazłbyś gdzieś ewidentne literówki lub błędy, popraw w tworzonym przez Ciebie egzaminie; ale chodzi tylko o jakieś literówki lub pomyłki. Większych błędów być nie powinno, jeżeli by były - zgłoś mi to proszę.
+
+NR_PYTANIA weź z tytułu załączonego pliku, tam wpiszę jakie ten plik zawiera numery pytań, powinny pokrywać się z licznością pytań z danego pliku.
+Przykład: Załączony plik nazywa się: "NR 201-300" - jest w nim 100 par słówek/zwrotów angielsko-polskich, niech pierwsze pytanie (stworzone z pierwszej angielsko-polskiej pary słówek/zwrotów) ma w Twoim pliku gotowym NR_PYTANIA = 201, a ostatnie NR_PYTANIA = 300.

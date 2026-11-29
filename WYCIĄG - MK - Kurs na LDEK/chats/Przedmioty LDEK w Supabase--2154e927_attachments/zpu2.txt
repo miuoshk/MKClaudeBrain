@@ -1,0 +1,331 @@
+ID: CEM-ZPU1-030
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: b
+ZASADA: Unia Europejska i Eurostat oceniają sytuację zdrowotną populacji wskaźnikiem lat życia w zdrowiu (HLY, Healthy Life Years).
+WYJAŚNIENIE:
+Trzon pyta o miernik używany przez **Unię Europejską i Eurostat**. Jest nim **HLY** – oczekiwana liczba lat życia w zdrowiu, czyli bez ograniczeń sprawności. Wydłużenie HLY jest jednym z głównych celów europejskiej polityki zdrowotnej.
+
+HLY łączy dane o umieralności (tablice trwania życia) z danymi o stanie zdrowia z badania EU-SILC, dlatego opisuje nie tylko długość, ale i jakość życia populacji. W Polsce ten sam wskaźnik monitoruje cel strategiczny Narodowego Programu Zdrowia.
+PIVOT: c | DALY to miara obciążenia chorobami (GBD, WHO), a nie wskaźnik strukturalny Eurostatu
+DLACZEGO-NIE:
+a: HDI to wskaźnik rozwoju społeczno-ekonomicznego ONZ (UNDP), łączący dochód, edukację i długość życia, a nie miernik zdrowia UE.
+c: DALY służy do szacowania globalnego obciążenia chorobami w badaniach GBD i WHO, a nie jest wskaźnikiem zdrowia populacji w statystyce Eurostatu.
+d: QALY to narzędzie ekonomiki zdrowia do oceny efektów interwencji w analizach koszt–użyteczność, a nie wskaźnik stanu zdrowia populacji.
+e: PYLL mierzy przedwczesną umieralność i jest stosowany pomocniczo, ale nie jest głównym wskaźnikiem zdrowia przyjętym przez UE i Eurostat.
+PUŁAPKA: DALY i HLY łączą umieralność z chorobowością, ale DALY liczy lata utracone (obciążenie chorobami), a HLY lata przeżyte w zdrowiu.
+KONTRAST:
+| Cecha | HLY | DALY |
+|---|---|---|
+| Co liczy | lata przeżyte w zdrowiu | lata utracone przez chorobę i zgon |
+| Główny użytkownik | Eurostat, UE | WHO, badania GBD |
+| Kierunek | im więcej, tym lepiej | im mniej, tym lepiej |
+PROJEKT:
+dowód: [npz_rozp__2021 cz. XI pkt 1] „Oczekiwana długość życia w zdrowiu (HLY) w rozbiciu na płeć, GUS, Eurostat”
+dowód-www: [https://ec.europa.eu/eurostat/cache/metadata/en/hlth_hlye_esms.htm] „An increase in healthy life years is one of the main goals for European health policy.”
+pewność: 3
+---
+ID: CEM-ZPU1-031
+TEMAT: ZPU-01
+TYP: T-OCEN
+KLUCZ: a
+ZASADA: Strategia WHO „Zdrowie 21” opiera się na trzech wartościach: zdrowie jako prawo człowieka, równość i solidarność oraz uczestnictwo.
+WYJAŚNIENIE: Wszystkie trzy wymienione wartości tworzą etyczny fundament strategii „Zdrowie dla wszystkich w XXI wieku” przyjętej przez Europejski Region WHO w 1998 r.
+STWIERDZENIA:
+1 | P | Zdrowie jako podstawowe prawo człowieka | Pierwsza wartość „Zdrowia 21”: każdy ma prawo do najwyższego osiągalnego poziomu zdrowia.
+2 | P | Równość w zdrowiu i solidarność | Druga wartość: równość w zdrowiu i solidarność w działaniu między krajami, grupami ludności i płciami.
+3 | P | Uczestnictwo ludzi, instytucji i społeczności | Trzecia wartość: uczestnictwo i odpowiedzialność osób, grup, społeczności, instytucji i sektorów w rozwoju zdrowia.
+PIVOT: 3 | uczestnictwo społeczności to wartość strategii, a nie tylko metoda jej wdrażania
+PUŁAPKA: Uczestnictwo społeczności łatwo uznać za narzędzie wdrożenia, a nie wartość; w „Zdrowiu 21” jest ono jedną z trzech wartości podstawowych.
+PROJEKT:
+dowód: [npz_rozp__2021 cz. I] „jest zwiększenie liczby lat przeżytych w zdrowiu oraz zmniejszenie społecznych nierówności w zdrowiu”
+dowód-www: [https://who-sandbox.squiz.cloud/__data/assets/pdf_file/0010/98398/wa540ga199heeng.pdf] „Three basic values form the ethical foundation: health as a fundamental human right; equity in health and solidarity in action between countries, between groups of people within countries”
+pewność: 3
+uwaga: Dowód lokalny ilustruje wartość równości w zdrowiu przeniesioną do polskiego NPZ; wartości „Zdrowia 21” potwierdza dokument WHO.
+---
+ID: CEM-ZPU1-032
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: d
+ZASADA: Nowotwory są wyzwaniem zdrowia publicznego, bo w Polsce rośnie chorobowość i rośnie ich udział w strukturze zgonów.
+WYJAŚNIENIE:
+Trzon pyta o przyczyny, dla których nowotwory obciążają zdrowie publiczne. Prawdziwe są dwa zjawiska: **rosnąca chorobowość** (więcej osób żyjących z nowotworem) i **rosnący odsetek zgonów** z powodu nowotworów w strukturze umieralności. Zestaw łączący oba zjawiska jest jedynym pełnym.
+
+Mechanizm: starzenie się populacji zwiększa liczbę nowych zachorowań, a lepsza wykrywalność i dłuższe przeżycia zwiększają liczbę chorych. Spadek umieralności z powodu chorób układu krążenia powoduje, że nowotwory zajmują coraz większą część struktury zgonów.
+PIVOT: a | chorobowość rośnie, ale pełny obraz obejmuje też wzrost udziału nowotworów w zgonach
+DLACZEGO-NIE:
+a: Chorobowość rzeczywiście rośnie, lecz to tylko jedno z dwóch prawdziwych zjawisk; pełny zestaw obejmuje też wzrost odsetka zgonów nowotworowych.
+b: Zapadalność na nowotwory w Polsce rośnie, a nie maleje, głównie z powodu starzenia się populacji.
+c: Wzrost udziału nowotworów w strukturze zgonów jest prawdziwy, ale pomija równie prawdziwy wzrost chorobowości.
+e: Populacja Polski się starzeje, a nie odmładza; to właśnie starzenie zwiększa liczbę zachorowań na nowotwory.
+PROJEKT:
+dowód: [nso__2019 preambuła] „mając na względzie obecny i prognozowany wzrost zachorowań na choroby nowotworowe oraz wynikające z tego skutki w postaci dużej śmiertelności”
+pewność: 2
+---
+ID: CEM-ZPU1-033
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: b
+ZASADA: Zapadalność = liczba nowych zachorowań / liczba ludności × 100 tys.; 13 przypadków odry w Polsce w 2010 r. daje ok. 0,03/100 tys.
+WYJAŚNIENIE:
+Trzon podaje **13 nowych zachorowań** w 2010 r. Zapadalność liczy się jako liczbę nowych przypadków podzieloną przez liczbę ludności i pomnożoną przez **100 tys.**: 13 / ok. 38,5 mln × 100 000 ≈ **0,03**.
+
+Liczby z trzonu o okresie przed szczepieniami (do 600/100 tys.) i epidemii z 1998 r. są tłem i nie wchodzą do obliczenia. Wynik rzędu setnych pokazuje skuteczność powszechnych szczepień przeciw odrze.
+PIVOT: e | 0,13 powstaje z błędnego dzielenia 13 przez 100 zamiast przez liczbę ludności w setkach tysięcy
+DLACZEGO-NIE:
+a: Wartość 0,05 odpowiadałaby ok. 19 zachorowaniom na 38,5 mln ludności, a nie 13.
+c: Zapadalność 1/100 tys. oznaczałaby ok. 385 zachorowań w skali kraju, czyli wielokrotnie więcej niż 13.
+d: Wartość 0,5 wymagałaby ok. 190 zachorowań; to błąd przesunięcia przecinka o jedno miejsce.
+e: Wynik 0,13 powstaje z dzielenia 13 przez 100, a nie przez liczbę ludności wyrażoną w setkach tysięcy (ok. 385).
+PUŁAPKA: Dane historyczne z trzonu (600/100 tys., epidemia 1998 r.) są dystraktorem; do wzoru wchodzi tylko liczba zachorowań w 2010 r. i liczba ludności.
+PROJEKT:
+dowód: [npz_rozp__2021 cz. XI pkt 2] „Zapadalność na wybrane choroby zakaźne (HCV, HBV, HIV, NIZP-PZH różyczka, odra, polio)”
+wiedza-ogólna: wzór na współczynnik zapadalności; ludność Polski w 2010 r. ok. 38,5 mln (GUS)
+pewność: 3
+uwaga: Opcje oceniane w poprawionym brzmieniu z bazy (0,05; 0,03; 1; 0,5; 0,13).
+---
+ID: CEM-ZPU1-034
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Celem systemu opieki zdrowotnej jest promocja zdrowia, profilaktyka, leczenie i dobra organizacja opieki, a nie emigracja chorych.
+WYJAŚNIENIE:
+Pytanie z przeczeniem: kluczem jest jedyne zdanie, które nie jest celem systemu. **Emigracja ludności chorej** nie służy zdrowiu populacji i nie mieści się w żadnej funkcji systemu opieki zdrowotnej.
+
+Celem systemu jest poprawa stanu zdrowia ludności przez **promocję zdrowia, profilaktykę, leczenie i rehabilitację**, realizowane w możliwie najlepiej zorganizowany sposób. Pozostałe opcje opisują właśnie te funkcje.
+PIVOT: b | realizacja misji opieki zdrowotnej to ogólny, lecz prawdziwy cel systemu
+DLACZEGO-NIE:
+a: Trafne: zapewnienie świadczeń profilaktycznych i leczniczych to podstawowa funkcja każdego systemu opieki zdrowotnej.
+b: Trafne: system istnieje po to, by realizować misję opieki zdrowotnej, czyli poprawiać i chronić zdrowie ludności.
+d: Trafne: promocja zdrowia jest celem systemu i ustawowym zadaniem z zakresu zdrowia publicznego.
+e: Trafne: organizowanie opieki zdrowotnej w możliwie najlepszy sposób to cel każdego systemu ochrony zdrowia.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2] „monitorowanie i ocenę stanu zdrowia społeczeństwa, zagrożeń zdrowia oraz jakości życia związanej ze zdrowiem”
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 3–4] „promocję zdrowia; 3a) kreowanie postaw zdrowotnych i społecznych sprzyjających profilaktyce zachowań ryzykownych”
+pewność: 2
+uwaga: Pułapka pominięta – dystraktory są oczywiście prawdziwe, brak typowego błędu.
+---
+ID: CEM-ZPU1-035
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: d
+ZASADA: Epidemiologia bada występowanie zjawisk zdrowotnych, ich uwarunkowania oraz ocenia skuteczność interwencji.
+WYJAŚNIENIE:
+Definicja epidemiologii obejmuje trzy elementy: **występowanie** (rozkład) zjawisk zdrowotnych w populacji, ich **uwarunkowania** (determinanty) oraz zastosowanie tej wiedzy do kontroli problemów zdrowotnych, w tym **ocenę skuteczności interwencji**. Tylko zestaw obejmujący wszystkie trzy elementy jest pełny.
+
+Epidemiologia opisowa odpowiada na pytanie „ile i gdzie”, analityczna – „dlaczego”, a eksperymentalna (badania interwencyjne, RCT) – „czy działa”.
+PIVOT: e | pominięcie uwarunkowań; epidemiologia analityczna bada właśnie determinanty zdrowia
+DLACZEGO-NIE:
+a: Ocena występowania to tylko epidemiologia opisowa; definicja obejmuje też uwarunkowania i ocenę interwencji.
+b: Ocena uwarunkowań to epidemiologia analityczna, ale bez opisu występowania i oceny interwencji zakres jest niepełny.
+c: Ocena skuteczności interwencji to epidemiologia eksperymentalna, jedna z trzech części dziedziny, a nie całość.
+e: Zestaw pomija ocenę uwarunkowań zjawisk zdrowotnych, czyli trzon epidemiologii analitycznej.
+PROJEKT:
+dowód: [choroby_zakazne__2023 art. 2 pkt 8] „wykrywanie zachorowań, czynnika etiologicznego oraz określanie przyczyn, źródeł, rezerwuarów i mechanizmów szerzenia się choroby zakaźnej”
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 6] „analizę adekwatności i efektywności udzielanych świadczeń opieki zdrowotnej w odniesieniu do rozpoznanych potrzeb zdrowotnych”
+wiedza-ogólna: definicja epidemiologii (Last, Dictionary of Epidemiology)
+pewność: 3
+uwaga: Pułapka pominięta – struktura „prawdziwe są” wystarcza jako mechanizm pytania.
+---
+ID: CEM-ZPU1-036
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: b
+ZASADA: Skutki zdrowotne narażenia na czynniki obecne w środowisku i żywności (np. fluor) bada epidemiologia środowiskowa.
+WYJAŚNIENIE:
+Trzon opisuje ocenę **skutków zdrowotnych narażenia na fluor** występujący w środowisku (woda) i żywności. Badanie związku między czynnikiem środowiskowym a zdrowiem populacji to przedmiot **epidemiologii środowiskowej**.
+
+Epidemiologia środowiskowa szacuje narażenie (np. stężenie fluorków w wodzie pitnej) i wiąże je ze skutkami – korzystnymi (mniej próchnicy) i niekorzystnymi (fluoroza). Wstęp o stanowisku EAPD jest tłem; kryterium rozstrzyga słowo „środowisko”.
+PIVOT: d | epidemiologia kliniczna dotyczy diagnostyki i leczenia chorych, a nie narażenia populacji
+DLACZEGO-NIE:
+a: Fluor nie jest czynnikiem zakaźnym, więc jego skutków nie bada epidemiologia chorób zakaźnych.
+c: Epidemiologia społeczna bada wpływ czynników społeczno-ekonomicznych, np. dochodu i wykształcenia, a nie narażenia na substancje w środowisku.
+d: Epidemiologia kliniczna dotyczy diagnostyki, rokowania i leczenia chorych osób, a nie narażenia populacji na czynniki środowiskowe.
+e: Epidemiologia sądowa służy wymiarowi sprawiedliwości, np. ustalaniu związku przyczynowego w sporach, a nie ocenie narażenia na fluor.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 5] „działania w celu rozpoznawania, eliminowania lub ograniczania zagrożeń i szkód dla zdrowia fizycznego i psychicznego w środowisku zamieszkania”
+wiedza-ogólna: podział epidemiologii na dziedziny (środowiskowa, kliniczna, społeczna)
+pewność: 2
+uwaga: Pułapka pominięta – długi wstęp o EAPD nie tworzy osobnego błędu poza kryterium z PIVOT.
+---
+ID: CEM-ZPU1-037
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Edukacja terapeutyczna to integralna część leczenia, która uczy chorego rozumieć chorobę i żyć z nią możliwie pełnie.
+WYJAŚNIENIE:
+Trzon wskazuje trzy wyróżniki: adresatem jest **chory**, celem jest życie z chorobą, a działanie stanowi **integralną część leczenia**. Tak WHO (1998) definiuje **edukację terapeutyczną** pacjenta.
+
+Edukacja zdrowotna i promocja zdrowia kierują się do osób zdrowych lub całej populacji i służą zapobieganiu chorobom. Edukacja terapeutyczna zaczyna się po rozpoznaniu, np. w cukrzycy, astmie czy chorobach przyzębia, i ma zwiększyć samodzielność chorego w leczeniu.
+PIVOT: b | edukacja zdrowotna adresowana jest do zdrowych i populacji, nie jest częścią leczenia chorego
+DLACZEGO-NIE:
+b: Edukacja zdrowotna kieruje się do całego społeczeństwa, głównie zdrowych, i nie stanowi integralnej części leczenia chorego.
+c: Promocja zdrowia to szerokie działania populacyjne zwiększające kontrolę ludzi nad determinantami zdrowia, a nie element terapii.
+d: Zdrowie publiczne to zorganizowane działania społeczeństwa na rzecz zdrowia populacji, a nie nauczanie pojedynczego chorego.
+e: Pedagogika zdrowia to dziedzina naukowa o wychowaniu do zdrowia, a nie interwencja będąca częścią leczenia.
+PUŁAPKA: Edukacja zdrowotna i terapeutyczna używają podobnych metod; rozstrzyga adresat (chory) i umocowanie w procesie leczenia.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 2] „edukację zdrowotną dostosowaną do potrzeb różnych grup społeczeństwa, w szczególności dzieci, młodzieży i osób starszych”
+dowód-www: [https://www.unife.it/medicina/infermieristica/studiare/minisiti/metodologie-di-intervento-nella-comunita/infermieristica-di-comunita-ed-educazione-terapeutica/therapeutic-patient-education-who.pdf] „an integral and continuing part of patient care”
+pewność: 3
+uwaga: Dowód lokalny pokazuje populacyjny charakter edukacji zdrowotnej (kontrast); definicję edukacji terapeutycznej potwierdza raport WHO 1998.
+---
+ID: CEM-ZPU1-038
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: c
+ZASADA: Cykl działań zdrowia publicznego zaczyna się od analizy sytuacji zdrowotnej; dopiero potem ustala się cele, strategie i zasoby.
+WYJAŚNIENIE:
+Metodologia zdrowia publicznego ma stały porządek: **analiza sytuacji** → określenie priorytetów, celów, strategii i metod → uruchomienie zasobów → realizacja → **ewaluacja**. Pierwszym etapem jest więc analiza sytuacji, także w programach zdrowia jamy ustnej.
+
+Bez rozpoznania stanu zdrowia jamy ustnej populacji (np. częstości próchnicy, potrzeb leczniczych) nie da się ustalić realnych celów ani ocenić efektu. Ewaluacja zamyka cykl i staje się nową analizą sytuacji.
+PIVOT: b | cele i strategie ustala się na podstawie wcześniejszej analizy sytuacji
+DLACZEGO-NIE:
+a: Uruchomienie zasobów następuje dopiero po ustaleniu celów i strategii, więc nie otwiera cyklu działań.
+b: Cele, strategie i metody wyznacza się na podstawie wyników analizy sytuacji, więc to etap drugi.
+d: Realizacja działań wymaga wcześniejszej analizy, celów i zasobów, więc jest etapem późnym.
+e: Ewaluacja zamyka cykl i ocenia uzyskane efekty, a nie rozpoczyna działań.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 9 ust. 2] „mając na uwadze stan zdrowia społeczeństwa, skalę występowania czynników ryzyka zdrowotnego i czynników o działaniu ochronnym dla zdrowia”
+wiedza-ogólna: cykl planowania w zdrowiu publicznym (analiza sytuacji, cele, zasoby, realizacja, ewaluacja)
+pewność: 2
+uwaga: Pułapka pominięta – kolejność etapów jest jedynym mechanizmem pytania.
+---
+ID: CEM-ZPU1-039
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: e
+ZASADA: Współczynnik umieralności (zgony w populacji na 1000 lub 100 tys.) to podstawowy negatywny miernik stanu zdrowia ludności.
+WYJAŚNIENIE:
+Współczynnik umieralności odnosi liczbę zgonów do **całej populacji** w danym czasie. Jest najprostszym i najpowszechniej dostępnym **negatywnym miernikiem zdrowia** – mierzy brak zdrowia, a nie zdrowie.
+
+Ciężkość przebiegu choroby opisuje **śmiertelność** (zgony wśród chorych), nie umieralność. Umieralność zależy od wielu czynników jednocześnie: wieku populacji, stylu życia, środowiska i opieki zdrowotnej, dlatego żaden z nich osobno nie jest jej istotą.
+PIVOT: a | miarą ciężkości przebiegu choroby jest śmiertelność, czyli zgony wśród chorych
+DLACZEGO-NIE:
+a: Ciężkość przebiegu choroby mierzy współczynnik śmiertelności (zgony wśród chorych), a umieralność odnosi zgony do całej populacji.
+b: Kultura zdrowotna wpływa na umieralność, ale to tylko jeden z wielu determinantów, a nie istota tego współczynnika.
+c: Wiedza o zdrowiu jest jednym z wielu czynników wpływających na umieralność, a nie jej definicją.
+d: Umieralność tylko częściowo zależy od opieki zdrowotnej, więc nie jest przede wszystkim miarą jej poziomu.
+PUŁAPKA: Umieralność i śmiertelność różnią się mianownikiem: cała populacja albo tylko chorzy.
+KONTRAST:
+| Cecha | Umieralność | Śmiertelność |
+|---|---|---|
+| Mianownik | cała populacja | chorzy na daną chorobę |
+| Co mierzy | negatywny stan zdrowia populacji | ciężkość choroby |
+PROJEKT:
+dowód: [npz_rozp__2021 cz. XI pkt 1] „Umieralność według przyczyn w rozbiciu na miejsce NIZP-PZH, GUS”
+wiedza-ogólna: umieralność jako podstawowy negatywny miernik zdrowia; różnica umieralność–śmiertelność
+pewność: 2
+---
+ID: CEM-ZPU1-040
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Fluorkowanie wody pitnej zapobiega powstaniu próchnicy u zdrowych, więc jest profilaktyką pierwotną (pierwszej fazy).
+WYJAŚNIENIE:
+Fluorkowanie wody działa **przed powstaniem choroby** i obejmuje całą populację, także osoby bez próchnicy. Zapobieganie wystąpieniu choroby u zdrowych to **profilaktyka pierwotna**.
+
+Fluor zwiększa odporność szkliwa na demineralizację i wspiera remineralizację, więc ogranicza ryzyko zachorowania. Profilaktyka wtórna wykrywa chorobę wcześnie (np. przeglądy), trzeciorzędowa ogranicza powikłania już rozwiniętej choroby.
+PIVOT: b | profilaktyka wtórna to wczesne wykrycie choroby, a fluorkowanie działa przed jej powstaniem
+DLACZEGO-NIE:
+b: Profilaktyka wtórna polega na wczesnym wykrywaniu i leczeniu choroby, np. przeglądach, a fluorkowanie działa przed jej powstaniem.
+c: Profilaktyka trzeciorzędowa ogranicza powikłania i skutki rozwiniętej choroby, np. leczenie ubytków i protezowanie.
+d: Profilaktyka czwartorzędowa chroni pacjenta przed nadmierną medykalizacją i zbędnymi interwencjami, a nie przed próchnicą.
+e: Profilaktyka piątego rzędu nie funkcjonuje w klasycznym podziale faz profilaktyki.
+PUŁAPKA: Fluor stosowany profesjonalnie u pacjenta z wczesnymi zmianami próchnicowymi bywa elementem leczenia; fluorkowanie wody to zawsze działanie populacyjne przed chorobą.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 4–5] „profilaktykę chorób; 5) działania w celu rozpoznawania, eliminowania lub ograniczania zagrożeń”
+wiedza-ogólna: fazy profilaktyki; fluorkowanie wody jako profilaktyka pierwotna próchnicy
+pewność: 3
+---
+ID: CEM-ZPU1-041
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: d
+ZASADA: Ruch wędrówkowy (migracje) ludności obejmuje emigracje i imigracje; zgony należą do ruchu naturalnego.
+WYJAŚNIENIE:
+W demografii zmiany liczby ludności opisują dwa rodzaje ruchu: **ruch naturalny** (urodzenia, zgony, małżeństwa, rozwody) i **ruch wędrówkowy**, czyli migracje. Migracje zagraniczne to **emigracje i imigracje**, dlatego zestaw łączący oba zjawiska jest pełny.
+
+Saldo migracji wraz z przyrostem naturalnym wyznacza rzeczywisty przyrost ludności. Ruch wędrówkowy obejmuje też migracje wewnętrzne, np. ze wsi do miast.
+PIVOT: a | zgony należą do ruchu naturalnego, a nie wędrówkowego
+DLACZEGO-NIE:
+a: Zgony są elementem ruchu naturalnego ludności, obok urodzeń, a nie ruchu wędrówkowego.
+b: Emigracje należą do ruchu wędrówkowego, ale stanowią tylko połowę migracji zagranicznych; brakuje imigracji.
+c: Imigracje należą do ruchu wędrówkowego, ale bez emigracji zestaw jest niepełny.
+e: Ruch wędrówkowy jest podstawowym pojęciem demografii, obok ruchu naturalnego ludności.
+PROJEKT:
+dowód: [nsp__2021 załącznik pkt 5] „Migracje wewnętrzne i zagraniczne: 1) okres zamieszkania w obecnej miejscowości”
+pewność: 3
+uwaga: Pułapka pominięta – rozróżnienie ruchu naturalnego i wędrówkowego ujęto w PIVOT.
+---
+ID: CEM-ZPU1-042
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: d
+ZASADA: Zdrowie publiczne dotyczące jamy ustnej to nauka i sztuka zapobiegania chorobom jamy ustnej przez zorganizowane wysiłki społeczeństwa.
+WYJAŚNIENIE:
+Cytowane zdanie to klasyczna definicja **zdrowia publicznego dotyczącego jamy ustnej** (dental public health). Wyróżnikiem jest formuła **„zorganizowane wysiłki społeczeństwa”**, przeniesiona z definicji zdrowia publicznego C.E.A. Winslowa.
+
+Pacjentem zdrowia publicznego jest społeczność, a nie jednostka. Promocja zdrowia i edukacja zdrowotna są jego narzędziami, a nie całością.
+PIVOT: a | promocja zdrowia jest elementem zdrowia publicznego, nie obejmuje zapobiegania i kontroli chorób
+DLACZEGO-NIE:
+a: Promocja zdrowia jamy ustnej to tylko jedno z narzędzi zdrowia publicznego, a definicja obejmuje też zapobieganie i kontrolę chorób.
+b: Edukacja zdrowotna przekazuje wiedzę i kształtuje zachowania, ale nie obejmuje zorganizowanych działań całego społeczeństwa.
+c: Wychowanie zdrowotne dotyczy kształtowania postaw jednostek, głównie dzieci, a nie zorganizowanych wysiłków społeczeństwa.
+e: Analfabetyzm zdrowotny to brak kompetencji zdrowotnych, a walka z nim jest celem edukacji, nie definicją dziedziny.
+PUŁAPKA: Słowo „promowania” w definicji kusi wyborem promocji zdrowia; rozstrzyga zakres „nauka i sztuka zapobiegania” oraz „zorganizowane wysiłki społeczeństwa”.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 3 ust. 1] „Zadania z zakresu zdrowia publicznego realizują, współdziałając ze sobą, organy administracji rządowej”
+dowód-www: [https://www.dph.ncdhhs.gov/programs/oral-health/about-nc-oral-health/dental-public-health-your-community] „Dental public health is the science and art of preventing and controlling dental diseases”
+pewność: 3
+---
+ID: CEM-ZPU1-043
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: a
+ZASADA: DALY to lata życia skorygowane niepełnosprawnością: suma lat utraconych przez przedwczesny zgon i lat przeżytych z chorobą.
+WYJAŚNIENIE:
+**DALY** (disability-adjusted life years) to lata życia skorygowane o niepełnosprawność. Wskaźnik sumuje **YLL** (lata utracone z powodu przedwczesnego zgonu) i **YLD** (lata przeżyte z niepełnosprawnością); 1 DALY to jeden utracony rok życia w zdrowiu.
+
+DALY jest podstawową miarą globalnego obciążenia chorobami (GBD). Pozwala porównać choroby rzadko zabijające, jak choroby jamy ustnej, z chorobami o wysokiej umieralności.
+PIVOT: b | QALY koryguje lata życia o jakość i służy ocenie efektów interwencji
+DLACZEGO-NIE:
+b: Lata życia skorygowane o jakość to QALY, stosowane w ekonomice zdrowia do oceny efektów interwencji.
+c: Lata życia w zdrowiu to HLY, wskaźnik Eurostatu, a nie miara obciążenia chorobami.
+d: Przeciętne dalsze trwanie życia w zdrowiu to HALE lub HLY, czyli miara pozytywna, a nie lata utracone.
+e: Potencjalne utracone lata życia to PYLL, uwzględniające wyłącznie przedwczesne zgony bez niepełnosprawności.
+PUŁAPKA: DALY i QALY różnią się jedną literą: DALY liczy lata utracone przez chorobę, QALY lata zyskane przy uwzględnieniu jakości.
+KONTRAST:
+| Cecha | DALY | QALY |
+|---|---|---|
+| Skorygowane o | niepełnosprawność | jakość życia |
+| Zastosowanie | obciążenie chorobami (GBD) | ekonomika zdrowia, HTA |
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 1] „monitorowanie i ocenę stanu zdrowia społeczeństwa, zagrożeń zdrowia oraz jakości życia”
+dowód-www: [https://en.wikipedia.org/wiki/Disability-adjusted_life_year] „One DALY, therefore, is equal to one year of healthy life lost.”
+pewność: 3
+uwaga: Dowód lokalny osadza miary obciążenia chorobami w zadaniu monitorowania stanu zdrowia; definicję DALY potwierdza źródło www.
+---
+ID: CEM-ZPU1-044
+TEMAT: ZPU-01
+TYP: T-OCEN
+KLUCZ: d
+ZASADA: Szkodliwe czynniki fizyczne w pracy to m.in. hałas, wibracja, promieniowanie elektromagnetyczne i jonizujące.
+WYJAŚNIENIE: Czynniki środowiska pracy dzieli się na fizyczne, chemiczne, biologiczne i psychospołeczne; fizyczne to tylko hałas, wibracja oraz oba rodzaje promieniowania.
+STWIERDZENIA:
+1 | P | Hałas i wibracja | Hałas i drgania mechaniczne to klasyczne czynniki fizyczne środowiska pracy, objęte dyrektywami o czynnikach fizycznych.
+2 | F | Monotonna praca wymagająca skupienia | Monotonia i obciążenie uwagi to czynniki psychospołeczne (uciążliwości), a nie fizyczne. | Monotonna praca to czynnik psychospołeczny środowiska pracy.
+3 | P | Promieniowanie elektromagnetyczne | Pola i promieniowanie elektromagnetyczne (np. radiowe, mikrofalowe) należą do czynników fizycznych.
+4 | F | Praca pod presją czasu (stres) | Stres zawodowy wynika z organizacji pracy i jest czynnikiem psychospołecznym, nie fizycznym. | Praca pod presją czasu to psychospołeczny czynnik ryzyka.
+5 | F | Praca zmianowa | Praca zmianowa i dyżury to czynnik organizacyjny zaburzający rytm dobowy, a nie czynnik fizyczny. | Praca zmianowa to czynnik organizacyjny (psychospołeczny).
+6 | P | Promieniowanie jonizujące | Promieniowanie jonizujące, np. z aparatów RTG w stomatologii, jest czynnikiem fizycznym, przed którym pracodawca chroni pracowników.
+7 | F | Mikroorganizmy roślinne i zwierzęce | Mikroorganizmy to szkodliwe czynniki biologiczne, a nie fizyczne. | Mikroorganizmy roślinne i zwierzęce to czynniki biologiczne.
+PIVOT: 7 | mikroorganizmy są czynnikiem biologicznym, choć występują w środowisku pracy obok fizycznych
+PUŁAPKA: Stres i praca zmianowa obciążają organizm, ale należą do czynników psychospołecznych i organizacyjnych, nie fizycznych.
+PROJEKT:
+dowód: [kodeks_pracy__2023 odnośnik 1 pkt 29] „narażenia pracowników na ryzyko spowodowane czynnikami fizycznymi (wibracji) (szesnasta dyrektywa szczegółowa”
+dowód: [kodeks_pracy__2023 art. 223 § 1] „Pracodawca jest obowiązany chronić pracowników przed promieniowaniem jonizującym, pochodzącym ze źródeł sztucznych i naturalnych”
+dowód: [kodeks_pracy__2023 odnośnik 1 pkt 27] „ochrony pracowników przed ryzykiem związanym z narażeniem na działanie czynników biologicznych w miejscu pracy”
+wiedza-ogólna: promieniowanie elektromagnetyczne jako czynnik fizyczny środowiska pracy
+pewność: 3
+---

@@ -1,0 +1,273 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER03-001
+
+Periodontometr WHO 621 używany do wyznaczania wskaźnika CPITN ma kulkę zakończeniową o średnicy oraz czarny odcinek skalujący obejmujący zakres odpowiednio:
+
+A. 0,5 mm oraz od 2,5 do 4,5 mm
+B. 0,5 mm oraz od 3,0 do 5,0 mm
+C. 0,5 mm oraz od 3,5 do 5,5 mm
+D. 1,0 mm oraz od 3,5 do 5,5 mm
+E. 1,0 mm oraz od 4,0 do 6,0 mm
+
+### PER03-002
+
+Oceń poprawność stwierdzeń dotyczących zasad wyznaczania wskaźnika CPITN:
+
+1) Sekstanty wyznacza się z pominięciem trzecich zębów trzonowych.
+2) Sekstant poddaje się badaniu, jeżeli pozostał w nim przynajmniej jeden ząb niewymagający usunięcia.
+3) Kod 4 odpowiada kieszonce głębszej niż 5,5 mm, przy której cały czarny odcinek sondy chowa się pod brzegiem dziąsłowym.
+4) Dla każdego sekstantu rejestruje się najwyższy uzyskany kod.
+5) Kod 3 przypisuje się przy obecności kamienia naddziąsłowego i głębokości kieszonki nieprzekraczającej 3 mm.
+
+A. 1, 2, 3 i 4
+B. 1, 2 i 4
+C. 1, 3 i 5
+D. 1, 3 i 4
+E. 4 i 5
+
+### PER03-003
+
+Który opis ograniczenia wskaźnika CPITN w epidemiologicznej ocenie stanu przyzębia jest prawidłowy?
+
+A. Wskaźnik niedoszacowuje występowanie periodontopatii u osób młodych, a przeszacowuje je u osób starszych
+B. Wskaźnik przeszacowuje występowanie periodontopatii u osób młodych, a niedoszacowuje je u osób starszych
+C. Wskaźnik pomija krwawienie po zgłębnikowaniu, przez co nie odróżnia osób zdrowych periodontologicznie od chorych
+D. Wskaźnik pozostaje niewrażliwy na ekstrakcje zębów, dzięki czemu dobrze służy porównaniom populacji seniorów
+E. Wskaźnik uwzględnia kliniczne położenie przyczepu, brakuje mu natomiast wartości prognostycznej
+
+### PER03-004
+
+Definiowanie zapalenia przyzębia w badaniu epidemiologicznym wyłącznie na podstawie pomiaru głębokości kieszonek i krwawienia po zgłębnikowaniu nie jest właściwe, ponieważ:
+
+A. kieszonki mogą się pogłębiać bez zmian położenia przyczepu, zwłaszcza u osób młodych
+B. histologicznym wyznacznikiem zapalenia przyzębia jest utrata przyczepu nabłonkowego powyżej granicy szkliwno-cementowej
+C. pomiarowa głębokość kieszonki odzwierciedla zakres przebytej destrukcji tkanek aparatu zawieszeniowego zęba
+D. krwawienie po zgłębnikowaniu pojawia się dopiero po przekroczeniu głębokości kieszonki wynoszącej 6 mm
+E. pogłębianie kieszonek bez utraty przyczepu obserwuje się głównie u osób w podeszłym wieku
+
+### PER03-005
+
+Zespół planujący narodowe badanie epidemiologiczne stanu przyzębia chce zastosować protokół pomiarowy uznawany za złoty standard. Liczba badanych zębów, liczba punktów pomiarowych na ząb oraz łączna liczba miejsc u osoby z pełnym uzębieniem wynoszą odpowiednio:
+
+A. 6 zębów wskaźnikowych, 4 punkty i 24 miejsca
+B. 14 zębów, 4 punkty i 56 miejsc
+C. 28 zębów, 3 punkty i 84 miejsca
+D. 28 zębów, 4 punkty i 112 miejsc
+E. 28 zębów, 6 punktów i 168 miejsc
+
+### PER03-006
+
+Oceń poprawność stwierdzeń dotyczących pomiaru głębokości kieszonek i klinicznego położenia przyczepu w badaniu epidemiologicznym:
+
+1) Kliniczne położenie przyczepu wyznacza się z pomiarowej głębokości kieszonki oraz odległości między brzegiem dziąsła a granicą szkliwno-cementową.
+2) Do pomiarów głębokości kieszonek i położenia przyczepu rekomendowany jest periodontometr WHO 621 zakończony kulką o średnicy 0,5 mm.
+3) Posługiwanie się tak zwanymi zębami wskaźnikowymi zaniża chorobowość zapalenia przyzębia i zawyża jego rozległość.
+4) Histologicznym wyznacznikiem zapalenia przyzębia jest uszkodzenie i utrata przyczepu łącznotkankowego poniżej granicy szkliwno-cementowej.
+5) Częściowe protokoły badania obejmujące cztery miejsca międzyzębowe w dwóch losowo wybranych kwadrantach zniekształcają obraz chorobowości i zaawansowania choroby.
+
+A. 1, 2, 3 i 5
+B. 4 i 5
+C. 2, 3, 4 i 5
+D. tylko 2
+E. 1, 3, 4 i 5
+
+### PER03-007
+
+Oceń poprawność stwierdzeń dotyczących definicji zapalenia przyzębia rekomendowanych przez CDC i AAP:
+
+1) Ciężkie zapalenie przyzębia rozpoznaje się już przy jednym miejscu z klinicznym położeniem przyczepu wynoszącym co najmniej 6 mm.
+2) Rozpoznanie ciężkiego zapalenia przyzębia wymaga dodatkowo przynajmniej jednego miejsca międzyzębowego z głębokością kieszonki co najmniej 5 mm.
+3) Umiarkowane zapalenie przyzębia wymaga stwierdzenia przynajmniej dwóch miejsc z klinicznym położeniem przyczepu co najmniej 6 mm.
+4) Definicja łagodnego zapalenia przyzębia stała się epidemiologiczną definicją periodontitis.
+5) Całkowite zapalenie przyzębia obejmuje postać umiarkowaną i ciężką, z pominięciem postaci łagodnej.
+
+A. 2 i 4
+B. 2, 3, 4 i 5
+C. 1 i 4
+D. 2, 3 i 4
+E. 3 i 5
+
+### PER03-008
+
+Do klasycznych periopatogenów zalicza się:
+
+A. Porphyromonas gingivalis, Tannerella forsythia i Filifactor alocis
+B. Porphyromonas gingivalis, Campylobacter rectus i Treponema denticola
+C. Porphyromonas gingivalis, Treponema denticola i Aggregatibacter actinomycetemcomitans
+D. Tannerella forsythia, Aggregatibacter actinomycetemcomitans i Methanobrevibacter oralis
+E. Treponema denticola, Peptoanaerobacter stomatis i Fusobacterium nucleatum
+
+### PER03-009
+
+Pacjent palący od dwudziestu lat pyta, jak zerwanie z nałogiem wpłynie na stan jego przyzębia. Zaprzestanie palenia tytoniu:
+
+A. nie zmienia ryzyka wystąpienia zapalenia przyzębia, poprawia natomiast wykładniki kliniczne po leczeniu
+B. zmniejsza ryzyko wystąpienia zapalenia przyzębia o około 14%
+C. zmniejsza ryzyko wystąpienia zapalenia przyzębia o około 34%
+D. zmniejsza ryzyko wystąpienia zapalenia przyzębia o około 50%
+E. zmniejsza ryzyko wystąpienia zapalenia przyzębia o około 80%
+
+### PER03-010
+
+Zależność między wiekiem a chorobowością zapalenia przyzębia tłumaczą dwie hipotezy. Który ich opis jest prawidłowy?
+
+A. Hipoteza kumulacyjna wiąże podatność z mniejszą reaktywnością limfocytów, a hipoteza immunostarzenia z nakładaniem się ekspozycji na inne czynniki ryzyka
+B. Hipoteza kumulacyjna zakłada nakładanie się ekspozycji na inne czynniki ryzyka, a hipoteza immunostarzenia mniejszą reaktywność limfocytów
+C. Obie hipotezy opisują dysregulację wrodzonej odpowiedzi immunologicznej i różnią się tempem narastania zmian w przyzębiu
+D. Hipoteza immunostarzenia tłumaczy ujawnianie się fenotypu zapaleń przyzębia o najszybszej progresji przed 30. rokiem życia
+E. Obie hipotezy przestają obowiązywać po 65. roku życia, ponieważ powyżej tego wieku utrata przyczepu nie narasta
+
+### PER03-011
+
+Oceń poprawność stwierdzeń dotyczących czynników ryzyka zapalenia przyzębia:
+
+1) Czynnik ryzyka jest cechą, która sama w sobie wystarcza do wywołania choroby.
+2) Do niemodyfikowalnych czynników ryzyka zapalenia przyzębia należą wiek, płeć i uwarunkowania genetyczne.
+3) Zespół uzależnienia od tytoniu zalicza się do modyfikowalnych czynników ryzyka zapalenia przyzębia.
+4) Status socjalno-ekonomiczny jest niemodyfikowalnym czynnikiem ryzyka zapalenia przyzębia.
+5) Pierwszy zestaw czynników ryzyka zapalenia przyzębia zaproponował Genco w 1994 roku.
+
+A. 2 i 3
+B. 2, 3 i 5
+C. 2, 3 i 4
+D. tylko 5
+E. 1, 3 i 4
+
+### PER03-012
+
+Prawidłowy podział czynników związanych z zapaleniem okołowszczepowym przedstawia się następująco:
+
+A. czynniki ryzyka: nikotynizm, cukrzyca i brak kontroli biofilmu; wskaźniki ryzyka: przebyte zapalenie przyzębia i brak zrogowaciałej błony śluzowej
+B. czynniki ryzyka: przebyte zapalenie przyzębia, cukrzyca i brak zrogowaciałej błony śluzowej; wskaźniki ryzyka: nikotynizm i brak kontroli biofilmu
+C. czynniki ryzyka: przebyte zapalenie przyzębia, nikotynizm i brak kontroli biofilmu; wskaźniki ryzyka: cukrzyca i brak zrogowaciałej błony śluzowej
+D. czynniki ryzyka: przebyte zapalenie przyzębia, brak kontroli biofilmu i cukrzyca; wskaźniki ryzyka: nikotynizm i brak zrogowaciałej błony śluzowej
+E. czynniki ryzyka: brak kontroli biofilmu, nikotynizm i brak zrogowaciałej błony śluzowej; wskaźniki ryzyka: przebyte zapalenie przyzębia i cukrzyca
+
+### PER03-013
+
+U kobiety z rozpoznaną osteoporozą ryzyko chorobowości zapalenia przyzębia jest w porównaniu z kobietami o prawidłowej gęstości kości większe o około:
+
+A. 14%
+B. 34%
+C. 70%
+D. 86%
+E. 282%
+
+### PER03-014
+
+Mechanizmem oddziaływania nikotynizmu na przebieg periodontopatii nie jest:
+
+A. działanie immunosupresyjne z hamowaniem wydzielania IL-1 i IL-6
+B. nasilenie krwawienia dziąsłowego wskutek rozszerzenia naczyń dziąsłowych
+C. zmiana profilu mikrobiologicznego stymulująca wzrost periopatogenów
+D. nasilenie osteoklastogenezy kości wyrostka zębodołowego
+E. stymulacja aktywności proteolitycznej i kolagenolitycznej z jednoczesnym upośledzeniem gojenia
+
+### PER03-015
+
+Który opis relacji między wskaźnikiem CPITN a wskaźnikiem CPI jest prawidłowy?
+
+A. CPI powstał przez uzupełnienie CPITN o ocenę klinicznego położenia przyczepu
+B. CPI i CPITN to dwie nazwy tego samego wskaźnika, stosowane w różnych okresach badań epidemiologicznych
+C. W CPI odrzucono łączenie objawów klinicznych z planowaniem działań profilaktyczno-leczniczych
+D. CPI zastąpił CPITN, ponieważ wprowadził sześć punktów pomiarowych na ząb
+E. CPI stosuje się obecnie po to, aby odejść od porównań z badaniami wcześniejszymi
+
+### PER03-016
+
+Cechą związku zapalenia przyzębia z cukrzycą nie jest:
+
+A. obukierunkowy charakter zależności między obiema chorobami
+B. zwiększenie ryzyka zapalenia przyzębia o 86% w cukrzycy niekontrolowanej
+C. wyraźny wpływ cukrzycy na kliniczne położenie przyczepu i głębokość kieszonek
+D. upośledzenie chemotaksji i fagocytozy neutrofilów jako postulowany mechanizm zależności
+E. istotne zwiększenie rozległości zapalenia przyzębia u osób z cukrzycą
+
+### PER03-017
+
+Oceń poprawność stwierdzeń dotyczących czynników i wskaźników ryzyka zapalenia okołowszczepowego:
+
+1) Przebyte zapalenie przyzębia zwiększa ryzyko zapalenia okołowszczepowego ponad pięciokrotnie.
+2) Cukrzyca zwiększa ryzyko wystąpienia zapalenia okołowszczepowego około pięciokrotnie.
+3) U osób uzależnionych od nikotyny ryzyko rozpoznania zapalenia okołowszczepowego jest o 70% wyższe.
+4) Metaanaliza badań kohortowych wykazała istotny wpływ cukrzycy na utratę implantów.
+5) Wpływ braku zrogowaciałej błony śluzowej wokół implantu potwierdzono w trzech badaniach przekrojowych.
+
+A. 1, 2, 3 i 5
+B. 3 i 5
+C. 2, 4 i 5
+D. 1 i 3
+E. 1 i 2
+
+### PER03-018
+
+Oceń poprawność stwierdzeń dotyczących wpływu zespołu uzależnienia od tytoniu na przyzębie:
+
+1) Nikotynizm zwiększa ryzyko powstania zapalenia przyzębia od 20 do 85%.
+2) Bierne palenie ponad dwukrotnie zwiększa ryzyko progresji zapalenia przyzębia.
+3) Po zaprzestaniu palenia podwyższone ryzyko utraty zębów zanika w ciągu około 2 lat.
+4) Palenie ponad 15 papierosów dziennie zwiększa ryzyko utraty zębów u mężczyzn ponad trzykrotnie.
+5) Całkowita eradykacja uzależnienia od tytoniu obniżyłaby chorobowość zapalenia przyzębia o 14%.
+
+A. 2, 4 i 5
+B. 1, 4 i 5
+C. 3, 4 i 5
+D. tylko 5
+E. 2 i 4
+
+### PER03-019
+
+Oceń poprawność stwierdzeń dotyczących ciężkiego zapalenia przyzębia jako choroby społecznej:
+
+1) Chorobowość ciężkiego zapalenia przyzębia osiąga maksimum pomiędzy 40. a 44. rokiem życia.
+2) Ciężkie zapalenie przyzębia rozpoznaje się przy kieszonkach przynajmniej 6 mm, kodzie CPI 4 albo utracie przyczepu większej niż 6 mm.
+3) Wzrost globalnej chorobowości ciężkiego zapalenia przyzębia zaznacza się po 15. roku życia.
+4) Do społecznych chorób jamy ustnej zalicza się nieleczoną próchnicę, ciężkie zapalenia przyzębia i bezzębie.
+5) Największą liczbę przypadków ciężkiego zapalenia przyzębia notuje się w krajach najbiedniejszych.
+
+A. 3 i 4
+B. 3, 4 i 5
+C. 1, 4 i 5
+D. 2, 3 i 4
+E. tylko 3
+
+### PER03-020
+
+Czynnik ryzyka w rozumieniu epidemiologicznym:
+
+A. bywa warunkiem koniecznym, ale sam nie wystarcza do wywołania choroby
+B. jest warunkiem zarówno koniecznym, jak i wystarczającym do wywołania choroby
+C. obejmuje ekspozycje środowiskowe, z pominięciem cech wrodzonych i cech stylu życia
+D. zwiększa prawdopodobieństwo niekorzystnego efektu zdrowotnego i nie odnosi się do efektów korzystnych
+E. pokrywa się znaczeniowo z przyczyną choroby i bywa stosowany z tym pojęciem zamiennie

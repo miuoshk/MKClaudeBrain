@@ -1,0 +1,125 @@
+ID: ORT05-044
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Głównym objawem morfologicznym zgryzu otwartego częściowego bocznego jest:
+
+A. skrócenie bocznych części wyrostka zębodołowego
+B. skrócenie przedniego wyrostka zębodołowego szczęki
+C. rozchylenie podstaw szczęk z odgięciem trzonu żuchwy
+D. nadmierny pionowy wzrost przedniej części wyrostka
+E. zahamowanie poprzecznego wzrostu podstawy szczęki
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W zgryzie otwartym częściowym **bocznym** za skrócenie **bocznych części wyrostka zębodołowego** odpowiada wpychanie języka lub ssanie policzków — szpara niedogryzowa może wtedy występować po jednej lub po obu stronach łuków, a rysy twarzy pozostają niezmienione. Skrócenie **przedniego** wyrostka zębodołowego szczęki, czasem wraz z częścią zębodołową żuchwy, cechuje postać częściową **przednią**; rozchylenie podstaw z odgięciem trzonu — postać **całkowitą**. Nadmierny pionowy wzrost przedniej części wyrostka to natomiast mechanizm **nadzgryzu**, czyli zaburzenia w przeciwnym kierunku pionowym.
+
+PROJEKT:
+encja: mechanizm zgryzu otwartego częściowego bocznego
+dowód: [6.4] za przyczynę skrócenia bocznych części wyrostka zębodołowego
+A: KLUCZ
+B: mutacja=lokalizacja | kotwica=prawdziwy mechanizm, ale postaci przedniej | granica=dotyczy odcinka przedniego
+C: mutacja=zasięg wady | kotwica=prawdziwy mechanizm, ale postaci całkowitej | granica=to wada gnatyczna, nie zębodołowa
+D: mutacja=kierunek wzrostu | kotwica=również dotyczy wyrostka zębodołowego | granica=to mechanizm nadzgryzu
+E: mutacja=płaszczyzna | kotwica=zahamowanie wzrostu jest realnym mechanizmem | granica=dotyczy wymiaru poprzecznego
+
+---
+
+ID: ORT05-045
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena zgryzu otwartego całkowitego jest nieprawidłowa?
+
+A. czynność odgryzania jest uniemożliwiona
+B. wymowa jest zawsze zaburzona
+C. rysy twarzy pozostają niezmienione
+D. główną przyczyną jest krzywica
+E. w cięższych przypadkach w zwarciu stykają się jedynie ostatnie zęby trzonowe
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Niezmienione rysy twarzy cechują postacie **częściowe** zgryzu otwartego, dotyczące przedniego odcinka szczęk. W postaci **całkowitej**, będącej rozległą wadą **gnatyczną**, w rysach twarzy zauważalne jest **wydłużenie odcinka szczękowego**, wargi mogą być wiotkie, a górna skrócona. Czynność żucia jest znacznie upośledzona, **odgryzanie uniemożliwione**, a wymowa **zawsze** zaburzona — to trzy cechy odróżniające tę postać od częściowych, w których zaburzenia są ograniczone. Przyczyną jest przede wszystkim **krzywica**, a wada występuje też w niektórych endokrynopatiach i zespołach genetycznie uwarunkowanych.
+
+PROJEKT:
+encja: zgryz otwarty całkowity
+dowód: [6.4] W rysach twarzy zauważalne jest wydłużenie odcinka szczękowego
+A: mutacja=przynależność | kotwica=skrajne upośledzenie budzi wątpliwość | granica=wprost opisane w źródle
+B: mutacja=przynależność | kotwica=kwantyfikator „zawsze” budzi ostrożność | granica=źródło używa tego samego określenia
+C: KLUCZ
+D: mutacja=przynależność | kotwica=krzywica kojarzy się z innymi wadami | granica=wskazana jako główna przyczyna
+E: mutacja=przynależność | kotwica=obraz skrajny, rzadko spotykany | granica=opisany dla cięższych przypadków
+
+---
+
+ID: ORT05-046
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących nieprawidłowości wielkości zębów:
+
+1) wielkozębie najczęściej dotyczy zębów siecznych przyśrodkowych górnych
+2) małozębie przeważnie dotyczy siecznych bocznych górnych i trzecich trzonowych
+3) uogólnione małozębie cechują szpary między wszystkimi zębami
+4) ustalono międzynarodowe normy wielkości zębów
+5) małozębie występuje często w zespole Downa i dysplazji ektodermalnej
+
+A. 1, 2, 3 i 5
+B. 2, 3 i 4
+C. 1 i 4
+D. tylko 4
+E. 1, 2, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Wielkozębie** dotyczy najczęściej zębów siecznych **przyśrodkowych górnych**, nadmiernie dużych w stosunku do pozostałego uzębienia, a **małozębie** — siecznych **bocznych górnych** i trzecich trzonowych. Uogólnione małozębie cechują **szpary między wszystkimi zębami**, a występuje ono często w **zespole Downa** i **dysplazji ektodermalnej**. Fałszywe jest twierdzenie o normach: **nie ustalono** norm dotyczących wielkości zębów, dlatego za wielkozębie uogólnione zwykło się uważać zęby nieproporcjonalnie duże w relacji do **podstaw szczęk** — ocena pozostaje więc względna, a nie oparta na wartościach bezwzględnych.
+
+PROJEKT:
+encja: wielkozębie i małozębie
+prawda: 1, 2, 3, 5
+fałsz: 4 — nie ustalono norm dotyczących wielkości zębów, ocena jest względna wobec podstaw szczęk
+dowód: [6.9.1] Ponieważ nie ustalono norm dotyczących wielkości zębów
+A: KLUCZ
+B: mutacja=podmiana pozycji 1, 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=norm wielkości zębów nie ustalono
+C: mutacja=podmiana pozycji 2, 3, 5 na 4 | kotwica=zachowuje prawdziwą pozycję o wielkozębiu | granica=norm wielkości zębów nie ustalono
+D: mutacja=podmiana pozycji 1, 2, 3, 5 na 4 | kotwica=skrajność bywa kluczem | granica=cztery pozostałe pozycje są prawdziwe
+E: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=norm wielkości zębów nie ustalono
+
+---
+
+ID: ORT05-047
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dziewczynka 9 lat, w wieku 3 lat przebyła uraz zębów mlecznych z wtłoczeniem górnego siekacza. Obecnie na zdjęciu radiologicznym wyrzynającego się stałego siekacza przyśrodkowego widoczna jest deformacja korzenia. Przyczyną tej deformacji jest:
+
+A. mechaniczne uszkodzenie zawiązka przez wbity korzeń zęba mlecznego
+B. genetycznie uwarunkowana wada budowy korzenia
+C. nadmierna długość korzenia typowa dla zębów siecznych
+D. reinkluzja zęba mlecznego z ankylozą
+E. zaburzenie mineralizacji w przebiegu przebytej krzywicy
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Zagięcie korzenia** obserwuje się głównie w zębach siecznych, przeważnie przyśrodkowych górnych, i powstaje na tle **mechanicznego uszkodzenia zawiązka**. Do urazu dochodzi najczęściej w wieku **2–5 lat**, a **wbity korzeń zęba mlecznego** uszkadza zawiązek zęba stałego, powodując jego różne deformacje — wiek urazu i lokalizacja w opisie pasują do tego mechanizmu dokładnie. Inne wady budowy korzeni, takie jak nadmierna długość (kły górne), zmniejszona długość czy zmieniona liczba korzeni, są na ogół uwarunkowane **genetycznie** i nie wiążą się z urazem. Reinkluzja dotyczy natomiast zębów **trzonowych mlecznych**.
+
+PROJEKT:
+encja: zagięcie korzenia po urazie zawiązka
+dowód: [6.9.1] uszkodzenia zawiązka zębowego. Do urazu dochodzi najczęściej w wieku
+A: KLUCZ
+B: mutacja=etiologia | kotwica=inne wady korzeni faktycznie są genetyczne | granica=zagięcie powstaje po urazie zawiązka
+C: mutacja=jednostka | kotwica=nadmierna długość to realna wada korzenia | granica=dotyczy kłów górnych i jest genetyczna
+D: mutacja=jednostka | kotwica=również następstwo urazu zęba mlecznego | granica=dotyczy trzonowców mlecznych
+E: mutacja=etiologia | kotwica=krzywica zaburza mineralizację | granica=deformacja wynika z urazu mechanicznego

@@ -1,0 +1,155 @@
+ID: ZAC09-025
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Zależność między znaczeniem porannego a wieczornego szczotkowania zębów,
+wynikająca z rytmu ekspozycji na płytkę nazębną, przedstawia się
+następująco:
+
+A. ranne czyszczenie ma większe znaczenie dla estetyki, a wieczorne — podstawowe znaczenie profilaktyczne
+B. ranne czyszczenie ma większe znaczenie profilaktyczne, a wieczorne — jedynie estetyczne
+C. tylko poranne szczotkowanie jest konieczne, wieczorne można pominąć bez konsekwencji profilaktycznych
+D. tylko wieczorne szczotkowanie jest konieczne, poranne ma znaczenie wyłącznie towarzyskie i nie wpływa na stan uzębienia
+E. oba momenty szczotkowania mają identyczne znaczenie profilaktyczne i estetyczne, więc ich kolejność jest obojętna
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Ranne czyszczenie zębów ma większe znaczenie **estetyczne**, natomiast
+wieczorne, przed snem, ma **podstawowe znaczenie profilaktyczne** — usuwa
+płytkę nagromadzoną w ciągu dnia przed wielogodzinną przerwą nocną bez
+oczyszczania. Odwrócenie tych ról jest błędne, podobnie jak całkowite
+pominięcie któregokolwiek z momentów albo zrównanie ich znaczenia — źródło
+wyraźnie różnicuje funkcje obu szczotkowań, nie traktuje ich zamiennie.
+
+PROJEKT:
+encja: role porannego i wieczornego szczotkowania zębów (9.4)
+dowód: [9.4] "Ranne czyszczenie ma większe znaczenie dla estetyki człowieka, a wieczorne, przed spaniem, ma podstawowe znaczenie profilaktyczne."
+A: KLUCZ
+B: mutacja=kierunek, odwrócenie ról porannego i wieczornego czyszczenia | kotwica=oba momenty faktycznie mają różne, nazwane funkcje | granica=[9.4] to poranne jest głównie estetyczne, wieczorne — profilaktyczne
+C: mutacja=zakres, fałszywe pominięcie wieczornego szczotkowania | kotwica=poranne czyszczenie faktycznie ma realne znaczenie | granica=[9.4] wieczorne ma podstawowe znaczenie profilaktyczne, nie jest zbędne
+D: mutacja=zakres, fałszywe pominięcie porannego szczotkowania i jego roli | kotwica=wieczorne czyszczenie faktycznie ma znaczenie profilaktyczne | granica=[9.4] poranne ma realne znaczenie estetyczne, nie „wyłącznie towarzyskie”
+E: mutacja=charakter-relacji, fałszywe zrównanie obu funkcji | kotwica=oba momenty dotyczą tej samej czynności | granica=[9.4] funkcje są zróżnicowane — estetyczna i profilaktyczna, nie identyczne
+
+---
+
+ID: ZAC09-026
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących metod i przyborów higienicznych:
+
+1) Metoda Fonesa polega na wykonywaniu szczoteczką ruchów obrotowo-wymiatających.
+2) Guma do żucia nigdy nie zawiera fluoru ani ksylitolu.
+3) Kamień poddziąsłowy jest słabiej przymocowany do zęba niż kamień naddziąsłowy.
+4) Zapobieganie próchnicy zbiorowe wymaga aktywnego, systematycznego udziału mieszkańców po jego wdrożeniu.
+5) Szczoteczki twarde mają średnicę włosia wynoszącą ok. 0,30 mm.
+
+A. wszystkie wymienione
+B. tylko 5
+C. tylko 3
+D. 1, 2 i 5
+E. tylko 2
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Prawdziwe jest tylko jedno stwierdzenie: średnica włosia szczoteczek
+twardych wynosząca ok. 0,30 mm. Metoda Fonesa polega na ruchach
+**okrężnych**, nie obrotowo-wymiatających — to opis metody roll. Guma do
+żucia **może** zawierać fluor lub ksylitol, więc „nigdy” jest fałszem.
+Kamień **poddziąsłowy** jest **mocniej**, nie słabiej, zazębiony niż
+naddziąsłowy. Zapobieganie zbiorowe jest metodą **biernego** działania i
+nie wymaga aktywnego udziału mieszkańców po wdrożeniu.
+
+PROJEKT:
+encja: przegląd metod i faktów z higieny jamy ustnej (9.2, 9.4)
+dowód: [9.4] "Szczoteczki twarde mają średnicę włosia wynoszącą ok. 0,30 mm"
+prawda: 5
+fałsz: 1 — [9.4] "W metodzie ruchów okrężnych Fonesa przy lekko rozwartych łukach zębowych ustawia się szczoteczkę pod kątem 90° do powierzchni policzkowych ostatnich zębów i drobnymi ruchami okrężnymi szczotkuje się powierzchnie policzkowe zębów górnych i dolnych."; 2 — [9.4] "Może ona dodatkowo zawierać fluor lub inne związki hamujące próchnicę, np. ksylitol lub sorbitol"; 3 — [9.4] "złogi poddziąsłowe są mocniej zazębione w mikroskopijnych przestrzeniach powierzchni cementu korzeniowego"; 4 — [9.2] "W przypadku zapobiegania masowego nie jest już potem potrzebny aktywny udział mieszkańców. Jest to zatem metoda profilaktyki biernej."
+A: mutacja=dodanie pozycji 1, 2, 3, 4 | kotwica=pozycja 5 sama w sobie jest prawdziwa | granica=pozycje 1–4 fałszywe wobec cytatów w wierszu fałsz
+B: KLUCZ
+C: mutacja=podmiana pozycji 5 na 3 | kotwica=pozycja 3 brzmi jak realny, konkretny szczegół techniczny | granica=pozycja 3 fałszywa — kierunek odwrócony, wobec cytatu w wierszu fałsz
+D: mutacja=dodanie pozycji 1, 2 | kotwica=pozycja 5 zostaje, więc kombinacja brzmi wiarygodnie | granica=pozycje 1 i 2 fałszywe wobec cytatów w wierszu fałsz
+E: mutacja=podmiana pozycji 5 na 2 | kotwica=pozycja 2 brzmi jak stanowcze, zapamiętywalne stwierdzenie | granica=pozycja 2 fałszywa wobec cytatu w wierszu fałsz
+
+---
+
+ID: ZAC09-027
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Pacjent zgłasza się z silnym stanem zapalnym dziąseł — obrzękiem, bólem i
+krwawieniem przy szczotkowaniu. Zalecanym postępowaniem higienicznym jest:
+
+A. metoda Bassa z twardą szczoteczką, w celu dokładnego usunięcia płytki mimo krwawienia
+B. łączne zastosowanie metod Fonesa i roll, jak przy zdrowym przyzębiu
+C. metoda Stillmana z wykałaczką i stymulatorem dziąsłowym, jak przy niewielkich recesjach
+D. metoda roll lub Bassa ze szczoteczką elektryczną pod nadzorem, jak u niepełnosprawnych ze zdrowymi dziąsłami
+E. metoda roll z miękką szczoteczką oraz płukanka chlorheksydynowa 0,1 lub 0,2% przez kilka dni, wraz z hydroterapią
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Przy **silnym stanie zapalnym dziąseł** (obrzęk, ból, krwawienie) tabela
+zaleceń wskazuje metodę **roll z miękką szczoteczką**, uzupełnioną
+**płukanką chlorheksydynową** 0,1 lub 0,2% przez kilka dni oraz
+hydroterapią. Twarda szczoteczka i metoda Bassa mimo bólu są
+przeciwwskazane w ostrym stanie zapalnym. Łączenie Fonesa i roll dotyczy
+przyzębia **zdrowego**, Stillman z wykałaczką — **niewielkich recesji**, a
+szczoteczka elektryczna pod nadzorem — **zdrowych dziąseł** u
+niepełnosprawnych, żadne z tych rozpoznań nie pasuje do opisanego
+przypadku.
+
+PROJEKT:
+encja: dobór metody higienicznej przy silnym stanie zapalnym dziąseł (tab. 9.1)
+dowód: [9.4] "Silny stan zapalny dziąseł (obrzęk, ból, krwawienie) | Roll – miękka szczoteczka | Płukanka chlorheksydynowa 0,1 lub 0,2% przez kilka dni, hydroterapia"
+A: mutacja=wskazanie, ignorowanie przeciwwskazania do twardej szczoteczki | kotwica=metoda Bassa jest realną metodą z tabeli | granica=[9.4] przy stanie zapalnym wskazana jest miękka szczoteczka, nie twarda
+B: mutacja=wskazanie, podmiana na zdrowe przyzębie | kotwica=Fonesa i roll to realne, łączone metody z tabeli | granica=[9.4] "Przy zdrowym przyzębiu skuteczne jest łączne zastosowanie metod Fonesa i wymiatania (roll)." — inny stan niż zapalenie
+C: mutacja=wskazanie, podmiana na niewielkie recesje | kotwica=Stillmana i wykałaczka to realne elementy tabeli | granica=[9.4] "Recesje dziąseł niewielkiego stopnia | Stillmana, Bassa lub łącznie | Wykałaczka, stymulator dziąsłowy, hydroterapia" — inny stan niż zapalenie
+D: mutacja=wskazanie, podmiana na zdrowe dziąsła u niepełnosprawnych | kotwica=roll/Bassa i szczoteczka elektryczna to realne elementy tabeli | granica=[9.4] "Dziąsła zdrowe – Dorośli (niepełnosprawni) | Roll, Bassa (szczoteczka elektryczna) | Pomoc i nadzór ze strony rodziców, opiekunów, nitka dentystyczna" — inny stan niż zapalenie
+E: KLUCZ
+
+---
+
+ID: ZAC09-028
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Sposoby oczyszczania uzębienia, wymienione w kolejności przedstawionej w
+opisie higieny jamy ustnej, to:
+
+A. płukanie jamy ustnej, spożywanie pokarmów oczyszczających, szczotkowanie zębów, stosowanie dodatkowych przyborów higienicznych
+B. szczotkowanie zębów, płukanie jamy ustnej, spożywanie pokarmów oczyszczających, stosowanie dodatkowych przyborów higienicznych
+C. stosowanie dodatkowych przyborów higienicznych, szczotkowanie zębów, spożywanie pokarmów oczyszczających, płukanie jamy ustnej
+D. spożywanie pokarmów oczyszczających, płukanie jamy ustnej, stosowanie dodatkowych przyborów higienicznych, szczotkowanie zębów
+E. płukanie jamy ustnej, szczotkowanie zębów, spożywanie pokarmów oczyszczających, stosowanie dodatkowych przyborów higienicznych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wymieniona kolejność to: **płukanie jamy ustnej**, spożywanie pokarmów
+oczyszczających, **szczotkowanie zębów**, a na końcu stosowanie
+dodatkowych przyborów higienicznych. Pozostałe opcje zawierają te same
+cztery elementy, ale w przestawionej kolejności — jedna odwraca ją niemal
+całkowicie, pozostałe zamieniają miejscami sąsiednie pozycje, co testuje
+dokładną pamięć sekwencji, nie tylko znajomość samych elementów.
+
+PROJEKT:
+encja: kolejność sposobów oczyszczania uzębienia (9.4)
+dowód: [9.4] "Sposoby oczyszczania uzębienia:"
+A: KLUCZ
+B: mutacja=kolejność, przesunięcie szczotkowania na pozycję pierwszą | kotwica=te same cztery elementy co w kluczu | granica=[9.4] "1) płukanie jamy ustnej," — płukanie jest pierwsze, nie szczotkowanie
+C: mutacja=kolejność, pełne odwrócenie sekwencji | kotwica=te same cztery elementy co w kluczu | granica=[9.4] "4) stosowanie dodatkowych przyborów higienicznych." — przybory są ostatnie, nie pierwsze
+D: mutacja=kolejność, zamiana par pozycji 1↔2 i 3↔4 | kotwica=te same cztery elementy co w kluczu | granica=[9.4] "2) spożywanie pokarmów oczyszczających, stymulujących wydzielanie śliny," — to pozycja druga, nie pierwsza
+E: mutacja=kolejność, zamiana pozycji 2 i 3 | kotwica=te same cztery elementy co w kluczu | granica=[9.4] "3) szczotkowanie zębów," — szczotkowanie jest trzecie, nie drugie
+
+---

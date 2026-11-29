@@ -1,0 +1,123 @@
+ID: ZAC09-087
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących skuteczności i charakteru
+zapobiegania próchnicy zębów:
+
+1) Jednym z kierunków zapobiegania próchnicy jest całkowite usunięcie węglowodanów z diety pacjenta.
+2) Próchnica jest chorobą o jednolitej aktywności i jednakowym stopniu ryzyka u wszystkich pacjentów.
+3) Dzięki właściwemu programowi profilaktycznemu próchnicę udaje się całkowicie wyeliminować u każdego pacjenta.
+4) Zapobieganie próchnicy nie może być w pełni skuteczne, tak jak zapobieganie większości chorób zakaźnych.
+5) Profilaktykę próchnicy określa się jako "zapobieganie małymi krokami", polegające na równoczesnym stosowaniu wszystkich dostępnych sposobów.
+
+A. 1, 2, 4 i 5
+B. 4 i 5
+C. 2, 4 i 5
+D. 3 i 4
+E. 1 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zapobieganie próchnicy nie może być **w pełni skuteczne**, podobnie jak
+zapobieganie większości chorób zakaźnych, dlatego określa się je jako
+**zapobieganie małymi krokami** — równoczesne stosowanie wszystkich
+dostępnych sposobów, które tylko osłabiają atak próchnicy. Nieprawdą jest,
+że kierunkiem zapobiegania jest całkowite usunięcie węglowodanów z diety —
+materiał wprost stwierdza, że jest to niemożliwe. Nieprawdą jest też, że
+próchnica ma jednolitą aktywność i ryzyko u wszystkich pacjentów, ani że
+udaje się ją całkowicie wyeliminować — jest chorobą wieloprzyczynową o
+zmiennej aktywności, którą można co najwyżej uczynić "kontrolowaną".
+
+PROJEKT:
+encja: skuteczność i charakter zapobiegania próchnicy zębów
+dowód: [9.1] "Zapobieganie próchnicy, chociaż jest właściwie ukierunkowane, nie może być w pełni skuteczne, tak jak np. zapobieganie większości chorób zakaźnych."
+prawda: 4, 5
+fałsz: 1 — [9.1] "a węglowodanów nie da się całkowicie usunąć z diety"; 2 — [9.1] "jest chorobą wieloprzyczynową, charakteryzującą się nie tylko różną aktywnością procesu chorobowego, ale i bardzo różnym stopniem ryzyka dotyczącego rozwoju i przebiegu choroby"; 3 — [9.1] "Wiadomo jednak, że nie da się jej zupełnie wyeliminować"
+A: mutacja=dodanie pozycji 1, 2 | kotwica=oba dodatkowe stwierdzenia odwołują się do realnych elementów tematycznych | granica=stwierdzenia 1 i 2 są fałszywe co do treści
+B: KLUCZ
+C: mutacja=dodanie pozycji 2 | kotwica=stwierdzenie 2 wygląda jak realny opis cechy choroby | granica=[9.1] "jest chorobą wieloprzyczynową... bardzo różnym stopniem ryzyka" — aktywność i ryzyko są różne, nie jednolite
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=stwierdzenie 3 wygląda na wiarygodny, pozytywny wniosek z programu profilaktycznego | granica=[9.1] "nie da się jej zupełnie wyeliminować" — całkowita eliminacja jest wprost wykluczona
+E: mutacja=podmiana pozycji 4 na 1 | kotwica=stwierdzenie 1 wygląda jak realny kierunek zapobiegania | granica=[9.1] "węglowodanów nie da się całkowicie usunąć z diety" — to nie jest realny, osiągalny kierunek zapobiegania
+długości opcji: [2, 2, 2, 3, 4]
+
+---
+
+ID: ZAC09-088
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który z poniższych elementów nie wchodzi w skład zapobiegania próchnicy
+osobniczego?
+
+A. fluorowanie wody pitnej lub produktów masowego użytku
+B. dbanie o higienę uzębienia i jamy ustnej
+C. stosowanie odpowiedniej diety
+D. stosowanie preparatów fluorkowych w postaci tabletek lub aplikacji miejscowej
+E. stosowanie laków szczelinowych jako jednego z elementów czynnego zaangażowania pacjenta w utrzymanie zdrowia jamy ustnej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zapobieganie osobnicze polega na dbaniu o **higienę** jamy ustnej,
+stosowaniu odpowiedniej **diety**, stosowaniu **preparatów fluorkowych**
+(tabletki, metody kontaktowe) oraz stosowaniu **laków szczelinowych**.
+Fluorowanie wody pitnej lub produktów masowego użytku nie należy do tego
+zestawu — jest to natomiast sposób realizacji zapobiegania **zbiorowego**
+(masowego), a nie osobniczego.
+
+PROJEKT:
+encja: elementy zapobiegania próchnicy osobniczego
+dowód: [9.3] "Zapobieganie osobnicze polega na: dbaniu o higienę uzębienia i jamy ustnej, stosowaniu odpowiedniej diety, stosowaniu preparatów fluorkowych (tabletki fluorkowe, metody kontaktowe – miejscowa aplikacja), stosowaniu laków szczelinowych."
+A: KLUCZ
+B: mutacja=kategoria, podmiana na realny element zapobiegania osobniczego | kotwica=higiena jamy ustnej jest realną pozycją z tego samego wyliczenia | granica=[9.3] "dbaniu o higienę uzębienia i jamy ustnej" — to element zapobiegania osobniczego, nie brakujący
+C: mutacja=kategoria, podmiana na realny element zapobiegania osobniczego | kotwica=dieta jest realną pozycją z tego samego wyliczenia | granica=[9.3] "stosowaniu odpowiedniej diety" — to element zapobiegania osobniczego, nie brakujący
+D: mutacja=kategoria, podmiana na realny element zapobiegania osobniczego | kotwica=preparaty fluorkowe są realną pozycją z tego samego wyliczenia | granica=[9.3] "stosowaniu preparatów fluorkowych (tabletki fluorkowe, metody kontaktowe – miejscowa aplikacja)" — to element zapobiegania osobniczego, nie brakujący
+E: mutacja=kategoria, podmiana na realny element zapobiegania osobniczego z rozbudowanym uzasadnieniem | kotwica=laki szczelinowe są realną pozycją z tego samego wyliczenia | granica=[9.3] "stosowaniu laków szczelinowych" — to element zapobiegania osobniczego, nie brakujący
+
+---
+
+ID: ZAC09-089
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+U pacjenta wdrożono program profilaktyczny dostosowany do aktywności
+procesu próchnicowego oraz indywidualnego stopnia ryzyka próchnicy. Jaki
+efekt można dzięki temu uzyskać?
+
+A. całkowite wyeliminowanie próchnicy u pacjenta, podobnie jak w przypadku chorób zakaźnych poddających się szczepieniu
+B. zredukowanie liczby wymaganych wizyt kontrolnych do zera
+C. uczynienie z próchnicy choroby "kontrolowanej" pod względem aktywności, bez pełnego wyeliminowania jej przyczyn
+D. wyeliminowanie konieczności stosowania jakichkolwiek metod profilaktyki domowej
+E. trwałe zablokowanie rozwoju próchnicy bez konieczności dalszej kontroli stopnia ryzyka
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zastosowanie programu profilaktycznego dostosowanego do **aktywności** i
+**stopnia ryzyka** próchnicy pozwala na uczynienie z niej choroby
+"**kontrolowanej**" pod względem aktywności, a nie na jej całkowite
+wyeliminowanie. Nieprawdą jest, że efektem jest całkowita eliminacja
+próchnicy porównywalna do szczepienia przeciw chorobom zakaźnym —
+zapobieganie próchnicy jest wręcz mniej skuteczne niż zapobieganie
+większości chorób zakaźnych. Program taki nie zwalnia też pacjenta z
+dalszych wizyt kontrolnych ani z profilaktyki domowej, a ryzyko próchnicy
+wymaga stałego monitorowania, a nie jednorazowego, trwałego zablokowania.
+
+PROJEKT:
+encja: efekt programu profilaktycznego dostosowanego do aktywności i ryzyka próchnicy
+dowód: [9.1] "Zastosowanie programu profilaktycznego dostosowanego do aktywności i stopnia ryzyka próchnicy pozwala jednak na uczynienie z niej choroby „kontrolowanej” pod względem aktywności i nieniszczącej uzębienia."
+A: mutacja=charakter-efektu, fałszywe zrównanie z eliminacją chorób zakaźnych | kotwica=porównanie do chorób zakaźnych jest realnym elementem materiału | granica=[9.1] "Zapobieganie próchnicy, chociaż jest właściwie ukierunkowane, nie może być w pełni skuteczne, tak jak np. zapobieganie większości chorób zakaźnych." — porównanie wskazuje na mniejszą, nie większą skuteczność
+B: mutacja=efekt, fałszywe zredukowanie wizyt kontrolnych do zera | kotwica=wizyty kontrolne są realnym elementem opieki profilaktycznej opisanym w materiale | granica=[9.1] program dostosowany do ryzyka wymaga monitorowania, nie eliminuje potrzeby kontroli
+C: KLUCZ
+D: mutacja=efekt, fałszywe wyeliminowanie profilaktyki domowej | kotwica=profilaktyka domowa jest realnym, opisanym elementem systemu zapobiegania próchnicy | granica=[9.1] program dostosowany do ryzyka uzupełnia, a nie zastępuje profilaktykę domową
+E: mutacja=charakter-efektu, fałszywe trwałe zablokowanie bez kontroli | kotwica=blokowanie rozwoju próchnicy jest realnym celem profilaktyki | granica=[9.1] "nie da się jej zupełnie wyeliminować" — efekt to kontrola aktywności, nie trwałe i ostateczne zablokowanie choroby
+
+---

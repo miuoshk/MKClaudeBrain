@@ -1,0 +1,341 @@
+ID: FIZLEK-139
+NR_LOKALNY: 1
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: cykl pracy serca
+PYTANIE: Uderzenie koniuszkowe powstaje w fazie:
+A: okresu protodiastolicznego
+B: rozkurczu izometrycznego
+C: skurczu izowolumetrycznego
+D: rozkurczu izotonicznego
+E: skurczu izotonicznego
+POPRAWNA: C
+WYJAŚNIENIE:
+Uderzenie koniuszkowe to uderzenie koniuszka serca o ścianę klatki piersiowej w **V lewej przestrzeni międzyżebrowej** w linii środkowo-obojczykowej. Powstaje na początku skurczu komór, gdy ciśnienie gwałtownie rośnie przy **zamkniętych zastawkach** — to **faza skurczu izowolumetrycznego** (izometrycznego). Serce zmienia wtedy kształt i napina się, przybliżając koniuszek do ściany. W fazie skurczu izotonicznego krew jest już wyrzucana, a serce się zmniejsza — uderzenie słabnie.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FIZLEK-140
+NR_LOKALNY: 2
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: odruchy rdzeniowe
+PYTANIE: Ośrodek odruchu z mięśnia czworogłowego uda zlokalizowany jest w rdzeniu kręgowym w segmentach:
+A: Th8-Th10
+B: S1-S2
+C: S2-S4
+D: L1-L3
+E: L2-L4
+POPRAWNA: E
+WYJAŚNIENIE:
+Odruch kolanowy (z mięśnia **czworogłowego uda**) to klasyczny odruch monosynaptyczny na rozciąganie, wywoływany uderzeniem w więzadło rzepki. Łuk odruchowy zamyka się w segmentach **L2-L4** rdzenia kręgowego, których aksony tworzą **nerw udowy**. Mnemonik kolejności odruchów od dołu: **S1-2 skok, L3-4 kolano, C5-6 biceps, C7-8 triceps**. Segmenty krzyżowe S2-S4 odpowiadają za odruchy zwieraczy, nie za odruch kolanowy.
+---
+ID: FIZLEK-141
+NR_LOKALNY: 3
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: hemoglobina w ciąży
+PYTANIE: Zakres normy stężenia hemoglobiny we krwi u kobiety ciężarnej wynosi:
+A: 13-16,5 g/dl
+B: 11-14 g/dl
+C: 12-16 g/dl
+D: 10-13,5 g/dl
+E: 12-14,7 g/dl
+POPRAWNA: B
+WYJAŚNIENIE:
+W ciąży objętość osocza rośnie szybciej niż masa erytrocytów (**hydremia ciążowa**, „niedokrwistość z rozcieńczenia"), więc stężenie hemoglobiny fizjologicznie spada. Dolna granica normy obniża się do ok. **11 g/dl** (WHO: niedokrwistość gdy <11 g/dl). Przyjmowany zakres to ok. **11-14 g/dl**. Wartości typowe dla nieciężarnej kobiety (12-16 g/dl) są w ciąży zawyżone i nie uwzględniają rozcieńczenia krwi.
+---
+ID: FIZLEK-142
+NR_LOKALNY: 4
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: wskaźniki czerwonokrwinkowe
+PYTANIE: Aby obliczyć wskaźnik MCV (średnia objętość krwinki czerwonej) należy znać:
+A: stężenie hemoglobiny we krwi, liczbę krwinek czerwonych i hematokryt
+B: stężenie hemoglobiny we krwi i hematokryt
+C: stężenie hemoglobiny we krwi i liczbę krwinek czerwonych
+D: liczbę krwinek czerwonych i hematokryt
+E: jedynie stężenie hemoglobiny we krwi
+POPRAWNA: D
+WYJAŚNIENIE:
+**MCV = Hct / RBC** (hematokryt podzielony przez liczbę erytrocytów, ×10 dla jednostek fl). Potrzebne są więc **hematokryt i liczba krwinek czerwonych** — hemoglobina nie wchodzi do wzoru. Dla porównania: **MCH = Hb / RBC** (wymaga Hb), a **MCHC = Hb / Hct** (wymaga Hb i Hct). Tylko MCV opiera się wyłącznie na objętości (Hct) i liczbie komórek (RBC), stąd odpowiedź D.
+---
+ID: FIZLEK-143
+NR_LOKALNY: 5
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: leukopenia
+PYTANIE: Leukopenia bez oznak choroby może wystąpić u osób:
+A: intensywnie odchudzających się
+B: w stanie stresu
+C: po gorącej kąpieli
+D: po intensywnym wysiłku fizycznym
+E: po obfitym posiłku
+POPRAWNA: A
+WYJAŚNIENIE:
+**Leukopenia** to spadek liczby leukocytów <4000/µl. U osób **intensywnie się odchudzających** (głodzenie, niedobory białkowo-energetyczne) dochodzi do upośledzenia leukopoezy i fizjologicznej leukopenii bez choroby. Pozostałe sytuacje dają odwrotny efekt — **leukocytozę**: stres, wysiłek fizyczny, gorąca kąpiel i posiłek powodują demarginację i mobilizację granulocytów (leukocytoza redystrybucyjna), zwiększając, a nie zmniejszając liczbę krwinek białych.
+---
+ID: FIZLEK-144
+NR_LOKALNY: 6
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: leukogram
+PYTANIE: Prawidłowy odsetek limfocytów w leukogramie zdrowego dorosłego człowieka wynosi:
+A: 20-45%
+B: 1000-5000/µl
+C: 50-70%
+D: 2-8%
+E: 0-1%
+POPRAWNA: A
+WYJAŚNIENIE:
+W rozmazie krwi dorosłego **limfocyty stanowią ok. 20-45%** wszystkich leukocytów (drugie miejsce po neutrofilach). Wartość bezwzględna to ok. 1000-5000/µl, ale pytanie dotyczy **odsetka** (leukogram = rozmaz procentowy), więc właściwa jest wartość względna. Neutrofile to 50-70%, monocyty 2-8%, eozynofile 1-4%, bazofile 0-1%. Mnemonik kolejności malejącej: **Neutrofile, Limfocyty, Monocyty, Eozynofile, Bazofile** — „Never Let Monkeys Eat Bananas".
+---
+ID: FIZLEK-145
+NR_LOKALNY: 7
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: układ Rh / słaby antygen D
+PYTANIE: Osoba posiadająca tzw. słaby antygen D (Du):
+A: gdy jest dawcą krwi to jej krew opisywana jest jako Rh-
+B: gdy jest biorcą krwi to jej krew opisywana jest jako Rh+
+C: gdy jest dawcą krwi to jej krew opisywana jest jako Rh+
+D: gdy jest dawcą bądź biorcą krwi to jej krew opisywana jest jako Rh+
+E: gdy jest dawcą bądź biorcą krwi to jej krew opisywana jest jako Rh-
+POPRAWNA: C
+WYJAŚNIENIE:
+Słaby antygen **D (Du)** to obniżona ekspresja antygenu D. Zasada bezpieczeństwa: osoba taka jako **dawca traktowana jest jako Rh+** (jej krwinki mogą immunizować Rh- biorcę), natomiast jako **biorca traktowana jest jako Rh-** (powinna otrzymać krew Rh- dla bezpieczeństwa). Reguła: „dawca Du = Rh+, biorca Du = Rh-". Odpowiedź C ujmuje poprawnie sytuację dawcy.
+---
+ID: FIZLEK-146
+NR_LOKALNY: 8
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: próba Rinnego
+PYTANIE: W wyniku niedosłuchu przewodzeniowego jak będzie wyglądał wynik próby Rinnego (przewodnictwo powietrzne / kostne):
+A: 30s / 10s
+B: 45s / 15s
+C: 15s / 40s
+D: 60s / 30s
+E: 120s / 35s
+POPRAWNA: C
+WYJAŚNIENIE:
+Próba **Rinnego** porównuje przewodnictwo powietrzne (AC) i kostne (BC). Prawidłowo i w niedosłuchu odbiorczym **AC > BC** (Rinne dodatni). W **niedosłuchu przewodzeniowym** uszkodzone jest przewodzenie powietrzne, więc **BC > AC** (Rinne ujemny) — kostne słyszane dłużej niż powietrzne. Jedyna opcja z BC dłuższym od AC to **15s/40s**. Pozostałe odpowiedzi pokazują AC>BC, czyli stan prawidłowy lub niedosłuch odbiorczy.
+---
+ID: FIZLEK-147
+NR_LOKALNY: 9
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: osłuchiwanie zastawek
+PYTANIE: Prawidłowym miejscem osłuchiwania zastawki pnia płucnego jest:
+A: II przestrzeń międzyżebrowa po stronie prawej przy mostku
+B: IV przestrzeń międzyżebrowa po stronie lewej przy mostku
+C: IV przestrzeń międzyżebrowa po stronie prawej przy mostku
+D: V przestrzeń międzyżebrowa po stronie lewej w linii środkowo-obojczykowej
+E: II przestrzeń międzyżebrowa po stronie lewej przy mostku
+POPRAWNA: E
+WYJAŚNIENIE:
+Zastawka **pnia płucnego** osłuchiwana jest w **II przestrzeni międzyżebrowej po lewej stronie mostka**. Mnemonik miejsc osłuchiwania od góry: **A-P-T-M** — Aortalna (II PM prawa), Pulmonalna (II PM lewa), Trójdzielna (IV-V PM lewa przy mostku), Mitralna (V PM lewa w linii środkowo-obojczykowej): „APTM — wszystkie polki tańczą mazura". Punkt aortalny to lustrzane odbicie po stronie prawej (odpowiedź A).
+---
+ID: FIZLEK-148
+NR_LOKALNY: 10
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: próby wysiłkowe
+PYTANIE: Podczas testu harwardzkiego mierzone są następujące parametry:
+A: ciśnienie tętnicze i liczba fal tętna w określonym czasie po zakończeniu wysiłku
+B: czas powrotu częstości rytmu serca do wartości sprzed wysiłku
+C: wyłącznie czas trwania próby
+D: czas trwania próby i liczba fal tętna w określonym czasie po zakończeniu wysiłku
+E: czas trwania próby i ciśnienie tętnicze w określonym czasie po zakończeniu wysiłku
+POPRAWNA: D
+WYJAŚNIENIE:
+**Test harwardzki** (step test) ocenia wydolność fizyczną: badany wchodzi na stopień 50 cm w rytmie 30/min przez maks. **5 minut**. Mierzy się **czas trwania próby** oraz **liczbę uderzeń tętna** w trzech okresach odpoczynku po wysiłku (1-1,5; 2-2,5; 3-3,5 min). Z tych danych liczy się wskaźnik sprawności fizycznej (FI). Ciśnienie tętnicze nie jest parametrem tej próby, co eliminuje odpowiedzi z SBP.
+---
+ID: FIZLEK-149
+NR_LOKALNY: 11
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: elektrokardiografia
+PYTANIE: Żółta elektroda kończynowa podczas wykonywania klasycznego badania EKG jest zlokalizowana na:
+A: prawym przedramieniu
+B: lewym podudziu
+C: lewym przedramieniu
+D: prawym ramieniu
+E: prawym podudziu
+POPRAWNA: C
+WYJAŚNIENIE:
+Standard rozmieszczenia elektrod kończynowych EKG: **prawa ręka — czerwona, lewa ręka — żółta, lewa noga — zielona, prawa noga — czarna** (uziemienie). Elektroda **żółta** trafia więc na **lewe przedramię/rękę**. Mnemonik kolorów zgodnie z ruchem wskazówek zegara od prawej ręki: „**czerwone słońce na żółtym tle, zielona trawa na czarnej ziemi**". Czerwona to prawe przedramię (odpowiedź A).
+---
+ID: FIZLEK-150
+NR_LOKALNY: 12
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: oś elektryczna serca
+PYTANIE: O osi pośredniej (normogram) mówimy wówczas, gdy oś elektryczna serca znajduje się w przedziale:
+A: od 0 do 60 stopni
+B: od 60 do 120 stopni
+C: od 0 do -90 stopni
+D: od -30 do 90 stopni
+E: od 90 do 180 stopni
+POPRAWNA: D
+WYJAŚNIENIE:
+Prawidłowa (pośrednia, normalna) **oś elektryczna serca** mieści się w zakresie **od -30° do +90°**. Odchylenia: **lewogram** od -30° do -90° (np. przerost lewej komory), **prawogram** od +90° do +180° (przerost prawej komory, np. w POChP). Oś ocenia się z wychyleń QRS w odprowadzeniach I i aVF. Zakres -30° do +90° jest jedyną opcją obejmującą pełną normę osi pośredniej.
+---
+ID: FIZLEK-151
+NR_LOKALNY: 13
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: próba Valsalvy
+PYTANIE: W pierwszej fazie próby Valsalvy następuje:
+A: spadek ciśnienia tętniczego skurczowego (SBP) w aorcie i wzrost częstości rytmu serca (HR)
+B: wzrost SBP w aorcie i zwiększenie HR
+C: spadek SBP w aorcie i zmniejszenie HR
+D: wzrost SBP w aorcie i spadek HR
+E: zmniejszenie SBP w aorcie i spadek HR
+POPRAWNA: D
+WYJAŚNIENIE:
+Próba **Valsalvy** ma 4 fazy. W **I fazie** (początek natężonego wydechu przy zamkniętej głośni) wzrost ciśnienia w klatce piersiowej mechanicznie wyciska krew z aorty piersiowej, więc **SBP w aorcie rośnie**; odruchowo (baroreceptory) dochodzi do przejściowego **spadku HR**. Dopiero w fazie II spada powrót żylny, SBP maleje, a HR rośnie. Faza I to krótkotrwały efekt mechaniczny, stąd odpowiedź D.
+---
+ID: FIZLEK-152
+NR_LOKALNY: 14
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: spirometria
+PYTANIE: Skrót TV (ang. tidal volume) oznacza w badaniu spirometrycznym:
+A: czynnościową pojemność zalegającą
+B: zapasową objętość wdechową
+C: objętość oddechową
+D: całkowitą pojemność płuc
+E: pojemność życiową płuc
+POPRAWNA: C
+WYJAŚNIENIE:
+**TV (tidal volume)** to **objętość oddechowa** — ilość powietrza wymieniana podczas spokojnego, pojedynczego oddechu, ok. **500 ml**. Pozostałe skróty: **FRC** — czynnościowa pojemność zalegająca, **IRV** — zapasowa objętość wdechowa, **TLC** — całkowita pojemność płuc, **VC** — pojemność życiowa. Objętości są pojedyncze, pojemności to sumy objętości (np. VC = TV + IRV + ERV).
+---
+ID: FIZLEK-153
+NR_LOKALNY: 15
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: Układ wewnątrzwydzielniczy i rozrodczy
+PODTEMAT: przemiana materii / metabolizm spoczynkowy
+PYTANIE: Podstawowa przemiana materii (PPM) nie obejmuje energii wydatkowanej na działanie układu:
+A: wydalniczego
+B: oddechowego
+C: nerwowego
+D: krwionośnego
+E: termoregulacji
+POPRAWNA: E
+WYJAŚNIENIE:
+**Podstawowa przemiana materii (PPM/BMR)** to minimalny wydatek energetyczny na podtrzymanie czynności życiowych w warunkach standardowych: spoczynek fizyczny i psychiczny, na czczo, **w warunkach komfortu cieplnego** (termoneutralnych). Z definicji nie obejmuje więc energii na **termoregulację** — pomiar wykonuje się tak, by organizm nie musiał aktywnie ogrzewać ani chłodzić ciała. Praca serca, oddychanie, nerki i układ nerwowy są wliczane do PPM.
+---
+ID: FIZLEK-154
+NR_LOKALNY: 16
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: Układ wewnątrzwydzielniczy i rozrodczy
+PODTEMAT: BMI
+PYTANIE: Zakres pożądanej (prawidłowej) masy ciała wg BMI wynosi:
+A: 18,5-24,99
+B: 17,0-18,49
+C: 25,0-29,99
+D: 30,0-34,99
+E: 16,0-16,99
+POPRAWNA: A
+WYJAŚNIENIE:
+**BMI (Body Mass Index) = masa [kg] / wzrost² [m²]**. Wg WHO prawidłowa masa ciała to **18,5-24,99 kg/m²**. Poniżej 18,5 — niedowaga; **25,0-29,99** — nadwaga; ≥30 — otyłość (I st. 30-34,99, II st. 35-39,99, III st. ≥40). Zakres 18,5-24,99 jest jedynym odpowiadającym normie. Pozostałe wartości to przedziały niedowagi lub nadwagi/otyłości.
+---
+ID: FIZLEK-155
+NR_LOKALNY: 17
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: Układ wewnątrzwydzielniczy i rozrodczy
+PODTEMAT: czynniki wpływające na PPM
+PYTANIE: Od czego nie zależy PPM (podstawowa przemiana materii)?
+A: wiek i płeć
+B: czynność tarczycy
+C: wzrost
+D: posiłek spożyty przed badaniem
+E: masa ciała
+POPRAWNA: D
+WYJAŚNIENIE:
+**PPM** mierzy się **na czczo** (12-14 h po ostatnim posiłku), właśnie po to, by wyeliminować **swoiście dynamiczne działanie pokarmu (SDA)** — termogenezę poposiłkową. Posiłek spożyty przed badaniem zafałszowałby wynik, więc warunkiem pomiaru jest jego brak — PPM od niego „nie zależy". Realnie na PPM wpływają: wiek, płeć, masa ciała i powierzchnia, wzrost oraz **hormony tarczycy** (T3/T4 silnie podnoszą metabolizm).
+---
+ID: FIZLEK-156
+NR_LOKALNY: 18
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: wydolność tlenowa
+PYTANIE: Maksymalna zdolność pochłaniania tlenu przy maksymalnym wysiłku — jak się to nazywa?
+A: próg tlenowy
+B: pułap tlenowy
+C: próg beztlenowy
+D: deficyt tlenowy
+E: dług tlenowy
+POPRAWNA: B
+WYJAŚNIENIE:
+**Pułap tlenowy (VO2max)** to maksymalna ilość tlenu, jaką organizm jest w stanie pochłonąć i wykorzystać w jednostce czasu przy **maksymalnym wysiłku** — kluczowy wskaźnik wydolności tlenowej. **Próg beztlenowy** to moment przejścia na metabolizm beztlenowy (narastanie mleczanu). **Dług tlenowy** to dodatkowy pobór tlenu po wysiłku na spłatę niedotlenienia. VO2max jest pojęciem określającym właśnie maksymalny pobór, stąd odpowiedź B.
+---
+ID: FIZLEK-157
+NR_LOKALNY: 19
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: OB (odczyn Biernackiego)
+PYTANIE: Sedymentacja (OB) u 60-letniego zdrowego mężczyzny wynosi (mm/h):
+A: 1-20
+B: 3-15
+C: 1-2
+D: 1-10
+E: 1-30
+POPRAWNA: B
+WYJAŚNIENIE:
+**OB (odczyn Biernackiego, sedymentacja)** zależy od wieku i płci. U dorosłego mężczyzny norma to ok. **3-15 mm/h** (u kobiet wyższa, ok. 6-20 mm/h). Z wiekiem OB fizjologicznie rośnie — uproszczony wzór Millera: **mężczyźni = wiek/2**, kobiety = (wiek+10)/2. Dla 60-latka daje to górną granicę ~30 mm/h, ale klasyczny zakres referencyjny dla zdrowego mężczyzny przyjmowany na ćwiczeniach to 3-15 mm/h.
+---
+ID: FIZLEK-158
+NR_LOKALNY: 20
+BATCH: m2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: klasyfikacja ciśnienia tętniczego
+PYTANIE: Podczas ćwiczeń studenci zmierzyli ciśnienie tętnicze metodą Riva-Rocciego w modyfikacji Korotkowa i uzyskali wynik 122/65 mmHg. Ciśnienie to wg klasyfikacji Towarzystwa Kardiologicznego należy uznać za:
+A: optymalne
+B: niskie prawidłowe
+C: nie można na podstawie uzyskanych wyników określić kategorii
+D: wysokie prawidłowe
+E: podwyższone
+POPRAWNA: E
+WYJAŚNIENIE:
+Wg przyjętej klasyfikacji: **ciśnienie niepodwyższone** — skurczowe <120 i rozkurczowe <70 mmHg; **podwyższone** — skurczowe **120-139** lub rozkurczowe 70-89 mmHg; **nadciśnienie tętnicze** — skurczowe ≥140 lub rozkurczowe ≥90 mmHg. Wynik **122/65**: skurczowe **122 mmHg** mieści się w przedziale 120-139, co już kwalifikuje pomiar (kryterium „lub") jako **ciśnienie podwyższone** — mimo rozkurczowego 65 mmHg poniżej progu.
+---

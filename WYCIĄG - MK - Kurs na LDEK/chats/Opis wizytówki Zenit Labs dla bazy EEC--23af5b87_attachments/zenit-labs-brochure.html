@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zenit Labs — Profil Studia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #002A27;
+    --bg-deep: #051615;
+    --card: #0a2322;
+    --gold: #C9A84C;
+    --gold-soft: #b89540;
+    --sage: #367368;
+    --ink: #E8DCC4;
+    --ink-dim: #a8b8ad;
+    --ink-mute: #6a8179;
+    --rule: rgba(201, 168, 76, 0.35);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: #1a1a1a;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    padding: 30px 0;
+    min-height: 100vh;
+  }
+
+  /* ── Page container, A4-portrait ─────────────────────────── */
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 18mm 16mm 14mm;
+    background: var(--bg);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 10px 30px rgba(0, 0, 0, 0.4);
+    background-image:
+      radial-gradient(ellipse at 85% 12%, rgba(201, 168, 76, 0.08) 0%, transparent 40%),
+      radial-gradient(ellipse at 15% 90%, rgba(54, 115, 104, 0.12) 0%, transparent 45%);
+  }
+
+  /* Subtle noise/grain for editorial feel */
+  .page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.91 0 0 0 0 0.86 0 0 0 0 0.77 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.7;
+    mix-blend-mode: overlay;
+    z-index: 1;
+  }
+
+  .page > * { position: relative; z-index: 2; }
+
+  /* ── Top meta strip ──────────────────────────────────────── */
+  .meta-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--gold);
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .meta-strip .mark {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .meta-strip .mark svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* ── Hero wordmark ───────────────────────────────────────── */
+  .hero {
+    margin: 22mm 0 10mm;
+    position: relative;
+  }
+
+  .hero .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    margin-bottom: 10mm;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .hero .eyebrow::before {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: 118px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+
+  .hero h1 .labs {
+    display: block;
+    padding-left: 1.4em;
+    color: var(--gold);
+    font-style: italic;
+    font-size: 96px;
+    margin-top: -8px;
+  }
+
+  .hero .tagline {
+    margin-top: 14mm;
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    line-height: 1.35;
+    max-width: 72%;
+    color: var(--ink);
+    font-style: italic;
+    letter-spacing: -0.005em;
+  }
+
+  .hero .tagline em {
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  /* ── Manifest + meta sidebar ─────────────────────────────── */
+  .section-rule {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 10mm 0 7mm;
+  }
+
+  .section-rule .label {
+    font-size: 9px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .section-rule .line {
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .section-rule .num {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    color: var(--ink-mute);
+    font-size: 14px;
+  }
+
+  .manifest-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 14mm;
+    align-items: start;
+  }
+
+  .manifest p {
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--ink);
+    font-weight: 400;
+  }
+
+  .manifest p + p { margin-top: 10px; }
+
+  .manifest p strong {
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .meta-card {
+    background: var(--bg-deep);
+    border: 1px solid var(--rule);
+    padding: 6mm 7mm;
+    position: relative;
+  }
+
+  .meta-card::before {
+    content: "";
+    position: absolute;
+    top: -1px; left: -1px;
+    width: 16px; height: 16px;
+    border-top: 1px solid var(--gold);
+    border-left: 1px solid var(--gold);
+  }
+  .meta-card::after {
+    content: "";
+    position: absolute;
+    bottom: -1px; right: -1px;
+    width: 16px; height: 16px;
+    border-bottom: 1px solid var(--gold);
+    border-right: 1px solid var(--gold);
+  }
+
+  .meta-card dl {
+    display: grid;
+    gap: 10px;
+  }
+
+  .meta-card dt {
+    font-size: 8.5px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 3px;
+  }
+
+  .meta-card dd {
+    font-family: 'DM Serif Display', serif;
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+
+  .meta-card dd em {
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  /* ── Flagship section ────────────────────────────────────── */
+  .flagship {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10mm;
+    align-items: start;
+  }
+
+  .flagship h2 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 6mm;
+  }
+
+  .flagship h2 em {
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  .flagship p {
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: var(--ink);
+  }
+
+  .flagship p + p { margin-top: 9px; }
+
+  .antares-card {
+    background: linear-gradient(145deg, #0a2322 0%, #05181a 100%);
+    border: 1px solid var(--gold);
+    padding: 8mm;
+    position: relative;
+  }
+
+  .antares-card .chip {
+    display: inline-block;
+    font-size: 8.5px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--bg-deep);
+    background: var(--gold);
+    padding: 4px 10px;
+    font-weight: 700;
+    margin-bottom: 5mm;
+  }
+
+  .antares-card h3 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 30px;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 4mm;
+    letter-spacing: -0.01em;
+  }
+
+  .antares-card p {
+    font-size: 10.5px;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+
+  .antares-card ul {
+    list-style: none;
+    margin-top: 4mm;
+    padding-top: 4mm;
+    border-top: 1px dashed var(--rule);
+    display: grid;
+    gap: 5px;
+  }
+
+  .antares-card ul li {
+    font-size: 10px;
+    color: var(--ink-dim);
+    padding-left: 16px;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .antares-card ul li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 9px;
+    top: 2px;
+  }
+
+  /* ── R&D Pipeline ────────────────────────────────────────── */
+  .rd-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5mm;
+  }
+
+  .rd-item {
+    border-top: 1px solid var(--gold);
+    padding-top: 4mm;
+  }
+
+  .rd-item .num {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--gold);
+    margin-bottom: 5px;
+  }
+
+  .rd-item h4 {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+    line-height: 1.25;
+  }
+
+  .rd-item p {
+    font-size: 9.5px;
+    color: var(--ink-dim);
+    line-height: 1.5;
+  }
+
+  /* ── Metrics band ────────────────────────────────────────── */
+  .metrics {
+    margin-top: 10mm;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 6mm 0;
+  }
+
+  .metric {
+    text-align: left;
+    padding: 0 6mm;
+    border-right: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .metric:last-child { border-right: none; }
+  .metric:first-child { padding-left: 0; }
+
+  .metric .big {
+    font-family: 'DM Serif Display', serif;
+    font-size: 42px;
+    line-height: 1;
+    color: var(--gold);
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+  }
+
+  .metric .big .unit {
+    font-size: 16px;
+    color: var(--sage);
+  }
+
+  .metric .label {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    line-height: 1.4;
+  }
+
+  /* ── Pull quote / closing statement ──────────────────────── */
+  .closing {
+    margin-top: 9mm;
+    padding: 7mm 8mm;
+    background: var(--bg-deep);
+    border-left: 3px solid var(--gold);
+    position: relative;
+  }
+
+  .closing p {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+
+  .closing p em {
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  /* ── Footer ──────────────────────────────────────────────── */
+  .footer {
+    margin-top: 8mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    padding-top: 4mm;
+    border-top: 1px solid var(--rule);
+  }
+
+  .footer .brand {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  /* ── Star marker (decorative corner) ─────────────────────── */
+  .corner-mark {
+    position: absolute;
+    top: 22mm;
+    right: 16mm;
+    width: 70px;
+    height: 70px;
+    opacity: 0.9;
+    z-index: 3;
+  }
+
+  /* ── Print rules ─────────────────────────────────────────── */
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .page {
+      box-shadow: none;
+      margin: 0;
+      width: 210mm;
+      height: 297mm;
+    }
+  }
+
+  /* ── Screen responsive fallback ──────────────────────────── */
+  @media (max-width: 820px) {
+    .page {
+      width: 100%;
+      min-height: auto;
+      padding: 24px 20px;
+      transform: scale(1);
+    }
+    .hero h1 { font-size: 64px; }
+    .hero h1 .labs { font-size: 52px; }
+    .manifest-grid, .flagship, .rd-grid, .metrics {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .metric { border-right: none; border-bottom: 1px solid var(--rule); padding: 12px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Decorative star compass -->
+  <svg class="corner-mark" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="40" cy="40" r="38" stroke="#C9A84C" stroke-width="0.6" opacity="0.4"/>
+    <circle cx="40" cy="40" r="28" stroke="#C9A84C" stroke-width="0.4" opacity="0.3"/>
+    <path d="M40 4 L42 38 L76 40 L42 42 L40 76 L38 42 L4 40 L38 38 Z" fill="#C9A84C" opacity="0.85"/>
+    <circle cx="40" cy="40" r="2" fill="#C9A84C"/>
+    <text x="40" y="14" text-anchor="middle" font-family="DM Sans" font-size="5" letter-spacing="0.2em" fill="#C9A84C" opacity="0.7">N</text>
+  </svg>
+
+  <!-- TOP META STRIP -->
+  <div class="meta-strip">
+    <span class="mark">
+      <svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 0 L7 5 L12 6 L7 7 L6 12 L5 7 L0 6 L5 5 Z"/></svg>
+      Zenit Labs · Index №001
+    </span>
+    <span>Profil Studia / MMXXVI</span>
+    <span>Zabrze — Warszawa</span>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="eyebrow">Studio projektowe · AI · Medical EdTech</div>
+    <h1>
+      Zenit
+      <span class="labs">Labs.</span>
+    </h1>
+    <p class="tagline">
+      Budujemy <em>inteligentne platformy edukacyjne</em> szyte na miarę polskiej medycyny — tam, gdzie sztuczna inteligencja spotyka się z realiami kształcenia lekarzy i stomatologów.
+    </p>
+  </header>
+
+  <!-- MANIFEST -->
+  <div class="section-rule">
+    <span class="label">Manifest</span>
+    <span class="line"></span>
+    <span class="num">01 / 04</span>
+  </div>
+
+  <div class="manifest-grid">
+    <div class="manifest">
+      <p>
+        Zenit Labs to niezależne studio technologiczne z Zabrza i Warszawy, tworzące <strong>autorskie narzędzia cyfrowe dla polskiego rynku medycznego</strong>. Łączymy najnowsze osiągnięcia AI z głęboką znajomością systemu kształcenia lekarzy — budując produkty, których do tej pory po prostu nie było.
+      </p>
+      <p>
+        Pracujemy w modelu product studio: od badań i architektury, przez projekt interfejsu, aż po wdrożenie i operacje. Każdy nasz projekt jest w 100% autorski, od silnika do ostatniego piksela. Naszą przewagą jest to, czego nie da się skopiować — <strong>wiedza dziedzinowa, dane z realnych sesji i technologia, która rośnie razem z użytkownikiem</strong>.
+      </p>
+    </div>
+
+    <aside class="meta-card">
+      <dl>
+        <div>
+          <dt>Sektor</dt>
+          <dd>AI · EdTech · MedTech</dd>
+        </div>
+        <div>
+          <dt>Założenie</dt>
+          <dd>2024</dd>
+        </div>
+        <div>
+          <dt>Siedziba</dt>
+          <dd>Zabrze <em>/</em> Warszawa</dd>
+        </div>
+        <div>
+          <dt>Rynek</dt>
+          <dd>Polska <em>→</em> CEE</dd>
+        </div>
+        <div>
+          <dt>Wyróżnienia</dt>
+          <dd>EEC Startup Challenge <em>—</em> Top 16 B2C</dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+
+  <!-- FLAGSHIP -->
+  <div class="section-rule">
+    <span class="label">Flagship Product</span>
+    <span class="line"></span>
+    <span class="num">02 / 04</span>
+  </div>
+
+  <section class="flagship">
+    <div>
+      <h2>Kurs na <em>LDEK.</em></h2>
+      <p>
+        Pierwsza w Polsce w pełni <strong style="color:var(--gold)">adaptacyjna</strong> platforma przygotowująca do egzaminów licencjackich dla lekarzy dentystów. Nie jest to kolejna baza pytań — to <strong style="color:var(--gold)">inteligentny system uczący się każdego studenta z osobna</strong>.
+      </p>
+      <p>
+        Autorski silnik AI analizuje wzorce błędów, tempo nauki i harmonogram — i w czasie rzeczywistym buduje spersonalizowaną ścieżkę do zdania egzaminu. Im więcej czasu student spędza na platformie, tym trafniej system wie, gdzie naprawdę traci punkty.
+      </p>
+      <p style="margin-top: 14px; font-size: 10px; color: var(--ink-mute); letter-spacing: 0.15em; text-transform: uppercase;">
+        Launch · Wrzesień 2026
+      </p>
+    </div>
+
+    <div class="antares-card">
+      <span class="chip">Core Technology</span>
+      <h3>Antares.</h3>
+      <p>
+        Autorski silnik adaptacyjnego uczenia — łączący modele językowe Claude, algorytm spaced repetition (FSRS), warstwę feedbacku i adaptację mid-session. Pracuje w czasie rzeczywistym, reagując na każdą odpowiedź użytkownika.
+      </p>
+      <ul>
+        <li>Priority Engine — ranking materiału w oparciu o słabe punkty</li>
+        <li>Feedback Layer — eksplikacje generowane przez AI</li>
+        <li>Mid-Session Adaptation — korekta kursu w locie</li>
+        <li>Learning Velocity — dynamiczny model tempa nauki</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- R&D PIPELINE -->
+  <div class="section-rule">
+    <span class="label">Research &amp; Development</span>
+    <span class="line"></span>
+    <span class="num">03 / 04</span>
+  </div>
+
+  <div class="rd-grid">
+    <div class="rd-item">
+      <div class="num">i.</div>
+      <h4>Symulacje OSCE</h4>
+      <p>Interaktywny moduł symulacji klinicznych przygotowujących do egzaminu OSCE-I i OSCE-II.</p>
+    </div>
+    <div class="rd-item">
+      <div class="num">ii.</div>
+      <h4>RAG + LLM</h4>
+      <p>System rekomendacji i generowania wyjaśnień oparty na retrieval-augmented generation.</p>
+    </div>
+    <div class="rd-item">
+      <div class="num">iii.</div>
+      <h4>Kurs na LEK</h4>
+      <p>Ekspansja platformy na egzamin lekarski dla absolwentów medycyny — skala 10×.</p>
+    </div>
+    <div class="rd-item">
+      <div class="num">iv.</div>
+      <h4>Rynki CEE</h4>
+      <p>Adaptacja do egzaminów licencjackich w krajach Europy Środkowo-Wschodniej.</p>
+    </div>
+  </div>
+
+  <!-- METRICS -->
+  <div class="metrics">
+    <div class="metric">
+      <div class="big">100<span class="unit">+</span></div>
+      <div class="label">Aktywnych<br/>Użytkowników</div>
+    </div>
+    <div class="metric">
+      <div class="big">10k<span class="unit">+</span></div>
+      <div class="label">Przetworzonych<br/>Odpowiedzi</div>
+    </div>
+    <div class="metric">
+      <div class="big">4</div>
+      <div class="label">Moduły<br/>W Rozwoju</div>
+    </div>
+    <div class="metric">
+      <div class="big">'26</div>
+      <div class="label">Launch<br/>Komercyjny</div>
+    </div>
+  </div>
+
+  <!-- CLOSING STATEMENT -->
+  <div class="closing">
+    <p>
+      „Nie budujemy narzędzi, które odpowiadają na pytania. <em>Budujemy narzędzia, które wiedzą, jakie pytania trzeba Ci zadać.</em>"
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span class="brand">Zenit Labs</span>
+    <span>© MMXXVI · All Rights Reserved</span>
+    <span>kontakt · zenitlabs.pl</span>
+  </div>
+
+</div>
+
+</body>
+</html>

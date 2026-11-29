@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MJU Quiz — Ćwiczenie 4</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --surface: #111827;
+    --surface2: #1a2235;
+    --border: #1f2d45;
+    --accent: #00d4aa;
+    --accent2: #ff6b6b;
+    --accent3: #ffd166;
+    --text: #e8edf5;
+    --muted: #8899b4;
+    --correct: #00d4aa;
+    --wrong: #ff6b6b;
+    --font-head: 'Syne', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-head);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* BG grain */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 6rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* HEADER */
+  header {
+    text-align: center;
+    padding: 3rem 0 2rem;
+    position: relative;
+  }
+
+  .badge {
+    display: inline-block;
+    background: rgba(0,212,170,0.12);
+    border: 1px solid rgba(0,212,170,0.3);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    padding: 0.3rem 0.8rem;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    background: linear-gradient(135deg, #e8edf5 30%, var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-family: var(--font-mono);
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+  }
+
+  .stat-card {
+    flex: 1;
+    min-width: 120px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.3rem;
+  }
+
+  .stat-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--accent);
+  }
+
+  /* PROGRESS */
+  .progress-wrap {
+    margin-bottom: 2rem;
+  }
+
+  .progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+
+  .progress-bar {
+    height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), #00ffd5);
+    border-radius: 2px;
+    transition: width 0.4s ease;
+  }
+
+  /* QUESTION CARD */
+  .question-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    animation: slideIn 0.35s ease;
+  }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .q-meta {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+
+  .q-tag {
+    background: rgba(0,212,170,0.08);
+    border: 1px solid rgba(0,212,170,0.2);
+    color: var(--accent);
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+  }
+
+  .q-text {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+  }
+
+  /* ANSWER OPTIONS */
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .option-btn {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.85rem 1.2rem;
+    text-align: left;
+    color: var(--text);
+    font-family: var(--font-head);
+    font-size: 0.9rem;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .option-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent);
+    opacity: 0;
+    transition: opacity 0.18s;
+  }
+
+  .option-btn:hover:not(:disabled) {
+    border-color: rgba(0,212,170,0.4);
+    background: rgba(0,212,170,0.06);
+    transform: translateX(3px);
+  }
+
+  .option-btn:disabled { cursor: default; transform: none; }
+
+  .option-btn.correct {
+    border-color: var(--correct);
+    background: rgba(0,212,170,0.12);
+    color: var(--correct);
+    font-weight: 600;
+  }
+
+  .option-btn.wrong {
+    border-color: var(--wrong);
+    background: rgba(255,107,107,0.1);
+    color: var(--wrong);
+    text-decoration: line-through;
+    opacity: 0.7;
+  }
+
+  .option-btn.reveal-correct {
+    border-color: var(--correct);
+    background: rgba(0,212,170,0.08);
+    color: var(--correct);
+  }
+
+  .option-letter {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--muted);
+    min-width: 18px;
+    font-weight: 600;
+  }
+
+  .option-btn.correct .option-letter,
+  .option-btn.wrong .option-letter,
+  .option-btn.reveal-correct .option-letter {
+    color: inherit;
+  }
+
+  /* EXPLANATION */
+  .explanation {
+    display: none;
+    margin-top: 1rem;
+    background: rgba(0,212,170,0.05);
+    border: 1px solid rgba(0,212,170,0.2);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.2rem;
+    font-size: 0.87rem;
+    color: #c0d0e0;
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .explanation.show { display: block; }
+
+  .explanation strong {
+    color: var(--accent);
+    font-style: italic;
+  }
+
+  /* NEXT BUTTON */
+  .next-wrap {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.2rem;
+  }
+
+  .next-btn {
+    background: var(--accent);
+    color: #0a0e1a;
+    border: none;
+    border-radius: 6px;
+    padding: 0.75rem 2rem;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    letter-spacing: 0.05em;
+    transition: all 0.18s;
+    display: none;
+  }
+
+  .next-btn:hover { background: #00ffd5; transform: translateY(-1px); }
+  .next-btn.show { display: block; }
+
+  /* RESULTS */
+  .results-screen {
+    display: none;
+    text-align: center;
+    padding: 3rem 2rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    animation: slideIn 0.4s ease;
+  }
+
+  .results-screen.show { display: block; }
+
+  .score-ring {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 1.5rem;
+    position: relative;
+  }
+
+  .score-ring svg {
+    transform: rotate(-90deg);
+  }
+
+  .score-ring-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .score-percent {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--accent);
+  }
+
+  .score-label {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    color: var(--muted);
+  }
+
+  .results-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+
+  .results-msg {
+    color: var(--muted);
+    margin-bottom: 2rem;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+  }
+
+  .breakdown {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .breakdown-item {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.8rem 1.5rem;
+    font-size: 0.85rem;
+  }
+
+  .breakdown-item span {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 0.2rem;
+  }
+
+  .breakdown-item.c span { color: var(--correct); }
+  .breakdown-item.w span { color: var(--wrong); }
+
+  .restart-btn {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 0.75rem 2.5rem;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.18s;
+    margin: 0.3rem;
+  }
+
+  .restart-btn:hover { background: var(--accent); color: #0a0e1a; }
+
+  .restart-btn.primary {
+    background: var(--accent);
+    color: #0a0e1a;
+  }
+  .restart-btn.primary:hover { background: #00ffd5; }
+
+  /* CATEGORY FILTER */
+  .filter-bar {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+
+  .filter-btn {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 0.4rem 0.9rem;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    letter-spacing: 0.05em;
+  }
+
+  .filter-btn:hover, .filter-btn.active {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: rgba(0,212,170,0.08);
+  }
+
+  .mode-selector {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .mode-btn {
+    flex: 1;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 0.6rem;
+    border-radius: 6px;
+    font-family: var(--font-head);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    text-align: center;
+  }
+
+  .mode-btn:hover, .mode-btn.active {
+    border-color: var(--accent3);
+    color: var(--accent3);
+    background: rgba(255,209,102,0.08);
+  }
+
+  em { font-style: italic; color: var(--accent3); }
+
+  .hint-icon { color: var(--accent3); font-size: 0.8rem; margin-right: 0.3rem; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="badge">🦷 MIKROBIOLOGIA JAMY USTNEJ</div>
+    <h1>MJU Quiz<br>Ćwiczenie 4</h1>
+    <p class="subtitle">SUM Zabrze · wejściówki 2025 · wszystkie grupy</p>
+  </header>
+
+  <div id="setup-screen">
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-label">Pytania łącznie</div>
+        <div class="stat-value" id="total-count">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Tryb</div>
+        <div class="stat-value" style="font-size:1rem; padding-top:0.4rem" id="mode-display">4 opcje</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Shuffle</div>
+        <div class="stat-value" style="font-size:1rem; padding-top:0.4rem">✓ TAK</div>
+      </div>
+    </div>
+
+    <div class="filter-bar" id="filter-bar"></div>
+
+    <div class="mode-selector">
+      <div class="mode-btn active" data-mode="mcq" onclick="setMode('mcq',this)">🎯 4 odpowiedzi</div>
+      <div class="mode-btn" data-mode="truefalse" onclick="setMode('truefalse',this)">✅ Prawda/Fałsz</div>
+      <div class="mode-btn" data-mode="flash" onclick="setMode('flash',this)">⚡ Flashcard</div>
+    </div>
+
+    <button class="restart-btn primary" style="width:100%;margin-bottom:1rem" onclick="startQuiz()">▶ START QUIZ</button>
+  </div>
+
+  <div id="quiz-screen" style="display:none">
+    <div class="progress-wrap">
+      <div class="progress-info">
+        <span id="q-counter">Pytanie 1 z 40</span>
+        <span id="score-live">✓ 0 | ✗ 0</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+    </div>
+
+    <div class="question-card" id="question-card">
+      <div class="q-meta" id="q-meta"></div>
+      <div class="q-text" id="q-text"></div>
+      <div class="options" id="options"></div>
+      <div class="explanation" id="explanation"></div>
+    </div>
+
+    <div class="next-wrap">
+      <button class="next-btn" id="next-btn" onclick="nextQuestion()">Następne →</button>
+    </div>
+  </div>
+
+  <div class="results-screen" id="results-screen">
+    <div class="score-ring">
+      <svg width="140" height="140" viewBox="0 0 140 140">
+        <circle cx="70" cy="70" r="58" fill="none" stroke="#1f2d45" stroke-width="10"/>
+        <circle cx="70" cy="70" r="58" fill="none" stroke="#00d4aa" stroke-width="10"
+          stroke-dasharray="364.4" stroke-dashoffset="364.4" stroke-linecap="round"
+          id="score-ring-circle" style="transition: stroke-dashoffset 1s ease"/>
+      </svg>
+      <div class="score-ring-text">
+        <div class="score-percent" id="result-percent">0%</div>
+        <div class="score-label">wynik</div>
+      </div>
+    </div>
+    <div class="results-title" id="results-title">—</div>
+    <div class="results-msg" id="results-msg"></div>
+    <div class="breakdown">
+      <div class="breakdown-item c"><span id="correct-count">0</span>Poprawnych</div>
+      <div class="breakdown-item w"><span id="wrong-count">0</span>Błędnych</div>
+    </div>
+    <button class="restart-btn primary" onclick="restartQuiz()">🔄 Jeszcze raz (shuffle)</button>
+    <button class="restart-btn" onclick="restartWrong()">❌ Tylko błędne</button>
+    <button class="restart-btn" onclick="backToSetup()">⚙ Zmień ustawienia</button>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [
+  // GS5 — dr Klósek / doc. Sędek
+  {
+    cat: "GS5",
+    q: "Jakie barwniki są wytwarzane przez <em>Porphyromonas</em> i <em>Prevotella</em>?",
+    a: "Protoporfiryna i protohem",
+    wrong: ["Melanina i hemodyna", "Hematyna i bilirubina", "Karoteny i porfiny"],
+    exp: "Czarnopigmentowe beztlenowce (<em>Porphyromonas</em>, <em>Prevotella</em>) produkują <strong>protoporfirynę i protohem</strong> z heminy uwalniającej się z hemoglobiny gospodarza — stąd ich charakterystyczny czarny pigment na pożywkach z krwią."
+  },
+  {
+    cat: "GS5",
+    q: "Wymień dwa czynniki, które decydują o wzroście drobnoustrojów w jamie ustnej.",
+    a: "Potencjał oksydoredukcyjny i pH",
+    wrong: ["Temperatura i wilgotność", "Ciśnienie osmotyczne i stężenie soli", "Dostępność tlenu i CO₂"],
+    exp: "<strong>Potencjał oksydoredukcyjny (Eh)</strong> decyduje, czy rosną tlenowce czy beztlenowce. <strong>pH</strong> determinuje, które gatunki mogą przeżyć — np. próchnicotwórcze *S. mutans* toleruje kwaśne środowisko."
+  },
+  {
+    cat: "GS5",
+    q: "Prawda czy fałsz: W jamie ustnej na błonie śluzowej policzka najliczniej występują bakterie <em>Fusobacterium</em> i <em>Corynebacterium</em>.",
+    a: "FAŁSZ — na błonie śluzowej policzka dominuje Streptococcus mitis",
+    wrong: ["PRAWDA — to główne gatunki błony śluzowej policzka", "PRAWDA — Fusobacterium jest najbardziej liczne", "FAŁSZ — dominuje Veillonella i Neisseria"],
+    exp: "Na błonie śluzowej policzka i języku dominuje <strong><em>Streptococcus mitis</em></strong>. <em>Fusobacterium</em> kolonizuje szczeliny dziąsłowe, a nie błonę śluzową policzka."
+  },
+  {
+    cat: "GS5",
+    q: "Jakie drobnoustroje jamy ustnej nie posiadają ściany komórkowej?",
+    a: "Mycoplasma",
+    wrong: ["Fusobacterium", "Treponema", "Veillonella"],
+    exp: "<strong><em>Mycoplasma</em></strong> to jedyne drobnoustroje JU bez ściany komórkowej — dlatego są naturalnie oporne na β-laktamy (penicyliny, cefalosporyny), które atakują właśnie ścianę."
+  },
+  {
+    cat: "GS5",
+    q: "Jakie bakterie najliczniej występują na języku i błonie śluzowej policzka?",
+    a: "Streptococcus mitis",
+    wrong: ["Streptococcus mutans", "Haemophilus parainfluenzae", "Fusobacterium nucleatum"],
+    exp: "<strong><em>Streptococcus mitis</em></strong> jest dominującym gatunkiem pionierskim błony śluzowej — ma zdolność adhezji do nabłonka policzka i grzbietu języka."
+  },
+  {
+    cat: "GS5",
+    q: "Gdzie w jamie ustnej najliczniej występują bakterie <em>Haemophilus</em>?",
+    a: "Na języku",
+    wrong: ["W kieszonkach dziąsłowych", "Na błonie śluzowej policzka", "Na powierzchni zębów"],
+    exp: "<em>Haemophilus</em> — szczególnie <strong><em>H. parainfluenzae</em></strong> — kolonizuje powierzchnię grzbietu języka. Jego hodowla wymaga heminy (czynnik X) i NAD (czynnik V)."
+  },
+  {
+    cat: "GS5",
+    q: "Jaką metodą mikroskopową wykrywa się krętki w jamie ustnej?",
+    a: "Mikroskopia w ciemnym polu widzenia",
+    wrong: ["Barwienie metodą Grama", "Mikroskopia fluorescencyjna", "Barwienie srebrem (Warthin-Starry)"],
+    exp: "<strong>Mikroskopia w ciemnym polu widzenia</strong> pozwala obserwować żywe, ruchliwe krętki (Treponema spp.) bez barwienia — ich ruch spiralny jest charakterystyczny."
+  },
+  {
+    cat: "GS5",
+    q: "Jaki drobnoustrój wywołuje zajady (angular cheilitis)?",
+    a: "Candida albicans",
+    wrong: ["Herpes simplex virus 1", "Streptococcus pyogenes", "Staphylococcus aureus"],
+    exp: "<strong><em>Candida albicans</em></strong> odpowiada za zajady (cheilosis angularis). Liczba tego grzyba rośnie też przy noszeniu protez ruchomych — klasyczna kandydoza protetyczna."
+  },
+  {
+    cat: "GS5",
+    q: "Jaki wirus jest najczęściej izolowany z jamy ustnej?",
+    a: "Herpes simplex virus typu 1 (HSV-1)",
+    wrong: ["Wirus Epsteina-Barr (EBV)", "Cytomegalowirus (CMV)", "Varicella-zoster virus (VZV)"],
+    exp: "<strong>HSV-1</strong> jest najczęstszym wirusem JU. Forma utajona bytuje w <strong>zwoju nerwu trójdzielnego</strong> (zwój Gassera). Reaktywacja → opryszczka wargowa."
+  },
+  // GS4 — prof. Szliszka / doc. Kurek-Górecka
+  {
+    cat: "GS4",
+    q: "Wymień gatunki bakterii tlenowych z rodzaju <em>Neisseria</em> występujące w jamie ustnej.",
+    a: "N. subflava, N. sicca, N. mucosa",
+    wrong: ["N. gonorrhoeae, N. meningitidis, N. subflava", "N. flavescens, N. lactamica, N. elongata", "N. sicca, N. gonorrhoeae, N. mucosa"],
+    exp: "Tlenowe Neisseria JU to: <strong><em>N. subflava, N. sicca, N. mucosa</em></strong>. N. gonorrhoeae i N. meningitidis to patogeny ogólnoustrojowe, nie flora JU."
+  },
+  {
+    cat: "GS4",
+    q: "Jaka bakteria z rodzaju <em>Neisseria</em> wytwarza zielono-żółty pigment?",
+    a: "Neisseria subflava",
+    wrong: ["Neisseria sicca", "Neisseria mucosa", "Branhamella catarrhalis"],
+    exp: "<strong><em>Neisseria subflava</em></strong> (subflava = żółtawa) wytwarza żółto-zielony pigment — to jej cecha diagnostyczna. Jest też najczęstszą Neisseria w jamie ustnej."
+  },
+  {
+    cat: "GS4",
+    q: "Jakie wymagania tlenowe mają bakterie z rodzaju <em>Fusobacterium</em>?",
+    a: "Bezwzględnie beztlenowe (obligatoryjne anaeroby)",
+    wrong: ["Mikroaerofilne", "Względnie beztlenowe (fakultatywne anaeroby)", "Tlenowo-CO₂ zależne (kapnofile)"],
+    exp: "<em>Fusobacterium</em> to <strong>bezwzględne beztlenowce</strong> — giną w kontakcie z tlenem. Stąd zasiedlają głębsze szczeliny dziąsłowe, gdzie Eh jest niski."
+  },
+  {
+    cat: "GS4",
+    q: "Wymień rodzaje Gram-ujemnych ziarniaków występujące w jamie ustnej.",
+    a: "Neisseria, Veillonella, Branhamella",
+    wrong: ["Streptococcus, Veillonella, Neisseria", "Staphylococcus, Neisseria, Peptostreptococcus", "Moraxella, Acinetobacter, Veillonella"],
+    exp: "Gram(-) ziarniaki JU: <strong><em>Neisseria</em></strong> (tlenowe), <strong><em>Veillonella</em></strong> (beztlenowe) i <strong><em>Branhamella</em></strong>. Veillonella stanowi nawet 16% mikroflory grzbietu języka!"
+  },
+  {
+    cat: "GS4",
+    q: "Co to są gatunki pionierskie w jamie ustnej?",
+    a: "Gatunki, które jako pierwsze zasiedlają jamę ustną (pierwsi kolonizatorzy)",
+    wrong: ["Gatunki najliczniej występujące u dorosłych", "Gatunki wytwarzające biofilm wtórny", "Gatunki beztlenowe kolonizujące szczeliny dziąsłowe"],
+    exp: "<strong>Gatunki pionierskie</strong> (pioneer species) = pierwsi kolonizatorzy. Na powierzchniach zębów: <em>S. oralis + Neisseria</em>. Na śluzówce: <em>S. salivarius</em>. Są to gatunki tlenowe/mikroaerofilne, bo środowisko jest początkowo tlenowe."
+  },
+  {
+    cat: "GS4",
+    q: "Który z paciorkowców należy do gatunków pionierskich jamy ustnej?",
+    a: "Streptococcus salivarius",
+    wrong: ["Streptococcus mutans", "Streptococcus pneumoniae", "Streptococcus pyogenes"],
+    exp: "<strong><em>S. salivarius</em></strong> to główny pionier błony śluzowej JU. Jest też jednym z gatunków przenoszonych od matki do dziecka (wraz z <em>S. mutans</em>)."
+  },
+  {
+    cat: "GS4",
+    q: "Wzrost których bakterii obserwuje się u kobiet w ciąży w trakcie II trymestru?",
+    a: "Prevotella intermedia",
+    wrong: ["Porphyromonas gingivalis", "Fusobacterium nucleatum", "Aggregatibacter actinomycetemcomitans"],
+    exp: "<strong><em>Prevotella intermedia</em></strong> potrafi wykorzystywać estrogeny i progesteron jako substraty odżywcze — stąd jej gwałtowny wzrost w II trymestrze ciąży. Odpowiada za zapalenie dziąseł ciężarnych."
+  },
+  {
+    cat: "GS4",
+    q: "Gdzie głównie w obrębie jamy ustnej występuje <em>Porphyromonas gingivalis</em>?",
+    a: "Kieszonki dziąsłowe, migdałki, język",
+    wrong: ["Błona śluzowa policzka i podniebienie", "Wyłącznie na powierzchniach zębów", "Ślinianki i kanały wyprowadzające"],
+    exp: "<em>P. gingivalis</em> = główny periodontopaten. Bytuje w <strong>kieszonkach dziąsłowych</strong> (beztlenowe środowisko), ale też na migdałkach i języku. Wydziela enzymy proteolityczne, otoczkę, kwas masłowy i amoniak."
+  },
+  {
+    cat: "GS4",
+    q: "Podczas wyrzynania zębów pojawiają się bakterie z rodzajów...",
+    a: "Fusobacterium i Actinomyces",
+    wrong: ["Porphyromonas i Treponema", "Streptococcus i Neisseria", "Haemophilus i Capnocytophaga"],
+    exp: "Wyrzynanie zębów tworzy nowe nisze (kieszonki, szczeliny) z obniżonym Eh → warunki do kolonizacji przez <strong><em>Fusobacterium</em></strong> i <strong><em>Actinomyces</em></strong>. To sukcesja allogeniczna!"
+  },
+  {
+    cat: "GS4",
+    q: "Które bakterie z rodzaju <em>Fusobacterium</em> kolonizują szczeliny dziąsłowe?",
+    a: "F. nucleatum, F. alocis, F. sulci",
+    wrong: ["F. mortiferum, F. varium, F. necrophorum", "F. gonidiaformans, F. russii, F. ulcerans", "F. periodonticum, F. naviforme, F. simiae"],
+    exp: "Fusobacterium w szczelinach dziąsłowych: <strong><em>F. nucleatum</em></strong> (najważniejszy, agreguje inne bakterie), <strong><em>F. alocis</em></strong> i <strong><em>F. sulci</em></strong>. Produkują kwas masłowy."
+  },
+  // GS2 Grupa A
+  {
+    cat: "GS2A",
+    q: "Jak rozróżniamy gatunki <em>Neisseria</em> między sobą?",
+    a: "Na podstawie wytwarzania barwnika (pigmentu)",
+    wrong: ["Na podstawie kształtu kolonii na agarze", "Na podstawie zdolności do hemolizy", "Na podstawie fermentacji cukrów prostych"],
+    exp: "Gatunki Neisseria JU różnimy przede wszystkim <strong>wytwarzaniem barwnika</strong>: <em>N. subflava</em> = żółto-zielony, inne = bezbarwne. To kluczowa cecha diagnostyczna."
+  },
+  {
+    cat: "GS2A",
+    q: "Które gatunki bakterii są przenoszone od matki do dziecka w trakcie pierwszych kontaktów?",
+    a: "Streptococcus mutans i Streptococcus salivarius",
+    wrong: ["Lactobacillus acidophilus i S. salivarius", "S. mutans i Porphyromonas gingivalis", "Candida albicans i S. mutans"],
+    exp: "<strong><em>S. mutans</em></strong> i <strong><em>S. salivarius</em></strong> są przekazywane drogą pionową (matka → dziecko) przez ślinę — to tzw. window of infectivity. Wczesna kolonizacja S. mutans = wyższe ryzyko próchnicy."
+  },
+  {
+    cat: "GS2A",
+    q: "Jakie drobnoustroje zwiększają swoją liczebność przy noszeniu protez ruchomych?",
+    a: "Candida albicans",
+    wrong: ["Streptococcus mutans", "Haemophilus parainfluenzae", "Fusobacterium nucleatum"],
+    exp: "<strong><em>Candida albicans</em></strong> — protezy tworzą środowisko o obniżonym pH i niedotlenione nisze pod płytą protezy. Kliniczne następstwo: kandydoza protetyczna (stomatitis prothetica)."
+  },
+  {
+    cat: "GS2A",
+    q: "Który gatunek pałeczek hemofilnych (Haemophilus) występuje w jamie ustnej w największych ilościach?",
+    a: "Haemophilus parainfluenzae",
+    wrong: ["Haemophilus influenzae", "Haemophilus aphrophilus", "Haemophilus ducreyi"],
+    exp: "<strong><em>H. parainfluenzae</em></strong> dominuje wśród Haemophilus w JU. Uwaga: wymaga heminy (czynnik X) i NAD (czynnik V) w podłożu hodowlanym — stąd rośnie na agarze czekoladowym."
+  },
+  {
+    cat: "GS2A",
+    q: "Jakich czynników wymaga podłoże do hodowli <em>Haemophilus</em>?",
+    a: "Heminy (czynnik X) i NAD (czynnik V)",
+    wrong: ["Witaminy K i hemin", "Krwi końskiej i CO₂", "Cholesterolu i kwasów tłuszczowych"],
+    exp: "<em>Haemophilus</em> wymaga w hodowli: <strong>czynnik X = hemina</strong> (niezbędna do syntezy cytochromów) i <strong>czynnik V = NAD</strong> (kofaktor enzymatyczny). Stąd rosną na agarze czekoladowym — podgrzanie uwalnia te czynniki z erytrocytów."
+  },
+  {
+    cat: "GS2A",
+    q: "Jaka bakteria jest odpowiedzialna za młodzieńcze zapalenie przyzębia (aggressive periodontitis)?",
+    a: "Aggregatibacter actinomycetemcomitans",
+    wrong: ["Porphyromonas gingivalis", "Fusobacterium nucleatum", "Treponema denticola"],
+    exp: "<strong><em>Aggregatibacter actinomycetemcomitans</em></strong> (dawniej Actinobacillus) = kluczowy patogen młodzieńczego zapalenia przyzębia. Produkuje leukotoksynę niszczącą neutrofile."
+  },
+  {
+    cat: "GS2A",
+    q: "Choroba dłoni, stóp i jamy ustnej (hand-foot-mouth disease) jest wywoływana przez...",
+    a: "Wirusy Coxsackie",
+    wrong: ["Herpes simplex virus", "Wirusy ECHO", "Paramyksowirusy"],
+    exp: "<strong>Wirusy Coxsackie</strong> (enterowirusy) = choroba dłoni-stóp-ust. Charakterystyczne pęcherzyki na dłoniach, stopach i błonie śluzowej JU. Nie mylić z opryszczką (HSV-1)!"
+  },
+  // GS2 Grupa B
+  {
+    cat: "GS2B",
+    q: "Czego nie posiadają bakterie z rodzaju <em>Veillonella</em>?",
+    a: "Glukokinazy i fruktokinazy",
+    wrong: ["Ściany komórkowej i fimbrii", "Katalazy i oksydazy", "Otoczki i rzęsek"],
+    exp: "<em>Veillonella</em> nie ma <strong>glukokinazy ani fruktokinazy</strong> — nie może fermentować glukozy ani fruktozy. Żyje natomiast z metabolitów innych bakterii (kwas mlekowy → produkty końcowe). Symbiont w biofilmie!"
+  },
+  {
+    cat: "GS2B",
+    q: "Która bakteria wżera się w powierzchnię podłoża agarowego tworząc charakterystyczne wgłębienia?",
+    a: "Eikenella corrodens",
+    wrong: ["Simonsiella muelleri", "Capnocytophaga ochracea", "Fusobacterium nucleatum"],
+    exp: "<strong><em>Eikenella corrodens</em></strong> — nazwa mówi wszystko: *corrodens* = wżerający się. Wgłębia kolonię w agar. Gram(-), fakultatywny beztlenowiec, składnik flory JU i patogen ran po ukąszeniu człowieka."
+  },
+  {
+    cat: "GS2B",
+    q: "Gdzie bytuje forma utajona wirusa HSV-1?",
+    a: "W zwoju nerwu trójdzielnego (zwój Gassera)",
+    wrong: ["W śliniance przyusznej", "W węzłach chłonnych szyjnych", "W nabłonku błony śluzowej policzka"],
+    exp: "HSV-1 po pierwotnej infekcji pozostaje uśpiony w <strong>zwoju nerwu trójdzielnego</strong> (Ganglion trigeminale Gasseri). Reaktywacja (stres, UV, immunosupresja) → opryszczka wargowa (herpes labialis)."
+  },
+  {
+    cat: "GS2B",
+    q: "Jaki procent mikroflory grzbietu języka stanowi <em>Veillonella</em>?",
+    a: "16%",
+    wrong: ["5%", "25%", "8%"],
+    exp: "<em>Veillonella</em> stanowi aż <strong>16%</strong> mikroflory grzbietu języka. To Gram(-) beztlenowe ziarniaki — jedyne takie w jamie ustnej. Kluczowy partner metaboliczny S. mutans."
+  },
+  // GS1 Grupa A
+  {
+    cat: "GS1A",
+    q: "Podaj gatunki krętków (Treponema) bytujące w jamie ustnej.",
+    a: "T. denticola, T. macrodentium, T. oralis, T. vincentii",
+    wrong: ["T. pallidum, T. pertenue, T. carateum", "T. denticola, T. pallidum, T. oralis", "T. vincentii, T. spirochaetae, T. dentalis"],
+    exp: "Krętki JU: <strong><em>T. denticola, T. macrodentium, T. oralis, T. vincentii</em></strong>. Wykrywamy je <strong>mikroskopią w ciemnym polu</strong>. T. denticola = kluczowy periodontopaten (razem z P. gingivalis i T. forsythia — 'czerwony kompleks')."
+  },
+  {
+    cat: "GS1A",
+    q: "Do bakterii mających zdolność pełzania (gliding motility) zasiedlających jamę ustną należą...",
+    a: "Simonsiella i Capnocytophaga",
+    wrong: ["Fusobacterium i Spirochaeta", "Actinomyces i Treponema", "Campylobacter i Wolinella"],
+    exp: "<strong><em>Simonsiella</em></strong> i <strong><em>Capnocytophaga</em></strong> poruszają się przez pełzanie (gliding) bez rzęsek — cecha wyróżniająca. <em>Simonsiella</em> zasiedla nabłonek JU, Capnocytophaga — patogen u immunosupresyjnych."
+  },
+  {
+    cat: "GS1A",
+    q: "Podaj gatunki niepigmentujące z rodzaju <em>Prevotella</em>.",
+    a: "Prevotella oris, P. oralis, P. bucalis",
+    wrong: ["P. intermedia, P. melaninogenica, P. denticola", "P. bivia, P. disiens, P. bergensis", "P. corporis, P. loescheii, P. pallens"],
+    exp: "Czarnopigmentowe Prevotella: <em>P. intermedia, P. denticola, P. melaninogenica</em>. Niepigmentujące: <strong><em>P. oris, P. oralis, P. bucalis</em></strong> — brak pigmentu, ale też patogeny przyzębia."
+  },
+  {
+    cat: "GS1A",
+    q: "Jaki rodzaj kwasu produkują bakterie z rodzaju <em>Fusobacterium</em>?",
+    a: "Kwas masłowy (butyric acid)",
+    wrong: ["Kwas propionowy", "Kwas mlekowy", "Kwas octowy"],
+    exp: "<em>Fusobacterium</em> produkuje głównie <strong>kwas masłowy</strong> — to wysoce cytotoksyczna substancja hamująca proliferację fibroblastów i neutrofilów. To jeden z mechanizmów destrukcji tkanek przyzębia."
+  },
+  {
+    cat: "GS1A",
+    q: "Do pierwszych kolonizatorów czystej powierzchni zębów należą...",
+    a: "Streptococcus oralis i Neisseria spp.",
+    wrong: ["Streptococcus mutans i Lactobacillus", "Fusobacterium nucleatum i Actinomyces", "Porphyromonas gingivalis i Treponema"],
+    exp: "Czysta powierzchnia zęba (po usunięciu osadu) → natychmiastowa adsorpcja glikoprotein śliny (pellicle) → pierwsi kolonizatorzy: <strong><em>S. oralis</em></strong> i <strong><em>Neisseria</em></strong>. Tlenowce przychodzą pierwsze!"
+  },
+  {
+    cat: "GS1A",
+    q: "Wymień 4 pierwsze etapy tworzenia zbiorowiska bakteryjnego (sukcesja w biofilmie).",
+    a: "Przekazywanie → Pozyskiwanie → Gatunki pionierskie → Sukcesja",
+    wrong: ["Adhezja → Proliferacja → Dojrzewanie → Dyspersja", "Pellicle → Adsorpcja → Koagregacja → Biofilm", "Kolonizacja → Koagregacja → Dojrzewanie → Detachment"],
+    exp: "4 etapy sukcesji wg polskiego MJU: <strong>1) Przekazywanie</strong> (ze środowiska/matki) → <strong>2) Pozyskiwanie</strong> (adhezja do pellicle) → <strong>3) Gatunki pionierskie</strong> (pierwsi kolonizatorzy) → <strong>4) Sukcesja</strong> (zmiany składu przez wtórnych kolonizatorów)."
+  },
+  {
+    cat: "GS1A",
+    q: "Jakie czynniki chemiczne stanowią barierę selekcyjną dla gatunków zasiedlających jamę ustną?",
+    a: "Zapotrzebowanie na substancje pokarmowe, potencjał oksydoredukcyjny, pH, właściwości przeciwbakteryjne śliny",
+    wrong: ["Temperatura, wilgotność, ciśnienie osmotyczne", "Stężenie antybiotyków, flora antagonistyczna, lizozym", "Ciśnienie tlenu, stężenie CO₂, temperatura"],
+    exp: "Bariery chemiczne w JU: <strong>zapotrzebowanie pokarmowe</strong> (gatunki mają różne substraty), <strong>Eh</strong> (anaeroby vs. tlenowce), <strong>pH</strong> (kwasoodporne vs. wrażliwe), <strong>ślina</strong> (lizozym, IgA, laktoperoksydaza)."
+  },
+  {
+    cat: "GS1A",
+    q: "Najczęściej spotykanym w jamie ustnej gatunkiem z rodzaju <em>Neisseria</em> jest...",
+    a: "Neisseria subflava",
+    wrong: ["Neisseria sicca", "Neisseria mucosa", "Branhamella catarrhalis"],
+    exp: "<strong><em>Neisseria subflava</em></strong> = najczęstsza Neisseria JU + jedyna produkująca żółto-zielony pigment + gatunek sacharolityczny. Trzy cechy w jednym gatunku — typowy kandydat na wejściówkę!"
+  },
+  // GS1 Grupa B
+  {
+    cat: "GS1B",
+    q: "Wymień gatunki czarnopigmentowych <em>Prevotella</em>.",
+    a: "P. intermedia, P. denticola, P. melaninogenica",
+    wrong: ["P. oris, P. oralis, P. bucalis", "P. bivia, P. intermedia, P. loescheii", "P. melaninogenica, P. bergensis, P. disiens"],
+    exp: "Czarnopigmentowe Prevotella: <strong><em>P. intermedia</em></strong> (ciążowa), <strong><em>P. denticola</em></strong> i <strong><em>P. melaninogenica</em></strong> (melanino = czarny pigment). Pigment = hemina z hemoglobiny gospodarza."
+  },
+  {
+    cat: "GS1B",
+    q: "Wymień czynniki zjadliwości <em>Porphyromonas gingivalis</em>.",
+    a: "Enzymy proteolityczne, otoczka, kwas masłowy, amoniak",
+    wrong: ["Leukotoksyna, kolagenaza, endotoksyna LPS", "Hialuronidaza, fibrynolizynia, toksyna A", "Adhesyny, inwazyny, β-laktamaza"],
+    exp: "<em>P. gingivalis</em> virulence factors: <strong>enzymy proteolityczne</strong> (gingipainy R i K), <strong>otoczka</strong> (hamuje fagocytozę), <strong>kwas masłowy</strong> (cytotoksyczny), <strong>amoniak</strong> (toksyczny dla komórek). Razem = destrukcja tkanek przyzębia."
+  },
+  {
+    cat: "GS1B",
+    q: "Z jakiego obszaru jamy ustnej najczęściej izolowane są gatunki z rodzaju <em>Simonsiella</em>?",
+    a: "Z powierzchni nabłonka błony śluzowej jamy ustnej",
+    wrong: ["Z kieszonek dziąsłowych", "Z powierzchni zębów (kamień nazębny)", "Ze śliny mieszanej"],
+    exp: "<em>Simonsiella</em> specjalizuje się w kolonizacji <strong>nabłonka błony śluzowej</strong> — jest to ekologiczna nisza tego gatunku. Ma zdolność gliding motility co ułatwia poruszanie się po nabłonku."
+  },
+  {
+    cat: "GS1B",
+    q: "Zmiana mikroflory jamy ustnej wraz z wiekiem pacjentów związana jest głównie ze wzrostem których gatunków?",
+    a: "Candida albicans, Klebsiella, E. coli, Pseudomonas aeruginosa, Staphylococcus aureus",
+    wrong: ["Streptococcus mutans, Lactobacillus, Actinomyces", "Treponema denticola, Fusobacterium, Prevotella", "Veillonella, Neisseria, Haemophilus"],
+    exp: "Z wiekiem (starsi pacjenci, leki, choroby) pojawiają się gatunki typowo alochtoniczne: <strong><em>Candida albicans, Klebsiella, E. coli, P. aeruginosa, S. aureus</em></strong>. Mówi się o 'medykalizacji' flory JU."
+  },
+  {
+    cat: "GS1B",
+    q: "Gram-ujemne beztlenowe ziarniaki w jamie ustnej zalicza się do rodzaju...",
+    a: "Veillonella",
+    wrong: ["Neisseria", "Peptostreptococcus", "Branhamella"],
+    exp: "<strong><em>Veillonella</em></strong> = jedyne Gram(-) beztlenowe ziarniaki JU. Neisseria jest Gram(-) ale tlenowa. Peptostreptococcus jest Gram(+) beztlenowy. Veillonella = symbol: małe, anaerobowe, bez glukokinazy."
+  }
+];
+
+let currentQuestions = [];
+let currentIndex = 0;
+let correctCount = 0;
+let wrongCount = 0;
+let answered = false;
+let selectedCats = new Set();
+let wrongQuestions = [];
+let quizMode = 'mcq';
+
+function getCategories() {
+  return [...new Set(ALL_QUESTIONS.map(q => q.cat))];
+}
+
+function initSetup() {
+  const cats = getCategories();
+  cats.forEach(c => selectedCats.add(c));
+  const bar = document.getElementById('filter-bar');
+  bar.innerHTML = '';
+  const allBtn = document.createElement('button');
+  allBtn.className = 'filter-btn active';
+  allBtn.textContent = 'Wszystkie';
+  allBtn.onclick = () => toggleAll(allBtn);
+  bar.appendChild(allBtn);
+  cats.forEach(cat => {
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn active';
+    btn.dataset.cat = cat;
+    btn.textContent = cat;
+    btn.onclick = () => toggleCat(cat, btn, allBtn);
+    bar.appendChild(btn);
+  });
+  document.getElementById('total-count').textContent = ALL_QUESTIONS.length;
+}
+
+function toggleAll(allBtn) {
+  const cats = getCategories();
+  const catBtns = document.querySelectorAll('[data-cat]');
+  if (selectedCats.size === cats.length) {
+    selectedCats.clear();
+    catBtns.forEach(b => b.classList.remove('active'));
+    allBtn.classList.remove('active');
+  } else {
+    cats.forEach(c => selectedCats.add(c));
+    catBtns.forEach(b => b.classList.add('active'));
+    allBtn.classList.add('active');
+  }
+  updateCount();
+}
+
+function toggleCat(cat, btn, allBtn) {
+  if (selectedCats.has(cat)) {
+    selectedCats.delete(cat);
+    btn.classList.remove('active');
+  } else {
+    selectedCats.add(cat);
+    btn.classList.add('active');
+  }
+  const cats = getCategories();
+  allBtn.classList.toggle('active', selectedCats.size === cats.length);
+  updateCount();
+}
+
+function updateCount() {
+  const count = ALL_QUESTIONS.filter(q => selectedCats.has(q.cat)).length;
+  document.getElementById('total-count').textContent = count;
+}
+
+function setMode(mode, el) {
+  quizMode = mode;
+  document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('mode-display').textContent = el.textContent;
+}
+
+function shuffle(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function startQuiz(fromWrong = false) {
+  if (fromWrong) {
+    currentQuestions = shuffle([...wrongQuestions]);
+  } else {
+    currentQuestions = shuffle(ALL_QUESTIONS.filter(q => selectedCats.has(q.cat)));
+  }
+  currentIndex = 0;
+  correctCount = 0;
+  wrongCount = 0;
+  wrongQuestions = [];
+
+  document.getElementById('setup-screen').style.display = 'none';
+  document.getElementById('results-screen').classList.remove('show');
+  document.getElementById('quiz-screen').style.display = 'block';
+  showQuestion();
+}
+
+function showQuestion() {
+  answered = false;
+  const q = currentQuestions[currentIndex];
+  const total = currentQuestions.length;
+
+  document.getElementById('q-counter').textContent = `Pytanie ${currentIndex + 1} z ${total}`;
+  document.getElementById('score-live').textContent = `✓ ${correctCount} | ✗ ${wrongCount}`;
+  document.getElementById('progress-fill').style.width = `${(currentIndex / total) * 100}%`;
+
+  document.getElementById('q-meta').innerHTML = `<span class="q-tag">${q.cat}</span><span>${currentIndex + 1}/${total}</span>`;
+  document.getElementById('q-text').innerHTML = q.q;
+  document.getElementById('explanation').className = 'explanation';
+  document.getElementById('explanation').innerHTML = '';
+  document.getElementById('next-btn').className = 'next-btn';
+
+  const optionsEl = document.getElementById('options');
+  optionsEl.innerHTML = '';
+
+  if (quizMode === 'flash') {
+    renderFlashcard(q);
+  } else if (quizMode === 'truefalse') {
+    renderTrueFalse(q);
+  } else {
+    renderMCQ(q);
+  }
+}
+
+function renderMCQ(q) {
+  const optionsEl = document.getElementById('options');
+  const allOptions = shuffle([q.a, ...q.wrong]);
+  const letters = ['A', 'B', 'C', 'D'];
+  allOptions.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'option-btn';
+    btn.innerHTML = `<span class="option-letter">${letters[i]}</span> ${opt}`;
+    btn.onclick = () => selectAnswer(btn, opt === q.a, q, allOptions, optionsEl);
+    optionsEl.appendChild(btn);
+  });
+}
+
+function renderTrueFalse(q) {
+  const optionsEl = document.getElementById('options');
+  // Use the question as a statement, randomize if true or false
+  const isTrueStatement = Math.random() > 0.4;
+  let statement, correctAnswer;
+
+  if (isTrueStatement) {
+    statement = `Twierdzenie: <em>${q.a}</em> to prawidłowa odpowiedź na pytanie: ${q.q}`;
+    correctAnswer = 'PRAWDA';
+  } else {
+    const wrongOpt = q.wrong[Math.floor(Math.random() * q.wrong.length)];
+    statement = `Twierdzenie: <em>${wrongOpt}</em> to prawidłowa odpowiedź na pytanie: ${q.q}`;
+    correctAnswer = 'FAŁSZ';
+  }
+
+  document.getElementById('q-text').innerHTML = statement;
+
+  ['PRAWDA', 'FAŁSZ'].forEach(opt => {
+    const btn = document.createElement('button');
+    btn.className = 'option-btn';
+    btn.innerHTML = `<span class="option-letter">${opt === 'PRAWDA' ? '✓' : '✗'}</span> ${opt}`;
+    btn.onclick = () => selectAnswer(btn, opt === correctAnswer, q, ['PRAWDA','FAŁSZ'], optionsEl);
+    optionsEl.appendChild(btn);
+  });
+}
+
+function renderFlashcard(q) {
+  const optionsEl = document.getElementById('options');
+  optionsEl.innerHTML = `
+    <div style="background:var(--surface2);border:1px dashed var(--border);border-radius:8px;padding:2rem;text-align:center;cursor:pointer;" onclick="revealFlash(this)" id="flash-reveal">
+      <div style="color:var(--muted);font-family:var(--font-mono);font-size:0.8rem;margin-bottom:0.5rem">👆 Kliknij aby zobaczyć odpowiedź</div>
+      <div style="font-size:2rem">🤔</div>
+    </div>
+  `;
+}
+
+function revealFlash(el) {
+  const q = currentQuestions[currentIndex];
+  el.innerHTML = `<div style="font-size:1rem;font-weight:600;color:var(--accent);line-height:1.5">${q.a}</div>`;
+  el.style.borderColor = 'rgba(0,212,170,0.4)';
+  el.onclick = null;
+
+  const expEl = document.getElementById('explanation');
+  expEl.innerHTML = `<span class="hint-icon">💡</span> ${q.exp}`;
+  expEl.classList.add('show');
+
+  const optionsEl = document.getElementById('options');
+  const btnWrap = document.createElement('div');
+  btnWrap.style.cssText = 'display:flex;gap:0.6rem;margin-top:0.8rem';
+  ['✓ Umiałem', '✗ Nie wiedziałem'].forEach((txt, i) => {
+    const btn = document.createElement('button');
+    btn.style.cssText = `flex:1;padding:0.7rem;border-radius:6px;font-family:var(--font-head);font-weight:600;font-size:0.85rem;cursor:pointer;border:1px solid ${i===0?'var(--correct)':'var(--wrong)'};background:${i===0?'rgba(0,212,170,0.1)':'rgba(255,107,107,0.1)'};color:${i===0?'var(--correct)':'var(--wrong)'}`;
+    btn.textContent = txt;
+    btn.onclick = () => {
+      const correct = i === 0;
+      if (correct) correctCount++; else { wrongCount++; wrongQuestions.push(currentQuestions[currentIndex]); }
+      btnWrap.querySelectorAll('button').forEach(b => b.disabled = true);
+      document.getElementById('next-btn').classList.add('show');
+      document.getElementById('score-live').textContent = `✓ ${correctCount} | ✗ ${wrongCount}`;
+    };
+    btnWrap.appendChild(btn);
+  });
+  optionsEl.appendChild(btnWrap);
+}
+
+function selectAnswer(clickedBtn, isCorrect, q, allOptions, optionsEl) {
+  if (answered) return;
+  answered = true;
+
+  const btns = optionsEl.querySelectorAll('.option-btn');
+
+  if (isCorrect) {
+    clickedBtn.classList.add('correct');
+    correctCount++;
+  } else {
+    clickedBtn.classList.add('wrong');
+    wrongCount++;
+    wrongQuestions.push(currentQuestions[currentIndex]);
+    // reveal correct
+    btns.forEach(btn => {
+      const text = btn.textContent.slice(1).trim();
+      if (text === q.a) btn.classList.add('reveal-correct');
+    });
+  }
+
+  btns.forEach(btn => btn.disabled = true);
+
+  const expEl = document.getElementById('explanation');
+  expEl.innerHTML = `<span class="hint-icon">💡</span> ${q.exp}`;
+  expEl.classList.add('show');
+
+  document.getElementById('next-btn').classList.add('show');
+  document.getElementById('score-live').textContent = `✓ ${correctCount} | ✗ ${wrongCount}`;
+}
+
+function nextQuestion() {
+  currentIndex++;
+  if (currentIndex >= currentQuestions.length) {
+    showResults();
+  } else {
+    document.getElementById('question-card').style.animation = 'none';
+    requestAnimationFrame(() => {
+      document.getElementById('question-card').style.animation = '';
+      showQuestion();
+    });
+  }
+}
+
+function showResults() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  const results = document.getElementById('results-screen');
+  results.classList.add('show');
+
+  const total = currentQuestions.length;
+  const pct = Math.round((correctCount / total) * 100);
+
+  document.getElementById('result-percent').textContent = pct + '%';
+  document.getElementById('correct-count').textContent = correctCount;
+  document.getElementById('wrong-count').textContent = wrongCount;
+
+  const circumference = 2 * Math.PI * 58;
+  const offset = circumference * (1 - pct / 100);
+  setTimeout(() => {
+    document.getElementById('score-ring-circle').style.strokeDashoffset = offset;
+  }, 100);
+
+  let title, msg;
+  if (pct === 100) { title = '🏆 PERFEKCJA!'; msg = 'Zdajesz na 5.0 — i to z marszu!'; }
+  else if (pct >= 80) { title = '🔥 Świetnie!'; msg = 'Solidna wiedza, kilka szczegółów do powtórzenia.'; }
+  else if (pct >= 60) { title = '📚 Dobry wynik'; msg = 'Przejdź błędne pytania — zaraz będzie perfekcja!'; }
+  else { title = '💪 Trzeba powtórzyć'; msg = 'Nie martw się — ADHD + repetycja = sukces!'; }
+
+  document.getElementById('results-title').textContent = title;
+  document.getElementById('results-msg').textContent = `${msg} (${correctCount}/${total})`;
+}
+
+function restartQuiz() {
+  startQuiz(false);
+}
+
+function restartWrong() {
+  if (wrongQuestions.length === 0) {
+    alert('Brak błędnych odpowiedzi — jesteś niesamowity! 🏆');
+    return;
+  }
+  startQuiz(true);
+}
+
+function backToSetup() {
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('results-screen').classList.remove('show');
+  document.getElementById('setup-screen').style.display = 'block';
+}
+
+// Init
+initSetup();
+</script>
+</body>
+</html>

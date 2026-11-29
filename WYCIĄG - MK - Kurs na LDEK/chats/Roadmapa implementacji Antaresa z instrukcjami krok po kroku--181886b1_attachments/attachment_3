@@ -1,0 +1,202 @@
+PEŁNY AUDYT ANTARES
+L1: DATA LAYER
+1. Tabela user_question_progress — kolumny ANTARES
+correct_streak, wrong_streak — ✅ Odczytywane i zapisywane w submitAnswer.ts (linie 182, 195-198, 226-228)
+is_leech, leech_count — ✅ Odczytywane (linia 182) i zapisywane (linie 229-230) w submitAnswer.ts
+avg_time_seconds — ✅ Odczytywane (linia 182), obliczane EMA 0.7/0.3 (linie 211-219), zapisywane (linia 234)
+last_rating — ✅ Obliczane z gradeToLastRatingLabel (linia 224), zapisywane (linia 231)
+2. Tabela topic_mastery_cache — typ/interface
+✅ TopicKnowledgeState w examReadiness.ts odpowiada wszystkim kolumnom. UPSERT w recalculateTopicMastery.ts (linia 172-192) z onConflict: "user_id,topic_id". SELECT w wielu miejscach (buildAntaresInteligentnaSession.ts linia 138, completeSessionPostAntares.ts linia 314).
+
+⚠️ Brak kolumny questions_last_7d w upsert — recalculateTopicMastery nie zapisuje tej wartości do bazy. W completeSessionPostAntares.ts linia 358 jest hardcoded questionsLast7d: 0. To pole w TopicKnowledgeState nigdy nie jest uzupełniane.
+
+3. Tabela learning_events — INSERT
+"answer" — ✅ submitAnswer.ts linia 261-268, payload: question_id, is_correct, confidence, retrievability, time_seconds
+"session_end" — ✅ completeSession.ts linia 302-312, payload: session_id, accuracy, duration_seconds, total_questions, correct_answers
+"leech_hit" — ✅ submitAnswer.ts linia 272-287, only when !wasLeech && isLeech
+4. Tabela profiles — kolumny ANTARES
+exam_date — ✅ Odczytywane w completeSessionPostAntares.ts (linia 367), ustawiane w settings
+exam_readiness_score — ✅ Zapisywane w completeSessionPostAntares.ts (linia 417)
+preferred_session_length — ⚠️ Nie znaleziono nigdzie w kodzie. Kolumna nigdzie nie jest odczytywana ani zapisywana.
+avg_session_hour — ✅ Odczytywane i EMA 0.8/0.2 w completeSession.ts (linie 244-258)
+learning_velocity — ✅ Obliczane jako ratio thisWeek/lastWeek w completeSession.ts (linie 261-298)
+L2: FSRS CORE
+5. retrievability.ts
+✅ Importuje { fsrs, type Card, State } z "ts-fsrs" poprawnie
+✅ getRetrievability zwraca 0 gdy state === "new" lub brak last_answered_at (linia 72)
+✅ stateFromString mapuje string → State enum poprawnie (linie 26-38), default → State.New
+✅ inputToCard buduje pełen Card z wszystkimi polami (linie 44-58): due, stability, difficulty, elapsed_days, scheduled_days, learning_steps, reps, lapses, state, last_review
+✅ scheduler ma request_retention: 0.9 (linia 3)
+6. confidenceCalibration.ts
+✅ calibrationScore zwraca zakres -1..1 (underconf - overconf, obie 0..1)
+✅ Formula: underconf - overconf (linia 34)
+✅ overconf = 1 - (na_pewno_correct / na_pewno_total) (linie 26-29)
+✅ Obsługuje dzielenie przez 0: total > 0 ? ... : 0 (linia 27, 31)
+L3: KNOWLEDGE STATE MODEL
+7. leechDetector.ts
+✅ LEECH_THRESHOLD === 3 (linia 2)
+✅ LEECH_RESET_STREAK === 2 (linia 5)
+✅ a) Oznacza leech gdy wrongStreak >= 3 I NIE jest leechem (linia 25)
+✅ b) Resetuje leech gdy correctStreak >= 2 I JEST leechem (linia 28)
+✅ c) Inkrementuje leechCount + 1 TYLKO przy nowym oznaczeniu (linia 26)
+✅ d) NIE dekrementuje leechCount przy resecie (linia 29: currentLeechCount bez zmian)
+L4: PRIORITY ENGINE
+8. urgencyScore.ts
+Przed naprawą — ❌ BUG:
+
+Brakowało weaknessBoost, leechFactor i overdueFactor cap na 1.5
+Była prosta formuła forget * 0.65 + overdueNorm * 0.35 bez tych komponentów
+Po naprawie — ✅:
+
+retrievabilityUrgency = 1 - r ✅
+overdueFactor capped na 1.5 ✅
+weaknessBoost = (1 - topicMasteryScore) * 0.3 ✅
+leechFactor = 0.7 dla leechów (depriorytetyzacja) ✅
+Zwraca zakres 0..1 (clamp) ✅
+9. newQuestionPriority.ts
+Przed naprawą — ❌ BUG:
+
+weaknessBoost = (1 - topicMasteryScore) * 0.4 potem * 0.3 = efektywny wpływ 0.12 zamiast 0.3
+Po naprawie — ✅:
+
+coverageUrgency = 1 - topicCoverageRatio ✅
+difficultyFit z mapą { latwe: 0.3, srednie: 0.6, trudne: 0.9 } ✅
+Wagi: coverage 0.4, difficultyFit 0.3, weakness 0.3 ✅ (teraz poprawne)
+L5: SESSION COMPOSER
+10. sessionComposer.ts — composeSession
+✅ Dynamiczna proporcja due/new: dueRatio = dueCount / (totalPool + 1) (linia 233)
+✅ Exam pressure: < 14 dni → +0.2, < 30 dni → +0.1 (linie 237-241)
+✅ dueRatio clampowany do [0.1, 0.95] (linia 244)
+✅ Max 3 leechy: nLeechCap = Math.min(3, ...) (linia 251)
+✅ Leechy zabierają sloty z due: takeDue = takeDue.slice(0, takeDue.length - k) (linie 260-263)
+11. interleaveByTopic
+✅ Zapobiega 2 pytaniom z samego topiku pod rząd (linia 102)
+✅ Fallback: forced push gdy progressed === false (linie 106-116)
+✅ Shuffle dla 1 topiku (linia 88: return shuffle(questions))
+12. applyDifficultyCurve
+✅ Warmup = 20% (Math.floor(n * 0.2), sortByDifficulty ascending — łatwe) (linie 158, 167)
+✅ Core = 60% (sortByDifficulty descending — trudne) (linie 159, 168)
+✅ Cooldown = reszta (ascending — łatwiejsze) (linie 160, 169)
+✅ Pomija krzywą dla <= 5 pytań, zwraca shuffle (linia 154)
+L5b: MID-SESSION ADAPTATION
+13. midSessionAdapter.ts — adaptRemainingQuestions
+✅ Wymaga min 5 odpowiedzi: if (last.length < 5) return ... (linia 74)
+✅ Flow zone 70-85% → brak zmian (linia 80)
+✅ < 50% → flaguje trudne do zamiany na łatwiejsze _needsEasierSwap (linia 84-91)
+✅ > 90% → flaguje łatwe do zamiany na trudniejsze _needsHarderSwap (linia 94-101)
+14. detectFatigue
+✅ Wymaga min 15 odpowiedzi (linia 162)
+✅ Porównuje first 10 vs last 10 (linie 166-167)
+✅ accuracyDrop > 0.2 LUB timeIncrease > 1.5 → fatigued (linia 178)
+✅ Suggestion po POLSKU: "Twoja skuteczność spada..." (linia 183)
+L6: FEEDBACK LAYER
+15. examReadiness.ts
+✅ score = round(avgMastery * coveragePenalty * 100) (linia 92-94)
+✅ avgMastery jest WAŻONA totalQuestions per topic (funkcja weightedAverage, linie 41-54)
+✅ coveragePenalty = avgCoverage / 0.5 gdy < 50% (linia 91)
+✅ Verdict 4 progi: >=85, >=70, >=50, <50 (linie 97-105)
+✅ dailyRecommendation clampowane [10, 100] (linia 131)
+✅ weakestTopics top 3 najsłabsze (linie 107-110)
+16. sessionInsights.ts
+✅ a) accuracy, avgTimeSeconds (linie 55-60)
+✅ b) fastestQuestion, slowestQuestion (linie 62-81)
+✅ c) topicAccuracy breakdown (linie 83-105)
+✅ d) leechesHit lista (linie 107-114)
+✅ e) retrievabilityGain (linie 116-123)
+✅ f) masteryDelta per topic (linie 125-134)
+✅ g) nextSessionFocus (topic z accuracy < 60%) (linie 136-152)
+✅ h) calibrationTip (overconfident/underconfident) (linie 156-170)
+INTEGRACJA: submitAnswer (punkt 17)
+✅ a) Aktualizuje correct_streak / wrong_streak (linie 196-198)
+✅ b) Wywołuje updateLeechStatus, zapisuje is_leech, leech_count (linie 203-208, 229-230)
+✅ c) avg_time_seconds running average EMA 0.7/0.3 (linie 217-219)
+✅ d) Zapisuje last_rating (linie 224, 231)
+✅ e) Insert learning_event "answer" z payloadem (linie 250-268)
+✅ f) Insert "leech_hit" gdy !wasLeech && isLeech (linie 272-287)
+✅ g) Cały blok w try-catch, nie blokuje flow (linie 178, 288-290)
+INTEGRACJA: startSession — tryb inteligentna (punkt 18)
+✅ a) Pobiera due questions (next_review <= NOW) — buildAntaresInteligentnaSession.ts linie 157-165
+✅ b) Oblicza retrievability per pytanie (linia 202)
+✅ c) Pobiera topic mastery z topic_mastery_cache (linie 138-155)
+✅ d) Oblicza urgency score per due (linia 203-208)
+✅ e) Pobiera unseen (brak w user_question_progress) — linia 181
+✅ f) Oblicza priority score per unseen (linie 260-265)
+✅ g) Pobiera leechy osobno (is_leech = true) — linie 167-173
+✅ h) Oblicza accuracyLast20 (linie 87-112)
+✅ i) Wywołuje composeSession (linia 277)
+✅ j) Fallback na starą logikę w startSession.ts (linie 196-211)
+Naprawiono w tym audycie:
+
+❌→✅ examDate teraz jest pobierany z profiles.exam_date zamiast hardcoded null
+❌→✅ calculateDueUrgency teraz otrzymuje topicMasteryScore i isLeech
+19. Losowość pytań
+✅ Unseen pool jest shufflowany Fisher-Yates: shuffle(unseenInPool).slice(0, MAX_UNSEEN_CANDIDATES) (linia 252). Due sortowane wg urgency score, leechy wg urgency. interleaveByTopic i applyDifficultyCurve stosują shuffle w ramach grup trudności. Brak .order("id") nigdzie.
+
+INTEGRACJA: completeSession (punkt 20)
+✅ a) Zbiera affected topicIds (linie 215-231)
+✅ b) Wywołuje recalculateTopicMastery (w runCompleteSessionPostAntares, linia 157)
+✅ c) Generuje SessionInsights (linia 303-310)
+✅ d) Oblicza ExamReadiness i updatuje profiles.exam_readiness_score (linie 389-420)
+✅ e) avg_session_hour EMA 0.8/0.2 (linie 244-258)
+✅ f) learning_velocity ratio thisWeek/lastWeek (linie 270-298)
+✅ g) Insert "session_end" learning event (linie 302-312)
+21. Czy completeSession jest SZYBKI?
+✅ a) Response do klienta wychodzi PRZED ciężkimi obliczeniami — linia 318 return { ok: true, summary } jest wykonany przed background
+✅ b) Ciężkie obliczenia (topic mastery, insights, readiness, avg_session_hour, velocity, session_end event) są w Promise.resolve().then(async () => {...}) fire-and-forget (linia 211)
+✅ c) Podział: fast path (basic stats + XP + streak + summary build) → return → background (ANTARES)
+INTEGRACJA: mid-session (punkt 22)
+✅ a) Wywołuje adaptRemainingQuestions po każdej odpowiedzi (linia 149 w useSessionStudyFlow.ts)
+✅ b) Realizuje zamiany applyDifficultySwapsToRemaining (linia 153)
+✅ c) Wywołuje detectFatigue (linia 156)
+✅ d) Jednorazowy baner fatigue: fatigueShownRef.current = true (linia 161), w UI fixedtoast z dismiss (SessionStudyView linie 161-178)
+INTEGRACJA: UI podsumowania (punkt 23)
+✅ a) Renderuje się NATYCHMIAST z danych klienckich — buildClientSessionSummary jest wywoływane synchronicznie, setCompletedSummary natychmiast podmienia widok
+✅ b) NIE ma ekranu "Generowanie podsumowania" — scheduleServerSessionComplete jest fire-and-forget, enrichuje istniejące summary przez onEnrich
+✅ c) Wyświetla: accuracy, total/correct, duration — w SummaryHero
+✅ d) Wyświetla topic breakdown — SummaryTopicBreakdown
+✅ e) Przycisk "Powtórz błędne" DZIAŁA — SummaryActions → persistRetryWrongIds → nawigacja z retry key
+✅ f) Disabled gdy brak błędnych: disabled={wrongIds.length === 0} (linia 35)
+recalculateTopicMastery (punkt 24)
+✅ a) Dla każdego topicId oblicza: coverage, accuracy, avgRetrievability (linie 114-131)
+✅ b) masteryScore = coverage * 0.3 + accuracy * 0.3 + avgRetrievability * 0.4 (linia 133-134)
+✅ c) Trend: improving (acc7d > accuracy + 0.05), declining (< accuracy - 0.05), stable (linie 162-169)
+✅ d) Upsert z onConflict: "user_id,topic_id" (linia 191)
+✅ e) Przelicza weakness_rank (1 = najsłabszy, order ascending by mastery_score) (linie 199-222)
+✅ f) Jest w try-catch (linia 223)
+BARREL EXPORT (punkt 25)
+✅ index.ts re-exportuje WSZYSTKIE 10 modułów ANTARES: retrievability, leechDetector, confidenceCalibration, urgencyScore, newQuestionPriority, sessionComposer, examReadiness, sessionInsights, midSessionAdapter, recalculateTopicMastery.
+
+⚠️ Bezpośrednie importy istnieją (nie przez barrel): submitAnswer.ts, completeSessionPostAntares.ts, useSessionStudyFlow.ts, buildAntaresInteligentnaSession.ts — wszystkie importują bezpośrednio z plików modułów. Funkcjonalnie OK (tree shaking), ale niekonsekwentne.
+
+EDGE CASES (punkt 26)
+✅ a) Student z 0 odpowiedziami — composeSession z pustym dueQuestions i leechQuestions zwróci same unseen (dueRatio = 0 → clamp to 0.1)
+✅ b) Student z 100% accuracy → adaptRemainingQuestions flaguje _needsHarderSwap dla łatwych (recentAccuracy > 0.9)
+✅ c) Topic z 0 pytaniami — recalculateTopicMastery sprawdza totalQuestions > 0 przed dzieleniem (linia 115)
+✅ d) Sesja z 1 pytaniem — applyDifficultyCurve shuffle dla <= 5; detectFatigue wymaga 15, zwraca isFatigued: false
+✅ e) Brak exam_date (null) → daysUntilExam zwraca null, exam pressure nie jest aplikowany; calculateExamReadiness działa z examDate: null
+✅ f) Wszystkie pytania seen → unseenQuestions pusta, sesja z samych due (dueRatio clamp 0.95)
+✅ g) Brak due → dueQuestions pusta, sesja z samych unseen (dueRatio → 0, clamp 0.1)
+PODSUMOWANIE
+Status	Ilość
+✅ OK
+23 punkty
+⚠️ Częściowe
+2 punkty
+❌ Brak/Bug
+3 bugi (naprawione)
+NAPRAWIONE W TYM AUDYCIE:
+urgencyScore.ts — Dodano brakujące komponenty: weaknessBoost = (1 - topicMasteryScore) * 0.3, leechFactor = 0.7 (depriorytetyzacja), overdueFactor cap na 1.5. Formuła zastąpiona pełną wersją z 4 składnikami.
+
+newQuestionPriority.ts — Naprawiono double-scaling weaknessBoost: było (1 - mastery) * 0.4 * 0.3 = 0.12 efektywnie, teraz jest (1 - mastery) * 0.3 jak w specyfikacji.
+
+buildAntaresInteligentnaSession.ts — Naprawiono 3 rzeczy:
+
+examDate jest teraz pobierany z profiles.exam_date zamiast hardcoded null (exam pressure w composeSession nie działało)
+calculateDueUrgency otrzymuje teraz topicMasteryScore (weakness boost)
+calculateDueUrgency otrzymuje isLeech (leech depriorytetyzacja)
+WYMAGA RĘCZNEJ INTERWENCJI:
+questions_last_7d w topic_mastery_cache — recalculateTopicMastery nie zapisuje tej kolumny do bazy, a completeSessionPostAntares hardcodes questionsLast7d: 0. Wymaga decyzji: dodać obliczanie i zapis w recalculateTopicMastery, lub usunąć z interfejsu TopicKnowledgeState.
+
+preferred_session_length w profiles — Kolumna nigdzie w kodzie nie jest ani odczytywana ani zapisywana. Wymaga decyzji: dodać UI w settings + integrację z composeSession, lub usunąć z bazy.
+
+Bezpośrednie importy z modułów ANTARES — 4 pliki importują bezpośrednio zamiast przez barrel index.ts. Nie jest to bug, ale niekonsekwencja. Opcjonalne do uporządkowania.

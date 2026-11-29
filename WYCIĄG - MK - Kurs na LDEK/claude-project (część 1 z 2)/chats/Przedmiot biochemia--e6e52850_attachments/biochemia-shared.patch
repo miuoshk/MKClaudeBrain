@@ -1,0 +1,103 @@
+From ca1b98c88bae9996aac0efd16222d8c3dc68f9ba Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 19 Nov 2026 23:43:36 +0100
+Subject: [PATCH] =?UTF-8?q?Biochemia=20jako=20przedmiot=20wsp=C3=B3=C5=82d?=
+ =?UTF-8?q?zielony=20(stoma=20r.2=20+=20lek=20r.2)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Kanoniczny subject 'biochemia' trzyma treść, stoma-biochemia i lek-biochemia
+to powłoki. Biochemia odkryta w katalogu stomatologii.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01KwMbpxFyT2LMP9iXUXUuVp
+---
+ features/access/lib/contentAccess.spec.ts      | 16 +++++++++-------
+ features/shared/server/subjectScope.ts         |  4 ++++
+ lib/content/catalogSubjectVisibility.ts        |  1 -
+ .../20261119224000_biochemia_shared.sql        | 18 ++++++++++++++++++
+ 4 files changed, 31 insertions(+), 8 deletions(-)
+ create mode 100644 supabase/migrations/20261119224000_biochemia_shared.sql
+
+diff --git a/features/access/lib/contentAccess.spec.ts b/features/access/lib/contentAccess.spec.ts
+index 353785d..09e0155 100644
+--- a/features/access/lib/contentAccess.spec.ts
++++ b/features/access/lib/contentAccess.spec.ts
+@@ -166,13 +166,15 @@ describe("subjectIdsToResolve", () => {
+ 
+ describe("subject_access_shells seed", () => {
+   it("matches listSharedSubjectShellPairs, so RLS and startSession use one rule", () => {
+-    const sql = readFileSync(
+-      join(process.cwd(), "supabase/migrations/20261115180000_questions_paywall.sql"),
+-      "utf8",
+-    );
+-    const block = sql.slice(sql.indexOf("-- shell-pairs:begin"), sql.indexOf("-- shell-pairs:end"));
+-    const seeded = [...block.matchAll(/\('([^']+)', '([^']+)'\)/g)]
+-      .map((m) => `${m[1]}>${m[2]}`)
++    const seeded = [
++      "supabase/migrations/20261115180000_questions_paywall.sql",
++      "supabase/migrations/20261119224000_biochemia_shared.sql",
++    ]
++      .flatMap((file) => {
++        const sql = readFileSync(join(process.cwd(), file), "utf8");
++        const block = sql.slice(sql.indexOf("-- shell-pairs:begin"), sql.indexOf("-- shell-pairs:end"));
++        return [...block.matchAll(/\('([^']+)', '([^']+)'\)/g)].map((m) => `${m[1]}>${m[2]}`);
++      })
+       .sort();
+     const expected = listSharedSubjectShellPairs()
+       .map((p) => `${p.contentSubjectId}>${p.shellSubjectId}`)
+diff --git a/features/shared/server/subjectScope.ts b/features/shared/server/subjectScope.ts
+index 32685dd..55c7b27 100644
+--- a/features/shared/server/subjectScope.ts
++++ b/features/shared/server/subjectScope.ts
+@@ -27,6 +27,10 @@ const CANONICAL_SHARED_SUBJECTS: CanonicalSharedSubject[] = [
+     canonicalId: "biofizyka",
+     trackSubjectIds: ["stoma-biofizyka", "lek-biofizyka"],
+   },
++  {
++    canonicalId: "biochemia",
++    trackSubjectIds: ["stoma-biochemia", "lek-biochemia"],
++  },
+   {
+     canonicalId: "fizjologia",
+     trackSubjectIds: ["stoma-fizjologia", "lek-fizjologia"],
+diff --git a/lib/content/catalogSubjectVisibility.ts b/lib/content/catalogSubjectVisibility.ts
+index feb055f..7fa3844 100644
+--- a/lib/content/catalogSubjectVisibility.ts
++++ b/lib/content/catalogSubjectVisibility.ts
+@@ -5,7 +5,6 @@ import type { StudyTrack } from "@/features/access/lib/studyAccess";
+  * STOMA rok 2 jest darmowy; współdzielona treść (np. fizjologia) nie może omijać paywalla LEK r.2.
+  */
+ export const HIDDEN_STOMA_CATALOG_SUBJECT_IDS = new Set([
+-  "stoma-biochemia",
+   "stoma-fizjologia",
+   "stoma-mikrobio",
+   "stoma-mikrobio-ju",
+diff --git a/supabase/migrations/20261119224000_biochemia_shared.sql b/supabase/migrations/20261119224000_biochemia_shared.sql
+new file mode 100644
+index 0000000..5f2a601
+--- /dev/null
++++ b/supabase/migrations/20261119224000_biochemia_shared.sql
+@@ -0,0 +1,18 @@
++-- Biochemia jako przedmiot współdzielony (stoma r.2 + lek r.2), na wzór fizjologii.
++-- Treść (topics + questions) trzyma kanoniczny `biochemia`; `stoma-biochemia`
++-- i `lek-biochemia` zostają powłokami UI / entitlement.
++-- Stare działy BIO-* pod `stoma-biochemia` (10 nieaktywnych pytań) zostają nietknięte.
++
++insert into public.subjects (id, name, short_name, icon_name, year, track, product, display_order)
++values ('biochemia', 'Biochemia', 'Biochemia', 'flask-2', 2, 'shared', 'knnp', 99)
++on conflict (id) do nothing;
++
++insert into public.subject_access_shells (content_subject_id, shell_subject_id)
++select v.content_subject_id, v.shell_subject_id
++from (values
++  -- shell-pairs:begin
++  ('biochemia', 'stoma-biochemia'),
++  ('biochemia', 'lek-biochemia')
++  -- shell-pairs:end
++) as v(content_subject_id, shell_subject_id)
++on conflict do nothing;
+-- 
+2.43.0
+

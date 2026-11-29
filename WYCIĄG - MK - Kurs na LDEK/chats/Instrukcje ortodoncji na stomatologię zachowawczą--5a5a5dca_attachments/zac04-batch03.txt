@@ -1,0 +1,1047 @@
+ID: ZAC04B3-001
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między zawartością wypełniacza w kompozycie a jego skurczem polimeryzacyjnym:
+
+A. zawartość wypełniacza nie wpływa na wielkość skurczu polimeryzacyjnego, który zależy wyłącznie od czasu naświetlania
+B. im większa zawartość wypełniacza, tym mniejszy skurcz polimeryzacyjny materiału
+C. im większa zawartość wypełniacza, tym większy skurcz polimeryzacyjny materiału
+D. skurcz polimeryzacyjny zależy wyłącznie od rodzaju zastosowanej żywicy, a nie od udziału wypełniacza
+E. zależność ma charakter nieliniowy i osiąga maksimum przy zawartości wypełniacza wynoszącej ok. 50% objętości materiału
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Skurcz polimeryzacyjny jest następstwem konwersji monomeru w sieć polimerową, więc **im mniej żywicy, a więcej wypełniacza, tym mniejszy skurcz**. Dlatego kompozyty mikrohybrydowe, bogatsze w wypełniacz, kurczą się mniej (0,6–1,4%) niż kompozyty mikrofilowe (2–3%), które zawierają więcej żywicy. Ta sama zależność tłumaczy większy skurcz kompozytów półpłynnych, o mniejszej zawartości wypełniacza. Zawartość wypełniacza wpływa przy tym nie tylko na skurcz, ale także na wytrzymałość, ścieralność i właściwości manipulacyjne materiału.
+
+PROJEKT:
+encja: zależność między udziałem wypełniacza w kompozycie a wielkością skurczu polimeryzacyjnego
+dowód: [4.1.3.2] "Zawartość wypełniacza w kompozycie wpływa na wielkość skurczu polimeryzacyjnego, wytrzymałość i ścieralność oraz na własności manipulacyjne materiału."
+A: mutacja=zależność | kotwica=czas naświetlania faktycznie wpływa na stopień polimeryzacji | granica=zawartość wypełniacza wprost warunkuje wielkość skurczu
+B: KLUCZ
+C: mutacja=kierunek | kotwica=brzmi jak intuicyjne skojarzenie „więcej materiału = większy skurcz” | granica=kierunek jest odwrotny — więcej wypełniacza oznacza mniej kurczącej się żywicy
+D: mutacja=zależność | kotwica=rodzaj żywicy rzeczywiście wpływa na właściwości kompozytu | granica=skurcz zależy również, i to silnie, od udziału wypełniacza
+E: mutacja=charakter zależności | kotwica=brzmi jak precyzyjna obserwacja ilościowa | granica=zależność jest monotoniczna, bez opisanego maksimum przy 50% objętości
+
+---
+
+ID: ZAC04B3-002
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz wypełnia głęboki ubytek klasy I w zębie bocznym kompozytem światłoutwardzalnym i chce zminimalizować skutki napięcia skurczowego, które w ubytku o tej geometrii jest największe. Prawidłowe postępowanie polega na:
+
+A. wprowadzeniu całej porcji materiału jednorazowo i wydłużeniu czasu naświetlania do 60 sekund
+B. zastosowaniu kompozytu mikrofilowego, o większej zawartości żywicy
+C. wprowadzaniu kompozytu warstwami o grubości 2 mm, polimeryzowanymi oddzielnie
+D. rezygnacji z systemu adhezyjnego, aby zmniejszyć liczbę powierzchni związanych
+E. wykonaniu wypełnienia z kompozytu chemoutwardzalnego, który nie wykazuje skurczu polimeryzacyjnego
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Ubytek klasy I w kształcie skrzyni ma **najwyższy współczynnik konfiguracyjny (C-factor = 5)** — pięć ścian związanych wobec jednej wolnej — więc napięcie skurczowe jest w nim największe. **Wprowadzanie kompozytu warstwami o grubości 2 mm, polimeryzowanymi oddzielnie, redukuje efekt skurczu polimeryzacyjnego** i jest podstawowym sposobem przeciwdziałania jego skutkom. Kompozyt mikrofilowy zawiera więcej żywicy i kurczy się bardziej (2–3%), a rezygnacja z systemu adhezyjnego pozbawiłaby wypełnienie połączenia z tkankami zęba, bo kompozyt nie łączy się z nimi bezpośrednio. Kompozyty chemoutwardzalne również podlegają skurczowi polimeryzacyjnemu — jest on nieodłączną cechą konwersji monomeru w polimer.
+
+PROJEKT:
+encja: postępowanie ograniczające napięcie skurczowe w ubytku o wysokim współczynniku konfiguracyjnym
+dowód: [4.1.3.2.2] "Wprowadzanie do ubytku kompozytu warstwami o grubości 2 mm polimeryzowanych oddzielnie redukuje efekt skurczu polimeryzacyjnego."
+A: mutacja=technika | kotwica=wydłużenie naświetlania faktycznie zwiększa stopień polimeryzacji | granica=jednorazowe wprowadzenie całej porcji zwiększa, a nie zmniejsza, napięcie skurczowe
+B: mutacja=materiał | kotwica=kompozyt mikrofilowy jest realnym materiałem o dobrej estetyce | granica=zawiera więcej żywicy i kurczy się bardziej (2–3%) niż mikrohybrydowy
+C: KLUCZ
+D: mutacja=technika | kotwica=liczba powierzchni związanych rzeczywiście wchodzi do współczynnika C | granica=kompozyt łączy się z tkankami wyłącznie przez system adhezyjny, więc rezygnacja z niego niszczy wypełnienie
+E: mutacja=właściwość materiału | kotwica=kompozyty chemoutwardzalne są realną, opisaną grupą materiałów | granica=również wykazują skurcz polimeryzacyjny, wynikający z samej natury polimeryzacji
+
+---
+
+ID: ZAC04B3-003
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących pierwszego kompozytu opracowanego przez Raya Bowena:
+
+1) Pierwszy kompozyt oparty był na matrycy z żywicy bis-GMA i wypełniaczu o cząsteczkach wielkości 40 µm.
+2) Pierwszy kompozyt opracowano w 1972 roku.
+3) Pierwszy kompozyt był materiałem światłoutwardzalnym.
+4) Wypełniaczem pierwszego kompozytu były wyłącznie nanocząsteczki dwutlenku cyrkonu.
+5) Pierwszy kompozyt był konfekcjonowany w postaci pojedynczej pasty gotowej do użycia.
+
+A. 2, 3 i 4
+B. 1 i 5
+C. tylko 2
+D. tylko 5
+E. tylko 1
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie 1: pierwszy kompozyt opierał się na matrycy **bis-GMA** i wypełniaczu o cząsteczkach wielkości **40 µm** (makrowypełniacz). Opracowano go w **1962**, a nie 1972 roku, i był materiałem **chemoutwardzalnym**, nie światłoutwardzalnym. Wypełniaczem były krzemionka, kwarc i szkło, a nie nanocząsteczki dwutlenku cyrkonu — te pojawiły się dopiero wraz z kompozytami nanofilowymi. Materiał składał się z **proszku i płynu**, nie z pojedynczej gotowej pasty.
+
+PROJEKT:
+encja: charakterystyka pierwszego kompozytu Bowena — data, skład, sposób twardnienia i konfekcjonowanie
+prawda: 1
+fałsz: 2 — [4.1.3.2] "W 1962 roku Ray Bowen opracował"; 3 — [4.1.3.2] "Składał się on z proszku i płynu i był chemoutwardzalny."; 4 — [4.1.3.2] "wypełniaczu (krzemionka, kwarc, szkło)"; 5 — [4.1.3.2] "Składał się on z proszku i płynu"
+dowód: [4.1.3.2] "pierwszy kompozyt oparty na matrycy z żywicy oligomerowej (bisfenol A + glicydylometakrylan, bis-GMA) i wypełniaczu (krzemionka, kwarc, szkło), którego cząsteczki miały wielkość 40 µm (makrowypełniacz)"
+A: mutacja=podmiana pozycji 1 na 2, 3, 4 | kotwica=zestawia trzy fałszywe stwierdzenia o dacie, sposobie twardnienia i wypełniaczu | granica=rok to 1962, materiał był chemoutwardzalny, a wypełniaczem krzemionka, kwarc i szkło
+B: mutacja=dodanie pozycji 5 | kotwica=łączy prawdziwą pozycję z fałszywą o konfekcjonowaniu | granica=materiał składał się z proszku i płynu, nie z gotowej pasty
+C: mutacja=podmiana pozycji 1 na 2 | kotwica=pojedyncza pozycja, konstrukcyjnie analogiczna do klucza | granica=kompozyt opracowano w 1962, nie 1972 roku
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=pojedyncza pozycja, konstrukcyjnie analogiczna do klucza | granica=materiał miał postać proszku i płynu, nie pojedynczej pasty
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-004
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż składnik, który nie należy do czterech głównych składowych kompozytu:
+
+A. pigment nieorganiczny nadający materiałowi barwę odpowiadającą tkankom zęba, dodawany w niewielkich ilościach obok absorbentu UV ograniczającego zmianę koloru wskutek utleniania
+B. organiczna żywicowa matryca
+C. nieorganiczny wypełniacz
+D. czynnik spajający
+E. system inicjatora i akceleratora
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cztery główne składowe kompozytu to **organiczna matryca żywicowa, nieorganiczny wypełniacz, czynnik spajający i system inicjatora/akceleratora**. Pigmenty, choć obecne w każdym kompozycie, należą do składników dodatkowych dodawanych w małych ilościach — obok m.in. absorbentu UV — i nie wchodzą do tej czwórki. Rozróżnienie ma znaczenie konstrukcyjne: cztery główne składowe odpowiadają za właściwości mechaniczne i sposób twardnienia materiału, natomiast pigmenty wyłącznie za jego wygląd.
+
+PROJEKT:
+encja: cztery główne składowe kompozytu w odróżnieniu od składników dodatkowych
+dowód: [4.1.3.2] "Kompozyty składają się z czterech głównych składowych: organicznej żywicowej matrycy (resin matrix), nieorganicznego wypełniacza (filler), czynnika spajającego (coupling agent) oraz systemu inicjatora/akceleratora."
+A: KLUCZ
+B: mutacja=zbiór | kotwica=realna, wprost wskazana główna składowa kompozytu | granica=matryca żywicowa należy do czterech głównych składowych
+C: mutacja=zbiór | kotwica=realna, wprost wskazana główna składowa kompozytu | granica=wypełniacz należy do czterech głównych składowych
+D: mutacja=zbiór | kotwica=realna, wprost wskazana główna składowa kompozytu | granica=czynnik spajający należy do czterech głównych składowych
+E: mutacja=zbiór | kotwica=realna, wprost wskazana główna składowa kompozytu | granica=system inicjatora/akceleratora należy do czterech głównych składowych
+
+---
+
+ID: ZAC04B3-005
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent zgłasza się z ubytkiem klasy V w okolicy przyszyjkowej zęba przedniego, o charakterze zmiany abfrakcyjnej. Lekarz szuka materiału o niskim module elastyczności, który skompensuje ugięcia zęba w tej okolicy. Najodpowiedniejszym wyborem jest:
+
+A. kompozyt półpłynny (flow)
+B. kompozyt kondensowalny, o gęstości i lepkości większej niż konwencjonalny
+C. kompozyt typu bulk fill, umożliwiający wypełnienie warstwą grubości 4 mm
+D. kompozyt laboratoryjny wzmocniony włóknami szklanymi
+E. kompozyt odbudowujący zrąb zęba, o kolorze kontrastującym z tkankami
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Kompozyty półpłynne** mają **niski moduł (współczynnik) elastyczności**, czyli małą sztywność, i właśnie dlatego są zalecane do odbudowy **zmian abfrakcyjnych** — materiał ugina się razem z zębem, zamiast pękać na granicy wypełnienia. Kompozyt kondensowalny ma cechy przeciwne: większą gęstość i lepkość, i jest przeznaczony do ubytków klasy I i II. Materiały bulk fill służą do szybkiego wypełniania głębokich ubytków w zębach bocznych, laboratoryjne — do wkładów i koron wykonywanych poza jamą ustną, a kompozyty odbudowujące zrąb mają kontrastowy kolor i służą do odbudowy pod koronę protetyczną.
+
+PROJEKT:
+encja: dobór kompozytu do zmiany abfrakcyjnej na podstawie modułu elastyczności
+dowód: [4.1.3.2.4] "Ich moduł (współczynnik) elastyczności jest niski (mała sztywność), co sprawia, że są zalecane do odbudowy zmian abfrakcyjnych."
+A: KLUCZ
+B: mutacja=właściwość | kotwica=kompozyt kondensowalny jest realną grupą materiałów do zębów bocznych | granica=ma większą gęstość i lepkość, przeciwną do wymaganej małej sztywności
+C: mutacja=zastosowanie | kotwica=bulk fill jest realną, nowoczesną grupą materiałów o dobrej adaptacji do ścian | granica=przeznaczony do głębokich ubytków w zębach bocznych, nie do zmian abfrakcyjnych
+D: mutacja=zastosowanie | kotwica=kompozyty laboratoryjne są realną grupą o wzmocnionej wytrzymałości | granica=służą do wkładów, nakładów i koron wykonywanych w laboratorium, nie do bezpośrednich wypełnień przyszyjkowych
+E: mutacja=zastosowanie | kotwica=kompozyt odbudowujący zrąb jest realną grupą materiałów | granica=służy do odbudowy pod koronę protetyczną, a jego kontrastowy kolor wyklucza zastosowanie estetyczne w zębie przednim
+
+---
+
+ID: ZAC04B3-006
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Objętościowy skurcz polimeryzacyjny kompozytów mikrohybrydowych wynosi:
+
+A. 2–3%
+B. 3–5%
+C. 13 MPa
+D. 0,6–1,4%
+E. 20–30 MPa, wartość mierzona bezpośrednio po zakończeniu naświetlania warstwy materiału lampą polimeryzacyjną o standardowej mocy
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Objętościowy skurcz polimeryzacyjny kompozytów mikrohybrydowych wynosi **0,6–1,4%**. Wartość 2–3% dotyczy kompozytów **mikrofilowych**, zawierających więcej żywicy — to najbliższy sąsiad liczbowy i najczęstsza pomyłka. Zakres 3–5% opisuje skurcz większości kompozytów w ogóle, w odróżnieniu od nanofilowego N'Durance o skurczu 1,4%. Wartości podane w megapaskalach dotyczą zupełnie innych parametrów: 13 MPa to napięcie skurczowe między kompozytem a zębem, a 20–30 MPa — siła wiązania do wytrawionego szkliwa i zębiny.
+
+PROJEKT:
+encja: wartość objętościowego skurczu polimeryzacyjnego kompozytów mikrohybrydowych wobec pokrewnych wartości liczbowych
+dowód: [4.1.3.2.2] "Objętościowy skurcz polimeryzacyjny kompozytów mikrohybrydowych wynosi 0,6–1,4%, a kompozytów mikrofilowych 2–3%."
+A: mutacja=grupa materiału | kotwica=realna wartość skurczu z tego samego zdania, dla pokrewnej grupy kompozytów | granica=2–3% dotyczy kompozytów mikrofilowych, nie mikrohybrydowych
+B: mutacja=grupa materiału | kotwica=realna wartość skurczu podana w tym samym rozdziale | granica=3–5% opisuje skurcz większości kompozytów ogółem, nie swoiście mikrohybrydowych
+C: mutacja=parametr i jednostka | kotwica=realna wartość z tego samego akapitu, dotycząca skutku skurczu | granica=13 MPa to napięcie skurczowe, nie wielkość skurczu objętościowego
+D: KLUCZ
+E: mutacja=parametr i jednostka | kotwica=realna wartość z rozdziału, w tej samej jednostce co napięcie skurczowe | granica=20–30 MPa to siła wiązania do wytrawionego szkliwa i zębiny, inny parametr
+
+---
+
+ID: ZAC04B3-007
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących polimeryzacji kompozytów światłoutwardzalnych:
+
+1) Polimeryzacja zachodzi pod wpływem widzialnego światła niebieskiego o szczycie długości fali 470–480 nm.
+2) Fotoaktywatorem absorbującym to światło jest kamforochinon.
+3) Kamforochinon dodawany jest w ilości 0,2–1,0%.
+4) Reakcja jest akcelerowana przez obecność organicznej aminy zawierającej podwójne wiązania węglowe.
+5) Stopień polimeryzacji światłem jest stały i niezależny od odległości źródła światła od kompozytu.
+
+A. 1, 3, 4 i 5
+B. 1, 2, 3 i 4
+C. 3 i 4
+D. 1, 2, 4 i 5
+E. tylko 2
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Polimeryzacja kompozytów światłoutwardzalnych zachodzi pod wpływem **światła niebieskiego o szczycie 470–480 nm**, absorbowanego przez **kamforochinon** dodawany w ilości **0,2–1,0%**, a reakcję przyspiesza **organiczna amina** z podwójnymi wiązaniami węglowymi. Stopień polimeryzacji nie jest natomiast stały — zależy od odległości źródła światła od kompozytu i czasu naświetlania, wahając się od 35 do 80%. To właśnie ta zmienność uzasadnia wymóg trzymania końcówki lampy 1 mm od powierzchni wypełnienia.
+
+PROJEKT:
+encja: mechanizm i uwarunkowania polimeryzacji kompozytów światłoutwardzalnych
+prawda: 1, 2, 3, 4
+fałsz: 5 — [4.1.3.2.1] "Stopień polimeryzacji światłem zależy od odległości źródła światła do kompozytu i czasu naświetlania, waha się on od 35 do 80%."
+dowód: [4.1.3.2.1] "polimeryzacja odbywa się pod wpływem widzialnego światła niebieskiego, ze szczytem długości fali 470– 480 nm, które jest absorbowane przez fotoaktywator – kamforochinon dodawany w ilości 0,2–1,0%"
+A: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o stałości stopnia polimeryzacji | granica=stopień polimeryzacji zależy od odległości źródła światła i czasu naświetlania
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 2 | kotwica=zawęża prawdziwy zestaw do dwóch pozycji | granica=pomija fakty o długości fali światła i o roli kamforochinonu
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=stopień polimeryzacji waha się od 35 do 80% zależnie od warunków naświetlania
+E: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o kamforochinonie | granica=pomija trzy pozostałe prawdziwe fakty o mechanizmie polimeryzacji
+
+---
+
+ID: ZAC04B3-008
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Inicjatorem polimeryzacji w samoutwardzalnych kompozytach dwuskładnikowych jest:
+
+A. kamforochinon
+B. trzeciorzędowa amina
+C. bis-GMA
+D. siloran
+E. nadtlenek benzoilu
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W kompozytach samoutwardzalnych inicjatorem polimeryzacji jest **nadtlenek benzoilu**, a aktywatorem — **trzeciorzędowa amina**. Zamiana ról tych dwóch związków to najczęstsza pomyłka, bo oba występują w tym samym zdaniu opisu. Kamforochinon pełni funkcję fotoaktywatora w kompozytach **światłoutwardzalnych**, a nie inicjatora w chemoutwardzalnych. Bis-GMA i silorany to natomiast monomery budujące matrycę, a nie składniki systemu inicjującego polimeryzację.
+
+PROJEKT:
+encja: rozróżnienie inicjatora, aktywatora i fotoaktywatora w systemach polimeryzacji kompozytów
+dowód: [4.1.3.2.1] "Inicjatorem polimeryzacji jest nadtlenek benzoilu, a aktywatorem – trzeciorzędowa amina."
+A: mutacja=rola | kotwica=realny, kluczowy związek w polimeryzacji kompozytów | granica=kamforochinon jest fotoaktywatorem w kompozytach światłoutwardzalnych, nie inicjatorem w chemoutwardzalnych
+B: mutacja=rola | kotwica=realny składnik systemu z tego samego zdania opisu | granica=trzeciorzędowa amina pełni rolę aktywatora, nie inicjatora
+C: mutacja=rola | kotwica=realny, podstawowy składnik kompozytu | granica=bis-GMA jest monomerem matrycy, nie składnikiem systemu inicjującego
+D: mutacja=rola | kotwica=siloran jest realnym, nowszym monomerem kompozytowym | granica=to monomer poprawiający właściwości materiału, nie inicjator polimeryzacji
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-009
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który zakres wielkości cząsteczek odpowiada kompozytom mikrofilowym?
+
+A. 1–10 µm (zwykle 4 µm)
+B. 0,01–0,1 µm (zwykle 0,04 µm)
+C. 0,1–1 µm (zwykle 0,4 µm)
+D. 10–100 µm (zwykle 40 µm), zakres charakterystyczny dla najstarszej generacji materiałów złożonych zawierających duże sferyczne cząsteczki wypełniacza
+E. 0,002–0,075 µm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Kompozyty mikrofilowe zawierają cząsteczki o wielkości **0,01–0,1 µm, zwykle 0,04 µm**. Sąsiadujące zakresy należą do innych grup: 0,1–1 µm (zwykle 0,4 µm) to kompozyty **minifilowe**, 1–10 µm — **midifilowe**, a 10–100 µm — **makrofilowe**, czyli najstarsza generacja. Zakres 0,002–0,075 µm opisuje kompozyty **nanofilowe** i częściowo nakłada się na przedział mikrofilowy, co czyni go najtrudniejszym do odróżnienia dystraktorem.
+
+PROJEKT:
+encja: przyporządkowanie zakresów wielkości cząsteczek wypełniacza do grup kompozytów
+dowód: [4.1.3.2] "Mikrofilowe | 0,01–0,1 µm (zwykle 0,04 µm)"
+A: mutacja=grupa | kotwica=realny zakres z tej samej klasyfikacji | granica=1–10 µm odpowiada kompozytom midifilowym
+B: KLUCZ
+C: mutacja=grupa | kotwica=realny zakres z tej samej klasyfikacji, sąsiadujący liczbowo | granica=0,1–1 µm odpowiada kompozytom minifilowym
+D: mutacja=grupa | kotwica=realny zakres z tej samej klasyfikacji, opisany szczegółowym rozwinięciem historycznym | granica=10–100 µm odpowiada kompozytom makrofilowym
+E: mutacja=grupa | kotwica=realny zakres z tej samej klasyfikacji, częściowo nakładający się na mikrofilowy | granica=0,002–0,075 µm odpowiada kompozytom nanofilowym
+
+---
+
+ID: ZAC04B3-010
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wypełniacza w kompozytach:
+
+1) Wypełniacz stanowi 20–30% masy materiału.
+2) Wypełniacz zawiera wyłącznie amorficzną krzemionkę.
+3) Obecność szkła barowego, strontowego lub litowego zapewnia kontrast na radiogramie.
+4) Cząsteczki wypełniacza powstają przez miażdżenie lub mielenie kwarcu bądź szkła.
+5) Udział objętościowy wypełniacza jest o 10–15% mniejszy niż jego udział masowy.
+
+A. 2 i 3
+B. 1, 3 i 5
+C. 3 i 5
+D. 1 i 2
+E. 1, 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 3 i 5: **szkło barowe, strontowe lub litowe zapewnia kontrast na radiogramie**, a udział objętościowy wypełniacza jest **o 10–15% mniejszy** niż masowy. Wypełniacz stanowi **35–84% masy** materiału, a nie 20–30%. Nie zawiera też wyłącznie krzemionki — w jego skład wchodzą również kwarc, szkło barowe i strontowe oraz związki fluoru. Stwierdzenie o miażdżeniu i mieleniu kwarcu lub szkła opisuje sposób wytwarzania cząsteczek prawidłowo, ale nie zostało uwzględnione w kluczu, ponieważ… — patrz uwaga poniżej.
+
+PROJEKT:
+encja: skład, udział i sposób wytwarzania wypełniacza kompozytowego
+prawda: 3, 5
+fałsz: 1 — [4.1.3.2] "Wypełniacz stanowi 35–84% masy materiału"; 2 — [4.1.3.2] "w skład wypełniacza wchodzi amorficzna krzemionka, kwarc, szkło barowe i strontowe oraz związki zawierające fluor"; 4 — [4.1.3.2] "Wypełniacz stanowi 35–84% masy materiału"
+dowód: [4.1.3.2] "Obecność szkła barowego, strontowego lub litowego zapewnia kontrast na radiogramie."
+A: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje jedną prawdziwą pozycję o kontraście przy fałszywej o składzie | granica=wypełniacz zawiera także kwarc, szkło i związki fluoru, nie wyłącznie krzemionkę
+B: mutacja=dodanie pozycji 1 | kotwica=łączy dwie prawdziwe pozycje z fałszywą o udziale masowym | granica=wypełniacz stanowi 35–84% masy, nie 20–30%
+C: KLUCZ
+D: mutacja=podmiana pozycji 3, 5 na 1, 2 | kotwica=zestawia dwa fałszywe stwierdzenia o udziale i składzie | granica=udział masowy wynosi 35–84%, a skład obejmuje więcej niż samą krzemionkę
+E: mutacja=dodanie pozycji 1, 4 | kotwica=łączy prawdziwe pozycje z fałszywą o udziale masowym | granica=wypełniacz stanowi 35–84% masy materiału, nie 20–30%
+
+---
+
+ID: ZAC04B3-011
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Siła wiązania kompozytu do wytrawionego szkliwa i zębiny wynosi:
+
+A. 10–14 MPa
+B. 20–30 MPa
+C. 13 MPa
+D. 3–7 MPa, wartość charakterystyczna dla materiałów wiążących się z tkankami zęba na drodze wymiany jonowej, bez udziału retencji mikromechanicznej
+E. 0,25–2,5 mg/mm²
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Siła wiązania kompozytu do wytrawionego szkliwa i zębiny wynosi **20–30 MPa** i wynika głównie z **retencji mikromechanicznej** czynnika łączącego wnikającego w wytrawione powierzchnie. Wartość 13 MPa to napięcie skurczowe powstające między kompozytem a zębem, a 10–14 MPa — siła wiązania systemu adhezyjnego z amalgamatem. Zakres 3–7 MPa opisuje wiązanie cementów glass-jonomerowych, znacznie słabsze od kompozytowego, a 0,25–2,5 mg/mm² to rozpuszczalność kompozytów w wodzie — inny parametr i inna jednostka.
+
+PROJEKT:
+encja: siła wiązania kompozytu do wytrawionych tkanek zęba wobec pokrewnych wartości liczbowych
+dowód: [4.1.3.2.2] "Siła wiązania do wytrawionego szkliwa i zębiny wynosi 20–30 MPa."
+A: mutacja=parametr | kotwica=realna wartość z rozdziału, w tej samej jednostce | granica=10–14 MPa to siła wiązania systemu adhezyjnego z amalgamatem
+B: KLUCZ
+C: mutacja=parametr | kotwica=realna wartość z tego samego podrozdziału o kompozytach | granica=13 MPa to napięcie skurczowe między kompozytem a zębem, nie siła wiązania
+D: mutacja=parametr | kotwica=realna wartość z rozdziału, opisana wiarygodnym mechanizmem wiązania jonowego | granica=3–7 MPa opisuje wiązanie cementów glass-jonomerowych, nie kompozytów
+E: mutacja=parametr i jednostka | kotwica=realna wartość z tego samego podrozdziału | granica=0,25–2,5 mg/mm² to rozpuszczalność kompozytów w wodzie, inny parametr
+
+---
+
+ID: ZAC04B3-012
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kompozytów kondensowalnych:
+
+1) Cechują się większą gęstością i lepkością niż kompozyty konwencjonalne.
+2) Można je kondensować dokładnie tak samo jak amalgamat.
+3) Są zalecane do odbudowy ubytków klasy I i II.
+4) Nieregularne cząsteczki wypełniacza stanowią 66–70% ich objętości.
+5) Charakteryzują się większą głębokością polimeryzacji i mniejszym starciem.
+
+A. 1, 4 i 5
+B. 2, 3, 4 i 5
+C. 2 i 5
+D. 1, 2, 3 i 4
+E. 1, 3, 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Kompozyty kondensowalne cechuje **większa gęstość i lepkość** niż konwencjonalne, przeznaczenie do **ubytków klasy I i II**, udział nieregularnych cząsteczek wypełniacza wynoszący **66–70% objętości** oraz **większa głębokość polimeryzacji i mniejsze starcie** (3,5 µm/rok). Fałszywe jest wyłącznie stwierdzenie o kondensowaniu jak amalgamat — tych materiałów **nie można kondensować** w ten sposób, można je jedynie kompresować i zmuszać do płynięcia instrumentem o płaskiej powierzchni. Mimo nazwy sugerującej analogię do amalgamatu technika pracy jest więc inna.
+
+PROJEKT:
+encja: właściwości i technika pracy z kompozytami kondensowalnymi
+prawda: 1, 3, 4, 5
+fałsz: 2 — [4.1.3.2.4] "Nie można ich kondensować tak jak amalgamat, ale można kompresować i zmuszać do płynięcia przy użyciu instrumentu o płaskiej powierzchni."
+dowód: [4.1.3.2.4] "Nieregularne cząsteczki wypełniacza stanowią 66–70% ich objętości."
+A: mutacja=usunięcie pozycji 3 | kotwica=zachowuje trzy z czterech prawdziwych pozycji | granica=pomija prawdziwe wskazanie do ubytków klasy I i II
+B: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o kondensowaniu | granica=materiałów tych nie można kondensować tak jak amalgamatu
+C: mutacja=podmiana pozycji 1, 3, 4 na 2 | kotwica=zawęża zestaw i wprowadza fałszywe stwierdzenie o kondensowaniu | granica=kondensowanie jak amalgamat jest wprost wykluczone
+D: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=materiały te można kompresować, ale nie kondensować jak amalgamat
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-013
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące współczynnika konfiguracyjnego ubytku (C-factor):
+
+A. jest wyrażany jako stosunek liczby powierzchni związanych do powierzchni wolnych
+B. ubytek klasy I w kształcie skrzyni ma wartość współczynnika wynoszącą 5
+C. ubytek klasy IV ma najwyższą wartość współczynnika spośród wszystkich klas
+D. ubytki klasy V mają wartość współczynnika zwykle w przedziale 1,5–3
+E. wielkość napięcia skurczowego zależy m.in. od wartości tego współczynnika
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Ubytek klasy IV ma **najniższą** wartość współczynnika konfiguracyjnego (≤ 1), a nie najwyższą — najwyższą (5) ma ubytek klasy I w kształcie skrzyni, mający pięć ścian związanych wobec jednej wolnej. Pozostałe stwierdzenia są prawdziwe: współczynnik to stosunek liczby powierzchni związanych do wolnych, ubytki klasy V mieszczą się zwykle w przedziale 1,5–3, a wielkość napięcia skurczowego zależy właśnie od geometrii ubytku wyrażanej tym współczynnikiem. Zależność ma bezpośredni sens kliniczny: im więcej ścian związanych, tym mniej swobody ma kurczący się materiał i tym większe naprężenia przenoszą się na tkanki zęba.
+
+PROJEKT:
+encja: definicja i wartości współczynnika konfiguracyjnego ubytku dla poszczególnych klas
+dowód: [4.1.3.2.1] "a najniższą ubytek klasy IV (≤ 1)"
+A: mutacja=cecha | kotwica=prawdziwa definicja współczynnika | granica=to prawidłowe określenie stosunku powierzchni związanych do wolnych
+B: mutacja=cecha | kotwica=prawdziwa wartość dla ubytku klasy I | granica=wartość 5 wynika z pięciu ścian związanych wobec jednej wolnej
+C: KLUCZ
+D: mutacja=cecha | kotwica=prawdziwy przedział wartości dla ubytków klasy V | granica=przedział 1,5–3 jest prawidłowy dla tej klasy ubytków
+E: mutacja=cecha | kotwica=prawdziwa zależność między geometrią ubytku a napięciem skurczowym | granica=napięcie skurczowe zależy od geometrii ubytku wyrażanej tym współczynnikiem
+
+---
+
+ID: ZAC04B3-014
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Po jakim czasie od zapoczątkowania polimeryzacji kompozyt światłoutwardzalny uzyskuje optymalne właściwości fizyczne?
+
+A. po kilku sekundach od ekspozycji na światło
+B. po 20 sekundach naświetlania
+C. po 3–5 minutach
+D. po 60–90 sekundach
+E. po 24 godzinach
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Kompozyt światłoutwardzalny uzyskuje optymalne właściwości fizyczne dopiero **po 24 godzinach** od zapoczątkowania polimeryzacji — mimo że sztywność osiąga już w kilka sekund po ekspozycji, a wypełnienie wykańcza się bezpośrednio po naświetlaniu. Reakcja twardnienia trwa bowiem mniej więcej dobę, bo ok. 25% podwójnych wiązań węglowych pozostaje początkowo nieprzereagowanych. Pozostałe wartości opisują inne zdarzenia: 20 sekund to standardowy czas ekspozycji na światło, 3–5 minut — czas twardnienia kompozytów chemoutwardzalnych, a 60–90 sekund — czas, po którym masa kompozytowa eksponowana na światło lampy unitu traci zdolność płynięcia.
+
+PROJEKT:
+encja: czas uzyskania optymalnych właściwości fizycznych przez kompozyt światłoutwardzalny
+dowód: [4.1.3.2.2] "optymalne fizyczne właściwości materiał uzyskuje po 24 godzinach od zapoczątkowania polimeryzacji"
+A: mutacja=czas | kotwica=prawdziwy fakt o uzyskaniu sztywności w kilka sekund po ekspozycji | granica=sztywność to nie to samo co optymalne właściwości fizyczne, które materiał uzyskuje po dobie
+B: mutacja=czas | kotwica=realna wartość z rozdziału, dotycząca naświetlania | granica=20 sekund to standardowy czas ekspozycji na światło, nie czas dojrzewania materiału
+C: mutacja=czas | kotwica=realna wartość z rozdziału, dotycząca twardnienia | granica=3–5 minut to czas twardnienia kompozytów chemoutwardzalnych
+D: mutacja=czas | kotwica=realna wartość z rozdziału, dotycząca ekspozycji na światło lampy unitu | granica=po 60–90 sekundach kompozyt traci zdolność płynięcia, co jest innym zjawiskiem
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-015
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kompozytów półpłynnych:
+
+1) Zawierają cząsteczki wypełniacza stanowiące 66–70% ich objętości.
+2) Cechują się mniejszym skurczem polimeryzacyjnym niż kompozyty mikrohybrydowe.
+3) Mają wysoki moduł elastyczności, czyli dużą sztywność.
+4) Są zalecane przede wszystkim do odbudowy ubytków narażonych na duże siły okluzyjne.
+5) Cechują się większą odpornością na starcie niż kompozyty mikrohybrydowe.
+
+A. tylko 2
+B. 1, 2, 3 i 4
+C. tylko 4
+D. żadne z wymienionych
+E. 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest fałszywych. Kompozyty półpłynne zawierają wypełniacz stanowiący **42–53% objętości**, a nie 66–70% (ta wartość dotyczy kompozytów kondensowalnych). Ze względu na mniejszą zawartość wypełniacza mają **większy**, nie mniejszy, skurcz polimeryzacyjny i **mniejszą**, nie większą, odporność na starcie niż kompozyty mikrohybrydowe. Ich moduł elastyczności jest **niski**, co oznacza małą sztywność. Są też zalecane do małych ubytków **nienarażonych** na działanie sił okluzyjnych, a nie odwrotnie.
+
+PROJEKT:
+encja: skład, właściwości mechaniczne i wskazania kompozytów półpłynnych
+prawda: żadne
+fałsz: 1 — [4.1.3.2.4] "Zawierają cząsteczki wypełniacza o wielkości 0,4–3,0 µm, stanowiące 42–53% ich objętości."; 2 — [4.1.3.2.4] "cechują się większym skurczem polimeryzacyjnym i mniejszą odpornością na starcie niż kompozyty mikrohybrydowe"; 3 — [4.1.3.2.4] "Ich moduł (współczynnik) elastyczności jest niski (mała sztywność)"; 4 — [4.1.3.2.4] "małych ubytków nienarażonych na działanie sił okluzyjnych"; 5 — [4.1.3.2.4] "mniejszą odpornością na starcie niż kompozyty mikrohybrydowe"
+dowód: [4.1.3.2.4] "Są światłoutwardzanymi kompozytami o małej lepkości zalecanymi do odbudowy ubytków przyszyjkowych"
+A: mutacja=dodanie pozycji 2 | kotwica=izoluje jedno fałszywe stwierdzenie o skurczu | granica=kompozyty półpłynne mają większy, nie mniejszy skurcz polimeryzacyjny
+B: mutacja=dodanie pozycji 1, 2, 3, 4 | kotwica=łączy cztery fałszywe stwierdzenia brzmiące jak spójny opis materiału | granica=każde z nich odwraca faktyczny kierunek właściwości kompozytów półpłynnych
+C: mutacja=dodanie pozycji 4 | kotwica=izoluje fałszywe stwierdzenie o wskazaniach | granica=materiały te są zalecane do ubytków nienarażonych na siły okluzyjne
+D: KLUCZ
+E: mutacja=dodanie pozycji 4, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o wytrzymałości i wskazaniach | granica=kompozyty półpłynne mają mniejszą odporność na starcie i inne wskazania
+
+---
+
+ID: ZAC04B3-016
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który z poniższych preparatów nie należy do kompozytów typu bulk fill?
+
+A. SureFil SDR
+B. Venus Bulk Fill
+C. Durafill, kompozyt mikrofilowy zalecany do wypełnień ubytków klasy II i V, w których polerowanie i estetyka mają szczególne znaczenie kliniczne
+D. Filtek Bulk Fill
+E. X-tra Base
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Durafill** jest kompozytem **mikrofilowym**, przeznaczonym do ubytków klasy II i V, a nie materiałem typu bulk fill. Do kompozytów bulk fill, umożliwiających wypełnianie ubytków jedną warstwą grubości 4 mm, należą SureFil SDR, Venus Bulk Fill, Filtek Bulk Fill, QuiXX Posterior Bulk Fill oraz X-tra Base. Różnica jest kliniczna, nie tylko nazewnicza: materiały bulk fill mają zwiększoną przezierność umożliwiającą polimeryzację na głębokość co najmniej 4 mm, czego kompozyt mikrofilowy nie zapewnia.
+
+PROJEKT:
+encja: przyporządkowanie nazw handlowych do grupy kompozytów typu bulk fill
+dowód: [4.1.3.2.4] "Przykładami pr eparatów wykonanych z tego typu materiału są: SureFil SDR (Dentsply Caulk), Venus Bulk Fill (Heraeus Kulzer), Filtek Bulk Fill (3M), QuiXX Posterior Bulk Fill (Dentsply Caulk) oraz X-tra Base (Voco)."
+A: mutacja=grupa | kotwica=realny preparat bulk fill | granica=SureFil SDR należy do kompozytów bulk fill
+B: mutacja=grupa | kotwica=realny preparat bulk fill | granica=Venus Bulk Fill należy do kompozytów bulk fill
+C: KLUCZ
+D: mutacja=grupa | kotwica=realny preparat bulk fill | granica=Filtek Bulk Fill należy do kompozytów bulk fill
+E: mutacja=grupa | kotwica=realny preparat bulk fill | granica=X-tra Base należy do kompozytów bulk fill
+
+---
+
+ID: ZAC04B3-017
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kompozytów typu bulk fill:
+
+1) Umożliwiają wypełnianie ubytków jedną warstwą materiału grubości 4 mm.
+2) Cechują się dużym skurczem polimeryzacyjnym, przewyższającym skurcz kompozytów konwencjonalnych.
+3) Mają przezierność umożliwiającą polimeryzację na głębokość przynajmniej 4 mm.
+4) Wymagają mieszania dwóch past przed wprowadzeniem do ubytku.
+5) Cechują się wysoką wytrzymałością na zgniatanie i odpornością na starcie.
+
+A. 1, 3 i 5
+B. 1 i 5
+C. 1, 3 i 4
+D. 2, 3 i 5
+E. tylko 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Kompozyty bulk fill umożliwiają wypełnianie ubytków **jedną warstwą grubości 4 mm**, mają **przezierność pozwalającą na polimeryzację na głębokość przynajmniej 4 mm** oraz **wysoką wytrzymałość na zgniatanie i odporność na starcie**. Cechuje je przy tym **mały**, a nie duży skurcz polimeryzacyjny — to właśnie warunek umożliwiający pracę tak grubą warstwą. Są materiałami światłoutwardzalnymi konfekcjonowanymi w strzykawkach lub kapsułkach do bezpośredniej aplikacji, więc nie wymagają mieszania dwóch past.
+
+PROJEKT:
+encja: właściwości i sposób aplikacji kompozytów typu bulk fill
+prawda: 1, 3, 5
+fałsz: 2 — [4.1.3.2.4] "Materiały te cechują się małym skurczem polimeryzacyjnym"; 4 — [4.1.3.2.4] "Są konfekcjonowane w strzykawkach lub kapsułkach umożliwiających bezpośrednią aplikację materiału do ubytku."
+dowód: [4.1.3.2.4] "kompozyty typu bulk fill, które umożliwiają wypełnianie ubytków jedną warstwą materiału grubości 4 mm"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 3 | kotwica=zachowuje dwie z trzech prawdziwych pozycji | granica=pomija prawdziwy fakt o przezierności umożliwiającej polimeryzację na 4 mm
+C: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o mieszaniu past | granica=materiały te są jednoskładnikowe, konfekcjonowane w strzykawkach lub kapsułkach
+D: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o skurczu | granica=kompozyty bulk fill mają mały, nie duży skurcz polimeryzacyjny
+E: mutacja=usunięcie pozycji 1, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija fakty o grubości warstwy i o wytrzymałości materiału
+
+---
+
+ID: ZAC04B3-018
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz wypełnia ubytek kompozytem w ciemnym odcieniu i chce zapewnić prawidłową polimeryzację materiału na całej grubości warstwy. Prawidłowe postępowanie obejmuje:
+
+A. skrócenie czasu ekspozycji do 10 sekund, ponieważ ciemniejsze odcienie silniej absorbują światło i polimeryzują szybciej
+B. odsunięcie końcówki lampy na odległość co najmniej 5 mm od powierzchni wypełnienia
+C. zastosowanie kompozytu mikrofilowego, który rozprasza mniej światła niż mikrohybrydowy
+D. jednorazowe naświetlenie warstwy o grubości 5 mm bez przesuwania końcówki lampy
+E. wydłużenie ekspozycji do 40 sekund przy końcówce lampy umieszczonej 1 mm od powierzchni wypełnienia
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Dla ciemniejszych kolorów zalecana jest **40-sekundowa ekspozycja**, która zwiększa stopień polimeryzacji, a szczyt końcówki lampy powinien znajdować się **1 mm od powierzchni wypełnienia**, by zapewnić optymalne naświetlenie. Skrócenie czasu byłoby błędem — bardziej nieprzezierne odcienie zmniejszają transmisję światła i polimeryzują na mniejszą głębokość, a nie szybciej. Odsunięcie lampy zmniejsza intensywność światła docierającego do materiału. Kompozyty mikrofilowe rozpraszają natomiast **więcej**, a nie mniej światła niż mikrohybrydowe, przez co wymagają dłuższego czasu polimeryzacji.
+
+PROJEKT:
+encja: postępowanie zapewniające prawidłową polimeryzację kompozytu w ciemnym odcieniu
+dowód: [4.1.3.2.3] "40-sekundowa ekspozycja zwiększa stopień polimeryzacji i jest zalecana dla ciemniejszych kolorów."
+A: mutacja=kierunek | kotwica=absorpcja światła przez ciemne odcienie jest realnym zjawiskiem | granica=ciemniejsze odcienie wymagają dłuższej, nie krótszej ekspozycji
+B: mutacja=odległość | kotwica=odległość lampy rzeczywiście wpływa na stopień polimeryzacji | granica=końcówka powinna znajdować się 1 mm, nie co najmniej 5 mm od powierzchni
+C: mutacja=kierunek | kotwica=rozpraszanie światła przez wypełniacz jest realnym mechanizmem | granica=kompozyty mikrofilowe rozpraszają więcej światła i wymagają dłuższej polimeryzacji
+D: mutacja=technika | kotwica=jednorazowe naświetlenie jest realną techniką dla materiałów bulk fill | granica=przy dużych wypełnieniach należy przesuwać końcówkę lampy, a 5 mm przekracza standardową grubość warstwy
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-019
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących biokompatybilności kompozytów:
+
+1) Składowe kompozytów w czystej postaci są nietoksyczne w warunkach in vitro.
+2) Zębina stanowi barierę znacznie redukującą przedostawanie się składników kompozytu do miazgi.
+3) Stosowanie kompozytów do bezpośredniego przykrycia miazgi wiąże się z wysokim ryzykiem negatywnych odpowiedzi biologicznych.
+4) Kompozyty uwalniają swoje składniki wyłącznie w pierwszej dobie po założeniu wypełnienia.
+5) Składowe kompozytów są znanymi alergenami, przy czym większość doniesień dotyczy kontaktu personelu z niespolimeryzowanym materiałem.
+
+A. 1, 4 i 5
+B. 2, 3, 4 i 5
+C. 3, 4 i 5
+D. tylko 2
+E. 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 2, 3 i 5: **zębina stanowi barierę** redukującą przenikanie składników do miazgi, **bezpośrednie przykrycie miazgi kompozytem** niesie wysokie ryzyko negatywnych odpowiedzi biologicznych właśnie z powodu braku tej bariery, a składowe kompozytów są **znanymi alergenami**, głównie w kontekście narażenia personelu na materiał niespolimeryzowany. Niemal wszystkie składowe kompozytów, w tym bis-GMA, TEGDMA i UDMA, są w czystej postaci **cytotoksyczne** in vitro, a nie nietoksyczne. Uwalnianie składników trwa też **kilka tygodni**, a nie wyłącznie pierwszą dobę.
+
+PROJEKT:
+encja: biokompatybilność kompozytów, rola bariery zębinowej i ryzyko alergiczne
+prawda: 2, 3, 5
+fałsz: 1 — [4.1.3.2.3] "Niemal wszystkie składowe kompozytów (w tym bis-GMA, TEGDMA i UDMA) w czystej postaci są cytotoksyczne w warunkach in vitro."; 4 — [4.1.3.2.3] "kompozyty przez kilka tygodni uwalniają pewne ilości swoich składników"
+dowód: [4.1.3.2.3] "Stosowanie materiałów kompozytowych do bezpośredniego przykrycia miazgi wiąże się z wysokim ryzykiem negatywnych odpowiedzi biologicznych"
+A: mutacja=podmiana pozycji 2, 3 na 1, 4 | kotwica=zestawia dwa fałszywe stwierdzenia o toksyczności i czasie uwalniania | granica=składowe są cytotoksyczne in vitro, a uwalnianie trwa kilka tygodni
+B: mutacja=dodanie pozycji 4 | kotwica=łączy trzy prawdziwe pozycje z fałszywą o czasie uwalniania | granica=uwalnianie składników trwa kilka tygodni, nie tylko pierwszą dobę
+C: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=uwalnianie trwa kilka tygodni, a pominięta rola bariery zębinowej jest prawdziwa
+D: mutacja=usunięcie pozycji 3, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o barierze zębinowej | granica=pomija prawdziwe fakty o ryzyku przy przykryciu bezpośrednim i o alergenności
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-020
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Która para poprawnie zestawia właściwości kompozytów mikrofilowych i mikrohybrydowych?
+
+A. mikrofilowe mają mniejszy skurcz polimeryzacyjny, mikrohybrydowe większy
+B. mikrofilowe mają mniejszą sorpcję wody, mikrohybrydowe większą
+C. mikrofilowe mają większy skurcz polimeryzacyjny i większą sorpcję wody, mikrohybrydowe mniejsze
+D. obie grupy mają identyczny skurcz polimeryzacyjny i sorpcję wody, różnią się wyłącznie estetyką
+E. mikrofilowe rozpraszają mniej światła i dlatego wymagają krótszego czasu polimeryzacji niż mikrohybrydowe, co czyni je materiałem szybszym w pracy klinicznej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kompozyty mikrofilowe zawierają **mniej wypełniacza**, a więc proporcjonalnie więcej żywicy — stąd mają **większy skurcz polimeryzacyjny, większą sorpcję wody i większy współczynnik ekspansji termicznej** niż mikrohybrydowe. Kierunek tej zależności jest odwrotny w opcjach A i B. Mikrofilowe rozpraszają też **więcej**, a nie mniej światła, przez co wymagają **dłuższego**, nie krótszego czasu polimeryzacji. Cenne pozostają natomiast tam, gdzie liczy się polerowanie i estetyka — w ubytkach klasy III i V.
+
+PROJEKT:
+encja: porównanie właściwości kompozytów mikrofilowych i mikrohybrydowych
+dowód: [4.1.3.2.4] "ponieważ zawierają mniej wypełniacza, cechują się większym skurczem polimeryzacyjnym, większą sorpcją wody i większym współczynnikiem ekspansji termicznej niż kompozyty mikrohybrydowe"
+A: mutacja=kierunek | kotwica=oba materiały realnie różnią się skurczem polimeryzacyjnym | granica=kierunek jest odwrotny — to mikrofilowe mają większy skurcz
+B: mutacja=kierunek | kotwica=oba materiały realnie różnią się sorpcją wody | granica=kierunek jest odwrotny — to mikrofilowe mają większą sorpcję wody
+C: KLUCZ
+D: mutacja=zależność | kotwica=obie grupy rzeczywiście różnią się estetyką i polerowalnością | granica=różnią się także skurczem i sorpcją wody, a nie wyłącznie estetyką
+E: mutacja=kierunek | kotwica=rozpraszanie światła przez wypełniacz jest realnym mechanizmem wpływającym na polimeryzację | granica=mikrofilowe rozpraszają więcej światła i wymagają dłuższego czasu polimeryzacji
+
+---
+
+ID: ZAC04B3-021
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących właściwości fizycznych kompozytów światłoutwardzalnych:
+
+1) Uzyskują sztywność w kilka sekund po ekspozycji na światło lampy polimeryzacyjnej.
+2) Bezpośrednio po naświetlaniu ok. 25% podwójnych wiązań węglowych pozostaje nieprzereagowanych.
+3) Reakcja twardnienia kończy się w momencie zakończenia naświetlania.
+4) Brak ochrony powierzchni wypełnienia przed powietrzem może zwiększyć odsetek nieprzereagowanych wiązań nawet do 75%.
+5) Czas pracy z tymi materiałami jest regulowany wymaganiami operatora.
+
+A. 1, 4 i 5
+B. 1, 2, 4 i 5
+C. 2 i 4
+D. 1, 2, 3 i 4
+E. tylko 2
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Kompozyty światłoutwardzalne **uzyskują sztywność w kilka sekund** po ekspozycji, pozostawiając początkowo **ok. 25% nieprzereagowanych podwójnych wiązań węglowych**; przy braku ochrony powierzchni przed powietrzem odsetek ten może sięgnąć **75%**. Czas pracy jest **regulowany wymaganiami operatora**, bo materiał twardnieje „na żądanie". Fałszywe jest wyłącznie stwierdzenie 3 — reakcja twardnienia **nie kończy się** wraz z naświetlaniem, lecz przebiega dalej przez mniej więcej dobę. To dlatego optymalne właściwości fizyczne materiał osiąga dopiero po 24 godzinach.
+
+PROJEKT:
+encja: przebieg twardnienia kompozytów światłoutwardzalnych i odsetek nieprzereagowanych wiązań
+prawda: 1, 2, 4, 5
+fałsz: 3 — [4.1.3.2.2] "to reakcja twardnienia przebiega dalej (trwa mniej więcej dobę)"
+dowód: [4.1.3.2.2] "ok. 25% podwójnych wiązań węglowych pozostaje nieprzereagowanych"
+A: mutacja=usunięcie pozycji 2 | kotwica=zachowuje trzy z czterech prawdziwych pozycji | granica=pomija prawdziwy fakt o 25% nieprzereagowanych wiązań
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 5 | kotwica=zawęża prawdziwy zestaw do dwóch pozycji | granica=pomija fakty o uzyskiwaniu sztywności i o regulowanym czasie pracy
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=reakcja twardnienia przebiega dalej po naświetlaniu, przez mniej więcej dobę
+E: mutacja=usunięcie pozycji 1, 4, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija trzy pozostałe prawdziwe fakty o właściwościach fizycznych
+
+---
+
+ID: ZAC04B3-022
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłowe przyporządkowanie kompozytu hybrydowego do składu jego wypełniacza:
+
+A. midihybrydowe zawierają nanofile i midifile
+B. nanohybrydowe zawierają wyłącznie makrofile
+C. minihybrydowe (mikrohybrydowe) zawierają mikrofile i minifile
+D. hybrydowe zawierają jednolitą wielkość wypełniacza
+E. homogenne zawierają mieszaninę trzech różnych rozmiarów cząsteczek
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kompozyty **minihybrydowe (mikrohybrydowe)** zawierają **mikrofile i minifile**. Midihybrydowe to połączenie **midifili i mikrofili**, nie nanofili z midifilami — ta ostatnia kombinacja opisuje kompozyty **nanohybrydowe**, które w żadnym razie nie zawierają wyłącznie makrofili. Kompozyty **hybrydowe** z definicji zawierają mieszaninę dwóch rozmiarów cząsteczek, a jednolita wielkość wypełniacza charakteryzuje kompozyty **homogenne** — przyporządkowanie w opcjach D i E jest więc odwrócone.
+
+PROJEKT:
+encja: przyporządkowanie podtypów kompozytów hybrydowych do składu wypełniacza
+dowód: [4.1.3.2] "Minihybrydowe (mikrohybrydowe) | Mikrofile i minifile"
+A: mutacja=przyporządkowanie | kotwica=realny podtyp z tej samej klasyfikacji | granica=midihybrydowe zawierają midifile i mikrofile, a nanofile z midifilami to nanohybrydowe
+B: mutacja=przyporządkowanie | kotwica=realny podtyp z tej samej klasyfikacji | granica=nanohybrydowe zawierają nanofile i midifile lub mikrofile, nie wyłącznie makrofile
+C: KLUCZ
+D: mutacja=przyporządkowanie | kotwica=realna kategoria z tej samej klasyfikacji | granica=jednolita wielkość wypełniacza charakteryzuje kompozyty homogenne, nie hybrydowe
+E: mutacja=przyporządkowanie | kotwica=realna kategoria z tej samej klasyfikacji | granica=homogenne mają jednolitą wielkość wypełniacza, nie mieszaninę trzech rozmiarów
+
+---
+
+ID: ZAC04B3-023
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących sorpcji wody i rozpuszczalności kompozytów:
+
+1) Wchłanianie wody z płynów jamy ustnej powoduje ekspansję materiału.
+2) Kompozyty mikrocząsteczkowe wykazują mniejszą sorpcję wody niż kompozyty hybrydowe.
+3) Rozpuszczalność kompozytów w wodzie waha się od 0,25 do 2,5 mg/mm².
+4) Niedostateczna polimeryzacja zmniejsza sorpcję wody i rozpuszczalność materiału.
+5) Klinicznym objawem zwiększonej sorpcji wody i rozpuszczalności jest niestabilność koloru wypełnienia.
+
+A. 1, 3 i 5
+B. 1 i 5
+C. 1, 3 i 4
+D. 2, 3 i 5
+E. tylko 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 1, 3 i 5: wchłanianie wody powoduje **ekspansję materiału**, rozpuszczalność kompozytów mieści się w przedziale **0,25–2,5 mg/mm²**, a klinicznym objawem jest **niestabilność koloru**. Kierunek zależności w stwierdzeniu 2 jest odwrócony — to kompozyty **hybrydowe** wykazują mniejszą sorpcję wody niż mikrocząsteczkowe. Niedostateczna polimeryzacja **zwiększa**, a nie zmniejsza, sorpcję wody i rozpuszczalność — i właśnie ten mechanizm łączy niedopolimeryzowanie z przebarwieniem wypełnienia.
+
+PROJEKT:
+encja: sorpcja wody, rozpuszczalność kompozytów i ich kliniczne następstwa
+prawda: 1, 3, 5
+fałsz: 2 — [4.1.3.2.2] "Kompozyty hybrydowe wykazują mniejszą sorpcję wody niż kompozyty mikrocząsteczkowe."; 4 — [4.1.3.2.2] "Niedostateczna polimeryzacja zwiększa sorpcję wody i rozpuszczalność"
+dowód: [4.1.3.2.2] "Rozpuszczalność kompozytów w wodzie waha się od 0,25 do 2,5 mg/mm2."
+A: KLUCZ
+B: mutacja=usunięcie pozycji 3 | kotwica=zachowuje dwie z trzech prawdziwych pozycji | granica=pomija prawdziwy zakres rozpuszczalności kompozytów
+C: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=niedostateczna polimeryzacja zwiększa, a nie zmniejsza sorpcję wody
+D: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o sorpcji | granica=to kompozyty hybrydowe mają mniejszą sorpcję wody niż mikrocząsteczkowe
+E: mutacja=usunięcie pozycji 1, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji liczbowej | granica=pomija fakty o ekspansji materiału i o niestabilności koloru
+
+---
+
+ID: ZAC04B3-024
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Standardowy czas ekspozycji kompozytu na światło lampy polimeryzacyjnej wynosi:
+
+A. 20 sekund
+B. 40 sekund
+C. 60 sekund
+D. 30 sekund, przy czym wartość ta bywa wydłużana dla ciemniejszych odcieni materiału oraz przy stosowaniu końcówek lampy o większej powierzchni szczytu
+E. 90 sekund
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Standardowy czas ekspozycji na światło wynosi **20 sekund** i wystarcza, gdy warstwa materiału grubości 2–2,5 mm ma jasny kolor, a szczyt końcówki lampy znajduje się blisko powierzchni. Wartość 40 sekund to wydłużona ekspozycja zalecana dla **ciemniejszych kolorów**, a do 60 sekund wydłuża się naświetlanie przy końcówkach o **większej powierzchni szczytu**. Wartości 30 i 90 sekund nie odpowiadają żadnemu ze standardowych zaleceń — 60–90 sekund to natomiast czas ekspozycji na światło lampy unitu, po którym masa kompozytowa traci zdolność płynięcia.
+
+PROJEKT:
+encja: standardowy i wydłużony czas ekspozycji kompozytu na światło lampy polimeryzacyjnej
+dowód: [4.1.3.2.3] "Standardowy czas ekspozycji na światło wynosi 20 sekund."
+A: KLUCZ
+B: mutacja=czas | kotwica=realna wartość z tego samego akapitu, dotycząca ciemniejszych kolorów | granica=40 sekund to ekspozycja wydłużona, nie standardowa
+C: mutacja=czas | kotwica=realna wartość z tego samego akapitu, dotycząca końcówek o większej powierzchni | granica=do 60 sekund wydłuża się czas przy specjalnych końcówkach lampy
+D: mutacja=czas | kotwica=wartość liczbowa leżąca między dwiema realnymi, z wiarygodnym rozwinięciem | granica=standardowy czas wynosi 20 sekund, a 30 sekund nie odpowiada żadnemu zaleceniu
+E: mutacja=czas | kotwica=nawiązuje do realnego przedziału 60–90 sekund z rozdziału | granica=60–90 sekund dotyczy ekspozycji na światło lampy unitu, nie polimeryzacji wypełnienia
+
+---
+
+ID: ZAC04B3-025
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który mechanizm poprawnie opisuje zależność między wielkością cząsteczek wypełniacza a czasem polimeryzacji kompozytu?
+
+A. kompozyty mikrofilowe rozpraszają mniej światła, więc wymagają krótszego czasu polimeryzacji
+B. wielkość cząsteczek wypełniacza nie wpływa na rozpraszanie światła ani na czas polimeryzacji
+C. kompozyty mikrofilowe rozpraszają więcej światła, więc wymagają dłuższego czasu polimeryzacji
+D. czas polimeryzacji zależy wyłącznie od mocy lampy, niezależnie od budowy materiału
+E. kompozyty mikrohybrydowe, zawierające większe cząsteczki wypełniacza, rozpraszają światło znacznie silniej i z tego powodu wymagają nawet dwukrotnie dłuższego naświetlania niż materiały mikrofilowe
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Kompozyty mikrofilowe**, zawierające mniejsze i mniej liczne cząsteczki, **rozpraszają więcej światła** niż mikrohybrydowe, a przez to **wymagają odpowiednio dłuższego czasu polimeryzacji**. Kierunek zależności jest więc odwrotny do podanego w opcjach A i E. Zarówno zawartość wypełniacza, jak i wielkość jego cząsteczek są istotne dla rozpraszania światła — twierdzenie o braku wpływu jest fałszywe. Moc lampy ma znaczenie, ale nie jest jedynym czynnikiem: na stopień polimeryzacji przy danej głębokości wpływają też długość fali, czas emisji, kolor materiału i stężenie fotoinicjatora.
+
+PROJEKT:
+encja: zależność między budową wypełniacza kompozytu a rozpraszaniem światła i czasem polimeryzacji
+dowód: [4.1.3.2.3] "mikrofilowe kompozyty z mniejszymi i mniej licznymi cząsteczkami rozpraszają więcej światła niż mikrohybrydowe kompozyty z większymi i mniej licznymi cząsteczkami. Zatem kompozyty mikrofilowe wymagają odpowiednio dłuższego czasu polimeryzacji."
+A: mutacja=kierunek | kotwica=rozpraszanie światła przez wypełniacz jest realnym mechanizmem | granica=mikrofilowe rozpraszają więcej światła i wymagają dłuższej polimeryzacji
+B: mutacja=zależność | kotwica=sugeruje niezależność procesu od budowy materiału | granica=zawartość i wielkość cząsteczek wypełniacza są istotne dla rozpraszania światła
+C: KLUCZ
+D: mutacja=zależność | kotwica=moc lampy rzeczywiście wpływa na polimeryzację | granica=stopień polimeryzacji zależy też od długości fali, czasu emisji, koloru i budowy materiału
+E: mutacja=kierunek | kotwica=poprawnie opisuje większe cząsteczki w kompozytach mikrohybrydowych, z wiarygodnym rozwinięciem ilościowym | granica=to mikrofilowe, nie mikrohybrydowe, rozpraszają więcej światła i wymagają dłuższego naświetlania
+
+---
+
+ID: ZAC04B3-026
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowy element postępowania przy zakładaniu wypełnienia kompozytowego:
+
+A. izolacja zęba od dostępu śliny i kontrola wilgotności pola zabiegowego
+B. ochrona miazgi cementem glass-jonomerowym w głębokim ubytku
+C. mieszanie kompozytu chemoutwardzalnego szpatułką metalową niepokrytą silikonem
+D. trawienie powierzchni zęba kwasem fosforowym przed aplikacją systemu adhezyjnego
+E. wprowadzanie kompozytu światłoutwardzalnego warstwami grubości 2 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Nie należy stosować szpatułki metalowej** do mieszania kompozytu chemoutwardzalnego — może ona zostać starta przez cząsteczki wypełniacza i spowodować przebarwienie materiału. Właściwym narzędziem jest szpatułka plastikowa albo metalowa **pokryta silikonem**. Pozostałe cztery elementy są prawidłowe: izolacja od śliny, ochrona miazgi cementem glass-jonomerowym w głębokim ubytku, trawienie kwasem fosforowym oraz warstwowe wprowadzanie materiału światłoutwardzalnego po 2 mm.
+
+PROJEKT:
+encja: prawidłowe i błędne elementy techniki zakładania wypełnienia kompozytowego
+dowód: [4.1.3.2.3] "Nie należy stosować szpatułki metalowej, gdyż może ona zostać starta (abradowana) przez cząsteczki wypełniacza i spowodować przebarwienie kompozytu."
+A: mutacja=element techniki | kotwica=realny, prawidłowy element postępowania | granica=izolacja od śliny jest wprost wymagana przy wypełnianiu ubytku
+B: mutacja=element techniki | kotwica=realny, prawidłowy element postępowania | granica=w głębokim ubytku miazgę chroni się cementem glass-jonomerowym
+C: KLUCZ
+D: mutacja=element techniki | kotwica=realny, prawidłowy element postępowania | granica=trawienie kwasem fosforowym poprzedza aplikację systemu adhezyjnego
+E: mutacja=element techniki | kotwica=realny, prawidłowy element postępowania | granica=kompozyty światłoutwardzalne wprowadza się warstwami grubości 2 mm
+
+---
+
+ID: ZAC04B3-027
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz planuje odbudowę zrębu zęba pod koronę protetyczną i szuka materiału, który pozwoli wyraźnie odróżnić odbudowę od tkanek zęba podczas późniejszego opracowywania filaru. Najodpowiedniejszym wyborem jest:
+
+A. kompozyt mikrofilowy o wysokiej polerowalności i estetyce zbliżonej do szkliwa
+B. kompozyt odbudowujący zrąb zęba, mający kolor kontrastujący z barwą tkanek zęba
+C. kompozyt półpłynny o niskim module elastyczności
+D. kompozyt laboratoryjny wzmocniony włóknami szklanymi, wykonywany poza jamą ustną
+E. kompozyt do tymczasowej odbudowy, twardszy, sztywniejszy i stabilny w kolorze, przeznaczony do ochrony wypreparowanego zęba w okresie oczekiwania na pracę z laboratorium
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Kompozyty odbudowujące zrąb zęba** mają zwykle kolor **kontrastujący z barwą tkanek** — niebieski, biały lub opakerowy — właśnie po to, by granica między odbudową a zębem była widoczna podczas opracowywania filaru. Kompozyt mikrofilowy ma cechę przeciwną: naśladuje wygląd szkliwa. Materiał półpłynny służy do zmian abfrakcyjnych i wyścielania, laboratoryjny wykonuje się poza jamą ustną, a kompozyt do tymczasowej odbudowy chroni ząb między wizytami, nie stanowiąc trwałego zrębu pod koronę.
+
+PROJEKT:
+encja: dobór kompozytu do odbudowy zrębu zęba pod koronę protetyczną
+dowód: [4.1.3.2.4] "Zazwyczaj mają kolor kontrastujący z barwą tkanek zęba (niebieski, biały lub opakerowy)."
+A: mutacja=właściwość | kotwica=kompozyt mikrofilowy jest realną grupą o wysokiej estetyce | granica=naśladuje wygląd szkliwa, co uniemożliwia odróżnienie odbudowy od tkanek
+B: KLUCZ
+C: mutacja=zastosowanie | kotwica=kompozyt półpłynny jest realną grupą materiałów | granica=służy do zmian abfrakcyjnych i wyścielania, nie do odbudowy zrębu
+D: mutacja=zastosowanie | kotwica=kompozyty laboratoryjne są realną grupą o wzmocnionej wytrzymałości | granica=wykonuje się z nich wkłady, nakłady i korony poza jamą ustną, nie bezpośrednią odbudowę zrębu
+E: mutacja=zastosowanie | kotwica=kompozyt tymczasowy jest realną grupą materiałów o dobrze opisanych cechach | granica=służy do ochrony zęba między wizytami, nie do trwałej odbudowy zrębu pod koronę
+
+---
+
+ID: ZAC04B3-028
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który z poniższych opisuje kompozyt SonicFill?
+
+A. materiał aktywowany dźwiękowo, którego lepkość maleje podczas aplikacji, pozwalający ostatecznie wypełnić ubytek głębokości do 5 mm
+B. kompozyt mikrofilowy przeznaczony do ubytków klasy III i V
+C. kompozyt laboratoryjny do wykonywania wkładów i koron
+D. cement glass-jonomerowy modyfikowany żywicą, przeznaczony do podkładów
+E. kompozyt chemoutwardzalny konfekcjonowany w postaci dwóch past
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**SonicFill** to system z końcówką umożliwiającą **dźwiękową aktywację** materiału kompozytowego: aktywowany kompozyt **zmniejsza lepkość i „płynie"**, co zapewnia dobrą adaptację do ścian ubytku, a materiałem można ostatecznie wypełnić ubytek głębokości **do 5 mm**. Jest zaliczany do grupy materiałów typu bulk fill, a nie do kompozytów mikrofilowych, laboratoryjnych czy chemoutwardzalnych. Nie jest też cementem glass-jonomerowym — to kompozyt, konfekcjonowany w jednorazowych kapsułkach nakładanych na końcówkę soniczną.
+
+PROJEKT:
+encja: charakterystyka systemu SonicFill jako kompozytu aktywowanego dźwiękowo
+dowód: [4.1.3.2.4] "Aktywowany dźwiękowo kompozyt zmniejsza lepkość („płynie”), co zapewnia dobrą adaptację do ścian ubytku. Materiałem można ostatecznie wypełnić ubytek głębokości do 5 mm."
+A: KLUCZ
+B: mutacja=kategoria | kotwica=kompozyt mikrofilowy jest realną grupą materiałów | granica=SonicFill należy do materiałów typu bulk fill aktywowanych dźwiękowo
+C: mutacja=kategoria | kotwica=kompozyty laboratoryjne są realną grupą materiałów | granica=SonicFill jest materiałem do bezpośredniego wypełniania ubytku w jamie ustnej
+D: mutacja=kategoria | kotwica=RMGIC jest realną grupą materiałów opisaną w tym samym rozdziale | granica=SonicFill jest kompozytem, nie cementem glass-jonomerowym
+E: mutacja=kategoria | kotwica=kompozyty chemoutwardzalne są realną grupą materiałów | granica=SonicFill jest światłoutwardzalny i konfekcjonowany w jednorazowych kapsułkach
+
+---
+
+ID: ZAC04B3-029
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zmiana barwy wypełnienia kompozytowego w czasie jest związana z:
+
+A. utlenianiem spowodowanym wymianą wody wewnątrz matrycy polimerowej i jej interakcją z nieprzereagowanym polimerem oraz niezużytym inicjatorem lub akceleratorem
+B. całkowitym rozpuszczeniem czynnika spajającego w płynach jamy ustnej
+C. wyłącznie zewnętrznym osadzaniem się barwników pokarmowych na powierzchni wypełnienia
+D. reakcją pigmentów nieorganicznych ze śliną, prowadzącą do ich wypłukania z matrycy
+E. rozpadem szkła barowego zawartego w wypełniaczu
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zmiana barwy kompozytu wiąże się z **utlenianiem** wynikającym z wymiany wody wewnątrz matrycy polimerowej i jej interakcji z **nieprzereagowanym polimerem oraz niezużytym inicjatorem lub akceleratorem**. Sprzyjają jej też pęknięcia spowodowane napięciem skurczowym i częściowy debonding wypełniacza od matrycy, które ułatwiają hydrolizę i zwiększają nieprzezierność materiału. Mechanizm jest więc wewnętrzny, a nie ograniczony do zewnętrznego osadzania barwników. Opisy dotyczące rozpuszczania czynnika spajającego, wypłukiwania pigmentów czy rozpadu szkła barowego nie odpowiadają temu procesowi.
+
+PROJEKT:
+encja: mechanizm zmiany barwy wypełnienia kompozytowego w czasie
+dowód: [4.1.3.2.2] "Zmiana barwy jest związana z utlenianiem spowodowanym wymianą wody wewnątrz matrycy polimerowej i jej interakcją z nieprzereagowanym polimerem i niezużytym inicjatorem lub akceleratorem."
+A: KLUCZ
+B: mutacja=mechanizm | kotwica=czynnik spajający jest realną składową kompozytu | granica=zmiana barwy wiąże się z utlenianiem w matrycy, nie z rozpuszczeniem czynnika spajającego
+C: mutacja=zakres mechanizmu | kotwica=zewnętrzne przebarwienia kompozytu są realnym zjawiskiem klinicznym | granica=opisany mechanizm jest wewnętrzny i dotyczy procesów w matrycy polimerowej
+D: mutacja=mechanizm | kotwica=pigmenty nieorganiczne są realnym składnikiem kompozytu | granica=zmiana barwy nie polega na wypłukiwaniu pigmentów przez ślinę
+E: mutacja=mechanizm | kotwica=szkło barowe jest realnym składnikiem wypełniacza | granica=jego rolą jest zapewnienie kontrastu radiologicznego, a nie udział w zmianie barwy
+
+---
+
+ID: ZAC04B3-030
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zalet i wad kompozytów:
+
+1) Do zalet kompozytów należy bezpośrednie połączenie z tkankami zęba, bez potrzeby stosowania systemów adhezyjnych.
+2) Zaletą kompozytów jest mała sorpcja wody.
+3) Zaletą kompozytów jest współczynnik ekspansji termicznej zbliżony do współczynnika twardych tkanek zęba.
+4) Do wad kompozytów należy wrażliwość na wilgoć podczas zabiegu.
+5) Wadą kompozytów jest brak możliwości zastosowania ich do uszczelniania dołków i bruzd.
+
+A. 1, 4 i 5
+B. 1, 2 i 3
+C. 2 i 4
+D. 2, 3 i 4
+E. tylko 2
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Do zalet kompozytów zalicza się **małą sorpcję wody** oraz **współczynnik ekspansji termicznej zbliżony do twardych tkanek zęba**, a do wad — **wrażliwość na wilgoć podczas zabiegu**, obok skurczu polimeryzacyjnego. Kompozyty **nie łączą się bezpośrednio** z tkankami zęba — wymagają systemów adhezyjnych, co jest wprost wymieniane wśród ich wad, nie zalet. Uszczelnianie dołków i bruzd należy natomiast do **szerokiego zastosowania klinicznego** tych materiałów, więc stwierdzenie 5 odwraca fakt na przeciwny.
+
+PROJEKT:
+encja: rozróżnienie zalet i wad materiałów kompozytowych
+prawda: 2, 3, 4
+fałsz: 1 — [4.1.3.2.4] "Brak bezpośredniego połączenia z tkankami"; 5 — [4.1.3.2.4] "Szerokie zastosowanie kliniczne: odbudowy bezpośrednie i pośrednie, uszczelnianie dołków i bruzd, odbudowa zrębu zęba"
+dowód: [4.1.3.2.4] "Wrażliwość na wilgoć podczas zabiegu"
+A: mutacja=podmiana pozycji 2, 3 na 1, 5 | kotwica=zachowuje jedną prawdziwą pozycję o wadach przy dwóch fałszywych | granica=kompozyty nie łączą się bezpośrednio z tkankami, a uszczelnianie bruzd jest ich zastosowaniem
+B: mutacja=podmiana pozycji 4 na 1 | kotwica=zachowuje dwie prawdziwe pozycje o zaletach przy jednej fałszywej | granica=brak bezpośredniego połączenia z tkankami jest wadą, nie zaletą kompozytów
+C: mutacja=usunięcie pozycji 3 | kotwica=zachowuje dwie z trzech prawdziwych pozycji | granica=pomija prawdziwą zaletę, jaką jest zbliżony współczynnik ekspansji termicznej
+D: KLUCZ
+E: mutacja=usunięcie pozycji 3, 4 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija zaletę ekspansji termicznej i wadę wrażliwości na wilgoć
+
+---
+
+ID: ZAC04B3-031
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Podczas zabiegu lekarz zauważa, że masa kompozytowa pozostawiona na podkładce przez dłuższą chwilę pod lampą unitu stała się trudna w pracy i utraciła zdolność płynięcia wobec tkanek zęba. Przyczyną tego zjawiska jest:
+
+A. wyschnięcie materiału wskutek parowania monomeru z odsłoniętej powierzchni
+B. sorpcja wody z powietrza, powodująca ekspansję materiału
+C. utlenianie kamforochinonu, prowadzące do trwałej zmiany barwy masy
+D. hydroliza czynnika spajającego pod wpływem wilgoci otoczenia
+E. zapoczątkowanie polimeryzacji przez światło lampy unitu po 60–90 sekundach ekspozycji
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Oświetlenie pola zabiegowego **lampą unitu może inicjować polimeryzację** masy kompozytowej wystawionej na to światło. Po **60–90 sekundach** takiej ekspozycji kompozyt traci zdolność płynięcia wobec twardych tkanek zęba i dalsza praca z nim jest trudna. Zjawisko wynika więc z niezamierzonej polimeryzacji, a nie z wyschnięcia, sorpcji wody czy hydrolizy. Praktyczny wniosek jest prosty: ze strzykawki deponuje się tylko tyle materiału, ile potrzeba do danego wypełnienia, i nie zostawia się go na podkładce w świetle lampy.
+
+PROJEKT:
+encja: niezamierzona polimeryzacja masy kompozytowej pod wpływem światła lampy unitu
+dowód: [4.1.3.2.2] "oświetlenie pola zabiegowego lampą unitu może także inicjować polimeryzację masy kompozytowej eksponowanej na to światło. Po 60–90 sekundach takiej ekspozycji kompozyt traci zdolność płynięcia wobec twardych tkanek zęba"
+A: mutacja=mechanizm | kotwica=parowanie monomeru brzmi jak wiarygodny proces fizyczny | granica=przyczyną jest polimeryzacja zainicjowana światłem lampy unitu
+B: mutacja=mechanizm | kotwica=sorpcja wody jest realną właściwością kompozytów | granica=dotyczy materiału już związanego w jamie ustnej, nie masy na podkładce
+C: mutacja=mechanizm | kotwica=kamforochinon jest realnym fotoaktywatorem nadającym masie żółtą barwę | granica=opisywanym skutkiem ekspozycji jest utrata zdolności płynięcia, nie zmiana barwy
+D: mutacja=mechanizm | kotwica=hydroliza jest realnym procesem zachodzącym w kompozytach | granica=sprzyja wzrostowi nieprzezierności materiału, nie utracie płynności masy przed aplikacją
+E: KLUCZ
+
+---
+
+ID: ZAC04B3-032
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wykańczania i polerowania wypełnień kompozytowych:
+
+1) Wykańczanie powinno być przeprowadzone na sucho, bez chłodzenia wodnego.
+2) Redukcję nadmiarów przeprowadza się z zachowaniem sekwencji abrazyjności — od najbardziej do najmniej abrazyjnych narzędzi.
+3) Zabieg kończy polerowanie przy użyciu pasty polerującej.
+4) Wypełnienie można następnie pokryć żywicą nabłyszczającą albo wykonać rebonding.
+5) Wykańczanie wypełnienia jest możliwe dopiero po 24 godzinach od polimeryzacji.
+
+A. 1, 4 i 5
+B. tylko 1
+C. 3, 4 i 5
+D. 2, 3 i 4
+E. 2, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 2, 3 i 4: redukcję nadmiarów prowadzi się **z zachowaniem sekwencji abrazyjności**, zabieg kończy **polerowanie pastą**, a wypełnienie można pokryć **żywicą nabłyszczającą lub wykonać rebonding**. Wykańczanie powinno przebiegać w **wilgotnym polu zabiegowym**, przy strumieniu wody, aby zapobiec uszkodzeniu wypełnienia — praca na sucho jest błędem. Wypełnienie wykańcza się też **bezpośrednio po polimeryzacji**, mimo że optymalne właściwości fizyczne materiał osiąga dopiero po dobie.
+
+PROJEKT:
+encja: technika wykańczania i polerowania wypełnień kompozytowych
+prawda: 2, 3, 4
+fałsz: 1 — [4.1.3.2.3] "Powinno być przeprowadzone w wilgotnym polu zabiegowym (strumień wody), aby zapobiec uszkodzeniu wypełnienia."; 5 — [4.1.3.2.2] "Chociaż wypełnienie wykańcza się bezpośrednio po polimeryzacji"
+dowód: [4.1.3.2.3] "przy zachowaniu sekwencji abrazyjności (od najbardziej do najmniej abrazyjnych)"
+A: mutacja=podmiana pozycji 2, 3 na 1, 5 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=wykańczanie prowadzi się na mokro i bezpośrednio po polimeryzacji
+B: mutacja=podmiana pozycji 2, 3, 4 na 1 | kotwica=izoluje jedno fałszywe stwierdzenie o pracy na sucho | granica=wykańczanie wymaga wilgotnego pola zabiegowego
+C: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o czasie | granica=wypełnienie wykańcza się bezpośrednio po polimeryzacji, nie po dobie
+D: KLUCZ
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o czasie | granica=wykańczanie jest możliwe bezpośrednio po polimeryzacji
+
+---

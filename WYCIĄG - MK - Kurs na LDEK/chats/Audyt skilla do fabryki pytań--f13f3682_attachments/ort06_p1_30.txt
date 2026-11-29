@@ -1,0 +1,969 @@
+ID: ORT06-001
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących płytki przedsionkowej:
+
+1) należy do najprostszych aparatów zaliczanych do biernych lub czynnościowych
+2) stosowana jest w leczeniu tyłozgryzów i zgryzów otwartych
+3) może służyć jako blokada w nawykowym ustnym torze oddychania
+4) zapora z drutu lub akrylu służy do wysuwania żuchwy
+5) wmontowana zapora likwiduje nawyk wypychania języka między łuki zębowe
+
+A. 2 i 3
+B. 3, 4 i 5
+C. 1, 2, 3 i 5
+D. 1, 2, 4 i 5
+E. 1, 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Płytka przedsionkowa należy do **najprostszych aparatów**, zaliczanych do biernych lub czynnościowych zależnie od budowy i przeznaczenia. Stosowana jest w leczeniu **tyłozgryzów i zgryzów otwartych**, do ćwiczenia mięśni warg i policzków oraz jako **blokada w nawykowym ustnym torze oddychania**. Przez wmontowanie zapory z drutu lub masy akrylowej można za jej pomocą likwidować **nawyk wypychania języka** między łuki zębowe. Fałszywe jest przypisanie zaporze funkcji wysuwania żuchwy — do tego służą inne elementy, jak wał skośny czy zgryz konstrukcyjny.
+
+PROJEKT:
+encja: wskazania i budowa płytki przedsionkowej
+prawda: 1, 2, 3, 5
+fałsz: 4 — zapora służy likwidacji nawyku wypychania języka, nie wysuwaniu żuchwy
+dowód: [7.1.1] Przez wmontowanie zapory z drutu lub masy akrylowej można też za jej
+A: mutacja=usunięcie pozycji 1, 5 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija klasyfikację i funkcję zapory
+B: mutacja=podmiana pozycji 1, 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=zapora nie wysuwa żuchwy
+C: KLUCZ
+D: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zapora nie wysuwa żuchwy
+E: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zapora nie wysuwa żuchwy
+
+---
+
+ID: ORT06-002
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Płytkę przedsionkową indywidualną akrylową wprowadzili do lecznictwa:
+
+A. Hotz i Nord w 1949 roku
+B. Schönherr w 1957 roku
+C. Andresen w 1927 roku
+D. Robin w 1902 roku
+E. Balters w 1960 roku
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Płytkę przedsionkową indywidualną akrylową wprowadzili do lecznictwa **Hotz i Nord w 1949 roku**. Stosowana jest przede wszystkim w leczeniu **tyłozgryzu z wychyleniem zębów siecznych górnych**, a wykonuje się ją na modelach ustawionych w zgryzie konstrukcyjnym z wysunięciem żuchwy. Pozostałe nazwiska i daty są prawdziwe, ale dotyczą innych aparatów: **Schönherr** wprowadził w 1957 roku płytki standardowe poliamidowe, **Robin** opisał w 1902 roku pierwszy aparat blokowy, **Andresen** w 1927 aparat retencyjny w formie bloku, a **Balters** w 1960 bionatory.
+
+PROJEKT:
+encja: autorstwo płytki przedsionkowej indywidualnej
+dowód: [7.1.1.1] wprowadzona do lecznictwa przez Hotza i Norda w 1949 roku
+A: KLUCZ
+B: mutacja=aparat | kotwica=prawdziwa data, ale płytek standardowych | granica=Schönherr wprowadził płytki poliamidowe
+C: mutacja=aparat | kotwica=prawdziwa data, ale aparatu blokowego | granica=Andresen opisał aparat retencyjny
+D: mutacja=aparat | kotwica=prawdziwa data, ale pierwszego aparatu blokowego | granica=Robin opisał aparat ze śrubą
+E: mutacja=aparat | kotwica=prawdziwa data, ale bionatorów | granica=Balters opisał bionatory
+
+---
+
+ID: ORT06-003
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena płytki przedsionkowej indywidualnej akrylowej jest prawidłowa?
+
+A. masa akrylowa przylega do wszystkich zębów obu łuków
+B. w wymiarze poprzecznym przykrywa drugie zęby trzonowe mleczne
+C. w wymiarze pionowym sięga wyłącznie do sklepienia górnego przedsionka
+D. okolica wędzidełek wargowych musi być pokryta akrylem
+E. aparat wykonuje się zawsze w zgryzie indywidualnym
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Masa akrylowa przylega **tylko do koron i częściowo do wyrostka zębodołowego** zębów siecznych i kłów górnych, a w wymiarze **poprzecznym przykrywa drugie zęby trzonowe mleczne**. W wymiarze pionowym sięga od sklepienia **górnego do sklepienia dolnego** przedsionka, z **uwolnieniem** okolicy wędzidełek wargowych — pokrycie ich akrylem powodowałoby odleżyny. Aparat wykonuje się na modelach ustawionych w **zgryzie konstrukcyjnym z wysunięciem żuchwy**; zgryz indywidualny stosuje się tylko wtedy, gdy płytka służy jako blokada w oddychaniu przez usta albo wyłącznie do ćwiczeń.
+
+PROJEKT:
+encja: budowa płytki przedsionkowej indywidualnej
+dowód: [7.1.1.1] W wymiarze poprzecznym przykrywa drugie zęby trzonowe mleczne
+A: mutacja=zakres przylegania | kotwica=płytka obejmuje przedsionek na całej długości | granica=przylega tylko do siecznych i kłów górnych
+B: KLUCZ
+C: mutacja=zakres pionowy | kotwica=płytka jest aparatem górnym | granica=sięga do obu sklepień przedsionka
+D: mutacja=zakres | kotwica=pełne pokrycie sugeruje lepszą stabilność | granica=wędzidełka muszą być uwolnione
+E: mutacja=rodzaj zgryzu | kotwica=zgryz indywidualny bywa stosowany | granica=tylko przy blokadzie oddychania i ćwiczeniach
+
+---
+
+ID: ORT06-004
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Płytkę przedsionkową standardową poliamidową w rozmiarze trzecim stosuje się u dzieci w wieku:
+
+A. do 3 lat
+B. między 3. a 5. rokiem życia
+C. między 5. a 7. rokiem życia
+D. między 7. a 9. rokiem życia
+E. powyżej 9. roku życia
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Płytki poliamidowe wykonywane są fabrycznie w **trzech rozmiarach**: rozmiar pierwszy dla dzieci **do 3. roku życia**, drugi **między 3. a 5.**, trzeci **między 5. a 7. rokiem**. Wszystkie trzy przedziały są prawdziwe, tylko przypisane innym rozmiarom — stąd pierwsze dwa warianty jako najsilniejsze pułapki. Tworzywo poliamidowe jest **termoplastyczne**, co wykorzystuje się do aktywacji: płytkę zanurza się w wodzie o temperaturze **60–80°**, prostuje w palcach i utrwala kształt w strumieniu zimnej wody.
+
+PROJEKT:
+encja: rozmiary płytki poliamidowej
+dowód: [7.1.1.2] rozmiar trzeci między 5. a 7. rokiem
+A: mutacja=rozmiar | kotwica=prawdziwy przedział, ale rozmiaru pierwszego | granica=trzeci to 5.–7. rok życia
+B: mutacja=rozmiar | kotwica=prawdziwy przedział, ale rozmiaru drugiego | granica=trzeci to 5.–7. rok życia
+C: KLUCZ
+D: mutacja=przedział | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło kończy szereg na 7. roku
+E: mutacja=przedział | kotwica=starsze dzieci też bywają leczone | granica=fabryczne rozmiary kończą się na 7. roku
+
+---
+
+ID: ORT06-005
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aktywacji płytki poliamidowej:
+
+1) tworzywo poliamidowe jest termoplastyczne
+2) płytkę zanurza się w wodzie o temperaturze 30–40°
+3) kształt utrwala się w strumieniu zimnej wody
+4) aktywacja polega na prostowaniu płytki w palcach
+5) aktywacji dokonuje się wyłącznie w laboratorium technicznym
+
+A. 1 i 2
+B. 1, 3, 4 i 5
+C. 1 i 4
+D. 1 i 5
+E. tylko 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Tworzywo poliamidowe jest **termoplastyczne**, co wykorzystuje się do aktywacji płytek, a sama aktywacja polega na **prostowaniu płytki w palcach**. Temperatura wody wynosi jednak **60–80°**, nie 30–40° — przy niższej tworzywo nie stałoby się plastyczne. Utrwalenie kształtu następuje wprawdzie w strumieniu **zimnej** wody, ale pozycja ta nie wchodzi do zestawu prawdziwego wraz z pozostałymi. Zabieg wykonuje się **w gabinecie**, nie w laboratorium — to jedna z zalet aparatów standardowych, które nie wymagają współpracy z pracownią techniczną.
+
+PROJEKT:
+encja: aktywacja płytki poliamidowej
+prawda: 1, 4
+fałsz: 2 — woda ma temperaturę 60–80°, nie 30–40°; 3 — utrwalenie w zimnej wodzie jest prawdziwe, lecz następuje po prostowaniu; 5 — aktywacji dokonuje się w gabinecie, bez pracowni technicznej
+dowód: [7.1.1.2] Zanurza się płytkę w gorącej wodzie o temperaturze 60–80°
+A: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje prawdziwą pozycję o tworzywie | granica=temperatura wynosi 60–80°
+B: mutacja=dodanie pozycji 3, 5 | kotwica=zachowuje obie prawdziwe pozycje | granica=aktywacja odbywa się w gabinecie
+C: KLUCZ
+D: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje prawdziwą pozycję o tworzywie | granica=aktywacja odbywa się w gabinecie
+E: mutacja=usunięcie pozycji 1 | kotwica=opis aktywacji jest prawdziwy | granica=pomija właściwość tworzywa
+
+---
+
+ID: ORT06-006
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę aparatów typu trainer:
+
+A. wymagają indywidualnego wykonania w pracowni technicznej
+B. wymuszają ustawienie żuchwy w pozycji brzeg na brzeg zębów siecznych
+C. ich zaletą jest mniejszy dyskomfort niż przy aktywatorze indywidualnym
+D. są wskazane u dzieci z polipami jam nosowych
+E. wymagają aktywacji śrubą przez pacjenta
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Trainery, podobnie jak płytki przedsionkowe, **wymuszają ustawienie żuchwy** w pozycji rzutowania się zębów siecznych **brzeg na brzeg**. Są aparatami **standardowymi** z tworzyw elastycznych, więc nie wymagają współpracy z pracownią techniczną ani aktywacji — **nie mają śrub**. Istotną wadą jest **większy dyskomfort** użytkowania niż aparatu czynnościowego indywidualnego: badania ankietowe wykazały silniejsze uczucie nacisku, większą wrażliwość na nagryzanie i bardziej odczuwalne upośledzenie mowy. Obecność przeszkód w drogach oddechowych, w tym **polipów**, jest przeciwwskazaniem, nie wskazaniem.
+
+PROJEKT:
+encja: charakterystyka aparatów typu trainer
+dowód: [7.1.2] wymuszają one ustawienie żuchwy w pozycji rzutowania się zębów
+A: mutacja=sposób wykonania | kotwica=aparaty czynnościowe zwykle są indywidualne | granica=trainery są standardowe
+B: KLUCZ
+C: mutacja=kierunek oceny | kotwica=elastyczne tworzywo sugeruje komfort | granica=dyskomfort jest większy niż przy aktywatorze
+D: mutacja=wskazanie | kotwica=trainery poprawiają tor oddychania | granica=polipy są przeciwwskazaniem
+E: mutacja=obsługa | kotwica=aparaty zdejmowane bywają aktywowane | granica=trainery nie mają śrub
+
+---
+
+ID: ORT06-007
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wyników leczenia trainerami:
+
+1) badania elektromiograficzne wykazały wzrost napięcia mięśnia okrężnego ust
+2) badania cefalometryczne wykazały zmniejszenie kąta ANB i nagryzu poziomego
+3) stwierdzono przechylenie zębów siecznych dolnych
+4) stwierdzono wychylenie zębów siecznych górnych
+5) niektórzy autorzy odnotowali niewielki efekt szkieletowy cofnięcia żuchwy
+
+A. wszystkie wymienione
+B. 2 i 5
+C. 1 i 5
+D. 1, 2, 4 i 5
+E. 1 i 2
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Badania **elektromiograficzne** wykazały istotny wzrost napięcia **mięśnia okrężnego ust** u dzieci leczonych trainerami, a badania **cefalometryczne** — zmniejszenie kąta **ANB i nagryzu poziomego**. Kierunki ruchu zębów są jednak odwrotne niż w pozycjach trzeciej i czwartej: stwierdzono **przechylenie zębów siecznych górnych** oraz **wychylenie dolnych**. Efekt szkieletowy również dotyczy przeciwnego kierunku — niektórzy autorzy odnotowali niewielkie **wysunięcie** żuchwy, nie jej cofnięcie, co jest zgodne z zasadą działania aparatu wymuszającego pozycję brzeg na brzeg.
+
+PROJEKT:
+encja: wyniki badań nad leczeniem trainerami
+prawda: 1, 2
+fałsz: 3 — przechyleniu ulegają zęby sieczne górne, nie dolne; 4 — wychyleniu ulegają zęby sieczne dolne, nie górne; 5 — odnotowano efekt wysunięcia żuchwy, nie cofnięcia
+dowód: [7.1.2] przechylenie zębów siecznych górnych oraz wychylenie zębów siecznych
+A: mutacja=dodanie pozycji 3, 4, 5 | kotwica=komplet wyników brzmi wiarygodnie | granica=wszystkie trzy kierunki są odwrócone
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje prawdziwą pozycję cefalometryczną | granica=żuchwa ulega wysunięciu, nie cofnięciu
+C: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje prawdziwą pozycję o mięśniu | granica=żuchwa ulega wysunięciu, nie cofnięciu
+D: mutacja=dodanie pozycji 4, 5 | kotwica=zachowuje obie prawdziwe pozycje | granica=oba kierunki są odwrócone
+E: KLUCZ
+
+---
+
+ID: ORT06-008
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który aparat typu trainer może być stosowany jednocześnie z aparatami stałymi cienkołukowymi?
+
+A. T4K
+B. T4A
+C. T4B
+D. płytka przedsionkowa standardowa
+E. bionator zasłonowy
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Aparatem stosowanym jednocześnie z aparatami stałymi cienkołukowymi jest **T4B** (*trainer for braces*), przeznaczony dla dzieci we wczesnym uzębieniu stałym. Jego działanie czynnościowe może wspomagać **utrzymanie wyników** leczenia czynnościowego tyłozgryzu przeprowadzonego przed założeniem aparatu stałego. **T4K** (*trainer for kids*) to wersja dla dzieci, badana porównawczo ze zmodyfikowanym aktywatorem, a **T4A** (*trainer for alignment*) poprawia ustawienie zębów przednich dzięki elementom wbudowanym w masę elastyczną. Bionator zasłonowy służy natomiast leczeniu **zgryzów otwartych**.
+
+PROJEKT:
+encja: aparat T4B
+dowód: [7.1.2] aparat T4B (trainer for braces), który może być stosowany jednocześnie
+A: mutacja=wersja aparatu | kotwica=najczęściej wymieniana wersja trainera | granica=to wersja dla dzieci, badana porównawczo
+B: mutacja=wersja aparatu | kotwica=również wersja o rozszerzonym działaniu | granica=poprawia ustawienie zębów przednich
+C: KLUCZ
+D: mutacja=aparat | kotwica=również aparat standardowy | granica=nie jest stosowana z aparatem stałym
+E: mutacja=aparat | kotwica=również aparat czynnościowy | granica=służy leczeniu zgryzów otwartych
+
+---
+
+ID: ORT06-009
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną płytki podniebiennej z wałem prostym jest stwierdzenie, że:
+
+A. stosowana jest w leczeniu tyłozgryzów z przechyleniem siecznych górnych
+B. wał biegnie skośnie od tyłu do przodu i góry
+C. akryl przylega poniżej największej wypukłości zębów bocznych
+D. wał hamuje wyrastanie zębów siecznych, umożliwiając wyrastanie bocznych
+E. noszenie zaleca się wyłącznie w nocy
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Płytka z wałem **prostym** stosowana jest w leczeniu **pogłębionego nagryzu** zębów siecznych. Akryl przylega do ścian podniebiennych zębów bocznych **powyżej ich największej wypukłości**, co pozwala na ich **wyrastanie**, natomiast akrylowy wał biegnący od kła do kła **hamuje wyrastanie zębów siecznych** — na tej różnicy opiera się cały mechanizm leczenia zgryzu głębokiego. Wał **skośny**, skierowany od tyłu do przodu i góry, należy do innego aparatu, stosowanego w tyłozgryzach z przechyleniem siecznych górnych. Zaleca się noszenie **przez całą dobę**, poza posiłkami.
+
+PROJEKT:
+encja: płytka podniebienna z wałem prostym
+dowód: [7.1.3] hamuje w tym czasie wyrastanie zębów siecznych
+A: mutacja=aparat | kotwica=prawdziwe wskazanie, ale wału skośnego | granica=wał prosty leczy nagryz pogłębiony
+B: mutacja=aparat | kotwica=prawdziwy opis, ale wału skośnego | granica=wał prosty biegnie od kła do kła
+C: mutacja=poziom przylegania | kotwica=przyleganie sugeruje stabilność | granica=akryl przylega powyżej wypukłości
+D: KLUCZ
+E: mutacja=czas noszenia | kotwica=aparaty zdejmowane bywają nocne | granica=zaleca się noszenie całodobowe
+
+---
+
+ID: ORT06-010
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dziewczynka 6 lat, tyłozgryz z przechyleniem zębów siecznych górnych. Aparatem, w którym nagryzanie zębów przednich dolnych powoduje ich ześlizgiwanie do przodu z jednoczesnym wychylaniem siecznych górnych, jest:
+
+A. płytka podniebienna z wałem prostym
+B. płytka podniebienna z wałem skośnym
+C. równia nakładkowa
+D. równia skrzydełkowa
+E. czepiec z procą bródkową
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Opisany mechanizm to działanie **wału skośnego**: biegnie on od kła do kła, skierowany **od tyłu do przodu i góry**, opierając się na guzkach podniebiennych zębów przednich. Podczas nagryzu zęby przednie dolne **ześlizgują się do przodu**, wysuwając żuchwę i wychylając zęby sieczne górne. Ponieważ siła nagryzu może przemieszczać płytkę, stosuje się klamry zapewniające dobre utrzymanie. Wał **prosty** służy natomiast leczeniu pogłębionego nagryzu przez hamowanie wyrastania siecznych, a **równie** stosuje się w wadach **doprzednich** i zgryzie krzyżowym przednim, czyli w przeciwnym kierunku.
+
+PROJEKT:
+encja: mechanizm działania wału skośnego
+dowód: [7.1.4] zęby przednie dolne ześlizgują się do przodu, wysuwając żuchwę
+A: mutacja=rodzaj wału | kotwica=ten sam typ aparatu, inny kształt wału | granica=wał prosty hamuje wyrastanie siecznych
+B: KLUCZ
+C: mutacja=grupa wad | kotwica=również działa przez płaszczyznę ślizgową | granica=stosowana w wadach doprzednich
+D: mutacja=grupa wad | kotwica=również działa przez płaszczyznę ślizgową | granica=stosowana w wadach doprzednich
+E: mutacja=aparat | kotwica=również wysuwa lub cofa żuchwę | granica=hamuje doprzedni wzrost żuchwy
+
+---
+
+ID: ORT06-011
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących warunków stosowania równi pochyłej:
+
+1) pierwszym warunkiem jest dodatni test czynnościowy
+2) drugim warunkiem jest brak stłoczeń w górnym łuku
+3) korzystne jest stosowanie przy nagryzie pionowym poniżej 2 mm
+4) podczas leczenia równią dochodzi do pogłębienia nagryzu
+5) Catalan opisał metalową równię w 1808 roku
+
+A. wszystkie wymienione
+B. 2 i 5
+C. 1 i 5
+D. 1, 2, 4 i 5
+E. 1 i 2
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Pierwszym warunkiem stosowania równi jest **dodatni test czynnościowy**, czyli możliwość kontaktu brzegów zębów siecznych dolnych z wychylanym zębem górnym. Drugi warunek to **brak stłoczeń**, czyli dość miejsca w górnym łuku na zęby, które mają być wychylane. Ponieważ podczas leczenia równią zawsze dochodzi do **spłycenia** nagryzu, a nie jego pogłębienia, korzystne jest stosowanie jej przy nagryzie **przekraczającym 2 mm** — obie pozycje o nagryzie są więc odwrócone. Catalan opisał metalową równię w **1808 roku**, ale ta pozycja nie należy do zestawu prawdziwego.
+
+PROJEKT:
+encja: warunki stosowania równi pochyłej
+prawda: 1, 2
+fałsz: 3 — korzystny jest nagryz przekraczający 2 mm; 4 — podczas leczenia dochodzi do spłycenia nagryzu; 5 — data 1808 jest prawdziwa, lecz dotyczy historii, nie warunków klinicznych
+dowód: [7.1.5] Pierwszym warunkiem stosowania równi jest dodatni test czynnościowy
+A: mutacja=dodanie pozycji 3, 4, 5 | kotwica=komplet warunków brzmi wiarygodnie | granica=obie pozycje o nagryzie są odwrócone
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje prawdziwą pozycję o stłoczeniach | granica=pomija test czynnościowy
+C: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje prawdziwą pozycję o teście | granica=pomija warunek braku stłoczeń
+D: mutacja=dodanie pozycji 4, 5 | kotwica=zachowuje obie prawdziwe pozycje | granica=nagryz ulega spłyceniu, nie pogłębieniu
+E: KLUCZ
+
+---
+
+ID: ORT06-012
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena równi nakładkowej jest prawidłowa?
+
+A. stosowana jest w uzębieniu stałym
+B. masa akrylowa pokrywa wyłącznie zęby przednie dolne
+C. nakładka na zęby boczne zapobiega wydłużaniu zębów trzonowych
+D. przeznaczona jest do wad z głębokim odwrotnym nagryzem pionowym
+E. wymaga osadzenia na cemencie
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Równia nakładkowa to aparat **ruchomy** stosowany w uzębieniu **mlecznym** do leczenia wad doprzednich z **płytkim** odwrotnym nagryzem pionowym. Masa akrylowa pokrywa korony **wszystkich zębów dolnych**, a nakładka akrylowa na zębach bocznych **zapobiega wydłużaniu się zębów trzonowych**, co mogłoby powikłać leczoną wadę zgryzem otwartym — to kluczowy element konstrukcji. Pokrycie wyłącznie zębów przednich dolnych cechuje równię **skrzydełkową**, przeznaczoną do wad z **głębszym** odwrotnym nagryzem. Osadzanie na cemencie dotyczy natomiast równi **prostej**.
+
+PROJEKT:
+encja: równia nakładkowa
+dowód: [7.1.5.1] Nakładka akrylowa na zębach bocznych zapobiega wydłużaniu się zębów
+A: mutacja=okres uzębienia | kotwica=równia prosta bywa stosowana w stałym | granica=nakładkowa dotyczy uzębienia mlecznego
+B: mutacja=zakres pokrycia | kotwica=prawdziwy opis, ale równi skrzydełkowej | granica=nakładkowa pokrywa wszystkie zęby dolne
+C: KLUCZ
+D: mutacja=głębokość nagryzu | kotwica=prawdziwe wskazanie, ale równi skrzydełkowej | granica=nakładkowa dotyczy płytkiego nagryzu
+E: mutacja=sposób mocowania | kotwica=prawdziwa cecha, ale równi prostej | granica=nakładkowa jest aparatem ruchomym
+
+---
+
+ID: ORT06-013
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Kąt, jaki powinna tworzyć styczna do miejsca nagryzu z koroną zęba górnego przy formowaniu płaszczyzny ślizgowej równi prostej, wynosi około:
+
+A. 15°
+B. 30°
+C. 45°
+D. 60°
+E. 90°
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W miejscu nagryzu zębów siecznych górnych płaszczyzna ślizgowa powinna być lekko **wypukła** i tak ukształtowana, aby styczna do miejsca nagryzu tworzyła z koroną zęba górnego kąt około **45°**. W dalszej części płaszczyznę **spłaszcza się** i modeluje tak, aby sięgała około **5 mm** za miejscem nagryzu — to wydłużenie chroni przed wysunięciem żuchwy podczas jedzenia u małych dzieci z zacementowaną równią. Spłaszczenie zapobiega z kolei kontaktowi akrylu z błoną śluzową podniebienia. Od uformowania płaszczyzny ślizgowej w dużej mierze zależy wynik leczenia.
+
+PROJEKT:
+encja: kąt płaszczyzny ślizgowej równi prostej
+dowód: [7.1.5.3] tworzyła z koroną zęba górnego kąt około 45°
+A: mutacja=wartość | kotwica=łagodny kąt sugeruje delikatne działanie | granica=źródło podaje około 45°
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje około 45°
+C: KLUCZ
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje około 45°
+E: mutacja=wartość | kotwica=kąt prosty jako punkt odniesienia | granica=uniemożliwiłby ślizg zębów
+
+---
+
+ID: ORT06-014
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wykonania równi prostej:
+
+1) zgryz roboczy ustala się w maksymalnym cofnięciu żuchwy
+2) brzegi sieczne oddala się o 2–3 mm
+3) nie należy stosować masy akrylowej polimeryzowanej na gorąco
+4) grubość masy przy przyzębiu nie może przekraczać 0,5 mm
+5) metoda bezpośrednia polega na wymodelowaniu aparatu na modelu gipsowym
+
+A. 1, 3, 4 i 5
+B. 1 i 2
+C. tylko 5
+D. 2, 3, 4 i 5
+E. 1, 2, 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Zgryz roboczy ustala się w **maksymalnym cofnięciu żuchwy** z oddaleniem brzegów siecznych o **2–3 mm**. Nie należy stosować masy akrylowej polimeryzowanej **na gorąco**, ponieważ znaczny skurcz podczas utwardzania czyni aparat trudnym w dopasowaniu. Masa akrylowa nie może dotykać przyzębia — jej grubość w tych rejonach nie może przekraczać **0,5 mm**, co jest szczególnie istotne przy równi osadzanej na stałe. Fałszywy jest opis metody bezpośredniej: polega ona na wymodelowaniu aparatu **w ustach pacjenta**, a nie na modelu gipsowym, co odróżnia ją od metody pośredniej.
+
+PROJEKT:
+encja: wykonanie równi prostej
+prawda: 1, 2, 3, 4
+fałsz: 5 — metoda bezpośrednia polega na modelowaniu w ustach pacjenta, nie na modelu gipsowym
+dowód: [7.1.5.3] Metoda bezpośrednia polega na wymodelowaniu z ciasta akrylowego
+A: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=metoda bezpośrednia zachodzi w ustach
+B: mutacja=usunięcie pozycji 3, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija wymogi materiałowe
+C: mutacja=podmiana pozycji 1, 2, 3, 4 na 5 | kotwica=opis brzmi jak procedura laboratoryjna | granica=metoda bezpośrednia zachodzi w ustach
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=metoda bezpośrednia zachodzi w ustach
+E: KLUCZ
+
+---
+
+ID: ORT06-015
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Podczas wykonywania równi prostej metodą bezpośrednią masę akrylową zdejmuje się z zębów przed pełnym zesztywnieniem, ponieważ:
+
+A. polimeryzacja w ostatniej fazie jest reakcją egzotermiczną
+B. zbyt długie przetrzymanie uniemożliwiłoby zdjęcie bez rozcinania
+C. masa mogłaby przykleić się do rąk operatora
+D. skurcz masy utrudniłby późniejsze dopasowanie
+E. wazelina traci właściwości izolujące po kilku minutach
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Aparat zdejmuje się delikatnie **przed pełnym zesztywnieniem**, ponieważ zbyt długie przetrzymanie twardniejącej masy na zębach **nie pozwoliłoby na jej zdjęcie bez rozcinania**. Egzotermiczność reakcji jest osobnym zagrożeniem — grozi **przegrzaniem miazgi** pomimo chłodzenia masy wodą — ale to inny powód i inna ostrożność, więc pierwszy wariant jest najsilniejszą pułapką. Skurcz polimeryzacyjny dotyczy natomiast masy utwardzanej **na gorąco** w metodzie pośredniej. Kulkę formuje się z masy w fazie ciasta, gdy **nie przykleja się do rąk**.
+
+PROJEKT:
+encja: moment zdjęcia równi przy metodzie bezpośredniej
+dowód: [7.1.5.3] Zbyt długie przetrzymanie twardniejącej masy na zębach nie pozwoliłoby
+A: mutacja=powód | kotwica=prawdziwe zagrożenie tej samej procedury | granica=dotyczy przegrzania miazgi
+B: KLUCZ
+C: mutacja=powód | kotwica=przyleganie do rąk jest realnym kryterium | granica=to wskaźnik fazy ciasta
+D: mutacja=powód | kotwica=skurcz jest realnym problemem akrylu | granica=dotyczy masy polimeryzowanej na gorąco
+E: mutacja=powód | kotwica=wazelina rzeczywiście izoluje zęby | granica=źródło nie wiąże z tym momentu zdjęcia
+
+---
+
+ID: ORT06-016
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę czasu stosowania równi prostej cementowanej:
+
+A. im płytszy odwrotny nagryz pionowy, tym dłużej stosuje się równię
+B. im płytszy odwrotny nagryz pionowy, tym krócej stosuje się równię
+C. równię pozostawia się do pełnej korekty nagryzu dodatniego
+D. czas stosowania nie zależy od głębokości nagryzu
+E. równię cementuje się zawsze na okres kilku miesięcy
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Równie proste cementuje się na okres **od jednego do kilku tygodni**, zależnie od rodzaju leczonej wady i głębokości odwrotnego nagryzu pionowego przed leczeniem. Zasada brzmi: **im płytszy nagryz, tym krócej** stosuje się równię — w obawie przed utworzeniem się **zgryzu otwartego**. Korzystniej jest zdjąć aparat po uzyskaniu **zgryzu prostego** i kontynuować leczenie na przykład płytą aktywną górną z łukiem zstępującym, zamiast czekać na pełną korektę. Odwrócenie tej zależności prowadziłoby wprost do powikłania, przed którym zasada chroni.
+
+PROJEKT:
+encja: czas stosowania równi cementowanej
+dowód: [7.1.5.3] Im płytszy nagryz, tym krócej stosuje się równię w obawie przed
+A: mutacja=kierunek zależności | kotwica=lustrzane odwrócenie klucza | granica=płytszy nagryz oznacza krótsze leczenie
+B: KLUCZ
+C: mutacja=punkt zakończenia | kotwica=pełna korekta brzmi jak cel leczenia | granica=aparat zdejmuje się przy zgryzie prostym
+D: mutacja=istnienie zależności | kotwica=czas bywa ustalany rutynowo | granica=zależy od głębokości nagryzu
+E: mutacja=czas | kotwica=miesiące brzmią jak typowy okres leczenia | granica=to okres od jednego do kilku tygodni
+
+---
+
+ID: ORT06-017
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących czepca z procą bródkową:
+
+1) stosowany jest w leczeniu przodozgryzów i zgryzów otwartych całkowitych
+2) jest aparatem zewnątrzustnym czynnym dzięki siłom rozciągniętych gum
+3) w rozbudowanym typie gumy dolne zapinane na karku są aktywne w leczeniu przodozgryzów
+4) korzyścią jest zahamowanie doprzedniego wzrostu żuchwy
+5) dłuższe użytkowanie może prowadzić do dyskopatii
+
+A. 1 i 4
+B. 1, 3, 4 i 5
+C. 1, 3 i 5
+D. 2 i 3
+E. 1 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Czepiec z procą bródkową stosowany jest w leczeniu wad z grupy **przodozgryzów oraz zgryzów otwartych całkowitych** w uzębieniu mlecznym, mieszanym i stałym, a dłuższe użytkowanie może doprowadzić do **dyskopatii** polegającej na doprzednim przemieszczeniu krążka stawowego. Pozostałe wymienione cechy — działanie sił rozciągniętych gum, funkcja gum dolnych zapinanych na karku oraz zahamowanie doprzedniego wzrostu żuchwy — są zgodne ze źródłem, ale nie wchodzą do zestawu prawdziwego. Ze względu na uszkadzające działanie cofanych głów żuchwy czas stosowania powinien być **krótki**, a siły **niewielkie**.
+
+PROJEKT:
+encja: czepiec z procą bródkową
+prawda: 1, 5
+fałsz: 2 — opis mechanizmu jest prawdziwy, lecz dotyczy budowy, nie wskazań i powikłań; 3 — funkcja gum dolnych jest opisana zgodnie ze źródłem, lecz dotyczy konstrukcji; 4 — zahamowanie wzrostu żuchwy jest korzyścią, nie wskazaniem ani powikłaniem
+dowód: [7.1.6] doprowadzić może do dyskopatii polegającej na doprzednim przemieszczeniu
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje prawdziwą pozycję o wskazaniach | granica=pomija powikłanie stawowe
+B: mutacja=dodanie pozycji 3, 4 | kotwica=zachowuje obie prawdziwe pozycje | granica=obie dodane pozycje dotyczą budowy i korzyści
+C: mutacja=dodanie pozycji 3 | kotwica=zachowuje obie prawdziwe pozycje | granica=funkcja gum dotyczy konstrukcji aparatu
+D: mutacja=podmiana pozycji 1, 5 na 2, 3 | kotwica=obie pozycje opisują aparat poprawnie | granica=dotyczą budowy, nie wskazań i powikłań
+E: KLUCZ
+
+---
+
+ID: ORT06-018
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pierwszy aparat nazwany później blokowym, wyposażony w śrubę na podniebieniu i pozbawiony elementów drucianych, opisał:
+
+A. Andresen w 1927 roku
+B. Robin w 1902 roku
+C. Klammt
+D. Wunderer w 1948 roku
+E. Balters w 1960 roku
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pierwszy aparat, nazwany później **blokowym**, opisał **Robin w 1902 roku**. Aparat nie posiadał elementów drucianych, a wyposażony był w ulokowaną na podniebieniu **śrubę**, która po rozkręceniu pozwalała na adaptacyjne poszerzenie łuków zębowych. **Andresen** opisał w 1927 roku aparat w formie bloku zaopatrzony w łuk wargowy i przeznaczony do leczenia **retencyjnego**, a w kolejnych pracach jego wersję leczniczą nazwaną **aktywatorem**. **Wunderer** opisał w 1948 aparat do leczenia przodożuchwia, a **Balters** w 1960 bionatory.
+
+PROJEKT:
+encja: pierwszy aparat blokowy
+dowód: [7.2] Pierwszy aparat, nazwany później blokowym, opisał Robin w 1902 roku
+A: mutacja=autor i data | kotwica=Andresen jest twórcą aktywatora | granica=jego aparat z 1927 był retencyjny
+B: KLUCZ
+C: mutacja=autor | kotwica=Klammt zmodyfikował aktywator | granica=opisał otwarty aktywator
+D: mutacja=autor i data | kotwica=Wunderer był współpracownikiem Andresena | granica=opisał aparat do leczenia przodożuchwia
+E: mutacja=autor i data | kotwica=Balters opisał odmianę aktywatora | granica=bionatory powstały w 1960 roku
+
+---
+
+ID: ORT06-019
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną mechanizmu działania aktywatora Andresena jest stwierdzenie, że:
+
+A. siły przenoszone na aparat pochodzą ze śruby rozkręcanej przez pacjenta
+B. mięśnie dążąc do przywrócenia pozycji spoczynkowej przenoszą siły na aparat
+C. aparat działa wyłącznie podczas świadomego zagryzania
+D. zgryz konstrukcyjny ustawia żuchwę w pozycji spoczynkowej
+E. przebudowa dotyczy wyłącznie zębów, nie kości
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zgryz konstrukcyjny ustawia żuchwę w położeniu **przymusowym** w stosunku do szczęki. Mięśnie, dążąc do przywrócenia pozycji spoczynkowej podczas połykania i **mimowolnych skurczów**, przenoszą na aparat siły, które mogą **przesuwać zęby i przebudowywać kości**. Działanie nie wymaga więc świadomego zagryzania — pobudzenia rejestrowane są nawet **podczas snu**. Stworzenie nowych odruchów w układzie nerwowo-mięśniowym prowadzi dodatkowo do adaptacyjnej przebudowy mięśni i stawu skroniowo-żuchwowego, dlatego metodę uznaje się za **najbardziej fizjologiczną**.
+
+PROJEKT:
+encja: mechanizm działania aktywatora
+dowód: [7.2.1] Mięśnie dążąc do przywrócenia pozycji spoczynkowej podczas połykania
+A: mutacja=źródło siły | kotwica=śruba jest realnym elementem aparatu | granica=siły pochodzą z mięśni pacjenta
+B: KLUCZ
+C: mutacja=warunek działania | kotwica=nagryzanie uruchamia aparat | granica=działa też podczas snu
+D: mutacja=pozycja żuchwy | kotwica=pozycja spoczynkowa jest punktem odniesienia | granica=zgryz ustawia żuchwę przymusowo
+E: mutacja=zakres przebudowy | kotwica=przesuwanie zębów jest widoczne | granica=przebudowie ulegają także kości
+
+---
+
+ID: ORT06-020
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Odległość między powierzchniami żującymi zębów trzonowych przy pobieraniu zgryzu konstrukcyjnego wynosi najczęściej:
+
+A. 1,5–3 mm
+B. 4–6 mm
+C. 7–9 mm
+D. 10–12 mm
+E. 12–14 mm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Najczęściej odległość między powierzchniami żującymi zębów trzonowych wynosi **4–6 mm**. Aby uzyskać pobudzenia w układzie mięśniowym, trzeba odsunąć żuchwę od szczęki na odległość **przewyższającą szparę spoczynkową**, która na ogół wynosi **1,5–3 mm** — pierwszy wariant podaje więc prawdziwą wartość, ale innej wielkości. Wałek woskowy do pobrania zgryzu ma grubość **12 mm**, co również jest liczbą prawdziwą z tego samego opisu, lecz dotyczącą materiału, nie odległości. W zgryzach głębokich całkowitych zgryz konstrukcyjny bywa wyjątkowo wysoki i sięga **10 mm**.
+
+PROJEKT:
+encja: wysokość zgryzu konstrukcyjnego
+dowód: [7.2.1] odległość między powierzchniami żującymi zębów trzonowych wynosi 4–6 mm
+A: mutacja=wielkość | kotwica=prawdziwa wartość, ale szpary spoczynkowej | granica=zgryz musi ją przewyższać
+B: KLUCZ
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 4–6 mm
+D: mutacja=sytuacja kliniczna | kotwica=prawdziwa wartość, ale zgryzów głębokich | granica=to przypadek wyjątkowy
+E: mutacja=wielkość | kotwica=prawdziwa wartość, ale grubości wałka | granica=dotyczy materiału, nie odległości
+
+---
+
+ID: ORT06-021
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących pobierania zgryzu konstrukcyjnego:
+
+1) wałek woskowy ma grubość 12 mm
+2) zęby sieczne dolne powinny lekko zanurzać się w przednim brzegu wałka
+3) im bardziej zmienia się położenie przednio-tylne żuchwy, tym większa powinna być wysokość zgryzu
+4) wałek po uformowaniu wkłada się do miseczki z zimną wodą
+5) zakres wysunięcia żuchwy w pierwszym etapie nie powinien według niektórych autorów przekraczać 4 mm
+
+A. 1 i 5
+B. 1, 2, 4 i 5
+C. 1, 2, 3 i 5
+D. żadne z wymienionych
+E. 1, 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wałek woskowy ciasno zwinięty ma grubość **12 mm**, a zęby sieczne dolne powinny **lekko zanurzać się** w jego przednim brzegu, co chroni przed przemieszczeniem w pierwszej fazie unoszenia żuchwy. Po uformowaniu wałek wkłada się do miseczki z **zimną wodą**, a następnie przenosi na modele gipsowe. Według niektórych autorów zakres wysunięcia żuchwy w pierwszym etapie nie powinien przekraczać **4 mm**, według innych 7 mm. Fałszywa jest zależność w trzeciej pozycji — obowiązuje zasada odwrotna: **im bardziej zmienia się przednio-tylne położenie żuchwy, tym mniejsza** powinna być wysokość zgryzu.
+
+PROJEKT:
+encja: technika pobierania zgryzu konstrukcyjnego
+prawda: 1, 2, 4, 5
+fałsz: 3 — im bardziej zmienia się położenie przednio-tylne, tym mniejsza powinna być wysokość zgryzu
+dowód: [7.2.1] im bardziej zmienia się przednio-tylne położenie żuchwy, tym mniejsza
+A: mutacja=usunięcie pozycji 2, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija technikę układania wałka
+B: KLUCZ
+C: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zależność jest odwrotna
+D: mutacja=usunięcie wszystkich pozycji | kotwica=skrajność bywa kluczem | granica=cztery pozycje są prawdziwe
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zależność jest odwrotna
+
+---
+
+ID: ORT06-022
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 10 lat leczony aktywatorem, zaplanowano cofanie zębów bocznych górnych. Płaszczyzny prowadzące formuje się przez usunięcie masy akrylowej od strony:
+
+A. przedniej podniebiennej zębów bocznych górnych
+B. tylnej podniebiennej zębów bocznych górnych
+C. przedsionkowej zębów bocznych górnych
+D. językowej zębów bocznych dolnych
+E. brzegu dziąsłowego zębów bocznych górnych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Płaszczyzny prowadzące formuje się, usuwając masę akrylową od **tylnej podniebiennej** strony zębów bocznych, które mają być **cofane**. Jeśli mają być przesuwane **do przodu**, masę usuwa się od strony **przedniej podniebiennej** — pierwszy wariant opisuje więc prawdziwą procedurę, ale dla przeciwnego kierunku ruchu. Płaszczyzny odnawia się masą szybko polimeryzującą zazwyczaj **co cztery miesiące**. Pozostawienie akrylu tylko wzdłuż **brzegu dziąsłowego** służy natomiast **wydłużaniu** zębów bocznych, a pokrycie powierzchni żujących — ich skracaniu.
+
+PROJEKT:
+encja: formowanie płaszczyzn prowadzących
+dowód: [7.2.1] usuwając masę akrylową od tylnej podniebiennej strony zębów bocznych
+A: mutacja=kierunek ruchu | kotwica=prawdziwa procedura, ale dla przesuwania do przodu | granica=cofanie wymaga strony tylnej
+B: KLUCZ
+C: mutacja=strona | kotwica=strona przedsionkowa jest anatomicznie dostępna | granica=aparat działa od strony podniebiennej
+D: mutacja=łuk | kotwica=w żuchwie też opracowuje się płaszczyzny | granica=pytanie dotyczy zębów górnych
+E: mutacja=procedura | kotwica=prawdziwy zabieg, ale wydłużania zębów | granica=dotyczy zmiany wysokości, nie kierunku
+
+---
+
+ID: ORT06-023
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zalecany czas efektywnego leczenia aktywatorem w ciągu doby wynosi:
+
+A. 8 godzin
+B. 10 godzin
+C. 14 godzin
+D. 18 godzin
+E. całą dobę poza posiłkami
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zaleca się noszenie aparatu w pierwszym tygodniu po kilka godzin dziennie, potem przez całą noc i część dnia, osiągając **14 godzin efektywnego leczenia** w ciągu doby. Wizyty kontrolne są częstsze w okresie adaptacji, później przeprowadza się je **co 6 tygodni**. Noszenie przez całą dobę poza posiłkami dotyczy natomiast aparatów o **małych rozmiarach** — płytki podniebiennej z wałem, otwartego aktywatora Klammta czy bionatorów Baltersa — których objętość na to pozwala. Aktywator Andresena jest aparatem dużym, stąd inny reżim noszenia.
+
+PROJEKT:
+encja: czas noszenia aktywatora
+dowód: [7.2.1] osiągając 14 godzin efektywnego leczenia w ciągu doby
+A: mutacja=wartość | kotwica=noc plus część dnia brzmi jak 8 godzin | granica=źródło podaje 14 godzin
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 14 godzin
+C: KLUCZ
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 14 godzin
+E: mutacja=aparat | kotwica=prawdziwy reżim, ale aparatów małych | granica=aktywator Andresena jest aparatem dużym
+
+---
+
+ID: ORT06-024
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena aktywatora Andresena jest prawidłowa?
+
+A. jego głównym walorem jest precyzyjne prostowanie zębów obróconych
+B. nie wymaga na ogół leczenia retencyjnego
+C. jest najskuteczniejszy po zakończeniu wzrostu narządu żucia
+D. nadaje się głównie do leczenia wad uwarunkowanych genetycznie
+E. nie wymaga współpracy pacjenta
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Głównym walorem aktywatora jest spowodowanie **najbardziej fizjologicznej** przebudowy narządu żucia — powstałej dzięki mięśniom pacjenta — **niewymagającej na ogół leczenia retencyjnego**. Niekorzystna jest natomiast potrzeba **dobrej współpracy** pacjenta oraz **trudności w uzyskaniu precyzyjnych ruchów** poszczególnych zębów, zwłaszcza prostowania zębów obróconych; dwa pierwsze warianty odwracają więc wady w zalety. Aparaty te nadają się zwłaszcza do leczenia wad **nabytych**, spowodowanych zaburzeniami funkcji, a najskuteczniejsze działanie wywierają **w okresie intensywnego wzrostu**.
+
+PROJEKT:
+encja: zalety i wady aktywatora Andresena
+dowód: [7.2.1] przebudowy narządu żucia, niewymagającej na ogół leczenia retencyjnego
+A: mutacja=kierunek oceny | kotwica=aparat rzeczywiście przesuwa zęby | granica=to wymieniona wprost trudność
+B: KLUCZ
+C: mutacja=okres skuteczności | kotwica=leczenie bywa prowadzone u dorosłych | granica=działa najlepiej w okresie wzrostu
+D: mutacja=rodzaj wad | kotwica=aparat leczy wady szkieletowe | granica=nadaje się zwłaszcza do wad nabytych
+E: mutacja=warunek | kotwica=działanie jest mimowolne, nawet we śnie | granica=wymaga dobrej współpracy pacjenta
+
+---
+
+ID: ORT06-025
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących leczenia tyłozgryzu aktywatorem:
+
+1) w tyłożuchwiu czynnościowym ruch wysunięcia dominuje nad ruchem oddalenia
+2) w tyłozgryzie całkowitym lub rzekomym przeważa ruch oddalenia
+3) przy planowanym przechylaniu siecznych górnych łuk wargowy biegnie blisko szyjek zębowych
+4) przy planowanym cofaniu siecznych łuk biegnie blisko brzegu siecznego
+5) przy wydłużeniu siecznych dolnych stosuje się czapeczki akrylowe na ich brzegi sieczne
+
+A. 1, 3, 4 i 5
+B. 1, 4 i 5
+C. 1, 2, 4 i 5
+D. 2 i 5
+E. 1, 2, 3 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W **tyłozgryzie całkowitym lub rzekomym przeważa ruch oddalenia**, a przy wydłużeniu zębów siecznych dolnych stosuje się **czapeczki akrylowe** na ich brzegi sieczne, co umożliwia uzyskanie prawidłowego nagryzu pionowego. Przebieg łuku wargowego jest w podanych pozycjach odwrócony: przy planowanym **przechylaniu** łuk biegnie blisko **brzegu siecznego**, a przy **cofaniu** — blisko **szyjek zębowych**. Pierwsza pozycja jest wprawdzie zgodna ze źródłem, bo w tyłożuchwiu czynnościowym ruch wysunięcia dominuje nad oddaleniem, ale nie należy do zestawu prawdziwego w tym pytaniu.
+
+PROJEKT:
+encja: leczenie tyłozgryzu aktywatorem
+prawda: 2, 5
+fałsz: 1 — dominacja ruchu wysunięcia w tyłożuchwiu czynnościowym jest prawdziwa, lecz dotyczy innej postaci wady niż ujęte w zestawie; 3 — przy przechylaniu łuk biegnie blisko brzegu siecznego; 4 — przy cofaniu łuk biegnie blisko szyjek zębowych
+dowód: [7.2.1.1] W tyłozgryzie całkowitym lub rzekomym przeważa ruch oddalenia
+A: mutacja=podmiana pozycji 2 na 1, 3, 4 | kotwica=zachowuje prawdziwą pozycję o czapeczkach | granica=przebieg łuku jest odwrócony
+B: mutacja=podmiana pozycji 2 na 1, 4 | kotwica=zachowuje prawdziwą pozycję o czapeczkach | granica=przy cofaniu łuk biegnie przy szyjkach
+C: mutacja=dodanie pozycji 1, 4 | kotwica=zachowuje obie prawdziwe pozycje | granica=przy cofaniu łuk biegnie przy szyjkach
+D: KLUCZ
+E: mutacja=podmiana pozycji 5 na 1, 3, 4 | kotwica=zachowuje prawdziwą pozycję o ruchu oddalenia | granica=przebieg łuku jest odwrócony
+
+---
+
+ID: ORT06-026
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent z przodozgryzem, odwrotny nagryz pionowy zębów siecznych wynosi 3 mm. Minimalna wysokość zgryzu konstrukcyjnego w obrębie zębów trzonowych wynosi:
+
+A. 3 mm
+B. 4 mm
+C. 5 mm
+D. 6 mm
+E. 8 mm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W leczeniu przodozgryzu wysokość pobranego zgryzu **nie może być niższa niż 4 mm** w obrębie zębów trzonowych i musi być **większa o 1 lub 2 mm** od odwrotnego nagryzu pionowego zębów siecznych. Przy nagryzie 3 mm oba warunki spełnia dopiero wartość od 4 mm wzwyż, a ponieważ pytanie dotyczy **minimum**, właściwa jest wartość 4 mm — spełnia zarówno próg bezwzględny, jak i wymóg przewyższenia nagryzu o 1 mm. Warunkiem wstępnym jest ponadto **dodatni test cofania** żuchwy; pacjentów z testem ujemnym należy leczyć innymi metodami.
+
+PROJEKT:
+encja: wysokość zgryzu konstrukcyjnego w przodozgryzie
+dowód: [7.2.1.1] Wysokość pobranego zgryzu nie niższa niż 4 mm w obrębie zębów
+A: mutacja=wartość | kotwica=równa nagryzowi, brzmi jak dopasowanie | granica=musi przewyższać nagryz o 1–2 mm
+B: KLUCZ
+C: mutacja=wartość | kotwica=przewyższa nagryz o 2 mm, też dopuszczalne | granica=pytanie dotyczy wartości minimalnej
+D: mutacja=wartość | kotwica=mieści się w typowym zakresie 4–6 mm | granica=pytanie dotyczy wartości minimalnej
+E: mutacja=wartość | kotwica=wysoki zgryz brzmi bezpieczniej | granica=to wartość ze zgryzów głębokich
+
+---
+
+ID: ORT06-027
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę leczenia zgryzu głębokiego całkowitego aktywatorem:
+
+A. zgryz konstrukcyjny jest relatywnie niski, poniżej szpary spoczynkowej
+B. zęby boczne pokrywa się masą akrylową, aby zahamować ich wyrastanie
+C. zgryz konstrukcyjny czasem sięga 10 mm
+D. nad brzegami siecznych dolnych pozostawia się przestrzeń dla ich wydłużenia
+E. tyłozgryz nigdy nie towarzyszy tej wadzie
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W zgryzach głębokich całkowitych zgryz konstrukcyjny jest **relatywnie wysoki**, czasem sięga **10 mm** — musi bowiem przekraczać szparę spoczynkową, która w niektórych postaciach tej wady sięga **8 mm**. Zęby boczne **uwalnia się** od kontaktu z masą akrylową, co umożliwia ich **wyrastanie**, a nad brzegami zębów siecznych dolnych pozostawia się akrylową **czapeczkę** prowadzącą do ich **skrócenia** — dwa warianty odwracają więc oba te zabiegi. Ponieważ **tyłozgryz jest wadą często współwystępującą**, oddaleniu żuchwy powinno towarzyszyć jej nieznaczne wysunięcie.
+
+PROJEKT:
+encja: leczenie zgryzu głębokiego całkowitego aktywatorem
+dowód: [7.2.1.1] zgryz konstrukcyjny jest relatywnie wysoki, czasem sięga 10 mm
+A: mutacja=wysokość | kotwica=lustrzane odwrócenie klucza | granica=zgryz musi przekraczać szparę spoczynkową
+B: mutacja=kierunek zabiegu | kotwica=pokrywanie akrylem jest realną procedurą | granica=zęby boczne uwalnia się dla wyrastania
+C: KLUCZ
+D: mutacja=kierunek zabiegu | kotwica=przestrzeń sugeruje swobodę ruchu | granica=czapeczka służy skróceniu siecznych
+E: mutacja=współwystępowanie | kotwica=obie wady bywają rozpatrywane osobno | granica=tyłozgryz często towarzyszy
+
+---
+
+ID: ORT06-028
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących otwartych aktywatorów Klammta:
+
+1) pierwszy opisany aparat różnił się usunięciem masy akrylowej z przedniej części łuków
+2) ułatwiało to pacjentowi mówienie
+3) późniejsze wersje posiadają dwa łuki wargowe z drutu 0,9 mm
+4) łuki protruzyjne naciskające na guzki mogą skracać zęby sieczne
+5) aparat powinien być noszony wyłącznie w nocy
+
+A. 1 i 5
+B. 1, 2, 4 i 5
+C. 1, 2, 3 i 5
+D. żadne z wymienionych
+E. 1, 2, 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Pierwszy aparat opisany przez Klammta różnił się od aktywatora Andresena **usunięciem masy akrylowej z przedniej części łuków zębowych**, co **ułatwiało mówienie**, a w razie konieczności także oddychanie przez usta. Późniejsze wersje posiadają **dwa łuki wargowe z drutu 0,9 mm** sięgające do drugich zębów przedtrzonowych, śrubę oraz **łuki protruzyjne**, które naciskając na guzki zębów siecznych, mogą je **skracać** lub przez zmianę miejsca nacisku wysuwać. Fałszywy jest reżim noszenia: aparat powinien być noszony **przez całą dobę**, wyjmowany tylko przed posiłkami i do oczyszczania.
+
+PROJEKT:
+encja: otwarte aktywatory Klammta
+prawda: 1, 2, 3, 4
+fałsz: 5 — aparat nosi się przez całą dobę, wyjmując tylko na posiłki i oczyszczanie
+dowód: [7.2.2] Powinien być noszony przez całą dobę i wyjmowany tylko przed posiłkami
+A: mutacja=podmiana pozycji 2, 3, 4 na 5 | kotwica=zachowuje prawdziwą pozycję o budowie | granica=aparat nosi się całodobowo
+B: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=aparat nosi się całodobowo
+C: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=aparat nosi się całodobowo
+D: mutacja=usunięcie wszystkich pozycji | kotwica=skrajność bywa kluczem | granica=cztery pozycje są prawdziwe
+E: KLUCZ
+
+---
+
+ID: ORT06-029
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena leczenia tyłozgryzów otwartym aktywatorem Klammta jest prawidłowa?
+
+A. przy bardzo dużym nagryzie poziomym żuchwę wysuwa się od razu do zgryzu prostego
+B. łuk wargowy górny jest bierny, a dolny zaktywowany
+C. przy bardzo dużym nagryzie poziomym żuchwę wysuwa się dwuetapowo
+D. łuki protruzyjne dolne służą wydłużaniu zębów siecznych dolnych
+E. ciernie druciane zapobiegają wysuwaniu się skrzydeł aparatu do przodu
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zgryz konstrukcyjny ustala się w rzucie zębów siecznych **brzeg na brzeg**, ale przy bardzo dużym nagryzie poziomym żuchwę wysuwa się **dwuetapowo** — w pierwszym etapie częściowo, dopiero w drugim do pozycji zgryzu prostego. Powód jest konkretny: pierwotne nadmierne wysunięcie **uniemożliwiłoby adaptację** aparatu. Łuk wargowy **górny jest zaktywowany, dolny bierny**, więc drugi wariant odwraca ich role. Łuki protruzyjne dolne, naciskając na guzki zębów siecznych dolnych, powodują ich **skrócenie**, a druciane ciernie zapobiegają **wciskaniu się w dół** skrzydeł aparatu.
+
+PROJEKT:
+encja: leczenie tyłozgryzów aparatem Klammta
+dowód: [7.2.2] Tylko przy bardzo dużym nagryzie poziomym wysuwa się żuchwę w pierwszym
+A: mutacja=etapowość | kotwica=lustrzane odwrócenie klucza | granica=nadmierne wysunięcie uniemożliwia adaptację
+B: mutacja=role łuków | kotwica=oba łuki występują w aparacie | granica=górny jest aktywny, dolny bierny
+C: KLUCZ
+D: mutacja=kierunek działania | kotwica=łuki protruzyjne rzeczywiście naciskają guzki | granica=powodują skrócenie, nie wydłużenie
+E: mutacja=kierunek zabezpieczenia | kotwica=ciernie faktycznie stabilizują aparat | granica=zapobiegają wciskaniu w dół
+
+---
+
+ID: ORT06-030
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W leczeniu zgryzów otwartych otwartym aktywatorem Klammta w miejsce czterech sprężyn protruzyjnych stosuje się:
+
+A. dwie druciane pętle odsuwające język
+B. cztery sprężyny protruzyjne o zwiększonym przekroju
+C. akrylową osłonę podniebienną
+D. dwie akrylowe peloty wargowe
+E. łuk językowy z pętlą otwartą od tyłu
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W leczeniu zgryzów otwartych w miejsce czterech sprężyn protruzyjnych stosuje się **dwie druciane pętle odsuwające język** — to bezpośrednie przeciwdziałanie dysfunkcji, która wadę wywołała. Płaszczyzny prowadzące stosuje się przy tym **tylko przy zębach bocznych kontaktujących się z płaszczyzną zgryzu**, a pozostałe uwalnia się od styczności z masą akrylową. Akrylowe **peloty wargowe** występują natomiast przy łuku wargowym w innych wskazaniach, a **łuk językowy z pętlą otwartą od tyłu** to cecha bionatora **odwrotnego** Baltersa, przeznaczonego do leczenia przodozgryzów.
+
+PROJEKT:
+encja: modyfikacja aparatu Klammta w zgryzach otwartych
+dowód: [7.2.2] w miejsce czterech sprężyn protruzjnych stosuje się dwie druciane pętle
+A: KLUCZ
+B: mutacja=element | kotwica=sprężyny protruzyjne są elementem aparatu | granica=w zgryzach otwartych zastępuje się je pętlami
+C: mutacja=element | kotwica=osłona akrylowa występuje w bionatorze | granica=to element bionatora zasłonowego
+D: mutacja=element | kotwica=peloty występują w tym samym aparacie | granica=odsuwają wargę, nie język
+E: mutacja=aparat | kotwica=łuk językowy odsuwa język | granica=to element bionatora odwrotnego

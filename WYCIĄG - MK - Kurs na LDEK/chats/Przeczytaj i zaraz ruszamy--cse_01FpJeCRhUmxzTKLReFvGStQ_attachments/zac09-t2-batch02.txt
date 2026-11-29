@@ -1,0 +1,282 @@
+ID: ZAC09-036
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących mechanizmów profilaktycznego
+działania fluoru:
+
+1) Fluor bezpośrednio niszczy błonę komórkową bakterii próchnicotwórczych na drodze litycznej, zabijając je natychmiast po kontakcie.
+2) Drobne uszkodzenia szkliwa mogą przy dostarczeniu fluorków z zewnątrz ulec powtórnej mineralizacji.
+3) Enzym enolaza, odgrywający ważną rolę w przemianie węglowodanów, jest hamowany przez fluor.
+4) Fluor utrudnia transport glukozy przez błonę komórkową bakterii kwasotwórczych.
+5) Jony fluoru, wykazujące silne powinowactwo do wapnia, reagują z hydroksyapatytami szkliwa, wchodząc w miejsce jonów wodorotlenowych.
+
+A. 2, 3, 4 i 5
+B. 1, 2, 4 i 5
+C. 2 i 3
+D. 1, 2, 3 i 4
+E. tylko 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wśród mechanizmów profilaktycznego działania fluoru rzeczywiście opisuje
+się remineralizację drobnych uszkodzeń szkliwa, hamowanie enzymu
+**enolazy** uczestniczącego w przemianie węglowodanów, utrudnianie
+transportu glukozy przez błonę komórkową bakterii kwasotwórczych oraz
+tworzenie **fluoroapatytu** w miejsce jonów wodorotlenowych szkliwa.
+Bezpośrednie, lityczne niszczenie błony komórkowej bakterii nie jest wśród
+tych mechanizmów wymieniane — fluor działa raczej pośrednio, ograniczając
+aktywność enzymatyczną i transport substratów niezbędnych do wytwarzania
+kwasów. Prawdopodobne jest przy tym współdziałanie wszystkich czterech
+rzeczywistych mechanizmów jednocześnie.
+
+PROJEKT:
+encja: mechanizmy profilaktycznego działania fluoru
+dowód: [9.5] "Jony fluoru, posiadając silne powinowactwo do wapnia, reagują z hydroksyapatytami szkliwa, wchodząc w miejsce jonów wodorotlenowych"
+prawda: 2, 3, 4, 5
+fałsz: 1 — [9.5] "Enzym enolaza, który odgrywa ważną rolę w przemianie węglowodanów, jest hamowany przez fluor"
+A: KLUCZ
+B: mutacja=podmiana pozycji 3 na 1 | kotwica=pozycje 2, 4, 5 są prawdziwe | granica=[9.5] "Enzym enolaza... jest hamowany przez fluor" — to mechanizm enzymatyczny, nie lityczny
+C: mutacja=usunięcie pozycji 4, 5 | kotwica=pozycja 3 sama w sobie jest prawdziwa | granica=pomija dwie dodatkowe prawdziwe pozycje
+D: mutacja=podmiana pozycji 5 na 1 | kotwica=pozycje 2, 3, 4 są prawdziwe | granica=[9.5] "Jony fluoru, posiadając silne powinowactwo do wapnia, reagują z hydroksyapatytami szkliwa" — to mechanizm tworzenia fluoroapatytu, nie liza bakterii
+E: mutacja=usunięcie pozycji 2, 4, 5 | kotwica=pozycja 3 sama w sobie jest prawdziwa | granica=pomija trzy dodatkowe prawdziwe pozycje
+długości opcji: [1, 2, 4, 4, 4]
+
+---
+
+ID: ZAC09-037
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje zależność między kierunkiem
+przesuwania nitki dentystycznej w przestrzeni międzyzębowej a ryzykiem
+uszkodzenia przyczepu nabłonkowego dziąsła?
+
+A. przesuwanie nitki w kierunku pionowym, a nie poziomym, chroni przyczep nabłonkowy i łącznotkankowy przed przecięciem
+B. przesuwanie nitki w kierunku poziomym, a nie pionowym, chroni przyczep nabłonkowy i łącznotkankowy przed przecięciem
+C. kierunek przesuwania nitki nie ma znaczenia dla stanu przyczepu nabłonkowego, liczy się jedynie częstotliwość zabiegu
+D. przesuwanie nitki w dowolnym kierunku jest bezpieczne, o ile pacjent stosuje nitki z dodatkiem fluoru lub chlorheksydyny
+E. przesuwanie nitki w kierunku pionowym jest zalecane wyłącznie u pacjentów z brodawkami dziąsłowymi całkowicie wypełniającymi przestrzenie międzyzębowe, natomiast przy zanikniętych brodawkach kierunek przesuwania nitki nie ma już żadnego znaczenia dla ryzyka uszkodzenia tkanek przyzębia
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Nitkę dentystyczną należy przesuwać między zębami w kierunku **pionowym**,
+a nie poziomym, by nie przeciąć przyczepu nabłonkowego, a nawet
+łącznotkankowego. Kierunek ruchu ma więc bezpośrednie znaczenie kliniczne,
+niezależnie od częstotliwości zabiegu czy dodatku fluoru lub chlorheksydyny
+do samej nitki. Zasada ta obowiązuje zarówno przy zachowanych, jak i przy
+zanikniętych brodawkach międzyzębowych, więc ograniczanie jej wyłącznie do
+jednego z tych stanów jest nieuprawnione.
+
+PROJEKT:
+encja: technika przesuwania nitki dentystycznej a ryzyko uszkodzenia przyczepu nabłonkowego
+dowód: [9.4] "zwrócić uwagę pacjentom na konieczność przesuwania nitki między zębami w kierunku pionowym, a nie poziomym, aby nie uszkodzić (przeciąć) przyczepu nabłonkowego, a nawet łącznotkankowego"
+A: KLUCZ
+B: mutacja=kierunek, odwrócenie pionowy↔poziomy | kotwica=oba kierunki brzmią jak realna alternatywa techniki | granica=[9.4] "w kierunku pionowym, a nie poziomym"
+C: mutacja=czynnik, podmiana kierunku na częstotliwość zabiegu | kotwica=częstotliwość rzeczywiście wpływa na skuteczność higieny | granica=[9.4] "w kierunku pionowym, a nie poziomym, aby nie uszkodzić (przeciąć) przyczepu nabłonkowego"
+D: mutacja=czynnik, podmiana kierunku na dodatek fluoru/chlorheksydyny do nitki | kotwica=nitki z fluorem lub chlorheksydyną są realnym produktem opisanym w materiale | granica=[9.4] "zwrócić uwagę pacjentom na konieczność przesuwania nitki... w kierunku pionowym"
+E: mutacja=warunek, dodane fałszywe ograniczenie zasady do stanu brodawek dziąsłowych | kotwica=stan brodawek dziąsłowych faktycznie wpływa na dobór wykałaczek | granica=[9.4] "Nitka może być stosowana niezależnie od stanu brodawek międzyzębowych"
+
+---
+
+ID: ZAC09-038
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie różnicuje wskaźnik płytki nazębnej
+(Pl.I) od aproksymalnego wskaźnika płytki nazębnej (API)?
+
+A. Pl.I i API to dwie nazwy tego samego wskaźnika higieny, stosowane zamiennie w zależności od kraju badania
+B. Pl.I rejestruje jedynie obecność lub brak płytki w przestrzeniach międzyzębowych, natomiast API ocenia grubość płytki w skali czterostopniowej
+C. Pl.I ocenia grubość płytki na czterech powierzchniach każdego zęba w skali od zera do trzech, natomiast API rejestruje jedynie obecność lub brak płytki w przestrzeniach międzyzębowych
+D. Pl.I i API różnią się wyłącznie liczbą badanych zębów, przy identycznej metodzie oceny samej płytki nazębnej
+E. Pl.I i API są w istocie dwiema wersjami tego samego pomiaru — pierwsza przeznaczona do badań naukowych o wysokiej precyzji, druga do szybkiego przesiewowego stosowania w codziennej praktyce klinicznej, przy czym obie opierają się na identycznej trzystopniowej skali nasilenia płytki nazębnej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wskaźnik **Pl.I** ocenia grubość płytki bakteryjnej na czterech
+powierzchniach każdego zęba w skali od zera do trzech punktów, natomiast
+**API** rejestruje jedynie obecność lub brak płytki w przestrzeniach
+międzyzębowych, bez stopniowania jej ilości. To dwa odrębne narzędzia
+pomiarowe, różniące się zarówno miejscem oceny, jak i skalą wyniku, a nie
+warianty tego samego pomiaru pod inną nazwą czy w innym kraju. Przypisywanie
+cech jednego wskaźnika drugiemu, na przykład binarnej oceny obecności
+płytki wskaźnikowi Pl.I, prowadzi do błędnej interpretacji obu narzędzi.
+
+PROJEKT:
+encja: różnicowanie wskaźnika Pl.I od wskaźnika API
+dowód: [9.4] "Ocenia się tylko obecność płytki (+) lub jej nieobecność (–)."
+A: mutacja=charakter-relacji, fałszywa tożsamość dwóch odrębnych wskaźników | kotwica=oba wskaźniki dotyczą płytki nazębnej, co ułatwia pomylenie ich za synonimy | granica=[9.4] "Służy do oceny grubości płytki bakteryjnej umiejscowionej w okolicy szyjki zęba na 4 powierzchniach zęba" — to opis Pl.I, odrębny od API
+B: mutacja=kierunek, odwrócone przypisanie cech między wskaźnikami | kotwica=obie cechy (ocena obecności, ocena grubości) są realne, tylko przypisane złemu wskaźnikowi | granica=[9.4] "Służy do oceny grubości płytki bakteryjnej... na 4 powierzchniach zęba" — to opis Pl.I, nie API
+C: KLUCZ
+D: mutacja=kryterium różnicujące, podmiana na liczbę badanych zębów | kotwica=liczba badanych zębów rzeczywiście bywa różna między wskaźnikami | granica=[9.4] "Ocenia się tylko obecność płytki (+) lub jej nieobecność (–)." — różnica dotyczy metody oceny, nie tylko liczby zębów
+E: mutacja=charakter-relacji, fałszywa tożsamość z rozbudowanym pozornym uzasadnieniem | kotwica=rozróżnienie na badania naukowe i praktykę kliniczną brzmi wiarygodnie | granica=[9.4] "Ocenia się tylko obecność płytki (+) lub jej nieobecność (–)." — API nie ma skali trzystopniowej, tylko dwustopniową
+
+---
+
+ID: ZAC09-039
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Prawidłowa kolejność interpretacji wartości wskaźnika API, od higieny
+najgorszej do najlepszej, to:
+
+A. 100–70% (niewłaściwa) → 70–40% (przeciętna) → 39–25% (w miarę dobra) → poniżej 25% (optymalna)
+B. 70–40% (przeciętna) → 100–70% (niewłaściwa) → poniżej 25% (optymalna) → 39–25% (w miarę dobra)
+C. poniżej 25% (optymalna) → 39–25% (w miarę dobra) → 70–40% (przeciętna) → 100–70% (niewłaściwa)
+D. 39–25% (w miarę dobra) → 100–70% (niewłaściwa) → poniżej 25% (optymalna) → 70–40% (przeciętna)
+E. 100–70% (niewłaściwa) → 39–25% (w miarę dobra) → 70–40% (przeciętna) → poniżej 25% (optymalna)
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Skala interpretacji wskaźnika API biegnie od wartości **100–70%**,
+oznaczającej niewłaściwą higienę, przez **70–40%** — higienę przeciętną,
+wymagającą poprawy — i **39–25%**, czyli higienę w miarę dobrą, aż do
+wartości **poniżej 25%**, świadczącej o higienie optymalnej. Każda zamiana
+kolejności tych czterech przedziałów, na przykład wstawienie skrajnych
+wartości pośrodku sekwencji, zaburza rzeczywisty, malejący gradient
+nasilenia płytki nazębnej. Zapamiętanie samych progów liczbowych bez ich
+właściwej kolejności prowadzi do błędnej oceny stanu higieny pacjenta.
+
+PROJEKT:
+encja: skala interpretacji wskaźnika API — kolejność progów procentowych
+dowód: [9.4] "wartości wynoszące 70–40% na przeciętną higienę jamy ustnej (konieczna jest w tym wypadku poprawa wartości API), wartości wynoszące 39–25% na higienę w miarę dobrą, a wartości wynoszące < 25% na higienę optymalną"
+A: KLUCZ
+B: mutacja=permutacja kolejności, zamiana pozycji 1↔2 oraz 3↔4 | kotwica=wszystkie cztery przedziały są realnymi progami wskaźnika API | granica=[9.4] "wartości wynoszące 70–40% na przeciętną higienę... 39–25% na higienę w miarę dobrą, a... < 25% na higienę optymalną" — kolejność malejąca, nie przetasowana
+C: mutacja=permutacja kolejności, pełne odwrócenie sekwencji | kotwica=te same cztery progi w odwrotnym kierunku brzmią jak naturalna alternatywa | granica=sekwencja biegnie od higieny najgorszej do najlepszej, nie odwrotnie
+D: mutacja=permutacja kolejności, przesunięcie progu środkowego na początek | kotwica=„w miarę dobra” bywa mylona z progiem początkowym | granica=[9.4] "wartości wynoszące 70–40%... 39–25%... < 25%" — 39–25% to przedostatni, nie pierwszy próg sekwencji
+E: mutacja=permutacja kolejności, zamiana pozycji 2↔3 | kotwica=oba środkowe progi (70–40% i 39–25%) łatwo pomylić kolejnością | granica=[9.4] "wartości wynoszące 70–40%... a wartości wynoszące 39–25%" — 70–40% poprzedza 39–25%, nie odwrotnie
+
+---
+
+ID: ZAC09-040
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent chce żuć gumę z ksylitolem po posiłkach w ramach profilaktyki
+próchnicy, jednocześnie obawiając się biegunki przy nadmiernej dawce
+ksylitolu. Bezpieczna i skuteczna liczba drażetek zawierających 1,2 g
+ksylitolu każda, możliwa do żucia dziennie po posiłkach, wynosi:
+
+A. 1–2 drażetki dziennie — zbyt mała dawka, by osiągnąć realny efekt przeciwpróchnicowy
+B. 10–15 drażetek dziennie — dawka wciąż bezpieczna, choć nieopisana wprost w zaleceniach dotyczących redukcji próchnicy
+C. 2–3 drażetki dziennie, żute wyłącznie bezpośrednio przed snem
+D. 4–8 drażetek dziennie, żutych po posiłkach przez 5–10 minut
+E. dowolna liczba drażetek dziennie, o ile łączna dawka ksylitolu nie przekracza 1 g
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Skuteczna dawka dzienna ksylitolu mieści się w przedziale **1–20 g**,
+zwykle 5–10 g, a jedna drażetka opisanego typu zawiera **1,2 g** ksylitolu.
+Można więc bezpiecznie żuć **4–8 drażetek dziennie** po posiłkach przez
+5–10 minut, co daje 30–85% redukcję ryzyka próchnicy bez nadmiaru grożącego
+biegunką. Mniejsze liczby drażetek nie zapewniają realnego efektu
+profilaktycznego, a większe zbliżają się do dawek mogących wywołać
+zaburzenia żołądkowo-jelitowe.
+
+PROJEKT:
+encja: bezpieczna dzienna dawka ksylitolu w gumie do żucia
+dowód: [9.4] "Można więc bez obawy żuć 4–8 drażetek dziennie po posiłkach przez 5–10 minut."
+A: mutacja=dawka, zaniżenie liczby drażetek | kotwica=niska liczba brzmi jak ostrożny wybór | granica=[9.4] "Skuteczna dawka dzienna ksylitolu wynosi od 1 do 20 g (zwykle 5–10 g)" — 1–2 drażetki to zbyt mało na realny efekt
+B: mutacja=dawka, zawyżenie liczby drażetek | kotwica=„bezpieczna” dawka bywa mylona z dowolnie wysoką | granica=[9.4] "Ksylitol w nadmiarze może spowodować biegunkę." — 10–15 drażetek zbliża się do górnej granicy ryzyka
+C: mutacja=schemat stosowania, podmiana „po posiłkach” na „przed snem” | kotwica=żucie gumy przed snem brzmi jak wiarygodny nawyk higieniczny | granica=[9.4] "żuć 4–8 drażetek dziennie po posiłkach przez 5–10 minut" — zalecenie dotyczy żucia po posiłkach, nie przed snem
+D: KLUCZ
+E: mutacja=warunek, fałszywy brak ograniczenia liczby drażetek | kotwica=łączna dawka 1 g rzeczywiście mieści się w bezpiecznym zakresie | granica=[9.4] "Ksylitol w nadmiarze może spowodować biegunkę." — brak górnego ograniczenia liczby drażetek jest niebezpieczny
+
+---
+
+ID: ZAC09-041
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje różnicę między stopniem 1 a
+stopniem 2 w skali oceny osadu i kamienia wskaźnika OHI?
+
+A. stopień 1 oznacza pokrycie więcej niż 1/3, ale nie mniej niż 2/3 powierzchni zęba, a stopień 2 — pokrycie do 1/3 powierzchni zęba
+B. stopień 1 oznacza pokrycie do 1/3 powierzchni zęba, a stopień 2 — pokrycie więcej niż 2/3 powierzchni zęba lub grube pasmo kamienia poddziąsłowego wokół szyjki zęba
+C. stopień 1 oznacza pokrycie do 1/3 powierzchni zęba, a stopień 2 — pokrycie więcej niż 1/3, ale nie mniej niż 2/3 powierzchni zęba lub pojedyncze pasmo kamienia poddziąsłowego
+D. stopień 1 oznacza całkowity brak osadu lub kamienia, a stopień 2 — pokrycie do 1/3 powierzchni zęba
+E. stopień 1 oznacza pokrycie mniej niż połowy powierzchni zęba osadem lub kamieniem naddziąsłowym, a stopień 2 — pokrycie więcej niż połowy powierzchni zęba, niezależnie od obecności kamienia poddziąsłowego, przy czym granica połowy powierzchni jest umownym uproszczeniem stosowanym w praktyce klinicznej dla szybszej orientacyjnej oceny
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W skali oceny osadu i kamienia wskaźnika OHI stopień **1** oznacza pokrycie
+**do 1/3** powierzchni zęba, a stopień **2** — pokrycie **więcej niż 1/3,
+ale nie mniej niż 2/3** powierzchni zęba, albo pojedyncze pasmo kamienia
+poddziąsłowego. Zamiana tych progów miejscami, na przykład przypisanie
+stopniowi 1 zakresu 2/3, prowadzi do przeszacowania stanu higieny
+pacjenta. Stopień 3, obejmujący pokrycie powyżej 2/3 powierzchni lub grube
+pasmo kamienia poddziąsłowego wokół szyjki zęba, jest kolejnym, jeszcze
+wyższym progiem tej samej skali.
+
+PROJEKT:
+encja: kryteria oceny osadu i kamienia w skali wskaźnika OHI
+dowód: [9.4] "1 – osad lub kamień naddziąsłowy pokrywający do 1/3 powierzchni zęba, 2 – osad lub kamień naddziąsłowy pokrywający więcej niż 1/3, ale nie mniej niż 2/3 powierzchni zęba lub pojedyncze pasmo kamienia poddziąsłowego"
+A: mutacja=wartości, odwrócenie progów 1/3 i 2/3 między stopniami | kotwica=oba ułamki (1/3 i 2/3) są realnymi progami skali | granica=[9.4] "1 – ... do 1/3 powierzchni zęba, 2 – ... więcej niż 1/3, ale nie mniej niż 2/3"
+B: mutacja=stopnie, podmiana stopnia 2 na opis stopnia 3 | kotwica=„grube pasmo kamienia poddziąsłowego” to realny opis skali, tylko innego stopnia | granica=[9.4] "3 – osad lub kamień naddziąsłowy pokrywający więcej niż 2/3 powierzchni zęba lub grube pasmo kamienia poddziąsłowego"
+C: KLUCZ
+D: mutacja=stopnie, podmiana stopnia 1 na opis stopnia 0 | kotwica=„brak osadu lub kamienia” to realny opis skali, tylko stopnia 0 | granica=[9.4] "0 – brak osadu lub kamienia"
+E: mutacja=wartości, rozbudowany fałszywy próg „połowy powierzchni” zamiast 1/3–2/3 | kotwica=podział na „mniej niż połowa” i „więcej niż połowa” brzmi jak naturalne uproszczenie oryginalnej skali | granica=[9.4] "więcej niż 1/3, ale nie mniej niż 2/3 powierzchni zęba" — granica progu to 1/3 i 2/3, nie połowa powierzchni
+
+---
+
+ID: ZAC09-042
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wskaźnika nalotu języka (tongue
+coating index – TCA):
+
+1) Wskaźnik TCA ocenia nalot na czterech polach powierzchni grzbietowej języka.
+2) Kryteria oceny TCA obejmują cztery stopnie nasilenia nalotu, od 0 do 3.
+3) Autorem wskaźnika TCA jest Lange.
+4) Wynikiem końcowym oceny TCA jest suma wartości nalotu ze wszystkich pól, a nie ich średnia.
+5) Wskaźnik TCA ocenia grubość nalotu na powierzchni brzusznej (dolnej) języka.
+
+A. tylko 2
+B. żadne z wymienionych
+C. 3 i 4
+D. tylko 3
+E. 1, 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wskaźnik nalotu języka (**TCA**) został opracowany przez **Winkela i
+wsp.**, a nie przez Langego, i ocenia nalot na **sześciu polach (A–F)**
+grzbietowej, a nie brzusznej powierzchni języka. Skala nasilenia nalotu
+obejmuje **trzy stopnie (0–2)**, nie cztery, a wynikiem końcowym jest
+**średnia**, a nie suma uzyskanych wartości. Żadne z proponowanych
+stwierdzeń nie opisuje więc poprawnie konstrukcji tego wskaźnika.
+
+PROJEKT:
+encja: wskaźnik nalotu języka (TCA) wg Winkela i wsp. — konstrukcja i zasady oceny
+dowód: [9.4] "za pomocą którego nalot ocenia się na sześciu polach (od A do F) powierzchni grzbietowej języka według następujących kryteriów: 0 – brak nalotu, 1 – cienki nalot, 2 – gruby nalot; następnie oblicza się średnią wartość nalotu"
+prawda: żadne
+fałsz: 1 — [9.4] "nalot ocenia się na sześciu polach (od A do F) powierzchni grzbietowej języka"; 2 — [9.4] "0 – brak nalotu, 1 – cienki nalot, 2 – gruby nalot"; 3 — [9.4] "stosuje się wskaźnik nalotu języka Winkela i wsp."; 4 — [9.4] "następnie oblicza się średnią wartość nalotu"; 5 — [9.4] "powierzchni grzbietowej języka"
+A: mutacja=dodanie pozycji 2 | kotwica=liczba stopni skali brzmi jak wiarygodny szczegół techniczny | granica=[9.4] "0 – brak nalotu, 1 – cienki nalot, 2 – gruby nalot" — trzy stopnie, nie cztery
+B: KLUCZ
+C: mutacja=dodanie pozycji 3, 4 | kotwica=nazwisko autora i sposób obliczania brzmią jak realne, łatwe do pomylenia szczegóły | granica=[9.4] "Winkela i wsp." oraz "oblicza się średnią wartość nalotu" — obie pozycje fałszywe względem treści stwierdzeń
+D: mutacja=dodanie pozycji 3 | kotwica=Lange kojarzy się z innym wskaźnikiem opisanym w tym samym rozdziale (API), co ułatwia pomyłkę | granica=[9.4] "wskaźnik nalotu języka Winkela i wsp." — nie Langego
+E: mutacja=dodanie pozycji 1, 2, 3, 5 | kotwica=cztery z pięciu pozycji brzmią jak prawdopodobne, bliskie prawdy szczegóły | granica=wszystkie pięć stwierdzeń zawiera błąd względem konstrukcji wskaźnika TCA
+długości opcji: [0, 1, 1, 2, 4]

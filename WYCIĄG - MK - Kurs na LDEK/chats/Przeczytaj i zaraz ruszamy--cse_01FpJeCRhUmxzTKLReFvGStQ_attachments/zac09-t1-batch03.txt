@@ -1,0 +1,315 @@
+ID: ZAC09-017
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Która ocena zależności między długością części pracującej a długością
+rękojeści szczoteczki do zębów u dorosłych, w porównaniu z dziećmi, jest
+prawidłowa?
+
+A. obie wartości są mniejsze u dorosłych niż u dzieci, ponieważ dorośli potrzebują precyzyjniejszego narzędzia
+B. obie wartości są większe u dorosłych niż u dzieci — część pracująca wynosi 23–30 mm, a rękojeść 15–17 cm
+C. część pracująca jest u dorosłych dłuższa niż u dzieci, natomiast rękojeść ma identyczną długość w obu grupach wiekowych
+D. rękojeść jest u dorosłych dłuższa niż u dzieci, natomiast część pracująca ma identyczną długość w obu grupach wiekowych
+E. obie wartości zależą wyłącznie od producenta i nie mają ustalonych zakresów wiekowych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Obie wymiarowe cechy szczoteczki rosną wraz z wiekiem użytkownika: część
+pracująca u dorosłych wynosi **23–30 mm** (u dzieci 18–20 mm), a rękojeść
+**15–17 cm** (u dzieci 11–13 cm). Odwrócenie kierunku dla obu cech naraz
+jest błędne, podobnie jak twierdzenie, że tylko jedna z nich się zmienia, a
+druga jest identyczna w obu grupach. Obie wartości mają ustalone,
+przywołane wyżej zakresy — nie zależą wyłącznie od wyboru producenta.
+
+PROJEKT:
+encja: wymiary szczoteczki dla dorosłych i dzieci (9.4)
+dowód: [9.4] "wystarczająco długą częścią pracującą, która podczas czyszczenia obejmuje trzy przyległe do siebie zęby (23–30 mm dla dorosłych i 18– 20 mm dla dzieci)"
+A: mutacja=kierunek, odwrócenie obu cech naraz | kotwica=intuicja o „precyzyjniejszym narzędziu” brzmi logicznie | granica=[9.4] obie wartości są większe, nie mniejsze, u dorosłych
+B: KLUCZ
+C: mutacja=zakres, fałszywe zrównanie długości rękojeści | kotwica=część pracująca faktycznie różni się między grupami | granica=[9.4] "wystarczająco długą rękojeścią (15–17 cm dla dorosłych i 11–13 cm dla dzieci)"
+D: mutacja=zakres, fałszywe zrównanie długości części pracującej | kotwica=rękojeść faktycznie różni się między grupami | granica=[9.4] część pracująca różni się: 23–30 mm dorośli, 18–20 mm dzieci
+E: mutacja=charakter-normy, fałszywy brak standaryzacji | kotwica=produkty różnych producentów faktycznie się różnią | granica=[9.4] obie wartości mają jednoznacznie podane zakresy wiekowe
+
+---
+
+ID: ZAC09-018
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących dodatkowych sposobów oczyszczania
+zębów:
+
+1) Płukanie jamy ustnej samą wodą usuwa niemal wszystkie resztki pokarmowe z jamy ustnej.
+2) Do produktów żywnościowych skutecznie usuwających miękkie naloty z zębów należą jabłka, marchew, rzodkiewka, seler i pomarańcze.
+3) Guma do żucia może dodatkowo zawierać fluor lub inne związki hamujące próchnicę, np. ksylitol lub sorbitol.
+4) Pokarmy oczyszczające całkowicie zastępują umiejętne szczotkowanie zębów.
+5) Pokarmy oczyszczające nigdy nie zawierają cukrów ani nie obniżają pH środowiska jamy ustnej.
+
+A. tylko 2
+B. 1, 2 i 3
+C. 2 i 4
+D. 1 i 5
+E. 2 i 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są dwa stwierdzenia: lista owoców i warzyw skutecznie usuwających
+miękkie naloty oraz możliwa zawartość fluoru, ksylitolu lub sorbitolu w
+gumie do żucia. Samo płukanie wodą usuwa jedynie **blisko połowę** resztek
+pokarmowych, nie niemal wszystkie. Pokarmy oczyszczające **nie zastępują**
+umiejętnego szczotkowania, a same **zawierają cukry** i część z nich
+**obniża pH** środowiska jamy ustnej — dokładne przeciwieństwo stwierdzenia
+piątego.
+
+PROJEKT:
+encja: dodatkowe metody oczyszczania zębów — pokarmy i guma do żucia (9.4)
+dowód: [9.4] "W ten sposób działają jabłka, marchew, rzodkiewka, seler i pomarańcze, a także orzechy i chleb razowy."
+prawda: 2, 3
+fałsz: 1 — [9.4] "Płukaniem jamy ustnej usuwa się blisko połowę\nresztek pokarmowych."; 4 — [9.4] "Nie zastąpią one umiejętnego szczotkowania zębów, gdyż"; 5 — [9.4] "usuwają przeważnie tylko miękkie naloty i same zawierają cukry, a niektóre z nich powodują obniżenie pH środowiska"
+A: mutacja=usunięcie pozycji 3 | kotwica=pozycja 2 sama w sobie jest prawdziwa | granica=pomija dodatkową prawdziwą pozycję 3
+B: mutacja=dodanie pozycji 1 | kotwica=2 i 3 są prawdziwe | granica=pozycja 1 fałszywa wobec cytatu w wierszu fałsz
+C: mutacja=podmiana pozycji 3 na 4 | kotwica=pozycja 2 jest prawdziwa | granica=pozycja 4 fałszywa wobec cytatu w wierszu fałsz
+D: mutacja=podmiana pozycji 2, 3 na 1, 5 | kotwica=liczby pozycji brzmią równie prawdopodobnie | granica=obie pozycje 1 i 5 fałszywe wobec cytatów w wierszu fałsz
+E: KLUCZ
+
+---
+
+ID: ZAC09-019
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Zgodnie z wymaganiami stawianymi szczoteczkom do zębów, część pracująca
+szczoteczki dla dorosłych powinna obejmować podczas czyszczenia trzy
+przyległe do siebie zęby, co odpowiada długości:
+
+A. 11–13 cm — długość rękojeści zalecana dla dzieci
+B. 18–20 mm — długość części pracującej zalecana dla dzieci
+C. 23–30 mm
+D. 5–8 rzędów pęczków na długość — parametr budowy szczoteczek pęczkowych, nie długość liniowa
+E. 15–17 cm, czyli długość rękojeści zalecana dla dorosłych, zapewniająca pewny uchwyt i możliwość swobodnego obracania szczoteczki
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wymagana długość części pracującej dla dorosłych to **23–30 mm**. Pozostałe
+opcje podstawiają pod to kryterium wartości dotyczące innej grupy wiekowej
+(dzieci), innej cechy szczoteczki (rękojeść zamiast części pracującej) albo
+zupełnie innego parametru budowy (liczba rzędów pęczków, nie długość
+liniowa). Każda z nich jest realną liczbą ze źródła, tylko przypisaną do
+niewłaściwego elementu opisu.
+
+PROJEKT:
+encja: wymiary części pracującej szczoteczki dla dorosłych (9.4)
+dowód: [9.4] "wystarczająco długą częścią pracującą, która podczas czyszczenia obejmuje trzy przyległe do siebie zęby (23–30 mm dla dorosłych i 18– 20 mm dla dzieci)"
+A: mutacja=cecha+grupa, podmiana na rękojeść dziecięcą | kotwica=to realna wartość ze skali wymiarów | granica=[9.4] "11–13 cm dla dzieci" dotyczy rękojeści, nie części pracującej
+B: mutacja=grupa, podmiana „dorosłych” na „dzieci” | kotwica=to realna wartość dla tej samej cechy, innej grupy | granica=[9.4] 18–20 mm dotyczy dzieci, nie dorosłych
+C: KLUCZ
+D: mutacja=parametr, podmiana długości liniowej na liczbę rzędów pęczków | kotwica=to realny parametr budowy szczoteczki | granica=[9.4] "pęczkowe (tufted), mające 2–3 rzędy pęczków na szerokość i 5–8 rzędów na długość" — inny parametr niż pytany
+E: mutacja=cecha, podmiana na rękojeść dla dorosłych (długa-pułapka) | kotwica=to realna wartość, dotyczy dorosłych | granica=[9.4] "wystarczająco długą rękojeścią (15–17 cm dla dorosłych i 11–13 cm dla dzieci), aby utrzymać szczoteczkę i jednocześnie zapewnić możliwość jej obracania" — dotyczy rękojeści, nie części pracującej
+
+---
+
+ID: ZAC09-020
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Ile czasu, zgodnie z opisaną techniką, wystarcza do doskonałego oczyszczenia
+zębów przy użyciu szczoteczki elektrycznej?
+
+A. 2 minuty
+B. 3 miesiące — zalecany odstęp między wymianami szczoteczki
+C. 4 miesiące — górna granica typowego okresu zużycia szczoteczki
+D. 6–8 minut, czyli czas potrzebny do dokładnego oczyszczenia zębów szczoteczką ręczną bez użycia pasty, skracany o 1/3 do 1/2 przy jej zastosowaniu
+E. kilka sekund, bez potrzeby dokładnego prowadzenia szczoteczki po powierzchni zębów
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Źródło podaje wprost, że **w ciągu 2 minut** można doskonale oczyścić zęby
+szczoteczką elektryczną, wystarczy lekkie przyciskanie i powolne
+przesuwanie. Pozostałe wartości czasowe są realne, ale dotyczą innych
+zjawisk: częstości wymiany szczoteczki (co 3 miesiące), granicznego okresu
+jej zużycia (do 4 miesięcy) albo czasu szczotkowania ręcznego bez pasty
+(6–8 minut). „Kilka sekund” bez dokładnego prowadzenia szczoteczki
+przeczy opisanej technice, która wymaga przesuwania jej po wszystkich
+powierzchniach.
+
+PROJEKT:
+encja: czas skutecznego oczyszczania zębów szczoteczką elektryczną (9.4)
+dowód: [9.4] "W ciągu 2 minut można w ten sposób doskonale oczyścić zęby."
+A: KLUCZ
+B: mutacja=zjawisko, podmiana czasu czyszczenia na częstość wymiany szczoteczki | kotwica=to realna wartość czasowa ze źródła | granica=[9.4] "Szczoteczkę należy zmieniać przeciętnie nie rzadziej niż co 3 miesiące" — dotyczy wymiany, nie czasu czyszczenia
+C: mutacja=zjawisko, podmiana na graniczny okres zużycia szczoteczki | kotwica=to realna wartość czasowa ze źródła | granica=[9.4] "ulega zwykle zużyciu w okresie 2 tygodni do 4 miesięcy" — dotyczy zużycia, nie czasu czyszczenia
+D: mutacja=narzędzie, podmiana na szczotkowanie ręczne bez pasty (długa-pułapka) | kotwica=to realna wartość czasowa ze źródła | granica=[9.4] "bez pasty należałoby szczotkować zęby 6–8 minut" — dotyczy szczoteczki ręcznej, nie elektrycznej
+E: mutacja=technika, fałszywe uproszczenie ruchu szczoteczki | kotwica=szczoteczka elektryczna faktycznie nie wymaga ruchów wymiatających | granica=[9.4] "wystarczy lekkie przyciskanie i powolne przesuwanie jej" — nadal wymaga prowadzenia po zębach, nie „kilku sekund” bez ruchu
+
+---
+
+ID: ZAC09-021
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące wymagań stawianych szczoteczkom
+do zębów:
+
+A. odpowiednia długość pęczków i przestrzenie między nimi zapewniają swobodny przepływ wody i czystość szczoteczki
+B. część pracująca szczoteczki dla dorosłych obejmuje podczas czyszczenia trzy przyległe do siebie zęby
+C. rękojeść szczoteczki powinna być możliwie najkrótsza, aby zapewnić maksymalną precyzję ruchów
+D. zakończenia włókna sztucznego powinny być zaokrąglone i polerowane
+E. rękojeść powinna mieć wystarczającą długość — 15–17 cm dla dorosłych i 11–13 cm dla dzieci — aby utrzymać szczoteczkę i jednocześnie umożliwić jej obracanie
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wymaganie dotyczy rękojeści **wystarczająco długiej**, nie możliwie
+najkrótszej — długość 15–17 cm u dorosłych i 11–13 cm u dzieci ma
+zapewniać pewny uchwyt i możliwość obracania szczoteczki, a nie
+maksymalną precyzję poprzez skrócenie. Pozostałe stwierdzenia — o
+przestrzeniach między pęczkami, długości części pracującej oraz
+zaokrąglonych, polerowanych zakończeniach włókna — są zgodne ze źródłem.
+
+PROJEKT:
+encja: wymagania konstrukcyjne wobec szczoteczek do zębów (9.4)
+dowód: [9.4] "wystarczająco długą rękojeścią (15–17 cm dla dorosłych i 11–13 cm dla dzieci), aby utrzymać szczoteczkę i jednocześnie zapewnić możliwość jej obracania"
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: KLUCZ (fałszywe) | mutacja=kierunek, „wystarczająco długa” zamieniona na „możliwie najkrótsza” | kotwica=krótsza rękojeść intuicyjnie kojarzy się z precyzją | granica=[9.4] rękojeść ma być wystarczająco długa, nie najkrótsza
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: mutacja=brak (prawdziwe, długa-pułapka) | kotwica=zgodne ze źródłem, pełny opis z liczbami | granica=nie dotyczy
+
+---
+
+ID: ZAC09-022
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zdrowy, młody dorosły pacjent bez cech choroby przyzębia zgłasza się po
+instruktaż techniki szczotkowania zębów. Najbardziej uzasadnionym
+zaleceniem jest:
+
+A. wyłącznie metoda Fonesa, zalecana głównie dzieciom
+B. metoda Stillmana lub Bassa, zarezerwowana dla recesji dziąseł
+C. łączne zastosowanie metod Fonesa i roll (wymiatania)
+D. metoda roll wyłącznie u dzieci 10–11-letnich, nieadekwatna dla dorosłych
+E. metoda szorowania, zalecana głównie do powierzchni żujących wyrzynających się zębów trzonowych u dzieci
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+U młodzieży i dorosłych metodę szczotkowania dobiera się przede wszystkim
+zależnie od stanu przyzębia, a przy **zdrowym przyzębiu** skuteczne jest
+**łączne zastosowanie metod Fonesa i roll**. Sama metoda Fonesa jest
+zalecana głównie dzieciom i mniej skuteczna u dorosłych stosowana
+samodzielnie. Stillmana i Bassa dotyczą przypadków recesji dziąseł, których
+opisany pacjent nie ma. Metoda roll bywa wprowadzana dodatkowo u dzieci
+10–11-letnich, ale to nie wyklucza jej łącznego stosowania z Fonesa u
+dorosłych. Metoda szorowania ma inne wskazanie — powierzchnie żujące
+wyrzynających się zębów trzonowych u dzieci.
+
+PROJEKT:
+encja: dobór metody szczotkowania dla dorosłego ze zdrowym przyzębiem (9.4)
+dowód: [9.4] "Dla młodzieży i osób dorosłych dobiera się metody szczotkowania przede wszystkim w zależności od stanu przyzębia. Przy zdrowym przyzębiu skuteczne jest łączne zastosowanie metod Fonesa i wymiatania (roll)."
+A: mutacja=zakres, pominięcie łączenia z metodą roll | kotwica=Fonesa faktycznie wchodzi w skład zalecenia | granica=[9.4] "Zalecana dla dzieci metoda Fonesa (ruchów okrężnych) jest mniej skuteczna w przypadku osób dorosłych"
+B: mutacja=wskazanie, podmiana na recesje dziąseł | kotwica=Stillmana i Bassa to realne metody z tabeli 9.1 | granica=[9.4] pacjent ma zdrowe przyzębie, nie recesje
+C: KLUCZ
+D: mutacja=wiek+wykluczenie, fałszywe ograniczenie roll do dzieci | kotwica=wiek 10–11 lat faktycznie pojawia się w źródle | granica=[9.4] "Metodę tę należy wprowadzać u dzieci 10–11-letnich" dodatkowo, nie wyłącznie
+E: mutacja=wskazanie+wiek, podmiana na powierzchnie żujące u dzieci | kotwica=szorowanie to realna metoda ze źródła | granica=[9.4] "Powierzchnie te najlepiej można oczyścić metodą szorowania." — dotyczy wyrzynających się trzonowców u dzieci, nie dorosłych ze zdrowym przyzębiem
+
+---
+
+ID: ZAC09-023
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między twardością szczoteczki a ryzykiem
+recesji dziąseł przy stosowaniu jej wraz z metodą Bassa lub szorowania:
+
+A. szczoteczki miękkie sprzyjają recesji dziąseł przy metodzie Bassa, dlatego zaleca się szczoteczki twarde
+B. szczoteczki twarde mogą sprzyjać recesji dziąseł przy tych metodach, dlatego obecnie zaleca się raczej szczoteczki średnie lub miękkie
+C. twardość szczoteczki nie ma związku z ryzykiem recesji dziąseł niezależnie od stosowanej metody
+D. szczoteczki twarde mogą być stosowane wyłącznie przy metodzie Bassa lub szorowania, nigdy przy metodzie roll
+E. ryzyko recesji dotyczy wyłącznie szczoteczek elektrycznych, niezależnie od ich twardości
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Szczoteczki **twarde** mogą sprzyjać recesji dziąseł, szczególnie przy
+metodzie Bassa lub szorowaniu, dlatego obecnie zaleca się raczej
+szczoteczki **średnie lub miękkie**. Odwrócenie kierunku (miękkie jako
+ryzykowne) jest błędne, podobnie jak zaprzeczenie samemu związkowi
+twardości z ryzykiem. Twarde szczoteczki nie są całkowicie wykluczone —
+dopuszcza się je przy umiejętnym czyszczeniu metodą **roll**, a nie
+odwrotnie, jak sugeruje teza o wyłączności dla Bassa i szorowania. Ryzyko
+recesji nie jest też zjawiskiem ograniczonym do szczoteczek elektrycznych.
+
+PROJEKT:
+encja: twardość szczoteczki a ryzyko recesji dziąseł (9.4)
+dowód: [9.4] "Ponieważ mogą one sprzyjać recesji dziąseł, szczególnie przy stosowaniu metody Bassa lub przy tzw. szorowaniu zębów, obecnie zaleca się raczej szczoteczki wielopęczkowe średnie lub miękkie."
+A: mutacja=kierunek, odwrócenie który stopień twardości jest ryzykowny | kotwica=metoda Bassa faktycznie wiąże się z ryzykiem recesji | granica=[9.4] to twarde, nie miękkie szczoteczki sprzyjają recesji
+B: KLUCZ
+C: mutacja=charakter-relacji, fałszywe zaprzeczenie związku | kotwica=twardość bywa mylona z cechą neutralną | granica=[9.4] związek twardości z recesją jest opisany wprost
+D: mutacja=wskazanie, odwrócenie która metoda dopuszcza twarde szczoteczki | kotwica=metoda roll faktycznie pojawia się w tym samym zdaniu źródła | granica=[9.4] "Twarde mogą być stosowane wyłącznie przy umiejętnym czyszczeniu zębów metodą roll." — nie przy Bassa/szorowaniu
+E: mutacja=zakres, fałszywe ograniczenie do szczoteczek elektrycznych | kotwica=szczoteczki elektryczne pojawiają się gdzie indziej w materiale | granica=[9.4] opisane ryzyko dotyczy szczoteczek ręcznych twardych, nie elektrycznych
+
+---
+
+ID: ZAC09-024
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących higieny jamy ustnej:
+
+1) Kamień nazębny zawiera przede wszystkim składniki organiczne, a apatyty stanowią jedynie domieszkę.
+2) Nabyta błonka nazębna powstaje w ciągu kilku minut na czystych powierzchniach zębów, także sztucznych.
+3) Guma do żucia z ksylitolem lub sorbitolem nasila próchnicotwórcze działanie płytki nazębnej.
+4) Metodę Fonesa zaleca się przede wszystkim osobom dorosłym, jako skuteczniejszą niż u dzieci.
+5) Skuteczność szczotkowania zależy przede wszystkim od stanu i jakości szczoteczki, częstości i sposobu szczotkowania oraz środków dodatkowych.
+
+A. 2 i 4
+B. 1, 3, 4 i 5
+C. 2 i 3
+D. tylko 2
+E. 2 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są dwa stwierdzenia: szybkie, kilkuminutowe powstawanie błonki
+nazębnej na czystych powierzchniach oraz zależność skuteczności
+szczotkowania od stanu szczoteczki, sposobu jej użycia i środków
+dodatkowych. Kamień nazębny zawiera przede wszystkim **sole mineralne**
+(70–90%), nie organiczne. Guma z ksylitolem lub sorbitolem **hamuje**,
+a nie nasila działanie próchnicotwórcze. Metoda Fonesa jest zalecana
+przede wszystkim **dzieciom**, nie dorosłym, u których jest mniej
+skuteczna.
+
+PROJEKT:
+encja: skład kamienia nazębnego, błonka nazębna, guma do żucia, metoda Fonesa (9.4)
+dowód: [9.4] "Tworzy się w ciągu kilku minut na czystych powierzchniach zębów, także sztucznych, bez udziału bakterii."
+prawda: 2, 5
+fałsz: 1 — [9.4] "Kamień nazębny zawiera 70–90% soli mineralnych, głównie w postaci\napatytów."; 3 — [9.4] "Może ona dodatkowo zawierać fluor lub inne związki hamujące próchnicę, np. ksylitol lub sorbitol"; 4 — [9.4] "Zalecana dla dzieci metoda Fonesa (ruchów okrężnych) jest mniej skuteczna w przypadku osób dorosłych"
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=pozycja 2 jest prawdziwa | granica=pozycja 4 fałszywa wobec cytatu w wierszu fałsz
+B: mutacja=dodanie pozycji 1, 3, 4 | kotwica=pozycja 5 sama w sobie jest prawdziwa | granica=pozycje 1, 3, 4 fałszywe wobec cytatów w wierszu fałsz
+C: mutacja=podmiana pozycji 5 na 3 | kotwica=pozycja 2 jest prawdziwa | granica=pozycja 3 fałszywa wobec cytatu w wierszu fałsz
+D: mutacja=usunięcie pozycji 5 | kotwica=pozycja 2 sama w sobie jest prawdziwa | granica=pomija dodatkową prawdziwą pozycję 5
+E: KLUCZ
+
+---

@@ -1,0 +1,978 @@
+ID: ZAC04-001
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cementu cynkowo-siarczanego:
+
+1) Cement cynkowo-siarczany twardnieje szybko, w ciągu 30 sekund.
+2) Cement cynkowo-siarczany charakteryzuje się długotrwałą szczelnością, utrzymującą się kilka miesięcy.
+3) Cement cynkowo-siarczany jest stosowany do tymczasowego umocowania koron protetycznych.
+4) Cement cynkowo-siarczany charakteryzuje się dobrym przyleganiem do tkanek zęba.
+5) Cement cynkowo-siarczany zawiera w proszku głównie tlenek wapnia i siarczan magnezu.
+
+A. 4 i 5
+B. 1, 2 i 3
+C. 1, 3 i 4
+D. tylko 4
+E. 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Cement cynkowo-siarczany **twardnieje szybko, w ciągu 30 sekund**, jest stosowany do **tymczasowego umocowania koron protetycznych** i charakteryzuje się **dobrym przyleganiem** do tkanek zęba. Jego szczelność jest krótkotrwała i utrzymuje się jedynie 5–7 dni, a nie kilka miesięcy. W proszku zawiera głównie tlenek cynku i bezwodny siarczan cynku, a nie tlenek wapnia i siarczan magnezu.
+
+PROJEKT:
+encja: skład, właściwości i zastosowanie cementu cynkowo-siarczanego
+prawda: 1, 3, 4
+fałsz: 2 — [4.1.1.1] "krótkotrwała szczelność (5–7 dni)"; 5 — [4.1.1.1] "proszku (głównie tlenek cynku i bezwodny siarczan cynku"
+dowód: [4.1.1.1] "Twardnieje szybko, w ciągu 30 sekund."
+A: mutacja=podmiana pozycji 1, 3 na 5 | kotwica=zestawia dwie prawdziwe pozycje o przyleganiu z fałszywą o składzie | granica=proszek zawiera tlenek cynku i siarczan cynku, nie tlenek wapnia i siarczan magnezu
+B: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o długotrwałej szczelności | granica=szczelność cementu jest krótkotrwała, utrzymuje się 5–7 dni, nie kilka miesięcy
+C: KLUCZ
+D: mutacja=usunięcie pozycji 1, 3 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o przyleganiu | granica=pomija fakty o szybkim twardnieniu i zastosowaniu w mocowaniu koron
+E: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o składzie | granica=proszek zawiera tlenek cynku, nie tlenek wapnia
+
+---
+
+ID: ZAC04-002
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent zgłasza się z głębokim ubytkiem próchnicowym wymagającym wypełnienia czasowego na okres kilku tygodni, z jednoczesną potrzebą pośredniego przykrycia miazgi i działania przeciwbakteryjnego. Najodpowiedniejszym materiałem jest:
+
+A. cement cynkowo-siarczany, charakteryzujący się krótkotrwałą szczelnością utrzymującą się 5–7 dni
+B. cement tlenkowo-cynkowo-eugenolowy typu 1, wykazujący działanie przeciwbakteryjne i trwałość do 6 miesięcy
+C. lakier podkładowy tworzący cienki film na dnie ubytku
+D. cement cynkowo-fosforanowy, stosowany współcześnie wyłącznie jako wypełnienie czasowe, bez opisanego działania przeciwbakteryjnego
+E. cement wzmocniony polimerem (typu 2), przeznaczony do długotrwałego, szczelnego wypełnienia czasowego trwającego do roku, ale niewykazujący opisanego w materiale wyraźnego działania przeciwbakteryjnego charakterystycznego dla eugenolu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Cement tlenkowo-cynkowo-eugenolowy typu 1 spełnia wszystkie warunki z winietki: wykazuje **działanie przeciwbakteryjne i lekko znieczulające**, jego zastosowanie obejmuje wprost **pośrednie przykrycie miazgi**, a trwałość do 6 miesięcy pokrywa okres kilku tygodni. Cement cynkowo-siarczany odpada ze względu na krótkotrwałą szczelność (5–7 dni), a lakier podkładowy w ogóle nie pełni funkcji wypełnienia, tylko izolacji. Cement fosforanowy i cement wzmocniony polimerem nie mają w materiale opisanego działania przeciwbakteryjnego wynikającego z eugenolu, mimo że ten drugi zapewnia dłuższą szczelność.
+
+PROJEKT:
+encja: dobór materiału do wypełnienia czasowego z funkcją pośredniego przykrycia miazgi i działaniem przeciwbakteryjnym
+dowód: [4.1.1.2] "Właściwości : umiarkowana wytrzymałość mechaniczna, obojętne pH, dobra izolacja termiczna i elektryczna, działanie przeciwbakteryjne i lekko znieczulające... Zastosowanie : wypełnienie czasowe w głębokich ubytkach, pośrednie przykrycie miazgi"
+A: mutacja=czas | kotwica=cement cynkowo-siarczany jest realnym materiałem do wypełnień czasowych | granica=jego szczelność utrzymuje się tylko 5–7 dni, co łamie warunek kilku tygodni z winietki
+B: KLUCZ
+C: mutacja=funkcja | kotwica=lakier podkładowy jest realnym materiałem stosowanym w podobnym kontekście klinicznym | granica=lakier tworzy tylko cienki film izolacyjny, nie stanowi wypełnienia czasowego
+D: mutacja=zakres działania | kotwica=cement fosforanowy jest realnym materiałem historycznie stosowanym jako wypełnienie czasowe | granica=materiał nie przypisuje mu działania przeciwbakteryjnego wymaganego w winietce
+E: mutacja=zakres działania | kotwica=cement wzmocniony polimerem zapewnia najdłuższą szczelność spośród materiałów czasowych | granica=materiał nie przypisuje mu działania przeciwbakteryjnego eugenolu, w przeciwieństwie do cementu typu 1
+
+---
+
+ID: ZAC04-003
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Preparatem należącym do grupy cementów tlenkowo-cynkowo-eugenolowych wzmocnionych polimerem jest:
+
+A. Oxydentin
+B. Cavit G
+C. Caryosan
+D. IRM, preparat charakteryzujący się zwiększoną odpornością mechaniczną, niską rozpuszczalnością i odpornością na ścieranie, o czasie wiązania w jamie ustnej wynoszącym zaledwie 5 minut
+E. Adhesor Carboxy
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**IRM** jest preparatem cementu tlenkowo-cynkowo-eugenolowego wzmocnionego polimerem (typu 2), o cechach wprost wymienionych w materiale: zwiększonej odporności mechanicznej, niskiej rozpuszczalności, odporności na ścieranie i krótkim, pięciominutowym czasie wiązania. Oxydentin należy do cementów cynkowo-siarczanowych, Cavit G to preparat samotwardniejący pod wpływem wilgoci, Caryosan to konwencjonalny cement typu 1 (bez wzmocnienia), a Adhesor Carboxy to cement karboksylowy.
+
+PROJEKT:
+encja: przyporządkowanie nazw preparatów do grup materiałów do wypełnień czasowych
+dowód: [4.1.1.2] "Preparaty : IRM (Dentsply Caulk), Zinconol (Prevest Denpro), Reinforced Z.O.E. Cement (Master-Dent)"
+A: mutacja=grupa | kotwica=prawdziwa nazwa preparatu wymieniona w tej samej części materiału | granica=Oxydentin materiał przypisuje do cementów cynkowo-siarczanowych, nie eugenolowych wzmocnionych polimerem
+B: mutacja=grupa | kotwica=prawdziwa nazwa preparatu z sekcji materiałów do wypełnień czasowych | granica=Cavit G jest preparatem samotwardniejącym pod wpływem wilgoci, innej grupy niż cementy eugenolowe
+C: mutacja=grupa | kotwica=prawdziwa nazwa preparatu eugenolowego z tej samej sekcji | granica=Caryosan materiał przypisuje do konwencjonalnego cementu typu 1, nie wzmocnionego polimerem
+D: KLUCZ
+E: mutacja=grupa | kotwica=prawdziwa nazwa preparatu podkładowego wymieniona w materiale | granica=Adhesor Carboxy materiał przypisuje do cementów karboksylowych, innej kategorii materiałów
+
+---
+
+ID: ZAC04-004
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między czasem od zarobienia cementu cynkowo-fosforanowego a jego kwasowością:
+
+A. kwasowość świeżo rozrobionego cementu jest niska (pH ok. 7,0) i wzrasta w miarę upływu czasu
+B. kwasowość cementu nie zmienia się istotnie w czasie od momentu zarobienia
+C. świeżo rozrobiony cement wykazuje wysoką kwasowość (pH 1,6–3,6), która maleje w miarę twardnienia, osiągając po 48 godzinach wartość zbliżoną do obojętnej (pH ok. 7,0)
+D. kwasowość cementu zależy wyłącznie od proporcji proszku do płynu, a nie od czasu, jaki upłynął od jego zarobienia
+E. cement cynkowo-fosforanowy nigdy nie osiąga pH obojętnego, niezależnie od czasu, jaki upłynął od jego zarobienia, co odróżnia go od pozostałych cementów podkładowych stosowanych współcześnie w stomatologii zachowawczej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Świeżo rozrobiony cement cynkowo-fosforanowy wykazuje **wysoką kwasowość (pH 1,6–3,6)**, która w miarę twardnienia **maleje**, osiągając po **48 godzinach wartość ok. 7,0**, zbliżoną do obojętnej. Kierunek zależności jest więc odwrotny do intuicyjnego skojarzenia „świeże = łagodne, stare = agresywne” — to świeżo zarobiony materiał jest najbardziej kwaśny. Materiał nie wiąże kwasowości wyłącznie z proporcją proszku do płynu ani nie twierdzi, że cement nigdy nie osiąga pH obojętnego.
+
+PROJEKT:
+encja: zależność między czasem od zarobienia cementu cynkowo-fosforanowego a jego odczynem pH
+dowód: [4.1.2.1] "wysoka kwasowość w trakcie wiązania (świeżo rozrobiony wykazuje pH l,6–3,6, a po 48 godzinach – ok. 7,0)"
+A: mutacja=kierunek | kotwica=brzmi jak logiczny proces stabilizacji materiału w czasie | granica=materiał wprost podaje odwrotny kierunek — kwasowość maleje, a nie rośnie, w miarę upływu czasu
+B: mutacja=zależność | kotwica=sugeruje stabilność chemiczną materiału podkładowego | granica=materiał podaje wyraźnie różne wartości pH świeżo rozrobionego cementu i po 48 godzinach
+C: KLUCZ
+D: mutacja=zakres zależności | kotwica=proporcja proszku do płynu rzeczywiście wpływa na właściwości cementów w ogólności | granica=materiał wiąże kwasowość z czasem od zarobienia, nie z proporcją składników
+E: mutacja=zakres zależności | kotwica=cement fosforanowy jest opisany jako wysoce kwaśny materiał w momencie zarobienia | granica=materiał wprost podaje wartość pH ok. 7,0 po 48 godzinach, zbliżoną do obojętnej
+
+---
+
+ID: ZAC04-005
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących konwencjonalnego cementu tlenkowo-cynkowo-eugenolowego (typu 1):
+
+1) Cement tlenkowo-cynkowo-eugenolowy typu 1 wykazuje silnie kwaśny odczyn pH.
+2) Cement tlenkowo-cynkowo-eugenolowy typu 1 wykazuje dobrą adhezję do szkliwa i zębiny.
+3) Cement tlenkowo-cynkowo-eugenolowy typu 1 nie wpływa na polimeryzację materiałów kompozytowych.
+4) Cement tlenkowo-cynkowo-eugenolowy typu 1 wykazuje działanie przeciwbakteryjne i lekko znieczulające.
+5) Wielokrotne zakładanie cementu tlenkowo-cynkowo-eugenolowego typu 1 do ubytku może przebarwić tkanki zęba na żółty kolor.
+
+A. 1 i 3
+B. 4 i 5
+C. 1, 2, 4 i 5
+D. 3 i 5
+E. 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Cement tlenkowo-cynkowo-eugenolowy typu 1 wykazuje **działanie przeciwbakteryjne i lekko znieczulające**, a przy wielokrotnym zakładaniu do ubytku może **przebarwić tkanki zęba na żółty kolor**. Materiał opisuje jego pH jako obojętne, a nie silnie kwaśne, a cement nie wykazuje adhezji do szkliwa i zębiny — wprost przeciwnie, materiał wymienia brak takiej adhezji jako jego cechę. Cement ten dodatkowo zaburza polimeryzację materiałów kompozytowych, więc stwierdzenie o braku wpływu jest fałszywe.
+
+PROJEKT:
+encja: właściwości konwencjonalnego (typu 1) cementu tlenkowo-cynkowo-eugenolowego
+prawda: 4, 5
+fałsz: 1 — [4.1.1.2] "umiarkowana wytrzymałość mechaniczna, obojętne pH"; 2 — [4.1.1.2] "brak adhezji do szkliwa i zębiny"; 3 — [4.1.1.2] "zaburza polimeryzację materiałów kompozytowych"
+dowód: [4.1.1.2] "działanie przeciwbakteryjne i lekko znieczulające... wielokrotnie zakładany do ubytku przebarwia tkanki zęba na żółty kolor"
+A: mutacja=podmiana pozycji 4, 5 na 1, 3 | kotwica=zestawia dwa fałszywe stwierdzenia o pH i wpływie na kompozyty | granica=pH cementu jest obojętne, a materiał wprost zaburza polimeryzację kompozytów
+B: KLUCZ
+C: mutacja=dodanie pozycji 1, 2 | kotwica=łączy prawdziwy zestaw z dwoma fałszywymi stwierdzeniami o pH i adhezji | granica=pH jest obojętne, a cement nie wykazuje adhezji do szkliwa i zębiny
+D: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje jedną prawdziwą pozycję o przebarwieniu przy jednej fałszywej o polimeryzacji | granica=cement zaburza, a nie pozostawia bez wpływu, polimeryzację materiałów kompozytowych
+E: mutacja=dodanie pozycji 3 | kotwica=łączy prawdziwy zestaw z jednym fałszywym stwierdzeniem o braku wpływu na kompozyty | granica=materiał wprost opisuje zaburzenie polimeryzacji kompozytów przez ten cement
+
+---
+
+ID: ZAC04-006
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cementów podkładowych — funkcji linera i bazy:
+
+1) Cement fosforanowy pełni funkcję cienkiego podkładu (linera).
+2) Celem stosowania podkładów w ubytkach średnich i głębokich jest ochrona miazgi przed urazami mechanicznymi, termicznymi i chemicznymi.
+3) Wyłącznie cement fosforanowy spełnia funkcję zarówno linera, jak i bazy.
+4) Cementy wodorotlenkowo-wapniowe, systemy adhezyjne i lakiery pełnią funkcję linera.
+5) Cementy polikarboksylowe i glass-jonomerowe spełniają zarówno funkcję linera, jak i bazy.
+
+A. 1 i 3
+B. 1, 2 i 3
+C. 2, 4 i 5
+D. tylko 5
+E. 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Celem podkładów w ubytkach średnich i głębokich jest **ochrona miazgi** przed urazami mechanicznymi, termicznymi i chemicznymi. Funkcję linera pełnią **cementy wodorotlenkowo-wapniowe, systemy adhezyjne i lakiery**, natomiast funkcję zarówno linera, jak i bazy spełniają **cementy polikarboksylowe i glass-jonomerowe**. Cement fosforanowy pełni wyłącznie funkcję bazy (grubego podkładu), nie linera, więc stwierdzenia mu przypisujące funkcję linera lub wyłączność w łączeniu obu funkcji są fałszywe.
+
+PROJEKT:
+encja: przyporządkowanie cementów podkładowych do funkcji linera i bazy
+prawda: 2, 4, 5
+fałsz: 1 — [4.1.2] "Pozostałe cementy pełnią funkcję linera (cementy wodorotlenkowo-wapniowe, systemy adhezyjne, lakiery) lub bazy (cement fosforanowy)."; 3 — [4.1.2] "Obie te funkcje spełniają cementy polikarboksylowe i glassjonomerowe."
+dowód: [4.1.2] "Celem stosowania podkładów w ubytkach średnich i głębokich jest ochrona miazgi przed urazami mechanicznymi, termicznymi i chemicznymi z materiału wypełniającego oraz ze środowiska jamy ustnej."
+A: mutacja=podmiana pozycji 2, 4, 5 na 1, 3 | kotwica=zestawia dwa fałszywe stwierdzenia o przypisaniu funkcji cementu fosforanowego | granica=cement fosforanowy pełni funkcję bazy, nie linera, i nie jest jedynym łączącym obie funkcje
+B: mutacja=podmiana pozycji 4 na 1 | kotwica=łączy prawdziwą pozycję o celu podkładów z dwoma fałszywymi o cemencie fosforanowym | granica=cement fosforanowy materiał przypisuje do funkcji bazy, nie linera
+C: KLUCZ
+D: mutacja=usunięcie pozycji 2, 4 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji | granica=pomija cel stosowania podkładów oraz przyporządkowanie cementów do funkcji linera
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o wyłączności cementu fosforanowego | granica=to cementy polikarboksylowe i glass-jonomerowe, nie fosforanowy, łączą obie funkcje
+
+---
+
+ID: ZAC04-007
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wytrzymałość cementów glass-jonomerowych na ściskanie po 24 godzinach od zarobienia wynosi:
+
+A. 3–6 MPa
+B. 4,5 MPa
+C. 3–7 MPa
+D. 0,4–1,5%
+E. 90–220 MPa, wartość rosnąca w ciągu roku od zarobienia materiału oraz przy stałej izolacji cementu od wilgoci środowiska jamy ustnej
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wytrzymałość cementów glass-jonomerowych na ściskanie po 24 godzinach wynosi **90–220 MPa** i rośnie w ciągu roku, zwłaszcza przy stałej izolacji od wilgoci. Pozostałe wartości opisują inne parametry tych samych cementów: 4,5 MPa to wytrzymałość na rozciąganie, 3–7 MPa to siła wiązania do kondycjonowanego szkliwa i zębiny, a 0,4–1,5% to rozpuszczalność w wodzie w ciągu 24 godzin. Wartość 3–6 MPa opisuje z kolei wytrzymałość na rozciąganie zupełnie innego materiału — cementu karboksylowego, przywołaną w materiale jedynie jako porównanie.
+
+PROJEKT:
+encja: parametry wytrzymałościowe cementów glass-jonomerowych i ich rozróżnienie od pokrewnych wartości liczbowych
+dowód: [4.1.2.4] "Wytrzymałość cementów glass-jonomerowych na ściskanie po 24 godzinach wynosi 90–220 MPa i wzrasta w ciągu roku, jak również wtedy, gdy cement jest izolowany stale od wilgoci."
+A: mutacja=parametr | kotwica=ta sama jednostka i podobny rząd wielkości co realne parametry cementów glass-jonomerowych | granica=materiał przypisuje wartość 3–6 MPa wytrzymałości na rozciąganie cementu karboksylowego, nie ściskaniu cementu glass-jonomerowego
+B: mutacja=parametr | kotwica=realna wartość z tego samego zdania materiału, dotycząca tego samego cementu | granica=4,5 MPa to wytrzymałość cementów glass-jonomerowych na rozciąganie, nie na ściskanie
+C: mutacja=parametr | kotwica=realna wartość z tego samego akapitu, w tej samej jednostce | granica=3–7 MPa opisuje siłę wiązania do szkliwa i zębiny, nie wytrzymałość na ściskanie
+D: mutacja=parametr i jednostka | kotwica=realna wartość z tego samego akapitu materiału | granica=0,4–1,5% to rozpuszczalność w wodzie, inna jednostka i inny parametr niż wytrzymałość na ściskanie
+E: KLUCZ
+
+---
+
+ID: ZAC04-008
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz przygotowuje ubytek średniej głębokości pod wypełnienie kompozytowe i potrzebuje podkładu spełniającego jednocześnie funkcję cienkiego linera oraz grubej bazy, bez konieczności stosowania osobnego systemu adhezyjnego. Najodpowiedniejszym wyborem jest:
+
+A. cement cynkowo-fosforanowy, pełniący wyłącznie funkcję grubego podkładu (bazy)
+B. lakier podkładowy, tworzący cienki film izolacyjny na dnie ubytku
+C. cement glass-jonomerowy, spełniający funkcję zarówno linera, jak i bazy
+D. cement wodorotlenkowo-wapniowy, pełniący wyłącznie funkcję linera
+E. system adhezyjny, pełniący funkcję linera bez zastępowania grubego podkładu
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Cement **glass-jonomerowy** jest, obok cementu polikarboksylowego, jedynym materiałem podkładowym, który zgodnie z materiałem **spełnia funkcję zarówno linera, jak i bazy** jednocześnie. Cement fosforanowy pełni wyłącznie funkcję bazy, a lakiery, cementy wodorotlenkowo-wapniowe i systemy adhezyjne pełnią wyłącznie funkcję linera — żaden z nich nie spełnia obu funkcji naraz. Dodatkowo cementy glass-jonomerowe wiążą się chemicznie ze szkliwem i zębiną bez konieczności stosowania osobnego systemu adhezyjnego.
+
+PROJEKT:
+encja: dobór cementu podkładowego spełniającego jednocześnie funkcję linera i bazy
+dowód: [4.1.2] "Obie te funkcje spełniają cementy polikarboksylowe i glassjonomerowe."
+A: mutacja=zakres funkcji | kotwica=cement fosforanowy jest realnym, historycznie ważnym cementem podkładowym | granica=materiał przypisuje mu wyłącznie funkcję bazy, nie linera
+B: mutacja=zakres funkcji | kotwica=lakier faktycznie pełni funkcję izolacyjną zbliżoną do linera | granica=lakier pełni wyłącznie funkcję linera, nie zastępuje grubego podkładu
+C: KLUCZ
+D: mutacja=zakres funkcji | kotwica=preparaty wodorotlenkowo-wapniowe mają szerokie zastosowanie kliniczne, co może sugerować wielofunkcyjność | granica=materiał przypisuje im wyłącznie funkcję linera wśród materiałów podkładowych
+E: mutacja=zakres funkcji | kotwica=systemy adhezyjne kojarzą się z uniwersalnym łączeniem materiałów | granica=materiał przypisuje systemom adhezyjnym wyłącznie funkcję linera, nie bazy
+
+---
+
+ID: ZAC04-009
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cementu karboksylowego:
+
+1) Cement karboksylowy powstaje przez zmieszanie proszku z 40% roztworem wodnym kwasu poliakrylowego jako proszkiem, a nie płynem.
+2) Cement karboksylowy wykazuje adhezję do twardych tkanek zęba wynoszącą ok. 8 MPa.
+3) Cement karboksylowy charakteryzuje się dużą rozpuszczalnością w wodzie.
+4) Cement karboksylowy został całkowicie wyparty przez cement cynkowo-fosforanowy.
+5) Cement karboksylowy wykazuje skurcz objętościowy wynoszący ok. 6%.
+
+A. 2 i 5
+B. 2 i 4
+C. tylko 2
+D. 1, 3 i 4
+E. 1 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cement karboksylowy wykazuje **adhezję do twardych tkanek zęba ok. 8 MPa** oraz **skurcz objętościowy ok. 6%**. 40% roztwór kwasu poliakrylowego stanowi płyn tego cementu, nie proszek — to odwrócenie roli składników. Cement charakteryzuje się słabą, a nie dużą rozpuszczalnością w wodzie. Kierunek wypierania jest też odwrotny do podanego w stwierdzeniu 4: to cement karboksylowy, wraz z fosforanowym, został wyparty przez cementy glass-jonomerowe, a nie odwrotnie.
+
+PROJEKT:
+encja: skład, właściwości fizyczne i pozycja rynkowa cementu karboksylowego
+prawda: 2, 5
+fałsz: 1 — [4.1.2.2] "płynu (40% roztwór wodny kwasu poliakrylowego)"; 3 — [4.1.2.2] "słaba rozpuszczalność w wodzie"; 4 — [4.1.2.2] "obecnie został wyparty przez cementy glass-jonomerowe"
+dowód: [4.1.2.2] "adhezja do twardych tkanek zęba (ok. 8 MPa) i metalu, dobra szczelność brzeżna, skurcz objętościowy ok. 6%"
+A: KLUCZ
+B: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje jedną prawdziwą pozycję o adhezji przy jednej fałszywej o wypieraniu | granica=to cement karboksylowy został wyparty przez cementy glass-jonomerowe, nie odwrotnie
+C: mutacja=usunięcie pozycji 5 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o adhezji | granica=pomija fakt o skurczu objętościowym wynoszącym ok. 6%
+D: mutacja=podmiana pozycji 2, 5 na 1, 3, 4 | kotwica=zestawia trzy fałszywe stwierdzenia o składzie, rozpuszczalności i pozycji rynkowej | granica=kwas poliakrylowy jest płynem, rozpuszczalność jest słaba, a wypierającym jest cement glass-jonomerowy
+E: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowuje jedną prawdziwą pozycję o skurczu przy jednej fałszywej o składzie | granica=kwas poliakrylowy stanowi płyn cementu, nie proszek
+
+---
+
+ID: ZAC04-010
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Która z poniższych par wartości poprawnie opisuje właściwości cementu karboksylowego?
+
+A. adhezja do twardych tkanek zęba ok. 8 MPa, skurcz objętościowy ok. 6%
+B. adhezja do twardych tkanek zęba ok. 6 MPa, skurcz objętościowy ok. 8%
+C. adhezja do twardych tkanek zęba ok. 8%, skurcz objętościowy ok. 6 MPa
+D. adhezja do twardych tkanek zęba ok. 3–6 MPa, skurcz objętościowy ok. 6%
+E. cement karboksylowy nie wykazuje mierzalnej adhezji do twardych tkanek zęba, a jego skurcz objętościowy pozostaje nieokreślony w dostępnych badaniach klinicznych porównujących go z innymi cementami podkładowymi stosowanymi współcześnie w stomatologii zachowawczej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cement karboksylowy wykazuje adhezję do twardych tkanek zęba wynoszącą **ok. 8 MPa** oraz skurcz objętościowy **ok. 6%** — dokładnie w tej kolejności wartości i jednostek. Zamiana tych dwóch liczb miejscami (opcja B) to klasyczna pułapka pamięciowa. Wartość 3–6 MPa dotyczy natomiast wytrzymałości cementu glass-jonomerowego na rozciąganie, nie adhezji cementu karboksylowego, a materiał wprost podaje obie wartości liczbowe, więc twierdzenie o ich nieokreśloności jest fałszywe.
+
+PROJEKT:
+encja: wartości liczbowe adhezji i skurczu objętościowego cementu karboksylowego
+dowód: [4.1.2.2] "adhezja do twardych tkanek zęba (ok. 8 MPa) i metalu, dobra szczelność brzeżna, skurcz objętościowy ok. 6%"
+A: KLUCZ
+B: mutacja=podmiana wartości między parą | kotwica=te same liczby co w kluczu, zamienione miejscami między parametrami | granica=materiał przypisuje 8 MPa adhezji, a 6% skurczowi, nie odwrotnie
+C: mutacja=podmiana jednostek | kotwica=te same liczby co w kluczu, z zamienionymi jednostkami | granica=adhezja wyrażona jest w MPa, a skurcz objętościowy w procentach, nie odwrotnie
+D: mutacja=parametr | kotwica=realna wartość z materiału, ale opisująca inny cement | granica=3–6 MPa to wytrzymałość cementu glass-jonomerowego na rozciąganie, nie adhezja cementu karboksylowego
+E: mutacja=istnienie danych | kotwica=brzmi jak ostrożna, naukowo powściągliwa odpowiedź | granica=materiał wprost podaje obie wartości liczbowe dla cementu karboksylowego
+
+---
+
+ID: ZAC04-011
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz chce zastosować w płytkim ubytku wyłącznie cienką warstwę izolacyjną tworzącą film na dnie ubytku, bez dodatkowych właściwości terapeutycznych ani wzmocnienia mechanicznego. Najodpowiedniejszym wyborem jest:
+
+A. cement karboksylowy, tworzący warstwę o adhezji do tkanek zęba
+B. cement glass-jonomerowy, wiążący się chemicznie ze szkliwem i zębiną
+C. lakier podkładowy, np. Copalite Varnish, tworzący na dnie ubytku cienki film izolacyjny
+D. preparat wodorotlenkowo-wapniowy, indukujący procesy naprawcze w miazdze
+E. agregat mineralnych trójtlenków, wykazujący działanie antybakteryjne i stymulujący tworzenie tkanki zmineralizowanej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Lakier podkładowy** służy wyłącznie do izolacji miazgi jako cienki podkład, tworząc na dnie ubytku cienki film — bez żadnych dodatkowych właściwości terapeutycznych ani wzmocnienia mechanicznego, dokładnie zgodnie z warunkami winietki. Cement karboksylowy i glass-jonomerowy dodatkowo wiążą się chemicznie lub adhezyjnie z tkankami zęba, wykraczając poza samą izolację, a preparaty wodorotlenkowo-wapniowe i MTA mają opisane wyraźne działanie terapeutyczne — naprawcze i antybakteryjne — którego winietka nie wymaga.
+
+PROJEKT:
+encja: dobór materiału do wyłącznie izolacyjnej funkcji podkładu w płytkim ubytku
+dowód: [4.1.2.3] "W celu izolacji miazgi jako cienki podkład stosuje się lakiery tworzące na dnie ubytku cienki film."
+A: mutacja=zakres działania | kotwica=cement karboksylowy jest realnym, cienkim podkładem stosowanym w stomatologii zachowawczej | granica=cement ten dodatkowo wiąże się adhezyjnie z tkankami zęba, wykraczając poza samą izolację
+B: mutacja=zakres działania | kotwica=cement glass-jonomerowy może pełnić funkcję cienkiego podkładu (linera) | granica=wiąże się chemicznie ze szkliwem i zębiną, co wykracza poza wymóg wyłącznie izolacyjnej funkcji
+C: KLUCZ
+D: mutacja=zakres działania | kotwica=preparaty wodorotlenkowo-wapniowe pełnią funkcję cienkiego podkładu (linera) | granica=mają opisane działanie terapeutyczne — indukcję procesów naprawczych, którego winietka nie wymaga
+E: mutacja=zakres działania | kotwica=MTA jest materiałem o szerokim zastosowaniu klinicznym w stomatologii zachowawczej | granica=ma opisane działanie antybakteryjne i mineralizujące, znacznie wykraczające poza samą izolację
+
+---
+
+ID: ZAC04-012
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który z poniższych typów cementu glass-jonomerowego, zgodnie z materiałem, NIE należy do sześciu typów wyróżnionych ze względu na zastosowanie kliniczne?
+
+A. typ VII, przeznaczony do wypełnień ostatecznych w zębach bocznych z dużym obciążeniem zgryzowym, wprowadzony jako rozszerzenie klasyfikacji klinicznej cementów glass-jonomerowych
+B. typ I, lutujący
+C. typ III, podkładowy
+D. typ IV, uszczelniający dołki i bruzdy
+E. typ VI, do odbudowy zrębu zęba
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Materiał wyróżnia dokładnie **sześć typów** cementów glass-jonomerowych ze względu na zastosowanie kliniczne: typ I (lutujące), typ II (do wypełnień), typ III (podkładowe), typ IV (uszczelniające dołki i bruzdy), typ V (ortodontyczne) i typ VI (do odbudowy zrębu zęba). Typ VII w ogóle nie występuje w tej klasyfikacji — to fałszywy, nieistniejący typ. Pozostałe cztery opcje to realne typy z tej samej klasyfikacji, poprawnie przypisane do swoich zastosowań.
+
+PROJEKT:
+encja: klasyfikacja kliniczna sześciu typów cementów glass-jonomerowych
+dowód: [4.1.2.4] "cementy glass-jonomerowe dzieli się na sześć typów: typ I (lutujące), typ II (do wypełnień), typ III (podkładowe, do cienkich i grubych podkładów: linery i bazy), typ IV (uszczelniające dołki i bruzdy), typ V (ortodontyczne), typ VI (do odbudowy zrębu zęba: core)"
+A: KLUCZ
+B: mutacja=typ | kotwica=realny typ z klasyfikacji materiału | granica=typ I jest wprost wymieniony jako lutujący w sześciotypowej klasyfikacji
+C: mutacja=typ | kotwica=realny typ z klasyfikacji materiału | granica=typ III jest wprost wymieniony jako podkładowy w sześciotypowej klasyfikacji
+D: mutacja=typ | kotwica=realny typ z klasyfikacji materiału | granica=typ IV jest wprost wymieniony jako uszczelniający dołki i bruzdy w sześciotypowej klasyfikacji
+E: mutacja=typ | kotwica=realny typ z klasyfikacji materiału | granica=typ VI jest wprost wymieniony jako przeznaczony do odbudowy zrębu zęba w sześciotypowej klasyfikacji
+
+---
+
+ID: ZAC04-013
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących historii i składu konwencjonalnych cementów glass-jonomerowych:
+
+1) Konwencjonalne cementy glass-jonomerowe wprowadzili Wilson i Kent w 1972 roku.
+2) Pierwszy opracowany cement glass-jonomerowy nosił nazwę ASPA.
+3) Cementy glass-jonomerowe są pochodnymi kwasu fosforowego i szkła krzemowego.
+4) Dodatek szkła barowego i tlenku cynku zmniejsza kontrast cementu glass-jonomerowego na radiogramie.
+5) Reakcja twardnienia cementu glass-jonomerowego jest reakcją typu kwas–zasada.
+
+A. 1, 2, 3 i 5
+B. tylko 4
+C. 1, 4 i 5
+D. 1, 2 i 5
+E. 1, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Konwencjonalne cementy glass-jonomerowe **wprowadzili Wilson i Kent w 1972 roku**, a opracowany przez nich materiał nosił **nazwę ASPA**. Reakcja twardnienia jest reakcją typu **kwas–zasada**. Cementy te są jednak pochodnymi kwasu **polialkenowego**, nie fosforowego, a dodatek szkła barowego i tlenku cynku **zwiększa**, a nie zmniejsza, kontrast na radiogramie.
+
+PROJEKT:
+encja: historia wprowadzenia i skład chemiczny konwencjonalnych cementów glass-jonomerowych
+prawda: 1, 2, 5
+fałsz: 3 — [4.1.2.4] "Cementy te są pochodnymi wodnego roztworu kwasu polialkenowego i szkła"; 4 — [4.1.2.4] "dodatek szkła barowego i tlenku cynku zwiększa kontrast na radiogramie"
+dowód: [4.1.2.4] "Konwencjonalne cementy glassjonomerowe (conventional glass-ionomer cements) wprowadzili Wilson i Kent w 1972 roku. Opracowany przez nich materiał nosił nazwę ASPA"
+A: mutacja=dodanie pozycji 3 | kotwica=łączy prawdziwy zestaw z jednym fałszywym stwierdzeniem o kwasie fosforowym | granica=cementy glass-jonomerowe są pochodnymi kwasu polialkenowego, nie fosforowego
+B: mutacja=podmiana pozycji 1, 2, 5 na 4 | kotwica=izoluje jedyne fałszywe stwierdzenie jako całość zestawu | granica=dodatek szkła barowego i tlenku cynku zwiększa, a nie zmniejsza, kontrast na radiogramie
+C: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o kontraście radiologicznym | granica=materiał podaje odwrotny kierunek wpływu szkła barowego na kontrast
+D: KLUCZ
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o pochodzeniu chemicznym | granica=cementy te pochodzą od kwasu polialkenowego, nie fosforowego
+
+---
+
+ID: ZAC04-014
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do niekorzystnych cech konwencjonalnych cementów glass-jonomerowych, w odróżnieniu od ich zalet, należy:
+
+A. biokompatybilność
+B. adhezja do twardych tkanek zęba
+C. długotrwałe uwalnianie fluoru
+D. dobra szczelność brzeżna
+E. mała odporność na ścieranie, łamliwość i wrażliwość na wilgoć podczas twardnienia, co odróżnia je od materiałów kompozytowych charakteryzujących się znacznie większą odpornością mechaniczną w porównaniu z cementami glass-jonomerowymi stosowanymi jako wypełnienia ostateczne
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Materiał wprost wymienia wśród **niekorzystnych cech** konwencjonalnych cementów glass-jonomerowych **małą odporność na ścieranie, łamliwość, rozpuszczalność i wrażliwość na wilgoć podczas twardnienia**. Biokompatybilność, adhezja do twardych tkanek zęba, długotrwałe uwalnianie fluoru i dobra szczelność brzeżna są natomiast wprost wymienione jako **zalety** tych cementów, a nie wady. Rozróżnienie zalet i wad ma znaczenie kliniczne — decyduje o tym, w jakich sytuacjach materiał wymaga dodatkowej ochrony, np. preparatu odontotropowego w głębokich ubytkach.
+
+PROJEKT:
+encja: rozróżnienie korzystnych i niekorzystnych cech konwencjonalnych cementów glass-jonomerowych
+dowód: [4.1.2.4] "Natomiast niekorzystnymi cechami tych cementów są: mała odporność na ścieranie, łamliwość, rozpuszczalność, wrażliwość na wilgoć podczas twardnienia, niezadowalająca estetyka."
+A: mutacja=zbiór | kotwica=biokompatybilność jest realną cechą cementów glass-jonomerowych wymienioną w materiale | granica=materiał zalicza ją wprost do zalet, nie do wad
+B: mutacja=zbiór | kotwica=adhezja jest realną, wymienioną w materiale cechą tych cementów | granica=materiał zalicza adhezję do twardych tkanek zęba do korzystnych cech
+C: mutacja=zbiór | kotwica=uwalnianie fluoru jest realną, szeroko opisaną cechą tych cementów | granica=materiał zalicza długotrwałe uwalnianie fluoru do korzystnych cech
+D: mutacja=zbiór | kotwica=szczelność brzeżna jest realną cechą wymienioną w tym samym fragmencie materiału | granica=materiał zalicza dobrą szczelność brzeżną do korzystnych cech
+E: KLUCZ
+
+---
+
+ID: ZAC04-015
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących konwencjonalnych cementów glass-jonomerowych o dużej lepkości:
+
+1) Konwencjonalne cementy glass-jonomerowe o dużej lepkości charakteryzują się zwiększoną wrażliwością na wilgoć w porównaniu ze standardowymi cementami konwencjonalnymi.
+2) Cementy te twardnieją znacznie wolniej niż standardowe cementy konwencjonalne.
+3) Zwiększona lepkość tych cementów wynika z dodania eugenolu do płynu.
+4) Cementy te znalazły zastosowanie wyłącznie w metodzie kanapkowej, z wykluczeniem metody ART.
+5) Kondensowane glass-jonomery z tej podgrupy charakteryzują się dłuższym czasem pracy niż standardowe cementy konwencjonalne.
+
+A. tylko 3
+B. 1, 2, 4 i 5
+C. 1 i 5
+D. tylko 4
+E. żadne z wymienionych
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest fałszywych. Cementy te mają **zmniejszoną**, a nie zwiększoną wrażliwość na wilgoć, i **twardnieją szybko**, zgodnie z reakcją kwas–zasada — nie wolniej niż konwencjonalne. Ich zwiększona lepkość wynika z **dodania kwasu poliakrylowego do proszku i rozdrobnienia proszku**, a nie z eugenolu. Znalazły zastosowanie właśnie w **metodzie ART**, a kondensowane glass-jonomery z tej podgrupy mają wprost opisany **krótki**, a nie dłuższy, czas pracy — 1 minuta i 15 sekund.
+
+PROJEKT:
+encja: właściwości i zastosowanie konwencjonalnych cementów glass-jonomerowych o dużej lepkości
+prawda: żadne
+fałsz: 1 — [4.1.2.4.1] "mają zmniejszoną wrażliwość na wilgoć"; 2 — [4.1.2.4.1] "Twardnieją one szybko zgodnie z reakcją kwas–zasada"; 3 — [4.1.2.4.1] "Ich zwiększona lepkość jest rezultatem dodania kwasu poliakrylowego do proszku i znaczniejszego rozdrobnienia proszku."; 4 — [4.1.2.4.1] "Znalazły one zastosowanie do wypełniania ubytków opracowywanych metodą ART."; 5 — [4.1.2.4.1] "Cechują się one krótkim czasem pracy (1 minuta i 15 sekund)"
+dowód: [4.1.2.4.1] "Cementy te wprowadzono jako alternatywę dla wypełnień amalgamatowych w zębach bocznych."
+A: mutacja=dodanie pozycji 3 | kotwica=izoluje jedno fałszywe stwierdzenie o mechanizmie zwiększonej lepkości | granica=lepkość wynika z kwasu poliakrylowego i rozdrobnienia proszku, nie z eugenolu
+B: mutacja=dodanie pozycji 1, 2, 4, 5 | kotwica=łączy cztery fałszywe stwierdzenia, licząc na skojarzenie z realnymi cechami materiału | granica=każde z czterech stwierdzeń odwraca faktyczny kierunek opisany w materiale
+C: mutacja=dodanie pozycji 1, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o wrażliwości na wilgoć i czasie pracy | granica=materiał opisuje zmniejszoną wrażliwość na wilgoć i krótki, nie długi, czas pracy
+D: mutacja=dodanie pozycji 4 | kotwica=izoluje jedno fałszywe stwierdzenie o wyłączności zastosowania | granica=materiał wprost wymienia zastosowanie w metodzie ART, nie wykluczając jej
+E: KLUCZ
+
+---
+
+ID: ZAC04-016
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż stwierdzenie, które NIE opisuje prawidłowo cementów glass-jonomerowych modyfikowanych żywicą (RMGIC):
+
+A. mają zbliżoną do konwencjonalnych cementów wytrzymałość na zgniatanie, ale większą wytrzymałość na złamanie i rozciąganie
+B. wiążą się do struktury zęba bez użycia systemu adhezyjnego
+C. wymagają oddzielnego systemu adhezyjnego do związania się z tkankami zęba, w przeciwieństwie do konwencjonalnych cementów glass-jonomerowych
+D. charakteryzują się mniejszą rozpuszczalnością w wodzie niż cementy konwencjonalne
+E. mogą być wykańczane po utwardzeniu światłem lampy polimeryzacyjnej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Cementy RMGIC, podobnie jak cementy konwencjonalne, **wiążą się do struktury zęba bez użycia systemu adhezyjnego** — twierdzenie o konieczności stosowania oddzielnego systemu adhezyjnego jest więc fałszywe. Materiał wprost potwierdza pozostałe cztery cechy: zbliżoną wytrzymałość na zgniatanie przy większej wytrzymałości na złamanie i rozciąganie, mniejszą rozpuszczalność w wodzie oraz możliwość wykończenia wypełnienia po utwardzeniu światłem. RMGIC wymagają jedynie kondycjonowania tkanek zęba kwasem poliakrylowym lub primerem przed założeniem, co jest czymś innym niż pełny system adhezyjny.
+
+PROJEKT:
+encja: właściwości mechaniczne i sposób wiązania cementów glass-jonomerowych modyfikowanych żywicą
+dowód: [4.1.2.4.3] "Wiążą się do struktury zęba bez użycia systemu adhezyjnego."
+A: mutacja=slot cechy | kotwica=realna cecha RMGIC opisana wprost w tym samym akapicie materiału | granica=materiał potwierdza tę zależność wytrzymałościową między RMGIC a cementami konwencjonalnymi
+B: mutacja=slot cechy | kotwica=realna cecha RMGIC, sformułowana niemal identycznie jak w materiale | granica=materiał wprost potwierdza wiązanie bez systemu adhezyjnego — to nie jest fałszywe stwierdzenie
+C: KLUCZ
+D: mutacja=slot cechy | kotwica=realna cecha RMGIC opisana wprost w materiale | granica=materiał wprost potwierdza mniejszą rozpuszczalność RMGIC w porównaniu z cementami konwencjonalnymi
+E: mutacja=slot cechy | kotwica=realna cecha RMGIC opisana wprost w materiale | granica=materiał wprost potwierdza możliwość wykończenia wypełnienia po utwardzeniu światłem
+
+---
+
+ID: ZAC04-017
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który rok materiał wskazuje jako moment wprowadzenia wzmocnionego cementu glass-jonomerowego (cermetu)?
+
+A. 1972
+B. 1930
+C. 1977
+D. rok, w którym opracowano preparat Hi Dense Condensable, wprowadzony jako podgrupa kondensowalnych glass-jonomerów przeznaczona do odbudowy zrębu zęba i wypełniania ubytków klasy I i II
+E. rok, w którym po raz pierwszy zastosowano spiekane cząsteczki srebra ze szkłem zamiast sproszkowanego amalgamatu srebra w cermetach
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wzmocniony cement glass-jonomerowy — cermet — został **wprowadzony w 1977 roku**, kiedy do proszku konwencjonalnego cementu dodawano sproszkowany amalgamat srebra. Rok 1972 dotyczy w materiale wprowadzenia konwencjonalnych cementów glass-jonomerowych przez Wilsona i Kenta, a rok 1930 — wprowadzenia wodorotlenku wapnia do leczenia endodontycznego przez Hermana. Dla preparatu Hi Dense Condensable oraz dla zmiany technologii na spiekane cząsteczki srebra ze szkłem materiał w ogóle nie podaje osobnej daty.
+
+PROJEKT:
+encja: chronologia wprowadzenia materiałów stomatologicznych opisanych w rozdziale
+dowód: [4.1.2.4.2] "Wzmocniony cement glass-jonomerowy – cermet (reinforced glass ionomer cement, cermet) został wprowadzony w 1977 roku"
+A: mutacja=data | kotwica=realna data z tego samego rozdziału materiału, dotycząca pokrewnego cementu glass-jonomerowego | granica=1972 to rok wprowadzenia konwencjonalnych cementów glass-jonomerowych, nie cermetów
+B: mutacja=data | kotwica=realna data z materiału, dotycząca innego ważnego materiału podkładowego | granica=1930 to rok wprowadzenia wodorotlenku wapnia do leczenia endodontycznego przez Hermana
+D: mutacja=istnienie daty | kotwica=Hi Dense Condensable jest realnym preparatem opisanym w tym samym akapicie materiału | granica=materiał opisuje ten preparat, ale nie podaje dla niego żadnej daty wprowadzenia
+E: mutacja=istnienie daty | kotwica=zmiana technologii cermetów jest realnym faktem opisanym w materiale | granica=materiał opisuje tę zmianę technologiczną, ale nie przypisuje jej konkretnego roku
+
+---
+
+ID: ZAC04-018
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cementów glass-jonomerowych modyfikowanych żywicą typu 1 i typu 2:
+
+1) W cemencie RMGIC typu 1 zachodzi wyłącznie reakcja kwas–zasada, bez udziału polimeryzacji aktywowanej światłem.
+2) Cement RMGIC typu 2 zawiera niezależną od światła polimeryzację wolnych rodników grup metakrylowych, co pozwala na kontynuację twardnienia w głębokiej części ubytku po usunięciu źródła światła.
+3) Preparat Vitremer jest przykładem cementu RMGIC typu 1.
+4) RMGIC dzielą się w zależności od sposobu twardnienia na trzy typy.
+5) Reakcja twardnienia RMGIC opiera się wyłącznie na reakcji kwas–zasada, bez udziału światła lampy polimeryzacyjnej.
+
+A. tylko 5
+B. tylko 3
+C. 1, 2, 3 i 4
+D. 2 i 3
+E. tylko 2
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie 2: cement RMGIC typu 2 zawiera **niezależną od światła polimeryzację** wolnych rodników grup metakrylowych, dzięki czemu twardnienie może być kontynuowane w głębokiej części ubytku po usunięciu źródła światła. W cemencie typu 1 zachodzi **zarówno** reakcja kwas–zasada, **jak i** aktywowana światłem polimeryzacja — nie wyłącznie jedna z nich. Vitremer jest jedynym przedstawicielem typu 2, nie typu 1, a RMGIC dzielą się na **dwa**, nie trzy typy. Reakcja twardnienia RMGIC opiera się na dwóch mechanizmach, nie wyłącznie na reakcji kwas–zasada.
+
+PROJEKT:
+encja: mechanizmy twardnienia i klasyfikacja cementów RMGIC na typ 1 i typ 2
+prawda: 2
+fałsz: 1 — [4.1.2.4.3] "W cemencie typu 1 zachodzi aktywowana światłem polimeryzacja wolnych rodników grup metakrylowych oraz reakcja typu kwas–zasada między szkłem a polikwasem."; 3 — [4.1.2.4.3] "Przykładem cementu typu 2 jest preparat Vitremer (3M ESPE), jak dotąd jedyny przedstawiciel tej podgrupy cementów glass-jonomerowych."; 4 — [4.1.2.4.3] "Omawiane materiały dzielą się w zależności od sposobu twardnienia na dwa typy: podwójnie utwardzalny (typ 1) i potrójnie utwardzalny (typ 2)."; 5 — [4.1.2.4.3] "Reakcja twardnienia opiera się na dwóch różnych mechanizmach – reakcji kwas–zasada i na inicjowanej światłem lampy polimeryzacyjnej reakcji grup metakrylowych."
+dowód: [4.1.2.4.3] "Natomiast w cemencie typu 2 oprócz tych dwóch reakcji występuje niezależna od światła polimeryzacja wolnych rodników grup metakrylowych polimerów, której zaletą jest kontynuacja procesu twardnienia w głębokiej części ubytku po usunięciu źródła światła."
+A: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje pojedynczy prawdziwy zestaw, zamieniając prawdziwą pozycję na fałszywą o wyłączności reakcji kwas–zasada | granica=reakcja RMGIC opiera się na dwóch mechanizmach, nie wyłącznie na kwas–zasada
+B: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje pojedynczy zestaw, zamieniając prawdziwą pozycję na fałszywą o przypisaniu Vitremera | granica=Vitremer jest przedstawicielem typu 2, nie typu 1
+C: mutacja=dodanie pozycji 1, 3, 4 | kotwica=łączy prawdziwą pozycję z trzema fałszywymi o mechanizmie i klasyfikacji | granica=typ 1 zawiera oba mechanizmy, Vitremer to typ 2, a podział jest na dwa, nie trzy typy
+D: mutacja=dodanie pozycji 3 | kotwica=łączy prawdziwą pozycję z jedną fałszywą o przypisaniu preparatu | granica=Vitremer jest przykładem typu 2, nie typu 1
+E: KLUCZ
+
+---
+
+ID: ZAC04-019
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Twórcą koncepcji zastosowania wodorotlenku wapnia jako środka pokrywającego miazgę, wprowadzonej w 1930 roku, jest:
+
+A. Herman
+B. Wilson i Kent, autorzy konwencjonalnych cementów glass-jonomerowych wprowadzonych w 1972 roku
+C. twórcy preparatu ASPA, opracowanego jako pierwszy cement glass-jonomerowy
+D. twórcy agregatu mineralnych trójtlenków (MTA), wprowadzonego jako materiał o szerokim zastosowaniu klinicznym obejmującym m.in. wsteczne wypełnianie kanału korzeniowego
+E. twórcy preparatu Biodentine, opracowanego z wykorzystaniem technologii aktywnych biokrzemianów
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wodorotlenek wapnia został wprowadzony do leczenia endodontycznego jako środek pokrywający miazgę przez **Hermana w 1930 roku**. Wilson i Kent to autorzy konwencjonalnych cementów glass-jonomerowych, wprowadzonych znacznie później, w 1972 roku, i niezwiązanych z wodorotlenkiem wapnia. Twórcy ASPA to w istocie ci sami Wilson i Kent — inna nazwa tego samego faktu historycznego. Materiał nie podaje nazwisk twórców MTA ani Biodentine, jedynie opisuje same materiały i ich właściwości.
+
+PROJEKT:
+encja: historia wprowadzenia wodorotlenku wapnia do leczenia endodontycznego
+dowód: [4.1.2.5] "Wodorotlenek wapnia został wprowadzony do leczenia endodontycznego przez Hermana w 1930 roku jako środek pokrywający miazgę"
+A: KLUCZ
+B: mutacja=osoba/data | kotwica=Wilson i Kent to realne postacie historyczne z tego samego rozdziału materiału | granica=materiał przypisuje im wprowadzenie cementów glass-jonomerowych w 1972 roku, nie wodorotlenku wapnia w 1930 roku
+C: mutacja=osoba | kotwica=ASPA to realny, wcześniej wspomniany fakt historyczny dotyczący materiałów podkładowych | granica=ASPA to nazwa pierwszego cementu glass-jonomerowego, niezwiązana z wodorotlenkiem wapnia
+D: mutacja=osoba | kotwica=MTA jest materiałem opisanym w tym samym rozdziale, blisko wodorotlenku wapnia | granica=materiał nie podaje nazwiska twórcy MTA, w przeciwieństwie do wodorotlenku wapnia
+E: mutacja=osoba | kotwica=Biodentine jest materiałem opisanym w bezpośrednim sąsiedztwie wodorotlenku wapnia w materiale | granica=materiał nie podaje nazwiska twórcy Biodentine
+
+---
+
+ID: ZAC04-020
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Zgodnie z tabelą preparatów wodorotlenkowo-wapniowych, jaką wartość pH ma preparat Dycal (Dentsply Caulk)?
+
+A. 9,2
+B. 12,6
+C. 12,4
+D. 10–11
+E. wartość pH tego preparatu nie została podana w tabeli, w przeciwieństwie do większości pozostałych preparatów wodorotlenkowo-wapniowych wymienionych w materiale
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zgodnie z tabelą preparatów wodorotlenkowo-wapniowych, **Dycal ma pH 9,2**. Wartość 12,6 dotyczy preparatu Calxyl, 12,4 — preparatu Calasept, a 10–11 — preparatu Life, czyli innego preparatu twardniejącego chemicznie z tej samej grupy. Materiał wprost podaje wartość pH dla Dycalu w tabeli, więc twierdzenie o jej braku jest fałszywe.
+
+PROJEKT:
+encja: wartości pH poszczególnych preparatów wodorotlenkowo-wapniowych podane w tabeli materiału
+dowód: [4.1.2.5] "Dwie pasty w tubkach – bazowa i katalizująca | Dycal (Dentsply Caulk) | 9,2 | A–C; Kontrast RTG"
+A: KLUCZ
+B: mutacja=preparat | kotwica=realna wartość pH z tej samej tabeli, dla preparatu z tej samej grupy nietwardniejącej | granica=12,6 tabela przypisuje preparatowi Calxyl, nie Dycal
+C: mutacja=preparat | kotwica=realna wartość pH z tej samej tabeli, dla podobnie nazwanego preparatu | granica=12,4 tabela przypisuje preparatowi Calasept, nie Dycal
+D: mutacja=preparat | kotwica=realna wartość pH z tej samej tabeli, dla preparatu z tej samej grupy twardniejącej chemicznie co Dycal | granica=10–11 tabela przypisuje preparatowi Life, nie Dycal
+E: mutacja=istnienie danych | kotwica=niektóre preparaty w tabeli rzeczywiście mają puste pole pH | granica=dla preparatu Dycal tabela wprost podaje wartość 9,2
+
+---
+
+ID: ZAC04-021
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących procesu gojenia miazgi po zastosowaniu preparatu wodorotlenkowo-wapniowego:
+
+1) Poniżej miejsca kontaktu nietwardniejącego preparatu wodorotlenkowo-wapniowego z żywą miazgą powstaje powierzchowna martwica miazgi.
+2) Martwica miazgi powstająca pod wpływem wodorotlenku wapnia składa się z dwóch warstw.
+3) Fibroblasty wytwarzają most kolagenowy, na którym odkładają się sole mineralne, tworząc bezkanalikową zębinę włóknistą.
+4) Preparaty szybko twardniejące, o mniej alkalicznym pH, powodują rozległą martwicę miazgi podobną do preparatów nietwardniejących.
+5) Wysoki, alkaliczny odczyn pH preparatów wodorotlenkowo-wapniowych aktywuje enzym fosfatazę alkaliczną, odgrywającą rolę w powstawaniu tkanek twardych.
+
+A. 1, 2, 3 i 5
+B. tylko 4
+C. 1, 4 i 5
+D. 1, 3 i 5
+E. 1, 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Poniżej kontaktu nietwardniejącego preparatu z żywą miazgą powstaje **powierzchowna martwica**, a fibroblasty wytwarzają **most kolagenowy** prowadzący do powstania bezkanalikowej zębiny włóknistej. Wysoki, alkaliczny odczyn pH aktywuje **fosfatazę alkaliczną**, istotną w powstawaniu tkanek twardych. Martwica ta składa się jednak z **trzech**, nie dwóch, warstw, a preparaty szybko twardniejące, o mniej alkalicznym pH, **nie** powodują rozległej martwicy — obserwuje się jedynie krwawienie i niewielkie nagromadzenie leukocytów.
+
+PROJEKT:
+encja: mechanizm gojenia żywej miazgi po zastosowaniu preparatów wodorotlenkowo-wapniowych
+prawda: 1, 3, 5
+fałsz: 2 — [4.1.2.5] "składająca się z trzech warstw: zewnętrznej – kontaktowej, środkowej – rozpływnej i wewnętrznej – skrzepowej"; 4 — [4.1.2.5] "w odpowiedzi na preparaty szybko twardniejące, które mają mniej alkaliczne pH, nie obserwuje się nekrozy, a tylko krwawienie i niewielkie nagromadzenie leukocytów"
+dowód: [4.1.2.5] "Fibroblasty wytwarzają most kolagenowy, na którym odkładają się sole mineralne i powstaje bezkanalikowa zębina włóknista."
+A: mutacja=podmiana pozycji 1, 3, 5 na 2 | kotwica=zestawia trzy prawdziwe pozycje z jedną fałszywą o liczbie warstw martwicy | granica=martwica składa się z trzech warstw, nie dwóch
+B: mutacja=podmiana pozycji 1, 3, 5 na 4 | kotwica=izoluje jedyne fałszywe stwierdzenie o preparatach szybko twardniejących | granica=preparaty szybko twardniejące nie powodują rozległej martwicy, tylko krwawienie i niewielkie nagromadzenie leukocytów
+C: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o preparatach szybko twardniejących | granica=preparaty te nie powodują martwicy podobnej do nietwardniejących
+D: KLUCZ
+E: mutacja=dodanie pozycji 4 | kotwica=łączy trzy prawdziwe pozycje z jedną fałszywą o preparatach szybko twardniejących | granica=preparaty szybko twardniejące nie powodują rozległej martwicy, wbrew stwierdzeniu
+
+---
+
+ID: ZAC04-022
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który preparat wodorotlenkowo-wapniowy, zgodnie z tabelą w materiale, należy do grupy preparatów twardniejących chemicznie?
+
+A. Calxyl
+B. Dycal
+C. Calcimol LC
+D. Pulpdent
+E. Biopulp
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Dycal** jest w materiale wymieniony w grupie preparatów **twardniejących chemicznie**, składających się z dwóch past — bazowej i katalizującej. Calxyl, Pulpdent i Biopulp należą do grupy preparatów **nietwardniejących**, a Calcimol LC — do preparatów **twardniejących pod wpływem światła**, a nie chemicznie. Rozróżnienie tych trzech grup ma znaczenie kliniczne, bo decyduje o sposobie aplikacji i wskazaniach preparatu.
+
+PROJEKT:
+encja: przyporządkowanie nazw preparatów wodorotlenkowo-wapniowych do grup: nietwardniejące, twardniejące chemicznie, twardniejące pod wpływem światła
+dowód: [4.1.2.5] "Dwie pasty w tubkach – bazowa i katalizująca | Dycal (Dentsply Caulk) | 9,2 | A–C; Kontrast RTG"
+A: mutacja=grupa | kotwica=realny preparat z tabeli materiału, w tej samej ogólnej kategorii wodorotlenku wapnia | granica=tabela przypisuje Calxyl do preparatów nietwardniejących, nie twardniejących chemicznie
+B: KLUCZ
+C: mutacja=grupa | kotwica=realny preparat z tabeli, którego nazwa (Calcimol) brzmi podobnie do Calxyl czy Calasept | granica=tabela przypisuje Calcimol LC do preparatów twardniejących pod wpływem światła, nie chemicznie
+D: mutacja=grupa | kotwica=realny preparat z tabeli materiału | granica=tabela przypisuje Pulpdent do preparatów nietwardniejących, nie twardniejących chemicznie
+E: mutacja=grupa | kotwica=realny preparat z tabeli materiału | granica=tabela przypisuje Biopulp do preparatów nietwardniejących, nie twardniejących chemicznie
+
+---
+
+ID: ZAC04-023
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zastosowania klinicznego wodorotlenku wapnia:
+
+1) Wodorotlenek wapnia znajduje zastosowanie w bezpośrednim przykryciu miazgi.
+2) Wodorotlenek wapnia nie jest stosowany w leczeniu resorpcji wewnętrznej ani zewnętrznej korzenia.
+3) Wodorotlenek wapnia może być stosowany jako uszczelniacz kanałowy (sealer).
+4) Wodorotlenek wapnia stosuje się wyłącznie w zębach z żywą miazgą, nigdy w kanałach zainfekowanych.
+5) Wodorotlenek wapnia nie ma zastosowania w apeksyfikacji.
+
+A. 1, 2, 3 i 4
+B. tylko 3
+C. 4 i 5
+D. 1 i 3
+E. 2 i 3
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wodorotlenek wapnia znajduje zastosowanie zarówno w **bezpośrednim przykryciu miazgi**, jak i jako **uszczelniacz kanałowy (sealer)**. Materiał wprost wymienia go też wśród środków stosowanych w leczeniu resorpcji wewnętrznej i zewnętrznej, w apeksyfikacji oraz do odkażania zainfekowanych kanałów korzeniowych — stwierdzenia zaprzeczające tym zastosowaniom są więc fałszywe. Zakres wskazań tego materiału jest bardzo szeroki i obejmuje zarówno zęby z żywą miazgą, jak i kanały zainfekowane.
+
+PROJEKT:
+encja: zakres zastosowań klinicznych wodorotlenku wapnia w stomatologii zachowawczej i endodoncji
+prawda: 1, 3
+fałsz: 2 — [4.1.2.5] "w leczeniu resorpcji wewnętrznej i zewnętrznej"; 4 — [4.1.2.5] "do odkażania zainfekowanego kanału"; 5 — [4.1.2.5] "apeksyfikacji"
+dowód: [4.1.2.5] "może on być zastosowany: jako pierwszy podkład w przykryciu pośrednim, jako cienki podkład (liner), w bezpośrednim przykryciu miazgi, pulpotomii, apeksyfikacji, do odkażania zainfekowanego kanału, w leczeniu resorpcji wewnętrznej i zewnętrznej, przewlekłych chorób tkanek okołowierzchołkowych oraz jako uszczelniacz kanałowy (sealer)"
+A: mutacja=dodanie pozycji 2, 4 | kotwica=łączy dwie prawdziwe pozycje z dwoma fałszywymi o wykluczonych zastosowaniach | granica=materiał wprost wymienia zastosowanie w resorpcji i w zainfekowanych kanałach
+B: mutacja=usunięcie pozycji 1 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o uszczelniaczu | granica=pomija zastosowanie w bezpośrednim przykryciu miazgi
+C: mutacja=podmiana pozycji 1, 3 na 4, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o wykluczonych zastosowaniach | granica=materiał wprost wymienia zastosowanie w zainfekowanych kanałach i w apeksyfikacji
+D: KLUCZ
+E: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje jedną prawdziwą pozycję o uszczelniaczu przy jednej fałszywej o resorpcji | granica=materiał wprost wymienia zastosowanie w leczeniu resorpcji wewnętrznej i zewnętrznej
+
+---
+
+ID: ZAC04-024
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Składnikiem, którego NIE zawiera proszek agregatu mineralnych trójtlenków (MTA), jest:
+
+A. trójtlenek wapnia
+B. trójtlenek krzemu
+C. trójtlenek glinu
+D. tlenek krzemu
+E. chlorek wapnia, składnik płynu stosowanego do zarabiania preparatu Biodentine, a nie proszku MTA, który zgodnie z materiałem miesza się jedynie z wodą destylowaną w stosunku 3:1
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Proszek MTA zawiera **trójtlenki wapnia, krzemu i glinu oraz tlenek krzemu**, a materiał miesza się z **wodą destylowaną** w stosunku 3:1. **Chlorek wapnia** nie jest składnikiem MTA — to składnik **płynu preparatu Biodentine**, zupełnie innego materiału opisanego w kolejnym podrozdziale. Pomylenie składu tych dwóch pokrewnych, ale odrębnych materiałów wapniowo-krzemowych jest częstym błędem, dlatego warto zapamiętać, że MTA wiąże się z wodą, a Biodentine — z osobnym płynem zawierającym chlorek wapnia.
+
+PROJEKT:
+encja: skład proszku agregatu mineralnych trójtlenków (MTA) w odróżnieniu od składu preparatu Biodentine
+dowód: [4.1.2.6] "Składa się z proszku, zawierającego trójtlenki wapnia, krzemu i glinu oraz tlenek krzemu, który miesza się z wodą destylowaną w stosunku 3:1."
+A: mutacja=składnik | kotwica=realny składnik proszku MTA wymieniony wprost w materiale | granica=trójtlenek wapnia jest wprost wymieniony jako składnik proszku MTA
+B: mutacja=składnik | kotwica=realny składnik proszku MTA wymieniony wprost w materiale | granica=trójtlenek krzemu jest wprost wymieniony jako składnik proszku MTA
+C: mutacja=składnik | kotwica=realny składnik proszku MTA wymieniony wprost w materiale | granica=trójtlenek glinu jest wprost wymieniony jako składnik proszku MTA
+D: mutacja=składnik | kotwica=realny składnik proszku MTA wymieniony wprost w materiale | granica=tlenek krzemu jest wprost wymieniony jako składnik proszku MTA
+E: KLUCZ
+
+---
+
+ID: ZAC04-025
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Sugerowany mechanizm terapeutycznego działania agregatu mineralnych trójtlenków (MTA) polega na tym, że tritlenek wapnia zawarty w materiale:
+
+A. ulega przekształceniu w tlenek krzemu, wywierając działanie mineralizujące
+B. tworzy wodorotlenek wapnia, wywierając w ten sposób efekt terapeutyczny
+C. reaguje z dwutlenkiem cyrkonu, tworząc warstwę ochronną na powierzchni materiału
+D. ulega rozkładowi do trójtlenku glinu, stymulując odkładanie tkanki zmineralizowanej
+E. tworzy krzemian trójwapniowy, analogicznie do mechanizmu działania preparatu Biodentine
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Sugerowany mechanizm działania MTA zakłada, że tritlenek wapnia **tworzy wodorotlenek wapnia**, wywierając w ten sposób efekt terapeutyczny zbliżony do klasycznych preparatów wodorotlenkowo-wapniowych. Materiał nie opisuje przekształcenia w tlenek krzemu ani rozkładu do trójtlenku glinu jako mechanizmu działania. Dwutlenek cyrkonu i krzemian trójwapniowy to z kolei składniki **preparatu Biodentine**, a nie produkty reakcji zachodzącej w MTA — to inny materiał o zbliżonym, ale odrębnym mechanizmie działania.
+
+PROJEKT:
+encja: sugerowany mechanizm terapeutycznego działania agregatu mineralnych trójtlenków (MTA)
+dowód: [4.1.2.6] "Sugeruje się tworzenie z tritlenku wapnia wodorotlenku wapnia i wywieranie w ten sposób efektu terapeutycznego."
+A: mutacja=produkt reakcji | kotwica=tlenek krzemu jest realnym składnikiem proszku MTA wymienionym w tym samym akapicie | granica=materiał opisuje powstawanie wodorotlenku wapnia, nie tlenku krzemu, jako mechanizm działania
+B: KLUCZ
+C: mutacja=produkt reakcji | kotwica=dwutlenek cyrkonu jest realnym składnikiem pokrewnego materiału (Biodentine) opisanego w kolejnym akapicie | granica=materiał nie opisuje żadnej reakcji tritlenku wapnia z dwutlenkiem cyrkonu w MTA
+D: mutacja=produkt reakcji | kotwica=trójtlenek glinu jest realnym składnikiem proszku MTA wymienionym w tym samym akapicie | granica=materiał opisuje powstawanie wodorotlenku wapnia, nie rozkład do trójtlenku glinu
+E: mutacja=produkt reakcji | kotwica=krzemian trójwapniowy jest realnym składnikiem pokrewnego materiału (Biodentine) opisanego w kolejnym akapicie | granica=krzemian trójwapniowy jest składnikiem wyjściowym Biodentine, nie produktem reakcji zachodzącej w MTA
+
+---
+
+ID: ZAC04-026
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Podczas leczenia zęba z niezamkniętym rozwojem korzenia (otwarty wierzchołek) lekarz planuje zabieg apeksyfikacji i chce jednocześnie wykorzystać materiał o większym potencjale wytworzenia grubszego mostu zębinowego niż tradycyjny wodorotlenek wapnia, kosztem nieco mniejszego działania antybakteryjnego. Najodpowiedniejszym wyborem jest:
+
+A. wodorotlenek wapnia nietwardniejący, np. preparat Calxyl
+B. cement cynkowo-fosforanowy, stosowany dawniej jako wypełnienie kanału korzeniowego w zębie resekowanym
+C. lakier podkładowy zawierający wodorotlenek wapnia i octan etylu
+D. cement karboksylowy, stosowany jako podkład pod wypełnienia stałe
+E. agregat mineralnych trójtlenków (MTA), powodujący w porównaniu z wodorotlenkiem wapnia szybsze powstanie grubszego mostu zębinowego, kosztem mniejszego efektu antybakteryjnego
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**MTA** spełnia oba warunki winietki: w porównaniu z wodorotlenkiem wapnia powoduje **szybsze powstanie grubszego mostu zębinowego**, ale ma **mniejszy efekt antybakteryjny** — dokładnie ten kompromis opisuje materiał. Wodorotlenek wapnia nietwardniejący ma odwrotny profil: silniejsze działanie antybakteryjne, ale wolniejsze i cieńsze tworzenie mostu. Cement fosforanowy, lakier podkładowy i cement karboksylowy nie mają w materiale opisanego zastosowania w apeksyfikacji ani porównania pod względem grubości mostu zębinowego.
+
+PROJEKT:
+encja: dobór materiału do apeksyfikacji na podstawie kompromisu między szybkością tworzenia mostu zębinowego a działaniem antybakteryjnym
+dowód: [4.1.2.6] "W porównaniu z wodorotlenkiem wapnia powoduje szybsze powstanie grubszego mostu zębinowego, ale ma mniejszy efekt antybakteryjny."
+A: mutacja=materiał | kotwica=wodorotlenek wapnia jest realnym, klasycznym materiałem stosowanym w apeksyfikacji | granica=materiał przypisuje mu silniejsze działanie antybakteryjne, ale wolniejsze tworzenie grubszego mostu w porównaniu z MTA
+B: mutacja=zastosowanie | kotwica=cement fosforanowy jest realnym materiałem endodontycznym historycznie stosowanym w zębach resekowanych | granica=materiał nie opisuje jego zastosowania w apeksyfikacji ani porównania grubości mostu zębinowego
+C: mutacja=zastosowanie | kotwica=lakier zawiera wodorotlenek wapnia, co może kojarzyć się z działaniem terapeutycznym | granica=lakier pełni wyłącznie funkcję izolacyjną, bez opisanego zastosowania w apeksyfikacji
+D: mutacja=zastosowanie | kotwica=cement karboksylowy jest realnym materiałem podkładowym stosowanym w stomatologii zachowawczej | granica=materiał nie opisuje jego zastosowania w leczeniu endodontycznym ani w apeksyfikacji
+E: KLUCZ
+
+---
+
+ID: ZAC04-027
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Proszek preparatu Biodentine zawiera, oprócz krzemianu trójwapniowego i węglanu wapnia:
+
+A. tlenek krzemu
+B. trójtlenek glinu
+C. chlorek wapnia
+D. dwutlenek cyrkonu
+E. rozpuszczalny polimer
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Proszek preparatu Biodentine zawiera krzemian trójwapniowy, węglan wapnia i **dwutlenek cyrkonu**. Tlenek krzemu i trójtlenek glinu to składniki proszku **MTA**, zupełnie innego materiału opisanego we wcześniejszym podrozdziale. Chlorek wapnia i rozpuszczalny polimer są natomiast składnikami **płynu** Biodentine, a nie jego proszku — to pomylenie dwóch frakcji tego samego materiału, nie dwóch różnych materiałów.
+
+PROJEKT:
+encja: skład proszku preparatu Biodentine w odróżnieniu od jego płynu i od składu MTA
+dowód: [4.1.2.7] "Jest prekapsułkowanym materiałem zawierającym w proszku krzemian trójwapniowy, węglan wapnia i dwutlenek cyrkonu, a w płynie – chlorek wapnia, rozpuszczalny polimer i wodę."
+A: mutacja=materiał | kotwica=realny składnik proszku MTA, materiału opisanego w bezpośrednim sąsiedztwie Biodentine | granica=tlenek krzemu jest składnikiem proszku MTA, nie Biodentine
+B: mutacja=materiał | kotwica=realny składnik proszku MTA, materiału opisanego w bezpośrednim sąsiedztwie Biodentine | granica=trójtlenek glinu jest składnikiem proszku MTA, nie Biodentine
+C: mutacja=frakcja | kotwica=realny składnik Biodentine wymieniony w tym samym zdaniu materiału | granica=chlorek wapnia jest składnikiem płynu Biodentine, nie jego proszku
+D: KLUCZ
+E: mutacja=frakcja | kotwica=realny składnik Biodentine wymieniony w tym samym zdaniu materiału | granica=rozpuszczalny polimer jest składnikiem płynu Biodentine, nie jego proszku
+
+---
+
+ID: ZAC04-028
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż zastosowanie kliniczne, które materiał wprost przypisuje preparatowi Biodentine:
+
+A. długoterminowe czasowe wypełnienie zęba
+B. lutowanie koron i mostów protetycznych
+C. uszczelnianie dołków i bruzd zębów przedtrzonowych
+D. mocowanie aparatów ortodontycznych
+E. trwałe wypełnienie ubytków klasy II w zębach bocznych z dużym obciążeniem zgryzowym
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Materiał wprost wymienia wśród zastosowań preparatu Biodentine **długoterminowe czasowe wypełnienie zęba**, obok przykrycia pośredniego i bezpośredniego, podkładu pod wypełnienie ostateczne, pulpotomii, apeksyfikacji i naprawy perforacji. Lutowanie koron i mostów, uszczelnianie dołków i bruzd oraz mocowanie aparatów ortodontycznych to zastosowania przypisane w materiale odpowiednim typom cementu glass-jonomerowego (typ I, IV i V), a nie Biodentine. Trwałe wypełnienia ubytków z dużym obciążeniem zgryzowym w ogóle nie są w materiale wymienione wśród wskazań do stosowania Biodentine.
+
+PROJEKT:
+encja: zastosowania kliniczne preparatu Biodentine wymienione w materiale
+dowód: [4.1.2.7] "używa się go do przykrycia pośredniego, jako długoterminowe czasowe wypełnienie zęba, jako podkład pod wypełnienie ostateczne, do przykrycia bezpośredniego, pulpotomii i apeksyfikacji, do zamknięcia ubytków resorpcyjnych w korzeniu, naprawy perforacji i wstecznego wypełnienia kanału korzeniowego"
+A: KLUCZ
+B: mutacja=zastosowanie | kotwica=lutowanie jest realnym zastosowaniem cementu glass-jonomerowego typu I opisanym we wcześniejszym podrozdziale | granica=materiał nie przypisuje tego zastosowania preparatowi Biodentine
+C: mutacja=zastosowanie | kotwica=uszczelnianie dołków i bruzd jest realnym zastosowaniem cementu glass-jonomerowego typu IV | granica=materiał nie wymienia tego zastosowania wśród wskazań do Biodentine
+D: mutacja=zastosowanie | kotwica=mocowanie aparatów ortodontycznych jest realnym zastosowaniem cementu glass-jonomerowego typu V | granica=materiał nie przypisuje tego zastosowania preparatowi Biodentine
+E: mutacja=zastosowanie | kotwica=brzmi jak naturalne rozszerzenie zastosowania materiału o dobrych właściwościach mechanicznych | granica=materiał nie wymienia trwałych wypełnień z dużym obciążeniem zgryzowym wśród wskazań do Biodentine
+
+---
+
+ID: ZAC04-029
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących właściwości preparatu Biodentine:
+
+1) Biodentine twardnieje w ciągu 30 sekund od zarobienia.
+2) Biodentine jest materiałem niekompatybilnym biologicznie, wymagającym pokrycia dodatkową warstwą izolacyjną przed kontaktem z miazgą.
+3) Biodentine wykazuje działanie antybakteryjne.
+4) Biodentine nie może być stosowany jako podkład pod wypełnienie ostateczne.
+5) Biodentine jest produkowany bez wykorzystania technologii biokrzemianów, w przeciwieństwie do MTA.
+
+A. tylko 3
+B. 1, 2, 4 i 5
+C. 1 i 5
+D. tylko 4
+E. żadne z wymienionych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie 3: Biodentine **wykazuje działanie antybakteryjne**. Materiał podaje, że preparat twardnieje w ciągu **12 minut**, nie 30 sekund, oraz że jest **biokompatybilny i bioaktywny**, a nie niekompatybilny biologicznie. Biodentine wprost **może** być stosowany jako podkład pod wypełnienie ostateczne, a jego produkcja opiera się właśnie na **technologii aktywnych biokrzemianów** — stwierdzenie o jej braku jest więc fałszywe.
+
+PROJEKT:
+encja: właściwości fizyczne, biologiczne i technologiczne preparatu Biodentine
+prawda: 3
+fałsz: 1 — [4.1.2.7] "twardnieje w ciągu 12 minut"; 2 — [4.1.2.7] "Jest biokompatybilnym i bioaktywnym materiałem"; 4 — [4.1.2.7] "jako podkład pod wypełnienie ostateczne"; 5 — [4.1.2.7] "produkowany z wykorzystaniem technologii aktywnych biokrzemianów"
+dowód: [4.1.2.7] "wykazuje działanie antybakteryjne"
+A: KLUCZ
+B: mutacja=dodanie pozycji 1, 2, 4, 5 | kotwica=łączy prawdziwą pozycję z czterema fałszywymi, licząc na skojarzenie z pokrewnymi materiałami | granica=każde z czterech stwierdzeń odwraca faktyczny opis Biodentine z materiału
+C: mutacja=podmiana pozycji 3 na 1 | kotwica=zamienia prawdziwą pozycję na fałszywą o czasie twardnienia | granica=Biodentine twardnieje w ciągu 12 minut, nie 30 sekund
+D: mutacja=podmiana pozycji 3 na 4 | kotwica=zamienia prawdziwą pozycję na fałszywą o zastosowaniu jako podkład | granica=materiał wprost wymienia zastosowanie jako podkład pod wypełnienie ostateczne
+E: mutacja=usunięcie pozycji 3 | kotwica=„żadne z wymienionych” kusi, gdy student nie jest pewien żadnej pozycji | granica=stwierdzenie o działaniu antybakteryjnym jest wprost potwierdzone w materiale
+
+---
+
+ID: ZAC04-030
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż cement, który zgodnie z materiałem pełni funkcję WYŁĄCZNIE grubego podkładu (bazy), a nie cienkiego podkładu (linera):
+
+A. cement karboksylowy
+B. cement cynkowo-fosforanowy
+C. cement glass-jonomerowy
+D. cement wodorotlenkowo-wapniowy
+E. lakier podkładowy
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Materiał wprost przypisuje funkcję wyłącznie bazy **cementowi fosforanowemu**. Cementy karboksylowy i glass-jonomerowy pełnią obie funkcje jednocześnie — zarówno linera, jak i bazy. Cement wodorotlenkowo-wapniowy oraz lakier podkładowy pełnią z kolei wyłącznie funkcję linera, a nie bazy — to odwrotność sytuacji opisanej w pytaniu.
+
+PROJEKT:
+encja: przyporządkowanie cementów podkładowych do funkcji wyłącznie bazy, wyłącznie linera lub obu funkcji jednocześnie
+dowód: [4.1.2] "Pozostałe cementy pełnią funkcję linera (cementy wodorotlenkowo-wapniowe, systemy adhezyjne, lakiery) lub bazy (cement fosforanowy)."
+A: mutacja=zakres funkcji | kotwica=cement karboksylowy jest realnym cementem podkładowym wymienionym w tym samym zdaniu materiału | granica=materiał przypisuje mu obie funkcje jednocześnie, nie wyłącznie bazę
+B: KLUCZ
+C: mutacja=zakres funkcji | kotwica=cement glass-jonomerowy jest realnym, szeroko opisanym cementem podkładowym | granica=materiał przypisuje mu obie funkcje jednocześnie, nie wyłącznie bazę
+D: mutacja=zakres funkcji | kotwica=cement wodorotlenkowo-wapniowy jest realnym materiałem podkładowym wymienionym w tym samym zdaniu | granica=materiał przypisuje mu wyłącznie funkcję linera, nie bazy
+E: mutacja=zakres funkcji | kotwica=lakier podkładowy jest realnym materiałem podkładowym wymienionym w tym samym zdaniu | granica=materiał przypisuje mu wyłącznie funkcję linera, nie bazy
+
+---

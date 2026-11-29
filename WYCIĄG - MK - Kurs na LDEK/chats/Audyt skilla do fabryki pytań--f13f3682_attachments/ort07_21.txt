@@ -1,0 +1,649 @@
+ID: ORT07-001
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zaleceń dla kobiet w ciąży:
+
+1) czynniki teratogenne działają uszkadzająco na płód między 5. a 10. tygodniem
+2) zalecenia dla ciężarnych różnią się zasadniczo od udzielanych przez pediatrów i ginekologów
+3) wskazane jest rygorystyczne unikanie promieni jonizujących
+4) opóźnienie miesiączkowania powinno uczulić kobietę na unikanie czynników szkodliwych
+5) przy podejrzeniu wady wrodzonej u płodu wskazane jest zgłoszenie się do poradni genetycznej
+
+A. 1, 2, 4 i 5
+B. tylko 4
+C. 1, 3, 4 i 5
+D. 1, 2, 3 i 5
+E. 1 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Czynniki teratogenne uszkadzają płód w okresie między **5. a 10. tygodniem** życia, a niebezpieczeństwo polega na tym, że wiele kobiet nie ma jeszcze wtedy świadomości ciąży — dlatego już **opóźnienie miesiączkowania** powinno uczulić na unikanie szkodliwych czynników. Wśród zaleceń wymienia się rygorystyczne unikanie **promieni jonizujących**, zaniechanie palenia i ograniczenie leków do niezbędnych, a przy podejrzeniu wady wrodzonej — zgłoszenie do **poradni genetycznej**. Fałszywe jest twierdzenie o odrębności zaleceń: informacje dla kobiet w ciąży **nie różnią się** od udzielanych przez pediatrów czy ginekologów.
+
+PROJEKT:
+encja: zalecenia profilaktyczne dla kobiet w ciąży
+prawda: 1, 3, 4, 5
+fałsz: 2 — informacje dla kobiet w ciąży nie różnią się od udzielanych przez pediatrów czy ginekologów
+dowód: [8.2] działając uszkadzająco na płód w okresie między 5. a 10. tygodniem życia
+A: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zalecenia nie różnią się od ogólnopediatrycznych
+B: mutacja=usunięcie pozycji 1, 3, 5 | kotwica=pozycja o miesiączkowaniu jest prawdziwa | granica=pomija trzy prawdziwe zalecenia
+C: KLUCZ
+D: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zalecenia nie różnią się od ogólnopediatrycznych
+E: mutacja=usunięcie pozycji 3, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija promienie jonizujące i sygnał miesiączkowy
+
+---
+ID: ORT07-002
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który element nie należy do zaleceń dotyczących karmienia butelką?
+
+A. smoczek krótki, zbliżony kształtem do brodawki sutkowej
+B. kilka małych otworków w smoczku
+C. trzymanie niemowlęcia ukośnie
+D. ustawianie butelki prostopadle do ust dziecka
+E. układanie niemowlęcia poziomo dla ułatwienia połykania
+
+KLUCZ: e
+WYJAŚNIENIE:
+Niemowlę należy trzymać **ukośnie**, a nie poziomo — właśnie ta pozycja ułatwia połykanie i umożliwia doprzednie ruchy żuchwy. Butelkę ustawia się **prostopadle do ust**, co wymusza wysuwanie żuchwy, a smoczek powinien być **krótki**, zbliżony kształtem do brodawki sutkowej, z kilkoma **małymi otworkami**. Wszystkie te zalecenia mają jeden cel: odtworzyć mechaniczną stronę ssania piersi, bo to ona koryguje stosunki szczęk. Karmienie naturalne pozostaje najważniejszym czynnikiem doprzedniego wzrostu żuchwy, która do 4. miesiąca powinna dogonić szczękę.
+
+PROJEKT:
+encja: technika karmienia butelką
+dowód: [8.3] Trzymając niemowlę ukośnie w celu ułatwienia połykania, należy ustawiać
+A: mutacja=przynależność | kotwica=kształt smoczka wydaje się drugorzędny | granica=wymieniony wprost w zaleceniach
+B: mutacja=przynależność | kotwica=liczba otworków brzmi jak szczegół | granica=wymieniona wprost w zaleceniach
+C: mutacja=przynależność | kotwica=pozycja dziecka wydaje się kwestią wygody | granica=umożliwia ruchy wysuwania żuchwy
+D: mutacja=przynależność | kotwica=kąt butelki brzmi jak szczegół techniczny | granica=warunkuje ruchy wysuwania żuchwy
+E: KLUCZ
+
+---
+ID: ORT07-003
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących odruchu ssania:
+
+1) wygasa fizjologicznie po ukończeniu pierwszego roku życia
+2) wyeliminowanie smoczków po 18. miesiącu zapobiega utrwaleniu odruchu
+3) szczególnie korzystne jest podawanie pustych smoczków uspokajających
+4) niewygasły odruch rozładowuje się najczęściej w nawyku żucia jednostronnego
+5) następstwa nawyku są słabsze u dzieci, które chorowały na krzywicę
+
+A. 1 i 5
+B. 1 i 2
+C. 2, 3 i 4
+D. 1, 2, 3 i 4
+E. 1 i 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Odruch ssania wygasa fizjologicznie **po ukończeniu pierwszego roku życia**, a wyeliminowanie smoczków po **18. miesiącu** zapobiega jego utrwaleniu. Podawanie pustych smoczków, tak zwanych uspokajaczy, jest **niekorzystne**, a nie korzystne. Niewygasły odruch rozładowuje się najczęściej w nawyku **ssania palca**, czasem wargi dolnej — żucie jednostronne to inna dysfunkcja, wiązana ze zgryzem krzyżowym. Następstwa są **szczególnie nasilone**, a nie słabsze, u dzieci po przebytej krzywicy: jakiekolwiek zaburzenia funkcji prowadzą u nich do groźniejszych skutków niż u pozostałych.
+
+PROJEKT:
+encja: wygasanie odruchu ssania
+prawda: 1, 2
+fałsz: 3 — puste smoczki uspokajające są niekorzystne; 4 — odruch rozładowuje się w nawyku ssania palca lub wargi dolnej; 5 — następstwa są nasilone po przebytej krzywicy
+dowód: [8.5] Odruch ssania wygasa fizjologicznie po ukończeniu pierwszego roku życia
+A: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje prawdziwą pozycję o wygasaniu | granica=krzywica nasila następstwa
+B: KLUCZ
+C: mutacja=podmiana pozycji 1 na 3, 4 | kotwica=zachowuje prawdziwą pozycję o smoczkach | granica=uspokajacze są niekorzystne
+D: mutacja=dodanie pozycji 3, 4 | kotwica=zachowuje obie prawdziwe pozycje | granica=obie dodane pozycje są odwrócone
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje prawdziwą pozycję o wygasaniu | granica=uspokajacze są niekorzystne
+
+---
+ID: ORT07-004
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Matka 5-miesięcznego niemowlęcia karmionego butelką układa dziecko na wznak z podparciem w okolicy szyi. Spodziewanym następstwem takiego postępowania jest:
+
+A. ustawienie siecznych dolnych przed górnymi
+B. przewaga mięśni wysuwających żuchwę
+C. nadmiernie doprzednia pozycja żuchwy
+D. zwężenie górnego łuku zębowego przez nacisk policzków
+E. utrwalenie dotylnej pozycji żuchwy
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Ułożenie na wznak z głową **odchyloną do tyłu**, na przykład z podparciem w okolicy szyi, sprzyja **opadaniu żuchwy** z rozchylaniem warg, co prowadzi do nawykowego oddychania przez usta — a skojarzone ze **sztucznym karmieniem** utrwala dotylną pozycję żuchwy charakterystyczną dla noworodka. Oba czynniki z opisu działają więc w tym samym kierunku. Trzy pierwsze warianty opisują następstwa ułożenia przeciwnego, czyli **ze zbyt uniesioną głową**, które daje przewagę mięśni wysuwających i nadmiernie doprzednią pozycję żuchwy. Zwężenie górnego łuku jest natomiast późnym skutkiem utrwalonego oddychania ustnego.
+
+PROJEKT:
+encja: ułożenie głowy niemowlęcia a pozycja żuchwy
+dowód: [8.4] sprzyja opadaniu żuchwy z rozchylaniem się warg, co może spowodować
+A: mutacja=kierunek ułożenia | kotwica=prawdziwe następstwo, ale ułożenia z uniesioną głową | granica=tu żuchwa cofa się, nie wysuwa
+B: mutacja=kierunek ułożenia | kotwica=prawdziwy mechanizm ułożenia przeciwnego | granica=przy odchyleniu głowy żuchwa opada
+C: mutacja=kierunek ułożenia | kotwica=prawdziwe następstwo ułożenia przeciwnego | granica=tu utrwala się pozycja dotylna
+D: mutacja=etap następstw | kotwica=realny skutek oddychania ustnego | granica=to skutek późny, nie bezpośredni
+
+---
+ID: ORT07-005
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pełne łuki zębowe, uprawniające do podawania pokarmów twardych typu marchew czy kalarepa, dziecko ma w wieku:
+
+A. 12 miesięcy
+B. 30 miesięcy
+C. 18 miesięcy
+D. 24 miesięcy
+E. 36 miesięcy, kiedy sprawne ruchowo dziecko powinno też samodzielnie oczyszczać zęby
+
+KLUCZ: b
+WYJAŚNIENIE:
+Dziecko **30-miesięczne** ma już pełne łuki zębowe i podawanie mu pokarmów twardych — marchwi, jabłka, kalarepy, kromek chleba — jest wręcz obowiązkiem opiekunów. Ta sama granica wyznacza koniec wyrzynania zębów mlecznych. Twarde pokarmy do gryzienia powinno jednak dostawać już dziecko **półtoraroczne**, więc 18 miesięcy to prawdziwa data, ale innego etapu. Wiek 3 lat odnosi się do samodzielnego oczyszczania zębów **dwa razy dziennie** — po śniadaniu i po kolacji — czyli do profilaktyki przeciwpróchnicowej, nie do konsystencji pokarmów.
+
+PROJEKT:
+encja: wiek pełnych łuków zębowych a pokarmy twarde
+dowód: [8.5] Dziecko 30-miesięczne ma już pełne łuki zębowe i wręcz obowiązkiem
+A: mutacja=wartość | kotwica=pierwszy rok kojarzy się z wygasaniem ssania | granica=łuki nie są jeszcze pełne
+B: KLUCZ
+C: mutacja=etap | kotwica=prawdziwa data, ale wprowadzania twardych pokarmów | granica=pełne łuki są dopiero w 30. miesiącu
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 30 miesięcy
+E: mutacja=etap | kotwica=prawdziwa data, ale samodzielnego szczotkowania | granica=dotyczy profilaktyki przeciwpróchnicowej
+
+---
+ID: ORT07-006
+TEMAT: ORT-07
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną dojrzałego sposobu połykania jest stwierdzenie, że:
+
+A. język wsuwa się między wały dziąsłowe do kontaktu z wargami i policzkami
+B. przejście na ten sposób następuje około 7. roku życia
+C. utrwala się on przy podawaniu wyłącznie pokarmów papkowatych
+D. język opiera się na zwartych łukach i podniebieniu twardym
+E. jego brak prowadzi do zgryzu krzyżowego bocznego
+
+KLUCZ: d
+WYJAŚNIENIE:
+W dojrzałym sposobie połykania język znajduje w fazie ustnej oparcie na **zwartych łukach zębowych** i przedniej części **podniebienia twardego**. Przejście z typu niemowlęcego następuje stopniowo około **2. roku życia**, po wyrznięciu zębów i wydłużeniu wyrostków zębodołowych — siódmy rok to granica dotycząca **wymowy**, nie połykania. Wsuwanie języka między wały dziąsłowe opisuje typ **niemowlęcy**, którego utrwaleniu sprzyja właśnie podawanie wyłącznie pokarmów papkowatych. Przetrwały typ niemowlęcy prowadzi do **zgryzu otwartego**, bo język wpycha się między zęby przednie i hamuje pionowy wzrost części zębodołowych.
+
+PROJEKT:
+encja: dojrzały sposób połykania
+dowód: [8.7] język znajduje oparcie na zwartych łukach zębowych i przedniej części
+A: mutacja=typ połykania | kotwica=poprawny opis, ale typu niemowlęcego | granica=dotyczy fazy przed 2. rokiem życia
+B: mutacja=wiek przejścia | kotwica=prawdziwa granica, ale dla wymowy | granica=przejście następuje około 2. roku
+C: mutacja=kierunek wpływu | kotwica=papki faktycznie wpływają na połykanie | granica=utrwalają typ niemowlęcy
+D: KLUCZ
+E: mutacja=następstwo | kotwica=zgryz krzyżowy to realna wada | granica=przetrwały typ daje zgryz otwarty
+
+---
+ID: ORT07-007
+TEMAT: ORT-07
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena wpływu twardych pokarmów na narząd żucia jest prawidłowa?
+
+A. pokarmy papkowate stanowią wystarczające bodźce wzrostowe
+B. działanie oczyszczające twardych pokarmów ma znaczenie tylko przy dobrej higienie
+C. dominującą rolę we wzroście szczęk odgrywa czynność połykania, nie żucia
+D. żucie wpływa modelująco na stawy skroniowo-żuchwowe
+E. przedłużone podawanie pokarmów płynnych jest zalecane u dzieci nadopiekuńczo prowadzonych
+
+KLUCZ: d
+WYJAŚNIENIE:
+Czynność żucia odgrywa **dominującą rolę** we wzroście szczęk i wpływa modelująco na wykształcenie elementów **stawów skroniowo-żuchwowych** oraz na koordynację nerwowo-mięśniową. Pokarmy płynne i papkowate **nie stanowią** należytych bodźców wzrostowych, a ich przedłużone podawanie jest jednym z częstszych błędów nadopiekuńczych rodziców — nie zaleceniem. Działanie przeciwpróchnicowe twardych pokarmów ma znaczenie **szczególnie duże przy mniejszej dbałości o higienę**, czyli odwrotnie, niż sugeruje trzeci wariant. To właśnie dlatego marchew, jabłko czy kromka chleba powinny stanowić część każdego posiłku.
+
+PROJEKT:
+encja: rola czynności żucia we wzroście szczęk
+dowód: [8.6] Wpływa ona modelująco na prawidłowe wykształcenie elementów stawów
+A: mutacja=ocena bodźca | kotwica=papki są łatwiejsze do przyjęcia | granica=nie stanowią należytych bodźców wzrostowych
+B: mutacja=warunek | kotwica=higiena rzeczywiście modyfikuje ryzyko | granica=znaczenie rośnie przy gorszej higienie
+C: mutacja=czynność | kotwica=połykanie też wpływa na narząd żucia | granica=dominującą rolę odgrywa żucie
+D: KLUCZ
+E: mutacja=kierunek zalecenia | kotwica=nadopiekuńczość jest realnym zjawiskiem | granica=to błąd, nie zalecenie
+
+---
+ID: ORT07-008
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Najczęstszą przyczyną powstawania ustnego toru oddychania jest:
+
+A. skrzywienie przegrody nosa
+B. przerost migdałka gardłowego blokujący cieśń
+C. polipy jam nosowych
+D. przewlekłe zapalenie zatok przynosowych
+E. przewlekłe stany uczuleniowe powodujące obrzęk błony śluzowej nosa
+
+KLUCZ: b
+WYJAŚNIENIE:
+Najczęstszą przyczyną jest **przerost migdałka gardłowego**, który blokuje mechanicznie cieśń gardła górnego i utrudnia wciąganie powietrza przez nos. Drugą co do częstości są **przewlekłe stany uczuleniowe** z obrzękiem błony śluzowej nosa — to najsilniejsza pułapka, bo obie przyczyny wskazano jako odgrywające w etiologii **decydującą rolę**, ale kolejność jest jednoznaczna. Skrzywienie przegrody, polipy i przewlekłe zapalenie zatok wymieniono natomiast jako przyczyny dalsze. Rozróżnienie ma znaczenie praktyczne, bo migdałek gardłowy zanika około 12. roku życia.
+
+PROJEKT:
+encja: przyczyny ustnego toru oddychania
+dowód: [8.8] Najczęstszą przyczyną powstawania ustnego toru oddychania jest przerost
+A: mutacja=pozycja w szeregu | kotwica=realna przeszkoda anatomiczna | granica=wymieniona wśród przyczyn dalszych
+B: KLUCZ
+C: mutacja=pozycja w szeregu | kotwica=realna przeszkoda mechaniczna | granica=wymienione wśród przyczyn dalszych
+D: mutacja=pozycja w szeregu | kotwica=przewlekłość sugeruje duże znaczenie | granica=wymieniona wśród przyczyn dalszych
+E: mutacja=pozycja w szeregu | kotwica=druga przyczyna o decydującej roli | granica=pierwszą jest przerost migdałka gardłowego
+
+---
+ID: ORT07-009
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Zwężenie górnego łuku zębowego u dziecka oddychającego przez usta powstaje, ponieważ:
+
+A. napięte mięśnie policzków naciskają na łuk górny
+B. brak przepływu powietrza przez nos hamuje wzrost podstawy szczęki od wewnątrz
+C. wiotkie wargi nie równoważą nacisku języka
+D. żuchwa ulega stałemu obniżeniu i cofnięciu
+E. język opada z pozycji przy sklepieniu podniebienia
+
+KLUCZ: a
+WYJAŚNIENIE:
+Za zwężenie górnego łuku odpowiada bezpośrednio nacisk **napiętych mięśni policzków**, nierównoważony od wewnątrz. Pozostałe warianty opisują prawdziwe następstwa oddychania ustnego, ale **inne**: brak bodźca w postaci przepływu powietrza hamuje wzrost **podstawy szczęki**, wiotkie wargi nie stanowią przeciwwagi dla nacisków języka, przez co **wychylają się górne sieczne**, a stałe obniżenie i cofnięcie żuchwy utrwala jej **pozycję dotylną**. Cztery mechanizmy działają równolegle i składają się na typowy obraz: tyłozgryz z wychyleniem górnych siecznych, nieraz powikłany zgryzem krzyżowym bocznym.
+
+PROJEKT:
+encja: mechanizm zwężenia łuku przy oddychaniu ustnym
+dowód: [8.8] Napięte mięśnie policzków naciskają na górny łuk zębowy, powodując
+A: KLUCZ
+B: mutacja=struktura docelowa | kotwica=prawdziwy mechanizm tej samej dysfunkcji | granica=dotyczy podstawy szczęki, nie łuku
+C: mutacja=skutek | kotwica=prawdziwy mechanizm tej samej dysfunkcji | granica=daje wychylenie siecznych górnych
+D: mutacja=skutek | kotwica=prawdziwe następstwo oddychania ustnego | granica=utrwala pozycję dotylną żuchwy
+E: mutacja=mechanizm | kotwica=opadanie języka rzeczywiście występuje | granica=zwężenie powoduje nacisk policzków
+
+---
+ID: ORT07-010
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który skutek nie należy do stwierdzonych następstw długoletniego oddychania przez usta?
+
+A. zmniejszona oddechowa pojemność płuc
+B. gorsze utlenowanie krwi
+C. trudności z koncentracją i gorsze wyniki w nauce
+D. blada twarz bez wyrazu, z wąskimi nozdrzami i rozchyloną szparą ustną
+E. przerost dziąseł z kieszonkami rzekomymi
+
+KLUCZ: e
+WYJAŚNIENIE:
+U dzieci oddychających przez usta stwierdzono **zmniejszoną oddechową pojemność płuc** i **gorsze utlenowanie krwi**, czego następstwem są trudności z koncentracją i gorsze wyniki w nauce. Obraz dopełniają rysy twarzy: bladość, brak wyrazu, wąskie nozdrza, rozchylona szpara ustna i widoczne spod krótkiej wargi górnej wychylone zęby sieczne przykrywające wargę dolną. Przerost dziąseł z kieszonkami rzekomymi jest natomiast następstwem **płytki nazębnej** przy aparatach stałych, a nie dysfunkcji oddechowej — należy do zupełnie innego mechanizmu.
+
+PROJEKT:
+encja: następstwa ogólne oddychania przez usta
+dowód: [8.8] u tych dzieci oddechowa pojemność płuc jest zmniejszona, a krew gorzej
+A: mutacja=przynależność | kotwica=zmiana czynnościowa płuc, nie jamy ustnej | granica=stwierdzona wprost w źródle
+B: mutacja=przynależność | kotwica=parametr laboratoryjny, związek nieoczywisty | granica=stwierdzony wprost w źródle
+C: mutacja=przynależność | kotwica=następstwo poznawcze, odległe od zgryzu | granica=opisane jako skutek niedotlenienia
+D: mutacja=przynależność | kotwica=opis wyglądu, nie objaw kliniczny | granica=opisany wprost w źródle
+E: KLUCZ
+
+---
+ID: ORT07-011
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących następstw utraty zębów mlecznych:
+
+1) następstwa zależą od tego, które zęby utracono i w jakim wieku
+2) z wczesną utratą może wiązać się przede wszystkim stłoczenie zębów
+3) z wczesną utratą mogą wiązać się wszystkie wady zgryzu poza otwartymi
+4) przedwczesna utrata kłów i drugich trzonowców mlecznych zwykle nie ma następstw
+5) utrzymywacze przestrzeni są tanie i wysoce skuteczne
+
+A. żadne z wymienionych
+B. 2, 3 i 4
+C. 1, 2 i 3
+D. 1, 2, 3 i 5
+E. 1, 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Następstwa utraty zależą od tego, **które zęby** zostały utracone i **w jakim wieku**; z wczesną utratą mogą wiązać się właściwie **wszystkie wady zgryzu poza otwartymi**, a przede wszystkim **stłoczenie**. Przedwczesna utrata kłów i drugich trzonowców mlecznych **zawsze** prowadzi do nieprawidłowości — dlatego właśnie te zęby wymagają szczególnej troski leczniczej. Utrzymywacze przestrzeni są natomiast **kosztowne i często mało skuteczne**; nie zapobiegają na przykład przesuwaniu się w kości zawiązka pierwszego stałego trzonowca. Stąd hasło: zapobieganie próchnicy to także zapobieganie wadom zgryzu.
+
+PROJEKT:
+encja: następstwa utraty zębów mlecznych
+prawda: 1, 2, 3
+fałsz: 4 — utrata kłów i drugich trzonowców mlecznych zawsze prowadzi do nieprawidłowości; 5 — utrzymywacze są kosztowne i często mało skuteczne
+dowód: [8.9] Następstwa utraty zębów mlecznych są różnorodne i zależą od tego
+A: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=skrajność bywa kluczem | granica=trzy pozycje są prawdziwe
+B: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=utrata tych zębów zawsze ma następstwa
+C: KLUCZ
+D: mutacja=dodanie pozycji 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=utrzymywacze są kosztowne i mało skuteczne
+E: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=utrata tych zębów zawsze ma następstwa
+
+---
+ID: ORT07-012
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących następstw ssania palca:
+
+1) dochodzi do spłaszczenia przedniego odcinka części zębodołowej żuchwy
+2) zęby przednie górne ulegają przechyleniu i cofnięciu
+3) zęby przednie górne ulegają wydłużeniu
+4) powstają różne postacie tyłozgryzów ze zgryzem otwartym przednim
+5) psycholodzy wykluczają rolę stresów w etiologii niewygasłego odruchu ssania
+
+A. 1, 2, 4 i 5
+B. 1 i 2
+C. 1 i 4
+D. 1, 2 i 4
+E. 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Następstwem ssania palca jest **spłaszczenie przedniego odcinka części zębodołowej żuchwy** oraz powstawanie różnych postaci **tyłozgryzów ze zgryzem otwartym przednim**. Zęby przednie górne ulegają **wychyleniu, wysunięciu i skróceniu** — pozycje mówiące o przechyleniu, cofnięciu czy wydłużeniu odwracają wszystkie trzy kierunki naraz. Psycholodzy **wskazują** na znaczną rolę stresów i braku poczucia bezpieczeństwa w etiologii niewygasłego odruchu ssania, a nie ją wykluczają. Im dłużej trwa nawyk, tym znaczniejsze następstwa, zwłaszcza u dzieci po przebytej krzywicy.
+
+PROJEKT:
+encja: następstwa ssania palca
+prawda: 1, 4
+fałsz: 2 — zęby przednie górne ulegają wychyleniu i wysunięciu, nie przechyleniu i cofnięciu; 3 — zęby ulegają skróceniu, nie wydłużeniu; 5 — psycholodzy wskazują na rolę stresów, a nie ją wykluczają
+dowód: [8.10] spłaszczenie przedniego odcinka części zębodołowej żuchwy oraz wychylenie
+A: mutacja=dodanie pozycji 2, 5 | kotwica=zachowuje obie prawdziwe pozycje | granica=obie dodane pozycje odwracają kierunek
+B: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje prawdziwą pozycję o żuchwie | granica=pomija powstającą wadę zgryzu
+C: KLUCZ
+D: mutacja=dodanie pozycji 2 | kotwica=zachowuje obie prawdziwe pozycje | granica=zęby wychylają się i wysuwają
+E: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje prawdziwą pozycję o wadzie | granica=zęby ulegają skróceniu, nie wydłużeniu
+
+---
+ID: ORT07-013
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 6 lat, znacznie powiększone migdałki podniebienne, stale wysuwa żuchwę. Mechanizmem tłumaczącym ten nawyk jest:
+
+A. obniżenie podniebienia miękkiego przez łuki podniebienne
+B. mechaniczne zablokowanie cieśni gardła górnego przez migdałek
+C. przewaga mięśni wysuwających wskutek ułożenia głowy podczas snu
+D. rozładowanie niewygasłego odruchu ssania
+E. kompensacja zmniejszonej oddechowej pojemności płuc
+
+KLUCZ: a
+WYJAŚNIENIE:
+Rozrośnięte migdałki **podniebienne** unoszą podniebienie miękkie i zwężają światło gardła górnego, co utrudnia oddychanie przez nos. Podczas ruchu wysuwania żuchwy **łuk podniebienno-językowy i podniebienno-gardłowy obniżają podniebienie miękkie**, stwarzając warunki do oddychania nosem — dziecko wykonuje więc ten ruch celowo, choć nieświadomie. Nawyk prowadzi do zaklinowania przednich zębów dolnych przed górnymi i wytworzenia jednej z postaci **przodozgryzu**. Mechaniczna blokada cieśni to natomiast działanie migdałka **gardłowego**, prowadzące do oddychania ustnego, a nie do wysuwania żuchwy.
+
+PROJEKT:
+encja: wysuwanie żuchwy przy przeroście migdałków podniebiennych
+dowód: [8.10] łuk podniebienno-językowy i podniebienno-gardłowy obniżają podniebienie
+A: KLUCZ
+B: mutacja=migdałek | kotwica=prawdziwy mechanizm, ale migdałka gardłowego | granica=prowadzi do oddychania ustnego
+C: mutacja=przyczyna | kotwica=ułożenie głowy realnie wpływa na pozycję żuchwy | granica=dotyczy okresu niemowlęcego
+D: mutacja=mechanizm | kotwica=parafunkcja z tej samej grupy nawyków | granica=daje ssanie palca, nie wysuwanie żuchwy
+E: mutacja=mechanizm | kotwica=zmniejszona pojemność płuc jest realna | granica=to następstwo, nie przyczyna nawyku
+
+---
+ID: ORT07-014
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zgrzytania zębami podczas snu:
+
+1) występuje wyłącznie u dzieci bez chorób przewodu pokarmowego
+2) zwalczenie robaczycy nie wpływa na utrzymywanie się nawyku
+3) należy do parafunkcji
+4) występuje wyłącznie u dzieci z wadami dotylnymi
+5) zaburzenia postawy ciała wiążą się z powstawaniem wad zgryzu
+
+A. 1 i 5
+B. 1, 4 i 5
+C. 1, 3, 4 i 5
+D. 3 i 5
+E. 2 i 3
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zgrzytanie zębami podczas snu należy do **parafunkcji**, czyli nawyków niepotrzebnych organizmowi, a osobno stwierdzono, że **zaburzenia postawy ciała** wiążą się z powstawaniem wad zgryzu, głównie dotylnych. Uważa się je za jedną z form pobudzenia ruchowego charakteryzującego sen dzieci z **robaczycą** przewodu pokarmowego — twierdzenie o występowaniu wyłącznie u dzieci bez takich chorób odwraca tę obserwację. Kluczowa jest konsekwencja terapeutyczna: **zwalczenie robaczycy powoduje zanik nawyku**. Nie ma też podstaw do ograniczania zjawiska do dzieci z wadami dotylnymi.
+
+PROJEKT:
+encja: zgrzytanie zębami jako parafunkcja
+prawda: 3, 5
+fałsz: 1 — zgrzytanie wiąże się z robaczycą przewodu pokarmowego, a nie występuje wyłącznie bez niej; 2 — zwalczenie robaczycy powoduje zanik nawyku; 4 — brak podstaw do ograniczania zjawiska do wad dotylnych
+dowód: [8.10] Zwalczenie robaczycy powoduje zanik nawyku
+A: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje prawdziwą pozycję o postawie | granica=zgrzytanie wiąże się z robaczycą
+B: mutacja=podmiana pozycji 3 na 1, 4 | kotwica=zachowuje prawdziwą pozycję o postawie | granica=obie dodane pozycje są odwrócone
+C: mutacja=dodanie pozycji 1, 4 | kotwica=zachowuje obie prawdziwe pozycje | granica=obie dodane pozycje są odwrócone
+D: KLUCZ
+E: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje prawdziwą pozycję o parafunkcji | granica=zwalczenie robaczycy znosi nawyk
+
+---
+ID: ORT07-015
+TEMAT: ORT-07
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę postępowania przy niestartych guzkach zębów trzonowych mlecznych u dziecka pięcioletniego:
+
+A. jest to obraz prawidłowy dla tego wieku
+B. wskazana jest ekstrakcja zębów trzonowych mlecznych
+C. wskazane jest zastosowanie utrzymywacza przestrzeni
+D. wskazane jest zeszlifowanie guzków zębów mlecznych
+E. wskazane jest lakowanie bruzd tych zębów
+
+KLUCZ: d
+WYJAŚNIENIE:
+Niestarte guzki zębów trzonowych mlecznych u dziecka cztero- czy pięcioletniego są objawem **braku prawidłowej czynności żucia**. Należy wówczas **zeszlifować guzki**, aby umożliwić tak zwane **drugie wysunięcie żuchwy**, przypadające na wiek między 5. a 6. rokiem życia — zabieg usuwa przeszkodę zwarciową blokującą fizjologiczny ruch. Lakowanie dotyczy natomiast **pierwszych stałych** zębów trzonowych z głębokimi bruzdami, a utrzymywacze przestrzeni stosuje się po utracie zębów, przy czym są kosztowne i często mało skuteczne. Ekstrakcja pogłębiłaby problem, bo pozbawiłaby dziecko powierzchni żucia.
+
+PROJEKT:
+encja: postępowanie przy niestartych guzkach zębów mlecznych
+dowód: [8.11] Należy wówczas zeszlifować ich guzki, aby umożliwić tzw. drugie
+A: mutacja=ocena stanu | kotwica=starcie guzków bywa uznawane za patologię | granica=to objaw braku prawidłowego żucia
+B: mutacja=postępowanie | kotwica=usunięcie przeszkody brzmi radykalnie skutecznie | granica=pozbawiłoby dziecko powierzchni żucia
+C: mutacja=wskazanie | kotwica=utrzymywacze to realne narzędzie profilaktyki | granica=stosuje się je po utracie zębów
+D: KLUCZ
+E: mutacja=wskazanie | kotwica=lakowanie to realny zabieg profilaktyczny | granica=dotyczy pierwszych stałych trzonowców
+
+---
+ID: ORT07-016
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących protez dziecięcych:
+
+1) stosuje się je przy rozleglejszych brakach w uzębieniu mlecznym
+2) zawierają elementy rozbudowy, takie jak śruby i coffiny
+3) elementy rozbudowy służą wyłącznie zwiększeniu retencji protezy
+4) zapobiegają obniżeniu płaszczyzny zgryzu
+5) ułatwiają prawidłowe żucie
+
+A. 1, 2, 4 i 5
+B. 1, 2, 3 i 4
+C. 2, 3, 4 i 5
+D. 1 i 4
+E. tylko 2
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Protezy dziecięce stosuje się przy **rozleglejszych brakach** w uzębieniu mlecznym, z włączonymi elementami rozbudowy — **śrubami i coffinami**. Elementy te nie służą retencji, lecz **adaptują protezę do zmian wzrostowych szczęk**, co jest istotą różnicy między protezą dziecięcą a dorosłą. Protezy lecznicze **zapobiegają obniżeniu płaszczyzny zgryzu**, **ułatwiają prawidłowe żucie**, a przez naciski na wyrostki oddziałują na ich wzrost. Warto pamiętać, że przy pojedynczych brakach alternatywą są utrzymywacze przestrzeni, które jednak bywają kosztowne i mało skuteczne.
+
+PROJEKT:
+encja: protezy dziecięce
+prawda: 1, 2, 4, 5
+fałsz: 3 — elementy rozbudowy adaptują protezę do zmian wzrostowych szczęk, nie zwiększają retencji
+dowód: [8.12] Adaptują one protezy do zmian wzrostowych szczęk
+A: KLUCZ
+B: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=elementy rozbudowy adaptują do wzrostu
+C: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=elementy rozbudowy adaptują do wzrostu
+D: mutacja=usunięcie pozycji 2, 5 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija budowę i funkcję żuciową
+E: mutacja=usunięcie pozycji 1, 4, 5 | kotwica=opis elementów jest prawdziwy | granica=pomija wskazanie i funkcje protezy
+
+---
+ID: ORT07-017
+TEMAT: ORT-07
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena płytek przedsionkowych jest prawidłowa?
+
+A. stosuje się je wyłącznie w uzębieniu stałym po zakończeniu wymiany
+B. przy przetrwałym połykaniu niemowlęcym stosuje się płytkę z zaporą
+C. aktywuje się je przez zanurzenie w zimnej wodzie i odgięcie skrzydeł
+D. zapora w płytce służy dosunięciu języka do zębów przednich
+E. stosuje się je u dzieci z przodozgryzem oddychających przez nos
+
+KLUCZ: b
+WYJAŚNIENIE:
+Przy **przetrwałym niemowlęcym typie połykania** do snu stosuje się płytkę przedsionkową z wmontowaną **zaporą**, która **odsuwa** język od zębów przednich — to odwrotność mechanizmu, który wadę wywołał. Standardowe płytki przedsionkowe stosuje się w uzębieniu **mlecznym i w początkowym okresie mieszanego**, u dzieci z **tyłozgryzem** i nawykowo oddychających **przez usta**. Aktywacja przebiega odwrotnie, niż podaje drugi wariant: płytkę zanurza się w **bardzo gorącej** wodzie, lekko odgina skrzydła i utrwala ten stan w wodzie **zimnej**.
+
+PROJEKT:
+encja: płytki przedsionkowe
+dowód: [8.14] Do snu stosuje się płytkę przedsionkową z wmontowaną zaporą
+A: mutacja=okres uzębienia | kotwica=aparaty zwykle kojarzą się z uzębieniem stałym | granica=stosuje się w mlecznym i wczesnym mieszanym
+B: KLUCZ
+C: mutacja=kolejność temperatur | kotwica=obie temperatury występują w procedurze | granica=najpierw gorąca, potem zimna woda
+D: mutacja=kierunek działania | kotwica=zapora rzeczywiście kontaktuje się z językiem | granica=odsuwa język od zębów przednich
+E: mutacja=wskazanie | kotwica=płytki są realnym narzędziem leczenia | granica=dotyczą tyłozgryzu i oddychania ustnego
+
+---
+ID: ORT07-018
+TEMAT: ORT-07
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dziewczynka 13 lat, tyłozgryz z wychyleniem zębów siecznych górnych, nawykowe oddychanie przez usta. W badaniu laryngologicznym drożność nosa prawidłowa. Postępowaniem z wyboru jest:
+
+A. rozpoczęcie leczenia z ćwiczeniami oddechowymi
+B. odroczenie leczenia do czasu zaniku migdałka gardłowego
+C. adenotomia przed rozpoczęciem leczenia ortodontycznego
+D. zastosowanie koszulki z zaszytymi rękawami
+E. odroczenie do zakończenia wzrostu i leczenie aparatem stałym górnym
+
+KLUCZ: a
+WYJAŚNIENIE:
+Przy **prawidłowej drożności nosa** — częstej u dzieci starszych, bo migdałek gardłowy zanika około **12. roku życia** — przystępuje się do leczenia, a zawsze zaleca się **ćwiczenia oddechowe dobrane indywidualnie**. Odraczanie do zaniku migdałka nie ma sensu, skoro drożność jest już prawidłowa, a adenotomia byłaby zabiegiem bez wskazań. Istotne jest zastrzeżenie ogólne: samo usunięcie przeszkody nie zmienia toru oddychania, jeśli nawyk zdążył się utrwalić. Koszulka z zaszytymi rękawami służy natomiast przezwyciężeniu nawyku **ssania palca**, a nie zmianie toru oddychania.
+
+PROJEKT:
+encja: leczenie nawykowego oddychania przez usta przy drożnym nosie
+dowód: [8.13] co jest częste u dzieci starszych (migdałek gardłowy zanika około 12
+A: KLUCZ
+B: mutacja=moment leczenia | kotwica=zanik migdałka to realny punkt zwrotny | granica=drożność jest już prawidłowa
+C: mutacja=wskazanie | kotwica=usunięcie przeszkody bywa konieczne | granica=brak przeszkody do usunięcia
+D: mutacja=nawyk docelowy | kotwica=realne narzędzie zwalczania nawyku | granica=dotyczy ssania palca
+E: mutacja=moment leczenia | kotwica=aparaty stałe stosuje się w wieku późniejszym | granica=leczenie wczesne pozwala uniknąć aparatu
+
+---
+ID: ORT07-019
+TEMAT: ORT-07
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż nieprawidłową ocenę korekty zgryzu krzyżowego w uzębieniu mlecznym:
+
+A. szlifowanie guzków wykonuje się także na stałych
+B. korekta polega na zlikwidowaniu zahaczających guzków
+C. należy szukać i usuwać przyczyny wady, takie jak żucie jednostronne
+D. po oszlifowaniu guzków wyrównanie warunków obserwuje się w ciągu kilku miesięcy
+E. przy wciągnięciu pierwszej szóstki stosuje się indywidualny aparat regulacyjny
+
+KLUCZ: a
+WYJAŚNIENIE:
+Korekta zgryzu krzyżowego w uzębieniu mlecznym polega na **zlikwidowaniu zahaczających guzków** wraz z poszukiwaniem i usunięciem przyczyn wady — żucia jednostronnego, nawyku leżenia na jednym boku czy podpierania się. Po prawidłowym oszlifowaniu i usunięciu przyczyny, która czasem bywa już nieuchwytna jako miniona, wyrównanie warunków zgryzu obserwuje się **w ciągu kilku miesięcy**. Jeśli w obręb wady wciągnięty jest pierwszy **stały** ząb trzonowy, stosuje się od razu **indywidualny aparat regulacyjny** — zębów stałych się bowiem **nie szlifuje**.
+
+PROJEKT:
+encja: korekta zgryzu krzyżowego w uzębieniu mlecznym
+dowód: [8.15] Nie szlifuje się zębów stałych
+A: KLUCZ
+B: mutacja=przynależność | kotwica=zabieg brzmi radykalnie jak na zęby mleczne | granica=to podstawa korekty w tym okresie
+C: mutacja=przynależność | kotwica=poszukiwanie przyczyn wydaje się dodatkiem | granica=wymienione wprost jako część postępowania
+D: mutacja=przynależność | kotwica=szybkie wyrównanie budzi wątpliwość | granica=opisane wprost w źródle
+E: mutacja=przynależność | kotwica=aparat brzmi jak eskalacja leczenia | granica=wskazany wprost przy zajęciu szóstki
+
+---
+ID: ORT07-020
+TEMAT: ORT-07
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących profilaktyki przeciwpróchnicowej u dzieci:
+
+1) samodzielne oczyszczanie zębów zaleca się dopiero od szóstego roku życia
+2) oczyszczanie zębów raz dziennie jest wystarczające
+3) między posiłkami nie należy podawać cukrów
+4) część każdego posiłku powinien stanowić pokarm twardy
+5) lakowanie stosuje się przy płytkich bruzdach zębów trzonowych mlecznych
+
+A. 2 i 3
+B. 1, 2 i 5
+C. 3 i 4
+D. tylko 4
+E. 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Filarami profilaktyki dietetycznej są **niepodawanie cukrów między posiłkami** oraz udział **pokarmu twardego** w każdym posiłku — marchwi, jabłka, suchara czy piętki chleba, które działają oczyszczająco, a ich znaczenie rośnie przy gorszej higienie. Trzy pozostałe pozycje odwracają zalecenia: sprawne ruchowo dzieci powinny same oczyszczać zęby już od **trzeciego** roku życia, i to przynajmniej **dwa razy dziennie** — po śniadaniu i po kolacji. Lakowanie dotyczy natomiast **głębokich** bruzd pierwszych **stałych** zębów trzonowych, nie płytkich bruzd mleczaków. Hasło porządkujące całość brzmi: zapobieganie próchnicy to także zapobieganie wadom zgryzu.
+
+PROJEKT:
+encja: profilaktyka przeciwpróchnicowa
+prawda: 3, 4
+fałsz: 1 — samodzielne oczyszczanie zaleca się od trzeciego roku życia; 2 — oczyszczanie powinno odbywać się przynajmniej dwa razy dziennie; 5 — lakowanie dotyczy głębokich bruzd pierwszych stałych trzonowców
+dowód: [8.11] Między posiłkami nie należy podawać cukrów. Część każdego posiłku
+A: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje prawdziwą pozycję o cukrach | granica=szczotkować należy dwa razy dziennie
+B: mutacja=podmiana pozycji 3, 4 na 1, 2, 5 | kotwica=wszystkie pozycje brzmią jak zalecenia | granica=wszystkie trzy są odwrócone
+C: KLUCZ
+D: mutacja=usunięcie pozycji 3 | kotwica=pokarm twardy jest częścią zestawu | granica=pomija zakaz cukrów między posiłkami
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje prawdziwą pozycję o pokarmie | granica=lakowanie dotyczy stałych trzonowców
+
+---
+ID: ORT07-021
+TEMAT: ORT-07
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena roli jamy ustnej w układzie oddechowym jest prawidłowa?
+
+A. stanowi drogę oddechową równorzędną z jamą nosową
+B. przejmuje funkcję oczyszczania i ogrzewania powietrza
+C. służy jako droga oddechowa wyłącznie podczas snu
+D. nie uczestniczy w oddychaniu u osób zdrowych
+E. stanowi pomocniczy początek dróg oddechowych
+
+KLUCZ: e
+WYJAŚNIENIE:
+Jama ustna stanowi **pomocniczy** początek dróg oddechowych, wykorzystywany podczas **zwiększonego wysiłku fizycznego** oraz mowy i śpiewu, kształtowanych na fali przedłużonego wydechu. Nie jest przystosowana do roli, którą odgrywa nos — **oczyszczania, nawilżania i ogrzewania** powietrza — więc nie może go zastąpić. Odwrócenie tej zależności jest sednem dysfunkcji: jeśli dziecko ma stale uchylone usta **podczas snu**, gdy zapotrzebowanie na tlen jest najmniejsze, zalicza się je do oddychających przez usta. Sen jest więc momentem rozpoznania dysfunkcji, a nie fizjologicznym wskazaniem do toru ustnego.
+
+PROJEKT:
+encja: fizjologiczna rola jamy ustnej w oddychaniu
+dowód: [8.1] jama ustna stanowi pomocniczy początek dróg oddechowych wykorzystywany
+A: mutacja=ranga drogi | kotwica=oba tory rzeczywiście przewodzą powietrze | granica=jama ustna pełni rolę pomocniczą
+B: mutacja=funkcja | kotwica=powietrze faktycznie przez nią przepływa | granica=nie jest do tego przystosowana
+C: mutacja=okoliczność | kotwica=sen jest momentem rozpoznania dysfunkcji | granica=to objaw patologii, nie fizjologia
+D: mutacja=zakres | kotwica=oddychanie nosem uchodzi za jedyne prawidłowe | granica=przy wysiłku i mowie tor ustny jest fizjologiczny
+E: KLUCZ

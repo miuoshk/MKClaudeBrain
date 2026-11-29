@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kurs na LDEK · Pytania i Podręcznik do LDEK i LDEW</title>
+<meta name="description" content="25 657 pytań do LDEK, LDEW i kolokwiów oraz podręcznik stomatologii klinicznej w 179 rozdziałach. Każde pytanie ma wyjaśnienie i termin powtórki.">
+<meta name="theme-color" content="#173A2A">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hanken-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-var.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --butelka:#173A2A;--zielen:#2F5A33;--krem:#EFE4C6;--kosc:#F7F3E8;--bez:#EDE6D6;--bursztyn:#E9A53A;
+  --szron:#E4ECE5;--mgla:#CFDBD1;--porost:#AFC2B3;--patyna:#87A08F;--mech:#5E7F6A;--las:#4A6E52;
+  --surface:#F7F3E8;--card:#FFFFFF;--sunken:#F1ECDD;--tile:#EDE6D6;
+  --text:#173A2A;--text-2:#4A6E52;--muted:#56695B;--border:#CFDBD1;--hair:#DDD6C4;
+  --ok:#2F5A33;--ok-bg:#E4ECE5;--err:#8F2F22;--err-bg:#F3D9D2;
+  --d-surface:#173A2A;--d-card:#1D4332;--d-border:#34563D;--d-text-2:#D6D9BF;--d-muted:#B3BA97;
+  --ink:#5E7F6A;
+  --r-field:8px;--r-input:14px;--r-card:22px;
+  --font:"Hanken Grotesk",Arial,sans-serif;
+  --maxw:1240px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--kosc);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.55;font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+.label{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.h-display{font-size:clamp(44px,6.4vw,92px);font-weight:800;letter-spacing:-.05em;line-height:.98;margin:0;text-wrap:balance}
+.h-sec{font-size:clamp(34px,4.4vw,62px);font-weight:800;letter-spacing:-.045em;line-height:1.02;margin:0;text-wrap:balance}
+.h-3{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:0}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--text-2);margin:0;text-wrap:pretty;max-width:38em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--bursztyn);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--kosc);padding:10px 16px;border-radius:999px;z-index:100}
+.skip:focus{left:16px}
+
+/* przyciski */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease)}
+.btn-primary{background:var(--zielen);color:var(--krem)}
+.btn-primary:hover{background:var(--butelka)}
+.btn-krem{background:var(--krem);color:var(--butelka)}
+.btn-krem:hover{background:#fff}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-link{min-height:44px;padding:0 4px;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.btn svg{width:18px;height:18px}
+
+/* rycina jako maska: kolor z tokenu, kształt z pliku */
+.ryc{background:var(--ink);-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+figure{margin:0}
+figcaption,.caption{font-size:13px;line-height:1.45;color:var(--muted)}
+figcaption b,.caption b{color:var(--text);font-weight:700}
+
+/* nawigacja */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;height:72px;display:flex;align-items:center;transition:background-color .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease);color:var(--krem)}
+.nav .wrap{display:flex;align-items:center;gap:32px;width:100%;max-width:1400px}
+.nav-logo{height:40px;width:auto;flex:none}
+.nav-logo .on-light{display:none}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0 auto 0 24px;padding:0}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;opacity:.86}
+.nav ul a:hover{opacity:1}
+.nav-right{display:flex;align-items:center;gap:8px;margin-left:auto}
+.nav-right .btn{min-height:44px;padding:0 20px;font-size:15px}
+.nav .btn-nav{background:var(--krem);color:var(--butelka)}
+.nav.light{background:rgba(247,243,232,.96);color:var(--butelka);box-shadow:0 1px 0 var(--hair)}
+.nav.light .btn-nav{background:var(--zielen);color:var(--krem)}
+.nav.light .nav-logo .on-dark{display:none}
+.nav.light .nav-logo .on-light{display:block}
+@media (max-width:900px){.nav ul{display:none}.nav-right .login{display:none}}
+</style>
+</head>

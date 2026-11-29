@@ -1,0 +1,329 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER05-001
+
+Sonda periodontologiczna WHO różni się od sondy kalibrowanej co 1 mm tym, że:
+
+A. wymaga stosowania mniejszej siły nacisku, wynoszącej zaledwie 0,1 N
+B. pozwala dodatkowo zmierzyć szerokość strefy dziąsła właściwego oraz wymiary recesji
+C. ma podziałkę jednostajną, dzięki czemu jej odczyty wyraża się bezpośrednio w milimetrach
+D. jest wykonana z tworzywa sztucznego lub grafitu, dzięki czemu nie rysuje tytanowej powierzchni wszczepu
+E. ma kulkę 0,5 mm oraz odcinek jasny 3 mm i czarny 2 mm
+
+### PER05-002
+
+Oceń poprawność stwierdzeń dotyczących badania przesiewowego przyzębia sondą WHO:
+
+1) Sondę WHO zakończono kulką o średnicy 1 mm.
+2) Kod 3 odpowiada obecności kieszonek o głębokości od 3,5 do 5,5 mm.
+3) Czarny odcinek wyskalowania sondy WHO ma długość 3 mm.
+4) Sondę WHO opracowano przede wszystkim na potrzeby zabiegów chirurgicznych.
+5) Kod 4 przypisuje się kieszonkom o głębokości co najmniej 6 mm.
+
+A. 2 i 5
+B. 2, 3, 4 i 5
+C. 1 i 2
+D. 4 i 5
+E. tylko 3
+
+### PER05-003
+
+Wskaż prawidłowe stwierdzenie dotyczące sondowania tkanek okołowszczepowych:
+
+A. stosuje się sondy stalowe, ponieważ tworzywa sztuczne zniekształcają odczyt głębokości
+B. sondowanie wszczepów wykonuje się siłą co najmniej 1 N, aby pokonać opór tkanek
+C. używa się sond plastikowych lub grafitowych, aby nie zarysować tytanowej powierzchni
+D. tkanek okołowszczepowych się nie sonduje, ponieważ brak wokół nich przyczepu łącznotkankowego
+E. stan tkanek wokół wszczepu ocenia się na podstawie samego zdjęcia rentgenowskiego
+
+### PER05-004
+
+Siła nacisku stosowana podczas sondowania kieszonek oraz sposób jej kalibracji:
+
+A. wynosi 0,25 N, a kalibracji dokonuje się przez nacisk sondy na błonę śluzową policzka
+B. wynosi 2,5 N, a punktem odniesienia jest zblednięcie płytki paznokciowej pod sondą
+C. wynosi 0,25 N, a granicą kalibracji jest pojawienie się wyraźnego bólu opuszki palca
+D. wynosi 1 N, a kalibracji dokonuje się umieszczając zakończenie sondy między opuszką palca a paznokciem
+E. wynosi 0,25 N, a kalibracji służy nacisk sondy na płytkę paznokciową aż do zblednięcia
+
+### PER05-005
+
+U pacjenta wskaźnik PCR według O'Leary'ego wynosi 26%, a wskaźnik API według Langego 22%. Stan higieny jamy ustnej należy określić jako:
+
+A. higienę bardzo dobrą według obu wskaźników
+B. higienę dobrą według PCR i nieprawidłową według API
+C. higienę nieprawidłową według obu wskaźników
+D. higienę dobrą według PCR i prawidłową według API
+E. higienę bardzo dobrą według PCR i prawidłową według API
+
+### PER05-006
+
+Oceń poprawność stwierdzeń dotyczących wskaźnika API według Langego:
+
+1) W I ćwiartce uzębienia ocenia się powierzchnie interproksymalne od strony przedsionka.
+2) W IV ćwiartce uzębienia ocenia się powierzchnie interproksymalne od strony przedsionka.
+3) Pomija się pomiar na dystalnej powierzchni ostatnich zębów trzonowych.
+4) Wartość wskaźnika do 15% świadczy o prawidłowej higienie jamy ustnej.
+5) Wskaźnik obejmuje wszystkie powierzchnie zębów, także policzkowe i językowe.
+
+A. tylko 3
+B. 3, 4 i 5
+C. 1, 2 i 3
+D. 1, 3 i 4
+E. 1 i 5
+
+### PER05-007
+
+Wskaż prawidłowy sposób oznaczania wskaźnika krwawienia przy zgłębnikowaniu:
+
+A. odczyt prowadzi się po 10-15 s, a nasilenie krwawienia stopniuje się w czterostopniowej skali
+B. sondę wprowadza się do kieszonki, a obecność krwawienia odnotowuje się po 10-15 s
+C. krwawienie ocenia się w 6 punktach wokół zęba, a odczyt wykonuje się po 60 s
+D. pomiar wykonuje się siłą 1 N, a wynik podaje jako średnią dla całego uzębienia
+E. krwawienie rejestruje się na powierzchniach interproksymalnych zębów bocznych
+
+### PER05-008
+
+Które przyporządkowanie wartości wskaźnika BoP do stanu przyzębia jest prawidłowe?
+
+A. BoP poniżej 30% wskazuje na brak aktywnego zapalenia, a powyżej 30% na postać zlokalizowaną
+B. BoP poniżej 10% świadczy o postaci zlokalizowanej, a od 10 do 30% o chorobie uogólnionej
+C. BoP poniżej 10% oznacza brak aktywnego zapalenia, a powyżej 30% ogólną chorobę przyzębia
+D. BoP od 10 do 30% oznacza zdrowe przyzębie, a powyżej 30% postać zlokalizowaną choroby
+E. BoP powyżej 10% oznacza chorobę ogólną, a wartości niższe postać zlokalizowaną choroby
+
+### PER05-009
+
+U 46-letniego pacjenta zgłaszającego krwawienie dziąseł głębokość pomiarowa kieszonek przy kilku zębach trzonowych wynosi 6 mm. Dalsze postępowanie polega na:
+
+A. skierowaniu chorego na specjalistyczną konsultację i leczenie periodontologiczne
+B. powtórzeniu pomiaru za rok, ponieważ taka wartość mieści się w normie
+C. ograniczeniu się do instruktażu higieny i kontroli po sześciu miesiącach
+D. wykonaniu ekstrakcji zębów z pogłębionymi kieszonkami przyzębnymi
+E. leczeniu chirurgicznym w gabinecie ogólnostomatologicznym bez dalszej diagnostyki
+
+### PER05-010
+
+Pomiarów parametrów periodontologicznych przy pojedynczym zębie dokonuje się w:
+
+A. czterech lub sześciu miejscach wokół zęba
+B. dwóch lub czterech miejscach wokół zęba
+C. czterech miejscach rozmieszczonych od strony przedsionka
+D. pięciu lub siedmiu miejscach wokół zęba
+E. sześciu lub ośmiu miejscach wokół zęba
+
+### PER05-011
+
+Pogłębienie kieszonki dziąsłowej w przebiegu zapalenia dziąseł wynika z:
+
+A. dowierzchołkowej migracji przyczepu łącznotkankowego wzdłuż powierzchni korzenia
+B. obrzęku, rozpulchnienia lub rozrostu tkanek dziąsła przy zachowanym przyczepie
+C. poziomej resorpcji brzegu kostnego wyrostka zębodołowego przy zębach bocznych
+D. przemieszczenia połączenia szkliwno-cementowego w kierunku wierzchołka korzenia
+E. utraty przyczepu klinicznego wynoszącej co najmniej 2 mm w okolicy szyjki zęba
+
+### PER05-012
+
+U pacjenta z zapaleniem dziąseł głębokość pomiarowa przy zębie 36 wynosi 4 mm, a dno kieszonki znajduje się na poziomie połączenia szkliwno-cementowego. Rozpoznanie brzmi:
+
+A. szczelina dziąsłowa o prawidłowej głębokości
+B. kieszonka przyzębna nadzębodołowa z poziomym ubytkiem kości
+C. kieszonka dziąsłowa, czyli kieszonka rzekoma
+D. kieszonka przyzębna podzębodołowa z pionowym ubytkiem kości
+E. recesja dziąsła z utratą przyczepu klinicznego
+
+### PER05-013
+
+Różnica między kieszonką nadzębodołową a podzębodołową polega na tym, że:
+
+A. kieszonce nadzębodołowej towarzyszy pionowy ubytek kostny, a podzębodołowej poziomy
+B. kieszonka nadzębodołowa powstaje w zapaleniu dziąseł, a podzębodołowa w zapaleniu przyzębia
+C. kieszonce nadzębodołowej odpowiada pozioma utrata kości, a podzębodołowej pionowy ubytek
+D. w kieszonce nadzębodołowej dno leży powyżej CEJ, a w podzębodołowej poniżej CEJ
+E. kieszonka nadzębodołowa nie przekracza 3 mm głębokości, a podzębodołowa jest głębsza
+
+### PER05-014
+
+Oceń poprawność stwierdzeń dotyczących klasyfikacji recesji dziąsłowych według Cairo:
+
+1) Klasyfikacja opiera się na szerokości strefy dziąsła właściwego przy recesji.
+2) Recesja RT2 oznacza brak utraty tkanek w przestrzeniach międzyzębowych.
+3) W RT3 utrata przyczepu w przestrzeniach międzyzębowych przewyższa utratę na powierzchni wargowej.
+4) Przy utracie przyczepu po obu stronach zęba przyjmuje się stronę z większą utratą.
+5) Klasyfikacja wyróżnia pięć klas recesji.
+
+A. 3 i 4
+B. tylko 2
+C. 1 i 3
+D. 2 i 3
+E. 3, 4 i 5
+
+### PER05-015
+
+Który opis odpowiada ocenie ruchomości zębów według Halla?
+
+A. wychylenie do 1 mm to 2. stopień, a od 1 do 2 mm 3. stopień ruchomości
+B. wychylenie do 0,2 mm to 1. stopień, a powyżej 0,2 mm 2. stopień ruchomości
+C. ruchomość zęba obserwowana w więcej niż jednej płaszczyźnie odpowiada dopiero 2. stopniowi
+D. wychylenie od 1 do 2 mm to 1. stopień, a powyżej 2 mm 2. stopień ruchomości
+E. wychylenie wargowo-językowe 1 mm to 1. stopień, a od 1 do 2 mm 2. stopień
+
+### PER05-016
+
+U pacjenta po leczeniu zapalenia przyzębia stwierdza się zredukowane, lecz zdrowe przyzębie oraz nieposzerzoną szparę ozębnej przy zwiększonej ruchomości siekaczy. Taką ruchomość należy uznać za:
+
+A. objaw wtórnego urazu zgryzowego wymagający natychmiastowej korekty zwarcia
+B. wskazanie do usunięcia zębów o wzmożonej ruchomości
+C. cechę świadczącą o nawrocie zapalenia przyzębia
+D. fizjologiczną ruchomość zaadaptowaną do zredukowanych tkanek podporowych
+E. następstwo poszerzenia przestrzeni ozębnowej pod wpływem nadmiernych sił
+
+### PER05-017
+
+Oceń poprawność stwierdzeń dotyczących badania odsłonięcia furkacji:
+
+1) Penetracja sondy do 1/3 szerokości korony odpowiada I stopniowi furkacji.
+2) Penetracja przekraczająca 2/3 szerokości korony odpowiada III stopniowi furkacji.
+3) Obnażenie furkacji położone poddziąsłowo rokuje lepiej niż naddziąsłowe.
+4) Parametr ten ocenia się również przy zębach jednokorzeniowych.
+5) Przy użyciu sondy Nabersa stopniom furkacji odpowiadają odczyty 3, 6 i 9 mm.
+
+A. 1, 2 i 5
+B. 3 i 5
+C. 1, 3 i 5
+D. tylko 5
+E. 1, 2 i 4
+
+### PER05-018
+
+Oceń poprawność stwierdzeń dotyczących klasyfikacji furkacji według Tarnowa i Fletchera:
+
+1) Klasyfikacja uzupełnia poziomą ocenę furkacji o wymiar pionowy utraty kości.
+2) Pomiarów dokonuje się od brzegu dziąsła w kierunku wierzchołka korzenia.
+3) Wyróżnia się w niej cztery podklasy.
+4) Podklasa B obejmuje ubytek kości od 4 do 6 mm.
+5) Podklasa C obejmuje ubytek kości wynoszący 7 mm lub więcej.
+
+A. 1, 2 i 5
+B. 3, 4 i 5
+C. 1 i 4
+D. 1, 4 i 5
+E. 1, 3, 4 i 5
+
+### PER05-019
+
+Oceń poprawność stwierdzeń dotyczących urazu zgryzowego:
+
+1) Uraz pierwotny polega na działaniu sił fizjologicznych na zredukowane przyzębie.
+2) W urazie wtórnym siły fizjologiczne uszkadzają zredukowane tkanki przyzębia.
+3) W urazie pierwotnym nadmierne siły działają na ząb o zdrowym przyzębiu.
+4) Siły ortodontyczne wytwarzają w ozębnej strefę kompresji i strefę rozciągania.
+5) Zwiększona ruchomość zęba stanowi samodzielny objaw choroby przyzębia.
+
+A. 1, 2 i 4
+B. 2, 3 i 5
+C. 2, 3, 4 i 5
+D. 3 i 4
+E. 2, 3 i 4
+
+### PER05-020
+
+Który czynnik ryzyka chorób przyzębia zalicza się do niemodyfikowalnych?
+
+A. przewlekle podwyższony poziom stresu psychicznego
+B. niski status społeczny badanej osoby
+C. skład bakteryjnej mikroflory biofilmu nazębnego
+D. wiek pacjenta w chwili badania
+E. nasilone palenie tytoniu utrzymujące się od wielu lat
+
+### PER05-021
+
+Wskaż prawidłowe przyporządkowanie utraty kości do stadium zapalenia przyzębia:
+
+A. stadium I odpowiada utracie kości nieprzekraczającej 30%
+B. stadium II odpowiada utracie kości sięgającej połowy długości korzenia
+C. stadium III i IV odpowiadają utracie kości mieszczącej się w granicach 15% długości korzenia
+D. stadium I odpowiada utracie kości przekraczającej 1/3 dokoronowej długości korzenia
+E. stadium II odpowiada utracie od 15% do 1/3 dokoronowej długości korzenia
+
+### PER05-022
+
+Wskaźnik BL/wiek a stopień progresji zapalenia przyzębia:
+
+A. stopień A odpowiada wartości ilorazu zawartej w przedziale od 0,25 do 1,0
+B. stopień B odpowiada wartości ilorazu przekraczającej 1,0
+C. stopień C odpowiada wartości ilorazu przekraczającej 1,0
+D. stopień C odpowiada wartości ilorazu mniejszej niż 0,25
+E. stopień B odpowiada wartości ilorazu mniejszej niż 0,25
+
+### PER05-023
+
+Który zestaw danych opisuje prawidłowy obraz radiologiczny przyzębia i zasady jego dokumentowania?
+
+A. odległość AC-CEJ 2 mm, pantomogram co 2-3 lata, status z 4 do 6 zdjęć
+B. odległość AC-CEJ 2 mm, pantomogram co 2-3 lata, status z 10 do 14 zdjęć
+C. odległość AC-CEJ wynosząca aż 5 mm, pantomogram co 2-3 lata, status z 10 do 14 zdjęć
+D. odległość AC-CEJ 2 mm, pantomogram co 10 lat, status z 10 do 14 zdjęć
+E. odległość AC-CEJ 2 mm, pantomogram co 2-3 lata, status z 18 do 24 zdjęć
+
+### PER05-024
+
+Oceń poprawność stwierdzeń dotyczących badania tkanek miękkich przyzębia:
+
+1) Placek wyróżnił cztery typy przyczepu wędzidełek, w tym penetrujący brodawkę.
+2) Triadę objawów w teście pociągania tworzą zblednięcie, pociąganie i odrywanie dziąsła brzeżnego.
+3) Szczelina Stillmana przebiega wzdłuż długiej osi zęba.
+4) Feston MacCalla powstaje najczęściej w następstwie nieprawidłowego szczotkowania zębów.
+5) Test pociągania wykonuje się przy zębach, które ukończyły fazę erupcyjną.
+
+A. 1, 2, 3 i 4
+B. 1, 2, 3 i 5
+C. tylko 5
+D. 1, 2 i 5
+E. 2, 3, 4 i 5
+
+### PER05-025
+
+Oceń poprawność stwierdzeń dotyczących algorytmów diagnostycznych Europejskiej Federacji Periodontologii:
+
+1) Algorytmy te opracowano w postaci drzew decyzyjnych.
+2) Wartość BoP przekraczająca 10% pozwala rozpoznać obecność stanu zapalnego.
+3) Ustalanie stadium rozpoczyna się od oceny stopnia progresji choroby.
+4) Postać uogólnioną rozpoznaje się, gdy zmiany dotyczą mniej niż 30% zębów.
+5) Pierwszym etapem diagnostycznym jest ocena ruchomości zębów.
+
+A. tylko 3
+B. 1, 2 i 5
+C. 2 i 3
+D. 1 i 2
+E. 1 i 4

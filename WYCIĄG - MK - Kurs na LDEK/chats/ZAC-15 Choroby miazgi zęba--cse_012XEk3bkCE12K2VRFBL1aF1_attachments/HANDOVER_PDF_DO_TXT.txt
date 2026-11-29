@@ -1,0 +1,188 @@
+HANDOVER — PDF → CZYSTY TXT
+Projekt: transkrypcja rozdziałów stomatologicznych z PDF do czystych plików TXT
+
+CEL
+Przerabiać kolejne załączone PDF-y na czytelne pliki TXT, zachowując pełną treść merytoryczną źródła i maksymalną wierność. Nie streszczać. Nie uzupełniać wiedzą własną. Nie poprawiać autora merytorycznie.
+
+NAJWAŻNIEJSZA ZASADA
+PDF jest źródłem nadrzędnym i zamkniętym.
+
+Nie wolno:
+- streszczać,
+- parafrazować,
+- upraszczać,
+- rozwijać treści,
+- dopisywać informacji,
+- poprawiać merytorycznie autora,
+- rekonstruować brakujących fragmentów z wiedzy własnej,
+- zgadywać nieczytelnych wartości,
+- zmieniać liczb, jednostek, stężeń, dawek, dat, nazw własnych, nazw preparatów i klasyfikacji.
+
+Jeżeli czegoś nie da się pewnie odczytać — nie zgadywać.
+
+FORMAT OUTPUTU
+Każdy wynik ma być osobnym plikiem TXT.
+
+Nazwa pliku ma ZAWSZE zaczynać się od numeru rozdziału z PDF, np.:
+17_Leczenie_endodontyczne_CZYSTY_TEKST.txt
+18_Izolacja_pola_operacyjnego_CZYSTY_TEKST.txt
+23_Wybielanie_przebarwionych_zebow_CZYSTY_TEKST.txt
+
+Używać prostych nazw bez polskich znaków w nazwie pliku, ale treść TXT ma zachowywać polskie znaki.
+
+CO ZACHOWYWAĆ
+Zachować całą merytoryczną treść tekstową dokumentu, w tym:
+- tytuł rozdziału,
+- autora/autorów,
+- śródtytuły,
+- podrozdziały,
+- listy,
+- numerację,
+- klasyfikacje,
+- wszystkie liczby,
+- wszystkie jednostki,
+- zakresy liczbowe,
+- stężenia,
+- dawki,
+- czasy,
+- daty,
+- wartości procentowe,
+- nazwy preparatów,
+- nazwy bakterii,
+- łacinę,
+- skróty,
+- wzory,
+- tabele zawierające treść merytoryczną.
+
+RYCINY
+Ryciny są do usunięcia.
+
+Usuwać:
+- same obrazy,
+- schematy,
+- zdjęcia kliniczne,
+- zdjęcia RTG,
+- podpisy typu „Rycina 20.1...” / „Ryc. 14.3...”.
+
+Jeżeli tekst główny odwołuje się do ryciny, np. „(ryc. 20.4)”, można pozostawić takie odwołanie w zdaniu, jeśli jest częścią tekstu autora.
+Nie przepisywać jednak samych podpisów rycin.
+
+TABELE
+Tabele są treścią merytoryczną i trzeba je zachowywać.
+
+Jeżeli tabela jest poprawnie dostępna w warstwie tekstowej PDF:
+- przepisać ją do czytelnej formy tekstowej.
+
+Jeżeli tabela jest obrazem lub warstwa tekstowa rozrzuca kolumny:
+- obejrzeć render strony,
+- ręcznie przepisać tabelę,
+- zachować dokładnie liczby, jednostki, nazwy i kolejność,
+- nie „naprawiać” danych według wiedzy medycznej.
+
+Preferowany format tabeli w TXT:
+Kolumna 1 | Kolumna 2 | Kolumna 3
+
+Każdy wiersz w osobnej linii.
+
+WZORY
+Jeżeli wzór nie występuje poprawnie w warstwie tekstowej PDF:
+- sprawdzić obraz strony,
+- przepisać wzór ręcznie,
+- zachować dokładne symbole, liczby i znaczenie.
+
+CZYSZCZENIE TEKSTU
+TXT ma mieć językowy sens i być wygodny do dalszego użycia.
+
+Wolno poprawiać WYŁĄCZNIE techniczne artefakty ekstrakcji PDF, np.:
+- „okr es” → „okres”,
+- „R TG” → „RTG”,
+- „glass￾jonomerowy” → „glass-jonomerowy”,
+- słowo przecięte na końcu wiersza: „korze-\nniowy” → „korzeniowy”,
+- rozstrzelone wyrazy wynikające ze składu strony.
+
+Nie wolno poprawiać:
+- stylu autora,
+- niezręcznych zdań autora,
+- starszej terminologii,
+- błędów merytorycznych autora,
+- nietypowych wartości tylko dlatego, że „wydają się błędne”.
+
+REFLOW / FORMATOWANIE
+PDF-y często mają tekst łamany co szerokość strony.
+
+Należy:
+- sklejać zwykłe linie akapitów w pełne zdania,
+- zachowywać osobno nagłówki,
+- zachowywać listy,
+- zachowywać numerację,
+- zachowywać tabele,
+- nie sklejać nagłówka z poprzednim akapitem,
+- nie rozcinać zdań losowo.
+
+Docelowy TXT ma wyglądać jak normalny tekst książki, a nie surowy dump z PDF.
+
+WAŻNE: NIE PRZESADZAĆ Z AUTOMATYCZNYM REFLOW
+Automatyczne regexy potrafią połknąć nagłówek albo fragment treści.
+Przy dłuższych PDF-ach lepiej:
+1. wyciągnąć tekst strona po stronie lub blokami,
+2. usuwać podpisy rycin ostrożnie,
+3. zachować granice bloków,
+4. dopiero potem składać łamane linie.
+
+KONTROLA JAKOŚCI
+Po wygenerowaniu TXT zrobić sanity check.
+
+Sprawdzić:
+- czy numer i tytuł rozdziału są obecne,
+- czy końcowe sekcje rozdziału są obecne,
+- czy żaden większy podrozdział nie zniknął,
+- czy nie zostały podpisy rycin,
+- czy tabele są obecne,
+- czy kluczowe liczby nie zniknęły,
+- czy zakresy typu 3–5, 25–38%, 1,5–2 mm nie zostały rozbite,
+- czy jednostki typu mm, ml, mg/kg, ppm, %, °C są zachowane.
+
+Przy materiałach mocno liczbowych warto sprawdzić ręcznie kilka/kilkanaście najbardziej podatnych wartości ze źródłem.
+
+NIE HALUCYNOWAĆ
+Jeżeli tabela, wzór albo fragment nie jest dostępny w warstwie tekstowej:
+- najpierw obejrzeć stronę jako obraz,
+- dopiero potem przepisać.
+
+Nigdy nie wpisywać wartości z pamięci.
+
+PRACA Z DUŻYMI PDF-AMI
+Można robić cały plik naraz, jeśli ekstrakcja jest stabilna.
+
+Jeżeli PDF jest bardzo duży lub trudny:
+- można podzielić pracę na 3–5 partów,
+- PART ma kończyć się na granicy podrozdziału/sekcji,
+- NIE kończyć partu w połowie zdania lub akapitu,
+- finalnie można scalić do jednego TXT.
+
+STANDARD PRACY UŻYTKOWNIKA
+Użytkownik chce:
+- szybko,
+- bez zbędnego gadania,
+- wiernie,
+- czysty TXT,
+- ryciny do wywalenia,
+- tabele i liczby zachowane,
+- numer rozdziału na początku nazwy pliku.
+
+PO WYKONANIU
+W odpowiedzi wystarczy krótko napisać:
+- numer i tytuł rozdziału,
+- liczbę stron,
+- że zachowano tekst/liczby/tabele,
+- że ryciny usunięto,
+- link do TXT.
+
+Nie trzeba robić długiego streszczenia zawartości.
+
+PRZYKŁADOWY KOMUNIKAT
+„Gotowe. Rozdział 23 — 16 stron. Zachowałem pełny tekst merytoryczny, liczby, stężenia i procedury; ryciny oraz podpisy rycin usunięte. [link do TXT]”
+
+ZASADA KOŃCOWA
+Najważniejsza jest wierność źródłu.
+Lepiej zachować dziwne sformułowanie autora niż „ładnie poprawić” treść i wprowadzić błąd.

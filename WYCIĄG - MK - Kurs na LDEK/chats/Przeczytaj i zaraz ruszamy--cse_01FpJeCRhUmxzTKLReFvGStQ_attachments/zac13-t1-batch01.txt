@@ -1,0 +1,597 @@
+ID: ZAC13-001
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących warunków prawidłowego diagnozowania zmian próchnicowych:
+
+1) Rozpoznanie próchnicy wymaga dobrego oświetlenia oraz suchego i czystego zęba, dlatego przed diagnozą usuwa się złogi płytki i kamienia.
+2) Użycie ostrego zgłębnika zwiększa czułość diagnostyczną wizualnej oceny wczesnych zmian próchnicowych.
+3) Haczenie zgłębnika w bruździe zawsze świadczy o obecności zmiany próchnicowej.
+4) Do potwierdzenia podejrzanej zmiany zaleca się energiczne przesuwanie ostrego zgłębnika z wyczuwalnym naciskiem.
+5) Podczas badania uzębienia należy szczególnie dokładnie oceniać powierzchnie żujące oraz powierzchnie gładkie wolne i styczne.
+
+A. 1 i 5
+B. 1, 2, 4 i 5
+C. 2, 3 i 5
+D. 1 i 3
+E. 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Prawidłowa diagnostyka próchnicy zaczyna się od dobrego oświetlenia oraz suchego, oczyszczonego z płytki i kamienia zęba, a szczególną uwagę zwraca się na powierzchnie żujące oraz gładkie wolne i styczne, czyli miejsca najczęściej zajmowane przez proces próchnicowy. Stosowanie ostrego zgłębnika nie zwiększa czułości oceny wizualnej, a samo „haczenie” w bruździe nie zawsze świadczy o zmianie, bo mogą je powodować naturalne szczegóły morfologiczne zęba. Energiczne, naciskowe posługiwanie się ostrym narzędziem jest wręcz szkodliwe, dlatego zaleca się jego unikanie na rzecz tępego zgłębnika zakończonego kuleczką, używanego bez nacisku.
+
+PROJEKT:
+encja: warunki prawidłowego badania oraz rola (i ograniczenia) zgłębnika w diagnostyce próchnicy
+dowód: [13.2] "Rozpoznanie próchnicy wymaga dobrego oświetlenia, suchego i czystego zęba. Przed diagnozą należy zatem usunąć złogi płytki i kamienia."
+prawda: 1, 5
+fałsz: 2 — [13.2] "Wykazano, że użycie go nie zwiększa czułości diagnostycznej wizualnej oceny wczesnych zmian próchnicowych."; 3 — [13.2] "„Haczenie” zgłębnika nie zawsze świadczy o obecności zmiany, gdyż mogą je powodować naturalne szczegóły morfologiczne zęba."; 4 — [13.2] "zaleca się zrezygnowanie ze stosowania tego narzędzia podczas badania diagnostycznego lub zastąpienie go zgłębnikiem (sondą) z kuleczką używaną bez nacisku"
+A: KLUCZ
+B: mutacja=dodanie pozycji 2, 4 | kotwica=stwierdzenia 2 i 4 brzmią wiarygodnie, bo dotyczą roli zgłębnika w potwierdzaniu zmiany | granica=[13.2] użycie ostrego zgłębnika nie zwiększa czułości i nie powinno się go stosować z naciskiem
+C: mutacja=podmiana pozycji 1 na 2, 3 | kotwica=stwierdzenia 2 i 3 brzmią wiarygodnie, bo nawiązują do tradycyjnej roli zgłębnika w diagnostyce | granica=[13.2] żadne z nich nie jest prawdziwe wobec współczesnych zaleceń
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo haczenie kojarzy się intuicyjnie ze zmianą próchnicową | granica=[13.2] haczenie nie zawsze świadczy o zmianie
+E: mutacja=podmiana pozycji 1 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo sugeruje dokładniejsze badanie | granica=[13.2] energiczne, naciskowe stosowanie ostrego zgłębnika jest szkodliwe, nie zalecane
+
+---
+ID: ZAC13-002
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Głównym mechanizmem, przez który użycie ostrego zgłębnika z naciskiem szkodzi początkowej zmianie próchnicowej, jest to, że:
+
+A. nieodwracalnie niszczy warstwę powierzchniową zmiany, przekształcając ją w zmianę z nieodwracalnym ubytkiem szkliwa
+B. przejściowo odwapnia warstwę powierzchniową, którą ślina samoistnie remineralizuje w ciągu kilku godzin
+C. powoduje wyłącznie subiektywny dyskomfort pacjenta, bez żadnego wpływu na strukturę szkliwa
+D. przyspiesza wytwarzanie warstwy wtórnej, ochronnej zębiny pod badaną powierzchnią
+E. zwiększa miejscowe wydzielanie śliny, co maskuje rzeczywisty zasięg zmiany
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Ostry zgłębnik użyty nawet z niewielką siłą może odłamać porowatą, ale wciąż zmineralizowaną warstwę powierzchniową początkowej zmiany, zamieniając odwracalną jeszcze demineralizację w trwały ubytek szkliwa. Dodatkowo to samo narzędzie przenosi kariogenne bakterie między badanymi powierzchniami, przyczyniając się do rozszerzania procesu próchnicowego. Uszkodzenie ma charakter mechaniczny i strukturalny, a nie tylko subiektywny czy odwracalny w krótkim czasie.
+
+PROJEKT:
+encja: mechanizm szkodliwości ostrego zgłębnika stosowanego z naciskiem wobec początkowej zmiany próchnicowej
+dowód: [13.2] "Użyty nawet z niewielką siłą może zniszczyć warstwę powierzchniową w początkowej zmianie próchnicowej i przekształcić ją w zmianę z nieodwracalnym ubytkiem szkliwa."
+A: KLUCZ
+B: mutacja=podmiana mechanizmu na odwracalne odwapnienie | kotwica=odwapnienie brzmi wiarygodnie, bo próchnica rzeczywiście zaczyna się od demineralizacji | granica=[13.2] efekt zgłębnikowania jest opisany jako nieodwracalny ubytek szkliwa, nie przejściowe odwapnienie
+C: mutacja=zaprzeczenie wpływu strukturalnego | kotwica=ograniczenie skutku do dyskomfortu brzmi ostrożnie i bezpiecznie | granica=[13.2] narzędzie fizycznie niszczy warstwę powierzchniową zmiany
+D: mutacja=podmiana skutku na wytwarzanie zębiny ochronnej | kotwica=zębina wtórna jest realnym mechanizmem obronnym zęba, więc brzmi wiarygodnie w innym kontekście | granica=[13.2] opisany skutek to zniszczenie warstwy powierzchniowej, nie stymulacja odontoblastów
+E: mutacja=podmiana skutku na wydzielanie śliny | kotwica=ślina rzeczywiście odgrywa rolę ochronną w jamie ustnej | granica=[13.2] mechanizm szkodliwości dotyczy bezpośredniego uszkodzenia szkliwa, nie wydzielania śliny
+
+---
+ID: ZAC13-003
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Grubość warstwy szkliwa w obrębie dołków i bruzd, przyjmowana w kryteriach ICDAS II przy interpretacji wyniku badania zgłębnikiem zakończonym kuleczką, wynosi:
+
+A. 0,1–0,3 mm
+B. 1,5–2 mm
+C. 0,5–1 mm
+D. 2–3 mm
+E. mniej niż 0,1 mm, co odpowiada głębokości wyłącznie podpowierzchniowej strefy demineralizacji, nieobjętej jeszcze żadnym ubytkiem struktury szkliwa
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kryteria ICDAS II dla kodu 5 wiążą wynik badania zgłębnikiem z kuleczką z rzeczywistą grubością szkliwa w dołkach i bruzdach — jeśli kuleczka wchodzi w ubytek, który w opinii badającego sięga zębiny, ma to znaczenie diagnostyczne właśnie dlatego, że warstwa szkliwa w tym miejscu jest stosunkowo cienka. Przyjęty zakres pozwala odróżnić ubytek ograniczony do szkliwa od ubytku sięgającego już do zębiny.
+
+PROJEKT:
+encja: przyjęta w ICDAS II grubość szkliwa w dołkach i bruzdach jako punkt odniesienia przy interpretacji badania zgłębnikiem
+dowód: [13.5] "w dołkach i szczelinach grubość szkliwa wynosi 0,5–1 mm"
+A: mutacja=podmiana wartości na mniejszy zakres sąsiedni | kotwica=wartość rzędu dziesiątych milimetra brzmi wiarygodnie jako „cienka” warstwa szkliwa | granica=[13.5] przyjęty zakres to 0,5–1 mm, nie 0,1–0,3 mm
+B: mutacja=podmiana wartości na większy zakres sąsiedni | kotwica=wartość rzędu 1,5–2 mm mieści się w intuicyjnym wyobrażeniu grubości szkliwa na powierzchni żującej | granica=[13.5] przyjęty zakres to 0,5–1 mm, nie 1,5–2 mm
+C: KLUCZ
+D: mutacja=podmiana wartości na jeszcze większy zakres | kotwica=2–3 mm bywa podawane jako maksymalna grubość szkliwa na guzkach zębów trzonowych, więc brzmi znajomo | granica=[13.5] w kontekście dołków i bruzd przyjęty zakres to 0,5–1 mm
+E: mutacja=podmiana wartości na skrajnie małą, z rozbudowanym uzasadnieniem | kotwica=powiązanie z demineralizacją podpowierzchniową brzmi fachowo i wiarygodnie | granica=[13.5] przyjęty zakres to 0,5–1 mm, nie ułamek dziesiątej milimetra
+
+---
+ID: ZAC13-004
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym zestawieniem kontrastującym rozpoznanie jakościowe i ilościowe zmian próchnicowych jest stwierdzenie, że:
+
+A. rozpoznanie jakościowe opiera się na subiektywnej ocenie barwy, tekstury i głębokości zmiany, natomiast rozpoznanie ilościowe opiera się na wartości liczbowej wyrażającej ciężkość choroby
+B. rozpoznanie ilościowe zapewnia obiektywny pomiar, podczas gdy samo rozpoznanie jakościowe go nie zapewnia
+C. rozpoznanie jakościowe wykorzystuje wyłącznie metody elektryczne, a rozpoznanie ilościowe wyłącznie metody radiologiczne
+D. rozpoznanie jakościowe szacuje ciężkość objawów w sposób opisowy, a rozpoznanie ilościowe wyraża ją liczbowo
+E. to, czy uzyskane rozpoznanie będzie miało charakter jakościowy czy ilościowy, zależy od zastosowanej metody diagnostycznej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rozpoznanie jakościowe jest oparte na subiektywnej ocenie wizualnej barwy, tekstury powierzchni i głębokości zmiany — szacuje ciężkość objawów opisowo, ale nie zapewnia obiektywnego pomiaru. Rozpoznanie ilościowe opiera się natomiast na wartości liczbowej wyrażającej ciężkość choroby, a o tym, który typ rozpoznania zostanie uzyskany, decyduje zastosowana metoda diagnostyczna. Przypisanie metod elektrycznych wyłącznie do rozpoznania jakościowego, a radiologicznych wyłącznie do ilościowego, odwraca faktyczny podział — metody elektryczne (np. pomiar oporności czy impedancji) należą do metod ilościowych, a metoda radiologiczna konwencjonalna jest metodą jakościową.
+
+PROJEKT:
+encja: kontrast między rozpoznaniem jakościowym a ilościowym zmian próchnicowych oraz przynależność poszczególnych metod do obu kategorii
+dowód: [13.3] "Rozpoznanie jakościowe, które jest oparte subiektywnej wizualnej ocenie barwy, tekstury powierzchni i głębokości zmiany, szacuje ciężkość objawów, lecz nie zapewnia obiektywnego pomiaru, natomiast rozpoznanie ilościowe jest oparte na wartości liczbowej (pomiarze) wyrażającej ciężkość choroby."
+A: mutacja=poprawny opis podstawowego kontrastu | kotwica=zgodny z definicją obu typów rozpoznania | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym zestawieniem
+B: mutacja=poprawny opis obiektywności pomiaru | kotwica=zgodny z definicją, brzmi jak naturalna konsekwencja różnicy jakościowe/ilościowe | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym zestawieniem
+C: KLUCZ
+D: mutacja=poprawna parafraza kontrastu opisowe/liczbowe | kotwica=zgodny z definicją, tylko innymi słowami niż A | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym zestawieniem
+E: mutacja=poprawny opis zależności typu rozpoznania od metody | kotwica=zgodny z faktem, że to metoda determinuje charakter rozpoznania | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym zestawieniem
+
+---
+ID: ZAC13-005
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Podczas przeglądu stomatolog ocenia bruzdę żującą zęba trzonowego: po dokładnym osuszeniu przez 5 sekund widoczna jest wyraźna, biała nieprzezierność wyraźnie szersza niż naturalna bruzda, natomiast delikatne przesunięcie zgłębnika zakończonego kuleczką wzdłuż bruzdy nie powoduje wpadnięcia kuleczki w żaden ubytek. Zgodnie z kryteriami ICDAS II opisany obraz odpowiada:
+
+A. kodowi 1, ponieważ zmiana jest dostrzegalna wyłącznie po odpowiednio długim osuszeniu powierzchni
+B. kodowi 0, ponieważ obraz nie wykracza poza naturalną zmienność zdrowego, translucentnego szkliwa
+C. kodowi 3, ponieważ zgłębnik zakończony kuleczką wpada w ubytek ograniczony do szkliwa
+D. kodowi 2, ponieważ nieprzezierność jest szersza niż naturalna bruzda, a zgłębnik nie napotyka żadnego ubytku szkliwa
+E. kodowi 4, ponieważ pod miejscowo odłamanym lub nienaruszonym szkliwem prześwieca ciemne, szare, niebieskie lub brązowe zabarwienie leżącej głębiej zmienionej próchnicowo zębiny, które jest łatwiej dostrzegalne, gdy badany ząb pozostaje wilgotny, a nie całkowicie osuszony
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Opisany obraz spełnia jednocześnie dwa warunki kodu 2: nieprzezierność jest szersza niż naturalna bruzda lub dołek oraz zmiana jest widoczna na osuszonym szkliwie. Brak wpadnięcia zgłębnika w ubytek wyklucza kod 3, który wymaga potwierdzonego zgłębnikiem zlokalizowanego odłamania szkliwa. Brak ciemnego cienia zębiny przeświecającego przez szkliwo wyklucza kod 4, a sam fakt, że zmiana wymaga osuszenia do ujawnienia w pełnej rozciągłości, wyklucza kod 0.
+
+PROJEKT:
+encja: rozpoznanie kodu 2 systemu ICDAS II dla dołków i bruzd na podstawie jednoczesnego spełnienia kryterium szerokości zmiany i wyniku badania zgłębnikiem
+dowód: [13.5] "Kod 2 – wyraźnie dostrzegalna zmiana w szkliwie: ząb oceniany bez osuszenia wykazuje nieprzezierność (biała plama próchnicowa) i/lub brązowe przebarwienie próchnicowe, które jest szersze niż naturalna bruzda/dołek i niezgodne z klinicznym wyglądem zdrowego szkliwa; zmiana musi być widoczna na osuszonym szkliwie."
+A: mutacja=podmiana kodu na 1 | kotwica=osuszanie jako warunek ujawnienia zmiany kojarzy się z kodem 1 | granica=[13.5] kod 1 nie wymaga poszerzenia zmiany względem naturalnej bruzdy, a opisana zmiana jest już wyraźnie szersza
+B: mutacja=podmiana kodu na 0 | kotwica=brak ubytku w badaniu zgłębnikiem może sugerować zdrowe szkliwo | granica=[13.5] kod 0 wymaga braku jakiejkolwiek zmiany translucencji, a w opisie widoczna jest wyraźna, poszerzona nieprzezierność
+C: mutacja=podmiana kodu na 3 | kotwica=badanie zgłębnikiem zakończonym kuleczką kojarzy się z potwierdzaniem ubytku, co sugeruje kod 3 | granica=[13.5] kod 3 wymaga, by kuleczka wpadała w ubytek szkliwa, a w opisie tego nie stwierdzono
+D: KLUCZ
+E: mutacja=podmiana kodu na 4, z rozbudowanym opisem cienia zębiny | kotwica=opis cienia zębiny brzmi fachowo i szczegółowo, sugerując bardziej zaawansowaną zmianę | granica=[13.5] kod 4 wymaga dostrzegalnego przez szkliwo cienia zębiny, którego w opisanym obrazie nie stwierdzono
+
+---
+ID: ZAC13-006
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Podczas badania powierzchni stycznej zęba przedtrzonowego stomatolog stwierdza na wilgotnej powierzchni widoczną, nieco poszerzoną nieprzezierność barwy białawej. Przy oglądaniu od strony powierzchni żującej pod krawędzią brzeżną widoczny jest ograniczony do szkliwa cień. Zgodnie z kryteriami ICDAS II opisany obraz odpowiada:
+
+A. kodowi 1, ponieważ zmiana ujawnia się wyłącznie po osuszeniu powierzchni stycznej i jest niewidoczna na wilgotnym zębie
+B. kodowi 2, ponieważ zmiana jest widoczna już na wilgotnej powierzchni, a od strony okluzyjnej odpowiada jej cień ograniczony do szkliwa pod krawędzią brzeżną
+C. kodowi 3, ponieważ dochodzi do załamania ciągłości szkliwa, potwierdzonego przesunięciem zgłębnika zakończonego kuleczką
+D. kodowi 0, ponieważ obraz translucencji szkliwa nie zmienia się po pięciosekundowym osuszaniu powietrzem
+E. kodowi 4, ponieważ przez nienaruszoną krawędź brzeżną, powierzchnię policzkową lub językową prześwieca ciemny cień leżącej głębiej zębiny zabarwionej na szaro, niebiesko lub brązowo, co jest łatwiej dostrzegalne na wilgotnym zębie niż po jego osuszeniu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Kod 2 na powierzchni stycznej różni się od kodu 1 tym, że zmiana jest widoczna już na wilgotnej powierzchni, a nie dopiero po osuszeniu. Charakterystyczny dla tego kodu jest też obraz uzyskiwany przy oglądaniu od strony okluzyjnej — zmiana ograniczona do szkliwa daje wtedy cień widoczny pod krawędzią brzeżną. Brak informacji o załamaniu ciągłości szkliwa wyklucza kod 3, a brak ciemnego cienia zębiny przeświecającego przez nienaruszone szkliwo wyklucza kod 4.
+
+PROJEKT:
+encja: rozpoznanie kodu 2 systemu ICDAS II dla powierzchni stycznych na podstawie widoczności na wilgotnej powierzchni i obrazu od strony okluzyjnej
+dowód: [13.6] "Kod 2 – wyraźna zmiana w szkliwie widoczna na wilgotnej powierzchni; próchnicowa nieprzezierność lub przebarwienie (białe lub brązowe), które jest jeszcze bardziej widoczne po osuszeniu powierzchni zęba; zmianę widać przy bezpośrednim oglądaniu powierzchni policzkowej lub językowej, natomiast przy oglądaniu z kierunku okluzyjnego widoczna jest jako ograniczony do szkliwa cień znajdujący się pod krawędzią brzeżną."
+A: mutacja=podmiana kodu na 1 | kotwica=wymóg osuszania jako warunku ujawnienia zmiany kojarzy się z wcześniejszym, mniej zaawansowanym kodem | granica=[13.6] kod 2 jest widoczny już na wilgotnej powierzchni, w przeciwieństwie do kodu 1
+C: mutacja=podmiana kodu na 3 | kotwica=potwierdzenie zgłębnikiem sugeruje bardziej zaawansowaną, potwierdzoną instrumentalnie zmianę | granica=[13.6] w opisie nie stwierdzono załamania ciągłości szkliwa ani wyniku badania zgłębnikiem
+D: mutacja=podmiana kodu na 0 | kotwica=brak zmiany po osuszeniu bywa mylnie kojarzony ze zdrowym szkliwem | granica=[13.6] w opisie zmiana jest widoczna już na wilgotnej powierzchni, co wyklucza obraz zdrowy
+E: mutacja=podmiana kodu na 4, z rozbudowanym opisem cienia zębiny | kotwica=szczegółowy opis przeświecającej zębiny brzmi jak bardziej zaawansowane, więc wiarygodne rozpoznanie | granica=[13.6] w opisie nie stwierdzono cienia zębiny przez nienaruszone szkliwo
+B: KLUCZ
+
+---
+ID: ZAC13-007
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących podziału metod diagnozowania wczesnych zmian próchnicowych na jakościowe i ilościowe:
+
+1) Metoda radiologiczna konwencjonalna i cyfrowa zaliczana jest do metod ilościowych.
+2) Do metod jakościowych zalicza się metodę wizualno-dotykową.
+3) Pomiar oporności elektrycznej (np. ECM) jest zaliczany do metod jakościowych.
+4) Do metod ilościowych zalicza się pomiar wzbudzonej fluorescencji (Diagnodent, QLF).
+5) Rozpoznanie ilościowe jest oparte na wartości liczbowej wyrażającej ciężkość choroby.
+
+A. 2, 4 i 5
+B. 1, 4 i 5
+C. 1 i 2
+D. 1, 2, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Metoda wizualno-dotykowa oraz metoda radiologiczna (konwencjonalna i cyfrowa) należą do metod jakościowych, opartych na subiektywnej ocenie. Do metod ilościowych zalicza się natomiast pomiar wzbudzonej fluorescencji oraz metody elektryczne, takie jak pomiar oporności czy impedancji elektrycznej — wszystkie one dostarczają wartości liczbowej wyrażającej ciężkość zmiany. Zaliczenie metody radiologicznej do metod ilościowych albo pomiaru oporności elektrycznej do metod jakościowych odwraca faktyczny podział przedstawiony w klasyfikacji metod diagnostycznych.
+
+PROJEKT:
+encja: przyporządkowanie poszczególnych metod diagnostycznych do kategorii jakościowych i ilościowych
+dowód: [13.3] "Do metod jakościowych – subiektywnych – zalicza się: metodę wizualno-dotykową, metodę radiologiczną (radiografia konwencjonalna i cyfrowa), metody optyczne (transiluminacja przy użyciu włókien optycznych – FOTI, DI-FOTI), a do metod ilościowych: pomiar wzbudzonej fluorescencji (Diagnodent, QLF), metody elektryczne (pomiar oporności ECM IV lub impedancji elektrycznej, CarieScan, CarieScan Plus) oraz cyfrową radiografię subtrakcyjną."
+prawda: 2, 4, 5
+fałsz: 1 — [13.3] "metodę radiologiczną (radiografia konwencjonalna i cyfrowa)" wymienioną wśród metod jakościowych; 3 — [13.3] "metody elektryczne (pomiar oporności ECM IV lub impedancji elektrycznej...)" wymienione wśród metod ilościowych
+A: KLUCZ
+B: mutacja=podmiana pozycji 2 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie, bo radiologia kojarzy się z obiektywnym, technicznym pomiarem | granica=[13.3] metoda radiologiczna jest wymieniona wśród metod jakościowych, nie ilościowych
+C: mutacja=podmiana pozycji 4, 5 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie z tego samego powodu | granica=[13.3] metoda radiologiczna należy do metod jakościowych
+D: mutacja=dodanie pozycji 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie i dodaje pozorną kompletność do prawdziwego zestawu | granica=[13.3] metoda radiologiczna należy do metod jakościowych, nie ilościowych
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo pomiar oporności elektrycznej jest metodą techniczną, instrumentalną | granica=[13.3] metody elektryczne są wymienione wśród metod ilościowych, nie jakościowych
+
+---
+ID: ZAC13-008
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym określeniem charakterystyki diagnostycznej samej oceny wizualnej próchnicy jest przypisanie jej:
+
+A. niskiej czułości
+B. wysokiej specyficzności
+C. zdolności do wykrywania aktywnej i nieaktywnej próchnicy korzenia, z ubytkiem lub bez ubytku tkanek
+D. zdolności do wykrywania zmian obejmujących szkliwo lub szkliwo i zębinę na wolnych powierzchniach gładkich zęba, a więc na powierzchniach wargowych, policzkowych, podniebiennych i językowych wszystkich zębów, pod warunkiem że są one dokładnie oczyszczone i osuszone
+E. wysokiej czułości połączonej z niską specyficznością
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Sama ocena wizualna cechuje się niską czułością, a wysoką specyficznością — czyli rzadko fałszywie rozpoznaje zmianę tam, gdzie jej nie ma, ale też pomija część rzeczywistych zmian. Przypisanie jej odwrotnej relacji, czyli wysokiej czułości połączonej z niską specyficznością, jest sprzeczne z opisaną charakterystyką metody. Wykrywa ona zmiany w szkliwie i zębinie na wolnych powierzchniach gładkich oraz aktywną i nieaktywną próchnicę korzenia, co pozostaje prawdziwe niezależnie od kierunku relacji czułość–specyficzność.
+
+PROJEKT:
+encja: charakterystyka czułości i specyficzności metody wizualnej w diagnostyce próchnicy
+dowód: [13.4] "Czułość samej oceny wizualnej jest niska, natomiast specyficzność wysoka."
+A: mutacja=poprawne przypisanie niskiej czułości | kotwica=zgodne z opisaną charakterystyką | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym przypisaniem
+B: mutacja=poprawne przypisanie wysokiej specyficzności | kotwica=zgodne z opisaną charakterystyką | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym przypisaniem
+C: mutacja=poprawny opis zakresu wykrywalności dla próchnicy korzenia | kotwica=zgodny z opisem zakresu metody wizualnej | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym przypisaniem
+D: mutacja=poprawny, rozbudowany opis zakresu wykrywalności na wolnych powierzchniach gładkich | kotwica=zgodny z opisem zakresu metody wizualnej, brzmi szczegółowo i wiarygodnie | granica=to zdanie jest prawdziwe, więc nie jest szukanym nieprawidłowym przypisaniem
+E: KLUCZ
+
+---
+ID: ZAC13-009
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cech, jakimi powinna charakteryzować się idealna metoda diagnozowania wczesnych zmian próchnicowych:
+
+1) Powinna być nieinwazyjna.
+2) Powinna cechować się 100% czułością, czyli zdolnością do wykrycia wszystkich rzeczywistych zmian próchnicowych.
+3) Powinna cechować się 100% swoistością, czyli całkowitym brakiem fałszywie pozytywnych rozpoznań.
+4) Powinna cechować się 100% powtarzalnością diagnozy dla tej samej osoby oceniającej w kolejnych badaniach.
+5) Powinna cechować się 100% zgodnością diagnozy między różnymi osobami oceniającymi.
+
+A. 1, 2 i 5
+B. 2 i 3
+C. 1, 3, 4 i 5
+D. 1, 2, 4 i 5
+E. wszystkie wymienione
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Idealna metoda diagnostyczna powinna łączyć nieinwazyjność z czterema cechami metrologicznymi: pełną czułością, pełną swoistością, pełną powtarzalnością u tej samej osoby badającej oraz pełną zgodnością między różnymi osobami oceniającymi. Żadna z dotychczas dostępnych metod klinicznych nie spełnia jednocześnie wszystkich tych warunków, ale to właśnie ten komplet pięciu cech definiuje punkt odniesienia, do którego porównuje się realne metody diagnostyczne.
+
+PROJEKT:
+encja: komplet cech, jakimi powinna charakteryzować się idealna, wzorcowa metoda diagnozowania próchnicy
+dowód: [13.3] "Idealna metoda diagnostyczna powinna być nieinwazyjna oraz powinna dostarczać wiarygodnych, swoistych i czułych informacji o rozmiarze i aktywności zmiany opartych na procesach biologicznych związanych bezpośrednio z procesem próchnicowym. Zatem powinna cechować się: 100% czułością (sensitivity), czyli zdolnością do wykrycia wszystkich rzeczywistych zmian próchnicowych, 100% swoistością (specificity), czyli wykazywać całkowity brak fałszywie pozytywnych rozpoznań wskazujących na obecność zmiany przy faktycznym jej braku, 100% powtarzalnością diagnozy dla tej samej osoby oceniającej w trakcie kolejnych badań, 100% zgodnością diagnozy między różnymi osobami oceniającymi, czyli brak subiektywnej zależności diagnozy."
+A: mutacja=usunięcie pozycji 3, 4 | kotwica=pozostawione pozycje 1, 2 i 5 same w sobie brzmią kompletnie i wiarygodnie | granica=pominięte pozycje 3 i 4 są równie prawdziwe, więc ich pominięcie zaniża wynik
+B: mutacja=usunięcie pozycji 1, 4, 5 | kotwica=pozycje 2 i 3 dotyczą najbardziej znanych miar diagnostycznych (czułość, swoistość), więc brzmią jak wystarczający zestaw | granica=pominięte pozycje są równie prawdziwe wobec źródła
+C: mutacja=usunięcie pozycji 2 | kotwica=pozostałe cztery pozycje same w sobie tworzą spójną, wiarygodną listę | granica=pominięta pozycja 2 (100% czułość) jest równie prawdziwa wobec źródła
+D: mutacja=usunięcie pozycji 3 | kotwica=pozostałe cztery pozycje same w sobie tworzą spójną, wiarygodną listę | granica=pominięta pozycja 3 (100% swoistość) jest równie prawdziwa wobec źródła
+E: KLUCZ
+
+---
+ID: ZAC13-010
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje zależność między zasięgiem zmiany próchnicowej a możliwością jej odwrócenia?
+
+A. zmiana ograniczona do zębiny jest odwracalna, natomiast zmiana obejmująca wyłącznie szkliwo jest nieodwracalna i wymaga wypełnienia
+B. zasięg zmiany nie ma związku z możliwością jej odwrócenia, decyduje wyłącznie aktywność zmiany
+C. każda zmiana próchnicowa, niezależnie od zasięgu, jest nieodwracalna od chwili jej klinicznego rozpoznania
+D. zmiana ograniczona do szkliwa jest odwracalna, natomiast zmiana obejmująca zębinę stanowi uszkodzenie nieodwracalne i wymaga wypełnienia
+E. odwracalność zmiany zależy wyłącznie od zastosowanej metody diagnostycznej, a nie od jej rzeczywistego zasięgu w tkankach zęba
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Dla klinicysty kluczowe jest ustalenie, czy zmiana ogranicza się do szkliwa — wtedy jest jeszcze odwracalna — czy też obejmuje już zębinę, co oznacza uszkodzenie nieodwracalne, wymagające opracowania ubytku i wypełnienia. Zależność ta wynika z rzeczywistego zasięgu zmiany w tkankach zęba, a nie z zastosowanej metody diagnostycznej ani z samej aktywności zmiany, choć aktywność ma znaczenie dla dalszego postępowania.
+
+PROJEKT:
+encja: zależność między zasięgiem zmiany próchnicowej (szkliwo vs zębina) a jej odwracalnością
+dowód: [13.3] "istotne jest określenie jej zasięgu, czyli stwierdzenie, czy ogranicza się tylko do szkliwa, a zatem jest odwracalna, czy też obejmuje zębinę, stanowiąc uszkodzenie nieodwracalne i wymagające wypełnienia"
+A: mutacja=odwrócenie relacji szkliwo/zębina | kotwica=brzmi jak przestawiona, ale wciąż uporządkowana wersja prawdziwej zależności | granica=[13.3] to zmiana ograniczona do szkliwa jest odwracalna, nie zmiana ograniczona do zębiny
+B: mutacja=zaprzeczenie związku zasięgu z odwracalnością | kotwica=aktywność zmiany jest realnym pojęciem klinicznym, więc brzmi wiarygodnie jako czynnik decydujący | granica=[13.3] o odwracalności decyduje właśnie zasięg zmiany (szkliwo vs zębina)
+C: mutacja=uogólnienie do „zawsze nieodwracalne” | kotwica=brzmi jak ostrożne, bezpieczne uogólnienie kliniczne | granica=[13.3] zmiana ograniczona do szkliwa jest wprost określona jako odwracalna
+D: KLUCZ
+E: mutacja=podmiana czynnika decydującego na metodę diagnostyczną | kotwica=metoda diagnostyczna rzeczywiście wpływa na to, co zostanie wykryte, więc brzmi wiarygodnie | granica=[13.3] o odwracalności decyduje zasięg zmiany w tkankach, nie sama metoda jej wykrycia
+
+---
+ID: ZAC13-011
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+U pacjenta po dokładnym osuszeniu powietrzem przez 5 sekund powierzchni policzkowej zęba siecznego stwierdzono białawą nieprzezierność, niewidoczną wcześniej na wilgotnym zębie. Nie stwierdzono odłamania szkliwa ani przebarwienia wskazującego na leżącą głębiej zębinę. Zgodnie z kryteriami ICDAS II opisany obraz odpowiada:
+
+A. kodowi 3
+B. kodowi 0
+C. kodowi 2
+D. kodowi 4, ponieważ przez nienaruszone lub w niewielkim stopniu naruszone szkliwo prześwieca ciemna, szara, niebieska lub brązowa zabarwiona zębina, która jest łatwiej dostrzegalna na wilgotnym zębie niż po jego osuszeniu, a stan taki należy różnicować z przebarwieniem wynikającym z obecności sąsiedniego wypełnienia amalgamatowego
+E. kodowi 1
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Zmiana widoczna wyłącznie po przedłużonym osuszaniu, a niewidoczna na wilgotnej powierzchni, bez cech odłamania szkliwa czy przeświecającej zębiny, odpowiada najwcześniejszej, pierwszej dostrzegalnej wizualnie zmianie w szkliwie na wolnej powierzchni gładkiej. Brak jakiejkolwiek zmiany widocznej na wilgotno wyklucza kod 2, a brak odłamania i przeświecającej zębiny wyklucza odpowiednio kody 3 i 4.
+
+PROJEKT:
+encja: rozpoznanie kodu 1 systemu ICDAS II dla wolnych powierzchni gładkich na podstawie zmiany widocznej wyłącznie po osuszeniu
+dowód: [13.7] "Kod 1 – pierwsza dostrzegalna wizualnie zmiana w szkliwie: nieprzezierność próchnicowa (biała lub brązowa) jest widoczna tylko po przedłużonym osuszaniu na powierzchni policzkowej lub językowej; zmiana jest niewidoczna na wilgotnej powierzchni."
+A: mutacja=podmiana kodu na 3 | kotwica=brak dodatkowego opisu sprawia, że sama nazwa kodu może brzmieć jak kolejny logiczny krok | granica=[13.7] kod 3 wymaga wyraźnej utraty integralności szkliwa, niestwierdzonej w opisie
+B: mutacja=podmiana kodu na 0 | kotwica=krótka opcja bez uzasadnienia może być mylona ze zdrowym obrazem | granica=[13.7] w opisie stwierdzono nieprzezierność ujawnioną po osuszeniu, co wyklucza obraz zdrowy
+C: mutacja=podmiana kodu na 2 | kotwica=krótka opcja sugeruje kolejny, bardziej zaawansowany kod w naturalnej kolejności numeracji | granica=[13.7] kod 2 wymaga widoczności zmiany już na wilgotnej powierzchni, czego w opisie nie stwierdzono
+D: mutacja=podmiana kodu na 4, z rozbudowanym opisem przeświecającej zębiny | kotwica=szczegółowy, fachowo brzmiący opis sugeruje bardziej zaawansowaną, wiarygodną zmianę | granica=[13.7] w opisie nie stwierdzono przeświecającej przez szkliwo zębiny
+E: KLUCZ
+
+---
+ID: ZAC13-012
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Zastosowanie czasowej separacji zębów przed oceną wzrokową powierzchni stycznych poprawia wykrywanie wczesnych zmian próchnicowych przede wszystkim dlatego, że:
+
+A. trwale poszerza przestrzeń międzyzębową, eliminując konieczność jakiejkolwiek dalszej kontroli tej powierzchni
+B. zwiększa miejscowe wydzielanie śliny w obrębie separowanych zębów, co ułatwia naturalne oczyszczanie powierzchni stycznej
+C. zastępuje konieczność wykonania zdjęcia skrzydłowo-zgryzowego we wszystkich przypadkach podejrzenia zmiany na powierzchni stycznej, ponieważ dostarcza dokładnie tych samych informacji o głębokości zmiany w obrębie zębiny co standardowe badanie radiologiczne
+D. umożliwia bezpośrednią ocenę wzrokową rozseparowanej powierzchni stycznej i wykrycie początkowych uszkodzeń szkliwa, które wcześniej były zasłonięte przez sąsiedni ząb
+E. zmienia skład chemiczny szkliwa na powierzchni stycznej, przyspieszając jego remineralizację niezależnie od dalszego postępowania
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Ograniczenia metody wizualnej przy wykrywaniu zmian bez ubytku tkanek na powierzchniach stycznych wynikają głównie z utrudnionego dostępu wzrokowego przez sąsiedni ząb. Czasowa separacja usuwa tę przeszkodę i umożliwia bezpośrednią ocenę wzrokową rozseparowanej powierzchni, dzięki czemu można wykryć początkowe uszkodzenia szkliwa niewidoczne wcześniej. Metoda ta nie zastępuje badania radiologicznego ani nie zmienia trwale anatomii przestrzeni międzyzębowej czy składu chemicznego szkliwa.
+
+PROJEKT:
+encja: mechanizm, dzięki któremu czasowa separacja zębów poprawia wykrywanie wczesnych zmian próchnicowych na powierzchniach stycznych
+dowód: [13.4] "Dzięki takiemu postępowaniu możliwa jest bezpośrednia ocena wzrokowa powierzchni stycznych zębów i wykrycie początkowych uszkodzeń szkliwa."
+A: mutacja=podmiana skutku na trwałe poszerzenie przestrzeni | kotwica=separacja rzeczywiście chwilowo poszerza przestrzeń międzyzębową, więc brzmi jak logiczne rozwinięcie | granica=[13.4] separacja jest czasowa i nie eliminuje potrzeby dalszej kontroli
+B: mutacja=podmiana mechanizmu na wydzielanie śliny | kotwica=ślina ma realną rolę ochronną, więc mechanizm brzmi wiarygodnie w innym kontekście | granica=[13.4] opisany mechanizm dotyczy umożliwienia bezpośredniej oceny wzrokowej, nie wydzielania śliny
+C: mutacja=podmiana skutku na zastąpienie zdjęcia RTG, z rozbudowanym uzasadnieniem | kotwica=separacja i radiografia rzeczywiście bywają wymieniane razem jako uzupełniające się metody, co brzmi wiarygodnie | granica=[13.4] separacja umożliwia ocenę wzrokową, a nie dostarcza informacji radiologicznych o głębokości w zębinie
+D: KLUCZ
+E: mutacja=podmiana mechanizmu na zmianę składu chemicznego szkliwa | kotwica=remineralizacja szkliwa jest realnym procesem, więc brzmi znajomo w kontekście próchnicy | granica=[13.4] opisany efekt separacji to umożliwienie oceny wzrokowej, nie zmiana chemizmu szkliwa
+
+---
+ID: ZAC13-013
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących Międzynarodowego Systemu Wykrywania i Oceny Próchnicy (ICDAS II):
+
+1) System ten został opracowany w 1990 roku.
+2) System ten jest oparty przede wszystkim na rozpoznaniu radiologicznym, a nie wizualno-dotykowym.
+3) System ten służy standaryzacji i poprawie diagnozowania, prognozowania oraz postępowania terapeutycznego.
+4) System ten zawiera opisowe kryteria rozpoznania pierwotnej próchnicy korony i korzenia.
+5) System ten zawiera kryteria oceny aktywności zmiany próchnicowej.
+
+A. tylko 5
+B. 1, 2 i 3
+C. 3, 4 i 5
+D. 1, 4 i 5
+E. wszystkie wymienione
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+System ICDAS II powstał w 2007 roku i jest oparty na rozpoznaniu wizualno-dotykowym, nie radiologicznym. Jego celem jest standaryzacja i poprawa diagnozowania, prognozowania oraz postępowania terapeutycznego zarówno na poziomie pojedynczego pacjenta, jak i całej populacji, a zawarte w nim kryteria opisują rozpoznanie pierwotnej próchnicy korony i korzenia, próchnicy związanej z wypełnieniami i lakami szczelinowymi oraz aktywność zmiany.
+
+PROJEKT:
+encja: geneza, podstawa metodyczna i zakres kryteriów systemu ICDAS II
+dowód: [13.4] "Na rozpoznaniu wizualno-dotykowym oparty jest Międzynarodowy System Wykrywania i Oceny Próchnicy – ICDAS II (International Caries Detection and Assessment System, 2007). Został on opracowany w celu standaryzacji i poprawy diagnozowania i prognozowania oraz postępowania terapeutycznego na poziomie pacjenta i społeczeństwa. Zawiera opisowe kryteria dotyczące rozpoznania pierwotnej próchnicy korony i korzenia, próchnicy związanej z wypełnieniem i lakami szczelinowymi oraz aktywności zmiany."
+prawda: 3, 4, 5
+fałsz: 1 — [13.4] "ICDAS II (International Caries Detection and Assessment System, 2007)" — system opracowano w 2007 roku, nie w 1990; 2 — [13.4] "Na rozpoznaniu wizualno-dotykowym oparty jest Międzynarodowy System Wykrywania i Oceny Próchnicy – ICDAS II"
+A: mutacja=usunięcie pozycji 3, 4 | kotwica=pozostawiona pozycja 5 sama w sobie brzmi wiarygodnie jako element systemu | granica=pominięte pozycje 3 i 4 są równie prawdziwe wobec źródła
+B: mutacja=podmiana pozycji 4, 5 na 1, 2 | kotwica=stwierdzenia 1 i 2 brzmią wiarygodnie, bo odnoszą się do genezy i podstawy metodycznej systemu | granica=[13.4] system opracowano w 2007 roku i oparto na rozpoznaniu wizualno-dotykowym, nie radiologicznym
+C: KLUCZ
+D: mutacja=podmiana pozycji 3 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie jako informacja o genezie systemu | granica=[13.4] system opracowano w 2007 roku, nie w 1990
+E: mutacja=dodanie pozycji 1, 2 | kotwica=stwierdzenia 1 i 2 brzmią wiarygodnie i dodają pozorną kompletność | granica=[13.4] system opracowano w 2007 roku na podstawie rozpoznania wizualno-dotykowego, nie radiologicznego
+
+---
+ID: ZAC13-014
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących współczesnych zaleceń wobec stosowania ostrego zgłębnika w diagnostyce próchnicy:
+
+1) Ostry zgłębnik zwiększa czułość diagnostyczną wizualnej oceny wczesnych zmian próchnicowych.
+2) „Haczenie” ostrego zgłębnika zawsze świadczy o obecności zmiany próchnicowej.
+3) Użycie ostrego zgłębnika połączone z naciskiem jest bezpieczne dla nienaruszonej powierzchni początkowej zmiany.
+4) Tępy zgłębnik zakończony kuleczką powinien być stosowany z wyraźnym, wyczuwalnym naciskiem.
+5) Ostry zgłębnik, dotykając kolejno różnych powierzchni zębów, nie przenosi bakterii między nimi.
+
+A. wszystkie wymienione
+B. żadne z wymienionych
+C. 1 i 4
+D. tylko 5
+E. tylko 1
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Żadne z podanych stwierdzeń nie jest prawdziwe. Ostry zgłębnik nie zwiększa czułości oceny wizualnej, a jego „haczenie” w bruździe nie zawsze świadczy o obecności zmiany, bo mogą je powodować naturalne szczegóły morfologiczne zęba. Użycie go z naciskiem uszkadza nieodwracalnie powierzchnię początkowej zmiany, a dotykając kolejno różnych powierzchni, przenosi kariogenne bakterie z zainfekowanych miejsc na jeszcze zdrowe. Zalecany tępy zgłębnik z kuleczką powinien być natomiast używany bez nacisku.
+
+PROJEKT:
+encja: zweryfikowane, aktualne zalecenia dotyczące stosowania ostrego i tępego zgłębnika w diagnostyce próchnicy
+dowód: [13.4] "Wykazano, że użycie go nie zwiększa czułości diagnostycznej wizualnej oceny wczesnych zmian próchnicowych."
+prawda: żadne
+fałsz: 1 — [13.4] "Wykazano, że użycie go nie zwiększa czułości diagnostycznej wizualnej oceny wczesnych zmian próchnicowych."; 2 — [13.4] "„Haczenie” zgłębnika nie zawsze świadczy o obecności zmiany, gdyż mogą je powodować naturalne szczegóły morfologiczne zęba."; 3 — [13.4] "Użycie ostrego zgłębnika połączone z naciskiem łatwo uszkadza nieodwracalnie (odłamuje) powierzchnię szkliwa z podpowierzchniową demineralizacją."; 4 — [13.2] "zastąpienie go zgłębnikiem (sondą) z kuleczką używaną bez nacisku"; 5 — [13.4] "za jego pośrednictwem możliwe jest przeniesienie kariogennych bakterii z zainfekowanej powierzchni zęba na niezainfekowaną"
+A: mutacja=dodanie pozycji 1, 2, 3, 4, 5 | kotwica=każde ze stwierdzeń z osobna brzmi jak wiarygodny, znajomy fragment wiedzy o narzędziach diagnostycznych | granica=żadne z pięciu stwierdzeń nie jest prawdziwe wobec aktualnych zaleceń
+B: KLUCZ
+C: mutacja=dodanie pozycji 1, 4 | kotwica=stwierdzenia 1 i 4 brzmią wiarygodnie, bo dotyczą praktycznego stosowania zgłębników | granica=oba stwierdzenia są fałszywe wobec aktualnych zaleceń
+D: mutacja=dodanie pozycji 5 | kotwica=stwierdzenie 5 brzmi wiarygodnie, bo sugeruje ostrożne, higieniczne postępowanie | granica=ostry zgłębnik rzeczywiście przenosi bakterie między powierzchniami
+E: mutacja=dodanie pozycji 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie, bo intuicyjnie ostrzejsze narzędzie kojarzy się z dokładniejszym badaniem | granica=[13.4] wykazano, że ostry zgłębnik nie zwiększa czułości diagnostycznej
+
+---
+ID: ZAC13-015
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: łatwe
+
+PYTANIE:
+Tępy zgłębnik zakończony kuleczką, zalecany obecnie zamiast ostrego zgłębnika w diagnostyce próchnicy, określany jest również jako:
+
+A. skaler periodontologiczny
+B. zgłębnik CPI, zwany też zgłębnikiem WHO 621
+C. ekskawator ręczny
+D. sonda parodontologiczna Williamsa
+E. zgłębnik ostry typu explorer
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zamiast ostrego zgłębnika zaleca się stosowanie do usuwania płytki z zagłębień oraz oceny struktury powierzchni zmiany tępego zgłębnika zakończonego kuleczką, znanego jako zgłębnik WHO 621 lub sonda CPI. Pozostałe wymienione narzędzia — skaler periodontologiczny, ekskawator ręczny czy sonda Williamsa — służą innym celom w praktyce stomatologicznej i nie są tożsame z zalecanym zgłębnikiem diagnostycznym.
+
+PROJEKT:
+encja: nazewnictwo tępego zgłębnika zakończonego kuleczką zalecanego w diagnostyce próchnicy
+dowód: [13.2] "Zamiast ostrego zgłębnika do usunięcia płytki z zagłębień na powierzchni zęba i oceny struktury powierzchni zmiany należy stosować tępy, zakończony kuleczką zgłębnik – sondę (zgłębnik WHO 621, sondę CPI)."
+A: mutacja=podmiana nazwy na inne narzędzie periodontologiczne | kotwica=skaler periodontologiczny to realne narzędzie stomatologiczne, więc nazwa brzmi wiarygodnie | granica=[13.2] zalecane narzędzie to zgłębnik WHO 621 / sonda CPI, nie skaler periodontologiczny
+B: KLUCZ
+C: mutacja=podmiana nazwy na inne narzędzie zachowawcze | kotwica=ekskawator ręczny to realne, często używane narzędzie w stomatologii zachowawczej | granica=[13.2] zalecane narzędzie diagnostyczne to zgłębnik WHO 621 / sonda CPI, nie ekskawator
+D: mutacja=podmiana nazwy na inne realne narzędzie periodontologiczne | kotwica=sonda Williamsa jest rzeczywistym, dobrze znanym narzędziem periodontologicznym, więc nazwa brzmi swojsko | granica=[13.2] zalecane narzędzie to zgłębnik WHO 621 / sonda CPI, nie sonda Williamsa
+E: mutacja=podmiana na przeciwieństwo (zgłębnik ostry) | kotwica=nazwa „zgłębnik” jest wspólna z prawidłową odpowiedzią, co może mylić | granica=[13.2] zalecany jest zgłębnik tępy, zakończony kuleczką, nie ostry
+
+---
+ID: ZAC13-016
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Do metod ilościowych oceny zmian próchnicowych, w odróżnieniu od metod jakościowych, nie należy:
+
+A. pomiar wzbudzonej fluorescencji (Diagnodent, QLF)
+B. cyfrowa radiografia subtrakcyjna
+C. pomiar oporności elektrycznej (ECM) lub impedancji elektrycznej
+D. metoda wizualno-dotykowa oparta na ocenie barwy, tekstury i głębokości zmiany
+E. metody elektryczne wykorzystujące urządzenia typu CarieScan lub CarieScan Plus, które wykrywają wzrost porowatości zdemineralizowanego szkliwa poprzez pomiar zmniejszającego się wraz z postępem procesu próchnicowego oporu elektrycznego badanej powierzchni
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Metoda wizualno-dotykowa, oparta na subiektywnej ocenie barwy, tekstury i głębokości zmiany, należy do metod jakościowych, nie ilościowych. Do metod ilościowych zalicza się natomiast pomiar wzbudzonej fluorescencji, metody elektryczne (w tym urządzenia typu CarieScan) oraz cyfrową radiografię subtrakcyjną — wszystkie one dostarczają wyniku w postaci liczbowej.
+
+PROJEKT:
+encja: przynależność poszczególnych metod diagnostycznych do kategorii metod ilościowych, z metodą wizualno-dotykową jako elementem nienależącym do tej grupy
+dowód: [13.3] "a do metod ilościowych: pomiar wzbudzonej fluorescencji (Diagnodent, QLF), metody elektryczne (pomiar oporności ECM IV lub impedancji elektrycznej, CarieScan, CarieScan Plus) oraz cyfrową radiografię subtrakcyjną"
+A: mutacja=poprawny element zbioru metod ilościowych | kotwica=zgodny ze źródłem, więc poprawnie należy do metod ilościowych | granica=to stwierdzenie jest prawdziwe, nie jest szukanym wyjątkiem
+B: mutacja=poprawny element zbioru metod ilościowych | kotwica=zgodny ze źródłem, więc poprawnie należy do metod ilościowych | granica=to stwierdzenie jest prawdziwe, nie jest szukanym wyjątkiem
+C: mutacja=poprawny element zbioru metod ilościowych | kotwica=zgodny ze źródłem, więc poprawnie należy do metod ilościowych | granica=to stwierdzenie jest prawdziwe, nie jest szukanym wyjątkiem
+D: KLUCZ
+E: mutacja=poprawny, rozbudowany element zbioru metod ilościowych | kotwica=szczegółowy opis mechanizmu brzmi fachowo i wiarygodnie jako element metod ilościowych | granica=to stwierdzenie jest prawdziwe, nie jest szukanym wyjątkiem
+
+---
+ID: ZAC13-017
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zakresu wykrywalności samej metody wizualnej w diagnostyce próchnicy:
+
+1) Metoda wizualna cechuje się wysoką czułością i niską specyficznością.
+2) Za jej pomocą wykrywa się zmiany w szkliwie lub szkliwie i zębinie występujące na wolnych powierzchniach gładkich.
+3) Tylko niektóre zmiany na powierzchniach stycznych i żujących są wykrywalne tą metodą.
+4) Metoda ta pozwala wykryć aktywną i nieaktywną próchnicę korzenia, z ubytkiem lub bez ubytku tkanek.
+5) Czasowa separacja zębów pogarsza możliwość oceny powierzchni stycznych tą metodą.
+
+A. 2, 3 i 4
+B. 1 i 5
+C. tylko 2
+D. 2, 4 i 5
+E. wszystkie wymienione
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Sama metoda wizualna wykrywa zmiany w szkliwie lub szkliwie i zębinie na wolnych powierzchniach gładkich, tylko niektóre zmiany na powierzchniach stycznych i żujących, a także aktywną i nieaktywną próchnicę korzenia. Jej czułość jest niska, a nie wysoka, przy wysokiej, a nie niskiej specyficzności — to odwrotna relacja niż podana w stwierdzeniu pierwszym. Czasowa separacja zębów nie pogarsza, lecz poprawia możliwość oceny powierzchni stycznych, eliminując ograniczenia wynikające z zasłonięcia tej powierzchni przez sąsiedni ząb.
+
+PROJEKT:
+encja: rzeczywisty zakres wykrywalności samej metody wizualnej w zależności od typu powierzchni i lokalizacji zmiany
+dowód: [13.4] "Za jej pomocą wykrywa się zmiany w obrębie szkliwa lub szkliwa i zębiny występujące na wolnych powierzchniach gładkich, a tylko niektóre zmiany występujące na powierzchniach stycznych i żujących, próchnicę wtórną połączoną z ubytkiem tkanek oraz aktywną i nieaktywną próchnicę korzenia z ubytkiem lub bez ubytku tkanek."
+prawda: 2, 3, 4
+fałsz: 1 — [13.4] "Czułość samej oceny wizualnej jest niska, natomiast specyficzność wysoka."; 5 — [13.4] "Dzięki takiemu postępowaniu możliwa jest bezpośrednia ocena wzrokowa powierzchni stycznych zębów i wykrycie początkowych uszkodzeń szkliwa."
+A: KLUCZ
+B: mutacja=podmiana pozycji 2, 3, 4 na 1, 5 | kotwica=stwierdzenia 1 i 5 brzmią wiarygodnie, bo dotyczą ograniczeń metody wizualnej, co pasuje do ostrożnego, sceptycznego tonu | granica=[13.4] czułość jest niska (nie wysoka), a separacja poprawia (nie pogarsza) ocenę powierzchni stycznych
+C: mutacja=usunięcie pozycji 3, 4 | kotwica=pozostawiona pozycja 2 sama w sobie brzmi jak wystarczający, precyzyjny opis zakresu metody | granica=pominięte pozycje 3 i 4 są równie prawdziwe wobec źródła
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=stwierdzenie 5 brzmi wiarygodnie, bo separacja i powierzchnie styczne są tematycznie powiązane | granica=[13.4] separacja poprawia, a nie pogarsza możliwość oceny powierzchni stycznych
+E: mutacja=dodanie pozycji 1, 5 | kotwica=stwierdzenia 1 i 5 brzmią wiarygodnie i dodają pozorną kompletność do prawdziwego zestawu | granica=[13.4] czułość metody wizualnej jest niska, a separacja zębów poprawia ocenę powierzchni stycznych
+
+---
+ID: ZAC13-018
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie definiuje umowną granicę „bez odwrotu” w rozwoju zmiany próchnicowej?
+
+A. przekroczenie połączenia szkliwno-zębinowego, po którym zniszczone tkanki wymagają odbudowy materiałem
+B. pojawienie się pierwszej widocznej klinicznie plamy próchnicowej na powierzchni szkliwa
+C. przekroczenie zewnętrznej, najbardziej powierzchownej warstwy szkliwa, jeszcze przed dotarciem zmiany do jego głębszych warstw
+D. moment wykrycia zmiany dowolną metodą diagnostyczną — wizualną, radiologiczną lub instrumentalną — niezależnie od jej rzeczywistego zasięgu w tkankach zęba i niezależnie od tego, czy zmiana obejmuje wyłącznie szkliwo, czy sięga już do zębiny
+E. utrata połysku i szorstkość powierzchni szkliwa w obrębie zmiany początkowej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Za punkt „bez odwrotu” w rozwoju próchnicy przyjmuje się przekroczenie połączenia szkliwno-zębinowego — dopiero wtedy destrukcji nie można już zatrzymać, a zniszczone tkanki wymagają odbudowy materiałem. Samo pojawienie się plamy próchnicowej na etapie zmiany ograniczonej do szkliwa jest jeszcze odwracalne, podobnie jak przekroczenie tylko zewnętrznej warstwy szkliwa. Moment wykrycia zmiany zależy od zastosowanej metody diagnostycznej i sam w sobie nie decyduje o nieodwracalności procesu.
+
+PROJEKT:
+encja: definicja umownej granicy „bez odwrotu” w rozwoju zmiany próchnicowej jako przekroczenia połączenia szkliwno-zębinowego
+dowód: [13.1] "Za punkt „bez odwrotu”, tj. zaawansowanie, w którym nie można już zatrzymać destrukcji i zniszczone tkanki wymagają odbudowy materiałem, przyjmuje się przekroczenie połączenia szkliwno-zębinowego."
+A: KLUCZ
+B: mutacja=podmiana granicy na pojawienie się plamy próchnicowej | kotwica=plama próchnicowa jest pierwszym klinicznie widocznym objawem, więc brzmi jak naturalny punkt odniesienia | granica=[13.1] na etapie plamy próchnicowej można jeszcze stworzyć warunki sprzyjające jej zatrzymaniu, więc to nie jest granica bez odwrotu
+C: mutacja=podmiana granicy na przekroczenie zewnętrznej warstwy szkliwa | kotwica=przekroczenie jakiejkolwiek warstwy szkliwa brzmi jak wiarygodny kandydat na granicę nieodwracalności | granica=[13.1] granicą bez odwrotu jest przekroczenie połączenia szkliwno-zębinowego, nie samej zewnętrznej warstwy szkliwa
+D: mutacja=podmiana granicy na moment wykrycia zmiany dowolną metodą, z rozbudowanym uzasadnieniem | kotwica=powiązanie wykrycia zmiany z decyzją terapeutyczną brzmi klinicznie praktyczne i wiarygodne | granica=[13.1] granica bez odwrotu zależy od rzeczywistego zasięgu zmiany w tkankach, nie od faktu jej wykrycia
+E: mutacja=podmiana granicy na cechę morfologiczną szkliwa | kotwica=utrata połysku i szorstkość to realne cechy opisujące aktywność zmiany, więc brzmią wiarygodnie w sąsiednim kontekście | granica=[13.1] granicą bez odwrotu jest przekroczenie połączenia szkliwno-zębinowego, nie cecha wyglądu powierzchni szkliwa
+
+---
+ID: ZAC13-019
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż stwierdzenie prawdziwe dotyczące celu diagnostyki próchnicy z perspektywy klinicysty:
+
+A. samo wykrycie zmiany próchnicowej jest równoznaczne z pełną diagnozą kliniczną, niezależną od dalszej oceny jej zasięgu
+B. wyłącznym celem badania jest ustalenie, czy pacjent wymaga leczenia inwazyjnego, bez konieczności różnicowania zasięgu zmiany
+C. oprócz wykrycia zmiany klinicysta musi określić jej zasięg, czyli rozstrzygnąć, czy ogranicza się do szkliwa, czy obejmuje już zębinę
+D. rozpoznanie jakościowe i ilościowe zmiany są względem siebie tożsame i stosowane wymiennie w praktyce klinicznej
+E. ocena zasięgu zmiany ma znaczenie wyłącznie w badaniach naukowych i nie wpływa na wybór postępowania klinicznego
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Dla klinicysty samo wykrycie zmiany próchnicowej to za mało — konieczne jest też określenie jej zasięgu, czyli rozstrzygnięcie, czy ogranicza się do szkliwa (zmiana odwracalna), czy obejmuje już zębinę (uszkodzenie nieodwracalne, wymagające wypełnienia). Utożsamianie samego wykrycia z pełną diagnozą, ograniczanie celu badania wyłącznie do kwalifikacji do leczenia inwazyjnego czy traktowanie rozpoznania jakościowego i ilościowego jako tożsamych pomija to rozróżnienie, które ma bezpośrednie znaczenie dla wyboru dalszego postępowania.
+
+PROJEKT:
+encja: cel diagnostyki próchnicy z perspektywy klinicysty, obejmujący zarówno wykrycie zmiany, jak i określenie jej zasięgu
+dowód: [13.3] "Dla klinicysty oprócz wykrycia zmiany próchnicowej istotne jest określenie jej zasięgu, czyli stwierdzenie, czy ogranicza się tylko do szkliwa, a zatem jest odwracalna, czy też obejmuje zębinę, stanowiąc uszkodzenie nieodwracalne i wymagające wypełnienia."
+A: mutacja=fałszywe utożsamienie wykrycia z pełną diagnozą | kotwica=brzmi jak uproszczenie, które mogłoby wydawać się logiczne dla osoby spoza zawodu | granica=[13.3] klinicysta musi dodatkowo określić zasięg zmiany, więc samo wykrycie nie wystarcza
+B: mutacja=zawężenie celu do kwalifikacji do leczenia inwazyjnego | kotwica=decyzja o leczeniu inwazyjnym jest realnym elementem postępowania, więc brzmi wiarygodnie jako jedyny cel | granica=[13.3] ustalenie zasięgu (szkliwo vs zębina) jest odrębnym, wprost wymienionym celem badania
+C: KLUCZ
+D: mutacja=fałszywe utożsamienie rozpoznania jakościowego i ilościowego | kotwica=oba pojęcia dotyczą tego samego procesu diagnostycznego, więc łatwo je pomylić jako tożsame | granica=[13.3] rozpoznanie jakościowe i ilościowe są opisane jako odrębne, kontrastowe podejścia, nie jako tożsame
+E: mutacja=ograniczenie znaczenia oceny zasięgu do badań naukowych | kotwica=brzmi jak ostrożne zawężenie zastosowania praktycznego do kontekstu akademickiego | granica=[13.3] ocena zasięgu zmiany jest wprost powiązana z wyborem postępowania klinicznego (odwracalne vs wymagające wypełnienia)
+
+---

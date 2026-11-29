@@ -1,0 +1,502 @@
+ID: ZAC13-043
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje zależność między konsystencją a aktywnością próchnicy korzenia?
+
+A. aktywna zmiana ma konsystencję miękką lub skórzastą, a zatrzymana jest twarda
+B. aktywna zmiana jest twarda, a zatrzymana ma konsystencję miękką lub skórzastą
+C. konsystencja nie ma związku z aktywnością zmiany, decyduje wyłącznie barwa
+D. obie postacie mają identyczną, pośrednią konsystencję, różnicowaną wyłącznie umiejscowieniem względem brzegu dziąsłowego
+E. aktywność zmiany zależy wyłącznie od głębokości ubytku, niezależnie od jej konsystencji
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Aktywna** próchnica korzenia ma konsystencję **miękką lub skórzastą** i może wykazywać minimalne ubytki, natomiast zmiana **zatrzymana** jest **twarda** i najczęściej umiejscowiona w obszarze wolnym od płytki. To właśnie konsystencja, a nie sama barwa czy głębokość ubytku, jest głównym klinicznym wyznacznikiem aktywności zmiany. Barwa bywa myląca, ponieważ zmiana ulega przebarwieniu barwnikami z pożywienia i leków, niezależnie od tego, czy jest aktywna, czy zatrzymana.
+
+PROJEKT:
+encja: zależność między konsystencją a aktywnością próchnicy korzenia
+dowód: [13.14] "Aktywne zmiany mają miękką lub skórzastą konsystencję i mogą wykazywać minimalne ubytki. Zatrzymane zmiany są twarde i najczęściej umiejscowione w obszarze wolnym od płytki, mogą wykazywać ubytek tkanki."
+A: KLUCZ
+B: mutacja=odwrócenie relacji konsystencja/aktywność | kotwica=brzmi jak przestawiona, ale wciąż uporządkowana wersja prawdziwej zależności | granica=[13.14] to aktywna zmiana jest miękka lub skórzasta, nie twarda
+C: mutacja=zaprzeczenie związku konsystencji z aktywnością, podmiana na barwę | kotwica=barwa jest realną cechą opisywaną w tym samym akapicie, więc brzmi wiarygodnie jako czynnik decydujący | granica=[13.14] kolor nie jest dobrym wskaźnikiem aktywności zmiany, o aktywności decyduje konsystencja
+D: mutacja=zaprzeczenie istnienia różnicy konsystencji, podmiana na umiejscowienie | kotwica=umiejscowienie względem dziąsła jest realną cechą opisywaną w źródle, więc brzmi wiarygodnie | granica=[13.14] aktywna i zatrzymana zmiana różnią się właśnie konsystencją, nie tylko umiejscowieniem
+E: mutacja=podmiana czynnika decydującego na głębokość ubytku | kotwica=głębokość ubytku brzmi jak intuicyjny wskaźnik zaawansowania zmiany | granica=[13.14] o aktywności decyduje konsystencja zmiany, nie jej głębokość
+
+---
+ID: ZAC13-044
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących diagnostyki próchnicy korzenia:
+
+1) Aktywne zmiany próchnicy korzenia mają miękką lub skórzastą konsystencję i mogą wykazywać minimalne ubytki.
+2) Kolor nie jest dobrym wskaźnikiem aktywności zmiany, ponieważ ulega ona przebarwieniu barwnikami z pożywienia i lekami, takimi jak kawa, herbata, tytoń czy chlorheksydyna.
+3) Używanie ostrego zgłębnika jest zalecaną metodą oceny aktywności próchnicy korzenia, ponieważ nie stwarza żadnego ryzyka dla powierzchni zęba.
+4) Nowe zmiany próchnicy korzenia pojawiają się wyłącznie w miejscu istniejącej już zmiany zatrzymanej, nigdy niezależnie od niej.
+5) Przy recesji dziąsła zmiana próchnicowa korzenia szerzy się w kierunku wierzchołkowym.
+
+A. 1, 2 i 5
+B. 1, 2, 3 i 5
+C. 2 i 4
+D. 1, 3 i 5
+E. 1, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Aktywna próchnica korzenia ma konsystencję **miękką lub skórzastą**, a jej barwa jest zwodnicza, bo ulega przebarwieniu **barwnikami z pożywienia i leków**. Przy **recesji dziąsła** zmiana szerzy się w kierunku wierzchołkowym, a nowe zmiany mogą pojawiać się **niezależnie** od istniejącej już zmiany zatrzymanej, więc stwierdzenie 4 jest fałszywe. Ostry zgłębnik jest wręcz **przeciwwskazany** do rutynowej oceny — może wytworzyć małe otwory, w których gromadzi się płytka, dlatego bezpieczniejszy jest zgłębnik z kuleczką lub ekskawator.
+
+PROJEKT:
+encja: cechy diagnostyczne aktywnej próchnicy korzenia oraz ograniczenia stosowania ostrego zgłębnika i mechanizm powstawania nowych zmian
+dowód: [13.14] "Aktywne zmiany mają miękką lub skórzastą konsystencję i mogą wykazywać minimalne ubytki."
+prawda: 1, 2, 5
+fałsz: 3 — [13.14] "Ostry zgłębnik może spowodować powstanie małych otworów, w których będzie gromadzić się płytka"; 4 — [13.14] "Nowe zmiany mogą pojawiać się niezależnie od istniejącej już zatrzymanej zmiany"
+A: KLUCZ
+B: mutacja=dodanie pozycji 3 | kotwica=pozycja 3 brzmi wiarygodnie, bo dotyczy powszechnie znanego narzędzia diagnostycznego | granica=[13.14] ostry zgłębnik jest wręcz niezalecany do oceny próchnicy korzenia, więc pozycja 3 jest fałszywa
+C: mutacja=podmiana pozycji 1, 5 na 4 | kotwica=pozycja 4 brzmi wiarygodnie, bo dotyczy realnego mechanizmu rozwoju zmian | granica=[13.14] nowe zmiany mogą powstawać niezależnie od istniejącej zmiany zatrzymanej, więc pozycja 4 jest fałszywa
+D: mutacja=podmiana pozycji 2 na 3 | kotwica=pozycja 3 brzmi wiarygodnie w kontekście narzędzi diagnostycznych wymienionych w tym samym akapicie | granica=[13.14] pozycja 3 jest fałszywa, a pominięta pozycja 2 jest prawdziwa
+E: mutacja=podmiana pozycji 2 na 4 | kotwica=pozycja 4 brzmi wiarygodnie, bo dotyczy realnego mechanizmu opisanego w tym samym akapicie | granica=[13.14] pozycja 4 jest fałszywa, a pominięta pozycja 2 jest prawdziwa
+
+---
+ID: ZAC13-045
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Narzędzie do oceny ryzyka próchnicy w postaci bezpłatnego, interaktywnego programu komputerowego, dostępnego pod adresem www.mah.se, wizualizującego procentowy udział poszczególnych czynników ryzyka, to:
+
+A. Kwestionariusz CAMBRA zaakceptowany przez ADA
+B. Wskaźnik RCI (root caries index) według Katza
+C. Test bakteryjny Dentobuff
+D. Test CRT-bacteria, oceniający liczbę kolonii bakterii S. mutans i Lactobacillus spp. w próbce śliny pobranej od pacjenta w warunkach ambulatoryjnych, bez konieczności hodowli laboratoryjnej
+E. Program komputerowy opracowany przez D. Bratthalla i współpracowników
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Program Bratthalla i współpracowników** (2004) jest bezpłatnym, interaktywnym narzędziem edukacyjnym dostępnym w internecie, które po wprowadzeniu danych wizualizuje procentowy udział poszczególnych **czynników ryzyka** próchnicy oraz aktualne szanse na uniknięcie jej przyrostu. Kwestionariusz **CAMBRA** i wskaźnik **RCI** to odrębne narzędzia oceny ryzyka i intensywności próchnicy korzenia, a testy **Dentobuff** i **CRT-bacteria** służą do oceny parametrów śliny i flory bakteryjnej, nie do wizualizacji procentowego udziału czynników ryzyka.
+
+PROJEKT:
+encja: identyfikacja programu komputerowego Bratthalla na podstawie jego funkcji i sposobu udostępnienia
+dowód: [13.15] "Od kilku lat dostępny jest edukacyjny interaktywny program komputerowy opracowany przez D. Bratthalla i wsp. (2004) do oceny ryzyka próchnicy u pacjenta. Po wprowadzeniu danych wizualizuje on procentowy udział poszczególnych czynników ryzyka próchnicy."
+A: mutacja=podmiana identyfikowanego narzędzia na CAMBRA | kotwica=CAMBRA jest też narzędziem oceny ryzyka próchnicy opisanym w tym samym akapicie | granica=[13.15] CAMBRA jest kwestionariuszem kwalifikującym do grup ryzyka, nie programem wizualizującym procentowy udział czynników
+B: mutacja=podmiana identyfikowanego narzędzia na RCI | kotwica=RCI jest też wskaźnikiem liczbowym związanym z ryzykiem, więc brzmi wiarygodnie | granica=[13.15] RCI ocenia intensywność próchnicy korzenia jako proporcję powierzchni, nie wizualizuje procentowego udziału czynników ryzyka
+C: mutacja=podmiana identyfikowanego narzędzia na test Dentobuff | kotwica=Dentobuff jest realnym testem wymienionym w tym samym akapicie | granica=[13.15] Dentobuff ocenia parametry śliny, nie jest programem komputerowym wizualizującym czynniki ryzyka
+D: mutacja=podmiana identyfikowanego narzędzia na test CRT-bacteria, z rozbudowanym opisem | kotwica=rozbudowany opis brzmi na pierwszy rzut oka precyzyjnie i fachowo | granica=[13.15] CRT-bacteria ocenia liczbę kolonii bakteryjnych w ślinie, nie jest programem komputerowym
+E: KLUCZ
+
+---
+ID: ZAC13-046
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Po jakim czasie należy ponownie ocenić zmianę próchnicową na wolnej powierzchni gładkiej, oszacowaną wstępnie jako trudną do jednoznacznego zakwalifikowania (aktywna czy przewlekła)?
+
+A. po 1 miesiącu
+B. po 3 miesiącach
+C. po 6 miesiącach
+D. po 12 miesiącach
+E. po 24 miesiącach, co odpowiada górnej granicy przedziału czasowego opisywanego dla progresji zmian ograniczonych do szkliwa aż do ich uwidocznienia w obrazie radiologicznym powierzchni stycznych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zmianę na wolnej powierzchni gładkiej, której trudno jednoznacznie ocenić aktywność, należy powtórnie skontrolować po upływie **6 miesięcy**, a w przypadku stwierdzonej progresji podjąć leczenie inwazyjne. Ten sam interwał (6 miesięcy) obowiązuje również przy kontroli pacjentów o niskim ryzyku próchnicy leczonych nieinwazyjnie. Krótsze odstępy nie dają czasu na uwidocznienie realnej zmiany, a znacznie dłuższe (rzędu lat) dotyczą całkowicie innego zjawiska — powolnej progresji zmian szkliwnych do zębiny, a nie rutynowej kontroli klinicznej.
+
+PROJEKT:
+encja: odstęp czasowy do ponownej oceny trudnej do jednoznacznego zakwalifikowania zmiany na wolnej powierzchni gładkiej
+dowód: [13.17] "Zmianę należy powtórnie ocenić po upływie 6 miesięcy i w przypadku progresji podjąć leczenie inwazyjne."
+A: mutacja=podmiana wartości na znacznie krótszy okres | kotwica=krótki okres brzmi jak ostrożne, częste monitorowanie | granica=[13.17] przyjęty interwał kontroli to 6 miesięcy, nie 1 miesiąc
+B: mutacja=podmiana wartości na sąsiedni krótszy okres | kotwica=wartość bliska poprawnej, więc łatwa do pomylenia | granica=[13.17] przyjęty interwał kontroli to 6 miesięcy, nie 3 miesiące
+C: KLUCZ
+D: mutacja=podmiana wartości na sąsiedni dłuższy okres | kotwica=roczna kontrola brzmi jak typowy, standardowy interwał w stomatologii zachowawczej | granica=[13.17] przyjęty interwał kontroli to 6 miesięcy, nie 12 miesięcy
+E: mutacja=podmiana wartości na znacznie dłuższy okres, z fałszywym uzasadnieniem odwołującym się do innego zjawiska | kotwica=przywołany fakt o progresji zmian szkliwnych (2–6 lat) jest prawdziwy, ale dotyczy innego zagadnienia | granica=[13.17] interwał kontroli klinicznej wynosi 6 miesięcy, a nie lata — to osobna kwestia od tempa progresji zmiany nieleczonej
+
+---
+ID: ZAC13-047
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących decyzji terapeutycznych przy zmianach próchnicowych powierzchni stycznej ograniczonych do szkliwa lub zaczynających obejmować zębinę:
+
+1) Zmiana ograniczona do szkliwa na powierzchni stycznej powinna być zawsze leczona inwazyjnie, niezależnie od poziomu ryzyka próchnicy pacjenta.
+2) Progresja zmiany w obrębie szkliwa jest szybka — zmiany w zębinie stają się widoczne na radiogramach już po kilku tygodniach.
+3) U pacjentów z wysokim lub umiarkowanym ryzykiem próchnicy zmianę obejmującą całe szkliwo i zaczynającą obejmować zębinę należy leczyć operacyjnie.
+4) Zęby z ubytkami twardych tkanek widocznymi na radiogramach powinny być leczone chirurgicznie, czyli wypełnione.
+5) Decyzję o leczeniu zmiany na powierzchni stycznej podejmuje się wyłącznie na podstawie badania histologicznego pobranej tkanki.
+
+A. 3 i 5
+B. 2 i 4
+C. 1, 3, 4 i 5
+D. 3 i 4
+E. tylko 2
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+U pacjentów młodych lub z **wysokim bądź umiarkowanym ryzykiem** próchnicy zmianę obejmującą całe szkliwo i zaczynającą obejmować zębinę należy leczyć **operacyjnie**, a zęby z ubytkami twardych tkanek widocznymi na radiogramach — leczyć chirurgicznie, czyli wypełnić. Zmiana ograniczona wyłącznie do szkliwa nie jest jednak leczona zawsze inwazyjnie — u pacjentów o niskim ryzyku stosuje się postępowanie zapobiegawcze z kontrolą po 6 miesiącach. Progresja zmiany w szkliwie jest przy tym **powolna** (2–6 lat), a decyzję terapeutyczną podejmuje się na podstawie obrazu **radiologicznego**, a nie badania histologicznego.
+
+PROJEKT:
+encja: kryteria decyzji terapeutycznej (inwazyjne vs nieinwazyjne) przy zmianach próchnicowych powierzchni stycznej w zależności od zasięgu zmiany i poziomu ryzyka pacjenta
+dowód: [13.17] "u młodych pacjentów lub pacjentów z wysokim bądź umiarkowanym ryzykiem próchnicy należy leczyć taką zmianę operacyjnie. W przypadku pacjentów o niskim ryzyku postępuje się nieinwazyjnie (zapobiegawczo) z następczą kontrolą zmiany po 6 miesiącach. Zęby z ubytkami twardych tkanek widocznymi na radiogramach powinny być leczone chirurgicznie, tj. wypełnione."
+prawda: 3, 4
+fałsz: 1 — [13.17] "W przypadku pacjentów o niskim ryzyku postępuje się nieinwazyjnie (zapobiegawczo) z następczą kontrolą zmiany po 6 miesiącach"; 2 — [13.17] "progresja zmiany w obrębie szkliwa jest powolna: upływa 2–6 lat, zanim zmiany w zębinie będą widoczne na radiogramach"; 5 — [13.17] "decyzję podejmuje się jedynie na podstawie radiologicznego obrazu zmiany"
+A: mutacja=podmiana pozycji 4 na 5 | kotwica=pozycja 5 brzmi wiarygodnie, bo histologia kojarzy się z metodą obiektywną i dokładną | granica=[13.17] decyzję podejmuje się na podstawie obrazu radiologicznego, nie badania histologicznego
+B: mutacja=podmiana pozycji 3 na 2 | kotwica=pozycja 2 brzmi wiarygodnie, bo dotyczy tempa progresji zmiany, tematu poruszanego w tym samym akapicie | granica=[13.17] progresja zmiany w szkliwie jest powolna (2–6 lat), nie szybka, więc pozycja 2 jest fałszywa
+C: mutacja=dodanie pozycji 1, 5 | kotwica=pozycje 1 i 5 brzmią wiarygodnie, bo dotyczą tego samego zagadnienia decyzji terapeutycznej | granica=[13.17] pozycje 1 i 5 są fałszywe wobec rzeczywistych kryteriów decyzji opisanych w źródle
+D: KLUCZ
+E: mutacja=podmiana pozycji 3, 4 na 2 | kotwica=pozycja 2 brzmi wiarygodnie, bo dotyczy tempa progresji zmiany | granica=[13.17] pozycja 2 jest fałszywa, a pominięte pozycje 3 i 4 są prawdziwe
+
+---
+ID: ZAC13-048
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do gabinetu zgłasza się dorosły pacjent o niskim ryzyku próchnicy (dobra higiena, prawidłowa dieta, brak innych czynników ryzyka). W obrazie radiologicznym stwierdzono u niego zmianę ograniczoną do szkliwa na powierzchni stycznej, bez cech zajęcia zębiny. Jakie postępowanie jest wskazane?
+
+A. Natychmiastowe opracowanie ubytku i wypełnienie
+B. Postępowanie nieinwazyjne (zapobiegawcze) z kontrolą zmiany po 6 miesiącach
+C. Ekstrakcja zęba jako metoda najbardziej radykalna
+D. Leczenie kanałowe w celu ochrony miazgi
+E. Natychmiastowe leczenie operacyjne, niezależnie od poziomu ryzyka pacjenta
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+U pacjenta o **niskim ryzyku** próchnicy zmianę ograniczoną do szkliwa leczy się **nieinwazyjnie** (zapobiegawczo), z następczą kontrolą po **6 miesiącach** — dopiero stwierdzona progresja uzasadnia leczenie inwazyjne. Natychmiastowe opracowanie ubytku, ekstrakcja czy leczenie kanałowe byłyby nieproporcjonalnie inwazyjne wobec zmiany ograniczonej wyłącznie do szkliwa. Leczenie operacyjne niezależnie od ryzyka jest zarezerwowane dla pacjentów młodych lub z wysokim bądź umiarkowanym ryzykiem, nie dla tego przypadku.
+
+PROJEKT:
+encja: dobór postępowania terapeutycznego dla zmiany ograniczonej do szkliwa u dorosłego pacjenta o niskim ryzyku próchnicy
+dowód: [13.17] "W przypadku pacjentów o niskim ryzyku postępuje się nieinwazyjnie (zapobiegawczo) z następczą kontrolą zmiany po 6 miesiącach."
+A: mutacja=podmiana postępowania na natychmiastowe wypełnienie | kotwica=natychmiastowe działanie brzmi jak ostrożne, „bezpieczne” podejście kliniczne | granica=[13.17] zmiana ograniczona do szkliwa u pacjenta niskiego ryzyka jest leczona nieinwazyjnie, nie przez natychmiastowe wypełnienie
+B: KLUCZ
+C: mutacja=podmiana postępowania na ekstrakcję | kotwica=brzmi jak celowo skrajna, łatwa do odrzucenia opcja | granica=[13.17] zmiana ograniczona do szkliwa nie uzasadnia żadnego zabiegu radykalnego, tym bardziej ekstrakcji
+D: mutacja=podmiana postępowania na leczenie kanałowe | kotwica=ochrona miazgi brzmi jak uzasadniony cel kliniczny w ogólnym sensie | granica=[13.17] zmiana ograniczona do szkliwa nie zagraża miazdze i nie wymaga leczenia kanałowego
+E: mutacja=zaprzeczenie roli poziomu ryzyka w decyzji terapeutycznej | kotwica=leczenie operacyjne rzeczywiście bywa wskazane przy innym poziomie ryzyka, więc brzmi wiarygodnie w oderwaniu od kontekstu | granica=[13.17] leczenie operacyjne niezależnie od ryzyka dotyczy pacjentów młodych lub z wysokim/umiarkowanym ryzykiem, nie tego przypadku niskiego ryzyka
+
+---
+ID: ZAC13-049
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który wskaźnik oceny intensywności próchnicy korzenia oblicza się według wzoru (RD + RF)/(RD + RF + RN) × 100?
+
+A. Wskaźnik RCI (root caries index) według Katza
+B. Kwestionariusz CAMBRA
+C. Program komputerowy Bratthalla
+D. Test bakteryjny CRT-bacteria
+E. Wskaźnik radiologiczny opracowany przez Grondahla i współpracowników w 1977 roku, wykorzystywany do oceny zaawansowania zmian próchnicowych widocznych na radiogramie
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Wskaźnik RCI** (root caries index) według Katza określa liczbę zmian próchnicowych korzenia jako proporcję **odsłoniętych powierzchni korzenia**, obliczaną według wzoru uwzględniającego liczbę powierzchni ze zmianami (RD), wypełnionych (RF) i odsłoniętych (RN). Kwestionariusz **CAMBRA** i program **Bratthalla** służą do ogólnej kwalifikacji ryzyka próchnicy, nie do obliczania konkretnego wzoru procentowego, a wskaźnik **Grondahla** dotyczy zupełnie innego zagadnienia — oceny zaawansowania zmian na radiogramie, nie intensywności próchnicy korzenia.
+
+PROJEKT:
+encja: identyfikacja wskaźnika RCI na podstawie jego wzoru obliczeniowego
+dowód: [13.15] "W ocenie intensywności próchnicy korzenia można zastosować wskaźnik próchnicy korzenia według Katza (root caries index – RCI)... Wskaźnik, wyrażany w procentach, oblicza się według wzoru: (RD + RF)/(RD + RF + RN) × 100."
+A: KLUCZ
+B: mutacja=podmiana identyfikowanego narzędzia na CAMBRA | kotwica=CAMBRA jest też narzędziem oceny ryzyka próchnicy korzenia opisanym w tym samym akapicie | granica=[13.15] CAMBRA jest kwestionariuszem kwalifikującym do grup ryzyka, nie wzorem liczbowym
+C: mutacja=podmiana identyfikowanego narzędzia na program Bratthalla | kotwica=program Bratthalla jest też narzędziem liczbowym ocenianym procentowo, więc brzmi wiarygodnie | granica=[13.15] program Bratthalla wizualizuje udział czynników ryzyka, nie oblicza proporcji powierzchni korzenia wg podanego wzoru
+D: mutacja=podmiana identyfikowanego narzędzia na test CRT-bacteria | kotwica=CRT-bacteria jest realnym testem wymienionym w tym rozdziale | granica=[13.15] CRT-bacteria ocenia liczbę kolonii bakteryjnych, nie jest wzorem opartym na powierzchniach korzenia
+E: mutacja=podmiana identyfikowanego narzędzia na wskaźnik Grondahla, z rozbudowanym opisem | kotwica=przywołany fakt o Grondahlu i roku 1977 jest prawdziwy, tylko dotyczy innego wskaźnika | granica=[13.10] wskaźnik Grondahla dotyczy oceny radiologicznego zaawansowania zmian, nie proporcji powierzchni korzenia wg wzoru RCI
+
+---
+ID: ZAC13-050
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Dlaczego stwierdzenie szaroniebieskiego zabarwienia tkanek zęba wokół wypełnienia amalgamatowego nie jest jednoznacznym dowodem próchnicy wtórnej?
+
+A. Ponieważ takie samo zabarwienie mogą powodować także produkty korozji amalgamatu wnikające w kanaliki zębinowe lub odbicie światła od wypełnienia
+B. Ponieważ zabarwienie amalgamatowe zawsze ustępuje samoistnie po kilku miesiącach, niezależnie od jego przyczyny
+C. Ponieważ próchnica wtórna przy wypełnieniach amalgamatowych w ogóle nie powoduje żadnej zmiany zabarwienia tkanek
+D. Ponieważ zabarwienie to jest wyłącznie efektem starzenia się materiału wypełniającego, niezwiązanym z żadnym procesem patologicznym
+E. Ponieważ ocena zabarwienia wymaga zastosowania metod histologicznych, niedostępnych w warunkach klinicznych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Szaroniebieskie zabarwienie tkanek wokół wypełnienia amalgamatowego jest **niejednoznaczne diagnostycznie**, ponieważ może wynikać zarówno z próchnicy wtórnej, jak i z **korozji amalgamatu** wnikającej w kanaliki zębinowe, albo po prostu z **odbicia światła** od samego wypełnienia. To właśnie ta wieloznaczność przyczynowa — a nie brak zmiany zabarwienia czy konieczność badania histologicznego — sprawia, że amalgamat jest szczególnie trudnym materiałem w diagnostyce próchnicy wtórnej. Dodatkowym utrudnieniem jest sama cecha materiału, jaką jest naturalne występowanie rowka wokół wypełnienia, niebędącego automatycznie miejscem rozwoju próchnicy.
+
+PROJEKT:
+encja: przyczyna niejednoznaczności diagnostycznej szaroniebieskiego zabarwienia tkanek wokół wypełnień amalgamatowych
+dowód: [13.20] "Występujące wokół wypełnień amalgamatowych szaroniebieskie zabarwienie tkanek zęba może być następstwem próchnicy wtórnej, wniknięcia produktów korozji amalgamatu w kanaliki zębinowe lub odbicia światła od wypełnienia."
+A: KLUCZ
+B: mutacja=podmiana przyczyny na samoistne ustępowanie zabarwienia | kotwica=samoistne ustępowanie brzmi jak uspokajający, łatwy do zapamiętania mechanizm | granica=[13.20] źródło nie wskazuje samoistnego ustępowania zabarwienia jako przyczyny niejednoznaczności diagnostycznej
+C: mutacja=zaprzeczenie związku próchnicy wtórnej z zabarwieniem | kotwica=brzmi jak stanowcze, uspokajające zaprzeczenie problemu | granica=[13.20] próchnica wtórna jest jedną z realnych przyczyn tego zabarwienia, więc nie można jej wykluczyć
+D: mutacja=podmiana przyczyny na starzenie się materiału | kotwica=starzenie się materiału stomatologicznego brzmi jak wiarygodny, neutralny proces | granica=[13.20] źródło wskazuje korozję i odbicie światła, nie ogólne starzenie się materiału, jako przyczyny niejednoznaczności
+E: mutacja=podmiana przyczyny na konieczność badania histologicznego | kotwica=badanie histologiczne brzmi jak metoda obiektywna, więc jego konieczność brzmi wiarygodnie | granica=[13.20] źródło nie wymaga badania histologicznego — problemem jest wieloznaczność przyczynowa samego zabarwienia klinicznego
+
+---
+ID: ZAC13-051
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących próchnicy powierzchni żującej oraz próchnicy korzenia:
+
+1) Próchnica w dołkach i bruzdach na powierzchni żującej jest łatwa do zdiagnozowania we wczesnym stadium.
+2) Nawet rozległa, zaawansowana zmiana próchnicy korzenia jest zazwyczaj głęboka, sięgająca blisko miazgi.
+3) Energiczne zgłębnikowanie zmiany próchnicy korzenia jest zalecaną metodą potwierdzenia jej aktywności.
+4) Dostrzegalne na radiogramach zmiany demineralizacyjne powierzchni żującej powinny być leczone chirurgicznie.
+5) Zlewające się zmiany próchnicy korzenia nigdy nie prowadzą do odłamania korony zęba.
+
+A. tylko 1
+B. tylko 4
+C. 2, 4 i 5
+D. 1, 3, 4 i 5
+E. tylko 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Próchnica w dołkach i bruzdach jest **trudna**, a nie łatwa, do zdiagnozowania we wczesnym stadium, dlatego te miejsca są szczególnie podatne na rozwój zmiany — dopiero **dostrzegalne na radiogramach** zmiany demineralizacyjne powierzchni żującej kwalifikują się do leczenia chirurgicznego. Nawet rozległa zmiana próchnicy korzenia jest zazwyczaj **płytka**, a nie głęboka, a energiczne zgłębnikowanie jest wręcz **przeciwwskazane**, bo może uszkodzić powierzchnię zęba. Zlewające się zmiany korzenia mogą natomiast okrążyć szyjkę zęba i doprowadzić do **odłamania korony**, więc stwierdzenie 5 jest fałszywe.
+
+PROJEKT:
+encja: trudność wczesnej diagnostyki próchnicy powierzchni żującej oraz cechy zaawansowanej próchnicy korzenia (głębokość, ryzyko zgłębnikowania, ryzyko odłamania korony)
+dowód: [13.18] "Próchnica w dołkach i bruzdach występujących na powierzchni żującej jest trudna do zdiagnozowania we wczesnym stadium i dlatego są one szczególnie podatnymi na próchnicę miejscami. Dostrzegalne na radiogramach zmiany demineralizacyjne powinny być leczone chirurgicznie."
+prawda: 4
+fałsz: 1 — [13.18] "Próchnica w dołkach i bruzdach występujących na powierzchni żującej jest trudna do zdiagnozowania we wczesnym stadium"; 2 — [13.19] "Nawet rozległa zmiana jest płytka"; 3 — [13.19] "Należy unikać energicznego zgłębnikowania zmiany, aby nie uszkodzić powierzchni zęba"; 5 — [13.19] "Zlewające się zmiany próchnicowe mogą okrążyć szyjkę zęba i w dalszej konsekwencji doprowadzić do odłamania korony zęba"
+A: mutacja=podmiana pozycji 4 na 1 | kotwica=pozycja 1 brzmi wiarygodnie, bo dotyczy tego samego tematu co pozycja 4 (diagnostyka powierzchni żującej) | granica=[13.18] próchnica w dołkach i bruzdach jest trudna, nie łatwa, do zdiagnozowania we wczesnym stadium
+B: KLUCZ
+C: mutacja=dodanie pozycji 2, 5 | kotwica=pozycje 2 i 5 dotyczą próchnicy korzenia i brzmią spójnie razem z pozycją 4 | granica=[13.19] pozycje 2 i 5 są fałszywe wobec rzeczywistych cech opisanych w źródle
+D: mutacja=dodanie pozycji 1, 3, 5 | kotwica=cztery z pięciu pozycji tworzą pozornie obszerny, wiarygodny zestaw | granica=[13.18] [13.19] pozycje 1, 3 i 5 są fałszywe wobec rzeczywistych faktów opisanych w źródle
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=pozycja 3 brzmi wiarygodnie, bo dotyczy realnego narzędzia diagnostycznego (zgłębnika) | granica=[13.19] energiczne zgłębnikowanie jest niezalecane, nie jest metodą potwierdzania aktywności zmiany
+
+---
+ID: ZAC13-052
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących diagnostyki próchnicy wtórnej:
+
+1) Nie istnieją metody jednoznacznie odróżniające aktywną postać próchnicy wtórnej od nieaktywnej.
+2) Diagnoza próchnicy wtórnej opiera się na badaniu wizualnym, zgłębnikowaniu i badaniu radiologicznym.
+3) Do objawów próchnicy wtórnej należą plama próchnicowa wokół wypełnienia, szczelina brzeżna oraz przebarwienie tkanek wokół wypełnienia.
+4) Jeśli zmiana próchnicy wtórnej nie ulega progresji, może nie wymagać interwencji.
+5) Próchnica wtórna występuje wyłącznie na koronie zęba i nigdy nie obejmuje korzenia.
+
+A. 1 i 4
+B. 2, 3 i 4
+C. 1, 2, 3 i 5
+D. 1, 3, 4 i 5
+E. 1, 2, 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Brak jest metod jednoznacznie odróżniających **aktywną** postać próchnicy wtórnej od nieaktywnej, a jej diagnoza opiera się na badaniu **wizualnym, zgłębnikowaniu i badaniu radiologicznym**. Do typowych objawów należą plama próchnicowa wokół wypełnienia, szczelina brzeżna i przebarwienie tkanek, a jeśli zmiana nie ulega **progresji**, może wcale nie wymagać interwencji. Próchnica wtórna występuje jednak zarówno na **koronie, jak i na korzeniu**, często wzdłuż połączenia szkliwno-cementowego, więc stwierdzenie 5 jest fałszywe.
+
+PROJEKT:
+encja: cechy diagnostyczne próchnicy wtórnej (brak metod różnicujących aktywność, metody diagnostyczne, objawy, kryterium interwencji) oraz lokalizacja zmiany
+dowód: [13.20] "Diagnoza jest oparta na badaniu wizualnym, zgłębnikowaniu i badaniu radiologicznym. Brak jest metod odróżniających postać aktywną od nieaktywnej."
+prawda: 1, 2, 3, 4
+fałsz: 5 — [13.20] "Występuje na koronie i korzeniu, często wzdłuż połączenia szkliwno-cementowego"
+A: mutacja=usunięcie pozycji 2, 3 | kotwica=pozostawione pozycje 1 i 4 same w sobie brzmią wiarygodnie i kompletnie | granica=[13.20] pominięte pozycje 2 i 3 są równie prawdziwe wobec źródła
+B: mutacja=usunięcie pozycji 1 | kotwica=trzy z pięciu pozycji tworzą pozornie spójny zestaw dotyczący diagnostyki i objawów | granica=[13.20] pominięta pozycja 1 jest równie prawdziwa wobec źródła
+C: mutacja=podmiana pozycji 4 na 5 | kotwica=pozycja 5 brzmi wiarygodnie, bo dotyczy lokalizacji zmiany, tematu poruszanego w tym samym akapicie | granica=[13.20] próchnica wtórna występuje zarówno na koronie, jak i na korzeniu, więc pozycja 5 jest fałszywa
+D: mutacja=podmiana pozycji 2 na 5 | kotwica=pozycja 5 brzmi wiarygodnie, bo dotyczy lokalizacji zmiany | granica=[13.20] pozycja 5 jest fałszywa, a pominięta pozycja 2 jest prawdziwa
+E: KLUCZ
+
+---
+ID: ZAC13-053
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W ciągu ilu lat następuje progresja zmiany próchnicowej ograniczonej do szkliwa powierzchni stycznej, zanim zmiany w zębinie staną się widoczne na radiogramach?
+
+A. 0,5–1 roku
+B. 1–2 lat
+C. 2–6 lat
+D. 6–10 lat
+E. ponad 10 lat, co współgra z ogólną obserwacją, że zmiany ograniczone wyłącznie do szkliwa cechują się bardzo powolną, wieloletnią dynamiką progresji niezależnie od poziomu higieny jamy ustnej pacjenta
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Progresja zmiany próchnicowej ograniczonej do **szkliwa** powierzchni stycznej jest **powolna** — upływa **2–6 lat**, zanim zmiany w zębinie staną się widoczne na radiogramach. Ta długa dynamika tłumaczy, dlaczego zmiany ograniczone do szkliwa mogą być leczone nieinwazyjnie z kontrolą co 6 miesięcy, a nie natychmiastowo. Zmiana nie ulegnie jednak zatrzymaniu samoistnie — konieczna jest poprawa poziomu higieny i całkowita eliminacja płytki, niezależnie od upływu czasu.
+
+PROJEKT:
+encja: czas progresji zmiany próchnicowej ograniczonej do szkliwa powierzchni stycznej do momentu uwidocznienia zmian w zębinie na radiogramie
+dowód: [13.17] "progresja zmiany w obrębie szkliwa jest powolna: upływa 2–6 lat, zanim zmiany w zębinie będą widoczne na radiogramach"
+A: mutacja=podmiana wartości na znacznie krótszy zakres | kotwica=krótki zakres brzmi jak intuicyjne, „bezpieczne” tempo progresji zmiany nieleczonej | granica=[13.17] przyjęty zakres to 2–6 lat, nie 0,5–1 roku
+B: mutacja=podmiana wartości na sąsiedni krótszy zakres | kotwica=wartość zbliżona do poprawnej, łatwa do pomylenia | granica=[13.17] przyjęty zakres to 2–6 lat, nie 1–2 lata
+C: KLUCZ
+D: mutacja=podmiana wartości na sąsiedni dłuższy zakres | kotwica=wartość bezpośrednio sąsiadująca z górną granicą poprawnego zakresu | granica=[13.17] przyjęty zakres to 2–6 lat, nie 6–10 lat
+E: mutacja=podmiana wartości na znacznie dłuższy zakres, z rozbudowanym fałszywym uzasadnieniem | kotwica=rozbudowane uzasadnienie brzmi na pierwszy rzut oka spójnie i fachowo | granica=[13.17] przyjęty zakres progresji to 2–6 lat, nie ponad 10 lat, a tempo progresji nie jest niezależne od higieny — bez poprawy higieny zmiana się nie zatrzyma
+
+---
+ID: ZAC13-054
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż liczbę naturalnych zębów, poniżej której posiadanie mniejszej ich liczby uznaje się za czynnik ryzyka rozwoju próchnicy korzenia:
+
+A. 5
+B. 7
+C. 8
+D. 9
+E. 12
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Za czynnik ryzyka rozwoju próchnicy korzenia uznaje się posiadanie **mniej niż 9 naturalnych zębów**, obok takich czynników jak odsłonięte korzenie, kieszonki przyzębne powyżej 3 mm czy uprzedni rozwój próchnicy korzenia. Wartości sąsiednie mogłyby sugerować inny, niepotwierdzony próg liczbowy, dlatego istotne jest zapamiętanie dokładnej granicy, a nie jedynie ogólnego kierunku zależności (mniej zębów = wyższe ryzyko). Ten czynnik jest jednym z kilku ocenianych łącznie przy kwalifikacji pacjenta do grupy ryzyka próchnicy korzenia.
+
+PROJEKT:
+encja: dokładny próg liczby naturalnych zębów uznawany za czynnik ryzyka rozwoju próchnicy korzenia
+dowód: [13.15] "posiadanie mniej niż 9 naturalnych zębów, uprzedni rozwój próchnicy korzenia"
+A: mutacja=podmiana wartości na znacznie niższą | kotwica=niska wartość brzmi wiarygodnie jako próg „poważnego” ubytku uzębienia | granica=[13.15] przyjęty próg to mniej niż 9 zębów, nie 5
+B: mutacja=podmiana wartości na sąsiednią niższą | kotwica=wartość bliska poprawnej, więc łatwa do pomylenia | granica=[13.15] przyjęty próg to mniej niż 9 zębów, nie 7
+C: mutacja=podmiana wartości na sąsiednią niższą | kotwica=wartość bezpośrednio sąsiadująca z poprawną | granica=[13.15] przyjęty próg to mniej niż 9 zębów, nie 8
+D: KLUCZ
+E: mutacja=podmiana wartości na sąsiednią wyższą | kotwica=wartość bezpośrednio sąsiadująca z poprawną od góry | granica=[13.15] przyjęty próg to mniej niż 9 zębów, nie 12
+
+---
+ID: ZAC13-055
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących oceny ryzyka próchnicy:
+
+1) Ocena ryzyka próchnicy opiera się na wywiadzie, badaniu klinicznym oraz specjalnych testach, takich jak ocena szybkości wydzielania i pojemności buforowej śliny.
+2) Kwestionariusz CAMBRA kwalifikuje pacjenta do jednej z czterech grup ryzyka: niskiego, umiarkowanego, wysokiego lub bardzo wysokiego.
+3) Wskaźnik RCI według Katza wyraża liczbę zmian próchnicowych korzenia jako proporcję zębów bezzębnych w jamie ustnej pacjenta.
+4) Program komputerowy opracowany przez Bratthalla i współpracowników jest dostępny wyłącznie odpłatnie, w wersji papierowej.
+5) Kwestionariusz CAMBRA jest przeznaczony wyłącznie dla dzieci w wieku 0–6 lat.
+
+A. 2 i 4
+B. 1 i 2
+C. 1 i 3
+D. 2, 4 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Ocena ryzyka próchnicy opiera się na **wywiadzie**, **badaniu klinicznym** i **specjalnych testach**, takich jak ocena szybkości wydzielania i pojemności buforowej śliny, a kwestionariusz **CAMBRA** kwalifikuje pacjenta do jednej z **czterech grup ryzyka**. Wskaźnik **RCI** wyraża proporcję **odsłoniętych powierzchni korzenia** ze zmianami próchnicowymi, a nie zębów bezzębnych, a program **Bratthalla** jest dostępny **bezpłatnie w internecie**, nie odpłatnie w wersji papierowej. Kwestionariusz CAMBRA obejmuje ponadto nie tylko małe dzieci, ale też dzieci starsze i osoby dorosłe, więc stwierdzenie 5 jest fałszywe.
+
+PROJEKT:
+encja: podstawy oceny ryzyka próchnicy (wywiad, badanie kliniczne, testy specjalne) oraz zakres stosowania kwestionariusza CAMBRA, w kontraście z błędnymi opisami wskaźnika RCI, programu Bratthalla i zakresu wiekowego CAMBRA
+dowód: [13.15] "Opiera się na wywiadzie (status społeczny, choroby ogólne, nawyki dietetyczne, nawyki higieniczne, podaż fluorków), badaniu klinicznym (liczba i lokalizacja zmian próchnicy pierwotnej i wtórnej, liczba wypełnień w obrębie korony i korzenia oraz miejsca zalegania płytki) i specjalnych testach (szybkość wydzielania i pojemność buforowa śliny...)."
+prawda: 1, 2
+fałsz: 3 — [13.15] "Określa on liczbę zmian próchnicowych korzenia jako proporcję odsłoniętych powierzchni korzenia"; 4 — [13.15] "dostępny bezpłatnie w internecie do instalacji na komputerze wraz z podręcznikiem pod adresem www.mah.se"; 5 — [13.15] "dla dzieci w wieku 0– 6 lat oraz dla dzieci powyżej 6. roku życia i osób dorosłych"
+A: mutacja=podmiana pozycji 1 na 4 | kotwica=pozycja 4 brzmi wiarygodnie, bo dostępność odpłatna jest typowa dla profesjonalnych narzędzi klinicznych | granica=[13.15] program Bratthalla jest dostępny bezpłatnie, nie odpłatnie, więc pozycja 4 jest fałszywa
+B: KLUCZ
+C: mutacja=podmiana pozycji 2 na 3 | kotwica=pozycja 3 brzmi wiarygodnie, bo dotyczy realnego wskaźnika liczbowego wymienionego w tym samym akapicie | granica=[13.15] RCI wyraża proporcję odsłoniętych powierzchni korzenia, nie zębów bezzębnych, więc pozycja 3 jest fałszywa
+D: mutacja=podmiana pozycji 1 na 4, 5 | kotwica=pozycje 4 i 5 brzmią wiarygodnie, bo dotyczą realnych narzędzi opisanych w tym samym akapicie | granica=[13.15] pozycje 4 i 5 są fałszywe wobec rzeczywistych faktów opisanych w źródle
+E: mutacja=dodanie pozycji 3, 5 | kotwica=cztery z pięciu pozycji tworzą pozornie obszerny, wiarygodny zestaw | granica=[13.15] pozycje 3 i 5 są fałszywe wobec rzeczywistych faktów opisanych w źródle
+
+---
+ID: ZAC13-056
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pacjent zgłasza się z odsłoniętymi korzeniami zębów, kieszonkami przyzębnymi o głębokości powyżej 3 mm, mniej niż 9 naturalnymi zębami oraz przebytą wcześniej próchnicą korzenia. Które z poniższych narzędzi zostało opracowane specjalnie do oceny intensywności próchnicy korzenia, wykorzystując proporcję odsłoniętych powierzchni korzenia?
+
+A. Kwestionariusz CAMBRA
+B. Program komputerowy Bratthalla
+C. Wskaźnik RCI według Katza
+D. Test bakteryjny CRT-bacteria
+E. Wskaźnik radiologiczny Grondahla
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wszystkie wymienione u pacjenta cechy — odsłonięte korzenie, głębokie kieszonki, mało zębów naturalnych, przebyta próchnica korzenia — są uznanymi **czynnikami ryzyka** próchnicy korzenia, a narzędziem służącym do liczbowej oceny jej **intensywności** jest właśnie **wskaźnik RCI** według Katza, wyrażający proporcję odsłoniętych powierzchni korzenia objętych zmianą lub wypełnieniem. CAMBRA i program Bratthalla służą do ogólnej **kategoryzacji ryzyka**, a nie do obliczania konkretnej proporcji powierzchni korzenia, a wskaźnik Grondahla dotyczy zupełnie innego zagadnienia — oceny radiologicznego zaawansowania zmian.
+
+PROJEKT:
+encja: dobór narzędzia diagnostycznego (RCI) do ilościowej oceny intensywności próchnicy korzenia u pacjenta z wieloma czynnikami ryzyka tej choroby
+dowód: [13.15] "za czynniki ryzyka rozwoju próchnicy korzenia uznaje się: występowanie zębów z odsłoniętymi korzeniami, z kieszonkami głębokości >3 mm, posiadanie mniej niż 9 naturalnych zębów, uprzedni rozwój próchnicy korzenia... W ocenie intensywności próchnicy korzenia można zastosować wskaźnik próchnicy korzenia według Katza (root caries index – RCI)... Określa on liczbę zmian próchnicowych korzenia jako proporcję odsłoniętych powierzchni korzenia."
+A: mutacja=podmiana narzędzia na CAMBRA | kotwica=CAMBRA jest też narzędziem związanym z ryzykiem próchnicy korzenia, wymienionym w tym samym akapicie | granica=[13.15] CAMBRA kategoryzuje ryzyko do czterech grup, nie oblicza proporcji powierzchni korzenia
+B: mutacja=podmiana narzędzia na program Bratthalla | kotwica=program Bratthalla jest też narzędziem liczbowym oceniającym ryzyko próchnicy | granica=[13.15] program Bratthalla wizualizuje udział czynników ryzyka, nie oblicza proporcji powierzchni korzenia
+C: KLUCZ
+D: mutacja=podmiana narzędzia na test CRT-bacteria | kotwica=CRT-bacteria jest realnym testem powiązanym z oceną ryzyka próchnicy | granica=[13.15] CRT-bacteria ocenia liczbę kolonii bakteryjnych w ślinie, nie proporcję powierzchni korzenia
+E: mutacja=podmiana narzędzia na wskaźnik Grondahla | kotwica=przywołany wskaźnik radiologiczny jest prawdziwym narzędziem z tego rozdziału, tylko dotyczy innego zagadnienia | granica=[13.10] wskaźnik Grondahla ocenia zaawansowanie zmian na radiogramie, nie intensywność próchnicy korzenia wg proporcji powierzchni
+
+---
+ID: ZAC13-057
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W którym roku D. Bratthall wraz ze współpracownikami opracował edukacyjny program komputerowy do oceny ryzyka próchnicy?
+
+A. 1977, rok przypisywany zupełnie innemu narzędziu — wskaźnikowi radiologicznemu oceny zaawansowania zmian próchnicowych, opracowanemu przez zespół Grondahla, niezwiązanemu z oceną ryzyka próchnicy u pacjenta
+B. 1998
+C. 2001
+D. 2010
+E. 2004
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Program komputerowy do oceny ryzyka próchnicy został opracowany przez **D. Bratthalla i współpracowników w 2004 roku** i od tego czasu jest dostępny bezpłatnie w internecie. Rok 1977 kojarzy się z tym rozdziałem, ale dotyczy zupełnie innego narzędzia — **wskaźnika radiologicznego Grondahla**, służącego do oceny zaawansowania zmian widocznych na radiogramie, a nie do szacowania ryzyka próchnicy u pacjenta. Pozostałe lata (1998, 2001, 2010) nie są w rozdziale przypisane żadnemu z omawianych narzędzi diagnostycznych.
+
+PROJEKT:
+encja: rok opracowania programu komputerowego Bratthalla do oceny ryzyka próchnicy, w kontraście z rokiem 1977 przypisanym innemu narzędziu (wskaźnikowi Grondahla)
+dowód: [13.15] "opracowany przez D. Bratthalla i wsp. (2004) do oceny ryzyka próchnicy u pacjenta"
+A: mutacja=podmiana roku na 1977, z rozbudowanym prawdziwym, ale niezwiązanym uzasadnieniem | kotwica=przywołany fakt o wskaźniku Grondahla i roku 1977 jest prawdziwy, tylko dotyczy zupełnie innego narzędzia | granica=[13.10] rok 1977 jest przypisany wskaźnikowi radiologicznemu Grondahla, nie programowi Bratthalla do oceny ryzyka
+B: mutacja=podmiana roku na wartość niezwiązaną z żadnym narzędziem z rozdziału | kotwica=rok pod koniec lat 90. brzmi wiarygodnie jako początek informatyzacji narzędzi medycznych | granica=[13.15] program Bratthalla powstał w 2004 roku, nie w 1998
+C: mutacja=podmiana roku na wartość niezwiązaną z żadnym narzędziem z rozdziału | kotwica=rok bliski poprawnemu, więc łatwy do pomylenia | granica=[13.15] program Bratthalla powstał w 2004 roku, nie w 2001
+D: mutacja=podmiana roku na wartość niezwiązaną z żadnym narzędziem z rozdziału | kotwica=rok brzmi wiarygodnie jako stosunkowo współczesna aktualizacja narzędzia komputerowego | granica=[13.15] program Bratthalla powstał w 2004 roku, nie w 2010
+E: KLUCZ
+
+---
+ID: ZAC13-058
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Głębokość, na jaką sięgają najczęściej zmiany próchnicowe korzenia, wynosi:
+
+A. 0,25–1 mm
+B. 1–2 mm
+C. 2–3 mm
+D. 3–4 mm
+E. ponad 4 mm, co odpowiada zaawansowanym, głębokim ubytkom sięgającym blisko komory miazgi i wymagającym rutynowo leczenia endodontycznego przed jakąkolwiek odbudową protetyczną
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zmiany próchnicowe korzenia są zazwyczaj **płytkie**, o głębokości **0,25–1 mm** — nawet zmiana rozległa obwodowo pozostaje płytka w wymiarze głębokości. To dlatego próchnicę korzenia można zwykle leczyć zachowawczo, bez rutynowego zagrożenia dla miazgi, a leczenie kanałowe bywa konieczne dopiero przy zmianach wyjątkowo głębokich. Płytki charakter zmiany nie oznacza jednak, że jest ona mało istotna klinicznie — zlewające się zmiany mogą mimo to okrążyć szyjkę zęba i doprowadzić do odłamania korony.
+
+PROJEKT:
+encja: typowa głębokość zmian próchnicowych korzenia
+dowód: [13.14] "Na ogół zmiany są płytkie, o głębokości 0,25–1 mm."
+A: KLUCZ
+B: mutacja=podmiana wartości na sąsiedni wyższy zakres | kotwica=wartość bezpośrednio sąsiadująca z poprawną | granica=[13.14] przyjęta typowa głębokość to 0,25–1 mm, nie 1–2 mm
+C: mutacja=podmiana wartości na wyższy zakres | kotwica=wartość rzędu kilku milimetrów brzmi wiarygodnie jako „typowy” ubytek próchnicowy | granica=[13.14] przyjęta typowa głębokość to 0,25–1 mm, nie 2–3 mm
+D: mutacja=podmiana wartości na wyższy zakres | kotwica=wartość sugeruje zmianę zaawansowaną, co brzmi klinicznie wiarygodnie | granica=[13.14] przyjęta typowa głębokość to 0,25–1 mm, nie 3–4 mm
+E: mutacja=podmiana wartości na znacznie wyższy zakres, z rozbudowanym fałszywym uzasadnieniem klinicznym | kotwica=rozbudowane uzasadnienie o zagrożeniu miazgi brzmi na pierwszy rzut oka fachowo i ostrożnie | granica=[13.14] zmiany próchnicy korzenia są zazwyczaj płytkie (0,25–1 mm), a nie głębokie, więc rutynowe leczenie kanałowe nie jest tu uzasadnione

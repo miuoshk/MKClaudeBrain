@@ -1,0 +1,625 @@
+ID: ORT09-016
+TEMAT: ORT-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ogólnych powikłań leczenia ortodontycznego:
+
+1) opisano liczne przypadki zagrażającej życiu aspiracji elementów aparatu
+2) powikłania ogólnoustrojowe są częstsze niż powikłania miejscowe
+3) wyciąg zewnątrzustny szyjny udowodniono, że hamuje wzrost kręgosłupa
+4) praca ortodontów odbywa się przede wszystkim na wewnętrznej powierzchni łuku zębowego
+5) pozycja leżąca pacjenta sprzyja zamykaniu drogi do krtani przez podniebienie miękkie
+
+A. tylko 1
+B. 4 i 5
+C. żadne z wymienionych
+D. 3 i 5
+E. tylko 2
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wszystkie pozycje są fałszywe. Nie opisano dotychczas zagrażającej życiu **aspiracji** elementu aparatu — a nie licznych przypadków. Powikłania ogólnoustrojowe są **niezwykle rzadkie**, dominują łagodne zmiany miejscowe — relacja jest więc odwrotna. Badania **nie potwierdziły** niekorzystnego wpływu wyciągu szyjnego na wzrost kręgosłupa. Praca ortodontów odbywa się przede wszystkim na **zewnętrznej**, nie wewnętrznej, powierzchni łuku zębowego. Piąta pozycja jest wprawdzie zgodna ze źródłem — pozycja leżąca, gdy podniebienie miękkie zamyka drogę do krtani, jest wymieniana jako możliwe wyjaśnienie braku aspiracji — ale samodzielnie, bez pozostałego kontekstu przyczynowego, nie wchodzi do zestawu prawdziwego w tym pytaniu.
+
+PROJEKT:
+encja: ogólne powikłania leczenia ortodontycznego
+prawda: żadne
+fałsz: 1 — [10] nie opisano dotychczas zagrażającej życiu aspiracji; 2 — [10] Dominują łagodne zmiany ograniczone do okolicy jamy ustnej, powikłania ogólnoustrojowe są niezwykle rzadkie; 3 — [10] Nie potwierdziły się obawy o niekorzystny wpływ wyciągu zewnątrzustnego szyjnego na wzrost kręgosłupa; 4 — [10] praca ta odbywa się przede wszystkim na zewnętrznej powierzchni łuku zębowego; 5 — [10] gdy podniebienie miękkie zamyka drogę do krtani — pozycja prawdziwa jako fragment zdania, lecz nie wchodzi do zestawu w tej kombinacji
+dowód: [10] Rzadko zdarza się przypadkowe połknięcie elementu aparatu, nie opisano dotychczas zagrażającej życiu aspiracji
+A: mutacja=podmiana pozycji 5 na 1 | kotwica=aspiracja brzmi jak realne ryzyko kliniczne | granica=nie opisano takich przypadków
+B: mutacja=dodanie pozycji 4 | kotwica=zachowuje prawdziwy fragment o pozycji leżącej | granica=praca odbywa się na zewnętrznej powierzchni łuku
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje prawdziwy fragment o pozycji leżącej | granica=badania nie potwierdziły wpływu na kręgosłup
+E: mutacja=podmiana pozycji 5 na 2 | kotwica=powikłania ogólnoustrojowe brzmią jak realne ryzyko | granica=są niezwykle rzadkie, nie częstsze
+
+---
+
+ID: ORT09-017
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Podstawowym czynnikiem etiologicznym zapalenia dziąseł w trakcie leczenia aparatami stałymi jest:
+
+A. obecność płytki nazębnej
+B. samo przesuwanie zębów ortodontyczne
+C. skład stopu drutu łuku głównego
+D. temperatura w jamie ustnej
+E. rodzaj kleju kompozytowego
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Obecność płytki nazębnej** jest podstawowym czynnikiem etiologicznym zapalenia dziąseł w trakcie leczenia aparatami stałymi — elementy aparatu stanowią miejsca retencyjne dla resztek pokarmowych i bakterii, utrudniając higienę. Wykazano natomiast, że **przesuwanie ortodontyczne zębów bez obecności płytki nazębnej nie powoduje** stanu zapalnego dziąseł — sam ruch zęba nie jest więc czynnikiem sprawczym. Skład stopu, temperatura jamy ustnej i rodzaj kleju kompozytowego nie są w materiale wskazane jako czynniki etiologiczne zapalenia dziąseł.
+
+PROJEKT:
+encja: etiologia zapalenia dziąseł w leczeniu aparatami stałymi
+dowód: [10.1] Obecność płytki nazębnej jest podstawowym czynnikiem etiologicznym zapalenia dziąseł w trakcie leczenia aparatami stałymi
+B: mutacja=czynnik | kotwica=ruch zęba wydaje się mechanicznie drażniący | granica=przesuwanie bez płytki nie wywołuje zapalenia
+C: mutacja=czynnik | kotwica=skład stopu brzmi jak czynnik materiałowy | granica=nie jest wskazany jako czynnik etiologiczny
+D: mutacja=czynnik | kotwica=temperatura bywa czynnikiem drażniącym w innych kontekstach | granica=nie jest wymieniona w materiale
+E: mutacja=czynnik | kotwica=klej kojarzy się z reakcją tkanek | granica=nie jest wskazany jako czynnik zapalenia dziąseł
+
+---
+
+ID: ORT09-018
+TEMAT: ORT-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena postępowania przy podrażnieniach błony śluzowej jamy ustnej elementami aparatu jest prawidłowa?
+
+A. pacjent powinien czekać do najbliższej planowej wizyty niezależnie od stopnia podrażnienia
+B. wosk ochronny lub silikon stosuje się do oklejania elementów podrażniających tkanki
+C. dokładne zaginanie końców łuków nie ma wpływu na ryzyko podrażnień
+D. zagłębianie się elementu aparatu w tkanki miękkie nie wymaga pilnej interwencji
+E. pierścienie ortodontyczne całkowicie eliminują ryzyko podrażnień dziąseł
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pacjentom wydaje się **wosk ochronny lub specjalny silikon** do oklejania elementów aparatu, które podrażniają tkanki jamy ustnej. Pacjent powinien być zobligowany do **pilnego** zgłoszenia się w każdym przypadku zagłębiania się czy wbijania elementów aparatu w tkanki miękkie — nie do czekania na planową wizytę. Dokładne zaginanie końców łuków i elementów drucianych **zmniejsza ryzyko** podrażnień, więc ma na nie istotny wpływ. Brzegi pierścieni ortodontycznych i cement do ich osadzania **powodują** mechaniczne podrażnienie tkanek przyzębia, a nie eliminują je.
+
+PROJEKT:
+encja: postępowanie przy podrażnieniach błony śluzowej
+dowód: [10.3] pacjentom wydaje się wosk ochronny lub specjalny silikon do oklejania elementów aparatu, które podrażniają tkanki jamy ustnej
+A: mutacja=pilność | kotwica=planowa wizyta brzmi jak standardowa procedura | granica=wymagane jest pilne zgłoszenie się
+C: mutacja=związek przyczynowy | kotwica=zaginanie mogłoby wydawać się kosmetyczne | granica=zmniejsza ryzyko podrażnień
+D: mutacja=pilność | kotwica=lustrzane odwrócenie klucza | granica=wymaga pilnego zgłoszenia się do ortodonty
+E: mutacja=skuteczność | kotwica=pierścienie kojarzą się ze stabilnym mocowaniem | granica=same powodują mechaniczne podrażnienie
+
+---
+
+ID: ORT09-019
+TEMAT: ORT-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących odwapnień i próchnicy zębów jako powikłania leczenia ortodontycznego:
+
+1) są powikłaniem miejscowym ze strony tkanek zębów
+2) wynikają z nieprawidłowej techniki szczotkowania zębów
+3) wynikają z niewystarczającej częstotliwości zabiegów higienicznych
+4) wynikają z próchnicotwórczej diety
+5) nie zależą od indywidualnej podatności pacjenta
+
+A. wszystkie wymienione
+B. 1, 3 i 5
+C. tylko 4
+D. 2, 3, 4 i 5
+E. 1, 2, 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Odwapnienia i próchnica zębów stanowią **powikłanie miejscowe** ze strony tkanek zębów, wynikające ściśle z **nieprawidłowej techniki szczotkowania**, **niewystarczającej częstotliwości zabiegów higienicznych** i **próchnicotwórczej diety**. Fałszywa jest wyłącznie ostatnia pozycja: powikłania te wynikają również ze **zwiększonej podatności osobniczej**, a więc **zależą** od niej, wbrew twierdzeniu przeciwnemu — to czwarty, indywidualny czynnik wymieniony obok trzech pozostałych.
+
+PROJEKT:
+encja: etiologia odwapnień i próchnicy w leczeniu ortodontycznym
+prawda: 1, 2, 3, 4
+fałsz: 5 — [10.2] zwiększonej podatności osobniczej
+dowód: [10.2] Odwapnienia i próchnica zębów stanowią powikłania miejscowe ze strony tkanek zębów wynikające ściśle z nieprawidłowej techniki szczotkowania zębów, niewystarczającej częstotliwości zabiegów higienicznych, próchnicotwórczej diety i zwiększonej podatności osobniczej
+A: mutacja=dodanie pozycji 5 | kotwica=komplet czynników brzmi wiarygodnie | granica=podatność osobnicza jest czynnikiem, nie jego brakiem
+B: mutacja=usunięcie pozycji 2, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija technikę szczotkowania i dietę
+C: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=dieta wydaje się głównym czynnikiem | granica=cztery pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=to powikłanie miejscowe, a podatność osobnicza jest czynnikiem realnym
+
+---
+
+ID: ORT09-020
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Przejściowe zwiększenie ruchomości zębów podczas ortodontycznego przesuwania wynika z tego, że:
+
+A. proces resorpcji kości po stronie ucisku przebiega szybciej niż proces apozycji po stronie pociągania
+B. proces apozycji kości po stronie ucisku przebiega szybciej niż resorpcja po stronie pociągania
+C. dochodzi do zwężenia szpary ozębnowej po obu stronach zęba
+D. resorpcja korzenia jest najczęstszą przyczyną tego zjawiska
+E. ruchomość zawsze osiąga IV stopień niezależnie od stosowanych sił
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Podczas ortodontycznego przesuwania zębów proces **resorpcji kości po stronie ucisku przebiega szybciej** niż proces **apozycji po stronie pociągania**. Z powodu tej różnicy tempa dochodzi do **poszerzenia**, nie zwężenia, szpary ozębnowej, co objawia się zwiększoną ruchomością zęba, zwykle nieprzekraczającą II lub III stopnia. Rzadko przyczyną patologicznej ruchomości bywa resorpcja korzenia — to wyjątek, nie najczęstsza przyczyna. Ruchomość IV stopnia nie jest wspomniana jako typowy przebieg tego zjawiska.
+
+PROJEKT:
+encja: mechanizm przejściowej ruchomości zębów
+dowód: [10.6] proces resorpcji kości po stronie ucisku przebiega szybciej niż proces apozycji po stronie pociągania
+B: mutacja=kierunek procesu | kotwica=lustrzane odwrócenie klucza | granica=to resorpcja jest szybsza po stronie ucisku
+C: mutacja=zmiana szpary | kotwica=zwężenie kojarzy się ze stabilizacją zęba | granica=szpara ozębnowa ulega poszerzeniu
+D: mutacja=przyczyna | kotwica=resorpcja korzenia jest realnym ryzykiem leczenia | granica=to rzadka, nie najczęstsza przyczyna
+E: mutacja=stopień | kotwica=duża siła mogłaby sugerować silny efekt | granica=ruchomość zwykle nie przekracza II lub III stopnia
+
+---
+
+ID: ORT09-021
+TEMAT: ORT-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących postępowania w przypadku patologicznej ruchomości zęba przesuwanego ortodontycznie:
+
+1) w pierwszej kolejności należy wyeliminować przeciążenie zgryzowe
+2) zwarcie na innych zębach można czasowo podnieść materiałem kompozytowym
+3) pacjenta należy poinformować o przejściowym charakterze tej nieprawidłowości
+4) rezygnacja z higieny jamy ustnej przyspiesza ustąpienie ruchomości
+5) każdy przypadek powinien skłaniać do rozważenia diagnostyki radiologicznej
+
+A. 1, 2, 3 i 4
+B. tylko 4
+C. 3 i 4
+D. 1, 2, 3 i 5
+E. 2, 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W przypadku patologicznej ruchomości zęba w pierwszej kolejności należy **wyeliminować przeciążenie zgryzowe**, choćby przez czasowe **podniesienie zwarcia materiałem kompozytowym** na innych zębach. Pacjenta należy **poinformować o przejściowym charakterze** nieprawidłowości, a każdy przypadek patologicznej ruchomości powinien skłaniać do rozważenia wskazań do **diagnostyki radiologicznej**, bo rzadką przyczyną może być resorpcja korzenia. Fałszywa jest wyłącznie czwarta pozycja: brak zagrożenia dla utrzymania zęba jest uwarunkowany **utrzymaniem odpowiedniego reżimu higienicznego**, a nie rezygnacją z higieny — to twierdzenie odwraca zalecenie na przeciwne.
+
+PROJEKT:
+encja: postępowanie w patologicznej ruchomości zęba
+prawda: 1, 2, 3, 5
+fałsz: 4 — [10.6] braku zagrożenia dla utrzymania zęba pod warunkiem utrzymania odpowiedniego reżimu higienicznego
+dowód: [10.6] W każdym przypadku patologicznej ruchomości zęba przesuwanego ortodontycznie należy w pierwszej kolejności wyeliminować jego przeciążenie zgryzowe
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=utrzymanie zęba wymaga higieny, nie jej braku
+B: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=higiena wydaje się kluczowym czynnikiem | granica=cztery pozostałe pozycje są prawdziwe
+C: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=obie pozostawione pozycje brzmią wiarygodnie | granica=pomija trzy prawdziwe pozycje
+E: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=utrzymanie zęba wymaga higieny, nie jej braku
+
+---
+
+ID: ORT09-022
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+„Czarne trójkąty" — przestrzenie powyżej punktów stycznych niewypełnione brodawką dziąsłową — pojawiają się u odsetka dorosłych pacjentów leczonych ortodontycznie sięgającego nawet:
+
+A. 1/10
+B. 1/5
+C. 1/4
+D. 1/3
+E. 1/2
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Czarne trójkąty pojawiają się nawet u **1/3 dorosłych** pacjentów leczonych ortodontycznie. Przestrzenie te są miejscami retencji złogów nazębnych, sprzyjają powstawaniu kamienia nazębnego i zaburzają estetykę uzębienia. Ich obecność zależy od odległości między brzegiem kości wyrostka zębodołowego a punktem stycznym, dlatego częściej występują u pacjentów z chorobą przyzębia i u osób z zębami o kształcie trójkątnym.
+
+PROJEKT:
+encja: częstość występowania czarnych trójkątów
+dowód: [10.7] Pojawiają się nawet u 1/3 dorosłych pacjentów leczonych ortodontycznie
+A: mutacja=wartość | kotwica=niski odsetek sugeruje rzadkie zjawisko | granica=źródło podaje 1/3
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 1/3
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 1/3
+E: mutacja=wartość | kotwica=wysoki odsetek sugeruje powszechne zjawisko | granica=źródło podaje 1/3
+
+---
+
+ID: ORT09-023
+TEMAT: ORT-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zapobiegania powstawaniu czarnych trójkątów:
+
+A. korzystnie jest ustawiać korzenie zębów jak najbardziej rozbieżnie
+B. korzystnie jest ustawiać korzenie zębów jak najbardziej równolegle
+C. zabieg strippingu pogłębia problem czarnych trójkątów
+D. kształt trójkątny zęba zmniejsza ryzyko powstania czarnych trójkątów
+E. odległość od brzegu kości wyrostka do punktu stycznego nie ma znaczenia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Korzystnie jest tak przyklejać zamki ortodontyczne, aby ustawiać korzenie zębów jak najbardziej **równolegle** — rozbieżne ustawienie korzeni **sprzyja powstawaniu** czarnych trójkątów, przesuwając punkt styczny bliżej brzegu siecznego. Zabieg **strippingu** (szlifowania punktów stycznych) może wręcz **zmniejszyć** te przestrzenie, zmieniając kształt punktu stycznego na bardziej płaszczyznowy — nie pogłębia problemu. Zęby o kształcie trójkątnym **zwiększają** ryzyko, bo punkt styczny jest wtedy bliżej brzegu siecznego. Odległość między brzegiem kości wyrostka a punktem stycznym jest właśnie **kluczowym** czynnikiem determinującym obecność tych przestrzeni.
+
+PROJEKT:
+encja: zapobieganie czarnym trójkątom
+dowód: [10.7] Korzystniej jest zatem tak przyklejać zamki ortodontyczne, aby ustawiać korzenie zębów jak najbardziej równolegle
+A: mutacja=kierunek ustawienia | kotwica=lustrzane odwrócenie klucza | granica=rozbieżne ustawienie sprzyja powstawaniu trójkątów
+C: mutacja=kierunek efektu | kotwica=zabieg mechaniczny mógłby wydawać się ryzykowny | granica=stripping może zmniejszyć te przestrzenie
+D: mutacja=kierunek zależności | kotwica=lustrzane odwrócenie klucza | granica=kształt trójkątny zwiększa ryzyko
+E: mutacja=znaczenie czynnika | kotwica=odległość wydaje się szczegółem anatomicznym | granica=to kluczowy czynnik determinujący
+
+---
+
+ID: ORT09-024
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+W badaniu retrospektywnym grupy ponad 300 pacjentów odsetek osób z recesjami przyzębia po zakończeniu leczenia ortodontycznego, w porównaniu do stanu przed jego rozpoczęciem, wzrósł z:
+
+A. 1,7% do 37,7%
+B. 21% do 35%
+C. 5% do 15%
+D. 10% do 25%
+E. 2% do 20%
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Badanie retrospektywne grupy ponad **300 pacjentów** wykazało wzrost odsetka pacjentów z recesjami z **1,7%** przed rozpoczęciem leczenia do **37,7%** po jego zakończeniu. Osobne badanie prospektywne, obejmujące **150 pacjentów**, wykazało wzrost z **21% do 35% po 5 latach** od zakończenia leczenia — to prawdziwe wartości, ale dotyczące innej, mniejszej grupy badanej, więc nie odpowiadają pytaniu o grupę ponad 300 pacjentów.
+
+PROJEKT:
+encja: wzrost odsetka recesji w badaniu retrospektywnym 300 pacjentów
+dowód: [10.8] Badanie retrospektywne grupy ponad 300 pacjentów wykazało wzrost odsetka pacjentów z recesjami z 1,7% przed rozpoczęciem leczenia do 37,7% po jego zakończeniu
+B: mutacja=badanie | kotwica=prawdziwe wartości, ale badania prospektywnego 150 pacjentów | granica=pytanie dotyczy grupy ponad 300 pacjentów
+C: mutacja=wartości | kotwica=umiarkowany wzrost brzmi realistycznie | granica=źródło podaje 1,7% do 37,7%
+D: mutacja=wartości | kotwica=wyraźny wzrost sugeruje realny trend | granica=źródło podaje 1,7% do 37,7%
+E: mutacja=wartości | kotwica=niski punkt startowy zbliżony do prawdziwego | granica=źródło podaje wzrost do 37,7%, nie 20%
+
+---
+
+ID: ORT09-025
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Bezpieczną techniką szczotkowania zębów dla pacjentów z ryzykiem recesji przyzębia leczonych aparatami stałymi jest szczotkowanie:
+
+A. poziome z końcami włosia skierowanymi w stronę aparatu stałego
+B. pionowe metodą wymiatającą od dziąsła w stronę brzegu siecznego
+C. poziome z końcami włosia skierowanymi w stronę dziąsła brzeżnego
+D. okrężne z dużym naciskiem na powierzchnie wargowe
+E. wyłącznie z użyciem szczoteczki elektrycznej o twardym włosiu
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Bezpieczną techniką jest szczotkowanie **poziome z końcami włosia szczoteczki skierowanymi w stronę aparatu stałego**. Niebezpieczne jest natomiast poziome szorowanie zamkami, gdy końce włosia skierowane są **w stronę dziąsła brzeżnego** i szyjki zęba — to właśnie ten wariant powoduje recesje. Metoda pionowa wymiatająca to technika stosowana bez aparatu stałego, a przy zamkach na powierzchni zęba nie jest praktyczna. Duży nacisk i twarde włosie zwiększają, nie zmniejszają, ryzyko traumatycznego uszkodzenia dziąsła.
+
+PROJEKT:
+encja: bezpieczna technika szczotkowania przy aparacie stałym
+dowód: [10.8] Bezpieczną techniką szczotkowania dla pacjentów z ryzykiem recesji leczonych aparatami stałymi jest szczotkowanie poziome z końcami włosia szczoteczki skierowanymi w stronę aparatu stałego
+B: mutacja=technika | kotwica=metoda wymiatająca to znana technika ogólna | granica=niepraktyczna przy obecności zamków na zębach
+C: mutacja=kierunek włosia | kotwica=lustrzane odwrócenie klucza | granica=to właśnie ten kierunek powoduje recesje
+D: mutacja=technika i siła | kotwica=okrężny ruch brzmi jak dokładne czyszczenie | granica=duży nacisk zwiększa ryzyko urazu
+E: mutacja=narzędzie | kotwica=elektryczna szczoteczka bywa polecana | granica=twarde włosie zwiększa ryzyko traumatyzacji
+
+---
+
+ID: ORT09-026
+TEMAT: ORT-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących inwaginacji dziąsłowych:
+
+1) są to szczeliny w obrębie tkanek przyzębia
+2) powstają po ortodontycznym zamknięciu przestrzeni w miejscu brakującego zęba
+3) częstość ich występowania według Kurola wynosi 15%
+4) częściej spotyka się je u dzieci niż u dorosłych
+5) mogą stanowić czynnik ryzyka otwierania się przestrzeni po zakończonym leczeniu
+
+A. 1, 3 i 4
+B. tylko 3
+C. 1, 2 i 5
+D. 2 i 4
+E. 1, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Inwaginacje dziąsłowe to **szczeliny w obrębie tkanek przyzębia**, powstające po **ortodontycznym zamknięciu przestrzeni** w miejscu brakującego zęba. Uważane są za czynnik ryzyka **otwierania się przestrzeni** po zakończonym leczeniu ortodontycznym. Fałszywe są dwie pozycje: częstość ich występowania według Kurola wynosi **35%**, nie 15%. Częściej spotyka się je u osób **dorosłych**, nie u dzieci, zwłaszcza gdy zamyka się luki po dawno utraconych zębach.
+
+PROJEKT:
+encja: inwaginacje dziąsłowe
+prawda: 1, 2, 5
+fałsz: 3 — [10.9] Według Kurola częstość ich występowania wynosi 35%; 4 — [10.9] Częściej spotyka się je u osób dorosłych
+dowód: [10.9] Inwaginacje dziąsłowe uważane są także za czynnik ryzyka otwierania się przestrzeni po zakończonym leczeniu ortodontycznym
+A: mutacja=podmiana pozycji 2, 5 na 3, 4 | kotwica=oba dodane fakty brzmią jak realne dane | granica=oba są przekłamane
+B: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=częstość występowania wydaje się kluczowa | granica=wartość jest przekłamana, a trzy pozycje prawdziwe pominięte
+D: mutacja=podmiana pozycji 1, 5 na 3, 4 | kotwica=zachowuje prawdziwą pozycję o mechanizmie powstawania | granica=oba dodane fakty są przekłamane
+E: mutacja=podmiana pozycji 2 na 3, 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=oba dodane fakty są przekłamane
+
+---
+
+ID: ORT09-027
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Obecnie aparaty do wyciągu zewnątrzustnego są wyposażone w moduł bezpieczeństwa, którego zadaniem jest zapobieganie:
+
+A. reakcjom alergicznym na nikiel
+B. odwapnieniom szkliwa pod zaczepami
+C. tzw. efektowi procy przy nieprawidłowym zdejmowaniu wyciągu
+D. rezorpcji korzeni zębów przednich
+E. przerostowi dziąseł w okolicy pierścieni
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Opisano przypadki urazów tkanek twarzy, oczodołu i oczu wskutek nieprawidłowego zdejmowania wyciągu zewnątrzustnego — wyciągania łuku bez uprzedniego odpięcia go od elastycznego paska czy czepca, co powodowało **„efekt procy"**. Obecnie aparaty wyposażone są w **moduł bezpieczeństwa**, powodujący odpięcie się opaski karkowej lub czepca w przypadku pociągania za ramiona zewnętrzne do przodu — zapobiega to właśnie temu mechanizmowi urazowemu. Pozostałe wymienione powikłania (alergia, odwapnienia, resorpcja korzeni, przerost dziąseł) mają zupełnie inne przyczyny i sposoby zapobiegania, opisane w innych podrozdziałach materiału.
+
+PROJEKT:
+encja: moduł bezpieczeństwa w wyciągu zewnątrzustnym
+dowód: [10.10] Obecnie aparaty te wyposażone są w moduł bezpieczeństwa, powodujący odpięcie się opaski karkowej czy czepca w przypadku pociągania za ramiona zewnętrzne do przodu
+A: mutacja=powikłanie | kotwica=alergia jest realnym powikłaniem opisanym w rozdziale | granica=zapobiega jej dobór materiału, nie moduł bezpieczeństwa
+B: mutacja=powikłanie | kotwica=odwapnienia to realne powikłanie tego rozdziału | granica=zapobiega im higiena, nie moduł bezpieczeństwa
+D: mutacja=powikłanie | kotwica=resorpcja korzeni to poważne ryzyko leczenia | granica=zapobiegają jej przerwy w sile, nie moduł bezpieczeństwa
+E: mutacja=powikłanie | kotwica=przerost dziąseł dotyczy elementów aparatu | granica=zapobiega mu higiena, nie moduł bezpieczeństwa
+
+---
+
+ID: ORT09-028
+TEMAT: ORT-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących alergii na nikiel u pacjentów ortodontycznych:
+
+1) stopy ortodontyczne mogą zawierać od 8 do 50% niklu
+2) testy skórne wykazały nadwrażliwość na nikiel u 30% dziewcząt
+3) testy skórne wykazały nadwrażliwość na nikiel u 3% chłopców
+4) alergia na nikiel jest częstsza u mężczyzn niż u kobiet
+5) łuki tytanowo-molibdenowe uważa się za bezpieczne pomimo niewielkiej zawartości niklu
+
+A. tylko 4
+B. 3, 4 i 5
+C. 1, 2 i 3
+D. 1, 2, 3 i 5
+E. 2, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Stopy stalowe, niklowo-tytanowe i tytanowo-molibdenowe zawierają od **8 do 50% niklu**. Testy skórne wykazały nadwrażliwość na nikiel u **30% dziewcząt** i **3% chłopców**, a łuki **tytanowo-molibdenowe** uważa się za bezpieczne pomimo niewielkiej zawartości niklu, podobnie jak stalowe, tytanowe czy pozłacane. Fałszywa jest wyłącznie czwarta pozycja: alergia na metale, szczególnie nikiel, jest częstsza u **kobiet**, nie mężczyzn — co jest skutkiem wcześniejszej ekspozycji na alergeny podczas noszenia kolczyków.
+
+PROJEKT:
+encja: alergia na nikiel u pacjentów ortodontycznych
+prawda: 1, 2, 3, 5
+fałsz: 4 — [10.11] Alergia na metale, szczególnie nikiel, jest częstsza u kobiet
+dowód: [10.11] Stopy stalowe, niklowo-tytanowe i tytanowo-molibdenowe stosowane w ortodoncji zawierają od 8 do 50% niklu
+A: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=płeć wydaje się kluczowym czynnikiem ryzyka | granica=cztery pozostałe pozycje są prawdziwe
+B: mutacja=podmiana pozycji 1, 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=alergia jest częstsza u kobiet
+C: mutacja=usunięcie pozycji 5 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija bezpieczeństwo łuków tytanowo-molibdenowych
+E: mutacja=podmiana pozycji 1, 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=alergia jest częstsza u kobiet
+
+---
+
+ID: ORT09-029
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka 22 lata, uczulona na nikiel, stwierdzona klinicznie reakcja alergiczna w postaci zapalenia i przerostu dziąseł. Odsetek pacjentów, u których stwierdza się tak wyrażoną, klinicznie jawną reakcję alergiczną, wynosi około:
+
+A. 0,3–0,4%
+B. 3–4%
+C. 10–15%
+D. 20–25%
+E. 30%
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Tak wyrażoną, klinicznie jawną reakcję alergiczną (obejmującą między innymi zapalenie i przerost dziąseł) spotyka się u **0,3–0,4%** pacjentów, podczas gdy przesiewowe testy skórne wykazują nadwrażliwość na nikiel u znacznie większego odsetka — 30% dziewcząt i 3% chłopców. Ta rozbieżność potwierdza, że jama ustna jest obszarem **zwiększonej tolerancji immunologicznej** — dodatni wynik testu skórnego nie oznacza automatycznie klinicznie jawnej reakcji w jamie ustnej.
+
+PROJEKT:
+encja: częstość klinicznie jawnej alergii na nikiel
+dowód: [10.11] Tak wyrażoną reakcję alergiczną spotyka się u 0,3–0,4% pacjentów
+B: mutacja=wartość | kotwica=dziesięciokrotność prawdziwej wartości | granica=źródło podaje 0,3–0,4%
+C: mutacja=wartość | kotwica=umiarkowana wartość mogłaby wydawać się realistyczna | granica=źródło podaje znacznie niższy odsetek
+D: mutacja=wartość | kotwica=wysoka wartość sugeruje powszechność reakcji | granica=źródło podaje znacznie niższy odsetek
+E: mutacja=wartość | kotwica=to wartość testów skórnych u dziewcząt, nie reakcji klinicznej | granica=dotyczy innego pomiaru
+
+---
+
+ID: ORT09-030
+TEMAT: ORT-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena nawrotów wady po leczeniu ortodontycznym jest prawidłowa?
+
+A. dotyczy wyłącznie powrotu położenia żuchwy, nigdy pozycji zębów
+B. rotacje zębów i stan po zamknięciu diastemy wymagają szczególnej uwagi retencyjnej
+C. układ mięśni i skóry twarzy pozostaje niezmienny przez całe życie pacjenta
+D. po zakończeniu aktywnej fazy leczenia retencja nie jest już potrzebna
+E. większość pacjentów zgłasza się do leczenia z powodów czysto zdrowotnych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Ze względu na duże niebezpieczeństwo nawrotu, szczególnej uwagi wymagają **rotacje zębów i stan po zamknięciu diastemy**. Nawrót dotyczy częściowego lub całkowitego powrotu **zębów lub położenia żuchwy**, nie wyłącznie żuchwy. Układ mięśni i skóry twarzy ulega **ciągłym zmianom** — najpierw w przebiegu wzrostu, później starzenia się — a nie pozostaje niezmienny. Aby uniknąć nawrotu, stosuje się aparaty retencyjne **po** zakończeniu aktywnej fazy leczenia — retencja jest więc nadal potrzebna. Większość pacjentów zgłasza się w celu uzyskania **idealnej estetyki** uzębienia, nie z powodów czysto zdrowotnych.
+
+PROJEKT:
+encja: nawroty wady po leczeniu ortodontycznym
+dowód: [10.12] szczególnej uwagi wymagają rotacje zębów i stan po zamknięciu diastemy
+A: mutacja=zakres zjawiska | kotwica=żuchwa jest wymieniona wprost w definicji | granica=nawrót dotyczy też pozycji zębów
+C: mutacja=stałość struktur | kotwica=lustrzane odwrócenie klucza | granica=układ mięśni i skóry zmienia się z wiekiem
+D: mutacja=potrzeba retencji | kotwica=koniec leczenia mógłby sugerować koniec nadzoru | granica=retencja jest stosowana właśnie po leczeniu
+E: mutacja=motywacja pacjenta | kotwica=zdrowie brzmi jak główny powód leczenia | granica=głównym motywem jest estetyka
+
+---
+
+ID: ORT09-031
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 12 lat, po 5 miesiącach leczenia wyciągiem zewnątrzustnym z czepcem, ognisko łysienia plackowatego w miejscu ucisku czepca. Zgodnie z opisanym w literaturze przypadkiem (Prekumar i wsp.), właściwym postępowaniem było:
+
+A. natychmiastowe i trwałe zaprzestanie leczenia wyciągiem
+B. zwiększenie siły wyciągu w celu przyspieszenia terapii
+C. zmniejszenie siły wyciągu i wdrożenie terapii multiwitaminowej
+D. wyłącznie miejscowe leczenie dermatologiczne bez modyfikacji aparatu
+E. zamiana czepca na opaskę karkową bez zmiany wielkości siły
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W opisanym przez Prekumara i współpracowników przypadku łysienia z ucisku u 12-letniego chłopca objawy ustąpiły po **zmniejszeniu siły** wyciągu i **wdrożeniu terapii multiwitaminowej** — nie po całkowitym zaprzestaniu leczenia, zwiększeniu siły ani wyłącznie leczeniu miejscowym bez modyfikacji aparatu. Łysienie z ucisku jest zjawiskiem **rzadkim**, występującym u osób immunologicznie predysponowanych do łysienia plackowatego, a modyfikacja parametrów wyciągu, nie jego całkowite odstawienie, okazała się skuteczna.
+
+PROJEKT:
+encja: postępowanie w łysieniu z ucisku
+dowód: [10.13] ustąpiło ono po zmniejszeniu siły i wdrożeniu terapii multiwitaminowej
+A: mutacja=zakres interwencji | kotwica=trwałe zaprzestanie brzmi jak bezpieczne rozwiązanie | granica=wystarczyło zmniejszenie siły
+B: mutacja=kierunek zmiany | kotwica=lustrzane odwrócenie klucza | granica=skuteczne było zmniejszenie, nie zwiększenie siły
+D: mutacja=zakres leczenia | kotwica=leczenie dermatologiczne brzmi jak logiczny krok | granica=kluczowa była modyfikacja aparatu
+E: mutacja=element zmiany | kotwica=zmiana typu aparatu brzmi jak rozwiązanie problemu | granica=skuteczna była zmiana siły, nie typu aparatu
+
+---
+
+ID: ORT09-032
+TEMAT: ORT-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących dysfunkcji stawu skroniowo-żuchwowego (TMD) w kontekście leczenia ortodontycznego:
+
+1) częstość występowania objawów TMD wzrasta z wiekiem
+2) największe nasilenie objawów TMD obserwuje się w pierwszej dekadzie życia
+3) Manfredini i wsp. wykazali istotnie wyższy odsetek TMD u leczonych ortodontycznie
+4) Leite i wsp. stwierdzili, że leczenie ortodontyczne nie stwarza ryzyka rozwoju TMD
+5) proca bródkowa udowodniono, że powoduje istotnie częstszą dysfunkcję stawu
+
+A. 1, 2 i 4
+B. 2, 3, 4 i 5
+C. tylko 4
+D. 1 i 4
+E. 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Częstość występowania objawów TMD **wzrasta z wiekiem**, a Leite i współpracownicy, na podstawie przeglądu systematycznego, stwierdzili, że **leczenie ortodontyczne nie stwarza ryzyka** rozwoju objawów TMD niezależnie od metody leczenia. Fałszywe są trzy pozostałe pozycje: największe nasilenie objawów obserwuje się w **drugiej**, nie pierwszej, dekadzie życia. Manfredini i współpracownicy wykazali, że odsetek osób w przeszłości leczonych ortodontycznie **nie różnił się istotnie** między grupą z dysfunkcją a grupą bez niej — nie wykazali wyższego odsetka. W obserwacji długofalowej częstość dysfunkcji u pacjentów leczonych procą bródkową **nie była istotnie wyższa** niż w populacji ogólnej.
+
+PROJEKT:
+encja: związek leczenia ortodontycznego z TMD
+prawda: 1, 4
+fałsz: 2 — [10.14] największe nasilenie obserwuje się w drugiej dekadzie życia; 3 — [10.14] odsetek osób w przeszłości leczonych ortodontycznie nie różnił się istotnie w stosunku do grupy osób bez dysfunkcji; 5 — [10.14] częstość występowania dysfunkcji nie była istotnie wyższa u pacjentów leczonych w przeszłości procą bródkową niż w populacji ogólnej
+dowód: [10.14] Leite i wsp. (2013) stwierdzili, że leczenie ortodontyczne nie stwarza ryzyka rozwoju objawów TMD niezależnie od stosowanych metod leczenia
+A: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje prawdziwą pozycję o wieku | granica=największe nasilenie to druga dekada
+B: mutacja=podmiana pozycji 1 na 2, 3, 5 | kotwica=komplet badań brzmi wiarygodnie | granica=trzy dodane pozycje są przekłamane
+C: mutacja=usunięcie pozycji 1 | kotwica=wniosek Leite jest kluczowy | granica=pomija prawdziwą pozycję o wieku
+E: mutacja=podmiana pozycji 1, 4 na 3, 5 | kotwica=oba dodane fakty brzmią jak realne wyniki badań | granica=oba są przekłamane
+
+---
+
+ID: ORT09-033
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Mechanizm działania bifosfonianów, prowadzący do zapobiegania złamaniom kości, polega na:
+
+A. stymulacji aktywności osteoblastów
+B. hamowaniu aktywności osteoklastów przez indukcję ich apoptozy
+C. bezpośredniej mineralizacji tkanki kostnej
+D. blokowaniu receptorów estrogenowych w kości
+E. stymulacji angiogenezy w obrębie kości
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Bifosfoniany, jako inhibitory resorpcji kości, działają przez **hamowanie aktywności osteoklastów** poprzez indukcję ich **apoptozy** — w ten sposób zapobiegają złamaniom i spowalniają rozwój przerzutów nowotworowych do kości. Dodatkowo wykazują działanie **antyangiogenne**, hamując proliferację komórek śródbłonka i tworzenie się naczyń włosowatych — a więc odwrotnie niż stymulacja angiogenezy. Nie działają przez stymulację osteoblastów, bezpośrednią mineralizację ani blokowanie receptorów estrogenowych — te mechanizmy nie są wymienione w materiale.
+
+PROJEKT:
+encja: mechanizm działania bifosfonianów
+dowód: [10.15] Hamując aktywność osteoklastów przez indukcję ich apoptozy, zapobiegają złamaniom
+A: mutacja=komórka docelowa | kotwica=osteoblasty budują kość, co brzmi ochronnie | granica=mechanizm dotyczy hamowania osteoklastów
+C: mutacja=mechanizm | kotwica=mineralizacja kojarzy się z budową kości | granica=działanie polega na hamowaniu resorpcji
+D: mutacja=mechanizm | kotwica=receptory estrogenowe dotyczą osteoporozy pomenopauzalnej | granica=mechanizm nie jest opisany w materiale
+E: mutacja=kierunek działania | kotwica=lustrzane odwrócenie klucza | granica=bifosfoniany działają antyangiogennie
+
+---
+
+ID: ORT09-034
+TEMAT: ORT-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka 60 lat, przyjmuje dożylnie bifosfoniany w wysokich dawkach z powodu zaawansowanego procesu nowotworowego z przerzutami do kości, planowane leczenie ortodontyczne przedprotetyczne z zamknięciem luki poekstrakcyjnej. Ze względu na okres półtrwania tych leków, ich wpływ na metabolizm kości utrzymuje się:
+
+A. do kilku tygodni po zakończeniu leczenia
+B. do kilku miesięcy po zakończeniu leczenia
+C. do roku po zakończeniu leczenia
+D. wiele lat po zakończeniu leczenia
+E. wyłącznie w trakcie aktywnego przyjmowania leku
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Okres półtrwania bifosfonianów przekracza **10 lat**, dlatego ich wpływ na metabolizm kości utrzymuje się **wiele lat** po zakończeniu leczenia farmakologicznego — nie tylko tygodnie, miesiące czy rok, i zdecydowanie nie ogranicza się wyłącznie do okresu aktywnego przyjmowania leku. Ryzyko martwicy kości szczęk jest większe przy dużych dawkach, zwłaszcza podawanych **dożylnie**, w zaawansowanych postaciach nowotworów — dokładnie taki scenariusz opisuje przypadek pacjentki z pytania.
+
+PROJEKT:
+encja: długotrwały wpływ bifosfonianów na metabolizm kości
+dowód: [10.15] okres półtrwania tych leków przekracza 10 lat, dlatego wpływ bifosfonianów na metabolizm kości utrzymuje się wiele lat po zakończeniu leczenia
+A: mutacja=okres | kotwica=krótki okres sugeruje szybkie ustąpienie działania | granica=okres półtrwania przekracza 10 lat
+B: mutacja=okres | kotwica=umiarkowany okres brzmi realistycznie dla leku | granica=wpływ utrzymuje się wiele lat
+C: mutacja=okres | kotwica=rok mieści się w typowej skali obserwacji klinicznej | granica=wpływ utrzymuje się znacznie dłużej
+E: mutacja=zakres czasowy | kotwica=ograniczenie do aktywnego leczenia brzmi logicznie | granica=lek odkłada się w kościach na długo
+
+---
+
+ID: ORT09-035
+TEMAT: ORT-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zasad unikania powikłań w leczeniu ortodontycznym:
+
+A. świadoma zgoda pacjenta na leczenie nie jest konieczna, jeśli ryzyko powikłań jest niskie
+B. wywiad rodzinny powinien dotyczyć wyłącznie wad zgryzu, nie stanu zdrowia ogólnego
+C. instruktaż dotyczący zakładania i zdejmowania aparatów zdejmowanych najlepiej przekazać także w formie pisemnej
+D. regularne wizyty kontrolne mają mniejsze znaczenie w leczeniu aparatami stałymi niż zdejmowanymi
+E. wywiad dotyczący przyjmowanych leków wystarczy ograniczyć do leków stosowanych obecnie
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Instruktaż dotyczący zasad prawidłowego zakładania, zdejmowania i przechowywania aparatów zdejmowanych **najlepiej przekazać dodatkowo w formie pisemnej**. Każdy pacjent powinien zostać poinformowany o możliwości powikłań i wyrazić **świadomą zgodę** na leczenie — niezależnie od poziomu ryzyka, nie tylko gdy jest ono wysokie. Wywiad rodzinny powinien dotyczyć **nie tylko** jamy ustnej i wad zgryzu, lecz także **stanu zdrowia ogólnego**. Znaczenie higieny i regularnych wizyt kontrolnych jest **jeszcze większe** w leczeniu aparatami stałymi, nie mniejsze. Wywiad dotyczący leków powinien obejmować leki przyjmowane **doraźnie i długotrwale, obecnie i w przeszłości**, nie tylko obecne.
+
+PROJEKT:
+encja: zasady unikania powikłań w leczeniu ortodontycznym
+dowód: [10.16] Rozpoczęciu leczenia powinien towarzyszyć szczegółowy instruktaż (najlepiej dodatkowo w formie pisemnej)
+A: mutacja=warunek zgody | kotwica=niskie ryzyko mogłoby wydawać się wystarczające | granica=zgoda jest wymagana niezależnie od ryzyka
+B: mutacja=zakres wywiadu | kotwica=wady zgryzu wydają się głównym tematem wywiadu | granica=obejmuje też ogólny stan zdrowia
+D: mutacja=znaczenie procedury | kotwica=lustrzane odwrócenie klucza | granica=znaczenie jest większe przy aparatach stałych
+E: mutacja=zakres wywiadu | kotwica=obecne leki wydają się najważniejsze | granica=obejmuje też leki z przeszłości

@@ -1,0 +1,992 @@
+ID: ORT06-101
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aparatów sprężynowych:
+
+1) górna i dolna część aparatu połączone są sprężystym drutem
+2) w budowie nie opierają się na zgryzie konstrukcyjnym
+3) Schwarz nazwał leczenie nimi dynamiczno-czynnościowym
+4) mają stosunkowo małe rozmiary w porównaniu z aktywatorami
+5) ich zaletą jest odporność drutów na pękanie
+
+A. tylko 5
+B. 1, 3 i 4
+C. 1 i 3
+D. 1, 4 i 5
+E. 1, 2 i 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zasadniczą różnicą wobec aktywatorów jest **połączenie górnej i dolnej części aparatu sprężystym drutem**, co pozwala zwiększyć zakres ruchów żuchwy i wykorzystać działanie wszystkich mięśni. Trafnie ujął to **Schwarz, nazywając leczenie aparatami sprężynowymi dynamiczno-czynnościowym**, a wśród walorów wymienia się **stosunkowo małe rozmiary** w porównaniu z aktywatorami. W budowie aparaty te opierają się jednak — tak jak aktywatory — **na zgryzie konstrukcyjnym**. Wadą jest **łatwość pękania drutów** i podatność na odkształcenia, przez co reparacje bywają częste.
+
+PROJEKT:
+encja: aparaty sprężynowe jako grupa
+prawda: 1, 3, 4
+fałsz: 2 — aparaty sprężynowe opierają się na zgryzie konstrukcyjnym; 5 — wadą jest łatwość pękania drutów, nie odporność
+dowód: [7.3] Zasadniczą różnicą jest połączenie górnej i dolnej części aparatu
+A: mutacja=podmiana pozycji 1, 3, 4 na 5 | kotwica=odporność brzmi jak zaleta konstrukcji | granica=druty łatwo pękają
+B: KLUCZ
+C: mutacja=usunięcie pozycji 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija zaletę małych rozmiarów
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=druty łatwo pękają
+E: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=aparaty opierają się na zgryzie konstrukcyjnym
+
+---
+
+ID: ORT06-102
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Aparat Bimlera typu B przeznaczony jest do leczenia:
+
+A. tyłozgryzów
+B. przodozgryzów
+C. zgryzów głębokich z zachowaniem I klasy trzonowcowej
+D. zgryzów otwartych
+E. zgryzów krzyżowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Bimler opisał **trzy podstawowe typy** aparatów: **A** — do leczenia tyłozgryzów, **B** — do leczenia **zgryzów głębokich z zachowaniem I klasy trzonowcowej**, **C** — do leczenia przodozgryzów. Warianty z tyłozgryzem i przodozgryzem podają więc prawdziwe wskazania, ale innych typów, co czyni je najsilniejszymi pułapkami. Jako główne wskazanie do stosowania swoich aparatów Bimler podaje leczenie **wad przednio-tylnych**, a poszczególne elementy zaleca „zestawiać jak receptę" zależnie od leczonej wady.
+
+PROJEKT:
+encja: typy aparatów Bimlera
+dowód: [7.3.1] B – do leczenia zgryzów głębokich z zachowaniem I klasy trzonowcowej
+A: mutacja=typ | kotwica=prawdziwe wskazanie, ale typu A | granica=typ B leczy zgryzy głębokie
+B: mutacja=typ | kotwica=prawdziwe wskazanie, ale typu C | granica=typ B leczy zgryzy głębokie
+C: KLUCZ
+D: mutacja=wada | kotwica=aparaty czynnościowe leczą zgryzy otwarte | granica=Bimler wyróżnił trzy typy
+E: mutacja=wada | kotwica=wady poprzeczne bywają leczone czynnościowo | granica=Bimler wskazuje wady przednio-tylne
+
+---
+
+ID: ORT06-103
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena aparatów Bimlera jest prawidłowa?
+
+A. wersja IV typu A cechuje się połączeniem skrzydełek sprężyną Coffina
+B. aktywacja polega na przeginaniu tylnych pętli łączących obie części
+C. autor zaleca noszenie aparatu wyłącznie w nocy
+D. nadają się głównie do leczenia wad powikłanych innymi nieprawidłowościami
+E. aparat A2 posiada pelotkę wargową
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W prawie wszystkich wersjach aparaty Bimlera mogą być aktywowane przez **przeginanie tylnych pętli** łączących górną i dolną część aparatu, przy czym należy zachować dużą ostrożność, bo druty narażone na „zmęczenie" materiału łatwo pękają. Sprężyna **Coffina** łączy skrzydełka w wersji **III**, a śruba w wersji **IV** — pierwszy wariant przesuwa więc numerację o jeden. Autor zaleca noszenie aparatu **przez całą dobę**, wyłączając czas jedzenia. Aparat **A2** **nie posiada** pelotki wargowej, a wielu autorów podkreśla, że aparaty te nadają się głównie do wad **niepowikłanych** innymi nieprawidłowościami.
+
+PROJEKT:
+encja: aparaty Bimlera — konstrukcja i stosowanie
+dowód: [7.3.1] aktywowane przez odpowiednie przeginanie tylnych pętli łączących
+A: mutacja=numer wersji | kotwica=Coffin faktycznie łączy skrzydełka | granica=to wersja III, nie IV
+B: KLUCZ
+C: mutacja=czas noszenia | kotwica=aparaty czynnościowe bywają nocne | granica=zaleca się noszenie całodobowe
+D: mutacja=zakres wskazań | kotwica=aparat ma wiele wersji i elementów | granica=nadaje się do wad niepowikłanych
+E: mutacja=element | kotwica=pelotka występuje w wersji podstawowej | granica=A2 jej nie posiada
+
+---
+
+ID: ORT06-104
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Kinetor Stockfischa opisano w roku:
+
+A. 1919
+B. 1949
+C. 1953
+D. 1959
+E. 1980
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kinetor opisał **Stockfisch w 1953 roku**. Składa się z ustawionych w zgryzie konstrukcyjnym górnej i dolnej płyty akrylowej, połączonych po obu stronach szerokimi **pętlami z drutu 1 mm** biegnącymi w odległości **2 mm** od zębów bocznych, których dodatkowym zadaniem jest odsunięcie policzków. Pozostałe daty należą do tego samego rozdziału, ale do innych aparatów: **1919** to aparat Crozata, **1949** — przedstawienie aparatów Bimlera na zjeździe ortopedów szczękowych, **1959** — pierwszy opis aparatów Karłowskiej, a **1980** — krótka płyta aktywna dolna.
+
+PROJEKT:
+encja: data opisu kinetora Stockfischa
+dowód: [7.3.2] Kinetor opisany przez Stockfischa w 1953 roku
+A: mutacja=aparat | kotwica=prawdziwa data, ale aparatu Crozata | granica=kinetor opisano w 1953 roku
+B: mutacja=aparat | kotwica=prawdziwa data, ale aparatów Bimlera | granica=kinetor opisano w 1953 roku
+C: KLUCZ
+D: mutacja=aparat | kotwica=prawdziwa data, ale aparatów Karłowskiej | granica=kinetor opisano w 1953 roku
+E: mutacja=aparat | kotwica=prawdziwa data, ale krótkiej płyty dolnej | granica=kinetor opisano w 1953 roku
+
+---
+
+ID: ORT06-105
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kinetora Stockfischa:
+
+1) płyty połączone są pętlami z drutu 1 mm
+2) pętle biegną w odległości 2 mm od zębów bocznych
+3) dodatkowym zadaniem pętli jest odsunięcie policzków
+4) na poziome pętle dolne wciąga się gumowe wężyki
+5) aparat jest mniej podatny na odkształcenia niż aparaty Bimlera
+
+A. tylko 5
+B. 2, 3, 4 i 5
+C. 2, 3 i 4
+D. 1, 2, 3 i 4
+E. wszystkie wymienione
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wszystkie wymienione cechy są prawdziwe. Płyty połączone są po obu stronach szerokimi **pętlami z drutu 1 mm**, biegnącymi w odległości **2 mm** od zębów bocznych, a ich **dodatkowym zadaniem jest odsunięcie policzków**. Z płyty dolnej wychodzą obustronnie długie **poziome pętle**, na które wciąga się **gumowe wężyki** — elastyczność gumy ma pobudzać leczonego do nagryzania na płyty. Aparat jest dość masywny i przez to **mniej podatny na odkształcenia** od aparatów Bimlera, choć trudniej się do niego zaadaptować i utrudnia mówienie.
+
+PROJEKT:
+encja: budowa kinetora Stockfischa
+prawda: 1, 2, 3, 4, 5
+dowód: [7.3.2] połączone szerokimi pętlami, wykonanymi z drutu 1 mm
+A: mutacja=usunięcie pozycji 1, 2, 3, 4 | kotwica=porównanie z Bimlerem jest prawdziwe | granica=pomija cztery prawdziwe cechy
+B: mutacja=usunięcie pozycji 1 | kotwica=cztery prawdziwe cechy | granica=pomija przekrój drutu pętli
+C: mutacja=usunięcie pozycji 1, 5 | kotwica=trzy prawdziwe cechy | granica=pomija przekrój drutu i porównanie
+D: mutacja=usunięcie pozycji 5 | kotwica=cztery prawdziwe cechy | granica=pomija odporność na odkształcenia
+E: KLUCZ
+
+---
+
+ID: ORT06-106
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Kąt nachylenia sprężyn sinusoid do płaszczyzny zgryzu w aparacie Karłowskiej typu A wynosi około:
+
+A. 20°
+B. 30°
+C. 40°
+D. 60°
+E. 70°
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Płyty aparatu typu A połączone są dwoma sprężystymi drutami o grubości **0,9 mm**, wygiętymi w kształt **sinusoidy**, przebiegającymi od przedniej dolnej części aparatu w okolicy kłów do tylnej górnej w okolicy pierwszych zębów trzonowych, a kąt ich nachylenia do płaszczyzny zgryzu wynosi około **40°**. To właśnie **skośne ułożenie** sprężyn zmusza żuchwę do wysuwania się w typie A lub do cofania w typie B. Kąty rzędu 60–70° odpowiadają natomiast nachyleniu wodzideł i płaszczyzn prowadzących w podwójnych płytach oraz w aparacie Twin Block.
+
+PROJEKT:
+encja: nachylenie sprężyn w aparacie Karłowskiej
+dowód: [7.3.3] kąt ich nachylenia w stosunku do płaszczyzny zgryzu wynosi około 40°
+A: mutacja=wartość | kotwica=łagodny kąt sugeruje delikatne działanie | granica=źródło podaje około 40°
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje około 40°
+C: KLUCZ
+D: mutacja=aparat | kotwica=prawdziwy zakres, ale wodzideł w PPW | granica=w aparacie Karłowskiej to 40°
+E: mutacja=aparat | kotwica=prawdziwa wartość, ale aparatu Twin Block | granica=w aparacie Karłowskiej to 40°
+
+---
+
+ID: ORT06-107
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną różnicy między typem A a typem B aparatu Karłowskiej jest stwierdzenie, że:
+
+A. w typie A sprężyny wtopione są w górnej płycie w okolicy kłów
+B. w typie B stosuje się górny łuk wargowy
+C. w typie B klamry Adamsa zapobiegają ześlizgiwaniu płyty górnej do przodu
+D. w typie A zgryz konstrukcyjny ustala się na wysokości 5–8 mm
+E. w typie B płyta górna nie przylega do zębów przednich
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W typie **B**, przeznaczonym do leczenia przodozgryzu i przodożuchwia, stosuje się **klamry Adamsa z drutu 0,6 mm** na drugie zęby przedtrzonowe górne, które **zapobiegają ześlizgiwaniu się do przodu płyty górnej** podczas obniżania żuchwy. Sprężyny wtopione w górnej płycie w okolicy kłów i zgryz konstrukcyjny **5–8 mm** to również cechy typu **B**, nie A — oba warianty przenoszą je na niewłaściwy typ. W typie B stosuje się łuk wargowy **dolny**, a **płyta dolna** nie przylega do zębów przednich, co umożliwia ich przechylanie.
+
+PROJEKT:
+encja: różnice między typami A i B aparatu Karłowskiej
+dowód: [7.3.3] Klamry te zapobiegają ześlizgiwaniu się do przodu płyty górnej
+A: mutacja=typ | kotwica=prawdziwa cecha, ale typu B | granica=w typie A sprężyny biegną odwrotnie
+B: mutacja=typ | kotwica=łuk wargowy występuje w obu typach | granica=w typie B stosuje się łuk dolny
+C: KLUCZ
+D: mutacja=typ | kotwica=prawdziwa wartość, ale typu B | granica=dotyczy leczenia przodozgryzu
+E: mutacja=płyta | kotwica=uwolnienie płyty jest realną cechą | granica=w typie B dotyczy płyty dolnej
+
+---
+
+ID: ORT06-108
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących sprężyn sinusoid w aparatach Karłowskiej:
+
+1) łączą obie płyty w przedniej i tylnej części
+2) aktywację uzyskuje się przez skręcanie sprężyn kleszczami
+3) w typie A skośne ułożenie sprężyn zmusza żuchwę do wysuwania
+4) siła sprężyny jest zgodnie z prawem Hooke'a proporcjonalna do jej skrócenia
+5) wektor pionowy siły dociska aparat do podłoża
+
+A. 1, 2 i 5
+B. tylko 4
+C. tylko 1
+D. tylko 3
+E. 1 i 3
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie o mechanizmie w typie A: **skośne ułożenie sprężyn zmusza żuchwę do wysuwania się** w aparacie typu A lub do cofania w typie B. Pozostałe wymienione fakty również są zgodne ze źródłem — sprężyny łączą obie płyty w przedniej i tylnej części, siła jest zgodnie z prawem Hooke'a proporcjonalna do skrócenia, a wektor pionowy dociska aparat do podłoża — lecz nie wchodzą do zestawu prawdziwego. Fałszywy jest natomiast sposób aktywacji: uzyskuje się ją przez **prostowanie** kleszczami łuków sprężyn, a nie ich skręcanie.
+
+PROJEKT:
+encja: mechanika sprężyn sinusoid
+prawda: 3
+fałsz: 1 — połączenie płyt w przedniej i tylnej części dotyczy budowy, nie mechanizmu ruchu żuchwy; 2 — aktywację uzyskuje się przez prostowanie łuków sprężyn, nie skręcanie; 4 — prawo Hooke'a opisuje siłę, nie kierunek ruchu żuchwy; 5 — wektor pionowy dociska aparat, lecz nie steruje wysuwaniem
+dowód: [7.3.3] zmusza żuchwę do wysuwania się w aparacie typu A lub do cofania w typie B
+A: mutacja=podmiana pozycji 3 na 1, 2, 5 | kotwica=komplet cech brzmi wiarygodnie | granica=aktywacja polega na prostowaniu
+B: mutacja=podmiana pozycji 3 na 4 | kotwica=prawo Hooke'a jest przywołane w źródle | granica=zestaw dotyczy mechanizmu ruchu żuchwy
+C: mutacja=podmiana pozycji 3 na 1 | kotwica=połączenie płyt jest prawdziwe | granica=zestaw dotyczy mechanizmu ruchu żuchwy
+D: KLUCZ
+E: mutacja=dodanie pozycji 1 | kotwica=zachowuje prawdziwą pozycję o wysuwaniu | granica=połączenie płyt dotyczy budowy
+
+---
+
+ID: ORT06-109
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Skok śruby Fischera, czyli obrót o 360°, daje poszerzenie o:
+
+A. 0,2 mm
+B. 0,5 mm
+C. 0,8 mm
+D. 1,0 mm
+E. 1,6 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Skok śruby Fischera, czyli obrót o **360°**, daje poszerzenie o **0,8 mm**. Ponieważ zaleca się rozkręcanie o **1/4 skoku** (90°) raz w tygodniu, uzyskuje się za każdym razem **0,2 mm** poszerzenia, a w ciągu miesiąca prawie **1 mm** — pierwszy i czwarty wariant podają więc wartości prawdziwe, lecz odnoszące się do innych jednostek czasu. Śruba Fischera, zwana w mechanice śrubą rzymską, ma gwint z jednej strony prawy, z drugiej lewy, co umożliwia równomierne rozsuwanie. Spotykane skoki gwintu mieszczą się w zakresie **0,3–0,9 mm**.
+
+PROJEKT:
+encja: skok śruby Fischera
+dowód: [7.4.1] Skok tej śruby (obrót o 360°) daje poszerzenie o 0,8 mm
+A: mutacja=jednostka | kotwica=prawdziwa wartość, ale jednego rozkręcenia | granica=to 1/4 skoku, nie pełny obrót
+B: mutacja=wartość | kotwica=okrągła wartość pośrednia | granica=źródło podaje 0,8 mm
+C: KLUCZ
+D: mutacja=okres | kotwica=prawdziwa wartość, ale miesięczna | granica=to efekt czterech rozkręceń
+E: mutacja=wartość | kotwica=dwukrotność prawidłowej wartości | granica=źródło podaje 0,8 mm
+
+---
+
+ID: ORT06-110
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klamer grotowych Schwarza:
+
+1) wykonywane są z drutu 0,7 mm
+2) drut biegnie w odległości 1 mm od tkanek miękkich
+3) liczba grotów w jednej klamrze wynosi od 1 do 3
+4) najczęściej stosuje się klamry z dwoma grotami
+5) półgroty kieruje się wygięciem w stronę przeciwną do przesuwanych zębów
+
+A. 3, 4 i 5
+B. 1, 3, 4 i 5
+C. 1 i 3
+D. 1, 2, 4 i 5
+E. 2, 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Klamry grotowe wykonuje się z **drutu 0,7 mm**, a liczba grotów w jednej klamrze wynosi **od 1 do 3**, przy czym najczęściej stosuje się klamry z **dwoma grotami**. Fałszywy jest kierunek półgrotów: Schwarz poleca stosowanie ich wygięciem skierowanym **w stronę przesuwanych zębów**, a nie przeciwną — to odwrócenie znosiłoby zamierzony efekt. Drut biegnie w odległości **1 mm** od tkanek miękkich, ale ta pozycja nie wchodzi do zestawu prawdziwego. Do wykonania klamer służą dwie pary kleszczy: jedne do formowania, drugie do zaginania grotów.
+
+PROJEKT:
+encja: klamry grotowe Schwarza
+prawda: 1, 3, 4, 5
+fałsz: 2 — odległość 1 mm od tkanek miękkich dotyczy przebiegu drutu, nie budowy grotów
+dowód: [7.4.1] Liczba grotów w jednej klamrze wynosi od 1 do 3
+A: mutacja=usunięcie pozycji 1 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija przekrój drutu klamry
+B: KLUCZ
+C: mutacja=usunięcie pozycji 4, 5 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija liczbę grotów i półgroty
+D: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=odległość dotyczy przebiegu drutu
+E: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=odległość dotyczy przebiegu drutu
+
+---
+
+ID: ORT06-111
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 11 lat leczony płytą aktywną Schwarza, planowane cofanie zębów przednich górnych. Aktywny łuk wargowy powinien leżeć:
+
+A. blisko brzegu siecznego
+B. blisko dziąsła, nie urażając brodawek
+C. na wysokości połowy koron zębów siecznych
+D. na granicy dziąsła zbitego z pętlą skierowaną w dół
+E. poza kontaktem z zębami siecznymi
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Jeśli planuje się **cofanie** zębów przednich, aktywny łuk wargowy powinien leżeć **blisko dziąsła**, jednak tak wysoko, aby **nie urażać brodawek**; masa akrylowa nie może wówczas przylegać ani do koron, ani do części dziąsłowej pokrywającej korzenie cofanych zębów. Przy planowanym **przechylaniu** łuk musi natomiast przebiegać **blisko brzegu siecznego**, a akryl przylegać od strony podniebiennej tylko przy szyjkach — pierwszy wariant opisuje więc prawdziwą zasadę, ale dla przeciwnego ruchu. Warto pamiętać, że każde rozkręcenie śruby **aktywuje łuk**, zwiększając nacisk na zęby przednie.
+
+PROJEKT:
+encja: położenie łuku wargowego przy cofaniu zębów
+dowód: [7.4.1] aktywny łuk wargowy leżeć powinien blisko dziąsła, jednak tak wysoko
+A: mutacja=kierunek ruchu | kotwica=prawdziwa zasada, ale przy przechylaniu | granica=cofanie wymaga położenia przydziąsłowego
+B: KLUCZ
+C: mutacja=poziom | kotwica=połowa koron to opis przebiegu łuku | granica=dotyczy odcinka przejścia na drugą stronę
+D: mutacja=element | kotwica=granica dziąsła zbitego występuje w opisie | granica=to miejsce zawrócenia i pętli
+E: mutacja=kontakt | kotwica=łuk bywa bierny | granica=przy cofaniu musi być aktywny
+
+---
+
+ID: ORT06-112
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena wałów nagryzowych w płycie Schwarza jest prawidłowa?
+
+A. wały boczne stosuje się do wydłużania zębów bocznych
+B. wał prosty biegnie ukosem do guzków zębów przednich górnych
+C. wał skośny spłyca nagryz i chroni przed cofnięciem żuchwy
+D. dodanie wałów czyni płytę aparatem wyłącznie mechanicznym
+E. przy zwężeniu szczęki z tendencją do tyłozgryzu wał jest zbędny
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Wał skośny**, najczęściej stosowany, zaczyna się w linii kłów i biegnie ukosem do guzków zębów przednich górnych — **spłyca nagryz** zębów siecznych i **chroni przed cofnięciem żuchwy**. Wały **boczne** pokrywają powierzchnie żucia zębów bocznych górnych i służą rozklinowaniu guzków oraz **skracaniu** zębów bocznych, nie ich wydłużaniu. Opis biegu ukosem należy do wału skośnego, a nie prostego, który biegnie od kła do kła do brzegów siecznych. Przez dodanie wałów płyta staje się aparatem **mechaniczno-czynnościowym**, a przy zwężeniu szczęki z najmniejszą nawet tendencją do tyłozgryzu wał skośny należy wykonać **zawsze**.
+
+PROJEKT:
+encja: wały nagryzowe w płycie Schwarza
+dowód: [7.4.1] Spłyca nagryz zębów siecznych i chroni przed cofnięciem żuchwy
+A: mutacja=kierunek działania | kotwica=wały boczne dotyczą zębów bocznych | granica=służą skracaniu, nie wydłużaniu
+B: mutacja=rodzaj wału | kotwica=prawdziwy opis, ale wału skośnego | granica=wał prosty sięga brzegów siecznych
+C: KLUCZ
+D: mutacja=typ aparatu | kotwica=wały to element mechaniczny | granica=płyta staje się mechaniczno-czynnościowa
+E: mutacja=wskazanie | kotwica=wał wydaje się elementem opcjonalnym | granica=przy tendencji do tyłozgryzu jest obowiązkowy
+
+---
+
+ID: ORT06-113
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących podwójnych płyt aktywnych Schwarza:
+
+1) stosuje się je do leczenia wad przednio-tylnych powikłanych zwężeniami
+2) gładkie powierzchnie wałów umożliwiają przesunięcie płyt
+3) w leczeniu tyłozgryzów wodzidła wychodzą z płyty dolnej
+4) w leczeniu przodozgryzów wodzidła wychodzą z przedniej części płyty dolnej
+5) wodzidła mogą być druciane lub akrylowe
+
+A. 3, 4 i 5
+B. 1, 3, 4 i 5
+C. 1 i 3
+D. 1, 2, 4 i 5
+E. 2, 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Do leczenia wad przednio-tylnych **powikłanych zwężeniami** Schwarz poleca podwójne płyty aktywne ustawione w zgryzie konstrukcyjnym, w których **gładkie powierzchnie wałów** akrylowych umożliwiają pożądane przesunięcie płyt, spowodowane przez **druciane lub akrylowe wodzidła**. W leczeniu **przodozgryzów** wodzidła wychodzą z przedniej części **płyty dolnej** i opierają się na podniebiennej stronie płyty górnej. Fałszywy jest kierunek w tyłozgryzach: tam wodzidła wychodzą z przedniej części płyty **górnej** i opierają się na językowej stronie płyty dolnej.
+
+PROJEKT:
+encja: podwójne płyty aktywne Schwarza
+prawda: 1, 2, 4, 5
+fałsz: 3 — w tyłozgryzach wodzidła wychodzą z płyty górnej, nie dolnej
+dowód: [7.4.1] W leczeniu tyłozgryzów wychodzą one z przedniej części płyty górnej
+A: mutacja=podmiana pozycji 1, 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=w tyłozgryzach wodzidła są górne
+B: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=w tyłozgryzach wodzidła są górne
+C: mutacja=podmiana pozycji 2, 4, 5 na 3 | kotwica=zachowuje prawdziwą pozycję o wskazaniach | granica=w tyłozgryzach wodzidła są górne
+D: KLUCZ
+E: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=w tyłozgryzach wodzidła są górne
+
+---
+
+ID: ORT06-114
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę oryginalnej płyty aktywnej dolnej Schwarza:
+
+A. sprawdza się dobrze przy zwiększaniu dolnego łuku zębowego
+B. długie ramiona dźwigni powodują odkształcenie aparatu
+C. jej wyniki uznawane są przez Hotza za w pełni miarodajne
+D. do rozbudowy łuku dolnego preferuje się ją nad aparatami stałymi
+E. nie bywa stosowana do celów retencyjnych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Płyta dolna w wersji oryginalnej **na ogół nie sprawdza się**, gdy chce się zwiększyć dolny łuk zębowy — Hotz, Weise i Burwikow uważają uzyskiwane nią wyniki za **iluzoryczne**. **Długie ramiona dźwigni** działające na śrubę powodują odkształcenie aparatu, a nieraz jego złamanie; dodatkowo nachylenie części zębodołowej żuchwy redukuje kontakt aparatu z polem naciskanym do wąskiego paska. Do rozbudowy łuku dolnego chętniej używa się **aparatów stałych**. Płyty te bywają natomiast stosowane do **zakotwienia elastycznego wyciągu** wewnątrzustnego oraz **w celach retencyjnych**.
+
+PROJEKT:
+encja: ograniczenia płyty aktywnej dolnej
+dowód: [7.4.1] Długie ramiona dźwigni działające na śrubę powodują odkształcenie
+A: mutacja=ocena skuteczności | kotwica=płyta ma śrubę do poszerzania | granica=na ogół się nie sprawdza
+B: KLUCZ
+C: mutacja=ocena wyników | kotwica=Hotz jest cytowany w tym fragmencie | granica=uważa wyniki za iluzoryczne
+D: mutacja=preferencja | kotwica=płyta jest aparatem zdejmowanym, prostszym | granica=preferuje się aparaty stałe
+E: mutacja=zastosowanie | kotwica=ograniczenia sugerują brak zastosowań | granica=bywa stosowana retencyjnie
+
+---
+
+ID: ORT06-115
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dziewczynka 13 lat, tyłozgryz częściowy ze stłoczeniem zębów siecznych dolnych, wymagane znaczne poszerzenie dolnego łuku. Aparatem z wyboru jest:
+
+A. płyta aktywna dolna Schwarza w wersji oryginalnej
+B. krótka płyta aktywna dolna
+C. płyta aktywna górna z łukiem zstępującym
+D. aparat Crozata
+E. kinetor Stockfischa
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wskazaniem do **krótkiej płyty aktywnej dolnej**, opisanej przez Karłowską w **1980 roku**, są przypadki wymagające **znacznego poszerzenia dolnego łuku zębowego** — zwykle stosuje się ją właśnie w **tyłozgryzie częściowym ze stłoczeniem zębów siecznych dolnych**, a także w zgryzie przewieszonym. Aparat powstał po to, by wyeliminować czynniki utrudniające stosowanie płyty Schwarza do tego celu: ramiona skrócono do przedniej ściany pierwszych trzonowców i **zrezygnowano z łuku wargowego**, unikając jego hamującego działania na śrubę. Płyta aktywna górna z łukiem zstępującym służy natomiast leczeniu **zgryzów krzyżowych przednich**.
+
+PROJEKT:
+encja: wskazania do krótkiej płyty aktywnej dolnej
+dowód: [7.4.2] przypadki wymagające znacznego poszerzenia dolnego łuku zębowego
+A: mutacja=wersja aparatu | kotwica=również płyta dolna z rozbudową | granica=w tym wskazaniu się nie sprawdza
+B: KLUCZ
+C: mutacja=łuk | kotwica=również aparat płytowy | granica=leczy zgryzy krzyżowe przednie
+D: mutacja=aparat | kotwica=służy rozbudowie łuków | granica=trudny technicznie, dla doświadczonych
+E: mutacja=aparat | kotwica=posiada śrubę w płycie dolnej | granica=to aparat sprężynowy dwuszczękowy
+
+---
+
+ID: ORT06-116
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+U starszych pacjentów krótką płytę aktywną dolną rozkręca się:
+
+A. raz w tygodniu o 1/4 skoku śruby
+B. dwa razy w tygodniu o 1/8 skoku śruby
+C. codziennie o 1/8 skoku śruby
+D. raz w miesiącu o pełny skok śruby
+E. dwa razy w tygodniu o 1/4 skoku śruby
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+U starszych pacjentów zamiast raz w tygodniu korzystniej jest rozkręcać śrubę **2 razy w tygodniu o 1/8 skoku**, czyli o **45°**. Standardowy schemat, obowiązujący przy płycie Schwarza, to rozkręcanie **raz w tygodniu o 1/4 skoku** (90°), dające 0,2 mm poszerzenia — pierwszy wariant podaje więc prawdziwą zasadę, ale dla innej sytuacji klinicznej. Rzadsze, lecz większe aktywacje byłyby u pacjentów starszych gorzej tolerowane. Sam aparat powinien być noszony **przez całą dobę**, poza posiłkami i oczyszczaniem.
+
+PROJEKT:
+encja: schemat rozkręcania u starszych pacjentów
+dowód: [7.4.2] korzystniej jest rozkręcać śrubę 2 razy w tygodniu o 1/8 skoku śruby
+A: mutacja=schemat | kotwica=prawdziwa zasada, ale standardowa | granica=u starszych stosuje się 2×1/8
+B: KLUCZ
+C: mutacja=częstość | kotwica=zachowuje prawidłowy ułamek skoku | granica=rozkręca się dwa razy w tygodniu
+D: mutacja=częstość i wielkość | kotwica=rzadsze wizyty brzmią wygodnie | granica=pełny skok byłby zbyt dużą aktywacją
+E: mutacja=wielkość | kotwica=zachowuje prawidłową częstość | granica=stosuje się 1/8, nie 1/4 skoku
+
+---
+
+ID: ORT06-117
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aparatu Crozata:
+
+1) pierwotna wersja przedstawiona została w 1919 roku
+2) pierwotnie wykonywano go ze złotoplatyny
+3) Crozat był zwolennikiem usuwania zębów w celu regulacji zgryzu
+4) łuk podniebienny wygięty jest z drutu 1,3 mm
+5) pazur z drutu 1,0 mm zapobiega uciskowi aparatu na przyzębie
+
+A. 1 i 5
+B. 1, 2, 4 i 5
+C. 1, 2, 3 i 4
+D. 2, 3, 4 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pierwotna wersja aparatu, przedstawiona przez Crozata w **1919 roku**, wykonana była ze **złotoplatyny**. Aparat podstawowy zbudowany jest z **łuku podniebiennego z drutu 1,3 mm**, ramion językowych z drutu 1,0 mm i dwóch zmodyfikowanych klamer Jacksona z drutu 0,7 mm, a od strony podniebiennej na powierzchnie żucia pierwszych trzonowców zachodzi **pazur z drutu 1,0 mm**, który **zapobiega uciskowi aparatu na przyzębie**. Fałszywe jest stanowisko wobec ekstrakcji: podobnie jak **Angle**, Crozat był **przeciwnikiem** usuwania zębów, stąd jego aparaty służą rozbudowie łuków.
+
+PROJEKT:
+encja: aparat Crozata
+prawda: 1, 2, 4, 5
+fałsz: 3 — Crozat był przeciwnikiem usuwania zębów, podobnie jak Angle
+dowód: [7.4.4] Crozat był przeciwnikiem usuwania zębów w celu regulacji zgryzu
+A: mutacja=usunięcie pozycji 2, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija materiał i przekrój łuku
+B: KLUCZ
+C: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=Crozat był przeciwnikiem ekstrakcji
+D: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=Crozat był przeciwnikiem ekstrakcji
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=Crozat był przeciwnikiem ekstrakcji
+
+---
+
+ID: ORT06-118
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena aparatu Crozata jest prawidłowa?
+
+A. można nim leczyć wszystkie wady zgryzu bez wyjątku
+B. można nim leczyć prawie wszystkie wady poza zgryzem otwartym
+C. jego wykonanie i aktywowanie są technicznie proste
+D. służy głównie do zwężania łuków zębowych
+E. klamry Jacksona obejmują drugie zęby przedtrzonowe
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Stosując różne dodatkowe elementy dołączone do aparatu podstawowego, można nim leczyć **prawie wszystkie, poza otwartym, wady zgryzu** — do elementów tych należą sprężyny protruzyjne, retruzyjne, rotujące, dystalizujące, wysoki lub niski łuk wargowy oraz haczyk do wyciągów międzyszczękowych. Wykonanie tych aparatów jest jednak **trudne technicznie**, a ich aktywowanie niełatwe, dlatego tylko doświadczeni lekarze powinni stosować tę metodę. Aparaty Crozata służą **rozbudowie** łuków do przodu, do tyłu i na boki, a zmodyfikowane klamry Jacksona obejmują **pierwsze stałe zęby trzonowe**.
+
+PROJEKT:
+encja: zakres zastosowania aparatu Crozata
+dowód: [7.4.4] można nim leczyć prawie wszystkie, poza otwartym, wady zgryzu
+A: mutacja=zakres | kotwica=aparat ma bardzo szerokie wskazania | granica=zgryz otwarty jest wyłączony
+B: KLUCZ
+C: mutacja=trudność | kotwica=aparat druciany wydaje się prosty | granica=wykonanie jest technicznie trudne
+D: mutacja=kierunek działania | kotwica=aparat zmienia wymiary łuków | granica=służy rozbudowie, nie zwężaniu
+E: mutacja=zęby filarowe | kotwica=klamry są elementem utrzymującym | granica=obejmują pierwsze stałe trzonowce
+
+---
+
+ID: ORT06-119
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zgryzu konstrukcyjnego w podwójnych płytach do wysuwania żuchwy:
+
+1) maksymalne wysunięcie wynosi do 7 mm
+2) możliwe jest ustawienie kłów w okluzji mezjalnej do 2 mm
+3) linie pośrodkowe zębów siecznych powinny pokrywać się z linią pośrodkową ciała
+4) przy odchyleniach szkieletowych możliwa jest korekta linii o około 2 mm
+5) zęby sieczne rzutują brzeg na brzeg
+
+A. 1, 2, 4 i 5
+B. 1 i 2
+C. 1, 2, 3 i 4
+D. 3, 4 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W stosunku do płaszczyzny **czołowej** obowiązuje maksymalne wysunięcie o szerokość jednego zęba przedtrzonowego, czyli **do 7 mm**, możliwe jest ustawienie kłów w **okluzji mezjalnej do 2 mm**, a zęby sieczne rzutują **brzeg na brzeg**. Przy odchyleniach linii pośrodkowej na podłożu szkieletowym możliwa jest **korekta o około 2 mm**, w tym 1 mm przekorygowania. Wymóg pokrycia się linii pośrodkowych z linią ciała jest zgodny ze źródłem, ale dotyczy płaszczyzny **pośrodkowej** i nie wchodzi do niniejszego zestawu.
+
+PROJEKT:
+encja: zgryz konstrukcyjny w PPW
+prawda: 1, 2, 4, 5
+fałsz: 3 — wymóg pokrycia linii pośrodkowych dotyczy płaszczyzny pośrodkowej, nie warunków wysunięcia
+dowód: [7.4.5] maksymalne wysunięcie o szerokość jednego zęba przedtrzonowego, czyli do 7 mm
+A: KLUCZ
+B: mutacja=usunięcie pozycji 4, 5 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija korektę linii i rzut siecznych
+C: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=wymóg dotyczy płaszczyzny pośrodkowej
+D: mutacja=podmiana pozycji 1, 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=pomija warunki wysunięcia
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=wymóg dotyczy płaszczyzny pośrodkowej
+
+---
+
+ID: ORT06-120
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wodzidła i płaszczyzny prowadzące w układzie PPW według Sandera nachylone są do płaszczyzny okluzji pod kątem:
+
+A. 30–40°
+B. 40–50°
+C. 50–60°
+D. 60–70°
+E. 80–90°
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W układzie PPW według **Sandera** wodzidła wmontowane są fabrycznie w śrubę do poszerzania w płycie górnej, a w śrubę płyty dolnej wmontowane są płytki ułatwiające ukształtowanie dolnych płaszczyzn prowadzących; wodzidła i płaszczyzny nachylone są pod kątem **60–70°** do płaszczyzny okluzji. Zbliżoną wartość — **70°** — podaje Clark dla powierzchni skośnej w bloku dolnym aparatu Twin Block. Kąt około **40°** dotyczy natomiast nachylenia sprężyn sinusoid w aparatach Karłowskiej, czyli zupełnie innej konstrukcji.
+
+PROJEKT:
+encja: nachylenie wodzideł w PPW według Sandera
+dowód: [7.4.5] nachylone są pod kątem 60–70° do płaszczyzny okluzji
+A: mutacja=aparat | kotwica=prawdziwy zakres, ale sprężyn Karłowskiej | granica=w PPW Sandera to 60–70°
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 60–70°
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 60–70°
+D: KLUCZ
+E: mutacja=wartość | kotwica=kąt bliski prostemu sugeruje silne prowadzenie | granica=źródło podaje 60–70°
+
+---
+
+ID: ORT06-121
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną utrzymania podwójnych płyt do wysuwania żuchwy jest stwierdzenie, że:
+
+A. wymagają mniejszego utrzymania niż aktywator
+B. wystarczą dwie klamry na zębach trzonowych
+C. wymagają przynajmniej czterech elementów utrzymujących
+D. stosuje się je najlepiej na początku wymiany w strefach podparcia
+E. utrzymanie zapewnia wyłącznie zgryz konstrukcyjny
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W przeciwieństwie do aktywatora PPW musi mieć **wystarczające utrzymanie** w łuku zębowym, zapewniane przez **przynajmniej cztery elementy**: dwie klamry na zębach trzonowych i dwie na przedtrzonowych. To wymaganie ma bezpośrednią konsekwencję czasową: w drugiej fazie uzębienia mieszanego, gdy trwa wymiana w strefach podparcia, trudno uzyskać wystarczające utrzymanie, dlatego PPW stosuje się wtedy, gdy wymiana jest **prawie lub całkowicie zakończona** — nie na jej początku. Aktywator utrzymuje się natomiast w ustach dzięki masie akrylowej obejmującej łuki, bez klamer.
+
+PROJEKT:
+encja: utrzymanie podwójnych płyt
+dowód: [7.4.5] Zapewniają je przynajmniej cztery elementy utrzymujące
+A: mutacja=porównanie | kotwica=oba aparaty są dwuszczękowe | granica=PPW wymaga większego utrzymania
+B: mutacja=liczba elementów | kotwica=klamry trzonowcowe są podstawą | granica=potrzeba przynajmniej czterech
+C: KLUCZ
+D: mutacja=moment leczenia | kotwica=uzębienie mieszane to typowy okres | granica=wymiana musi być zakończona
+E: mutacja=mechanizm | kotwica=zgryz konstrukcyjny określa pozycję | granica=utrzymanie zapewniają klamry
+
+---
+
+ID: ORT06-122
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zalet podwójnych płyt do wysuwania żuchwy:
+
+1) hamują skierowany do przodu i do dołu wzrost szczęki
+2) stymulują wzrost żuchwy
+3) umożliwiają niezależne kształtowanie łuku górnego i dolnego
+4) powodują większe zaburzenia mowy niż aktywator
+5) okres retencji jest krótszy od okresu leczenia aktywnego
+
+A. 1, 2 i 5
+B. tylko 4
+C. tylko 1
+D. tylko 3
+E. 1 i 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+PPW łączy zalety aparatu czynnościowego i mechanicznego: **hamuje skierowany do przodu i do dołu wzrost szczęki**, stymuluje wzrost żuchwy oraz umożliwia korekty zębowo-wyrostkowe i **niezależne kształtowanie łuku górnego i dolnego**. Stymulacja wzrostu żuchwy również należy do zalet, ale nie wchodzi do zestawu prawdziwego. Fałszywe są dwie ostatnie pozycje: PPW powoduje **mniejsze** zaburzenia mowy w porównaniu z aktywatorem, a okres retencji jest **równy** okresowi aktywnego leczenia, nie krótszy.
+
+PROJEKT:
+encja: zalety podwójnych płyt
+prawda: 1, 3
+fałsz: 2 — stymulacja wzrostu żuchwy jest zaletą, lecz dotyczy oddziaływania na żuchwę, nie kształtowania łuków; 4 — PPW powoduje mniejsze zaburzenia mowy niż aktywator; 5 — okres retencji równy jest okresowi leczenia aktywnego
+dowód: [7.4.5] hamuje do przodu i do dołu skierowany wzrost szczęki
+A: mutacja=podmiana pozycji 3 na 2, 5 | kotwica=zachowuje prawdziwą pozycję o szczęce | granica=retencja równa jest leczeniu aktywnemu
+B: mutacja=podmiana pozycji 1, 3 na 4 | kotwica=zaburzenia mowy są realnym problemem | granica=są mniejsze niż przy aktywatorze
+C: mutacja=usunięcie pozycji 3 | kotwica=hamowanie wzrostu szczęki jest prawdziwe | granica=pomija kształtowanie łuków
+D: mutacja=usunięcie pozycji 1 | kotwica=kształtowanie łuków jest prawdziwe | granica=pomija hamowanie wzrostu szczęki
+E: KLUCZ
+
+---
+
+ID: ORT06-123
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 12 lat, późne uzębienie mieszane, tyłozgryz z protruzją siecznych górnych, nagryz poziomy 6 mm, poziomy wzorzec wzrostu. Aparatem o największym zastosowaniu w tej sytuacji jest:
+
+A. aparat Herbsta
+B. Twin Block
+C. aparat Crozata
+D. kinetor Stockfischa
+E. stała płaszczyzna nagryzowa
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Twin Block** znajduje największe zastosowanie w okresie **późnego uzębienia mieszanego**, w leczeniu **tyłozgryzu z protruzją zębów siecznych górnych** i z **poziomym wzorcem wzrostu** — opis winietki pokrywa się z tymi wskazaniami punkt po punkcie. Zgryz konstrukcyjny pobiera się tak, aby zapewnić rzutowanie zębów siecznych brzegami, gdy nagryz poziomy **nie przekracza 6–7 mm**; większy wymaga stopniowego wysunięcia. Aparat **Herbsta** wymaga natomiast **zakończonej wymiany** w strefach podparcia, a wczesne leczenie nim w uzębieniu mieszanym **nie jest polecane**.
+
+PROJEKT:
+encja: wskazania do aparatu Twin Block
+dowód: [7.4.5] największe zastosowanie w okresie późnego uzębienia mieszanego
+A: mutacja=aparat | kotwica=również leczy klasę II/1 | granica=wymaga zakończonej wymiany zębów
+B: KLUCZ
+C: mutacja=aparat | kotwica=leczy prawie wszystkie wady | granica=to aparat mechaniczny, trudny technicznie
+D: mutacja=aparat | kotwica=również aparat dwuszczękowy | granica=to aparat sprężynowy, nie blokowy
+E: mutacja=aparat | kotwica=również aparat stały czynnościowy | granica=leczy nadzgryz we wczesnym uzębieniu stałym
+
+---
+
+ID: ORT06-124
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena aparatu Twin Block jest prawidłowa?
+
+A. powierzchnia skośna bloku dolnego nachylona jest pod kątem 45°
+B. zaleca się użytkowanie wyłącznie nocne
+C. korektę w wymiarze strzałkowym obserwuje się w okresie około 9 miesięcy
+D. u pacjentów z pionowym wzorcem wzrostu wyjściowa aktywacja powinna być mniejsza
+E. pierwotne konstrukcje miały śrubę w obu płytach
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+U pacjentów z **pionowym wzorcem wzrostu** wyjściowa aktywacja powinna być **mniejsza**, a reaktywacja następuje podczas wizyt kontrolnych przez dołożenie akrylu na górnej płaszczyźnie skośnej. Powierzchnia skośna w bloku dolnym nachylona jest pod kątem **70°**, nie 45°. Zaleca się użytkowanie **całodobowe**, aby w pełni wykorzystać siły czynnościowe, szczególnie siły żucia. Clark podaje, że korektę w wymiarze **strzałkowym** obserwuje się w okresie **6 miesięcy**, a w **pionowym** około 9 — trzeci wariant przenosi więc prawdziwą wartość na niewłaściwy wymiar. Pierwotne konstrukcje miały śrubę **tylko w płycie górnej**.
+
+PROJEKT:
+encja: aparat Twin Block
+dowód: [7.4.5] wyjściowa aktywacja powinna być mniejsza; reaktywacja może następować
+A: mutacja=wartość | kotwica=45° brzmi jak typowy kąt płaszczyzny | granica=nachylenie wynosi 70°
+B: mutacja=czas noszenia | kotwica=aparaty blokowe bywają nocne | granica=zaleca się użytkowanie całodobowe
+C: mutacja=wymiar | kotwica=prawdziwa wartość, ale wymiaru pionowego | granica=strzałkowy koryguje się w 6 miesięcy
+D: KLUCZ
+E: mutacja=konstrukcja | kotwica=obie płyty mają elementy utrzymujące | granica=śruba była tylko w płycie górnej
+
+---
+
+ID: ORT06-125
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących śrub ortodontycznych:
+
+1) w skład śruby wchodzą gwintowany trzpień, wodzidła i obudowa
+2) rozróżnia się gwinty trójkątne, trapezowe i okrągłe
+3) śruba Fischera ma gwint z obu stron prawy
+4) w środku gwintu znajdują się cztery otwory na kluczyk
+5) najczęściej spotyka się śruby o skoku gwintu od 0,3 do 0,9 mm
+
+A. 1, 2, 3 i 4
+B. 1 i 2
+C. tylko 3
+D. 2, 3, 4 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W skład śruby wchodzą **gwintowany trzpień, wodzidła i obudowa**, a w zależności od zarysu gwintu rozróżnia się gwinty **trójkątne, trapezowe i okrągłe**. Najczęściej spotyka się śruby o **skoku gwintu od 0,3 do 0,9 mm**, a długość gwintu określa możliwość maksymalnego rozkręcenia. Fałszywy jest opis śruby Fischera: charakteryzuje się ona tym, że gwint z **jednej strony jest prawy, z drugiej lewy** — właśnie takie nacięcie umożliwia równomierne rozsuwanie się podczas rozkręcania. Cztery otwory na kluczyk faktycznie znajdują się w środku gwintu, ale ta pozycja nie wchodzi do zestawu prawdziwego.
+
+PROJEKT:
+encja: budowa śrub ortodontycznych
+prawda: 1, 2, 3, 5
+fałsz: 4 — cztery otwory na kluczyk to element konstrukcji śruby Fischera, opisany osobno od parametrów gwintu
+dowód: [7.4.6] Najczęściej spotyka się śruby o skoku gwintu od 0,3 do 0,9 mm
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=pomija zakres skoku gwintu
+B: mutacja=usunięcie pozycji 3, 5 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija rodzaj gwintu i skok
+C: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=śruba Fischera jest najpopularniejsza | granica=pomija trzy prawdziwe pozycje
+D: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=pomija skład śruby
+E: KLUCZ
+
+---
+
+ID: ORT06-126
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Śruby umożliwiające poszerzenie szczęki w trzech kierunkach to śruby:
+
+A. Bertoniego
+B. Beuchelspacher
+C. Przyłipiaka
+D. zawiasowe
+E. teleskopowe
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Śruby **Bertoniego**, czyli śruby **trójkierunkowe**, umożliwiają poszerzenie szczęki w trzech kierunkach. Pozostałe wymienione typy mają odmienne przeznaczenie: wielosekcyjne śruby **Beuchelspacher** znajdują zastosowanie w płytach dolnych przy stłoczeniach zębów siecznych bez ich protruzji, śruby **wachlarzowe Przyłipiaka** umożliwiają rozbudowę przedniej, rzadziej tylnej części łuku, śruby **zawiasowe** służą wychylaniu przechylonych dojęzykowo zębów trzonowych dolnych, a **teleskopowe** — pojedynczym zębom, łącząc działanie sprężyny i śruby dla uzyskania siły ciągłej.
+
+PROJEKT:
+encja: rodzaje śrub ortodontycznych
+dowód: [7.4.6] śruby Bertoniego, tzn. śruby trójkierunkowe, które umożliwiają
+A: KLUCZ
+B: mutacja=typ śruby | kotwica=śruby wielosekcyjne brzmią wielokierunkowo | granica=stosuje się je przy stłoczeniach siecznych
+C: mutacja=typ śruby | kotwica=wachlarz sugeruje rozbudowę w wielu kierunkach | granica=rozbudowuje przednią część łuku
+D: mutacja=typ śruby | kotwica=zawias umożliwia ruch w kilku osiach | granica=wychyla trzonowce dolne
+E: mutacja=typ śruby | kotwica=teleskop kojarzy się z rozsuwaniem | granica=działa na pojedyncze zęby
+
+---
+
+ID: ORT06-127
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aparatu Herbsta:
+
+1) Herbst przedstawił swój aparat po raz pierwszy w 1934 roku
+2) jest aparatem zdejmowanym o działaniu czynnościowym
+3) konstrukcja porównywana jest do sztucznego stawu między szczęką a żuchwą
+4) teleskopy przebiegają od pierwszego trzonowca górnego do pierwszego przedtrzonowca dolnego
+5) osie teleskopów przy szynach powinny być względem siebie skośne
+
+A. 1, 3 i 4
+B. tylko 5
+C. 2 i 5
+D. tylko 2
+E. tylko 1
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wszystkie pozycje poza jedną są fałszywe, a zestaw prawdziwy obejmuje wyłącznie pozycję drugą — z zastrzeżeniem, że aparat Herbsta jest aparatem **stałym**, nie zdejmowanym, o działaniu czynnościowym. Herbst przedstawił go po raz pierwszy w **1909 roku**; rok **1934** to seria artykułów, które przybliżyły aparat szerszemu gronu. Konstrukcja rzeczywiście porównywana jest do **sztucznego stawu**, a teleskopy przebiegają od pierwszego trzonowca górnego do pierwszego przedtrzonowca dolnego, lecz obie te pozycje pozostają poza zestawem. Osie teleskopów powinny być **równoległe**, by umożliwić niezaburzone działanie mechanizmu.
+
+PROJEKT:
+encja: aparat Herbsta — podstawy
+prawda: 2
+fałsz: 1 — aparat przedstawiono w 1909 roku, seria artykułów pochodzi z 1934; 3 — porównanie do sztucznego stawu jest trafne, lecz dotyczy konstrukcji, nie typu aparatu; 4 — przebieg teleskopów opisano zgodnie ze źródłem, lecz dotyczy budowy; 5 — osie teleskopów powinny być równoległe
+dowód: [7.5.1] Herbst po raz pierwszy przedstawił swój aparat w 1909 roku
+A: mutacja=podmiana pozycji 2 na 1, 3, 4 | kotwica=komplet faktów brzmi wiarygodnie | granica=data 1934 dotyczy publikacji
+B: mutacja=podmiana pozycji 2 na 5 | kotwica=skośne osie sugerują prowadzenie ruchu | granica=osie muszą być równoległe
+C: mutacja=dodanie pozycji 5 | kotwica=zachowuje prawdziwą pozycję o działaniu | granica=osie muszą być równoległe
+D: KLUCZ
+E: mutacja=podmiana pozycji 2 na 1 | kotwica=1934 to data znanych publikacji | granica=aparat przedstawiono w 1909 roku
+
+---
+
+ID: ORT06-128
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Jeżeli szpara przednio-tylna uniemożliwia ustawienie tête-à-tête, żuchwę w zgryzie konstrukcyjnym do aparatu Herbsta wysuwa się o:
+
+A. 4–6 mm
+B. 6–8 mm
+C. 10–12 mm
+D. 14–16 mm
+E. 18–20 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zgryz konstrukcyjny ustala się tak, aby uzyskać ustawienie zębów siecznych w pozycji **tête-à-tête**, w miarę możliwości unikając rozklinowania w obrębie zębów siecznych. Jeżeli szpara przednio-tylna jest tak duża, że jest to niemożliwe, żuchwę wysuwa się **na tyle, na ile pozwolą stawy skroniowo-żuchwowe, czyli około 10–12 mm**. W zgryzie konstrukcyjnym koryguje się również odchylenia od linii pośrodkowej. Wartość ta jest znacznie większa niż w aparatach zdejmowanych, gdzie maksymalne wysunięcie w PPW wynosi **do 7 mm**.
+
+PROJEKT:
+encja: wysunięcie żuchwy w aparacie Herbsta
+dowód: [7.5.1] na ile pozwolą stawy skroniowo-żuchwowe, tzn. około 10–12 mm
+A: mutacja=wartość | kotwica=typowy zakres dla aparatów zdejmowanych | granica=źródło podaje 10–12 mm
+B: mutacja=aparat | kotwica=zbliżone do maksimum w PPW | granica=w aparacie Herbsta to 10–12 mm
+C: KLUCZ
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=granicą jest tolerancja stawów
+E: mutacja=wartość | kotwica=duże wysunięcie sugeruje silne działanie | granica=przekracza tolerancję stawów
+
+---
+
+ID: ORT06-129
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zmian uzyskiwanych aparatem Herbsta:
+
+1) stymulacja sagittalnego wzrostu żuchwy
+2) mezjalizacja zębów w szczęce
+3) wychylenie i intruzja dolnych zębów siecznych
+4) dystalizacja zębów w żuchwie
+5) zwiększone wyrzynanie dolnych zębów trzonowych
+
+A. 2 i 4
+B. 4 i 5
+C. 1, 4 i 5
+D. tylko 4
+E. 1 i 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wśród zmian uzyskiwanych w krótkim czasie leczenia wymienia się **zwiększone, bierne wyrzynanie dolnych zębów trzonowych**, a także dystalizację zębów w szczęce i mezjalizację w żuchwie — pozycje druga i czwarta odwracają więc oba te kierunki, przypisując je niewłaściwym łukom. Stymulacja sagittalnego wzrostu żuchwy oraz wychylenie i intruzja dolnych siecznych są zgodne ze źródłem, lecz nie wchodzą do zestawu prawdziwego. Czas leczenia jest krótki i wynosi **6–8 miesięcy**, a aparat działa **24 godziny na dobę**.
+
+PROJEKT:
+encja: zmiany uzyskiwane aparatem Herbsta
+prawda: 4, 5
+fałsz: 1 — stymulacja wzrostu żuchwy dotyczy zmian szkieletowych, nie zębowych; 2 — w szczęce zachodzi dystalizacja, nie mezjalizacja; 3 — wychylenie i intruzja siecznych dolnych są zgodne ze źródłem, lecz dotyczą odcinka przedniego
+dowód: [7.5.1] zwiększone wyrzynanie (bierne wyrzynanie dolnych zębów trzonowych)
+A: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje prawdziwą pozycję o żuchwie | granica=w szczęce zachodzi dystalizacja
+B: KLUCZ
+C: mutacja=dodanie pozycji 1 | kotwica=zachowuje obie prawdziwe pozycje | granica=stymulacja wzrostu to zmiana szkieletowa
+D: mutacja=usunięcie pozycji 5 | kotwica=dystalizacja jest prawdziwa | granica=pomija wyrzynanie trzonowców dolnych
+E: mutacja=podmiana pozycji 4, 5 na 1, 3 | kotwica=obie pozycje są zgodne ze źródłem | granica=dotyczą innych grup zmian
+
+---
+
+ID: ORT06-130
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących stosowania aparatu Herbsta:
+
+1) wczesne leczenie w uzębieniu mieszanym jest szczególnie polecane
+2) najlepszym aparatem retencyjnym po leczeniu jest płyta Schwarza
+3) zaburzenia czynnościowe występują najczęściej po roku leczenia
+4) głównym wskazaniem są wady klasy II/1 z retrognatyczną pozycją żuchwy
+5) istnieją dowody na uszkadzający wpływ aparatu na staw skroniowo-żuchwowy
+
+A. żadne z wymienionych
+B. 1 i 4
+C. tylko 1
+D. wszystkie wymienione
+E. tylko 2
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie pozycje są fałszywe. **Wczesne leczenie** w uzębieniu mieszanym **nie jest polecane** — trudno wtedy osiągnąć stabilną okluzję, długi jest czas retencji i możliwe są niekorzystne procesy wzrostowe. Doskonałym aparatem retencyjnym jest **aktywator**, nie płyta Schwarza, bo umożliwia dalszy trening i adaptację mięśni. Zaburzenia czynnościowe są **rzadkie** i spotyka się je głównie w ciągu **pierwszych trzech miesięcy** leczenia. Głównym wskazaniem są wprawdzie wady klasy II/1 z retrognatyczną żuchwą, ale w podanym brzmieniu pozycja nie wchodzi do zestawu. **Nie ma żadnych dowodów** na uszkadzający wpływ aparatu na staw.
+
+PROJEKT:
+encja: wskazania i bezpieczeństwo aparatu Herbsta
+prawda: żadne
+fałsz: 1 — wczesne leczenie w uzębieniu mieszanym nie jest polecane; 2 — aparatem retencyjnym z wyboru jest aktywator; 3 — zaburzenia występują w pierwszych trzech miesiącach; 4 — wskazanie opisano poprawnie, lecz zestaw obejmuje wyłącznie twierdzenia fałszywe; 5 — nie ma dowodów na uszkadzający wpływ na staw
+dowód: [7.5.1] Nie ma żadnych dowodów na uszkadzający wpływ aparatu na staw
+A: KLUCZ
+B: mutacja=dodanie pozycji 1, 4 | kotwica=obie pozycje brzmią jak wskazania | granica=wczesne leczenie nie jest polecane
+C: mutacja=dodanie pozycji 1 | kotwica=uzębienie mieszane to typowy okres leczenia | granica=wczesne leczenie nie jest polecane
+D: mutacja=dodanie wszystkich pozycji | kotwica=komplet brzmi wiarygodnie | granica=wszystkie pozycje są fałszywe
+E: mutacja=dodanie pozycji 2 | kotwica=płyta Schwarza bywa retencyjna | granica=retencję zapewnia aktywator

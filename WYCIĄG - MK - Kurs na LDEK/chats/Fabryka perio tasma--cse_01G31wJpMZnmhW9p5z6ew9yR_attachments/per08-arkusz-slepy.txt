@@ -1,0 +1,417 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER08-001
+
+Oceń poprawność stwierdzeń dotyczących podstaw niechirurgicznej terapii periodontologicznej:
+
+1) Redukcja biofilmu poddziąsłowego wymaga profesjonalnego mechanicznego usuwania płytki nazębnej.
+2) Procedura profesjonalnego mechanicznego usuwania płytki nie obejmuje intencyjnego wygładzania cementu korzeniowego.
+3) Kieszonki o głębokości do 3 mm poddaje się rutynowo mechanoterapii poddziąsłowej.
+4) Skaling z wygładzaniem powierzchni korzenia wykonuje się w pierwszym etapie leczenia, w ramach fazy higienizacyjnej.
+5) Mechanoterapia poddziąsłowa umożliwia całkowitą eliminację periopatogenów z kieszonek przyzębnych.
+
+A. 1 i 2
+B. 1, 2 i 3
+C. 2 i 3
+D. 1, 2, 4 i 5
+E. 3 i 5
+
+### PER08-002
+
+Kieszonki o głębokości sondowania powyżej 4 mm ulegają po mechanicznej instrumentacji ponownej kolonizacji przez bakterie patogenne dla przyzębia po upływie:
+
+A. 2–3 tygodni
+B. 9–11 tygodni
+C. 4–6 miesięcy
+D. 6–12 miesięcy
+E. 24 miesięcy
+
+### PER08-003
+
+Zabiegi profesjonalnego usuwania biofilmu poddziąsłowego w kieszonkach aktywnych powtarza się w odstępach:
+
+A. 7–14 dni
+B. 3–4 tygodni
+C. 6 tygodni
+D. 2–3 miesięcy
+E. 6–8 miesięcy
+
+### PER08-004
+
+Oceń poprawność stwierdzeń dotyczących skalerów ultradźwiękowych:
+
+1) Wytwarzają one drgania o częstotliwości 20 000–45 000 Hz.
+2) W skalerach piezoelektrycznych końcówka robocza porusza się ruchem elipsoidalnym.
+3) Efekt kawitacji polega na niszczeniu biofilmu przez zapadające się pęcherzyki powietrza.
+4) Do skalingu przy implantach zębowych zaleca się końcówki robocze wykonane ze stali.
+5) Wszczepiony rozrusznik serca jest przeciwwskazaniem do pracy skalerem ultradźwiękowym.
+
+A. 1, 3, 4 i 5
+B. 3 i 5
+C. tylko 3
+D. 2 i 4
+E. 1 i 3
+
+### PER08-005
+
+Zwiększenie nacisku końcówki roboczej skalera ultradźwiękowego na powierzchnię zęba powoduje:
+
+A. zwiększenie efektywności skalingu i ograniczenie wytwarzania ciepła
+B. zwiększenie efektywności skalingu kosztem większego urazu tkanek miękkich
+C. zmniejszenie efektywności skalingu i ograniczenie wytwarzania ciepła
+D. zmniejszenie amplitudy drgań przy niezmienionym wytwarzaniu ciepła
+E. zmniejszenie efektywności skalingu i zwiększenie wytwarzania ciepła
+
+### PER08-006
+
+Oceń poprawność stwierdzeń dotyczących bezpieczeństwa i eksploatacji sprzętu podczas skalingu ultradźwiękowego:
+
+1) Bezpośrednio przed zabiegiem pacjent powinien przepłukać jamę ustną roztworem soli fizjologicznej.
+2) Ochrona operatora obejmuje maskę chirurgiczną lub maskę klasy FFP2 wraz z przyłbicą.
+3) Ostra białaczka nie stanowi przeciwwskazania do skalingu ultradźwiękowego.
+4) Końcówkę roboczą wymienia się, gdy skróci się o 2 mm w stosunku do wyjściowej długości.
+5) Skrócenie końcówki roboczej o 2 mm nie wpływa istotnie na skuteczność jej działania.
+
+A. 2 i 3
+B. 2 i 4
+C. 2 i 5
+D. 2, 3, 4 i 5
+E. 1, 4 i 5
+
+### PER08-007
+
+Przeciwwskazaniem do skalingu ultradźwiękowego nie jest:
+
+A. ostra białaczka szpikowa
+B. opryszczkowe zapalenie jamy ustnej
+C. zaburzenia połykania z ryzykiem aspiracji
+D. wszczepiony rozrusznik serca
+E. zaawansowane stadium choroby neurodegeneracyjnej
+
+### PER08-008
+
+Wskaż prawdziwe stwierdzenie dotyczące wzajemnych relacji procedur niechirurgicznego leczenia przyzębia:
+
+A. Profesjonalne usuwanie płytki i skaling z wygładzaniem korzenia to ta sama procedura wykonywana innymi narzędziami.
+B. Skaling całej jamy ustnej różni się od odkażania całej jamy ustnej liczbą sesji zabiegowych.
+C. Oczyszczanie periodontologiczne jest procedurą odrębną od skalingu z wygładzaniem powierzchni korzenia.
+D. Odkażanie całej jamy ustnej to skaling całej jamy ustnej uzupełniony o antyseptyki.
+E. Klasyczna mechanoterapia poddziąsłowa obejmuje oczyszczenie całego łuku zębowego podczas jednej sesji.
+
+### PER08-009
+
+Oceń poprawność stwierdzeń dotyczących piaskowania jako metody usuwania biofilmu:
+
+1) Piaskowanie poddziąsłowe usuwa kamień nazębny z powierzchni korzenia.
+2) Do piaskowania naddziąsłowego stosuje się drobnocząsteczkowe proszki na bazie glicyny.
+3) Proszek glicynowy powoduje od 5 do 20 razy mniejszą utratę tkanek twardych niż dwuwęglan sodu.
+4) Dyszę piaskarki utrzymuje się w odległości 1 mm od powierzchni zęba.
+5) Standardowa dysza naddziąsłowa pozwala oczyścić z biofilmu kieszonki do głębokości 4 mm.
+
+A. 4 i 5
+B. 3 i 5
+C. tylko 5
+D. 1, 3, 4 i 5
+E. 2 i 4
+
+### PER08-010
+
+U pacjenta w fazie podtrzymującej leczenia stwierdzono kieszonkę o głębokości 6 mm bez kamienia poddziąsłowego i zaplanowano piaskowanie poddziąsłowe. Prawidłowe postępowanie polega na:
+
+A. użyciu standardowej dyszy naddziąsłowej ustawionej pod kątem 45° do powierzchni zęba
+B. użyciu plastikowego tipa przesuwanego wzdłuż ściany kieszonki przez 5 sekund od jej dna ku koronie zęba
+C. użyciu dyszy naddziąsłowej z proszkiem zawierającym dwuwęglan sodu przez 5 sekund
+D. wycofaniu plastikowego tipa o 1 mm od dna kieszonki i piaskowaniu przez 5 sekund
+E. wprowadzeniu plastikowego tipa do dna kieszonki i piaskowaniu przez 30 sekund
+
+### PER08-011
+
+Wskaż prawdziwą zależność między budową kirety uniwersalnej a budową kirety specyficznej Gracey:
+
+A. Powierzchnia licowa kirety uniwersalnej tworzy z ostatnią prostą kąt 90°, a kirety Gracey 70°.
+B. Powierzchnia licowa kirety uniwersalnej jest odchylona od ostatniej prostej o 70°, a w kirecie Gracey o 90°.
+C. Kireta uniwersalna ma jeden brzeg tnący, a kireta Gracey dwa brzegi tnące.
+D. Część pracująca kirety uniwersalnej ma na przekroju kształt trójkąta, a kirety Gracey wycinka koła.
+E. Koniec części pracującej kirety uniwersalnej jest ostry, a kirety Gracey zaokrąglony.
+
+### PER08-012
+
+Oceń poprawność stwierdzeń dotyczących ręcznych narzędzi periodontologicznych:
+
+1) Część pracująca skalera sierpowego ma na przekroju poprzecznym kształt trójkąta.
+2) Kąt między powierzchnią frontalną skalera sierpowego a powierzchnią zęba powinien wynosić 70–80°.
+3) Kirety uniwersalne są przeznaczone tylko do skalingu naddziąsłowego.
+4) Kireta specyficzna ma jeden brzeg tnący na części pracującej.
+5) Zastosowanie skalera sierpowego ogranicza się zwykle do powierzchni przedsionkowych zębów.
+
+A. 1, 2, 4 i 5
+B. 3 i 4
+C. 1, 2 i 4
+D. 2, 3 i 4
+E. 1, 2 i 3
+
+### PER08-013
+
+Wskaż prawdziwe stwierdzenie dotyczące kiret Gracey i ich modyfikacji:
+
+A. Pełny zestaw obustronnych kiret Gracey składa się z czternastu narzędzi.
+B. Zestaw zredukowany kiret Gracey tworzą kirety GRA 1/2, 5/6, 11/12 i 13/14.
+C. Kireta Mini Five ma część pracującą krótszą o połowę i dłuższą ostatnią prostą.
+D. Kireta After Five ma część pracującą skróconą o połowę i ostatnią prostą o standardowej długości.
+E. Kireta Langera to zestaw czterech kiret specyficznych o obustronnych ostrzach.
+
+### PER08-014
+
+Dopuszczalny zakres kąta pomiędzy częścią pracującą kirety specyficznej a powierzchnią zęba wynosi:
+
+A. 0–15°
+B. 45–70°
+C. 50–75°
+D. 55–80°
+E. 60–85°
+
+### PER08-015
+
+Oceń poprawność stwierdzeń dotyczących techniki pracy ręcznymi narzędziami periodontologicznymi:
+
+1) Podparcie zewnątrzustne jest podstawowym, rekomendowanym sposobem stabilizacji ręki operatora.
+2) Poprawna adaptacja narzędzia oznacza kontakt końcowej 1/3 części pracującej z powierzchnią zęba.
+3) Osią obrotu ruchu kołyszącego nadgarstka jest podparty palec serdeczny.
+4) Ruchy pionowe i skośne prowadzi się od brzegu dziąsła w kierunku dna kieszonki.
+5) Ruchy poziome wykonuje się bez kontaktu z dnem kieszonki, chroniąc przyczep nabłonkowy.
+
+A. 3, 4 i 5
+B. 1, 3 i 5
+C. 2, 3 i 5
+D. tylko 2
+E. 1 i 4
+
+### PER08-016
+
+Wskaż prawdziwe stwierdzenie dotyczące rodzajów pociągnięć narzędziem periodontologicznym:
+
+A. Pociągnięcia badające wykonuje się także po skalingu, aby ocenić doszczętność zabiegu.
+B. Pociągnięcia robocze są średnio długie i wykonywane z bardzo lekkim naciskiem bocznym.
+C. Pociągnięcia gładzące wykonuje się z większym naciskiem niż pociągnięcia robocze.
+D. Pociągnięcia robocze obejmują całą powierzchnię poddziąsłową korzenia niezależnie od obecności kamienia.
+E. Pociągnięcia gładzące prowadzi się w jednym kierunku, zgodnym z długą osią korzenia.
+
+### PER08-017
+
+Powłoka z azotku tytanu pokrywająca część pracującą narzędzia ręcznego ulega usunięciu dopiero po:
+
+A. 40 pociągnięciach roboczych
+B. 1010 pociągnięciach roboczych
+C. 2500 pociągnięciach roboczych
+D. 5000 pociągnięciach roboczych
+E. 15000 pociągnięciach roboczych
+
+### PER08-018
+
+Wskaż prawdziwe stwierdzenie porównujące instrumentację maszynową i ręczną:
+
+A. Instrumentacja maszynowa pozostawia gładszą powierzchnię korzenia niż ręczna.
+B. Instrumentacja ręczna skraca czas pracy w porównaniu z instrumentacją maszynową.
+C. Instrumentacja ręczna powoduje mniejszą redukcję tkanek twardych zęba niż maszynowa.
+D. Tip skalera ultradźwiękowego pracuje ruchami pionowymi, a narzędzie ręczne poziomymi.
+E. Instrumentacja ręczna pozwala wyczuć narzędziem obecność kamienia poddziąsłowego w kieszonce.
+
+### PER08-019
+
+Trzy miesiące po zakończeniu fazy niechirurgicznej u pacjenta z zapaleniem przyzębia stwierdzono przy zębie 26 głębokość sondowania 4 mm bez krwawienia podczas sondowania. Taki wynik oznacza:
+
+A. zamknięcie kieszonki i osiągnięcie celu terapii periodontologicznej
+B. utrzymywanie się aktywnej kieszonki wymagającej powtórnej instrumentacji poddziąsłowej
+C. wskazanie do dokieszonkowego podania preparatu o przedłużonym uwalnianiu
+D. wskazanie do antybiotykoterapii ogólnoustrojowej według protokołu pierwszego wyboru
+E. wskazanie do interwencji chirurgicznej z powodu braku redukcji głębokości sondowania
+
+### PER08-020
+
+U pacjentki z uogólnionym zapaleniem przyzębia w stadium IV zaplanowano mechanoterapię poddziąsłową w formie odkażania całej jamy ustnej wraz z antybiotykoterapią ogólnoustrojową. Antybiotyk należy podać:
+
+A. bezpośrednio po mechanoterapii albo 24 godziny przed jej rozpoczęciem
+B. dopiero po reewaluacji wykonanej 3 miesiące po mechanoterapii poddziąsłowej
+C. przez 7 dni poprzedzających zabieg, bez wcześniejszego naruszenia biofilmu
+D. po uzyskaniu wyniku badania mikrobiologicznego w kierunku periopatogenów
+E. równolegle z antyseptykiem dokieszonkowym, 8 dni po zakończeniu skalingu
+
+### PER08-021
+
+Zestawienie zalet i wad dokieszonkowego podawania leków jest prawidłowe w stwierdzeniu:
+
+A. Preparaty dokieszonkowe eliminują ryzyko oporności bakteryjnej w kieszonce.
+B. Preparaty dokieszonkowe działają na bakterie zlokalizowane w tkankach przyzębia.
+C. Preparaty dokieszonkowe obniżają koszt leczenia w porównaniu z antybiotykoterapią ogólną.
+D. Preparaty dokieszonkowe dają wysokie stężenie leku bez działań ogólnoustrojowych.
+E. Preparaty dokieszonkowe zapobiegają miejscowemu podrażnieniu błony śluzowej kieszonki.
+
+### PER08-022
+
+Protokołem pierwszego wyboru w antybiotykoterapii ogólnoustrojowej zapalenia przyzębia jest podawanie:
+
+A. azytromycyny 500 mg co 24 godziny przez 3 dni
+B. metronidazolu 250–500 mg co 8 godzin przez 7–14 dni
+C. amoksycyliny 500 mg co 8 godzin przez 7 dni bez metronidazolu
+D. metronidazolu 250–500 mg co 8 godzin przez 7 dni w skojarzeniu z azytromycyną 500 mg
+E. amoksycyliny 500 mg i metronidazolu 250–500 mg co 8 godzin przez 7 dni
+
+### PER08-023
+
+U 26-letniego palacza z martwiczym zapaleniem dziąseł, gorączką i rozległymi zmianami martwiczymi wykonano na pierwszej wizycie delikatny skaling naddziąsłowy i płukanie 3% wodą utlenioną. Leczeniem ogólnym pierwszego wyboru jest:
+
+A. azytromycyna 500 mg co 24 godziny przez 3 dni
+B. metronidazol 250 mg co 8 godzin przez 7 dni
+C. amoksycylina 500 mg co 8 godzin przez 7 dni
+D. amoksycylina z metronidazolem co 8 godzin przez 14 dni
+E. doksycyklina 20 mg dwa razy dziennie przez 3 miesiące
+
+### PER08-024
+
+Oceń poprawność stwierdzeń dotyczących protokołu odkażania całej jamy ustnej:
+
+1) Instrumentację wszystkich kieszonek kończy się podczas jednej lub dwóch wizyt w okresie 24–48 godzin.
+2) Protokół oryginalnie prowadzono z użyciem 2% roztworu chlorheksydyny jako chłodziwa skalera.
+3) Protokół ten daje istotnie większą poprawę kliniczną niż mechanoterapia kwadrant po kwadrancie.
+4) Aplikację żelu z chlorheksydyną do kieszonek powtarzano po 8 dniach od zabiegu.
+5) Po zabiegu może wystąpić przejściowe podwyższenie temperatury ciała wskutek bakteriemii.
+
+A. 3, 4 i 5
+B. 3 i 5
+C. 1, 4 i 5
+D. 1, 2, 4 i 5
+E. 1, 3 i 4
+
+### PER08-025
+
+Wskaż prawdziwe stwierdzenie dotyczące gojenia po niechirurgicznym leczeniu kieszonki przyzębnej:
+
+A. Spłycenie kieszonki wynika z odbudowy przyczepu łącznotkankowego w jej dnie, bez udziału recesji dziąsła.
+B. Długi przyczep nabłonkowy powstaje wskutek powolnej proliferacji nabłonka zewnętrznego dziąsła.
+C. Gojenie po leczeniu niechirurgicznym trwa od 6 do 12 miesięcy.
+D. Częściową odbudowę kości w ubytkach pionowych obserwuje się po 6–12 miesiącach.
+E. Recesja dziąsła po leczeniu niechirurgicznym świadczy o niepowodzeniu terapii.
+
+### PER08-026
+
+U pacjenta z dobrą kontrolą płytki nazębnej po dwóch sesjach mechanoterapii poddziąsłowej utrzymuje się pojedyncza kieszonka o głębokości 6 mm z krwawieniem podczas sondowania. Uzasadnionym postępowaniem uzupełniającym jest:
+
+A. dokieszonkowe podanie preparatu o powolnym uwalnianiu substancji czynnej
+B. wdrożenie amoksycyliny z metronidazolem przez 7 dni bez powtórnej instrumentacji
+C. zastosowanie doksycykliny w dawce 20 mg dwa razy dziennie przez 9 miesięcy
+D. odstąpienie od dalszego leczenia i przejście do fazy podtrzymującej
+E. natychmiastowe wykonanie zabiegu z zakresu chirurgii regeneracyjnej przyzębia
+
+### PER08-027
+
+Wskaż prawdziwą zależność dotyczącą antybiotykoterapii ogólnoustrojowej w leczeniu zapalenia przyzębia:
+
+A. Antybiotykoterapia ogólnoustrojowa prowadzi do eradykacji periopatogenów z tkanek przyzębia.
+B. Antybiotyk podaje się dopiero po mechanicznym naruszeniu struktury biofilmu poddziąsłowego.
+C. Wskazaniem do antybiotykoterapii jest zapalenie przyzębia w stadium I i II.
+D. Antybiotykoterapia bywa monoterapią, jeśli pacjent utrzymuje optymalną kontrolę płytki nazębnej.
+E. Zaletą antybiotykoterapii ogólnoustrojowej jest brak penetracji leku do płynu dziąsłowego.
+
+### PER08-028
+
+Zestawienie antybiotyku i jego działania niepożądanego jest prawidłowe w stwierdzeniu:
+
+A. Amoksycylina najczęściej wywołuje wydłużenie odcinka Q-T oraz nadwrażliwość na światło.
+B. Azytromycyna może powodować wydłużenie odcinka Q-T w zapisie EKG.
+C. Metronidazol osłabia działanie doustnych leków przeciwzakrzepowych i nasila fotouczulenie.
+D. Metronidazol z disulfiramem znosi toksyczne działanie alkoholu na ośrodkowy układ nerwowy.
+E. Azytromycyna należy do najczęstszych przyczyn kandydozy jamy ustnej i wysypki skórnej.
+
+### PER08-029
+
+Oceń poprawność stwierdzeń dotyczących terapii modulującej odpowiedź gospodarza:
+
+1) Doksycyklinę w protokole subklinicznym stosuje się w dawce 100 mg dwa razy dziennie.
+2) Bisfosfoniany podawane ogólnoustrojowo są zalecane u pacjentów z zapaleniem przyzębia.
+3) Doksycyklina w niskiej dawce hamuje metaloproteinazy macierzy pozakomórkowej.
+4) Probiotyk zawierający Lactobacillus reuteri stosuje się dwa razy dziennie przez 3 tygodnie.
+5) Wielonienasycone kwasy tłuszczowe omega-3 nasilają syntezę eikozanoidów.
+
+A. 1 i 2
+B. 3, 4 i 5
+C. 3 i 4
+D. tylko 3
+E. 4 i 5
+
+### PER08-030
+
+Oceń poprawność stwierdzeń dotyczących efektów mechanoterapii poddziąsłowej:
+
+1) Celem terapii jest uzyskanie głębokości sondowania nie większej niż 4 mm i braku krwawienia.
+2) Gojenie po leczeniu niechirurgicznym trwa od 6 tygodni do 2 miesięcy.
+3) Wynik leczenia nie zależy od tego, czy użyto narzędzi ultradźwiękowych, czy ręcznych.
+4) Kieszonkę aktywną rozpoznaje się przy głębokości sondowania 4 mm lub większej bez krwawienia.
+5) Po zabiegu dochodzi do kolonizacji obszaru poddziąsłowego przez bakterie tlenowe.
+
+A. 1, 2, 3 i 5
+B. 1, 3, 4 i 5
+C. tylko 5
+D. 1, 2, 3 i 4
+E. 3 i 5
+
+### PER08-031
+
+Oceń poprawność stwierdzeń dotyczących postępowania w ropniu przyzębnym:
+
+1) Objawy ogólnoustrojowe towarzyszą ropniowi przyzębnemu u większości pacjentów.
+2) Drenaż wysięku ropnego uzyskuje się instrumentacją poddziąsłową z płukaniem kieszonki antyseptykiem.
+3) Przy braku drenażu przez kieszonkę wykonuje się pionowe nacięcie przez największą wypukłość ropnia.
+4) Diagnostyka obejmuje ocenę żywotności zęba i zdjęcie okołowierzchołkowe.
+5) Antybiotykoterapię ogólnoustrojową wdraża się przed uzyskaniem drenażu mechanicznego.
+
+A. tylko 4
+B. 2, 3 i 4
+C. 1, 2 i 3
+D. 2, 3 i 5
+E. 2 i 3
+
+### PER08-032
+
+Oceń poprawność stwierdzeń dotyczących skuteczności leczenia niechirurgicznego:
+
+1) Kieszonki o wyjściowej głębokości do 6 mm zamykają się po 1–2 sesjach przy optymalnej higienie.
+2) Kieszonki o wyjściowej głębokości 7 mm i większej wymagają bardziej intensywnego leczenia.
+3) Brak redukcji głębokości sondowania do 5 mm w głębokich kieszonkach wyklucza leczenie chirurgiczne.
+4) Mechanoterapia poddziąsłowa może być jedyną metodą terapii w zapaleniu przyzębia w stadium I i II.
+5) Instrumentacja narzędziami ręcznymi sprzyja utracie cementu korzeniowego i powstawaniu recesji.
+
+A. 1, 3, 4 i 5
+B. 1, 2 i 4
+C. 1, 2, 4 i 5
+D. 3 i 5
+E. 1, 2, 3 i 4

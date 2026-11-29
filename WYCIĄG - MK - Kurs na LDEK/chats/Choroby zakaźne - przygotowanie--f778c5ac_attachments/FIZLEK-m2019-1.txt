@@ -1,0 +1,323 @@
+ID: FIZLEK-374
+NR_LOKALNY: 1
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Układ nerwowy
+PODTEMAT: odruchy
+PYTANIE: Szczegółowa definicja odruchu bezwarunkowego.
+A: Uwarunkowana środowiskowo, wyuczona reakcja efektorowa wymagająca wielokrotnego wzmocnienia bodźcem warunkowym
+B: Reakcja efektorowa zachodząca wyłącznie na poziomie obwodowego układu nerwowego, bez udziału OUN
+C: Uwarunkowana genetycznie, nieuświadomiona, stereotypowa reakcja efektorowa na bodziec progowy ze środowiska zewnętrznego lub wewnętrznego, zachodząca z udziałem OUN i niewymagająca wzmocnienia
+D: Świadoma, dowolna reakcja ruchowa inicjowana w korze ruchowej w odpowiedzi na bodziec ponadprogowy
+E: Reakcja wygasająca po jednokrotnej ekspozycji na bodziec, swoista osobniczo
+POPRAWNA: C
+WYJAŚNIENIE:
+Odruch bezwarunkowy jest **wrodzony** (uwarunkowany genetycznie), **stereotypowy** i **nieuświadomiony** — pojawia się od urodzenia i nie wymaga uczenia ani **wzmocnienia**. Łuk odruchowy zawsze obejmuje **OUN** (rdzeń lub pień mózgu). Bodziec musi być co najmniej **progowy**. Przeciwieństwem jest odruch warunkowy — nabyty, wymagający wielokrotnego kojarzenia bodźca obojętnego z bezwarunkowym i podlegający wygaszaniu (prace **Pawłowa**).
+---
+ID: FIZLEK-375
+NR_LOKALNY: 2
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: objętości i pojemności płuc
+PYTANIE: Szczegółowa definicja pojemności życiowej (VC).
+A: Objętość powietrza pozostająca w płucach po maksymalnym wydechu
+B: Objętość powietrza wymieniana podczas spokojnego, fizjologicznego oddechu
+C: Całkowita objętość powietrza w płucach na szczycie maksymalnego wdechu
+D: Maksymalna objętość powietrza, jaką można wdechnąć po zakończeniu spokojnego wdechu
+E: Maksymalna ilość powietrza, jaką można usunąć z płuc podczas powolnego wydechu poprzedzonego maksymalnym wdechem
+POPRAWNA: E
+WYJAŚNIENIE:
+**Pojemność życiowa (VC)** = **IRV + TV + ERV**, czyli maksymalna objętość usuwana z płuc po maksymalnym wdechu. U dorosłych ok. **3,5–5 l**. Nie obejmuje **objętości zaległej (RV)**, która zostaje po maksymalnym wydechu — dlatego VC < TLC. Dystraktory opisują kolejno RV, TV, TLC oraz IRV. VC mierzona spirometrią, spada w chorobach **restrykcyjnych**.
+---
+ID: FIZLEK-376
+NR_LOKALNY: 3
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: oporność osmotyczna krwinek
+PYTANIE: Definicja oporności (rezystancji) osmotycznej erytrocytów oraz jej wartości graniczne (maksimum i minimum).
+A: Oporność to wytrzymałość erytrocytów na roztwory hipertoniczne; maksimum 0,9% NaCl, minimum 0,3% NaCl
+B: Oporność to wytrzymałość erytrocytów na roztwory hipoosmotyczne wyrażona stężeniem NaCl wywołującym hemolizę; maksimum 0,34–0,28% (najniższe stężenie z nielicznymi krwinkami niezhemolizowanymi), minimum 0,44–0,42% (najwyższe stężenie, w którym zaczyna się hemoliza)
+C: Oporność to zdolność erytrocytów do odkształcania w naczyniach włosowatych; wartości 0,1–0,2% NaCl
+D: Oporność to opór elektryczny błony erytrocyta; maksimum 0,5%, minimum 0,2% NaCl
+E: Oporność to wytrzymałość na roztwory izotoniczne; granice 0,85–0,90% NaCl
+POPRAWNA: B
+WYJAŚNIENIE:
+**Oporność osmotyczna** to odporność erytrocytów na **hemolizę** w roztworach **hipoosmotycznych** NaCl. **Minimum** (początek hemolizy) przy wyższym stężeniu **0,44–0,42%**, **maksimum** (koniec hemolizy, ostatnie ocalałe krwinki) przy niższym **0,34–0,28%**. W roztworze hipotonicznym woda wnika do krwinki → pęcznienie → rozpad. Obniżona oporność w **sferocytozie**, zwiększona w **talasemii**.
+---
+ID: FIZLEK-377
+NR_LOKALNY: 4
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: leukocyty (leukogram)
+PYTANIE: Prawidłowy leukogram (odsetkowy rozkład krwinek białych) u dorosłego człowieka.
+A: Limfocyty 20–40%, neutrofile segmentowane 50–70%, neutrofile pałeczkowate 3–5%, eozynofile 2–4%, bazofile 0–1%, monocyty 2–6%
+B: Limfocyty 50–70%, neutrofile segmentowane 20–40%, neutrofile pałeczkowate 10–15%, eozynofile 8–10%, bazofile 5%, monocyty 10%
+C: Limfocyty 5–10%, neutrofile segmentowane 80–90%, eozynofile 10–15%, bazofile 5–8%, monocyty 1%
+D: Neutrofile segmentowane 30%, limfocyty 30%, monocyty 20%, eozynofile 15%, bazofile 5%
+E: Limfocyty 40–60%, neutrofile segmentowane 30–40%, eozynofile 0–1%, bazofile 2–4%, monocyty 8–12%
+POPRAWNA: A
+WYJAŚNIENIE:
+Prawidłowy rozmaz: **neutrofile segmentowane 50–70%** (najliczniejsze), **limfocyty 20–40%**, **monocyty 2–6%**, **eozynofile 2–4%**, pałeczkowate **3–5%**, **bazofile 0–1%** (najmniej). Mnemonik kolejności od najliczniejszych: **„Never Let Monkeys Eat Bananas”** (Neutrofile, Limfocyty, Monocyty, Eozynofile, Bazofile). Wzrost neutrofili → infekcja bakteryjna, limfocytów → wirusowa, eozynofili → alergia/pasożyty.
+---
+ID: FIZLEK-378
+NR_LOKALNY: 5
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: metabolizm i wymiana gazowa
+PYTANIE: Definicja równoważnika kalorycznego tlenu.
+A: Ilość tlenu zużywana do utlenienia 1 g danego substratu energetycznego
+B: Ilość ciepła uwalnianego przy utlenianiu substratów energetycznych przy zużyciu 1 dm3 O2; zależy od rodzaju substratów, czyli od współczynnika oddechowego RQ
+C: Stosunek objętości wydalonego CO2 do objętości pochłoniętego O2
+D: Ilość energii wydatkowana przez organizm w spoczynku w przeliczeniu na powierzchnię ciała
+E: Objętość tlenu pochłaniana przez tkanki w jednostce czasu na kilogram masy ciała
+POPRAWNA: B
+WYJAŚNIENIE:
+**Równoważnik kaloryczny tlenu** = ilość ciepła powstająca przy zużyciu **1 dm³ (litra) O₂**. Zależy od substratu, bo zależy od **RQ (współczynnika oddechowego = VCO₂/VO₂)**: dla węglowodanów RQ=**1,0** → ok. **5,05 kcal/l**, dla tłuszczów RQ=**0,7** → **4,69 kcal/l**, białek RQ≈0,8. Pozwala obliczyć wydatek energetyczny z pomiaru zużycia tlenu (**kalorymetria pośrednia**). Dystraktor C opisuje sam RQ.
+---
+ID: FIZLEK-379
+NR_LOKALNY: 6
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: OB (odczyn Biernackiego)
+PYTANIE: Fizjologiczne (niezwiązane z chorobą) przyczyny wzrostu OB u mężczyzny.
+A: Czerwienica prawdziwa, odwodnienie, kwasica metaboliczna
+B: Spadek stężenia fibrynogenu, hipoalbuminemia, niedokrwistość sierpowata
+C: Hipotermia, głodzenie, mikrocytoza erytrocytów
+D: Intensywny wysiłek fizyczny, obfity posiłek, gorąca kąpiel, pobudzenie emocjonalne
+E: Wzrost liczby krwinek czerwonych i wzrost hematokrytu
+POPRAWNA: D
+WYJAŚNIENIE:
+**OB (odczyn Biernackiego)** rośnie fizjologicznie po **wysiłku**, **obfitym posiłku**, **gorącej kąpieli** i przy **pobudzeniu emocjonalnym** — bez podłoża chorobowego. Patologicznie wzrost przy zapaleniach, wzroście **fibrynogenu** i globulin (białek ostrej fazy). Czynniki **obniżające** OB to czerwienica, wzrost hematokrytu i spadek fibrynogenu (dystraktory A, B, E) — zwiększona liczba/stłoczenie krwinek spowalnia opadanie.
+---
+ID: FIZLEK-380
+NR_LOKALNY: 7
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: EKG — odstępy i załamki
+PYTANIE: Jakie elementy krzywej EKG zawiera odstęp QT i ile prawidłowo trwa?
+A: Wyłącznie depolaryzację przedsionków; trwa 80–120 ms
+B: Repolaryzację przedsionków oraz depolaryzację komór; trwa 200 ms
+C: Wyłącznie repolaryzację komór; trwa 600 ms
+D: Depolaryzację i repolaryzację komór; trwa prawidłowo ok. 0,35–0,40 s (350–400 ms)
+E: Przewodzenie przez węzeł przedsionkowo-komorowy; trwa 120–200 ms
+POPRAWNA: D
+WYJAŚNIENIE:
+**Odstęp QT** obejmuje **depolaryzację i repolaryzację komór** — od początku QRS do końca załamka T. Prawidłowo ok. **0,35–0,40 s**; zależy od częstości rytmu, dlatego ocenia się **QTc** (skorygowany, wzór **Bazetta**). Wydłużony QT → ryzyko **torsade de pointes**. Autor podał „370 nm” — błąd jednostki, powinno być **370 ms**. Odstęp PQ (dystraktor E) opisuje przewodzenie przez węzeł AV.
+---
+ID: FIZLEK-381
+NR_LOKALNY: 8
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: EKG w zaburzeniach elektrolitowych
+PYTANIE: Co zaobserwujemy w zapisie EKG przy stężeniu potasu [K+] = 6–7 mmol/l (hiperkaliemia)?
+A: Spłaszczone załamki T, obecność fali U, wydłużenie odstępu QT
+B: Skrócenie odstępu QT i wysokie załamki P
+C: Uniesienie odcinka ST z odwróceniem załamka T
+D: Bradykardia zatokowa z prawidłowymi załamkami T
+E: Szpiczaste (wysokie, wąskie) załamki T, poszerzone zespoły QRS, spłaszczenie załamków P
+POPRAWNA: E
+WYJAŚNIENIE:
+**Hiperkaliemia** (6–7 mmol/l) daje charakterystyczne zmiany: **wysokie, szpiczaste załamki T** (najwcześniejszy objaw), następnie **poszerzenie QRS** i **spłaszczenie/zanik załamka P**. Skrajnie → sinusoida i zatrzymanie krążenia. Przeciwnie, **hipokaliemia** daje spłaszczone T, falę **U** i wydłużenie QT (dystraktor A). Potas decyduje o **potencjale spoczynkowym** błony kardiomiocytu.
+---
+ID: FIZLEK-382
+NR_LOKALNY: 9
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: odruchy rdzeniowe
+PYTANIE: Ośrodek (segment rdzenia kręgowego) odruchu ze ścięgna Achillesa.
+A: Odcinek piersiowy Th10–Th12
+B: Odcinek lędźwiowy L2–L4
+C: Odcinek krzyżowy S1–S2
+D: Odcinek szyjny C5–C6
+E: Odcinek lędźwiowy L5
+POPRAWNA: C
+WYJAŚNIENIE:
+Odruch ze ścięgna **Achillesa** (skokowy) zamyka się w segmentach **S1–S2** rdzenia, nerw **piszczelowy** → skurcz mięśnia **trójgłowego łydki**. To odruch **monosynaptyczny** (na rozciąganie). Porównawczo: odruch **kolanowy** L2–L4, **z mięśnia dwugłowego ramienia** C5–C6. Osłabienie/brak odruchu skokowego → uszkodzenie korzenia **S1** (np. dyskopatia L5–S1).
+---
+ID: FIZLEK-383
+NR_LOKALNY: 10
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: hemostaza pierwotna
+PYTANIE: Od czego zależy czas krwawienia?
+A: Od stężenia fibrynogenu i aktywności trombiny
+B: Od aktywności czynników zespołu protrombiny (II, VII, IX, X)
+C: Od stężenia wapnia jonowego i witaminy K w osoczu
+D: Od liczby płytek krwi oraz ich zdolności do adhezji i agregacji z udziałem czynnika von Willebranda
+E: Od czasu kaolinowo-kefalinowego i aktywności antytrombiny III
+POPRAWNA: D
+WYJAŚNIENIE:
+**Czas krwawienia** ocenia **hemostazę pierwotną** — zależy od **liczby płytek** i ich zdolności do **adhezji** (przez czynnik **von Willebranda** do kolagenu) i **agregacji**. Wydłużony w **małopłytkowości**, **trombocytopatiach** i chorobie **von Willebranda**. Dystraktory A–C, E dotyczą hemostazy **wtórnej** (osoczowej), którą ocenia się **PT/INR** i **APTT**, a nie czasem krwawienia.
+---
+ID: FIZLEK-384
+NR_LOKALNY: 11
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: wskaźniki czerwonokrwinkowe
+PYTANIE: Co oznacza wskaźnik MCH (polska nazwa i znaczenie)?
+A: Średnia objętość krwinki czerwonej
+B: Średnie stężenie hemoglobiny w krwince czerwonej
+C: Hematokryt, czyli odsetek objętości krwinek w pełnej krwi
+D: Średnia masa (zawartość) hemoglobiny w pojedynczej krwince czerwonej
+E: Średnica krwinki czerwonej mierzona w rozmazie
+POPRAWNA: D
+WYJAŚNIENIE:
+**MCH (mean corpuscular hemoglobin)** = **średnia masa/zawartość hemoglobiny** w jednej krwince, norma ok. **27–32 pg**. Wzór: **MCH = Hb / liczba RBC**. Należy odróżnić od **MCV** (średnia objętość, dystraktor A) i **MCHC** (średnie stężenie Hb, dystraktor B). Niskie MCH → niedokrwistość **hipochromiczna** (np. z niedoboru żelaza); MCH idzie zwykle w parze z MCV.
+---
+ID: FIZLEK-385
+NR_LOKALNY: 12
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: objętości i pojemności płuc
+PYTANIE: Co oznacza VC (polska nazwa i definicja)?
+A: Pojemność życiowa płuc — maksymalna ilość powietrza usuwana z płuc podczas maksymalnie głębokiego wydechu poprzedzonego maksymalnym wdechem
+B: Objętość zalegająca — powietrze pozostające po maksymalnym wydechu
+C: Całkowita pojemność płuc — cała objętość gazu w płucach po maksymalnym wdechu
+D: Pojemność wdechowa — objętość wdechana po spokojnym wydechu
+E: Czynnościowa pojemność zalegająca — objętość po spokojnym wydechu
+POPRAWNA: A
+WYJAŚNIENIE:
+**VC (vital capacity, pojemność życiowa)** = maksymalna objętość usuwana z płuc po maksymalnym wdechu, czyli **IRV + TV + ERV**, ok. **3,5–5 l**. Nie zawiera **objętości zalegającej (RV)** — dystraktor B. **TLC = VC + RV** (dystraktor C). Spada w chorobach **restrykcyjnych** (zwłóknienie, deformacje klatki). Mierzona spirometrią, podstawowy parametr czynnościowy płuc.
+---
+ID: FIZLEK-386
+NR_LOKALNY: 13
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: EKG — oś elektryczna serca
+PYTANIE: Definicja osi elektrycznej serca.
+A: Kierunek przepływu krwi przez jamy serca w czasie skurczu komór
+B: Wypadkowy wektor depolaryzacji mięśni komór serca, zlokalizowany w środku rzutu serca na płaszczyznę czołową
+C: Linia łącząca koniuszek serca z podstawą wielkich naczyń
+D: Wektor repolaryzacji przedsionków rzutowany na płaszczyznę strzałkową
+E: Oś anatomiczna serca wyznaczona przez przegrodę międzykomorową
+POPRAWNA: B
+WYJAŚNIENIE:
+**Oś elektryczna serca** to **wypadkowy (średni) wektor depolaryzacji komór** rzutowany na **płaszczyznę czołową**. Prawidłowo **-30° do +90°**. Wyznaczana z odprowadzeń kończynowych (głównie I i aVF). **Lewogram** (<-30°) np. w przeroście lewej komory, **prawogram** (>+90°) w przeroście prawej komory. To pojęcie **elektryczne**, nie anatomiczne — stąd błędne dystraktory anatomiczne C i E.
+---
+ID: FIZLEK-387
+NR_LOKALNY: 14
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: narząd wzroku
+PYTANIE: Definicja osi widzenia oka.
+A: Linia łącząca oglądany przedmiot ze środkiem plamki żółtej i przechodząca przez punkty kardynalne oka
+B: Linia łącząca środek rogówki ze środkiem tarczy nerwu wzrokowego
+C: Oś geometryczna gałki ocznej przechodząca przez środki krzywizn rogówki i soczewki
+D: Linia łącząca punkt bliski z punktem dalekim akomodacji
+E: Linia prostopadła do powierzchni siatkówki w plamie ślepej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Oś widzenia (wzrokowa)** łączy obserwowany przedmiot ze środkiem **plamki żółtej (fovea centralis)** — miejscem najostrzejszego widzenia — przechodząc przez **punkty węzłowe (kardynalne)** oka. Różni się od **osi optycznej** (geometrycznej, dystraktor C), która biegnie przez środki krzywizn układu optycznego. Niewielki kąt między nimi (kąt **alfa/kappa**) jest fizjologiczny.
+---
+ID: FIZLEK-388
+NR_LOKALNY: 15
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: EKG — załamki
+PYTANIE: Co odzwierciedla załamek T i ile prawidłowo trwa?
+A: Depolaryzację przedsionków; czas 80–100 ms
+B: Depolaryzację komór; czas 60–100 ms
+C: Okres repolaryzacji mięśnia komór; czas trwania ok. 120–160 ms
+D: Repolaryzację przedsionków, nakładającą się na QRS
+E: Przewodzenie przez węzeł przedsionkowo-komorowy; czas 120–200 ms
+POPRAWNA: C
+WYJAŚNIENIE:
+**Załamek T** odpowiada **repolaryzacji komór** (faza końcowa), czas ok. **120–160 ms**. Prawidłowo **dodatni** w większości odprowadzeń i zgodny z głównym wychyleniem QRS. **Depolaryzacja przedsionków** to załamek **P** (dystraktor A), **depolaryzacja komór** — zespół **QRS** (B). Repolaryzacja przedsionków jest ukryta w QRS (D). Wysokie szpiczaste T → **hiperkaliemia**, ujemne → niedokrwienie.
+---
+ID: FIZLEK-389
+NR_LOKALNY: 16
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: spirometria — wskaźniki
+PYTANIE: Definicja wskaźnika Tiffeneau oraz jego prawidłowa wartość.
+A: Stosunek objętości zalegającej do całkowitej pojemności płuc; norma 20–30%
+B: Stosunek pojemności życiowej do całkowitej pojemności płuc; norma powyżej 90%
+C: Stosunek wentylacji pęcherzykowej do wentylacji minutowej; norma ok. 70%
+D: Procentowy udział przestrzeni martwej w objętości oddechowej; norma 25–30%
+E: Procentowy stosunek natężonej objętości wydechowej pierwszosekundowej (FEV1) do pojemności życiowej (VC); prawidłowo 75–80% VC
+POPRAWNA: E
+WYJAŚNIENIE:
+**Wskaźnik Tiffeneau** = **FEV1/VC × 100%**, prawidłowo **75–80%**. Ocenia **drożność dróg oddechowych**. Obniżenie poniżej 70% → obturacja (**astma, POChP** — przy obturacji spada głównie FEV1). W chorobach **restrykcyjnych** wskaźnik bywa prawidłowy lub podwyższony (proporcjonalny spadek FEV1 i VC). Kluczowy parametr różnicujący obturację od restrykcji w spirometrii.
+---
+ID: FIZLEK-390
+NR_LOKALNY: 17
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: hemoglobina — przeliczniki
+PYTANIE: Aby przeliczyć stężenie hemoglobiny z g/dl na mmol/l, należy pomnożyć przez?
+A: 0,62
+B: 1,61
+C: 0,01
+D: 16,1
+E: 10,0
+POPRAWNA: A
+WYJAŚNIENIE:
+Przelicznik **g/dl → mmol/l** dla hemoglobiny to **× 0,62** (wynika z masy molowej Hb na monomer hemowy ok. **16 114 g/mol**). Odwrotnie, **mmol/l → g/dl** mnożymy przez **1,61** (dystraktor B). Przykład: Hb **15 g/dl × 0,62 ≈ 9,3 mmol/l**. Norma u mężczyzn ok. **8,7–11,2 mmol/l** (14–18 g/dl). Częste pytanie egzaminacyjne testujące znajomość jednostek SI.
+---
+ID: FIZLEK-391
+NR_LOKALNY: 18
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: ciśnienie tętnicze — klasyfikacja
+PYTANIE: Jaki zakres odpowiada podwyższonemu skurczowemu ciśnieniu tętniczemu u dorosłego człowieka?
+A: 90–119 mmHg
+B: 120–139 mmHg
+C: 140–159 mmHg
+D: poniżej 90 mmHg
+E: 160 mmHg i więcej
+POPRAWNA: B
+WYJAŚNIENIE:
+Wg klasyfikacji (ESC 2024) ciśnienie **skurczowe podwyższone** to **120–139 mmHg** (lub rozkurczowe 70–89 mmHg). **Niepodwyższone**: skurczowe **<120** i rozkurczowe **<70 mmHg**. **Nadciśnienie tętnicze**: skurczowe **≥140** lub rozkurczowe **≥90 mmHg**. Zakres podwyższony oznacza wzmożony nadzór i modyfikację stylu życia. Wartości skurczowe ≥140 (dystraktor C) mieszczą się już w **nadciśnieniu**.
+---
+ID: FIZLEK-392
+NR_LOKALNY: 19
+BATCH: m2019-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: receptory czucia głębokiego
+PYTANIE: Jaki receptor jest pobudzany podczas uderzania w ścięgno Achillesa (wywoływanie odruchu skokowego)?
+A: Ciałko blaszkowate Vatera-Paciniego w skórze nad ścięgnem
+B: Narząd ścięgnisty Golgiego w ścięgnie Achillesa
+C: Receptor pierścieniowo-spiralny (zakończenie pierwotne wrzecionka mięśniowego)
+D: Wolne zakończenia nerwowe nocyceptywne
+E: Ciałko zmysłowe Ruffiniego w torebce stawowej
+POPRAWNA: C
+WYJAŚNIENIE:
+Uderzenie w ścięgno gwałtownie **rozciąga mięsień** trójgłowy łydki, pobudzając **receptor pierścieniowo-spiralny** — zakończenie **pierwotne (Ia)** wrzecionka mięśniowego. To inicjuje **monosynaptyczny odruch na rozciąganie**. **Narząd Golgiego** (dystraktor B) reaguje na napięcie ścięgna i działa hamująco (odruch odwrócony), a nie wywołuje skurczu. Wrzecionko = czujnik **długości** mięśnia.
+---

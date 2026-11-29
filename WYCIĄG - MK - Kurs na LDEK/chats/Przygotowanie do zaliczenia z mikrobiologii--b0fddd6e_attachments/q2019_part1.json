@@ -1,0 +1,136 @@
+{
+  "batch_label": "e_mju_zal_2019",
+  "topic_id": "MJU-ZAL",
+  "questions": [
+    {
+      "id": "mju-zal-101",
+      "text": "Wskaż etap w powstawaniu biofilmu bakteryjnego dla którego charakterystyczna jest wzmożona synteza EPS (substancji polimerycznych wydzielanych zewnątrzkomórkowo):",
+      "options": [
+        "adhezja odwracalna mikroorganizmów",
+        "adhezja nieodwracalna mikroorganizmów",
+        "tworzenie mikrokolonii i dojrzewanie biofilmu",
+        "dyspersja i migracja komórek z biofilmu",
+        "w trakcie tworzenia biofilmu nie dochodzi do produkcji EPS"
+      ],
+      "correct": "c",
+      "explanation": "**EPS (extracellular polymeric substances)** to ”cement” biofilmu — głównie **polisacharydy** (np. glukany *S. mutans*, alginat *P. aeruginosa*) + **białka, eDNA, lipidy**. Faza **tworzenia mikrokolonii i dojrzewania** (faza 3-4 z 5; Q29 z 2023) to moment, gdy bakterie ”przykryte” warstwą EPS przechodzą z trybu *planktonicznego* na *sesyjny* — uruchamiają geny syntezy macierzy regulowane przez **quorum sensing** (Q30/2023). Wtedy powstaje charakterystyczna struktura 3D z kanałami wodnymi. Pułapki: **(A, B)** *adhezja* — komórki dopiero przyklejają się, EPS produkcja minimalna. **(D)** *dyspersja* — odwrotnie, EPS jest **rozkładany** enzymatycznie (dispersin B, alginat-liaza), by uwolnić komórki ”wzbogacone” dla nowych nisz. **(E)** absurd — EPS to ”skin biofilm”."
+    },
+    {
+      "id": "mju-zal-102",
+      "text": "Który z wymienionych procesów nie jest obserwowany wśród komórek bakterii zasiedlających strukturę wewnętrzną biofilmu?",
+      "options": [
+        "zahamowanie produkcji flageliny",
+        "zahamowanie aktywności beztlenowych szlaków metabolicznych",
+        "zahamowanie syntezy fosfolipazy C",
+        "zahamowanie syntezy toksyn",
+        "aktywacja syntezy enzymów rozkładających antybiotyki"
+      ],
+      "correct": "b",
+      "explanation": "Wnętrze biofilmu (głębokie warstwy) to **strefa silnie redukcyjna i hipoksyjna** — gradient tlenu spada od powierzchni (~150 µM) do zera w głębi (już >100 µm w głąb). Bakterie tam zasiedlone *aktywują* (nie hamują) **beztlenowe szlaki metaboliczne** — fermentację, anaerobową respirację z azotanami, siarczanami. Stąd **B jest odwróceniem prawdy** — to zjawisko, którego *nie ma*. Pozostałe są prawdziwymi adaptacjami biofilmu (*persister state*): **(A)** *zahamowanie flageliny* — komórki sesyjne nie potrzebują motilności, oszczędzają energię. **(C, D)** *zahamowanie wirulencji* — biofilm to ”cisza” metaboliczna, ekspresja czynników wirulencji obniżona (paradoks: nie atakują, ale są **oporne**). **(E)** *aktywacja enzymów detoksykujących antybiotyki* (β-laktamazy, pompy MDR) — kluczowa adaptacja oporności biofilmowej (oporność ~1000× wyższa niż planktoniczna)."
+    },
+    {
+      "id": "mju-zal-103",
+      "text": "Zdolność bakterii do porozumiewania się (zjawisko quorum sensing) oparta jest na wytwarzaniu sygnałów chemicznych zwanych autoinduktorami. Wskaż autoinduktory charakterystyczne dla bakterii Gram-ujemnych:",
+      "options": [
+        "acylowane laktony homoseryny (AHL)",
+        "białkowe regulatory transkrypcyjne LuxR",
+        "transportery ABC",
+        "białka wiążące laktozę (MBP)",
+        "białko zwiększające przepuszczalność (BPI)"
+      ],
+      "correct": "a",
+      "explanation": "**AHL (N-acyl-homoserine lactones)** to klasyczne autoinduktory **bakterii Gram-UJEMNYCH** — małe lipofilne cząsteczki *swobodnie dyfundujące* przez błonę zewnętrzną LPS i błonę cytoplazmatyczną. Klasyczny system *LuxI/LuxR* (*Vibrio fischeri*, bioluminescencja) — *LuxI* syntetaza AHL, **LuxR** (B w pytaniu!) to *receptor cytoplazmatyczny* (białkowy regulator transkrypcyjny aktywowany przez AHL). Pułapka: **B (LuxR)** to **odbiornik**, nie sygnał — sam **nie jest autoinduktorem**. **C (transportery ABC)** to maszyneria wydzielania **oligopeptydów (AIP)** — autoinduktorów **Gram-DODATNICH** (nie przechodzą swobodnie przez błonę). **D, E** to białka odporności wrodzonej gospodarza (MBP, BPI), nie autoinduktory. Klucz: AHL=Gram(-), AIP=Gram(+), AI-2=uniwersalny (Q30/2023)."
+    },
+    {
+      "id": "mju-zal-104",
+      "text": "W hodowli drobnoustrojów in vitro podłoże Chapmana może być wykorzystywane jako podłoże wybiórczo-różnicujące dzięki zawartości w swoim składzie:",
+      "options": [
+        "mannitolu i soli żółci",
+        "soli żółci i 7,5% NaCl",
+        "7,5% NaCl i laktozy",
+        "laktozy i czerwieni fenolowej",
+        "7,5% NaCl i mannitolu"
+      ],
+      "correct": "e",
+      "explanation": "**Agar Chapmana (MSA, *Mannitol Salt Agar*)** ma podwójną funkcję: **(1) wybiórcza** — **7,5% NaCl** hamuje wzrost większości bakterii poza halotolerancyjnymi *Staphylococcus* (Q95 z 2022 — selektor); **(2) różnicująca** — **mannitol + czerwień fenolowa** jako wskaźnik pH. ***S. aureus*** fermentuje mannitol → kwas → spadek pH → strefa **żółta** wokół kolonii (cecha różnicująca patogenne od koagulazoujemnych *S. epidermidis* — niefermentującego, zostawia pożywkę różową). Stąd **E**. Pułapki: **(A, B)** *sole żółci* — to selektor **MacConkey** dla pałeczek jelitowych, NIE Chapman. **(C, D)** *laktoza* — to substrat różnicujący w MacConkey, nie Chapman."
+    },
+    {
+      "id": "mju-zal-105",
+      "text": "Na podłożu Chapmana zahamowaniu ulega wzrost bakterii z rodzaju:",
+      "options": [
+        "Klebsiella",
+        "Streptococcus",
+        "Enterococcus",
+        "prawidłowe są odpowiedzi A i B",
+        "prawidłowe są odpowiedzi B i C"
+      ],
+      "correct": "d",
+      "explanation": "**Chapman (7,5% NaCl)** selekcjonuje *Staphylococcus* przeciw większości innych bakterii — hamuje **(A) Klebsiella** (Gram(-) pałeczka, niska tolerancja na NaCl) i **(B) Streptococcus** (większość rośnie tylko w ~2-4% NaCl, paciorkowce zieleniące i ropotwórcze nie tolerują 7,5%). Stąd **D = A + B**. Pułapka: **(C) Enterococcus** — wyjątek! *Enterococcus faecalis* i *E. faecium* **rosną** w 6,5% NaCl (cecha różnicująca od *Streptococcus*) i mogą wzrastać też w 7,5% NaCl, choć słabiej. To kluczowa różnica taksonomiczna: *Enterococcus* odłączono od rodzaju *Streptococcus* m.in. na tej podstawie. Klinicznie: *Enterococcus* lubi wyższe NaCl, niskie pH, żółć — to ”twarda bakteria” odporna na warunki."
+    },
+    {
+      "id": "mju-zal-106",
+      "text": "Drobnoustroje o zwiększonych wymaganiach odżywczych (np. Haemophilus spp., Neisseria spp.) dobrze wzrastają na podłożu:",
+      "options": [
+        "agar z krwią baranią",
+        "agar czekoladowy",
+        "Sabouraud agar",
+        "MacConkey agar",
+        "prawidłowe są odpowiedzi A i B"
+      ],
+      "correct": "b",
+      "explanation": "**Agar czekoladowy** = agar krwawy *podgrzany* (~80°C) → **kontrolowana hemoliza** uwalnia z erytrocytów: **(1) czynnik X (hemina)** i **(2) czynnik V (NAD+)** — oba wymagane przez *Haemophilus influenzae* (stąd nazwa rodzaju ”haemo-philus” = lubiący krew, ale w postaci *dostępnej*). Także *Neisseria* (kapnofilna) lubi pożywki bogate. Pułapka — *agar z krwią baranią* (A): *Haemophilus* **NIE rośnie** na świeżej krwi baraniej (erytrocyty całe → NAD+ niedostępne; dodatkowo krew baranian zawiera NADazę degradującą czynnik V — *zjawisko satelitarne* wokół kolonii *S. aureus*, który robi hemolizę i uwalnia NAD). Stąd **NIE A+B**, tylko **B**. *Sabouraud* (C) — grzyby (Q44/2023). *MacConkey* (D) — pałeczki Gram(-) jelitowe."
+    },
+    {
+      "id": "mju-zal-107",
+      "text": "Barwienie według Ziehla-Neelsena stosowane jest do wybarwiania:",
+      "options": [
+        "krętków",
+        "przecinkowców",
+        "laseczek",
+        "prątków",
+        "ziarenkowców"
+      ],
+      "correct": "d",
+      "explanation": "**Ziehl-Neelsen (ZN)** = test kwasoodporności — diagnostyka **prątków** (*Mycobacterium tuberculosis*, *M. leprae*, *M. avium*). Mechanizm: gruba warstwa **kwasów mikolowych** w ścianie *Mycobacterium* zatrzymuje fuksynę karbolową nawet po odbarwianiu kwaśnym alkoholem → pałeczki ”różowo-czerwone” na niebieskim tle (błękit metylenowy jako dobarwianie tła; Q94 z 2022). Pułapki — *inne barwienia*: **(A) krętki** → impregnacja srebrowa (Fontana-Tribondeau), ciemne pole. **(B) przecinkowce** (*Vibrio*) → klasyczny Gram. **(C) laseczki/przetrwalniki** → Schaeffer-Fulton (zielona malachit + safranina). **(E) ziarniaki** → Gram. Klucz: ZN = jedyne barwienie dla AFB (*acid-fast bacilli*), poza nim klasyczny Gram lub specyficzne dla danej grupy."
+    },
+    {
+      "id": "mju-zal-108",
+      "text": "Wskaż zdanie zawierające nieprawdziwą informację o mikroflorze jamy ustnej:",
+      "options": [
+        "bakterie kolonizujące obszar szczeliny dziąsłowej odgrywają kluczową rolę w inicjowaniu chorób przyzębia",
+        "powierzchnia języka może stanowić rezerwuar bakterii beztlenowych odpowiedzialnych za choroby przyzębia",
+        "powierzchnia zębów jest jedynym obszarem ciała człowieka niemającym zdolności eliminowania drobnoustrojów i pozwalającym na ich współwystępowanie",
+        "płytka nazębna jest klasycznym przykładem naturalnego biofilmu",
+        "protezy stomatologiczne i ortodontyczne nie są zaliczane do głównych siedlisk mikroflory jamy ustnej"
+      ],
+      "correct": "e",
+      "explanation": "**Protezy stomatologiczne i ortodontyczne** są **istotnymi siedliskami** mikroflory jamy ustnej — akryl protez i metalowe elementy aparatów ortodontycznych tworzą ”dodatkową niszę” dla bakterii i grzybów (Q15 z 2023, Q83 z 2022 — paciorkowce *mutans*/*sanguinis* jako pionierzy + *Candida albicans* jako sukcesor; klasyczna **kandydoza protetyczna** dotyczy 50-65% nosicieli). Stąd opcja **E** jest *odwróceniem prawdy*. Pozostałe stwierdzenia prawdziwe: **(A)** kieszonka/szczelina = siedlisko czerwonego kompleksu (Q54/2022). **(B)** język rezerwuar *Veillonella*, *Fusobacterium*, krętków — *grzbiet języka* (*tongue coating*) jako źródło halitozy i transferu bakterii do kieszonek. **(C)** szkliwo = jedyna powierzchnia ciała bez deskwamacji nabłonka (która usuwa bakterie z innych błon śluzowych). **(D)** klasyk biofilmologii."
+    },
+    {
+      "id": "mju-zal-109",
+      "text": "Ekosystemem jamy ustnej rzadko kolonizowanym przez bakterie jest:",
+      "options": [
+        "błona śluzowa powierzchni policzkowych",
+        "błona śluzowa dna jamy ustnej",
+        "nabłonek szczeliny dziąsłowej",
+        "poddziąsłowa powierzchnia zębów",
+        "powierzchnia styczna zębów"
+      ],
+      "correct": "a",
+      "explanation": "**Błona śluzowa policzków** (*buccal mucosa*) — najuboższa pod względem liczebności bakterii (~100-1000 CFU/cm²) z trzech powodów: **(1) ciągła deskwamacja nabłonka** wielowarstwowego płaskiego nierogowaciejącego — komórki łuszczą się i odpadają wraz z bakteriami; **(2) ciągłe omywanie przez ślinę** + ruchy mięśni policzka (mechaniczne oczyszczanie); **(3) niska wilgotność** w stosunku do innych nisz. Dla porównania: **(C) szczelina dziąsłowa** — 10⁸-10¹⁰ bakterii (Q108-A), **(D) poddziąsłowo** — *rezerwuar* czerwonego kompleksu, **(E) powierzchnie styczne** — biofilm aproksymalny *Actinomyces*-dominacja (Q14/2023). **(B) dno jamy ustnej** — bogato unaczynione, więcej bakterii niż policzki. Klucz: tam gdzie deskwamacja i mycie śliną → mało bakterii."
+    },
+    {
+      "id": "mju-zal-110",
+      "text": "Spośród bakterii biorących udział w tworzeniu próchnicy, największą tolerancją na kwaśne pH charakteryzuje się:",
+      "options": [
+        "Streptococcus oralis",
+        "Neisseria subflava",
+        "Actinomyces odontolyticus",
+        "Lactobacillus casei",
+        "prawidłowe są odpowiedzi A i D"
+      ],
+      "correct": "d",
+      "explanation": "***Lactobacillus*** to **król kwasolubności** w jamie ustnej — toleruje pH **<4,0** (*S. mutans* już ”słabnie” przy ~4,5). Stąd *Lactobacillus* dominuje w **zaawansowanej próchnicy zębiny** (Q10 z 2023 — *S. mutans* inicjuje, *Lactobacillus* kontynuuje destrukcję w głębokim, ekstremalnie kwaśnym ubytku). Mechanizm tolerancji: pompy protonowe **F1F0-ATPazy** wypompowujące H+ z cytoplazmy. Pułapki: **(A) S. oralis** — pionier zdrowej płytki (Q11/2023), kwasochwiejny (umiera w pH <5). **(B) N. subflava** — *kwasowrażliwa* (jak wszystkie *Neisseria*). **(C) A. odontolyticus** — toleruje umiarkowane pH (~5,5), ale nie tak skrajnie jak *Lactobacillus*. **(E) A + D** — błąd, *S. oralis* nie jest kwasolubny. Klucz: hierarchia kwasolubności w próchnicy = **Lactobacillus > S. mutans > Bifidobacterium > inne**."
+    }
+  ]
+}

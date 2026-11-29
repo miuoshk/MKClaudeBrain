@@ -1,0 +1,221 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER06-001
+
+Maksymalna wielkość pola obrazowania w tomografii komputerowej wiązką stożkową, do której wykonywania i opisywania uprawniony jest lekarz dentysta, wynosi:
+
+A. 3 × 3 cm
+B. 4 × 4 cm
+C. 5 × 5 cm
+D. 6 × 6 cm
+E. 8 × 8 cm
+
+### PER06-002
+
+Które stwierdzenie prawidłowo opisuje zależność między obrazem radiologicznym przyzębia brzeżnego a stanem klinicznym?
+
+A. Obraz radiologiczny wyprzedza objawy kliniczne, dlatego utrzymywanie się zmian na zdjęciu przy prawidłowym badaniu klinicznym przemawia za nawrotem choroby
+B. Nieprawidłowy obraz radiologiczny ustępuje równocześnie z poprawą kliniczną, co pozwala oceniać skuteczność leczenia z dnia na dzień
+C. W początkowej fazie stanu zapalnego obraz radiologiczny jest już nieprawidłowy, mimo braku uchwytnych objawów klinicznych
+D. Rozbieżność obrazu radiologicznego ze stanem klinicznym świadczy o błędzie technicznym i wymaga powtórzenia zdjęcia
+E. Zmiany radiologiczne są opóźnione wobec stanu klinicznego, więc prawidłowy obraz nie wyklucza wczesnego zapalenia
+
+### PER06-003
+
+Oceń poprawność stwierdzeń dotyczących zdjęć zgryzowo-skrzydłowych:
+
+1) Powinny obejmować korony zębów górnych i dolnych od dystalnej powierzchni pierwszego zęba trzonowego.
+2) U osoby dorosłej z pełnym uzębieniem wykonuje się w tym celu zwykle dwa zdjęcia po jednej stronie łuku.
+3) Przy zaawansowanych ubytkach kości oś długą detektora obrazu ustawia się poziomo, aby objąć przyzębie brzeżne.
+4) Ich wykonanie wymaga skierowania pisemnego lub elektronicznego.
+5) Służą do wykrywania próchnicy powierzchni stycznych zębów bocznych.
+
+A. 2 i 5
+B. tylko 5
+C. 2 i 4
+D. 3 i 5
+E. 1, 2, 3, 4 i 5
+
+### PER06-004
+
+Które stwierdzenie dotyczące techniki wykonywania zdjęć zębowych jest prawidłowe?
+
+A. Technika kąta prostego jest lepsza do oceny przyzębia brzeżnego dzięki bardziej powtarzalnej geometrii projekcji
+B. Technika dwusiecznej kąta jest lepsza do oceny przyzębia brzeżnego, ponieważ zapewnia bardziej powtarzalną geometrię projekcji
+C. Zdjęcie zębowe powinno obejmować korony badanych zębów bez konieczności uwidocznienia okolicy wierzchołków korzeni
+D. Przy badaniu zębów przednich oś długą detektora obrazu ustawia się poziomo, a przy badaniu zębów bocznych pionowo
+E. Zdjęcie zębowe powinno obejmować przynajmniej 10 mm kości w okolicy wierzchołka korzenia
+
+### PER06-005
+
+Oceń poprawność stwierdzeń dotyczących pantomografii:
+
+1) Warstwa ogniskowa pantomogramu ma kształt łuku zębowego.
+2) W czasie ekspozycji pacjent powinien przycisnąć język do podniebienia.
+3) W czasie ekspozycji pacjent powinien wstrzymać oddech.
+4) Pomiary odległości i kątów wykonane na pantomogramie obarczone są dużym błędem.
+5) Wykonanie pantomogramu nie wymaga skierowania lekarskiego.
+
+A. 1, 2, 4 i 5
+B. 2, 3 i 4
+C. 1, 2 i 3
+D. 1, 2 i 4
+E. 1 i 3
+
+### PER06-006
+
+U pacjentki z zapaleniem przyzębia badanie kliniczne i wykonany pantomogram nie pozwoliły ustalić zasięgu ubytku wewnątrzkostnego przy zębie 46 ani stopnia zniszczenia kości w furkacji, co uniemożliwia zaplanowanie leczenia. Postępowaniem zgodnym z obowiązującymi zaleceniami jest:
+
+A. wykonanie zdjęcia zgryzowo-skrzydłowego z osią długą detektora ustawioną pionowo
+B. powtórzenie pantomogramu uzupełnionego o zdjęcie cefalometryczne boczne
+C. wykonanie badania ultrasonograficznego głowicą wysokiej częstotliwości
+D. odstąpienie od dalszej diagnostyki obrazowej, ponieważ tomografia stożkowa nie ma zastosowania w diagnostyce periodontologicznej
+E. wykonanie tomografii komputerowej wiązką stożkową obejmującej okolicę zęba 46
+
+### PER06-007
+
+Ocena przydatności ultrasonografii w diagnostyce chorób przyzębia prowadzi do wniosku, że:
+
+A. ultrasonografia zastąpiła techniki radiologiczne w ocenie ubytków kości przyzębia brzeżnego
+B. ultrasonografia nie przewyższa radiologii w ocenie ubytków kości, obiecuje natomiast ocenę grubości i ukrwienia dziąsła
+C. ultrasonografia dorównuje technikom radiologicznym w ocenie kości, nie pozwala jednak ocenić ukrwienia tkanek dziąsła
+D. ultrasonografia weszła już do rutynowego postępowania klinicznego w periodontologii, wymaga jednak głowic o niskiej częstotliwości do badania wewnątrzustnego
+E. ultrasonografia naraża pacjenta na dawkę promieniowania porównywalną z dawką zdjęcia zgryzowo-skrzydłowego
+
+### PER06-008
+
+Które stwierdzenie dotyczące wczesnych radiologicznych objawów zapalenia przyzębia brzeżnego nie jest prawdziwe?
+
+A. Pierwszym objawem radiologicznym przewlekłego zapalenia przyzębia brzeżnego jest utrata blaszki zbitej szczytów przegród międzyzębowych
+B. Następnym etapem radiologicznym choroby po utracie blaszki zbitej jest powstawanie ubytków kości wyrostka zębodołowego
+C. W przypadku zapalenia dziąseł na nienaruszonym przyzębiu obraz radiologiczny jest zwykle prawidłowy
+D. Nieuwidocznienie blaszki zbitej szczytów przegród upoważnia do rozpoznania zapalenia przyzębia niezależnie od objawów klinicznych
+E. Obraz radiologiczny poszczególnych postaci zapalenia przyzębia brzeżnego jest podobny i wymaga oceny łącznie z danymi klinicznymi
+
+### PER06-009
+
+Oceń poprawność stwierdzeń dotyczących radiologicznego obrazu ubytków kości przyzębia brzeżnego:
+
+1) Ubytki poziome wiążą się najczęściej z miejscowym stanem zapalnym wywołanym utrudnionym oczyszczaniem jednego zęba.
+2) Brak struktury kości gąbczastej w rzucie przejaśnienia przemawia za ubytkiem trójściennym.
+3) Ubytki pionowe uwidaczniają się jako przejaśnienia szersze w części dokoronowej, zwężające się w stronę dowierzchołkową.
+4) Przez ubytki mieszane rozumie się współistniejące ubytki poziome i pionowe.
+5) Różnicowania ubytków jednościennych, dwuściennych i trójściennych nie da się przeprowadzić w tomografii komputerowej wiązką stożkową.
+
+A. 1 i 3
+B. 3 i 4
+C. tylko 3
+D. 1, 3, 4 i 5
+E. 2 i 4
+
+### PER06-010
+
+Wskaż zestawienie badania radiologicznego i typowego zakresu dawki promieniowania, które nie jest prawidłowe:
+
+A. zdjęcie zębowe wewnątrzustne: 1–8,3 μSv
+B. zdjęcie zgryzowo-skrzydłowe wewnątrzustne: 1–83 μSv
+C. pantomogram przeglądowy: 2,7–30 μSv
+D. tomografia stożkowa małego i średniego pola: 11–647 μSv
+E. tomografia stożkowa dużego pola: 30–1073 μSv
+
+### PER06-011
+
+U 58-letniej pacjentki bez klinicznych cech zapalenia przyzębia brzeżnego na pantomogramie stwierdzono ograniczoną zmianę osteolityczną części zębodołowej żuchwy, o nietypowym kształcie i z widocznym efektem masy. Badaniem obrazowym z wyboru jest w tej sytuacji:
+
+A. zdjęcie zębowe wykonane techniką kąta prostego i kontrola radiologiczna po trzech miesiącach
+B. badanie ultrasonograficzne głowicą wysokiej częstotliwości oceniające ukrwienie tkanek
+C. tomografia komputerowa z dożylnym podaniem środka kontrastowego
+D. tomografia komputerowa wiązką stożkową dużego pola i rozpoczęcie leczenia periodontologicznego
+E. zdjęcie zgryzowo-skrzydłowe z osią długą detektora ustawioną pionowo
+
+### PER06-012
+
+Wskaż stwierdzenie prawidłowo opisujące radiologiczną ocenę ubytków obejmujących furkacje korzeni:
+
+A. Ubytki furkacji łatwiej rozpoznać w zębach trzonowych żuchwy, ponieważ cienie ich korzeni nie rzutują się na siebie
+B. Na radiogramach ubytki furkacji łatwiej rozpoznać w zębach trzonowych szczęki, ponieważ cień korzenia podniebiennego uwypukla zarys wejścia do furkacji
+C. Ubytki furkacji uwidaczniają się jako zagęszczenie struktury kości gąbczastej rzutujące się na furkację korzeni
+D. Precyzyjne uwidocznienie ubytków obejmujących furkację zapewnia pantomogram uzupełniony zdjęciem zgryzowo-skrzydłowym
+E. Ubytki furkacji zębów przedtrzonowych szczęki rozpoznaje się łatwiej niż ubytki furkacji zębów trzonowych żuchwy
+
+### PER06-013
+
+Oceń poprawność stwierdzeń dotyczących skierowania na badanie radiologiczne i opisu badania:
+
+1) Wykonanie zdjęcia zgryzowego nie wymaga skierowania lekarskiego.
+2) Skierowanie na badanie radiologiczne może wystawić lekarz, natomiast lekarz dentysta takiego uprawnienia nie ma.
+3) Opisywanie zdjęć wewnątrzustnych nie jest obowiązkowe.
+4) Badanie radiologiczne wykonane przez lekarza dentystę we własnym gabinecie jest zwolnione z obowiązku opisu.
+5) Przyzębie brzeżne powinno być oceniane także w badaniach wykonywanych ze wskazań innych niż periodontologiczne.
+
+A. 1 i 2
+B. 1, 2 i 3
+C. 1, 3 i 5
+D. 1, 3 i 4
+E. tylko 5
+
+### PER06-014
+
+Które zestawienie odpowiada prawidłowemu obrazowi radiologicznemu przyzębia brzeżnego w zakresie kształtu szczytów przegród międzyzębowych, blaszki zbitej oraz odległości szczytu przegrody od połączenia szkliwno-cementowego?
+
+A. przegrody zaostrzone przy zębach bocznych i trapezowate przy przednich, blaszka zbita dobrze widoczna, odległość do 2 mm
+B. przegrody zaostrzone przy zębach przednich i trapezowate przy bocznych, blaszka zbita szczytów nieuwidoczniona, odległość do 2 mm
+C. przegrody zaostrzone przy zębach przednich i trapezowate przy bocznych, blaszka zbita dobrze widoczna, odległość do 2 mm
+D. przegrody zaostrzone przy zębach przednich i trapezowate przy bocznych, blaszka zbita dobrze widoczna, odległość dochodząca do 5 mm
+E. przegrody trapezowate w całym łuku zębowym, blaszka zbita dobrze widoczna, odległość do 2 mm
+
+### PER06-015
+
+Wskaż stwierdzenie prawidłowo opisujące różnicowanie zespołu perio-endo i zespołu endo-perio:
+
+A. Obrazy radiologiczne obu zespołów są podobne, a różnicowanie opiera się na danych klinicznych
+B. Zespół perio-endo rozpoznaje się, gdy proces zapalny wychodzi pierwotnie z miazgi i wtórnie obejmuje przyzębie brzeżne
+C. Zespół endo-perio różni się od zespołu perio-endo brakiem łączności przejaśnienia z wierzchołkiem korzenia
+D. Rozstrzygające dla rozpoznania zespołu perio-endo jest wykonanie tomografii komputerowej wiązką stożkową dużego pola
+E. Stwierdzone na radiogramie zmiany próchnicowe lub stan po leczeniu endodontycznym przemawiają za zespołem perio-endo
+
+### PER06-016
+
+Oceń poprawność stwierdzeń dotyczących stopniowania ubytków kości oraz obrazu krateru i ropnia przegrody międzyzębowej:
+
+1) W stopniowaniu według Entina długość korzenia dzieli się na cztery równe części.
+2) Stadium III zapalenia przyzębia cechują ubytki pionowe wynoszące co najmniej 3 mm.
+3) Ropień w przegrodzie międzyzębowej często przebiega z zachowanym szczytem przegrody.
+4) W obrazie krateru blaszka zbita szczytu przegrody zębodołowej nie jest widoczna.
+5) Utrata kości nie większa niż 15% długości dokoronowej części korzenia odpowiada stadium II.
+
+A. 2, 3 i 5
+B. 2 i 3
+C. tylko 4
+D. 2, 3 i 4
+E. 1, 3 i 5

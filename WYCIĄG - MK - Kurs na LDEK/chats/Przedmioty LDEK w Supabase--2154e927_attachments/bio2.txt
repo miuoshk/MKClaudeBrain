@@ -1,0 +1,217 @@
+ID: CEM-BIO1-029
+TEMAT: BIP-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Deklaracja Genewska WMA (1948, ostatnia zmiana 2017) to współczesna wersja przysięgi Hipokratesa – przyrzeczenie lekarskie.
+WYJAŚNIENIE:
+Pytanie dotyczy charakteru **Deklaracji Genewskiej** przyjętej przez II Zgromadzenie Ogólne WMA w 1948 r. Jest to tekst przyrzeczenia składanego przez lekarza, czyli **współczesna wersja przysięgi Hipokratesa**.
+
+Deklaracja powstała w odpowiedzi na zbrodnie lekarzy nazistowskich, ale jej treścią nie jest potępienie, lecz pozytywne zobowiązania lekarza: służba ludzkości, dobro pacjenta, poszanowanie autonomii, tajemnica, szacunek dla nauczycieli i kolegów. Rewizja z 2017 r. dodała m.in. autonomię pacjenta i dbałość o własne zdrowie lekarza.
+PIVOT: a | kontekst powstania (zbrodnie nazistowskie) a treść dokumentu (przyrzeczenie)
+DLACZEGO-NIE:
+a: Zbrodnie lekarzy nazistowskich były tłem powstania, ale deklaracja nie jest aktem potępienia, tylko tekstem przyrzeczenia lekarskiego.
+b: Deklaracja jest świecka i nie odwołuje się do wartości chrześcijańskich ani żadnej religii.
+d: Zasady postępowania lekarza w czasie konfliktu zbrojnego określają odrębne dokumenty WMA, nie Deklaracja Genewska.
+e: Deklaracja nie dotyczy szczególnie uchodźców; obejmuje ogólne zobowiązania wobec każdego pacjenta.
+PUŁAPKA: Rok 1948 i Norymberga kojarzą się z rozliczeniem zbrodni, lecz z procesu norymberskiego wywodzi się Kodeks Norymberski, a Deklaracja Genewska jest przysięgą.
+PROJEKT:
+dowód-www: [https://www.wma.net/what-we-do/medical-ethics/declaration-of-geneva/] „builds on the principles of the Hippocratic Oath, and is now known as its modern version”
+dowód-www: [https://www.wma.net/what-we-do/medical-ethics/declaration-of-geneva/] „one of the World Medical Association's (WMA) oldest policies adopted by the 2nd General Assembly in Geneva in 1948”
+pewność: 3
+---
+ID: CEM-BIO1-030
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: e
+ZASADA: KEL przyznaje lekarzowi prawo, a nie obowiązek, ujawnienia zauważonych faktów zagrożenia zdrowia lub życia w wyniku łamania praw człowieka.
+WYJAŚNIENIE:
+Kodeks Etyki Lekarskiej reguluje tę kwestię wprost, ale jako **uprawnienie**: lekarz „ma prawo do ujawnienia” zauważonych faktów zagrożenia zdrowia lub życia w wyniku łamania praw człowieka (art. 27 KEL w brzmieniu sprzed 2025 r.). Nakazu w kodeksie nie ma.
+
+Ujęcie w formie prawa wynika z kolizji z tajemnicą lekarską: o ujawnieniu decyduje lekarz, a jego podstawą powinien być ustawowy wyjątek od tajemnicy (np. art. 40 ust. 2 ustawy o zawodach lekarza i lekarza dentysty).
+
+W znowelizowanym Kodeksie Etyki Lekarskiej obowiązującym od 1 stycznia 2025 r. ten sam przepis (art. 28) nadal ma postać prawa lekarza.
+PIVOT: d | „ma prawo” a „ma obowiązek” w przepisie KEL
+DLACZEGO-NIE:
+a: Kodeks zawiera taką normę wprost, więc nie można twierdzić, że podobnych unormowań brak.
+b: Kodeks sam reguluje tę kwestię; stanowiska NIL nie wprowadziły nakazu ujawniania takich faktów.
+c: Norma pochodzi z samego kodeksu, a orzecznictwo sądów lekarskich nie przekształciło jej w nakaz.
+d: Przepis używa sformułowania „ma prawo”, więc nie formułuje bezpośredniego nakazu ujawnienia.
+PUŁAPKA: Intuicja moralna podpowiada obowiązek, ale kodeks celowo przyznaje jedynie uprawnienie, bo ujawnienie narusza tajemnicę lekarską.
+PROJEKT:
+dowód-www: [https://www.mp.pl/etyka/podstawy_etyki_lekarskiej/137382,kel-koniecznosc-zachowania-tajemnicy-lekarskiej-a-ochrona-praw-czlowieka] „Lekarz ma prawo do ujawnienia zauważonych faktów zagrożenia zdrowia lub życia w wyniku łamania praw człowieka”
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Lekarz ma prawo do ujawnienia zauważonych faktów zagrożenia zdrowia lub życia”
+pewność: 3
+---
+ID: CEM-BIO1-031
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Wyniki badań pełnoletniego, świadomego pacjenta można wydać osobie trzeciej, także małżonkowi, tylko na podstawie upoważnienia pacjenta.
+WYJAŚNIENIE:
+Pacjent ma pełną zdolność do czynności prawnych, więc sam decyduje, komu udostępnia się jego dokumentację. Małżonek otrzyma wyniki tylko jako **osoba upoważniona przez pacjenta**; upoważnienie w postaci oświadczenia pacjenta zamieszcza się w dokumentacji.
+
+Dokumentację udostępnia się pacjentowi, jego przedstawicielowi ustawowemu albo osobie upoważnionej przez pacjenta (art. 26 ust. 1 ustawy o prawach pacjenta). Status osoby bliskiej sam w sobie nie daje uprawnienia za życia pacjenta, a wyniki objęte są tajemnicą (art. 40 ustawy o zawodach lekarza i lekarza dentysty).
+PIVOT: b | osoba bliska a osoba upoważniona przez pacjenta
+DLACZEGO-NIE:
+b: Bycie osobą bliską nie uprawnia do dostępu do dokumentacji żyjącego, świadomego pacjenta; potrzebne jest jego upoważnienie.
+c: Wyniki są częścią dokumentacji udostępnianej pacjentowi; podmiot jej nie zatrzymuje z racji własności.
+d: Zobowiązanie małżonka do dyskrecji nie zastępuje upoważnienia udzielonego przez pacjenta.
+e: Ocena interesu pacjenta przez lekarza nie jest podstawą udostępnienia dokumentacji osobie trzeciej bez upoważnienia.
+PUŁAPKA: Osoba bliska zyskuje samodzielne uprawnienia głównie po śmierci pacjenta; za życia decyduje wyłącznie wola pacjenta.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 26 ust. 1] „Podmiot udzielający świadczeń zdrowotnych udostępnia dokumentację medyczną pacjentowi lub jego przedstawicielowi ustawowemu, bądź osobie upoważnionej przez pacjenta.”
+dowód: [uzlek__2023 art. 40 ust. 1] „Lekarz ma obowiązek zachowania w tajemnicy informacji związanych z pacjentem, a uzyskanych w związku z wykonywaniem zawodu.”
+dowód: [dokumentacja_rozp__2023 § 8 ust. 1 pkt 2] „o upoważnieniu do dostępu do dokumentacji, o którym mowa w art. 26 ust. 1 ustawy”
+pewność: 2
+uwaga: Ustawa nie wymaga formy pisemnej upoważnienia expressis verbis; oświadczenie zamieszcza się w dokumentacji (papierowo lub przez IKP), stąd pewność 2.
+---
+ID: CEM-BIO1-032
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Obowiązek czuwania nad przestrzeganiem zasad etyki lekarskiej przez izby lekarskie wynika z KEL i z ustawy o izbach lekarskich.
+WYJAŚNIENIE:
+Obowiązek ten ma dwa źródła. **Kodeks Etyki Lekarskiej** (art. 5 w brzmieniu sprzed 2025 r.) stanowi, że izba lekarska jest obowiązana do czuwania nad przestrzeganiem zasad etyki i deontologii lekarskiej. **Ustawa o izbach lekarskich** (art. 5 pkt 1) jako zadanie samorządu wskazuje ustanawianie zasad etyki lekarskiej oraz dbanie o ich przestrzeganie.
+
+Samorząd sam stanowi kodeks etyki (uchwala go Krajowy Zjazd Lekarzy) i egzekwuje go przez rzeczników i sądy lekarskie, a naruszenie zasad etyki jest podstawą odpowiedzialności zawodowej (art. 53 ustawy).
+PIVOT: e | ustawa o izbach lekarskich a ustawa o zawodach lekarza i lekarza dentysty
+DLACZEGO-NIE:
+b: Obowiązek nie opiera się jedynie na tradycji; zapisano go wprost w kodeksie i w ustawie.
+c: Obowiązek spoczywa na samym samorządzie; komisje bioetyczne opiniują eksperymenty medyczne, a nie nadzorują etyki zawodowej.
+d: Istnieją akty regulujące tę kwestię wprost: kodeks etyki i ustawa o izbach lekarskich.
+e: Zadania samorządu w zakresie etyki określa ustawa o izbach lekarskich, a nie ustawa o zawodach lekarza i lekarza dentysty.
+PROJEKT:
+dowód: [izby_lekarskie__aktualny art. 5 pkt 1] „Zadaniem samorządu lekarzy jest w szczególności: 1) ustanawianie zasad etyki lekarskiej oraz dbanie o ich przestrzeganie”
+dowód: [izby_lekarskie__aktualny art. 53] „Członkowie izb lekarskich podlegają odpowiedzialności zawodowej za naruszenie zasad etyki lekarskiej”
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „Izba lekarska jest obowiązana do czuwania nad przestrzeganiem zasad etyki i deontologii lekarskiej”
+pewność: 3
+uwaga: Pułapka pominięta — brak naturalnego błędu poza konkurencją aktów, opisaną w PIVOT.
+---
+ID: CEM-BIO1-033
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: e
+ZASADA: Zdarzenie medyczne obejmuje zakażenie, uszkodzenie ciała lub rozstrój zdrowia albo śmierć pacjenta; szkoda w mieniu się do nich nie zalicza.
+WYJAŚNIENIE:
+Uszkodzenie odzieży jest **szkodą majątkową**, a nie skutkiem dla zdrowia, więc nie jest zdarzeniem medycznym. Ustawa o prawach pacjenta wymienia zamknięty katalog skutków: **zakażenie biologicznym czynnikiem chorobotwórczym, uszkodzenie ciała lub rozstrój zdrowia, śmierć pacjenta**.
+
+Katalog jest powiązany z pozasądowym trybem kompensacji (dawniej wojewódzkie komisje, art. 67a), który dotyczy wyłącznie szkód na osobie. Szkodę w mieniu pacjent dochodzi na zasadach ogólnych Kodeksu cywilnego.
+
+Od 6 września 2023 r. definicja zdarzenia medycznego znajduje się w art. 3 ust. 1 pkt 11 ustawy o prawach pacjenta i obejmuje te same trzy kategorie skutków.
+PIVOT: a | zakażenie szpitalne mieści się w katalogu skutków zdarzenia medycznego
+DLACZEGO-NIE:
+a: Trafne: zakażenie pacjenta biologicznym czynnikiem chorobotwórczym jest pierwszą kategorią zdarzenia medycznego.
+b: Trafne: uszkodzenie ciała pacjenta mieści się w ustawowym katalogu zdarzeń medycznych.
+c: Trafne: rozstrój zdrowia pacjenta jest wymieniony w definicji obok uszkodzenia ciała.
+d: Trafne: śmierć pacjenta jest najcięższą kategorią zdarzenia medycznego.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 67a ust. 1] „Przepisy niniejszego rozdziału stosuje się do zakażenia pacjenta biologicznym czynnikiem chorobotwórczym, uszkodzenia ciała lub rozstroju zdrowia pacjenta albo śmierci pacjenta”
+dowód: [prawa_pacjenta__aktualny art. 3 ust. 1 pkt 11] „zdarzenie medyczne – zaistniałe w trakcie udzielania lub w efekcie udzielenia bądź zaniechania udzielenia świadczenia zdrowotnego”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory to dosłowne elementy definicji, brak dodatkowej pułapki.
+---
+ID: CEM-BIO1-034
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: d
+ZASADA: Najwyższym nakazem etycznym lekarza jest dobro chorego – salus aegroti suprema lex esto (art. 2 ust. 2 KEL).
+WYJAŚNIENIE:
+Kodeks Etyki Lekarskiej w art. 2 ust. 2 stanowi: najwyższym nakazem etycznym lekarza jest **dobro chorego** (salus aegroti suprema lex esto). Działanie dla dobra chorego jest więc kryterium nadrzędnym wobec pozostałych powinności.
+
+Godność zawodu, sumienie, koleżeńskość i przestrzeganie prawa to obowiązki lekarza wyrażone w innych przepisach kodeksu, ale żaden z nich nie ma rangi nakazu najwyższego. Brzmienie art. 2 ust. 2 zachowano w kodeksie znowelizowanym od 1 stycznia 2025 r.
+PIVOT: b | sumienie jako granica działań lekarza a dobro chorego jako nakaz najwyższy
+DLACZEGO-NIE:
+a: Dbanie o godność zawodu to obowiązek z art. 1 kodeksu, ale nie najwyższy nakaz etyczny.
+b: Sumienie wyznacza swobodę działań lekarza (art. 4), lecz kodeks nie czyni go najwyższym nakazem.
+c: Życzliwość wobec kolegów to norma relacji koleżeńskich, podporządkowana dobru chorego.
+e: Kodeks nie stawia bezwzględnego przestrzegania prawa ponad dobrem chorego.
+PROJEKT:
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „Najwyższym nakazem etycznym lekarza jest dobro chorego - salus aegroti suprema lex esto.”
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Najwyższym nakazem etycznym lekarza jest dobro chorego – salus aegroti suprema lex esto.”
+pewność: 3
+uwaga: Pułapka pominięta — pytanie sprawdza znajomość jednej sentencji.
+---
+ID: CEM-BIO1-035
+TEMAT: BIP-03
+TYP: T-OCEN
+KLUCZ: c
+ZASADA: Pacjent może upoważnić do informacji o swoim zdrowiu dowolną liczbę dowolnych osób i różnicować zakres ich uprawnień, bez uzasadnienia.
+WYJAŚNIENIE: Upoważnienie jest swobodnym oświadczeniem woli pacjenta: nie ogranicza go krąg krewnych, liczba osób ani obowiązek uzasadnienia.
+STWIERDZENIA:
+1 | F | Krąg osób ograniczony do rodziny | Ustawa mówi o udzieleniu informacji „innym osobom” bez zawężenia do małżonka, rodzeństwa czy dzieci. | Pacjent może upoważnić dowolną osobę, także spoza rodziny.
+2 | F | Upoważnienie tylko jednej osoby | Ustawa używa liczby mnogiej („innym osobom”) i nie limituje liczby upoważnionych. | Pacjent może upoważnić więcej niż jedną osobę.
+3 | P | Dowolna liczba upoważnionych | Prawo pacjenta do zgody na udzielenie informacji innym osobom nie ma limitu liczbowego; w oświadczeniu wskazuje się dane każdej osoby.
+4 | F | Obowiązek uzasadnienia upoważnienia | Upoważnienie jest swobodną decyzją pacjenta; przepisy nie wymagają podania motywów. | Pacjent nie musi uzasadniać, dlaczego upoważnia daną osobę.
+5 | P | Zróżnicowany zakres informacji | Pacjent może określić zakres ujawnienia tajemnicy (art. 14 ust. 2b ustawy o prawach pacjenta), także odmiennie dla poszczególnych osób.
+PIVOT: 1 | potoczne przekonanie, że informację dostaje tylko najbliższa rodzina
+PUŁAPKA: Osoba bliska nie ma samodzielnego prawa do informacji o zdrowiu przytomnego, pełnoletniego pacjenta; decyduje upoważnienie, nie pokrewieństwo.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 9 ust. 3] „Pacjent lub jego ustawowy przedstawiciel mają prawo do wyrażenia zgody na udzielenie informacji wymienionych w ust. 2 innym osobom.”
+dowód: [prawa_pacjenta__2023 art. 14 ust. 2b] „W sytuacji, o której mowa w ust. 2 pkt 3, zakres ujawnienia tajemnicy może określić pacjent lub jego przedstawiciel ustawowy.”
+dowód: [dokumentacja_rozp__2023 § 8 ust. 1 pkt 1] „ze wskazaniem imienia i nazwiska osoby upoważnionej oraz danych umożliwiających kontakt z tą osobą”
+pewność: 2
+uwaga: Trzon cytuje § 8 rozporządzenia w brzmieniu z 2010 r.; w rozporządzeniu z 2020 r. odpowiednikiem jest § 8 ust. 1 pkt 1.
+---
+ID: CEM-BIO1-036
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Ustne pytanie policjanta o stan zdrowia pacjenta nie zwalnia z tajemnicy lekarskiej – lekarz odmawia udzielenia informacji.
+WYJAŚNIENIE:
+Policjant pyta ustnie, powołując się na polecenie prokuratora. Żadna z przesłanek z **art. 40 ust. 2** ustawy o zawodach lekarza i lekarza dentysty nie zachodzi, więc lekarz **odmawia** z uwagi na tajemnicę lekarską.
+
+Dokumentację udostępnia się prokuraturze w związku z prowadzonym postępowaniem, na jej formalne żądanie skierowane do podmiotu (art. 26 ust. 3 ustawy o prawach pacjenta). Zwolnienie lekarza z tajemnicy w procesie karnym następuje postanowieniem sądu lub prokuratora, a nie na ustną prośbę funkcjonariusza.
+PIVOT: e | inicjatywa zwolnienia z tajemnicy należy do organu, nie do lekarza
+DLACZEGO-NIE:
+a: Ustne żądanie policjanta nie jest ustawowym wyjątkiem od tajemnicy, więc przekazanie informacji ją narusza.
+c: Forma pisemna nie zmienia oceny; informacja przekazana policji bez podstawy ustawowej nadal narusza tajemnicę.
+d: Lekarz nie ma obowiązku informowania pacjenta o wizycie policjanta; istotą sytuacji jest odmowa ujawnienia danych.
+e: Lekarz nie występuje sam o zwolnienie z tajemnicy; to organ prowadzący postępowanie podejmuje odpowiednie kroki procesowe.
+PUŁAPKA: Powołanie się na prokuratora nie jest podstawą prawną; liczy się formalne żądanie lub postanowienie organu, nie deklaracja funkcjonariusza.
+PROJEKT:
+dowód: [uzlek__2023 art. 40 ust. 1] „Lekarz ma obowiązek zachowania w tajemnicy informacji związanych z pacjentem, a uzyskanych w związku z wykonywaniem zawodu.”
+dowód: [prawa_pacjenta__2023 art. 26 ust. 3 pkt 3] „ministrowi właściwemu do spraw zdrowia, sądom, w tym sądom dyscyplinarnym, prokuraturom, lekarzom sądowym i rzecznikom odpowiedzialności zawodowej, w związku z prowadzonym postępowaniem”
+pewność: 2
+---
+ID: CEM-BIO1-037
+TEMAT: BIP-04
+TYP: T-OCEN
+KLUCZ: d
+ZASADA: Zadośćuczynienie rekompensuje krzywdę niemajątkową: ból i cierpienie po uszkodzeniu ciała oraz zawinione naruszenie praw pacjenta.
+WYJAŚNIENIE: Zadośćuczynienie dotyczy krzywdy (szkody niemajątkowej); koszty leczenia i utrata zdolności do pracy to szkoda majątkowa, naprawiana odszkodowaniem i rentą.
+STWIERDZENIA:
+1 | F | Utrata zdolności do pracy | Utrata zdolności do pracy zarobkowej to szkoda majątkowa, za którą poszkodowany żąda renty (art. 444 § 2 Kodeksu cywilnego). | Za utratę zdolności do pracy przysługuje renta.
+2 | P | Cierpienia po uszkodzeniu ciała lub rozstroju zdrowia | Art. 445 § 1 Kodeksu cywilnego pozwala przyznać odpowiednią sumę tytułem zadośćuczynienia za krzywdę przy uszkodzeniu ciała lub rozstroju zdrowia.
+3 | F | Koszty leczenia i rehabilitacji | Koszty leczenia to szkoda majątkowa pokrywana odszkodowaniem (art. 444 § 1 Kodeksu cywilnego). | Zwrot kosztów leczenia następuje w ramach odszkodowania.
+4 | F | Odmowa dostępu do dokumentacji | Art. 4 ust. 3 ustawy o prawach pacjenta wyłącza zadośćuczynienie za naruszenie prawa dostępu do dokumentacji medycznej. | Za naruszenie prawa dostępu do dokumentacji zadośćuczynienie z art. 4 nie przysługuje.
+5 | P | Zawinione naruszenie praw pacjenta | Art. 4 ust. 1 ustawy o prawach pacjenta: przy zawinionym naruszeniu praw pacjenta sąd może przyznać zadośćuczynienie na podstawie art. 448 Kodeksu cywilnego.
+PIVOT: 4 | wyłączenie z art. 4 ust. 3 ustawy o prawach pacjenta
+PUŁAPKA: Odmowa dostępu do dokumentacji wygląda na typowe naruszenie praw pacjenta, ale ustawa wprost wyłącza za nie zadośćuczynienie.
+PROJEKT:
+dowód: [kodeks_cywilny__2023 art. 445 § 1] „W wypadkach przewidzianych w artykule poprzedzającym sąd może przyznać poszkodowanemu odpowiednią sumę tytułem zadośćuczynienia pieniężnego za doznaną krzywdę.”
+dowód: [prawa_pacjenta__2023 art. 4 ust. 1] „W razie zawinionego naruszenia praw pacjenta sąd może przyznać poszkodowanemu odpowiednią sumę tytułem zadośćuczynienia pieniężnego za doznaną krzywdę”
+dowód: [prawa_pacjenta__2023 art. 4 ust. 3 pkt 3] „Przepisu ust. 1 nie stosuje się do zawinionego naruszenia prawa pacjenta do: … dostępu do dokumentacji medycznej dotyczącej jego stanu zdrowia”
+dowód: [kodeks_cywilny__2023 art. 444 § 2] „Jeżeli poszkodowany utracił całkowicie lub częściowo zdolność do pracy zarobkowej”
+pewność: 3
+---
+ID: CEM-BIO1-038
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Lekarz może nie podjąć lub odstąpić od leczenia, chyba że zwłoka grozi utratą życia, ciężkim uszkodzeniem ciała lub ciężkim rozstrojem zdrowia.
+WYJAŚNIENIE:
+Prawo do odmowy leczenia z art. 38 ust. 1 ustawy o zawodach lekarza i lekarza dentysty ma jeden wyjątek: **przypadek z art. 30**, czyli sytuację, gdy **zwłoka w udzieleniu pomocy** mogłaby spowodować niebezpieczeństwo utraty życia, ciężkiego uszkodzenia ciała lub ciężkiego rozstroju zdrowia.
+
+Odstępując od leczenia, lekarz musi dostatecznie wcześnie uprzedzić pacjenta, wskazać realną możliwość leczenia gdzie indziej i odnotować to w dokumentacji; lekarz zatrudniony potrzebuje ponadto zgody przełożonego.
+PIVOT: e | prawo odmowy ma ustawowy wyjątek ze stanu nagłego
+DLACZEGO-NIE:
+b: Choroba psychiczna pacjenta nie jest ustawowym wyjątkiem; decyduje zagrożenie wynikające ze zwłoki.
+c: Nietrzeźwość pacjenta nie wyłącza prawa odmowy, o ile zwłoka nie grozi utratą życia lub ciężkim uszczerbkiem.
+d: Pobyt w szpitalu nie jest wyjątkiem; lekarz zatrudniony może odstąpić od leczenia za zgodą przełożonego.
+e: Prawo jest ograniczone wyjątkiem z art. 30 ustawy, czyli stanem, w którym zwłoka grozi poważnym uszczerbkiem.
+PROJEKT:
+dowód: [uzlek__2023 art. 38 ust. 1] „Lekarz może nie podjąć lub odstąpić od leczenia pacjenta, o ile nie zachodzi przypadek, o którym mowa w art. 30”
+dowód: [uzlek__2023 art. 30] „Lekarz ma obowiązek udzielać pomocy lekarskiej w każdym przypadku, gdy zwłoka w jej udzieleniu mogłaby spowodować niebezpieczeństwo utraty życia, ciężkiego uszkodzenia ciała lub ciężkiego rozstroju zdrowia.”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory są wyraźnie słabsze od klucza.
+---

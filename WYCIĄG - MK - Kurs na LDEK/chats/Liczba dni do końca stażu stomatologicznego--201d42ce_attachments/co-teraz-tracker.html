@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Co teraz?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#002A27;
+    --bar:#051615;
+    --card:#0a2322;
+    --gold:#C9A84C;
+    --sage:#367368;
+    --ink:#e8efed;
+    --muted:#7fa39c;
+    --line:rgba(201,168,76,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'DM Sans',system-ui,sans-serif;
+    min-height:100vh;
+    padding:28px 18px 60px;
+    line-height:1.5;
+  }
+  .wrap{max-width:640px;margin:0 auto}
+
+  /* ---- countdown ---- */
+  .top{text-align:center;margin-bottom:30px}
+  .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .days{font-family:'DM Serif Display',serif;font-size:74px;line-height:.9;color:var(--gold)}
+  .days small{font-size:15px;color:var(--muted);font-family:'DM Sans';letter-spacing:.04em}
+  .progress{height:5px;background:var(--bar);border-radius:3px;margin:16px auto 6px;max-width:420px;overflow:hidden}
+  .progress span{display:block;height:100%;background:var(--sage);width:0;transition:width 1.2s ease}
+  .progress-label{font-size:11px;color:var(--muted);letter-spacing:.04em}
+
+  /* ---- the button ---- */
+  .hero{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:30px 24px;text-align:center;margin-bottom:26px;
+  }
+  .hero h1{font-family:'DM Serif Display',serif;font-size:26px;font-weight:400;margin-bottom:4px}
+  .hero p{color:var(--muted);font-size:13px;margin-bottom:22px}
+  .now-btn{
+    background:var(--gold);color:#1a1303;border:none;border-radius:12px;
+    font-family:'DM Sans';font-weight:700;font-size:17px;letter-spacing:.02em;
+    padding:18px 28px;cursor:pointer;width:100%;max-width:340px;
+    transition:transform .12s ease, box-shadow .12s ease;
+    box-shadow:0 6px 22px rgba(201,168,76,.18);
+  }
+  .now-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(201,168,76,.28)}
+  .now-btn:active{transform:translateY(0)}
+
+  /* ---- the result ---- */
+  .result{margin-top:24px;min-height:10px}
+  .picked{
+    background:var(--bar);border:1px solid var(--line);border-radius:14px;
+    padding:22px;animation:pop .35s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+  .picked .pillar{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .picked .task{font-family:'DM Serif Display',serif;font-size:22px;line-height:1.25;margin-bottom:18px}
+  .timer{display:flex;align-items:center;justify-content:center;gap:14px}
+  .timer .clock{font-family:'DM Serif Display',serif;font-size:34px;color:var(--sage);min-width:108px}
+  .tbtn{background:transparent;border:1px solid var(--sage);color:var(--sage);border-radius:9px;padding:9px 16px;cursor:pointer;font-family:'DM Sans';font-weight:500;font-size:13px;transition:background .15s}
+  .tbtn:hover{background:rgba(54,115,104,.14)}
+  .done-row{margin-top:18px;display:flex;gap:10px;justify-content:center}
+  .done-btn{background:var(--sage);color:#021614;border:none;border-radius:9px;padding:10px 20px;cursor:pointer;font-weight:700;font-size:13px;font-family:'DM Sans'}
+  .skip-btn{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:10px 16px;cursor:pointer;font-size:13px;font-family:'DM Sans'}
+
+  /* ---- input zone ---- */
+  .pillars{display:grid;gap:14px;margin-bottom:10px}
+  .pillar-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px}
+  .pillar-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .pillar-name{font-family:'DM Serif Display',serif;font-size:17px}
+  .pillar-name .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+  .count{font-size:11px;color:var(--muted)}
+  .add-row{display:flex;gap:8px}
+  .add-row input{
+    flex:1;background:var(--bar);border:1px solid var(--line);border-radius:8px;
+    color:var(--ink);padding:9px 11px;font-family:'DM Sans';font-size:13px;
+  }
+  .add-row input:focus{outline:none;border-color:var(--sage)}
+  .add-row button{background:var(--bar);border:1px solid var(--line);color:var(--gold);border-radius:8px;width:38px;font-size:19px;cursor:pointer}
+  .tasklist{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:5px}
+  .tasklist li{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;padding:4px 0}
+  .tasklist li button{background:none;border:none;color:#5a7d76;cursor:pointer;font-size:15px}
+  .empty{font-size:12px;color:#4d6b65;font-style:italic}
+
+  .hint{text-align:center;color:#4d6b65;font-size:11px;margin-top:30px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="eyebrow">do końca stażu · 31.03.2030</div>
+    <div class="days"><span id="dayCount">—</span><small> dni</small></div>
+    <div class="progress"><span id="progBar"></span></div>
+    <div class="progress-label" id="progLabel">—</div>
+  </div>
+
+  <div class="hero">
+    <h1>Co teraz?</h1>
+    <p>Bez listy. Bez wyboru. Jedna rzecz — i robisz.</p>
+    <button class="now-btn" onclick="pickOne()">Wylosuj zadanie →</button>
+    <div class="result" id="result"></div>
+  </div>
+
+  <div class="pillars" id="pillars"></div>
+
+  <p class="hint">Dorzuć kilka zadań do filarów, potem klikaj „Co teraz?".<br>To prototyp — dane żyją w tej karcie przeglądarki (po przeniesieniu na kursnaldek pójdą do Supabase).</p>
+</div>
+
+<script>
+  // ---- countdown ----
+  const END = new Date('2030-03-31T00:00:00');
+  const START = new Date('2026-06-23T00:00:00'); // dziś = początek okna
+  function refreshCountdown(){
+    const now = new Date();
+    const total = END - START;
+    const left = END - now;
+    const days = Math.ceil(left/86400000);
+    const pct = Math.min(100, Math.max(0,(1 - left/total)*100));
+    document.getElementById('dayCount').textContent = days;
+    document.getElementById('progLabel').textContent = pct.toFixed(1) + '% okna za Tobą';
+    setTimeout(()=>{document.getElementById('progBar').style.width = pct+'%';},150);
+  }
+
+  // ---- pillars + tasks (in-memory) ----
+  const PILLARS = [
+    {key:'kasa',    name:'KASA',     color:'#C9A84C'},
+    {key:'dyplom',  name:'DYPLOM',   color:'#367368'},
+    {key:'czlowiek',name:'CZŁOWIEK', color:'#9c6cc9'},
+  ];
+  const tasks = {kasa:[], dyplom:[], czlowiek:[]};
+
+  function renderPillars(){
+    const root = document.getElementById('pillars');
+    root.innerHTML = '';
+    PILLARS.forEach(p=>{
+      const list = tasks[p.key];
+      const items = list.length
+        ? list.map((t,i)=>`<li>${escapeHtml(t)}<button onclick="delTask('${p.key}',${i})">×</button></li>`).join('')
+        : `<li class="empty">brak zadań</li>`;
+      root.insertAdjacentHTML('beforeend',`
+        <div class="pillar-card">
+          <div class="pillar-head">
+            <div class="pillar-name"><span class="dot" style="background:${p.color}"></span>${p.name}</div>
+            <div class="count">${list.length} zad.</div>
+          </div>
+          <div class="add-row">
+            <input id="in-${p.key}" placeholder="dodaj zadanie…" onkeydown="if(event.key==='Enter')addTask('${p.key}')">
+            <button onclick="addTask('${p.key}')">+</button>
+          </div>
+          <ul class="tasklist">${items}</ul>
+        </div>`);
+    });
+  }
+  function addTask(key){
+    const inp = document.getElementById('in-'+key);
+    const v = inp.value.trim();
+    if(!v) return;
+    tasks[key].push(v); inp.value=''; renderPillars();
+  }
+  function delTask(key,i){ tasks[key].splice(i,1); renderPillars(); }
+  function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+  // ---- the core: pick ONE ----
+  let timerInt=null;
+  function pickOne(){
+    const pool=[];
+    PILLARS.forEach(p=>tasks[p.key].forEach(t=>pool.push({pillar:p,task:t})));
+    const res=document.getElementById('result');
+    if(pool.length===0){
+      res.innerHTML=`<div class="picked"><div class="task" style="font-size:17px">Najpierw dorzuć choć jedno zadanie do filaru niżej 👇</div></div>`;
+      return;
+    }
+    const pick=pool[Math.floor(Math.random()*pool.length)];
+    res.innerHTML=`
+      <div class="picked">
+        <div class="pillar" style="color:${pick.pillar.color}">${pick.pillar.name}</div>
+        <div class="task">${escapeHtml(pick.task)}</div>
+        <div class="timer">
+          <span class="clock" id="clock">25:00</span>
+          <button class="tbtn" id="startBtn" onclick="toggleTimer()">Start</button>
+        </div>
+        <div class="done-row">
+          <button class="done-btn" onclick="pickOne()">Zrobione ✓</button>
+          <button class="skip-btn" onclick="pickOne()">Inne →</button>
+        </div>
+      </div>`;
+    resetTimer();
+  }
+
+  // ---- body-double timer ----
+  let secs=1500, running=false;
+  function resetTimer(){clearInterval(timerInt);secs=1500;running=false;}
+  function toggleTimer(){
+    const btn=document.getElementById('startBtn');
+    if(running){clearInterval(timerInt);running=false;btn.textContent='Wznów';return;}
+    running=true;btn.textContent='Pauza';
+    timerInt=setInterval(()=>{
+      secs--; 
+      const m=String(Math.floor(secs/60)).padStart(2,'0');
+      const s=String(secs%60).padStart(2,'0');
+      const c=document.getElementById('clock'); if(c)c.textContent=`${m}:${s}`;
+      if(secs<=0){clearInterval(timerInt);running=false;if(c)c.textContent='czas!';}
+    },1000);
+  }
+
+  // ---- seed examples so it's playable instantly ----
+  tasks.kasa=['Podpiąć paywall middleware do /panel','Napisać 1 maila do potencjalnego partnera'];
+  tasks.dyplom=['30 min powtórki z farmakologii','Przeczytać 1 rozdział z zarządzania'];
+  tasks.czlowiek=['Spacer 20 min bez telefonu','Zważyć się + zapisać'];
+
+  refreshCountdown();
+  renderPillars();
+</script>
+</body>
+</html>

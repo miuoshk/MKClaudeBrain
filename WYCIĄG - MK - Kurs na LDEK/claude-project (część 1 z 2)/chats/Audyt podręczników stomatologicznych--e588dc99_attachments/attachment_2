@@ -1,0 +1,141 @@
+Last login: Wed Nov 25 00:57:31 on ttys000
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+MacBook-Pro-M1Max:~ miuoshk$ cd /Users/miuoshk/Documents/Cursor/kursnaldek
+MacBook-Pro-M1Max:kursnaldek miuoshk$ git fetch origin
+git checkout tresc/p1-ujednolicenie
+git pull
+npm run podrecznik:pull -- --prod chir-chs-17 chir-chs-20
+remote: Enumerating objects: 7360, done.
+remote: Counting objects: 100% (751/751), done.
+remote: Compressing objects: 100% (262/262), done.
+remote: Total 7360 (delta 535), reused 598 (delta 478), pack-reused 6609 (from 1)
+Receiving objects: 100% (7360/7360), 19.42 MiB | 37.45 MiB/s, done.
+Resolving deltas: 100% (2338/2338), completed with 164 local objects.
+From https://github.com/miuoshk/KursNaLDEK
+   ebd84277..a8ec40a8  main                    -> origin/main
+ * [new branch]        admin/pasek-boczny-porzadki -> origin/admin/pasek-boczny-porzadki
+ * [new branch]        biochemia-podrecznik-bez-hasel -> origin/biochemia-podrecznik-bez-hasel
+ * [new branch]        biochemia-podrecznik-fala1 -> origin/biochemia-podrecznik-fala1
+ * [new branch]        biochemia-podrecznik-fala2 -> origin/biochemia-podrecznik-fala2
+ * [new branch]        biochemia-shared        -> origin/biochemia-shared
+ * [new branch]        feat/biochemia-lek-podrecznik -> origin/feat/biochemia-lek-podrecznik
+ * [new branch]        feat/biochemia-szlaki   -> origin/feat/biochemia-szlaki
+ * [new branch]        feat/hasla-biochemia    -> origin/feat/hasla-biochemia
+ * [new branch]        feat/hasla-biochemia-2  -> origin/feat/hasla-biochemia-2
+ * [new branch]        feat/hasla-biochemia-3  -> origin/feat/hasla-biochemia-3
+ * [new branch]        feat/hasla-biochemia-4  -> origin/feat/hasla-biochemia-4
+ * [new branch]        feat/hasla-biochemia-5  -> origin/feat/hasla-biochemia-5
+ * [new branch]        feat/hasla-biochemia-6  -> origin/feat/hasla-biochemia-6
+ * [new branch]        feat/hasla-biochemia-7  -> origin/feat/hasla-biochemia-7
+ * [new branch]        feat/hasla-biochemia-8  -> origin/feat/hasla-biochemia-8
+ * [new branch]        feat/hasla-biochemia-9  -> origin/feat/hasla-biochemia-9
+ * [new branch]        feat/landing-premium    -> origin/feat/landing-premium
+ * [new branch]        feat/podglad-przed-zakupem -> origin/feat/podglad-przed-zakupem
+ * [new branch]        feat/podrecznik-bch-hasla-linki -> origin/feat/podrecznik-bch-hasla-linki
+ * [new branch]        feat/podrecznik-powrot-do-sesji -> origin/feat/podrecznik-powrot-do-sesji
+ * [new branch]        feat/podsumowanie-kompakt -> origin/feat/podsumowanie-kompakt
+ * [new branch]        feat/podsumowanie-paczka-b -> origin/feat/podsumowanie-paczka-b
+ * [new branch]        feat/ryciny-biochemia   -> origin/feat/ryciny-biochemia
+ * [new branch]        feat/szlaki-biochemia-2 -> origin/feat/szlaki-biochemia-2
+ * [new branch]        feedback/arkusze-ldek-podrecznik-pytania -> origin/feedback/arkusze-ldek-podrecznik-pytania
+ * [new branch]        fix/admin-scroll-ryciny-arkusze-ldew -> origin/fix/admin-scroll-ryciny-arkusze-ldew
+ * [new branch]        fix/arkusz-liczniki     -> origin/fix/arkusz-liczniki
+ * [new branch]        fix/diagnoza-slownictwo -> origin/fix/diagnoza-slownictwo
+ * [new branch]        fix/e2e-login-bez-networkidle -> origin/fix/e2e-login-bez-networkidle
+ * [new branch]        fix/favicon-landing     -> origin/fix/favicon-landing
+ * [new branch]        fix/hasla-wzory         -> origin/fix/hasla-wzory
+ * [new branch]        fix/landing-axe-tlo     -> origin/fix/landing-axe-tlo
+ * [new branch]        fix/landing-pasek-safari -> origin/fix/landing-pasek-safari
+ * [new branch]        fix/landing-ryciny-haslo -> origin/fix/landing-ryciny-haslo
+ * [new branch]        fix/npm-audit-picomatch -> origin/fix/npm-audit-picomatch
+ * [new branch]        fix/podglad-pasek       -> origin/fix/podglad-pasek
+ * [new branch]        fix/podrecznik-bez-nazw-zrodel -> origin/fix/podrecznik-bez-nazw-zrodel
+ * [new branch]        fix/podsumowanie-jedno-ladowanie -> origin/fix/podsumowanie-jedno-ladowanie
+ * [new branch]        fix/podsumowanie-raz    -> origin/fix/podsumowanie-raz
+ * [new branch]        fix/pytania-wyszukiwarka-ryciny -> origin/fix/pytania-wyszukiwarka-ryciny
+ * [new branch]        fix/trafnosc-przedmiotow -> origin/fix/trafnosc-przedmiotow
+ * [new branch]        fix/ukryj-lek-fizjologia -> origin/fix/ukryj-lek-fizjologia
+   41053531..1783da74  fix/zawijanie-tekstu-fiszki -> origin/fix/zawijanie-tekstu-fiszki
+ * [new branch]        hasla/ryciny-w-haslach  -> origin/hasla/ryciny-w-haslach
+ * [new branch]        hasla/ryciny-z-literatury -> origin/hasla/ryciny-z-literatury
+ * [new branch]        hasla/wizualia-klasyfikacji -> origin/hasla/wizualia-klasyfikacji
+ * [new branch]        landing/ksiega-plynnosc -> origin/landing/ksiega-plynnosc
+ * [new branch]        lekarski-2-30-dni       -> origin/lekarski-2-30-dni
+ * [new branch]        podrecznik-biochemia-krebs -> origin/podrecznik-biochemia-krebs
+ * [new branch]        podrecznik/minikarta-podpisy -> origin/podrecznik/minikarta-podpisy
+ * [new branch]        podrecznik/podpisy-rycin -> origin/podrecznik/podpisy-rycin
+ * [new branch]        podrecznik/ryciny-cytat -> origin/podrecznik/ryciny-cytat
+ * [new branch]        przedmiot-v2/k1-dwie-czesci -> origin/przedmiot-v2/k1-dwie-czesci
+ * [new branch]        przedmiot-v2/k2-landing -> origin/przedmiot-v2/k2-landing
+ * [new branch]        przedmiot-v2/k3-czesci  -> origin/przedmiot-v2/k3-czesci
+ * [new branch]        przedmiot-v2/k4-ryciny-algorytmy -> origin/przedmiot-v2/k4-ryciny-algorytmy
+ * [new branch]        przedmiot-v2/k5-pytania -> origin/przedmiot-v2/k5-pytania
+ * [new branch]        przedmiot-v2/k5b-rozdzial -> origin/przedmiot-v2/k5b-rozdzial
+ * [new branch]        przedmiot-v2/k6-notatki -> origin/przedmiot-v2/k6-notatki
+ * [new branch]        przedmiot-v2/k7-podglad -> origin/przedmiot-v2/k7-podglad
+ * [new branch]        przedmiot-v2/poprawki-2 -> origin/przedmiot-v2/poprawki-2
+ * [new branch]        przedmiot-v2/poprawki-makieta -> origin/przedmiot-v2/poprawki-makieta
+ * [new branch]        regulamin-30-dni        -> origin/regulamin-30-dni
+ * [new branch]        rok-1-30-dni            -> origin/rok-1-30-dni
+ * [new branch]        stomatologia-rok-2-platny -> origin/stomatologia-rok-2-platny
+ * [new branch]        tresc/klasyfikacje-ryciny -> origin/tresc/klasyfikacje-ryciny
+ * [new branch]        tresc/p1-ujednolicenie  -> origin/tresc/p1-ujednolicenie
+ * [new branch]        tresc/perio-porzadki    -> origin/tresc/perio-porzadki
+ * [new branch]        tresc/perio-szkice-krotkie -> origin/tresc/perio-szkice-krotkie
+MacBook-Pro-M1Max:kursnaldek miuoshk$ git checkout tresc/p1-ujednolicenie
+error: Your local changes to the following files would be overwritten by checkout:
+	public/img/ryciny/armillar.svg
+	scripts/2026-11-13-entries.sql
+Please commit your changes or stash them before you switch branches.
+error: The following untracked working tree files would be overwritten by checkout:
+	scripts/2026-11-14-entries-import-where.sql
+Please move or remove them before you switch branches.
+Aborting
+MacBook-Pro-M1Max:kursnaldek miuoshk$ git pull
+Updating 2d1fccf4..a8ec40a8
+error: Your local changes to the following files would be overwritten by merge:
+	public/img/ryciny/armillar.svg
+	scripts/2026-11-13-entries.sql
+Please commit your changes or stash them before you merge.
+error: The following untracked working tree files would be overwritten by merge:
+	scripts/2026-11-14-entries-import-where.sql
+Please move or remove them before you merge.
+Aborting
+MacBook-Pro-M1Max:kursnaldek miuoshk$ npm run podrecznik:pull -- --prod chir-chs-17 chir-chs-20
+npm error Missing script: "podrecznik:pull"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: /Users/miuoshk/.npm/_logs/2026-11-24T23_58_14_153Z-debug-0.log
+MacBook-Pro-M1Max:kursnaldek miuoshk$ git add content/chirurgia/podrecznik/CHS-17.md content/chirurgia/podrecznik/CHS-20.md
+warning: could not open directory 'content/chirurgia/podrecznik/': No such file or directory
+fatal: pathspec 'content/chirurgia/podrecznik/CHS-17.md' did not match any files
+MacBook-Pro-M1Max:kursnaldek miuoshk$ git commit -m "CHS-17, CHS-20 z bazy"
+On branch main
+Your branch is behind 'origin/main' by 312 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   public/img/ryciny/armillar.svg
+	modified:   scripts/2026-11-13-entries.sql
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	scripts/2026-11-14-entries-import-where-down.sql
+	scripts/2026-11-14-entries-import-where.sql
+
+no changes added to commit (use "git add" and/or "git commit -a")
+MacBook-Pro-M1Max:kursnaldek miuoshk$ git push
+To https://github.com/miuoshk/KursNaLDEK.git
+ ! [rejected]          main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/miuoshk/KursNaLDEK.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+MacBook-Pro-M1Max:kursnaldek miuoshk$ 

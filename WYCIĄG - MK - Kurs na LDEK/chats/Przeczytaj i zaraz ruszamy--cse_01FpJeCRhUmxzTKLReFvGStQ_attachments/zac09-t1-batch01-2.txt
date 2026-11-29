@@ -1,0 +1,314 @@
+ID: ZAC09-001
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym narastania złogów nazębnych jest to, że:
+
+A. płytka nazębna może powstać w czasie krótszym niż 24 godziny
+B. kamień nazębny zawiera 70–90% soli mineralnych, głównie w postaci apatytów
+C. w miarę starzenia się kamienia nazębnego zwiększa się odsetek apatytów
+D. składniki organiczne kamienia nazębnego obejmują białka w ilości 36–40%
+E. pierwsze ogniska wapnienia płytki pojawiają się dopiero po 3 dniach
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Pierwsze ogniska wapnienia w dojrzewającej płytce nazębnej pojawiają się już
+po 6 godzinach, a nie po 3 dniach — ten późniejszy termin dotyczy dopiero
+wyraźnego, w pełni widocznego wapnienia płytki. Różnica między tymi dwoma
+progami czasowymi jest tym, co dyskryminuje znajomość mechanizmu od jego
+pobieżnej pamięci. Pozostałe stwierdzenia opisują skład chemiczny i dynamikę
+mineralizacji kamienia nazębnego zgodnie z rzeczywistym przebiegiem procesu:
+rosnący z wiekiem udział apatytów oraz stały, kilkudziesięcioprocentowy
+wkład białek w część organiczną złogu.
+
+PROJEKT:
+encja: mineralizacja płytki nazębnej i skład kamienia nazębnego
+dowód: [9.4] "Płytka może powstać w czasie krótszym niż 24 godziny."
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: KLUCZ (fałszywe) | mutacja=próg-czasowy, podmiana „6 godzin” (pierwsze ogniska) na „3 dni” (wyraźne wapnienie) | kotwica=obie wartości pochodzą z tego samego akapitu o mineralizacji płytki | granica=[9.4] "Pierwsze ogniska wapnienia pojawiają się w płytkach już po 6 godzinach; ogniska te powiększają się i zlewają w blaszki. Wyraźne wapnienie płytki obserwuje się zwykle po 3 dniach."
+
+---
+
+ID: ZAC09-002
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent w średnim wieku zgłasza się z rozpoznanymi recesjami dziąseł średniego
+i znacznego stopnia oraz utratą brodawek dziąsłowych. Zalecanym postępowaniem
+higienicznym jest:
+
+A. metoda Stillmana lub Bassa z użyciem wykałaczki i stymulatora dziąsłowego
+B. metoda roll z użyciem miękkiej szczoteczki i płukanki chlorheksydynowej 0,1–0,2%
+C. metoda roll lub Bassa z zastosowaniem szczoteczki elektrycznej pod nadzorem opiekuna
+D. metoda Stillmana lub roll z zastosowaniem szczoteczki jednopęczkowej albo specjalnej międzyzębowej, stymulatora dziąsłowego i hydroterapii
+E. metoda roll lub Stillmana z użyciem miękkiej szczoteczki typu sensitive i past z podwyższoną zawartością fluoru, z chlorkiem strontu lub z hydroksyapatytem
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Przy recesjach średniego i znacznego stopnia z utratą brodawek wskazana jest
+metoda Stillmana lub roll. Uzupełnieniem powinna być szczoteczka
+jednopęczkowa lub specjalna międzyzębowa razem ze stymulatorem dziąsłowym i
+hydroterapią, bo przestrzenie po utraconych brodawkach wymagają dostępu
+wąskim narzędziem, a nie standardową szczoteczką. Zestaw z wykałaczką i
+metodą Bassa pasuje raczej do niewielkich recesji, a płukanka
+chlorheksydynowa jest zarezerwowana dla silnego stanu zapalnego dziąseł.
+Elektryczna szczoteczka pod nadzorem dotyczy zdrowych dziąseł u
+niepełnosprawnych dorosłych, a pasty z podwyższoną zawartością fluoru,
+chlorkiem strontu lub hydroksyapatytem służą wrażliwości szyjek zębów, nie
+samej utracie brodawek.
+
+PROJEKT:
+encja: dobór metody szczotkowania i przyborów wg stanu przyzębia (tab. 9.1)
+dowód: [9.4] "Recesje dziąseł średniego i znacznego stopnia, utrata brodawek dziąsłowych | Stillmana, roll lub łącznie | Szczoteczka jednopęczkowa lub specjalna międzyzębowa, stymulator dziąsłowy, hydroterapia"
+A: mutacja=lokalizacja/stopień, podmiana „średnie i znaczne” na „niewielkie” | kotwica=Stillmana pojawia się też przy recesjach niewielkich | granica=[9.4] "Recesje dziąseł niewielkiego stopnia | Stillmana, Bassa lub łącznie | Wykałaczka, stymulator dziąsłowy, hydroterapia"
+B: mutacja=wskazanie, podmiana „recesje/utrata brodawek” na „silny stan zapalny” | kotwica=roll pojawia się też przy stanie zapalnym | granica=[9.4] "Silny stan zapalny dziąseł (obrzęk, ból, krwawienie) | Roll – miękka szczoteczka | Płukanka chlorheksydynowa 0,1 lub 0,2% przez kilka dni, hydroterapia"
+C: mutacja=wskazanie, podmiana na „dziąsła zdrowe u niepełnosprawnych” | kotwica=roll/Bassa i szczoteczka elektryczna to realne elementy tabeli | granica=[9.4] "Dziąsła zdrowe – Dorośli (niepełnosprawni) | Roll, Bassa (szczoteczka elektryczna) | Pomoc i nadzór ze strony rodziców, opiekunów, nitka dentystyczna"
+D: KLUCZ
+E: mutacja=wskazanie, podmiana na „wrażliwość szyjek zębów” | kotwica=roll/Stillmana i miękka szczoteczka pasują też tutaj | granica=[9.4] "Wrażliwość szyjek zębów | Roll lub Stillmana, miękka szczoteczka typu sensitive | Pasty z wyższą zawartością fluoru (ponad 0,15%), z chlorkiem strontu lub z hydroksyapatytem"
+
+---
+
+ID: ZAC09-003
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między mechanicznym działaniem strumienia
+wody podczas płukania jamy ustnej a dodatkiem środka o działaniu
+przeciwbakteryjnym, np. chlorheksydyny:
+
+A. działanie mechaniczne samego strumienia wody jest bardzo skuteczne i nie wymaga wzmocnienia chemicznego
+B. dodatek chlorheksydyny wyraźnie osłabia mechaniczne działanie samego strumienia wody podczas płukania jamy ustnej
+C. działanie mechaniczne strumienia wody jest niezbyt skuteczne, a dodatek środka chemicznego je wzmacnia
+D. działanie mechaniczne i chemiczne płukania wzajemnie się wykluczają, więc łączenie ich jest niecelowe
+E. działanie mechaniczne samego strumienia wody jest niezbyt skuteczne, a chlorheksydynę, mimo realnego ryzyka przebarwień zębów i wypełnień przy dłuższym stosowaniu, można stosować bez żadnych ograniczeń czasowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Sam strumień wody działa mechanicznie i niezbyt skutecznie — jego działanie
+wzmacnia dopiero dodatek składnika chemicznego, np. roztworu chlorheksydyny
+o działaniu przeciwbakteryjnym. Odwrócenie kierunku, czyli uznanie samej
+wody za bardzo skuteczną albo chlorheksydyny za osłabiającą płukanie, jest
+sprzeczne z opisanym mechanizmem wzmocnienia. Fałszywa jest też teza o
+wzajemnym wykluczaniu się obu działań, skoro w rzeczywistości współdziałają.
+Kusząca jest wersja z chlorheksydyną stosowaną bez ograniczeń czasowych, bo
+poprawnie opisuje pierwszą część zależności, ale dokłada fałszywy warunek —
+chlorheksydyna ma ograniczony czas stosowania, nie dłuższy niż 2–3 tygodnie,
+ze względu na ryzyko przebarwień.
+
+PROJEKT:
+encja: mechanizm wzmocnienia płukania jamy ustnej dodatkiem chemicznym
+dowód: [9.4] "Wówczas działanie mechaniczne samego strumienia wody, niezbyt zresztą skuteczne, zostaje wzmocnione działaniem chemicznym, zależnym od dodanego składnika."
+A: mutacja=kierunek, odwrócona ocena skuteczności samej wody | kotwica=woda faktycznie usuwa część resztek pokarmowych | granica=[9.4] "niezbyt zresztą skuteczne"
+B: mutacja=kierunek, odwrócony efekt dodatku chemicznego | kotwica=chlorheksydyna faktycznie zmienia działanie płukania | granica=[9.4] "zostaje wzmocnione działaniem chemicznym"
+C: KLUCZ
+D: mutacja=charakter-relacji, fałszywa alternatywa zamiast synergii | kotwica=oba działania rzeczywiście istnieją osobno | granica=[9.4] "zostaje wzmocnione działaniem chemicznym" — nie „wykluczone”
+E: mutacja=warunek-czasowy, dodany fałszywy brak limitu stosowania | kotwica=pierwsza część zdania jest prawdziwa | granica=[9.4] "płukanki chlorheksydynowe powinny być stosowane nie dłużej niż 2–3 tygodnie, gdyż mogą spowodować przebarwienie zębów i wypełnień"
+
+---
+
+ID: ZAC09-004
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Szczoteczka twarda do zębów ma średnicę włosia wynoszącą:
+
+A. poniżej 0,12 mm — wartość szczoteczek do implantów zębowych
+B. od 0,15 do 0,18 mm — wartość szczoteczek miękkich
+C. od 0,20 do 0,25 mm — wartość szczoteczek średnich
+D. ok. 0,30 mm — najgrubsze włosie w klasyfikacji twardości
+E. wartość niedookreśloną, zależną wyłącznie od wyboru producenta, bez odniesienia do jednolitej klasyfikacji
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Klasyfikacja twardości szczoteczek opiera się na średnicy włosia: twarde
+mają ok. 0,30 mm, średnie 0,20–0,25 mm, miękkie 0,15–0,18 mm, a najbardziej
+miękkie, do implantów, poniżej 0,12 mm. Pozostałe błędne opcje podstawiają
+pod kategorię „twarda” wartości przypisane innym stopniom twardości albo w
+ogóle negują istnienie standaryzacji. To testuje precyzyjne przyporządkowanie
+liczby do kategorii, a nie samą pamięć o istnieniu skali.
+
+PROJEKT:
+encja: klasyfikacja twardości szczoteczek wg średnicy włosia
+dowód: [9.4] "Szczoteczki twarde mają średnicę włosia wynoszącą ok. 0,30 mm, średnie od 0,20 do 0,25 mm, a miękkie od 0,15 do 0,18 mm."
+A: mutacja=materiał/kategoria, podmiana „twarda” na wartość szczoteczek do implantów | kotwica=to realna wartość ze skali twardości | granica=[9.4] "W ostatnich latach wprowadzono bardzo miękkie szczoteczki o przekroju włosia 0,12 mm i mniej, do oczyszczania implantów zębowych."
+B: mutacja=kategoria, podmiana „twarda” na wartość miękkiej | kotwica=to realna wartość ze skali | granica=[9.4] "miękkie od 0,15 do 0,18 mm"
+C: mutacja=kategoria, podmiana „twarda” na wartość średniej | kotwica=to realna wartość ze skali | granica=[9.4] "średnie od 0,20 do 0,25 mm"
+D: KLUCZ
+E: mutacja=charakter-normy, fałszywy brak standaryzacji | kotwica=produkty różnych producentów faktycznie się różnią | granica=[9.4] — skala 0,12/0,15–0,18/0,20–0,25/0,30 mm jest jednoznacznie określona w źródle
+
+---
+
+ID: ZAC09-005
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pacjentka z ostrym, bolesnym zapaleniem dziąseł, uniemożliwiającym
+mechaniczne szczotkowanie zębów, zgłasza się po zalecenia higieniczne na
+czas zaostrzenia. Najbardziej uzasadnionym postępowaniem jest:
+
+A. szczotkowanie metodą Bassa z użyciem twardej szczoteczki, mimo bólu, dla dokładnego usunięcia płytki
+B. całkowita rezygnacja z zabiegów higienicznych do czasu wyleczenia stanu zapalnego
+C. stosowanie wyłącznie gumy do żucia z ksylitolem jako zamiennika szczotkowania
+D. płukanie jamy ustnej jako metoda wyłączna, do czasu ustąpienia ostrych objawów
+E. płukanie roztworem chlorheksydyny 0,2% jako metoda wyłączna, kontynuowane bez przerwy nawet po kilku tygodniach, aż do całkowitego ustąpienia dolegliwości
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Płukanie jamy ustnej wolno zalecać jako metodę wyłączną właśnie wtedy, gdy
+szczotkowanie jest niemożliwe, a klasycznym przykładem jest ostre zapalenie
+dziąseł. Szczotkowanie mimo bólu przeczy temu warunkowi, a całkowita
+rezygnacja z higieny pomija dostępną metodę zastępczą. Guma do żucia jest
+jedynie dodatkiem wspomagającym, nie zamiennikiem szczotkowania. Płukanie
+chlorheksydyną trafnie odpowiada na niemożność szczotkowania, ale ma
+ograniczony czas stosowania — maksymalnie 2–3 tygodnie — ze względu na
+ryzyko przebarwień zębów i wypełnień, więc kontynuowanie go bez przerwy
+przez kilka tygodni jest błędem.
+
+PROJEKT:
+encja: dobór metody higienicznej przy niemożności szczotkowania (ostre zapalenie dziąseł)
+dowód: [9.4] "Jako metoda wyłączna może być polecana tylko wtedy, gdy niemożliwe jest szczotkowanie zębów, np. w przypadku ostrego zapalenia dziąseł."
+A: mutacja=wskazanie, ignorowanie przeciwwskazania do szczotkowania | kotwica=metoda Bassa jest realną, skuteczną metodą | granica=[9.4] szczotkowanie ma być niemożliwe w tym stanie
+B: mutacja=zakres, całkowite pominięcie metody zastępczej | kotwica=ograniczenie higieny bywa uzasadnione przy bólu | granica=[9.4] płukanie pozostaje zalecane jako metoda wyłączna
+C: mutacja=rola-środka, guma jako zamiennik zamiast dodatku | kotwica=guma do żucia faktycznie oczyszcza | granica=[9.4] "Nie zastąpią one umiejętnego szczotkowania zębów, gdyż"
+D: KLUCZ
+E: mutacja=czas-stosowania, brak limitu dla chlorheksydyny | kotwica=chlorheksydyna faktycznie bywa zalecana w stanach zapalnych | granica=[9.4] "płukanki chlorheksydynowe powinny być stosowane nie dłużej niż 2–3 tygodnie, gdyż mogą spowodować przebarwienie zębów i wypełnień"
+
+---
+
+ID: ZAC09-006
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących budowy i doboru szczoteczek do zębów:
+
+1) Szczoteczki pęczkowe (tufted) mają więcej rzędów pęczków na długość niż szczoteczki wielopęczkowe.
+2) Zalecana długość części pracującej szczoteczki dla dorosłych wynosi 15–17 cm.
+3) Szczoteczki twarde są obecnie zalecane jako podstawowy wybór ze względu na najskuteczniejsze usuwanie płytki.
+4) Szczoteczka do zębów wymaga regularnej dezynfekcji chemicznej po każdym użyciu.
+5) Szczoteczkę należy wymieniać nie rzadziej niż raz w roku, niezależnie od stopnia zużycia.
+
+A. żadne z wymienionych
+B. 1, 3 i 5
+C. 1 i 5
+D. tylko 4
+E. tylko 2
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest fałszywych. Więcej rzędów pęczków na długość
+mają szczoteczki wielopęczkowe (10–12), nie pęczkowe (5–8). Podana długość
+15–17 cm dotyczy rękojeści, nie części pracującej (23–30 mm). Obecnie
+zaleca się raczej szczoteczki średnie lub miękkie, nie twarde. Szczoteczka
+nie wymaga dezynfekcji chemicznej — wystarczy wypłukanie bieżącą wodą, a
+wymianę zaleca się co najmniej co 3 miesiące, nie raz w roku.
+
+PROJEKT:
+encja: budowa i dobór szczoteczek do zębów
+dowód: [9.4] "pęczkowe (tufted), mające 2–3 rzędy pęczków na szerokość i 5–8 rzędów na długość"
+prawda: żadne
+fałsz: 1 — [9.4] "wielopęczkowe (multitufted), mające 4 rzędy pęczków na szerokość oraz 10–12 rzędów na długość"; 2 — [9.4] "wystarczająco długą częścią pracującą, która podczas czyszczenia obejmuje trzy przyległe do siebie zęby (23–30 mm dla dorosłych i 18– 20 mm dla dzieci)"; 3 — [9.4] "obecnie zaleca się raczej szczoteczki wielopęczkowe średnie lub miękkie"; 4 — [9.4] "Szczoteczka do zębów nie wymaga żadnych zabiegów dezynfekujących, poza wypłukaniem po użyciu w strumieniu bieżącej wody."; 5 — [9.4] "Szczoteczkę należy zmieniać przeciętnie nie rzadziej niż co 3 miesiące"
+A: KLUCZ
+B: mutacja=dodanie pozycji 1, 3, 5 | kotwica=wszystkie trzy brzmią wiarygodnie osobno | granica=każda z nich jest fałszywa wobec cytatów w wierszu fałsz
+C: mutacja=dodanie pozycji 1, 5 | kotwica=obie pozycje osobno brzmią jak realne szczegóły techniczne ze skali twardości i budowy szczoteczek | granica=pozycja 1 dotyczy budowy pęczków, pozycja 5 częstości wymiany — obie fałszywe wobec cytatów w wierszu fałsz
+D: mutacja=dodanie pozycji 4 | kotwica=dezynfekcja szczoteczek brzmi jak rozsądny nawyk higieniczny | granica=[9.4] wystarczy wypłukanie bieżącą wodą
+E: mutacja=dodanie pozycji 2 | kotwica=15–17 cm to realna wartość ze źródła, tylko przypisana złej części szczoteczki | granica=[9.4] wartość ta dotyczy rękojeści, nie części pracującej
+długości opcji: [0, 1, 1, 2, 3]
+
+---
+
+ID: ZAC09-007
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena zależności między błonką nazębną (acquired pellicle) a płytką
+nazębną jest prawidłowa?
+
+A. błonka nazębna i płytka nazębna to dwie nazwy tego samego zjawiska, różniące się jedynie grubością
+B. płytka nazębna powstaje zawsze przed błonką nazębną, jako jej prekursor
+C. błonka nazębna jest wyłącznie produktem bakteryjnym, podobnie jak płytka nazębna
+D. błonka nazębna tworzy się bez bakterii i inicjuje powstanie już bakteryjnej płytki nazębnej
+E. błonka nazębna i płytka nazębna są usuwane w identyczny sposób, przez płukanie jamy ustnej
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Błonka nazębna powstaje bez udziału bakterii, z glikoprotein śliny, i
+dopiero do niej przyczepiają się bakterie, rozpoczynając tworzenie płytki
+nazębnej — produktu już typowo bakteryjnego. To dwa odrębne, następujące po
+sobie etapy, a nie dwie nazwy tego samego zjawiska ani odwrócona kolejność
+powstawania. Błonka sama w sobie nie jest produktem bakteryjnym — to płytka
+nim jest. W przeciwieństwie do błonki, dojrzałej płytki nazębnej nie można
+usunąć przez samo płukanie jamy ustnej, co obala tożsamość metod usuwania
+obu struktur.
+
+PROJEKT:
+encja: relacja błonka nazębna → płytka nazębna
+dowód: [9.4] "do której – w wyniku elektrostatycznej adsorpcji – przyczepiają się bakterie, rozpoczynając tworzenie się płytki nazębnej, czyli bakteryjnej"
+A: mutacja=fałszywa-tożsamość, redukcja różnicy do grubości | kotwica=obie struktury faktycznie różnią się grubością | granica=[9.4] błonka poprzedza i inicjuje powstanie płytki, to nie ta sama struktura
+B: mutacja=odwrócona-kolejność | kotwica=obie struktury faktycznie współwystępują na zębie | granica=[9.4] „przyczepiają się bakterie, rozpoczynając tworzenie się płytki” — błonka jest pierwsza
+C: mutacja=mechanizm, fałszywe przypisanie pochodzenia bakteryjnego błonce | kotwica=błonka faktycznie umożliwia adhezję bakterii | granica=[9.4] "Tworzy się w ciągu kilku minut na czystych powierzchniach zębów, także sztucznych, bez udziału bakterii."
+D: KLUCZ
+E: mutacja=fałszywa-tożsamość metod usuwania | kotwica=obie struktury pokrywają ząb i teoretycznie mogłyby być usuwane podobnie | granica=[9.4] "Nie można jej usunąć przez płukanie jamy ustnej." (dot. płytki nazębnej)
+
+---
+
+ID: ZAC09-008
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Którą metodą szczotkowania zębów, zalecaną przede wszystkim dzieciom,
+wykonuje się drobne ruchy okrężne przy szczoteczce ustawionej pod kątem
+90° do powierzchni policzkowych ostatnich zębów?
+
+A. metodą Bassa, wibracyjną wzdłuż brzegu dziąsła
+B. metodą roll, opartą na ruchach obrotowo-wymiatających
+C. metodą Fonesa, stosowaną głównie u dzieci
+D. metodą Stillmana, jedną z metod wibracyjnych
+E. metodą szorowania, polecaną do oczyszczania powierzchni żujących wyrzynających się zębów trzonowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Opis — szczoteczka pod kątem 90° do powierzchni policzkowych ostatnich
+zębów i drobne ruchy okrężne — odpowiada dokładnie metodzie Fonesa,
+zalecanej głównie dzieciom i mniej skutecznej u dorosłych. Metoda roll
+polega na ruchach obrotowo-wymiatających, nie okrężnych pod stałym kątem.
+Bassa i Stillmana to metody wibracyjne o innej mechanice. Metoda
+szorowania, choć realna i przydatna przy wyrzynających się trzonowcach,
+opisuje inny ruch i inne wskazanie niż podane w trzonie.
+
+PROJEKT:
+encja: technika metody Fonesa na tle innych metod szczotkowania
+dowód: [9.4] "W metodzie ruchów okrężnych Fonesa przy lekko rozwartych łukach zębowych ustawia się szczoteczkę pod kątem 90° do powierzchni policzkowych ostatnich zębów i drobnymi ruchami okrężnymi szczotkuje się powierzchnie policzkowe zębów górnych i dolnych."
+A: mutacja=nazwa-metody, podmiana na metodę wibracyjną Bassa | kotwica=to również uznana metoda szczotkowania | granica=[9.4] opis dotyczy ruchów okrężnych pod 90°, nie techniki Bassa
+B: mutacja=nazwa-metody, podmiana na metodę roll | kotwica=roll jest najczęściej opisywaną metodą w materiale | granica=[9.4] "Polega ona na wykonywaniu szczoteczką ruchów obrotowo-wymiatających"
+C: KLUCZ
+D: mutacja=nazwa-metody, podmiana na metodę wibracyjną Stillmana | kotwica=to również metoda z tabeli 9.1 | granica=[9.4] opis nie odpowiada technice Stillmana
+E: mutacja=nazwa-metody + wskazanie, podmiana na metodę szorowania | kotwica=szorowanie faktycznie jest polecane dzieciom przy zębach trzonowych | granica=[9.4] "Powierzchnie te najlepiej można oczyścić metodą szorowania." — inne wskazanie niż opis w trzonie
+
+---

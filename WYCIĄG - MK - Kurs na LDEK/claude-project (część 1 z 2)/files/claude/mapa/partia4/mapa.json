@@ -1,0 +1,6600 @@
+{
+ "wersja": "1.2",
+ "atrybucja": "Servier Medical Art (Servier), CC BY 4.0, https://smart.servier.com. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy.",
+ "wezly": [
+  {
+   "id": "cialo",
+   "poziom": 1,
+   "rodzice": [],
+   "tytul": "Człowiek",
+   "krotko": "Człowiek",
+   "svg": "svg/cialo.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Gdzie w ciele działa lek?",
+    "p": "Kliknij narząd, żeby zobaczyć cele molekularne i leki, które w nie trafiają. Narządy ze strzałką › mają kolejny poziom: przekrój narządu, a potem komórkę lub synapsę.",
+    "lancuch": "Ciało → narząd → tkanka lub komórka → cel molekularny (receptor, enzym, kanał, transporter) → lek. Ten sam cel w kilku narządach = działanie lecznicze w jednym i niepożądane w drugim."
+   },
+   "quiz": "W którym narządzie działa {lek}?",
+   "kolejnosc": 1,
+   "hotspoty": [
+    {
+     "id": "hs-skora",
+     "nazwa": "skóra i tkanka podskórna",
+     "cele": [
+      "5-alfa-reduktaza",
+      "dehydrogenazy-nad",
+      "karboksylazy-biotynozalezne",
+      "proces-acetylacja-koenzym-a",
+      "proces-degranulacja-mastocytow",
+      "proces-emulgacja-tluszczu",
+      "receptor-androgenowy",
+      "receptor-dp1",
+      "receptor-h1",
+      "receptor-hca2",
+      "receptor-mc1",
+      "receptor-rar",
+      "receptor-trpv1",
+      "receptor-vdr",
+      "il-17a",
+      "kinaza-braf",
+      "oksydoreduktazy-flawinowe",
+      "proces-utlenianie-bialek-dna",
+      "proces-denaturacja-bialek-blon",
+      "receptor-glikokortykosteroidowy",
+      "receptor-il-4-alfa",
+      "il-13",
+      "il-23",
+      "il-12",
+      "pde4",
+      "dekarboksylaza-ornityny"
+     ],
+     "typ": null,
+     "otworz": "skora"
+    },
+    {
+     "id": "hs-naczynia",
+     "nazwa": "naczynia krwionośne",
+     "cele": [
+      "ace",
+      "cox-2",
+      "cyklaza-guanylanowa-rozpuszczalna",
+      "ent1",
+      "kalikreina",
+      "kanal-ca-typu-l",
+      "kanal-k-atp",
+      "lp-pla2",
+      "mtor",
+      "neprylizyna",
+      "nos",
+      "pde",
+      "pde3",
+      "pde5",
+      "proces-bezposredni-rozkurcz-naczyn",
+      "proces-cisnienie-onkotyczne",
+      "proces-hemostaza-naczyniowa",
+      "proces-metabolizm-energetyczny-mozgu",
+      "proces-objetosc-plynu-pozakomorkowego",
+      "proces-ochrona-srodblonka",
+      "proces-przepuszczalnosc-mikrokrazenia",
+      "proces-sygnalizacja-aktywin",
+      "receptor-5ht1b",
+      "receptor-a1",
+      "receptor-a2a",
+      "receptor-adenozynowy",
+      "receptor-alfa1",
+      "receptor-at1",
+      "receptor-b2",
+      "receptor-beta2",
+      "receptor-beta3",
+      "receptor-cgrp",
+      "receptor-d1",
+      "receptor-dp1",
+      "receptor-ep",
+      "receptor-ep2",
+      "receptor-estrogenowy",
+      "receptor-eta",
+      "receptor-etb",
+      "receptor-fp",
+      "receptor-gper1",
+      "receptor-h1",
+      "receptor-ip",
+      "receptor-m3",
+      "receptor-mineralokortykoidowy",
+      "receptor-npr-a",
+      "receptor-paf",
+      "receptor-pdgfr",
+      "receptor-tp",
+      "receptor-v1",
+      "receptor-v1a",
+      "receptor-v2",
+      "receptor-vegfr",
+      "vegf-a",
+      "receptor-alfa2",
+      "proces-uwalnianie-noradrenaliny"
+     ],
+     "typ": null,
+     "otworz": "sciana-naczynia"
+    },
+    {
+     "id": "hs-jelito",
+     "nazwa": "jelito cienkie i grube",
+     "cele": [
+      "alfa-glukozydaza",
+      "anoktamina-1",
+      "cftr",
+      "comt",
+      "cyklaza-guanylanowa-c",
+      "cyp3a4",
+      "dehydrogenazy-nad",
+      "dekarboksylaza-aminokwasow-aromatycznych",
+      "dpp-4",
+      "enkefalinaza",
+      "glikoproteina-p",
+      "hydroksylaza-tryptofanu",
+      "ibat",
+      "integryna-alfa4beta7",
+      "kanal-clc-2",
+      "lipaza-trzustkowa",
+      "mao-a",
+      "mtp",
+      "nf-kb",
+      "nhe3",
+      "npc1l1",
+      "oksydaza-ksantynowa",
+      "proces-acetylacja-koenzym-a",
+      "proces-adsorpcja-w-swietle-jelita",
+      "proces-amebobojcze-swiatlo-jelita",
+      "proces-bariera-ochronna-sluzowki",
+      "proces-detoksykacja-amoniaku",
+      "proces-draznienie-sluzowki-jelita",
+      "proces-napiecie-powierzchniowe-gazow",
+      "proces-osmoza-w-swietle-jelita",
+      "proces-podaz-wapnia",
+      "proces-przeciwzapalne-5-asa",
+      "proces-przenoszenie-jednostek-jednoweglowych",
+      "proces-substytucja-enzymow-trawiennych",
+      "proces-wchlanianie-miedzi",
+      "proces-wchlanianie-zelaza",
+      "proces-wiazanie-fosforanow",
+      "proces-wiazanie-kwasow-zolciowych",
+      "proces-wiazanie-potasu-w-jelicie",
+      "proces-zmiekczanie-mas-kalowych",
+      "proces-zwiekszenie-masy-stolca",
+      "receptor-5ht3",
+      "receptor-5ht4",
+      "receptor-delta-opioidowy",
+      "receptor-fxr",
+      "receptor-glp2",
+      "receptor-m1",
+      "receptor-m3",
+      "receptor-motylinowy",
+      "receptor-mu-opioidowy",
+      "receptor-pxr",
+      "receptor-sst",
+      "receptor-vdr",
+      "sglt1",
+      "trypsyna",
+      "tubulina",
+      "tnf-alfa",
+      "il-23",
+      "il-12",
+      "receptor-glikokortykosteroidowy",
+      "topoizomeraza-i"
+     ],
+     "typ": null,
+     "otworz": "jelito"
+    },
+    {
+     "id": "hs-uklad-rozrodczy",
+     "nazwa": "macica i jajniki",
+     "cele": [
+      "3-beta-hsd",
+      "aromataza",
+      "cyp11a1",
+      "cyp17a1",
+      "nis",
+      "receptor-alfa1",
+      "receptor-androgenowy",
+      "receptor-beta2",
+      "receptor-ep",
+      "receptor-estrogenowy",
+      "receptor-fp",
+      "receptor-fsh",
+      "receptor-gnrh",
+      "receptor-lh",
+      "receptor-oksytocynowy",
+      "receptor-progesteronowy",
+      "pde5",
+      "receptor-d2"
+     ],
+     "typ": null,
+     "otworz": "uklad-rozrodczy"
+    },
+    {
+     "id": "hs-nerki",
+     "nazwa": "nerki",
+     "cele": [
+      "3-beta-hsd",
+      "cox-1",
+      "cox-2",
+      "cyp11a1",
+      "cyp11b1",
+      "cyp11b2",
+      "cyp17a1",
+      "dehydropeptydaza-nerkowa",
+      "dekarboksylaza-aminokwasow-aromatycznych",
+      "enac",
+      "glikoproteina-p",
+      "hydroksylaza-prolinowa-hif",
+      "ncc",
+      "neprylizyna",
+      "nkcc2",
+      "oat",
+      "proces-alkalizacja-moczu",
+      "proces-osmoza-cewkowa",
+      "receptor-a1",
+      "receptor-at1",
+      "receptor-beta1",
+      "receptor-casr",
+      "receptor-d1",
+      "receptor-ep",
+      "receptor-eta",
+      "receptor-etb",
+      "receptor-imidazolinowy-i1",
+      "receptor-kalcytoniny",
+      "receptor-mc2",
+      "receptor-mineralokortykoidowy",
+      "receptor-nn",
+      "receptor-npr-a",
+      "receptor-ppar-gamma",
+      "receptor-pth1",
+      "receptor-v2",
+      "receptor-vdr",
+      "renina",
+      "sglt1",
+      "sglt2",
+      "urat1",
+      "wegloanhydraza",
+      "hydroksylaza-tyrozyny",
+      "ace"
+     ],
+     "typ": null,
+     "otworz": "nefron"
+    },
+    {
+     "id": "hs-pecherz",
+     "nazwa": "pęcherz moczowy",
+     "cele": [
+      "5-alfa-reduktaza",
+      "cyp17a1",
+      "proces-bariera-sluzowki-pecherza",
+      "receptor-alfa1",
+      "receptor-androgenowy",
+      "receptor-beta3",
+      "receptor-m3",
+      "receptor-m2",
+      "pde5",
+      "receptor-gnrh"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hs-trzustka",
+     "nazwa": "trzustka",
+     "cele": [
+      "cftr",
+      "kanal-k-atp",
+      "receptor-gip",
+      "receptor-glp1",
+      "receptor-sst",
+      "trypsyna",
+      "dpp-4"
+     ],
+     "typ": null,
+     "otworz": "trzustka"
+    },
+    {
+     "id": "hs-odpornosc",
+     "nazwa": "układ odpornościowy (śledziona, limfocyty)",
+     "cele": [
+      "5-lox",
+      "cd20",
+      "cd25",
+      "cd3",
+      "cd52",
+      "cd80-cd86",
+      "dhodh",
+      "flap",
+      "fosfolipaza-a2",
+      "hdac2",
+      "ige",
+      "il-1",
+      "il-12",
+      "il-13",
+      "il-23",
+      "il-5",
+      "impdh",
+      "inflamasom-nlrp3",
+      "integryna-alfa4",
+      "integryna-alfa4beta7",
+      "jak",
+      "jak1",
+      "jak2",
+      "jak3",
+      "kalcyneuryna",
+      "kinaza-syk",
+      "mtor",
+      "nf-kb",
+      "nos-2",
+      "pde4",
+      "proces-aktywacja-limfocytow",
+      "proces-aktywacja-makrofagow",
+      "proces-degranulacja-mastocytow",
+      "proces-immunomodulacja",
+      "proces-synteza-puryn",
+      "proces-zakwaszanie-lizosomow",
+      "proteinazy-serynowe",
+      "receptor-a2b",
+      "receptor-cb2",
+      "receptor-ccr5",
+      "receptor-cd4",
+      "receptor-cxcr4",
+      "receptor-cyslt1",
+      "receptor-g-csf",
+      "receptor-gm-csf",
+      "receptor-gpr35",
+      "receptor-hca2",
+      "receptor-il-1",
+      "receptor-il-4-alfa",
+      "receptor-il-5",
+      "receptor-il-6",
+      "receptor-paf",
+      "receptor-s1p",
+      "receptor-s1p1",
+      "receptor-s1p5",
+      "receptor-tlr7",
+      "receptor-vdr",
+      "tnf-alfa",
+      "topoizomeraza-ii",
+      "transformylaza-aicar",
+      "tslp",
+      "tubulina",
+      "cereblon",
+      "il-17a",
+      "pd-1",
+      "ctla-4",
+      "receptor-glikokortykosteroidowy",
+      "proces-alkilacja-dna",
+      "receptor-fcrn"
+     ],
+     "typ": null,
+     "otworz": "odpornosc"
+    },
+    {
+     "id": "hs-watroba",
+     "nazwa": "wątroba",
+     "cele": [
+      "ampk",
+      "angptl3",
+      "apob-100",
+      "comt",
+      "cyp1a2",
+      "cyp2c19",
+      "cyp2c9",
+      "cyp2d6",
+      "cyp2e1",
+      "cyp3a4",
+      "cytochrom-bc1-zarodzca",
+      "dehydrogenaza-aldehydowa",
+      "dejodynaza",
+      "dekarboksylaza-aminokwasow-aromatycznych",
+      "dgat2",
+      "gamma-glutamylokarboksylaza",
+      "glikoproteina-p",
+      "hmg-coa-reduktaza",
+      "karboksylazy-biotynozalezne",
+      "liaza-atp-cytrynianowa",
+      "mao-a",
+      "mtp",
+      "ns3-4a-proteaza",
+      "ns5a",
+      "ns5b",
+      "ntcp",
+      "oksydaza-ksantynowa",
+      "pcsk9",
+      "polimeraza-dna-hbv",
+      "proces-chelatacja-miedzi",
+      "proces-detoksykacja-amoniaku",
+      "proces-detoksykacja-napqi",
+      "proces-karboksylacja-gamma",
+      "proces-ochrona-hepatocytow",
+      "proces-ochrona-srodblonka",
+      "proces-odtwarzanie-glutationu",
+      "proces-sygnalizacja-insulinowa",
+      "proces-synteza-glutationu",
+      "proces-synteza-hemu",
+      "proces-wydzielanie-cholesterolu-do-zolci",
+      "proces-wydzielanie-vldl",
+      "receptor-estrogenowy",
+      "receptor-fxr",
+      "receptor-gh",
+      "receptor-glukagonowy",
+      "receptor-hormonow-tarczycy",
+      "receptor-ifnar",
+      "receptor-il-6",
+      "receptor-insulinowy",
+      "receptor-ppar-alfa",
+      "receptor-pxr",
+      "transtyretyna",
+      "udp-glukuronylotransferaza",
+      "vkorc1"
+     ],
+     "typ": null,
+     "otworz": "watroba"
+    },
+    {
+     "id": "hs-zoladek",
+     "nazwa": "żołądek",
+     "cele": [
+      "cox-1",
+      "lipaza-trzustkowa",
+      "pompa-protonowa",
+      "proces-bariera-ochronna-sluzowki",
+      "proces-napiecie-powierzchniowe-gazow",
+      "proces-odruch-zoladkowo-oskrzelowy",
+      "proces-oslona-sluzowki",
+      "proces-zobojetnianie-hcl",
+      "receptor-ep",
+      "receptor-ep3",
+      "receptor-glp1",
+      "receptor-h2",
+      "receptor-m1",
+      "receptor-m3",
+      "receptor-motylinowy",
+      "receptor-d2",
+      "receptor-5ht4"
+     ],
+     "typ": null,
+     "otworz": "zoladek"
+    },
+    {
+     "id": "hs-pluca",
+     "nazwa": "płuca i oskrzela",
+     "cele": [
+      "ace",
+      "cyklaza-guanylanowa-rozpuszczalna",
+      "hdac2",
+      "pde",
+      "pde4",
+      "pde5",
+      "proces-aktyna-w-wydzielinie",
+      "proces-degranulacja-mastocytow",
+      "proces-dna-w-wydzielinie",
+      "proces-klirens-sluzowo-rzeskowy",
+      "proces-odruch-zoladkowo-oskrzelowy",
+      "proces-oslona-sluzowki",
+      "proces-przewodzenie-we-wloknach-c",
+      "proces-surfaktant-pecherzykowy",
+      "proces-sygnalizacja-aktywin",
+      "proces-sygnalizacja-tgf-beta",
+      "proces-uwalnianie-noradrenaliny",
+      "proces-uwodnienie-wydzieliny",
+      "proces-wiazania-disiarczkowe-sluzu",
+      "receptor-a1",
+      "receptor-a2b",
+      "receptor-adenozynowy",
+      "receptor-alfa2",
+      "receptor-beta2",
+      "receptor-cyslt1",
+      "receptor-egfr",
+      "receptor-ep2",
+      "receptor-eta",
+      "receptor-etb",
+      "receptor-gpr35",
+      "receptor-h1",
+      "receptor-il-4-alfa",
+      "receptor-ip",
+      "receptor-m3",
+      "receptor-paf",
+      "receptor-tp",
+      "receptor-glikokortykosteroidowy",
+      "cftr",
+      "tslp",
+      "il-5",
+      "receptor-il-5",
+      "il-13",
+      "ige",
+      "5-lox",
+      "flap",
+      "receptor-fgfr",
+      "receptor-pdgfr",
+      "receptor-p2x3",
+      "proteinazy-serynowe",
+      "receptor-alfa1"
+     ],
+     "typ": null,
+     "otworz": "pluca"
+    },
+    {
+     "id": "hs-serce",
+     "nazwa": "serce",
+     "cele": [
+      "dehydrogenaza-pirogronianowa",
+      "ent1",
+      "kanal-ca-typu-l",
+      "kanal-hcn",
+      "kanal-k-atp",
+      "kanal-k-bramkowany-napieciem",
+      "kanal-k-repolaryzacji",
+      "kanal-na-bramkowany-napieciem",
+      "kanal-na-pozny-prad",
+      "miozyna-sercowa",
+      "na-k-atpaza",
+      "neprylizyna",
+      "pde",
+      "pde3",
+      "proces-beta-oksydacja",
+      "proces-czolenko-karnitynowe",
+      "proces-lancuch-oddechowy",
+      "receptor-5ht2b",
+      "receptor-a1",
+      "receptor-adenozynowy",
+      "receptor-at1",
+      "receptor-beta1",
+      "receptor-beta3",
+      "receptor-glp1",
+      "receptor-glukagonowy",
+      "receptor-hormonow-tarczycy",
+      "receptor-m2",
+      "receptor-mineralokortykoidowy",
+      "receptor-s1p1",
+      "tiolaza-3-ketoacylo-coa",
+      "troponina-c",
+      "transtyretyna",
+      "proces-wiazanie-digoksyny",
+      "receptor-alfa1"
+     ],
+     "typ": null,
+     "otworz": "serce"
+    },
+    {
+     "id": "hs-tarczyca",
+     "nazwa": "tarczyca",
+     "cele": [
+      "dejodynaza",
+      "nis",
+      "proces-synteza-hormonow-tarczycy",
+      "proces-uwalnianie-hormonow-tarczycy",
+      "receptor-casr",
+      "receptor-hormonow-tarczycy",
+      "receptor-tsh",
+      "receptor-vdr",
+      "tyreoperoksydaza"
+     ],
+     "typ": null,
+     "otworz": "tarczyca"
+    },
+    {
+     "id": "hs-mozg",
+     "nazwa": "mózg i OUN",
+     "cele": [
+      "ache",
+      "amyloid-beta",
+      "bche",
+      "bialka-szoku-cieplnego",
+      "comt",
+      "cox-2",
+      "dat",
+      "dehydrogenaza-pirogronianowa",
+      "dehydrogenazy-nad",
+      "dekarboksylaza-kwasu-glutaminowego",
+      "enzymy-zalezne-od-plp",
+      "gat-1",
+      "gen-smn1",
+      "gsk-3beta",
+      "kanal-ca-aktywowany-wysokim-napieciem",
+      "kanal-ca-alfa2-delta",
+      "kanal-ca-typu-n",
+      "kanal-ca-typu-t",
+      "kanal-k-bramkowany-napieciem",
+      "kanal-k-dwuporowy",
+      "kanal-k-kcnq",
+      "kanal-na-bramkowany-napieciem",
+      "mao-b",
+      "monofosfataza-inozytolu",
+      "mrna-sod1",
+      "mutaza-metylomalonylo-coa",
+      "net",
+      "ngf",
+      "peptyd-cgrp",
+      "pre-mrna-smn2",
+      "proces-apoptoza-mitochondrialna",
+      "proces-chelatacja-miedzi",
+      "proces-immunomodulacja",
+      "proces-lancuch-oddechowy",
+      "proces-metabolizm-energetyczny-mozgu",
+      "proces-osrodek-kaszlu",
+      "proces-osrodkowe-zmniejszenie-napiecia-miesni",
+      "proces-reaktywne-formy-tlenu",
+      "proces-uwalnianie-noradrenaliny",
+      "receptor-5ht1a",
+      "receptor-5ht1b",
+      "receptor-5ht1d",
+      "receptor-5ht1f",
+      "receptor-5ht2a",
+      "receptor-5ht2c",
+      "receptor-5ht3",
+      "receptor-5ht7",
+      "receptor-a1",
+      "receptor-a2a",
+      "receptor-adenozynowy",
+      "receptor-alfa2",
+      "receptor-ampa",
+      "receptor-amylinowy",
+      "receptor-androgenowy",
+      "receptor-at1",
+      "receptor-cb1",
+      "receptor-cgrp",
+      "receptor-crh",
+      "receptor-d1",
+      "receptor-d2",
+      "receptor-d3",
+      "receptor-d4",
+      "receptor-delta-opioidowy",
+      "receptor-estrogenowy",
+      "receptor-gaba-a",
+      "receptor-gaba-b",
+      "receptor-ghrh",
+      "receptor-gip",
+      "receptor-glp1",
+      "receptor-gnrh",
+      "receptor-greliny",
+      "receptor-h1",
+      "receptor-h3",
+      "receptor-hormonow-tarczycy",
+      "receptor-imidazolinowy-i1",
+      "receptor-kainowy",
+      "receptor-kappa-opioidowy",
+      "receptor-leptynowy",
+      "receptor-m1",
+      "receptor-mc3",
+      "receptor-mc4",
+      "receptor-mt1",
+      "receptor-mt2",
+      "receptor-mu-opioidowy",
+      "receptor-nikotynowy-alfa4beta2",
+      "receptor-nk1",
+      "receptor-nk3",
+      "receptor-nmda",
+      "receptor-nn",
+      "receptor-ox1",
+      "receptor-ox2",
+      "receptor-progesteronowy",
+      "receptor-s1p1",
+      "receptor-sigma",
+      "receptor-sst",
+      "receptor-trh",
+      "receptor-trpv1",
+      "sert",
+      "sv2a",
+      "syntaza-metioniny",
+      "transaminaza-gaba",
+      "tripeptydylopeptydaza-1",
+      "vmat2",
+      "hydroksylaza-tyrozyny",
+      "proces-osmoza-cewkowa",
+      "deacetylaza-histonowa",
+      "nrf2",
+      "transtyretyna"
+     ],
+     "typ": null,
+     "otworz": "mozg"
+    },
+    {
+     "id": "hs-kosc",
+     "nazwa": "kości",
+     "cele": [
+      "fgf-23",
+      "fosfataza-alkaliczna",
+      "hydroksyapatyt",
+      "hydroksylaza-prolilowa",
+      "il-1",
+      "metaloproteinazy-macierzy",
+      "proces-karboksylacja-gamma",
+      "proces-mineralizacja-szkliwa",
+      "proces-podaz-wapnia",
+      "proces-resorpcja-kosci",
+      "proces-toksyczne-analogi-atp",
+      "proces-tworzenie-kosci",
+      "rankl",
+      "receptor-androgenowy",
+      "receptor-estrogenowy",
+      "receptor-gh",
+      "receptor-hormonow-tarczycy",
+      "receptor-igf1",
+      "receptor-il-1",
+      "receptor-il-6",
+      "receptor-kalcytoniny",
+      "receptor-npr-b",
+      "receptor-progesteronowy",
+      "receptor-pth1",
+      "receptor-vdr",
+      "sklerostyna",
+      "syntaza-pirofosforanu-farnezylu",
+      "receptor-glikokortykosteroidowy",
+      "receptor-rar-gamma"
+     ],
+     "typ": null,
+     "otworz": "kosc"
+    },
+    {
+     "id": "hs-miesien",
+     "nazwa": "mięśnie szkieletowe",
+     "cele": [
+      "ache",
+      "ampk",
+      "hmg-coa-reduktaza",
+      "kanal-k-bramkowany-napieciem",
+      "kanal-na-bramkowany-napieciem",
+      "kanal-ryr1",
+      "proces-czolenko-karnitynowe",
+      "proces-lancuch-oddechowy",
+      "proces-sygnalizacja-insulinowa",
+      "receptor-androgenowy",
+      "receptor-beta2",
+      "receptor-gh",
+      "receptor-hormonow-tarczycy",
+      "receptor-igf1",
+      "receptor-insulinowy",
+      "receptor-nm",
+      "receptor-ppar-alfa",
+      "snap-25",
+      "proces-enkapsulacja-leku-zwiotczajacego",
+      "synaptobrewina-vamp",
+      "proces-read-through-kodonu-stop"
+     ],
+     "typ": null,
+     "otworz": "plytka-nm"
+    },
+    {
+     "id": "hs-oko",
+     "nazwa": "oko",
+     "cele": [
+      "mrna-ie2-cmv",
+      "proces-chelatacja-miedzi",
+      "proces-cykl-wzrokowy",
+      "receptor-alfa1",
+      "receptor-alfa2",
+      "receptor-ep2",
+      "receptor-fp",
+      "receptor-m3",
+      "wegloanhydraza",
+      "vegf-a",
+      "rock",
+      "receptor-beta2",
+      "receptor-beta1",
+      "ache",
+      "kanal-hcn",
+      "pde5",
+      "receptor-tsh"
+     ],
+     "typ": null,
+     "otworz": "oko"
+    },
+    {
+     "id": "hs-jama-ustna",
+     "nazwa": "jama ustna",
+     "cele": [
+      "hydroksylaza-prolilowa",
+      "metaloproteinazy-macierzy",
+      "nis",
+      "proces-mineralizacja-szkliwa",
+      "proces-oslona-sluzowki",
+      "receptor-m3",
+      "receptor-p2x3",
+      "proces-denaturacja-bialek-blon",
+      "kanal-na-bramkowany-napieciem",
+      "receptor-m1"
+     ],
+     "typ": null,
+     "otworz": "jama-ustna"
+    },
+    {
+     "id": "hs-krew",
+     "nazwa": "krew i krzepnięcie",
+     "cele": [
+      "antytrombina",
+      "bche",
+      "cox-1",
+      "czynnik-von-willebranda",
+      "czynnik-xa",
+      "ent1",
+      "kalikreina",
+      "lp-pla2",
+      "pde",
+      "pde3",
+      "peroksydaza-glutationowa",
+      "plazmina",
+      "plazminogen",
+      "proces-blokada-przeciwcial-antydekstranowych",
+      "proces-chelatacja-miedzi",
+      "proces-chelatacja-zelaza",
+      "proces-cisnienie-onkotyczne",
+      "proces-dojrzewanie-megakariocytow",
+      "proces-karboksylacja-gamma",
+      "proces-metabolizm-jednoweglowy",
+      "proces-neutralizacja-antykoagulantu",
+      "proces-peroksydacja-lipidow",
+      "proces-przenoszenie-jednostek-jednoweglowych",
+      "proces-rozklad-kwasu-moczowego",
+      "proces-sekwestracja-lipidowa",
+      "proces-synteza-hemoglobiny",
+      "proces-synteza-hemu",
+      "proces-tenaza",
+      "proces-uzupelnienie-czynnikow-ii-vii-ix-x",
+      "receptor-cxcr4",
+      "receptor-epo",
+      "receptor-g-csf",
+      "receptor-gm-csf",
+      "receptor-gp-iib-iiia",
+      "receptor-il-11",
+      "receptor-ip",
+      "receptor-p2y12",
+      "receptor-par-1",
+      "receptor-tpo",
+      "reduktaza-dihydrofolianowa",
+      "syntaza-metioniny",
+      "syntaza-tromboksanu",
+      "trombina",
+      "tubulina",
+      "vkorc1",
+      "gamma-glutamylokarboksylaza",
+      "bcr-abl",
+      "jak2",
+      "kinaza-syk",
+      "receptor-v2",
+      "hydroksylaza-prolinowa-hif",
+      "proces-alkilacja-dna",
+      "topoizomeraza-ii"
+     ],
+     "typ": null,
+     "otworz": "krzepniecie"
+    },
+    {
+     "id": "hs-patogeny",
+     "nazwa": "drobnoustroje (patogeny)",
+     "cele": [
+      "14-alfa-demetylaza",
+      "arabinozylotransferaza",
+      "baktoprenol",
+      "beta-laktamazy",
+      "beta-tubulina",
+      "bialko-f-rsv",
+      "bialko-s-sars-cov-2",
+      "blona-cytoplazmatyczna-bakterii",
+      "blona-zewnetrzna-lps",
+      "cholinesteraza-robaka",
+      "cytochrom-bc1-zarodzca",
+      "czynnik-elongacyjny-ef-g",
+      "dekarboksylaza-ornityny",
+      "dna-drobnoustroju",
+      "endonukleaza-pa-grypy",
+      "epoksydaza-skwalenowa",
+      "ergosterol-blona",
+      "glikoproteina-ebola",
+      "gp120-hiv",
+      "gp41-hiv",
+      "gyraza-dna",
+      "impdh",
+      "integraza-hiv",
+      "kanal-ca-pokrywy-robaka",
+      "kanal-cl-bramkowany-glutaminianem",
+      "kanal-m2",
+      "kapsyd-hiv",
+      "kinaza-ul97",
+      "ligaza-d-ala-d-ala",
+      "lipid-ii-d-ala-d-ala",
+      "mrna-ie2-cmv",
+      "neuraminidaza",
+      "ns3-4a-proteaza",
+      "ns5a",
+      "ns5b",
+      "odwrotna-transkryptaza",
+      "oksydoreduktaza-pirogronian-ferredoksyna",
+      "podjednostka-30s",
+      "podjednostka-50s",
+      "polimeraza-dna-hbv",
+      "polimeraza-dna-wirusowa",
+      "polimeraza-rna-bakteryjna",
+      "polimeraza-rna-wirusowa",
+      "proces-denaturacja-bialek-blon",
+      "proces-detoksykacja-hemu",
+      "proces-fosforylacja-oksydacyjna-robaka",
+      "proces-grupy-tiolowe-pasozyta",
+      "proces-kwas-pirazynowy-pratki",
+      "proces-odsloniecie-filarii",
+      "proces-redukcja-grupy-nitro",
+      "proces-replikacja-dna-pierwotniaka",
+      "proces-rodniki-z-nadtlenku",
+      "proces-synteza-fosfolipidow-pasozyta",
+      "proces-synteza-kwasow-mykolowych",
+      "proces-synteza-lipidow-blon-bakterii",
+      "proces-transport-substratow-grzyba",
+      "proces-uszkodzenie-dna-rodnikami",
+      "proces-wiazanie-bialek-swidrowca",
+      "proces-wnikanie-hsv",
+      "proteaza-hiv",
+      "proteaza-mpro-sars-cov-2",
+      "racemaza-alaninowa",
+      "receptor-gaba-robakow",
+      "receptor-nikotynowy-nicieni",
+      "reduktaza-dihydrofolianowa",
+      "sciana-komorkowa-peptydoglikan",
+      "syntaza-atp-pratkow",
+      "syntaza-beta-glukanu",
+      "syntaza-dihydropteroinianowa",
+      "syntaza-tymidylanowa",
+      "syntetaza-izoleucylo-trna",
+      "syntetaza-leucylo-trna",
+      "terminaza-cmv",
+      "topoizomeraza-iv",
+      "transferaza-fosfoenolopirogronianowa",
+      "transpeptydaza-pbp",
+      "vp1-pikornawirusow",
+      "vp37-ortopokswirusa",
+      "pd-1",
+      "proces-amebobojcze-swiatlo-jelita",
+      "proces-utlenianie-bialek-dna"
+     ],
+     "typ": null,
+     "otworz": "patogeny"
+    },
+    {
+     "id": "hs-nadnercza",
+     "nazwa": "nadnercza",
+     "cele": [
+      "3-beta-hsd",
+      "cyp11a1",
+      "cyp11b1",
+      "cyp11b2",
+      "cyp17a1",
+      "receptor-at1",
+      "receptor-mc2",
+      "receptor-nn",
+      "receptor-npr-a",
+      "hydroksylaza-tyrozyny"
+     ],
+     "typ": null,
+     "otworz": "nadnercza"
+    }
+   ]
+  },
+  {
+   "id": "serce",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Serce · układ przewodzący",
+   "krotko": "Serce",
+   "svg": "svg/serce.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Rozrusznik, przewodzenie, skurcz",
+    "p": "Kliknij węzeł SA, węzeł AV, pęczek Hisa albo mięsień. Każdy obszar zbiera kilka celów z atlasu: kanały, receptory i pompę.",
+    "lancuch": "Węzeł SA (prąd If, HCN) nadaje rytm → węzeł AV (kanały Ca²⁺ typu L) opóźnia przewodzenie → pęczek Hisa i włókna Purkinjego (szybki Na⁺) → kardiomiocyty: Ca²⁺ wyzwala skurcz, K⁺ repolaryzuje. Leki przeciwarytmiczne celują w kolejne ogniwa."
+   },
+   "quiz": "Gdzie w sercu działa {lek}?",
+   "kolejnosc": 2,
+   "hotspoty": [
+    {
+     "id": "serce-hs-0",
+     "nazwa": "mięsień sercowy (kardiomiocyty)",
+     "cele": [
+      "kanal-k-repolaryzacji",
+      "receptor-beta1",
+      "na-k-atpaza",
+      "kanal-ca-typu-l",
+      "kanal-na-pozny-prad",
+      "tiolaza-3-ketoacylo-coa"
+     ],
+     "typ": null,
+     "otworz": "synapsa-adrenergiczna"
+    },
+    {
+     "id": "serce-hs-1",
+     "nazwa": "pęczek Hisa i odnogi (układ przewodzący komór)",
+     "cele": [
+      "kanal-na-bramkowany-napieciem@antyarytmiczne"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "serce-hs-2",
+     "nazwa": "węzeł przedsionkowo-komorowy (AV)",
+     "cele": [
+      "kanal-ca-typu-l",
+      "receptor-a1",
+      "receptor-m2",
+      "receptor-beta1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "serce-hs-3",
+     "nazwa": "węzeł zatokowo-przedsionkowy (SA)",
+     "cele": [
+      "kanal-hcn",
+      "kanal-ca-typu-l",
+      "receptor-beta1",
+      "receptor-m2"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "nefron",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Nerka · nefron",
+   "krotko": "Nefron",
+   "svg": "svg/nefron.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Gdzie działają leki moczopędne?",
+    "p": "Kliknij odcinek nefronu, żeby zobaczyć jego transportery i leki.",
+    "lancuch": "Im wcześniej w nefronie lek blokuje wchłanianie Na⁺, tym więcej sodu dociera dalej, ale późniejsze odcinki część odzyskują. Pętlowe (NKCC2) działają najsilniej, tiazydy (NCC) słabiej, oszczędzające potas (ENaC, MR) najsłabiej, ale chronią K⁺."
+   },
+   "quiz": "W którym odcinku nefronu działa {lek}?",
+   "kolejnosc": 3,
+   "hotspoty": [
+    {
+     "id": "nefron-hs-0",
+     "nazwa": "cewka proksymalna",
+     "cele": [
+      "wegloanhydraza",
+      "sglt2",
+      "urat1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nefron-hs-1",
+     "nazwa": "kłębuszek i aparat przykłębuszkowy: filtracja, renina (aliskiren)",
+     "cele": [
+      "proces-osmoza-cewkowa",
+      "renina"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nefron-hs-2",
+     "nazwa": "pętla Henlego (gruba część ramienia wstępującego)",
+     "cele": [
+      "nkcc2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nefron-hs-3",
+     "nazwa": "kanalik dystalny",
+     "cele": [
+      "ncc"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nefron-hs-4",
+     "nazwa": "kanalik zbiorczy",
+     "cele": [
+      "enac",
+      "receptor-mineralokortykoidowy",
+      "receptor-v2"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "jama-ustna",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Jama ustna",
+   "krotko": "Jama ustna",
+   "svg": "svg/jama-ustna.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Leki oczami stomatologa",
+    "p": "Kliknij strukturę jamy ustnej. Zęby otwierają przekrój zęba z tkankami.",
+    "lancuch": "Śluzówka: suchość (działanie antycholinergiczne) → próchnica i kandydoza. Dziąsła: polekowy przerost. Wargi: opryszczka (HSV). Język: zaburzenia smaku. Ślinianki dojdą w kolejnej partii."
+   },
+   "quiz": "Gdzie w jamie ustnej widać działanie lub skutek uboczny: {lek}?",
+   "kolejnosc": 4,
+   "hotspoty": [
+    {
+     "id": "ju-hs-sluzowka",
+     "nazwa": "błona śluzowa jamy ustnej (suchość: ślinianki)",
+     "cele": [
+      "tk-sluzowka"
+     ],
+     "typ": "tkanka",
+     "otworz": "slinianki"
+    },
+    {
+     "id": "ju-hs-wargi",
+     "nazwa": "wargi (opryszczka)",
+     "cele": [
+      "proces-wnikanie-hsv",
+      "polimeraza-dna-wirusowa"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ju-hs-dziasla",
+     "nazwa": "dziąsła",
+     "cele": [
+      "tk-dziaslo"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    },
+    {
+     "id": "ju-hs-zeby",
+     "nazwa": "zęby",
+     "cele": [
+      "proces-mineralizacja-szkliwa"
+     ],
+     "typ": null,
+     "otworz": "zab"
+    },
+    {
+     "id": "ju-hs-jezyk",
+     "nazwa": "język i smak",
+     "cele": [
+      "tk-jezyk"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "zab",
+   "poziom": 3,
+   "rodzice": [
+    "jama-ustna"
+   ],
+   "tytul": "Ząb w przekroju",
+   "krotko": "Ząb",
+   "svg": "svg/zab.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Tkanki zęba i leki",
+    "p": "Kliknij tkankę zęba, żeby zobaczyć leki, które ją zmieniają, i co z tego wynika przy fotelu.",
+    "lancuch": "Szkliwo: fluor. Zębina: tetracykliny (przebarwienia). Miazga i nerw: znieczulenie miejscowe (NaV). Dziąsło i ozębna: polekowy przerost. Kość wyrostka: MRONJ. Naczynia: krwawienie po ekstrakcji."
+   },
+   "quiz": "Gdzie w zębie działa lub szkodzi {lek}?",
+   "kolejnosc": 5,
+   "hotspoty": [
+    {
+     "id": "zb-hs-kosc",
+     "nazwa": "kość wyrostka zębodołowego",
+     "cele": [
+      "tk-kosc"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    },
+    {
+     "id": "zb-hs-dziaslo",
+     "nazwa": "dziąsło i ozębna (przyzębie)",
+     "cele": [
+      "tk-dziaslo"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    },
+    {
+     "id": "zb-hs-zebina",
+     "nazwa": "zębina",
+     "cele": [
+      "tk-zebina"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    },
+    {
+     "id": "zb-hs-szkliwo",
+     "nazwa": "szkliwo",
+     "cele": [
+      "tk-szkliwo"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    },
+    {
+     "id": "zb-hs-miazga",
+     "nazwa": "miazga i nerw",
+     "cele": [
+      "tk-miazga"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    },
+    {
+     "id": "zb-hs-naczynia",
+     "nazwa": "naczynia (krwawienie po zabiegu)",
+     "cele": [
+      "tk-naczynia"
+     ],
+     "typ": "tkanka",
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "synapsa-adrenergiczna",
+   "poziom": 3,
+   "rodzice": [
+    "sciana-naczynia",
+    "serce"
+   ],
+   "tytul": "Synapsa adrenergiczna",
+   "krotko": "Synapsa adrenergiczna",
+   "svg": "svg/synapsa-adrenergiczna.svg",
+   "atrybucja": "wlasna",
+   "intro": {
+    "h": "Gdzie celują leki układu współczulnego?",
+    "p": "Kliknij element synapsy: enzym, transporter albo receptor. Zobaczysz leki, które w niego trafiają.",
+    "lancuch": "Synteza (tyrozyna → DOPA → dopamina → NA) → pęcherzyk (VMAT2) → uwalnianie → receptory α i β → koniec działania: wychwyt (NET) i rozkład (MAO, COMT)."
+   },
+   "quiz": "Gdzie w synapsie działa {lek}?",
+   "kolejnosc": 6,
+   "hotspoty": [
+    {
+     "id": "synapsa-adrenergiczna-hs-0",
+     "nazwa": "hydroksylaza tyrozyny",
+     "cele": [
+      "hydroksylaza-tyrozyny"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-1",
+     "nazwa": "dekarboksylaza DOPA",
+     "cele": [
+      "dekarboksylaza-aminokwasow-aromatycznych"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-2",
+     "nazwa": "VMAT2 (pęcherzykowy transporter monoamin)",
+     "cele": [
+      "vmat2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-3",
+     "nazwa": "uwalnianie NA z pęcherzyka",
+     "cele": [
+      "proces-uwalnianie-noradrenaliny"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-4",
+     "nazwa": "monoaminooksydaza A",
+     "cele": [
+      "mao-a"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-5",
+     "nazwa": "NET (wychwyt zwrotny NA)",
+     "cele": [
+      "net"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-6",
+     "nazwa": "receptor α₂ (presynaptyczny)",
+     "cele": [
+      "receptor-alfa2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-7",
+     "nazwa": "receptor α₁",
+     "cele": [
+      "receptor-alfa1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-8",
+     "nazwa": "receptor β₁",
+     "cele": [
+      "receptor-beta1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-9",
+     "nazwa": "receptor β₂",
+     "cele": [
+      "receptor-beta2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "synapsa-adrenergiczna-hs-10",
+     "nazwa": "katecholo-O-metylotransferaza",
+     "cele": [
+      "comt"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "patogeny",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Drobnoustroje i pasożyty",
+   "krotko": "Patogeny",
+   "svg": "svg/patogeny.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "W co celują leki przeciwdrobnoustrojowe?",
+    "p": "Kliknij drobnoustrój. Bakteria i HIV ze strzałką › mają przekrój ze strukturami, w które trafiają leki.",
+    "lancuch": "Toksyczność wybiórcza: lek trafia w strukturę, której człowiek nie ma (ściana peptydoglikanowa, rybosom 70S, ergosterol, odwrotna transkryptaza) albo która jest wyraźnie inna (DHFR bakterii, β-tubulina robaków). Im bardziej cel podobny do ludzkiego, tym więcej działań niepożądanych."
+   },
+   "quiz": "Na jaki drobnoustrój działa {lek}?",
+   "kolejnosc": 7,
+   "hotspoty": [
+    {
+     "id": "pg-hs-bakteria",
+     "nazwa": "bakteria (ściana, błony, rybosom, DNA)",
+     "cele": [
+      "arabinozylotransferaza",
+      "baktoprenol",
+      "beta-laktamazy",
+      "blona-cytoplazmatyczna-bakterii",
+      "blona-zewnetrzna-lps",
+      "czynnik-elongacyjny-ef-g",
+      "gyraza-dna",
+      "ligaza-d-ala-d-ala",
+      "lipid-ii-d-ala-d-ala",
+      "podjednostka-30s",
+      "podjednostka-50s",
+      "polimeraza-rna-bakteryjna",
+      "proces-kwas-pirazynowy-pratki",
+      "proces-synteza-kwasow-mykolowych",
+      "proces-synteza-lipidow-blon-bakterii",
+      "sciana-komorkowa-peptydoglikan",
+      "syntaza-atp-pratkow",
+      "syntaza-dihydropteroinianowa",
+      "reduktaza-dihydrofolianowa",
+      "syntetaza-izoleucylo-trna",
+      "topoizomeraza-iv",
+      "transferaza-fosfoenolopirogronianowa",
+      "transpeptydaza-pbp",
+      "racemaza-alaninowa",
+      "dna-drobnoustroju",
+      "proces-uszkodzenie-dna-rodnikami",
+      "proces-denaturacja-bialek-blon",
+      "proces-utlenianie-bialek-dna"
+     ],
+     "typ": null,
+     "otworz": "bakteria"
+    },
+    {
+     "id": "pg-hs-hiv",
+     "nazwa": "HIV (wirion w przekroju)",
+     "cele": [
+      "gp120-hiv",
+      "gp41-hiv",
+      "kapsyd-hiv",
+      "odwrotna-transkryptaza",
+      "integraza-hiv",
+      "proteaza-hiv",
+      "receptor-ccr5"
+     ],
+     "typ": null,
+     "otworz": "hiv"
+    },
+    {
+     "id": "pg-hs-grypa",
+     "nazwa": "wirus grypy",
+     "cele": [
+      "neuraminidaza",
+      "kanal-m2",
+      "endonukleaza-pa-grypy"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pg-hs-koronawirusy",
+     "nazwa": "SARS-CoV-2 i inne wirusy RNA (RSV, Ebola, pikornawirusy)",
+     "cele": [
+      "bialko-s-sars-cov-2",
+      "polimeraza-rna-wirusowa",
+      "proteaza-mpro-sars-cov-2",
+      "bialko-f-rsv",
+      "glikoproteina-ebola",
+      "vp1-pikornawirusow",
+      "impdh"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pg-hs-herpes",
+     "nazwa": "herpeswirusy (HSV, VZV, CMV) i inne wirusy DNA",
+     "cele": [
+      "polimeraza-dna-wirusowa",
+      "proces-wnikanie-hsv",
+      "kinaza-ul97",
+      "terminaza-cmv",
+      "mrna-ie2-cmv",
+      "vp37-ortopokswirusa"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pg-hs-hepatotropowe",
+     "nazwa": "wirusy zapalenia wątroby (HBV, HCV)",
+     "cele": [
+      "polimeraza-dna-hbv",
+      "ns3-4a-proteaza",
+      "ns5a",
+      "ns5b"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pg-hs-grzyby",
+     "nazwa": "grzyby (Candida, Aspergillus, dermatofity)",
+     "cele": [
+      "14-alfa-demetylaza",
+      "epoksydaza-skwalenowa",
+      "ergosterol-blona",
+      "syntaza-beta-glukanu",
+      "syntaza-tymidylanowa@flucytozyna",
+      "syntetaza-leucylo-trna",
+      "proces-transport-substratow-grzyba",
+      "beta-tubulina"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pg-hs-pierwotniaki",
+     "nazwa": "pierwotniaki (zarodziec, pełzak, Giardia, świdrowce)",
+     "cele": [
+      "cytochrom-bc1-zarodzca",
+      "dekarboksylaza-ornityny",
+      "oksydoreduktaza-pirogronian-ferredoksyna",
+      "proces-detoksykacja-hemu",
+      "proces-redukcja-grupy-nitro",
+      "proces-replikacja-dna-pierwotniaka",
+      "proces-rodniki-z-nadtlenku",
+      "proces-synteza-fosfolipidow-pasozyta",
+      "proces-grupy-tiolowe-pasozyta",
+      "proces-wiazanie-bialek-swidrowca",
+      "proces-amebobojcze-swiatlo-jelita",
+      "reduktaza-dihydrofolianowa",
+      "dna-drobnoustroju"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pg-hs-robaki",
+     "nazwa": "robaki (nicienie, tasiemce, przywry)",
+     "cele": [
+      "beta-tubulina",
+      "cholinesteraza-robaka",
+      "kanal-ca-pokrywy-robaka",
+      "kanal-cl-bramkowany-glutaminianem",
+      "proces-fosforylacja-oksydacyjna-robaka",
+      "proces-odsloniecie-filarii",
+      "receptor-gaba-robakow",
+      "receptor-nikotynowy-nicieni"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "bakteria",
+   "poziom": 3,
+   "rodzice": [
+    "patogeny"
+   ],
+   "tytul": "Bakteria w przekroju",
+   "krotko": "Bakteria",
+   "svg": "svg/bakteria.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Gdzie trafiają antybiotyki?",
+    "p": "Kliknij strukturę bakterii: ścianę, błonę, cytoplazmę, rybosomy albo nukleoid.",
+    "lancuch": "Ściana (β-laktamy, glikopeptydy) → błona (polimyksyny, daptomycyna) → cytoplazma: foliany (sulfonamidy + trimetoprim) → rybosom 30S (aminoglikozydy, tetracykliny) i 50S (makrolidy, linkozamidy, linezolid) → DNA: gyraza i topoizomeraza IV (fluorochinolony), polimeraza RNA (ryfampicyna)."
+   },
+   "quiz": "W którą strukturę bakterii trafia {lek}?",
+   "kolejnosc": 8,
+   "hotspoty": [
+    {
+     "id": "bk-hs-oslona",
+     "nazwa": "osłona: peptydoglikan (PBP), przestrzeń peryplazmatyczna, błona zewnętrzna G−",
+     "cele": [
+      "sciana-komorkowa-peptydoglikan",
+      "transpeptydaza-pbp",
+      "lipid-ii-d-ala-d-ala",
+      "beta-laktamazy",
+      "blona-zewnetrzna-lps",
+      "arabinozylotransferaza",
+      "proces-synteza-kwasow-mykolowych"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "bk-hs-blona",
+     "nazwa": "błona cytoplazmatyczna",
+     "cele": [
+      "blona-cytoplazmatyczna-bakterii",
+      "baktoprenol",
+      "syntaza-atp-pratkow",
+      "proces-synteza-lipidow-blon-bakterii",
+      "proces-denaturacja-bialek-blon"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "bk-hs-cytoplazma",
+     "nazwa": "cytoplazma: synteza folianów i prekursorów peptydoglikanu",
+     "cele": [
+      "syntaza-dihydropteroinianowa",
+      "reduktaza-dihydrofolianowa",
+      "transferaza-fosfoenolopirogronianowa",
+      "racemaza-alaninowa",
+      "ligaza-d-ala-d-ala",
+      "proces-kwas-pirazynowy-pratki",
+      "proces-utlenianie-bialek-dna"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "bk-hs-rybosomy",
+     "nazwa": "rybosomy 70S (30S + 50S)",
+     "cele": [
+      "podjednostka-30s",
+      "podjednostka-50s",
+      "czynnik-elongacyjny-ef-g",
+      "syntetaza-izoleucylo-trna"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "bk-hs-dna",
+     "nazwa": "nukleoid (DNA bakterii)",
+     "cele": [
+      "gyraza-dna",
+      "topoizomeraza-iv",
+      "polimeraza-rna-bakteryjna",
+      "dna-drobnoustroju",
+      "proces-uszkodzenie-dna-rodnikami"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "hiv",
+   "poziom": 3,
+   "rodzice": [
+    "patogeny"
+   ],
+   "tytul": "Wirion HIV",
+   "krotko": "HIV",
+   "svg": "svg/hiv.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Cykl HIV i leki",
+    "p": "Kliknij element wirionu, żeby zobaczyć leki blokujące ten etap.",
+    "lancuch": "Przyłączenie (gp120 → CD4 + CCR5: marawirok) → fuzja (gp41: enfuwirtyd) → odwrotna transkrypcja (NRTI, NNRTI) → integracja (INSTI) → dojrzewanie (inhibitory proteazy) i kapsyd (lenakapawir)."
+   },
+   "quiz": "Który etap cyklu HIV blokuje {lek}?",
+   "kolejnosc": 9,
+   "hotspoty": [
+    {
+     "id": "hv-hs-gp41",
+     "nazwa": "gp41: fuzja otoczki z błoną komórki",
+     "cele": [
+      "gp41-hiv"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hv-hs-gp120",
+     "nazwa": "gp120: przyłączanie do CD4 i koreceptora CCR5",
+     "cele": [
+      "gp120-hiv",
+      "receptor-ccr5",
+      "receptor-cd4"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hv-hs-kapsyd",
+     "nazwa": "kapsyd (p24) i dojrzewanie wirionu (proteaza)",
+     "cele": [
+      "kapsyd-hiv",
+      "proteaza-hiv"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hv-hs-rna",
+     "nazwa": "RNA wirusa z odwrotną transkryptazą i integrazą",
+     "cele": [
+      "odwrotna-transkryptaza",
+      "integraza-hiv"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "mozg",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Mózg · przekroje",
+   "krotko": "Mózg",
+   "svg": "svg/mozg.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Gdzie w OUN działa lek?",
+    "p": "Lewy obraz: przekrój strzałkowy (kora, podwzgórze, przysadka, pień i rdzeń). Prawy: przekrój czołowy (jądra podstawy, wzgórze, hipokamp). Obszary ze strzałką › otwierają synapsę.",
+    "lancuch": "Ten sam receptor w różnych miejscach daje różne efekty: D₂ w prążkowiu (objawy pozapiramidowe), w układzie mezolimbicznym (działanie przeciwpsychotyczne), w przysadce (hiperprolaktynemia) i w strefie chemowrażliwej (działanie przeciwwymiotne)."
+   },
+   "quiz": "W której części mózgu działa {lek}?",
+   "kolejnosc": 10,
+   "hotspoty": [
+    {
+     "id": "mz-hs-kora",
+     "nazwa": "kora mózgu",
+     "cele": [
+      "receptor-nmda",
+      "receptor-ampa",
+      "receptor-kainowy",
+      "receptor-5ht2a",
+      "receptor-d4",
+      "receptor-cb1",
+      "kanal-k-dwuporowy",
+      "kanal-k-kcnq",
+      "gsk-3beta",
+      "monofosfataza-inozytolu",
+      "receptor-sigma"
+     ],
+     "typ": null,
+     "otworz": "synapsa-gaba"
+    },
+    {
+     "id": "mz-hs-podwzgorze",
+     "nazwa": "podwzgórze: sen i czuwanie, gorączka, łaknienie",
+     "cele": [
+      "receptor-h1@oun",
+      "receptor-mt1",
+      "receptor-mt2",
+      "receptor-ox1",
+      "receptor-ox2",
+      "cox-2",
+      "receptor-mc4",
+      "receptor-mc3",
+      "receptor-leptynowy",
+      "receptor-nk3",
+      "receptor-glp1",
+      "receptor-5ht2c"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "mz-hs-przysadka",
+     "nazwa": "przysadka",
+     "cele": [
+      "receptor-gnrh",
+      "receptor-sst",
+      "receptor-trh",
+      "receptor-ghrh",
+      "receptor-crh",
+      "receptor-greliny",
+      "receptor-d2@agonisci"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "mz-hs-pien",
+     "nazwa": "pień mózgu i rdzeń kręgowy: ból, wymioty, kaszel, napięcie mięśni",
+     "cele": [
+      "receptor-mu-opioidowy@oun",
+      "receptor-kappa-opioidowy",
+      "receptor-delta-opioidowy",
+      "proces-osrodek-kaszlu",
+      "receptor-imidazolinowy-i1",
+      "receptor-alfa2",
+      "receptor-5ht3",
+      "receptor-nk1",
+      "receptor-amylinowy",
+      "kanal-ca-typu-n",
+      "receptor-gaba-b",
+      "proces-osrodkowe-zmniejszenie-napiecia-miesni"
+     ],
+     "typ": null,
+     "otworz": "synapsa-serotoninergiczna"
+    },
+    {
+     "id": "mz-hs-jadra-podstawy",
+     "nazwa": "jądra podstawy i istota czarna (układ pozapiramidowy, nagroda)",
+     "cele": [
+      "receptor-d2",
+      "receptor-d1",
+      "receptor-d3",
+      "receptor-a2a",
+      "receptor-m1@oun",
+      "receptor-nikotynowy-alfa4beta2"
+     ],
+     "typ": null,
+     "otworz": "synapsa-dopaminergiczna"
+    },
+    {
+     "id": "mz-hs-wzgorze",
+     "nazwa": "wzgórze (pętla wzgórzowo-korowa)",
+     "cele": [
+      "kanal-ca-typu-t"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "mz-hs-hipokamp",
+     "nazwa": "hipokamp: pamięć (choroba Alzheimera)",
+     "cele": [
+      "ache@oun",
+      "amyloid-beta"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "synapsa-dopaminergiczna",
+   "poziom": 3,
+   "rodzice": [
+    "mozg"
+   ],
+   "tytul": "Synapsa dopaminergiczna",
+   "krotko": "Synapsa DA",
+   "svg": "svg/synapsa-dopaminergiczna.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Choroba Parkinsona, psychozy, ADHD",
+    "p": "Kliknij enzym, transporter albo receptor synapsy dopaminergicznej.",
+    "lancuch": "Tyrozyna → L-DOPA (hydroksylaza tyrozyny) → dopamina (dekarboksylaza DOPA) → pęcherzyk (VMAT2) → receptory D₁ i D₂ → koniec działania: wychwyt (DAT), rozkład (MAO-B, COMT). Parkinson: dodajemy DA (lewodopa + karbidopa) lub hamujemy jej rozkład. Psychoza: blokujemy D₂."
+   },
+   "quiz": "Gdzie w synapsie dopaminergicznej działa {lek}?",
+   "kolejnosc": 11,
+   "hotspoty": [
+    {
+     "id": "sd-hs-th",
+     "nazwa": "hydroksylaza tyrozyny (tyrozyna → L-DOPA)",
+     "cele": [
+      "hydroksylaza-tyrozyny"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-ddc",
+     "nazwa": "dekarboksylaza DOPA (L-DOPA → dopamina)",
+     "cele": [
+      "dekarboksylaza-aminokwasow-aromatycznych"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-auto",
+     "nazwa": "autoreceptor D₂ (presynaptyczny)",
+     "cele": [
+      "receptor-d2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-d1",
+     "nazwa": "receptor D₁ (postsynaptyczny)",
+     "cele": [
+      "receptor-d1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-comt",
+     "nazwa": "COMT (rozkład dopaminy i lewodopy)",
+     "cele": [
+      "comt"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-vmat2",
+     "nazwa": "pęcherzyki z VMAT2",
+     "cele": [
+      "vmat2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-mao",
+     "nazwa": "MAO-B (mitochondrium)",
+     "cele": [
+      "mao-b"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-dat",
+     "nazwa": "DAT (wychwyt zwrotny dopaminy)",
+     "cele": [
+      "dat"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sd-hs-d2",
+     "nazwa": "receptory D₂ i D₃ (postsynaptyczne)",
+     "cele": [
+      "receptor-d2",
+      "receptor-d3"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "synapsa-serotoninergiczna",
+   "poziom": 3,
+   "rodzice": [
+    "mozg"
+   ],
+   "tytul": "Synapsa serotoninergiczna",
+   "krotko": "Synapsa 5-HT",
+   "svg": "svg/synapsa-serotoninergiczna.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Depresja, lęk, wymioty",
+    "p": "Kliknij element synapsy serotoninergicznej.",
+    "lancuch": "Tryptofan → 5-HTP (hydroksylaza tryptofanu) → serotonina (AADC) → pęcherzyk (VMAT2) → receptory 5-HT (5-HT₃ to kanał jonowy, reszta to GPCR) → koniec działania: wychwyt (SERT, cel SSRI) i rozkład (MAO-A). SSRI + IMAO = ryzyko zespołu serotoninowego."
+   },
+   "quiz": "Gdzie w synapsie serotoninergicznej działa {lek}?",
+   "kolejnosc": 12,
+   "hotspoty": [
+    {
+     "id": "ss-hs-tph",
+     "nazwa": "hydroksylaza tryptofanu (tryptofan → 5-HTP)",
+     "cele": [
+      "hydroksylaza-tryptofanu"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-ddc",
+     "nazwa": "dekarboksylaza L-aminokwasów aromatycznych (5-HTP → 5-HT)",
+     "cele": [
+      "dekarboksylaza-aminokwasow-aromatycznych"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-auto",
+     "nazwa": "autoreceptor 5-HT₁A",
+     "cele": [
+      "receptor-5ht1a"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-r2",
+     "nazwa": "receptory 5-HT₂A i 5-HT₂C",
+     "cele": [
+      "receptor-5ht2a",
+      "receptor-5ht2c"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-vmat2",
+     "nazwa": "pęcherzyki z VMAT2",
+     "cele": [
+      "vmat2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-mao",
+     "nazwa": "MAO-A (mitochondrium)",
+     "cele": [
+      "mao-a"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-sert",
+     "nazwa": "SERT (wychwyt zwrotny serotoniny)",
+     "cele": [
+      "sert"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-r1",
+     "nazwa": "receptory 5-HT₁A, 5-HT₄, 5-HT₇ (postsynaptyczne)",
+     "cele": [
+      "receptor-5ht1a",
+      "receptor-5ht4",
+      "receptor-5ht7"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ss-hs-r3",
+     "nazwa": "receptor 5-HT₃ (kanał jonowy)",
+     "cele": [
+      "receptor-5ht3"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "synapsa-gaba",
+   "poziom": 3,
+   "rodzice": [
+    "mozg"
+   ],
+   "tytul": "Synapsa GABA-ergiczna",
+   "krotko": "Synapsa GABA",
+   "svg": "svg/synapsa-gaba.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Padaczka, lęk, sen, znieczulenie",
+    "p": "Kliknij kanał, transporter, enzym albo receptor. Tu są też cele leków przeciwpadaczkowych na zakończeniu presynaptycznym.",
+    "lancuch": "Glutaminian → GABA (GAD) → pęcherzyk (SV2A: lewetyracetam) → receptor GABA-A (kanał Cl⁻: benzodiazepiny ↑częstość, barbiturany ↑czas otwarcia) i GABA-B (baklofen) → koniec: wychwyt (GAT-1: tiagabina), rozkład (transaminaza GABA: wigabatryna). Presynaptycznie hamujemy pobudzenie: kanał Na⁺ i Ca²⁺ (α₂δ)."
+   },
+   "quiz": "Gdzie w synapsie GABA-ergicznej działa {lek}?",
+   "kolejnosc": 13,
+   "hotspoty": [
+    {
+     "id": "sg-hs-gad",
+     "nazwa": "dekarboksylaza kwasu glutaminowego (glutaminian → GABA)",
+     "cele": [
+      "dekarboksylaza-kwasu-glutaminowego"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-nav",
+     "nazwa": "kanał Na⁺ bramkowany napięciem (leki przeciwpadaczkowe i inne ośrodkowe)",
+     "cele": [
+      "kanal-na-bramkowany-napieciem@osrodkowe"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-ca",
+     "nazwa": "kanał Ca²⁺ zakończenia presynaptycznego (podjednostka α₂δ)",
+     "cele": [
+      "kanal-ca-alfa2-delta",
+      "kanal-ca-aktywowany-wysokim-napieciem"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-gabab",
+     "nazwa": "receptor GABA-B (presynaptyczny i postsynaptyczny)",
+     "cele": [
+      "receptor-gaba-b"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-sv2a",
+     "nazwa": "pęcherzyki synaptyczne (SV2A)",
+     "cele": [
+      "sv2a"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-gabat",
+     "nazwa": "transaminaza GABA (mitochondrium)",
+     "cele": [
+      "transaminaza-gaba"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-gat",
+     "nazwa": "GAT-1 (wychwyt zwrotny GABA)",
+     "cele": [
+      "gat-1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sg-hs-gabaa",
+     "nazwa": "receptor GABA-A (kanał Cl⁻)",
+     "cele": [
+      "receptor-gaba-a"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "zoladek",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Żołądek · błona śluzowa i komórki gruczołów",
+   "krotko": "Żołądek",
+   "svg": "svg/zoladek.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Kwas solny i ochrona śluzówki",
+    "p": "Od lewej: dół żołądkowy z nabłonkiem, komórka główna, komórka okładzinowa i komórka śluzowa. Kliknij komórkę albo jej część.",
+    "lancuch": "Histamina (H₂), acetylocholina (M₃) i gastryna pobudzają komórkę okładzinową → pompa protonowa wydziela H⁺ do kanalików → HCl. Prostaglandyny (EP₃) hamują wydzielanie i pobudzają śluz i HCO₃⁻. IPP blokują ostatni etap, więc działają najsilniej; NLPZ hamują COX-1 → mniej prostaglandyn → wrzody."
+   },
+   "quiz": "Gdzie w błonie śluzowej żołądka działa {lek}?",
+   "kolejnosc": 14,
+   "hotspoty": [
+    {
+     "id": "zo-hs-powierzchnia",
+     "nazwa": "nabłonek powierzchniowy i światło żołądka",
+     "cele": [
+      "proces-zobojetnianie-hcl",
+      "proces-oslona-sluzowki",
+      "proces-bariera-ochronna-sluzowki",
+      "proces-napiecie-powierzchniowe-gazow"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "zo-hs-sluzowa",
+     "nazwa": "komórka śluzowa: śluz i wodorowęglany (ochrona przez prostaglandyny)",
+     "cele": [
+      "receptor-ep@mizoprostol",
+      "cox-1@-paracetamol+metamizol+kwasy-omega-3+ikozapent-etylu"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "zo-hs-okladzinowa",
+     "nazwa": "komórka okładzinowa: receptory pobudzające i hamujące wydzielanie HCl",
+     "cele": [
+      "receptor-h2",
+      "receptor-m3@atropina+butylobromek-hioscyny",
+      "receptor-m1@pirenzepina",
+      "receptor-ep3"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "zo-hs-pompa",
+     "nazwa": "kanaliki wydzielnicze z pompą protonową (H⁺/K⁺-ATPaza)",
+     "cele": [
+      "pompa-protonowa"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "zo-hs-glowna",
+     "nazwa": "komórka główna: pepsynogen i lipaza żołądkowa",
+     "cele": [
+      "lipaza-trzustkowa"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "jelito",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Jelito · kosmki i perystaltyka",
+   "krotko": "Jelito",
+   "svg": "svg/jelito.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Wchłanianie, zapalenie, motoryka",
+    "p": "Kosmki jelitowe: światło, rąbek szczoteczkowy, enterocyt i blaszka właściwa. Po prawej odcinek jelita w skurczu perystaltycznym.",
+    "lancuch": "Lek w świetle (osmotyczne, wiążące, orlistat) → rąbek szczoteczkowy (α-glukozydaza, NPC1L1) → enterocyt (CYP3A4 i P-gp: pierwsze przejście) → blaszka właściwa (zapalenie w NChZJ) → mięśniówka i sploty (M₃, μ, 5-HT₄: zaparcia i biegunki)."
+   },
+   "quiz": "Gdzie w jelicie działa {lek}?",
+   "kolejnosc": 15,
+   "hotspoty": [
+    {
+     "id": "je-hs-swiatlo",
+     "nazwa": "światło jelita: leki działające miejscowo",
+     "cele": [
+      "proces-osmoza-w-swietle-jelita",
+      "proces-adsorpcja-w-swietle-jelita",
+      "proces-wiazanie-kwasow-zolciowych",
+      "lipaza-trzustkowa",
+      "proces-napiecie-powierzchniowe-gazow",
+      "proces-detoksykacja-amoniaku@laktuloza+laktitol",
+      "proces-amebobojcze-swiatlo-jelita",
+      "proces-wiazanie-fosforanow",
+      "proces-wiazanie-potasu-w-jelicie",
+      "proces-zwiekszenie-masy-stolca",
+      "proces-zmiekczanie-mas-kalowych",
+      "proces-substytucja-enzymow-trawiennych"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "je-hs-rabek",
+     "nazwa": "rąbek szczoteczkowy: enzymy i transportery błony szczytowej",
+     "cele": [
+      "alfa-glukozydaza",
+      "enkefalinaza",
+      "npc1l1",
+      "sglt1",
+      "ibat",
+      "nhe3",
+      "cftr@krofelemer",
+      "kanal-clc-2",
+      "cyklaza-guanylanowa-c"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "je-hs-enterocyt",
+     "nazwa": "enterocyt: wchłanianie i metabolizm pierwszego przejścia",
+     "cele": [
+      "mtp",
+      "cyp3a4",
+      "glikoproteina-p",
+      "proces-wchlanianie-zelaza",
+      "proces-wchlanianie-miedzi",
+      "receptor-vdr@-kalcypotriol+takalcytol",
+      "proces-podaz-wapnia",
+      "receptor-pxr",
+      "receptor-fxr",
+      "receptor-glp2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "je-hs-blaszka",
+     "nazwa": "blaszka właściwa: zapalenie (nieswoiste zapalenia jelit)",
+     "cele": [
+      "receptor-glikokortykosteroidowy@-fludrokortyzon+mifepryston+wamorolon",
+      "nf-kb",
+      "proces-przeciwzapalne-5-asa",
+      "tnf-alfa@-benzydamina+pentoksyfilina+etanercept",
+      "integryna-alfa4beta7",
+      "il-23",
+      "il-12",
+      "proces-synteza-puryn@azatiopryna+merkaptopuryna",
+      "jak1@tofacytynib+upadacytynib"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "je-hs-motoryka",
+     "nazwa": "mięśniówka i sploty śródścienne: perystaltyka",
+     "cele": [
+      "receptor-m3@atropina+butylobromek-hioscyny+betanechol",
+      "receptor-mu-opioidowy@-bupropion-z-naltreksonem+samidorfan+tianeptyna+olicerydyna",
+      "receptor-delta-opioidowy",
+      "receptor-5ht4",
+      "receptor-5ht3@-mirtazapina+wortioksetyna",
+      "receptor-motylinowy",
+      "receptor-d2@metoklopramid+domperydon+itopryd",
+      "pde4@drotaweryna",
+      "pde@papaweryna",
+      "kanal-na-bramkowany-napieciem@mebeweryna",
+      "proces-draznienie-sluzowki-jelita",
+      "receptor-sst"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "watroba",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Wątroba · zrazik",
+   "krotko": "Wątroba",
+   "svg": "svg/watroba.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Metabolizm i pierwsze przejście",
+    "p": "Zrazik wątrobowy: płytki hepatocytów, zatoki z krwią z żyły wrotnej i drogi żółciowe. Hepatocyty › otwierają komórkę.",
+    "lancuch": "Krew z jelit (żyła wrotna) → zatoki → hepatocyt: faza I (CYP450) i faza II (UGT, glutation) → metabolity do żółci lub krwi. Induktory CYP (ryfampicyna, karbamazepina) przyspieszają ten proces, inhibitory (klarytromycyna, azole) go zwalniają: stąd interakcje."
+   },
+   "quiz": "Gdzie w wątrobie działa {lek}?",
+   "kolejnosc": 16,
+   "hotspoty": [
+    {
+     "id": "wa-hs-hepatocyty",
+     "nazwa": "hepatocyty (płytki wątrobowe)",
+     "cele": [
+      "cyp3a4",
+      "cyp2d6",
+      "cyp2c9",
+      "cyp2c19",
+      "cyp1a2",
+      "cyp2e1",
+      "udp-glukuronylotransferaza"
+     ],
+     "typ": null,
+     "otworz": "hepatocyt"
+    },
+    {
+     "id": "wa-hs-zatoki",
+     "nazwa": "zatoki i żyła wrotna: krew z jelit (efekt pierwszego przejścia)",
+     "cele": [
+      "ntcp",
+      "proces-detoksykacja-amoniaku@ornityna+fenylomaslan-glicerolu"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "wa-hs-zolc",
+     "nazwa": "drogi żółciowe",
+     "cele": [
+      "proces-wydzielanie-cholesterolu-do-zolci",
+      "receptor-fxr"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "hepatocyt",
+   "poziom": 3,
+   "rodzice": [
+    "watroba"
+   ],
+   "tytul": "Hepatocyt",
+   "krotko": "Hepatocyt",
+   "svg": "svg/hepatocyt.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Co robi hepatocyt z lekami i lipidami?",
+    "p": "Kliknij organellę: błonę, jądro, siateczkę gładką lub szorstką, mitochondria albo cytoplazmę.",
+    "lancuch": "Siateczka gładka: CYP450, UGT i reduktaza HMG-CoA (statyny). Siateczka szorstka: synteza czynników II, VII, IX, X (VKORC1: warfaryna) i apoB. Jądro: PPAR-α (fibraty). Cytoplazma: glutation wiąże NAPQI z paracetamolu (antidotum: acetylocysteina). Błona: receptor insulinowy, PCSK9 i receptor LDL."
+   },
+   "quiz": "Gdzie w hepatocycie działa {lek}?",
+   "kolejnosc": 17,
+   "hotspoty": [
+    {
+     "id": "hc-hs-cytoplazma",
+     "nazwa": "cytoplazma: glutation, NAPQI, enzymy",
+     "cele": [
+      "proces-synteza-glutationu",
+      "proces-detoksykacja-napqi",
+      "proces-odtwarzanie-glutationu",
+      "liaza-atp-cytrynianowa",
+      "oksydaza-ksantynowa"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hc-hs-blona",
+     "nazwa": "błona komórkowa: receptory hormonów i receptor LDL",
+     "cele": [
+      "receptor-insulinowy",
+      "proces-sygnalizacja-insulinowa",
+      "receptor-glukagonowy",
+      "pcsk9",
+      "ntcp",
+      "receptor-ifnar@-interferon-beta",
+      "receptor-il-6",
+      "receptor-gh",
+      "glikoproteina-p"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hc-hs-jadro",
+     "nazwa": "jądro: receptory jądrowe",
+     "cele": [
+      "receptor-ppar-alfa@-muraglitazar+tezaglitazar",
+      "receptor-hormonow-tarczycy",
+      "receptor-pxr",
+      "receptor-fxr"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hc-hs-ser",
+     "nazwa": "siateczka gładka: CYP450, UGT, reduktaza HMG-CoA",
+     "cele": [
+      "cyp3a4",
+      "cyp2d6",
+      "cyp2c9",
+      "cyp2c19",
+      "cyp1a2",
+      "cyp2e1",
+      "udp-glukuronylotransferaza",
+      "hmg-coa-reduktaza",
+      "dejodynaza"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hc-hs-rer",
+     "nazwa": "siateczka szorstka: synteza białek (czynniki krzepnięcia, apoB)",
+     "cele": [
+      "vkorc1",
+      "gamma-glutamylokarboksylaza",
+      "proces-karboksylacja-gamma",
+      "apob-100",
+      "mtp",
+      "proces-wydzielanie-vldl",
+      "dgat2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "hc-hs-mito",
+     "nazwa": "mitochondria: energetyka komórki",
+     "cele": [
+      "ampk",
+      "dehydrogenaza-aldehydowa",
+      "karboksylazy-biotynozalezne",
+      "proces-synteza-hemu",
+      "dehydrogenaza-pirogronianowa",
+      "dehydrogenazy-nad"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "krzepniecie",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Krew · krzepnięcie",
+   "krotko": "Krzepnięcie",
+   "svg": "svg/krzepniecie.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Płytki, kaskada, fibrynoliza",
+    "p": "Uszkodzone naczynie z czopem: płytki krwi, skrzep z włóknika, erytrocyty i ściana naczynia.",
+    "lancuch": "Uszkodzenie ściany → adhezja płytek (vWF) → aktywacja: TXA₂ (COX-1: ASA), ADP (P2Y₁₂: klopidogrel), trombina (PAR-1) → agregacja (GP IIb/IIIa) → kaskada: Xa → trombina → włóknik (heparyny przez antytrombinę, NOAC bezpośrednio) → fibrynoliza: plazminogen → plazmina (alteplaza; kwas traneksamowy ją hamuje)."
+   },
+   "quiz": "Gdzie w hemostazie działa {lek}?",
+   "kolejnosc": 18,
+   "hotspoty": [
+    {
+     "id": "kr-hs-sciana",
+     "nazwa": "ściana naczynia i śródbłonek",
+     "cele": [
+      "proces-hemostaza-naczyniowa",
+      "czynnik-von-willebranda",
+      "receptor-v2@-tolwaptan+koniwaptan"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "kr-hs-erytrocyty",
+     "nazwa": "erytrocyty i erytropoeza (niedokrwistości)",
+     "cele": [
+      "proces-synteza-hemoglobiny",
+      "proces-synteza-hemu",
+      "syntaza-metioniny",
+      "proces-metabolizm-jednoweglowy",
+      "receptor-epo"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "kr-hs-skrzep",
+     "nazwa": "skrzep: kaskada krzepnięcia i fibrynoliza",
+     "cele": [
+      "trombina",
+      "czynnik-xa",
+      "antytrombina",
+      "proces-tenaza",
+      "plazminogen",
+      "plazmina",
+      "proces-neutralizacja-antykoagulantu",
+      "proces-uzupelnienie-czynnikow-ii-vii-ix-x"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "kr-hs-plytki",
+     "nazwa": "płytki krwi: agregacja",
+     "cele": [
+      "receptor-p2y12",
+      "receptor-gp-iib-iiia",
+      "cox-1@kwas-acetylosalicylowy",
+      "syntaza-tromboksanu",
+      "receptor-par-1",
+      "pde3@cylostazol",
+      "pde@dipirydamol",
+      "ent1",
+      "receptor-ip",
+      "receptor-tp"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "sciana-naczynia",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Naczynie · warstwy ściany",
+   "krotko": "Ściana naczynia",
+   "svg": "svg/sciana-naczynia.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Skurcz i rozkurcz naczyń",
+    "p": "Warstwy tętnicy rozsunięte od góry: śródbłonek, błona wewnętrzna z blaszką sprężystą, mięśnie gładkie, przydanka z nerwami.",
+    "lancuch": "Śródbłonek wytwarza NO (bradykinina, ACh) → sGC w mięśniu gładkim → cGMP → rozkurcz (azotany, PDE5). Skurcz: Ca²⁺ przez kanały L (blokery kanału Ca), angiotensyna II (AT₁; ACE w śródbłonku), endotelina (ETA), NA z nerwów przydanki (α₁)."
+   },
+   "quiz": "Gdzie w ścianie naczynia działa {lek}?",
+   "kolejnosc": 19,
+   "hotspoty": [
+    {
+     "id": "na-hs-przydanka",
+     "nazwa": "przydanka: włókna współczulne",
+     "cele": [
+      "proces-uwalnianie-noradrenaliny"
+     ],
+     "typ": null,
+     "otworz": "synapsa-adrenergiczna"
+    },
+    {
+     "id": "na-hs-media",
+     "nazwa": "błona środkowa: mięśnie gładkie (skurcz i rozkurcz)",
+     "cele": [
+      "kanal-ca-typu-l@-propafenon",
+      "kanal-k-atp@minoksydyl+nikorandyl+lewozymendan",
+      "cyklaza-guanylanowa-rozpuszczalna",
+      "pde5",
+      "pde3@-teofilina",
+      "pde@-teofilina+aminofilina+doksofilina",
+      "receptor-alfa1@fenylefryna+noradrenalina+adrenalina+adrenalina-w-znieczuleniu-miejscowym+midodryna+ksylometazolina+nafazolina+oksymetazolina+prazosyna+doksazosyna+terazosyna+urapidyl+fentolamina+fenoksybenzamina+karwedylol+labetalol",
+      "receptor-at1",
+      "receptor-eta",
+      "receptor-ip",
+      "receptor-ep@-mizoprostol+dinoproston",
+      "receptor-tp",
+      "receptor-v1a",
+      "receptor-5ht1b",
+      "receptor-cgrp",
+      "receptor-a2a@-istradefilina+preladenant+tozadenant",
+      "proces-bezposredni-rozkurcz-naczyn",
+      "receptor-npr-a"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "na-hs-intima",
+     "nazwa": "błona wewnętrzna: miażdżyca i restenoza",
+     "cele": [
+      "lp-pla2",
+      "mtor"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "na-hs-srodblonek",
+     "nazwa": "śródbłonek: NO, bradykinina, ACE",
+     "cele": [
+      "ace",
+      "receptor-etb",
+      "nos",
+      "receptor-b2",
+      "kalikreina",
+      "neprylizyna",
+      "receptor-vegfr",
+      "proces-ochrona-srodblonka",
+      "proces-przepuszczalnosc-mikrokrazenia",
+      "receptor-h1@histamina"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "pluca",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Płuca · oskrzele i pęcherzyki",
+   "krotko": "Płuca",
+   "svg": "svg/pluca.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Astma, POChP, nadciśnienie płucne",
+    "p": "Od lewej: zdrowe oskrzele, oskrzele w zapaleniu, oskrzelik z pęcherzykami i naczyniami.",
+    "lancuch": "Skurcz oskrzela: M₃ (ACh), leukotrieny (CysLT₁) → rozkurcz: β₂-mimetyki, cholinolityki, PDE. Zapalenie: GKS, przeciwciała anty-IgE i anty-IL-5. Pęcherzyki: surfaktant, włóknienie (pirfenidon, nintedanib). Naczynia płucne: endotelina, prostacyklina, NO/PDE5."
+   },
+   "quiz": "Gdzie w płucach działa {lek}?",
+   "kolejnosc": 20,
+   "hotspoty": [
+    {
+     "id": "pl-hs-miesniowka",
+     "nazwa": "mięśniówka gładka oskrzela",
+     "cele": [
+      "receptor-beta2",
+      "receptor-m3@ipratropium+oksytropium+tiotropium+aklidynium+glikopironium+umeklidynium+rewefenacyna+atropina+metacholina",
+      "receptor-cyslt1",
+      "pde@teofilina+aminofilina+doksofilina",
+      "receptor-adenozynowy",
+      "receptor-a2b"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pl-hs-nablonek",
+     "nazwa": "nabłonek i śluz (transport śluzowo-rzęskowy)",
+     "cele": [
+      "proces-klirens-sluzowo-rzeskowy",
+      "proces-wiazania-disiarczkowe-sluzu",
+      "proces-dna-w-wydzielinie",
+      "proces-aktyna-w-wydzielinie@-alfa-chymotrypsyna",
+      "proces-uwodnienie-wydzieliny",
+      "cftr@-krofelemer+bialczan-taniny",
+      "proces-przewodzenie-we-wloknach-c",
+      "proces-odruch-zoladkowo-oskrzelowy"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pl-hs-zapalenie",
+     "nazwa": "zapalenie oskrzeli (astma, POChP)",
+     "cele": [
+      "receptor-glikokortykosteroidowy@-fludrokortyzon+mifepryston+wamorolon",
+      "il-5",
+      "receptor-il-5",
+      "ige",
+      "receptor-il-4-alfa",
+      "il-13",
+      "tslp",
+      "5-lox@-mesalazyna",
+      "pde4@roflumilast",
+      "proces-degranulacja-mastocytow",
+      "hdac2",
+      "receptor-paf"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pl-hs-pecherzyki",
+     "nazwa": "pęcherzyki płucne i śródmiąższ (włóknienie)",
+     "cele": [
+      "proces-surfaktant-pecherzykowy",
+      "proces-sygnalizacja-tgf-beta",
+      "receptor-pdgfr",
+      "receptor-fgfr"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "pl-hs-naczynia",
+     "nazwa": "naczynia płucne (nadciśnienie płucne)",
+     "cele": [
+      "receptor-eta@-sparsentan",
+      "receptor-etb",
+      "receptor-ip",
+      "pde5@-awanafil+wardenafil",
+      "cyklaza-guanylanowa-rozpuszczalna@riocyguat+tlenek-azotu-wziewny",
+      "proces-sygnalizacja-aktywin"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "trzustka",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Trzustka · wyspa Langerhansa",
+   "krotko": "Trzustka",
+   "svg": "svg/trzustka.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Insulina i leki przeciwcukrzycowe",
+    "p": "Środek: wyspa Langerhansa z komórkami β i naczyniami. Dookoła: pęcherzyki części zewnątrzwydzielniczej.",
+    "lancuch": "Glukoza → ATP w komórce β → zamknięcie kanału K-ATP → depolaryzacja → Ca²⁺ → wydzielanie insuliny. Pochodne sulfonylomocznika i glinidy zamykają K-ATP bez glukozy (ryzyko hipoglikemii). GLP-1 wzmacnia wydzielanie zależne od glukozy; DPP-4 rozkłada GLP-1, więc gliptyny przedłużają jego działanie."
+   },
+   "quiz": "Gdzie w trzustce działa {lek}?",
+   "kolejnosc": 21,
+   "hotspoty": [
+    {
+     "id": "tr-hs-egzokrynna",
+     "nazwa": "część zewnątrzwydzielnicza: pęcherzyki i przewody",
+     "cele": [
+      "lipaza-trzustkowa",
+      "trypsyna",
+      "proces-substytucja-enzymow-trawiennych@-laktaza",
+      "cftr@-krofelemer"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "tr-hs-beta",
+     "nazwa": "wyspa Langerhansa: komórki β (wydzielanie insuliny)",
+     "cele": [
+      "kanal-k-atp@diazoksyd+acetoheksamid+chlorpropamid+glibenklamid+gliklazyd+glikwidon+glimepiryd+glipizyd+tolazamid+tolbutamid+nateglinid+repaglinid",
+      "receptor-glp1",
+      "receptor-gip",
+      "receptor-sst"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "tr-hs-naczynia",
+     "nazwa": "naczynia wyspy: DPP-4 rozkłada GLP-1 i GIP",
+     "cele": [
+      "dpp-4"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "plytka-nm",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Płytka nerwowo-mięśniowa",
+   "krotko": "Płytka n-m",
+   "svg": "svg/plytka-nm.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Zwiotczenie i odwrócenie blokady",
+    "p": "Zakończenie nerwu ruchowego z pęcherzykami ACh, szczelina i włókno mięśniowe z fałdami błony.",
+    "lancuch": "Impuls → Ca²⁺ → egzocytoza ACh (SNAP-25, synaptobrewina: toksyna botulinowa) → receptor Nm → depolaryzacja → RyR1 → Ca²⁺ → skurcz. AChE rozkłada ACh: neostygmina ją hamuje i odwraca blok niedepolaryzujący; sugammadeks wiąże rokuronium. Dantrolen blokuje RyR1 (hipertermia złośliwa)."
+   },
+   "quiz": "Gdzie w płytce nerwowo-mięśniowej działa {lek}?",
+   "kolejnosc": 22,
+   "hotspoty": [
+    {
+     "id": "nm-hs-miesien",
+     "nazwa": "włókno mięśnia szkieletowego (siateczka sarkoplazmatyczna, RyR1)",
+     "cele": [
+      "kanal-ryr1",
+      "receptor-insulinowy"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nm-hs-zakonczenie",
+     "nazwa": "zakończenie nerwu ruchowego",
+     "cele": [
+      "snap-25",
+      "synaptobrewina-vamp",
+      "kanal-k-bramkowany-napieciem@amifamprydyna"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nm-hs-pecherzyki",
+     "nazwa": "pęcherzyki z acetylocholiną",
+     "cele": [
+      "synaptobrewina-vamp"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nm-hs-szczelina",
+     "nazwa": "szczelina synaptyczna: acetylocholinoesteraza",
+     "cele": [
+      "ache@-donepezyl+galantamina+rywastygmina+takryna+itopryd+ekotiopat"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nm-hs-nm",
+     "nazwa": "receptory nikotynowe Nm w fałdach błony postsynaptycznej",
+     "cele": [
+      "receptor-nm",
+      "proces-enkapsulacja-leku-zwiotczajacego"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "skora",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Skóra",
+   "krotko": "Skóra",
+   "svg": "svg/skora.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Leki skórne i świąd",
+    "p": "Przekrój skóry: naskórek, skóra właściwa z mastocytem, naczynia i tkanka podskórna.",
+    "lancuch": "Naskórek: retinoidy (RAR), analogi wit. D (łuszczyca), antyseptyki. Skóra właściwa: GKS miejscowe, leki biologiczne (IL-23, IL-4/13). Mastocyt: histamina → H₁ (pokrzywka, świąd) → leki przeciwhistaminowe. Tkanka podskórna: miejsce wstrzyknięć insuliny; adipocyty (PPAR-γ)."
+   },
+   "quiz": "Gdzie w skórze działa {lek}?",
+   "kolejnosc": 23,
+   "hotspoty": [
+    {
+     "id": "sk-hs-skora-wlasciwa",
+     "nazwa": "skóra właściwa: zapalenie (łuszczyca, AZS), zakończenia czuciowe",
+     "cele": [
+      "receptor-glikokortykosteroidowy@hydrokortyzon+betametazon+mometazon+flutykazon+triamcynolon+metyloprednizolon+deksametazon+prednizolon+klobetazol",
+      "pde4@apremilast",
+      "il-23",
+      "il-12",
+      "il-17a",
+      "receptor-il-4-alfa@-pitrakinra",
+      "il-13",
+      "receptor-trpv1@-paracetamol",
+      "dekarboksylaza-ornityny"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sk-hs-naskorek",
+     "nazwa": "naskórek: keratynocyty, melanocyty, antyseptyka",
+     "cele": [
+      "receptor-rar",
+      "receptor-vdr@kalcypotriol+takalcytol",
+      "receptor-mc1",
+      "kinaza-braf",
+      "proces-denaturacja-bialek-blon@-metenamina+jodyna+powidon-jodowany+podchloryn-sodu+chloramina",
+      "proces-utlenianie-bialek-dna"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sk-hs-naczynia",
+     "nazwa": "naczynia skóry: zaczerwienienie po kwasie nikotynowym",
+     "cele": [
+      "receptor-hca2",
+      "receptor-dp1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sk-hs-podskorna",
+     "nazwa": "tkanka podskórna: adipocyty",
+     "cele": [
+      "receptor-ppar-gamma@pioglitazon+rozyglitazon",
+      "receptor-insulinowy"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "sk-hs-mastocyt",
+     "nazwa": "mastocyt: histamina (pokrzywka, alergia)",
+     "cele": [
+      "receptor-h1@antyhistaminowe",
+      "proces-degranulacja-mastocytow"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "odpornosc",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Układ odpornościowy · komórki",
+   "krotko": "Odporność",
+   "svg": "svg/odpornosc.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Immunosupresja i leki biologiczne",
+    "p": "Komórki: macierzysta szpiku, neutrofil, makrofag, limfocyty T i B, komórka dendrytyczna.",
+    "lancuch": "Komórka dendrytyczna prezentuje antygen (CD80/86: abatacept) → limfocyt T: kalcyneuryna (cyklosporyna, takrolimus) → IL-2 → mTOR (syrolimus) → proliferacja (MMF, azatiopryna, metotreksat) → makrofagi: TNF-α, IL-1, IL-6 (leki biologiczne) → limfocyt B: przeciwciała (CD20: rytuksymab)."
+   },
+   "quiz": "Na którą komórkę odpornościową działa {lek}?",
+   "kolejnosc": 24,
+   "hotspoty": [
+    {
+     "id": "od-hs-szpik",
+     "nazwa": "komórka macierzysta szpiku (krwiotworzenie)",
+     "cele": [
+      "receptor-cxcr4",
+      "bcr-abl",
+      "jak2@-tofacytynib",
+      "receptor-tpo",
+      "receptor-gm-csf"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "od-hs-neutrofil",
+     "nazwa": "neutrofil",
+     "cele": [
+      "receptor-g-csf",
+      "tubulina@kolchicyna"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "od-hs-makrofag",
+     "nazwa": "makrofag: cytokiny zapalne",
+     "cele": [
+      "tnf-alfa@adalimumab+infliksymab+etanercept+golimumab",
+      "receptor-il-1",
+      "il-1",
+      "receptor-il-6",
+      "il-12",
+      "il-23",
+      "inflamasom-nlrp3",
+      "proces-zakwaszanie-lizosomow",
+      "proces-aktywacja-makrofagow"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "od-hs-limfocyt-t",
+     "nazwa": "limfocyt T: aktywacja i migracja",
+     "cele": [
+      "kalcyneuryna",
+      "mtor@-zotarolimus+umirolimus",
+      "cd3",
+      "cd25",
+      "cd52",
+      "pd-1",
+      "ctla-4",
+      "integryna-alfa4",
+      "receptor-s1p1",
+      "impdh@-rybawiryna",
+      "dhodh",
+      "proces-synteza-puryn",
+      "transformylaza-aicar",
+      "jak1",
+      "jak3",
+      "proces-aktywacja-limfocytow",
+      "receptor-glikokortykosteroidowy@prednizon+prednizolon+metyloprednizolon+deksametazon+hydrokortyzon"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "od-hs-limfocyt-b",
+     "nazwa": "limfocyt B i komórka plazmatyczna",
+     "cele": [
+      "cd20",
+      "receptor-fcrn",
+      "kinaza-syk",
+      "cereblon"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "od-hs-dendrytyczna",
+     "nazwa": "komórka dendrytyczna: prezentacja antygenu",
+     "cele": [
+      "receptor-tlr7",
+      "cd80-cd86"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "oko",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Oko",
+   "krotko": "Oko",
+   "svg": "svg/oko.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Źrenica i jaskra",
+    "p": "Po lewej: gałka oczna z siatkówką. Po prawej: odcinek przedni (tęczówka, ciało rzęskowe, przepływ cieczy wodnistej).",
+    "lancuch": "Ciało rzęskowe wytwarza ciecz (β-blokery, α₂, inhibitory anhydrazy węglanowej zmniejszają produkcję) → ciecz płynie przez źrenicę → odpływ kątem przesączania (pilokarpina) i drogą naczyniówkowo-twardówkową (latanoprost). Tęczówka: M₃ zwęża, α₁ rozszerza źrenicę."
+   },
+   "quiz": "Gdzie w oku działa {lek}?",
+   "kolejnosc": 25,
+   "hotspoty": [
+    {
+     "id": "ok-hs-siatkowka",
+     "nazwa": "siatkówka",
+     "cele": [
+      "proces-cykl-wzrokowy",
+      "vegf-a",
+      "kanal-hcn",
+      "pde5",
+      "mrna-ie2-cmv"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ok-hs-rzeskowe",
+     "nazwa": "ciało rzęskowe: wytwarzanie cieczy wodnistej",
+     "cele": [
+      "receptor-beta1@tymolol+betaksolol",
+      "receptor-beta2@tymolol",
+      "receptor-alfa2@brymonidyna",
+      "wegloanhydraza@-topiramat+zonisamid+mafenid"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ok-hs-teczowka",
+     "nazwa": "tęczówka: zwieracz (M₃) i rozwieracz (α₁) źrenicy",
+     "cele": [
+      "receptor-m3@tropikamid+atropina+cyklopentolat+pilokarpina+hioscyna",
+      "receptor-alfa1@fenylefryna"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ok-hs-odplyw",
+     "nazwa": "przepływ i odpływ cieczy wodnistej (kąt przesączania)",
+     "cele": [
+      "receptor-fp@-dinoprost+karboprost",
+      "receptor-ep2",
+      "rock",
+      "receptor-m3@pilokarpina+karbachol"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "kosc",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Kość i staw",
+   "krotko": "Kość i staw",
+   "svg": "svg/kosc.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Osteoporoza, RZS, dna",
+    "p": "Po lewej staw zdrowy: kość, chrząstka, jama stawowa. Po prawej staw w reumatoidalnym zapaleniu stawów.",
+    "lancuch": "Osteoklast resorbuje kość (RANKL: denozumab; bisfosfoniany wiążą hydroksyapatyt i hamują syntazę FPP) → osteoblast odbudowuje (PTH: teryparatyd, sklerostyna: romosozumab). Dla stomatologa: MRONJ po bisfosfonianach i denozumabie. RZS: metotreksat, anty-TNF, JAK. Dna: kolchicyna, allopurynol."
+   },
+   "quiz": "Gdzie w kości lub stawie działa {lek}?",
+   "kolejnosc": 26,
+   "hotspoty": [
+    {
+     "id": "ko-hs-resorpcja",
+     "nazwa": "kość: resorpcja (osteoklasty)",
+     "cele": [
+      "syntaza-pirofosforanu-farnezylu",
+      "hydroksyapatyt",
+      "rankl",
+      "receptor-kalcytoniny",
+      "proces-resorpcja-kosci",
+      "receptor-estrogenowy@raloksyfen+bazedoksyfen"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ko-hs-tworzenie",
+     "nazwa": "kość: tworzenie (osteoblasty)",
+     "cele": [
+      "receptor-pth1",
+      "sklerostyna",
+      "proces-tworzenie-kosci",
+      "receptor-vdr@-kalcypotriol+takalcytol",
+      "fosfataza-alkaliczna",
+      "fgf-23",
+      "proces-podaz-wapnia",
+      "hydroksylaza-prolilowa"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ko-hs-chrzastka",
+     "nazwa": "chrząstka stawowa",
+     "cele": [
+      "metaloproteinazy-macierzy",
+      "receptor-npr-b"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ko-hs-jama",
+     "nazwa": "jama stawowa: kryształy moczanu (dna)",
+     "cele": [
+      "tubulina@kolchicyna",
+      "il-1@kanakinumab",
+      "oksydaza-ksantynowa",
+      "proces-rozklad-kwasu-moczowego",
+      "receptor-glikokortykosteroidowy@triamcynolon+metyloprednizolon+betametazon+deksametazon"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ko-hs-rzs",
+     "nazwa": "błona maziowa w RZS (łuszczka zapalna)",
+     "cele": [
+      "tnf-alfa@adalimumab+infliksymab+etanercept+golimumab",
+      "receptor-il-1",
+      "receptor-il-6",
+      "cd80-cd86",
+      "cd20@rytuksymab",
+      "transformylaza-aicar",
+      "dhodh@leflunomid",
+      "jak1",
+      "jak2@-tofacytynib+ruksolitynib",
+      "jak3",
+      "cox-2@ibuprofen+naproksen+diklofenak+ketoprofen+meloksykam+celekoksyb+etorykoksyb",
+      "proces-zakwaszanie-lizosomow@hydroksychlorochina+chlorochina",
+      "nf-kb@sulfasalazyna"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "nadnercza",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Nadnercze · warstwy kory i rdzeń",
+   "krotko": "Nadnercza",
+   "svg": "svg/nadnercza.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Steroidy i katecholaminy",
+    "p": "Przekrój nadnercza od torebki: warstwa kłębkowata, pasmowata, siatkowata i rdzeń.",
+    "lancuch": "Cholesterol → pregnenolon (CYP11A1: aminoglutetymid) → kłębkowata: aldosteron (CYP11B2) · pasmowata: kortyzol (CYP11B1: metyrapon, osilodrostat; ACTH przez MC2R) · siatkowata: androgeny (CYP17: abirateron, ketokonazol) → rdzeń: adrenalina i noradrenalina (hydroksylaza tyrozyny: metyrozyna)."
+   },
+   "quiz": "Gdzie w nadnerczu działa {lek}?",
+   "kolejnosc": 27,
+   "hotspoty": [
+    {
+     "id": "nd-hs-klebkowata",
+     "nazwa": "warstwa kłębkowata: aldosteron",
+     "cele": [
+      "cyp11b2",
+      "receptor-at1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nd-hs-pasmowata",
+     "nazwa": "warstwa pasmowata: kortyzol",
+     "cele": [
+      "cyp11b1",
+      "cyp11a1",
+      "3-beta-hsd",
+      "receptor-mc2"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nd-hs-siatkowata",
+     "nazwa": "warstwa siatkowata: androgeny nadnerczowe",
+     "cele": [
+      "cyp17a1"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "nd-hs-rdzen",
+     "nazwa": "rdzeń nadnercza: adrenalina i noradrenalina",
+     "cele": [
+      "hydroksylaza-tyrozyny",
+      "receptor-nn@-galantamina"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "uklad-rozrodczy",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Układ rozrodczy i pierś",
+   "krotko": "Układ rozrodczy",
+   "svg": "svg/uklad-rozrodczy.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Hormony płciowe i ich blokery",
+    "p": "Od lewej: macica z jajnikami, pierś w przekroju, układ moczowo-płciowy mężczyzny (prostata, jądro).",
+    "lancuch": "Jajnik: aromataza zamienia androgeny w estrogeny (inhibitory aromatazy: anastrozol, letrozol, eksemestan) → ER w piersi (tamoksyfen, fulwestrant) i endometrium → PR (progestageny; uliprystal, mifepryston). Prostata: testosteron → DHT (5α-reduktaza: finasteryd) → AR (bikalutamid); α₁A (tamsulozyna) rozluźnia mięśniówkę."
+   },
+   "quiz": "Gdzie w układzie rozrodczym działa {lek}?",
+   "kolejnosc": 28,
+   "hotspoty": [
+    {
+     "id": "ur-hs-jajnik",
+     "nazwa": "jajnik: pęcherzyki, synteza estrogenów (aromataza)",
+     "cele": [
+      "aromataza",
+      "receptor-fsh",
+      "receptor-lh"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ur-hs-endometrium",
+     "nazwa": "endometrium: receptory estrogenowe i progesteronowe",
+     "cele": [
+      "receptor-progesteronowy",
+      "receptor-estrogenowy@-fulwestrant+elacestrant+raloksyfen+bazedoksyfen+arzoksyfen+lazofoksyfen+klomifen+izoflawony-sojowe+estrogeny-htz"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ur-hs-miometrium",
+     "nazwa": "mięśniówka macicy: skurcz i tokoliza",
+     "cele": [
+      "receptor-oksytocynowy",
+      "receptor-ep@dinoproston+mizoprostol",
+      "receptor-fp@dinoprost+karboprost",
+      "receptor-beta2@fenoterol+salbutamol+terbutalina"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ur-hs-piers",
+     "nazwa": "gruczoł piersiowy: rak hormonozależny",
+     "cele": [
+      "receptor-estrogenowy@tamoksyfen+fulwestrant+raloksyfen+elacestrant",
+      "aromataza"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ur-hs-prostata",
+     "nazwa": "gruczoł krokowy: przerost i rak prostaty",
+     "cele": [
+      "5-alfa-reduktaza",
+      "receptor-alfa1@tamsulozyna+alfuzosyna+doksazosyna+terazosyna",
+      "receptor-androgenowy@bikalutamid+flutamid+nilutamid+enzalutamid+apalutamid+darolutamid+cyproteron",
+      "receptor-gnrh@leuprorelina+gozerelina+tryptorelina+histrelina+degareliks+relugoliks"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ur-hs-jadro",
+     "nazwa": "jądro: testosteron",
+     "cele": [
+      "cyp17a1",
+      "receptor-androgenowy@testosteron+mesterolon",
+      "receptor-lh"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "tarczyca",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Tarczyca i przytarczyce",
+   "krotko": "Tarczyca",
+   "svg": "svg/tarczyca.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Nadczynność i niedoczynność tarczycy",
+    "p": "Tarczyca od tyłu z czterema przytarczycami.",
+    "lancuch": "Jodek wchodzi przez NIS (nadchloran blokuje) → tyreoperoksydaza utlenia jod i wbudowuje go w tyreoglobulinę (tiamazol, propylotiouracyl) → T₄ → obwodowo dejodynaza → T₃ (PTU hamuje także dejodynazę). Duża dawka jodu hamuje uwalnianie hormonów (efekt Wolffa-Chaikoffa). Przytarczyce: CaSR (cynakalcet) → ↓ PTH."
+   },
+   "quiz": "Gdzie w tarczycy działa {lek}?",
+   "kolejnosc": 29,
+   "hotspoty": [
+    {
+     "id": "ta-hs-tyreocyt",
+     "nazwa": "tarczyca: pęcherzyki i tyreocyty (synteza T₄ i T₃)",
+     "cele": [
+      "tyreoperoksydaza",
+      "nis",
+      "proces-synteza-hormonow-tarczycy",
+      "proces-uwalnianie-hormonow-tarczycy",
+      "receptor-tsh",
+      "dejodynaza"
+     ],
+     "typ": null,
+     "otworz": null
+    },
+    {
+     "id": "ta-hs-przytarczyce",
+     "nazwa": "przytarczyce: parathormon (CaSR)",
+     "cele": [
+      "receptor-casr"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  },
+  {
+   "id": "slinianki",
+   "poziom": 3,
+   "rodzice": [
+    "jama-ustna"
+   ],
+   "tytul": "Ślinianki",
+   "krotko": "Ślinianki",
+   "svg": "svg/slinianki.svg",
+   "atrybucja": "servier",
+   "intro": {
+    "h": "Ślina i suchość jamy ustnej",
+    "p": "Ślinianka przyuszna, podżuchwowa i podjęzykowa.",
+    "lancuch": "Przywspółczulne włókna → ACh → receptor M₃ → wydzielanie śliny. Agoniści (pilokarpina) zwiększają wydzielanie w zespole Sjögrena i po radioterapii. Leki o działaniu cholinolitycznym (TLPD, neuroleptyki, przeciwhistaminowe I generacji, spazmolityki) wywołują suchość → próchnica, kandydoza, problemy z protezą. Toksyna botulinowa zmniejsza ślinotok."
+   },
+   "quiz": "Jak {lek} wpływa na ślinianki?",
+   "kolejnosc": 30,
+   "hotspoty": [
+    {
+     "id": "sl-hs-slinianki",
+     "nazwa": "ślinianki: wydzielanie śliny (M₃); suchość jamy ustnej po lekach cholinolitycznych",
+     "cele": [
+      "receptor-m3@-klozapina+tropikamid+cyklopentolat+acetylocholina+metacholina+muskaryna+karbachol",
+      "snap-25"
+     ],
+     "typ": null,
+     "otworz": null
+    }
+   ]
+  }
+ ],
+ "cele_wirtualne": {
+  "5-lox@-mesalazyna": {
+   "nazwa": "5-lipooksygenaza (5-LOX)",
+   "cel_bazowy": "5-lox",
+   "filtr": "-mesalazyna",
+   "leki": [
+    {
+     "lek": "zyleuton",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "genleuton",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "likofelon",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "ache@-donepezyl+galantamina+rywastygmina+takryna+itopryd+ekotiopat": {
+   "nazwa": "acetylocholinoesteraza (AChE)",
+   "cel_bazowy": "ache",
+   "filtr": "-donepezyl+galantamina+rywastygmina+takryna+itopryd+ekotiopat",
+   "leki": [
+    {
+     "lek": "edrofonium",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ambenonium",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "distygmina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "dyflos",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "fizostygmina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "neostygmina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "obidoksym",
+     "dzialanie": "reaktywator"
+    },
+    {
+     "lek": "pirydostygmina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "pralidoksym",
+     "dzialanie": "reaktywator"
+    }
+   ]
+  },
+  "ache@oun": {
+   "nazwa": "acetylocholinoesteraza (AChE) (działanie w OUN)",
+   "cel_bazowy": "ache",
+   "filtr": "oun",
+   "leki": [
+    {
+     "lek": "donepezyl",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "galantamina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "rywastygmina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "dyflos",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ekotiopat",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "fizostygmina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "takryna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "cd20@rytuksymab": {
+   "nazwa": "antygen CD20",
+   "cel_bazowy": "cd20",
+   "filtr": "rytuksymab",
+   "leki": [
+    {
+     "lek": "rytuksymab",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "cftr@-krofelemer": {
+   "nazwa": "kanał chlorkowy CFTR",
+   "cel_bazowy": "cftr",
+   "filtr": "-krofelemer",
+   "leki": [
+    {
+     "lek": "iwakaftor",
+     "dzialanie": "otwieracz / aktywator"
+    },
+    {
+     "lek": "eleksakaftor",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "lumakaftor",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "tezakaftor",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "cftr@-krofelemer+bialczan-taniny": {
+   "nazwa": "kanał chlorkowy CFTR",
+   "cel_bazowy": "cftr",
+   "filtr": "-krofelemer+bialczan-taniny",
+   "leki": [
+    {
+     "lek": "iwakaftor",
+     "dzialanie": "otwieracz / aktywator"
+    },
+    {
+     "lek": "eleksakaftor",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "lumakaftor",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "tezakaftor",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "cftr@krofelemer": {
+   "nazwa": "kanał chlorkowy CFTR",
+   "cel_bazowy": "cftr",
+   "filtr": "krofelemer",
+   "leki": [
+    {
+     "lek": "krofelemer",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "cox-1@-paracetamol+metamizol+kwasy-omega-3+ikozapent-etylu": {
+   "nazwa": "cyklooksygenaza 1 (COX-1, PGHS-1)",
+   "cel_bazowy": "cox-1",
+   "filtr": "-paracetamol+metamizol+kwasy-omega-3+ikozapent-etylu",
+   "leki": [
+    {
+     "lek": "diklofenak",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ibuprofen",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ketoprofen",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "kwas-acetylosalicylowy",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "flurbiprofen",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "indometacyna",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ketorolak",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "likofelon",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "meloksykam",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "naproksen",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "nimesulid",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "piroksykam",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "salicylan-choliny",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "sulindak",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "cox-1@kwas-acetylosalicylowy": {
+   "nazwa": "cyklooksygenaza 1 (COX-1, PGHS-1)",
+   "cel_bazowy": "cox-1",
+   "filtr": "kwas-acetylosalicylowy",
+   "leki": [
+    {
+     "lek": "kwas-acetylosalicylowy",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "cox-2@ibuprofen+naproksen+diklofenak+ketoprofen+meloksykam+celekoksyb+etorykoksyb": {
+   "nazwa": "cyklooksygenaza 2 (COX-2, PGHS-2)",
+   "cel_bazowy": "cox-2",
+   "filtr": "ibuprofen+naproksen+diklofenak+ketoprofen+meloksykam+celekoksyb+etorykoksyb",
+   "leki": [
+    {
+     "lek": "diklofenak",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ibuprofen",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ketoprofen",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "celekoksyb",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "etorykoksyb",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "meloksykam",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "naproksen",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "cyklaza-guanylanowa-rozpuszczalna@riocyguat+tlenek-azotu-wziewny": {
+   "nazwa": "rozpuszczalna cyklaza guanylanowa (sGC)",
+   "cel_bazowy": "cyklaza-guanylanowa-rozpuszczalna",
+   "filtr": "riocyguat+tlenek-azotu-wziewny",
+   "leki": [
+    {
+     "lek": "riocyguat",
+     "dzialanie": "aktywator"
+    },
+    {
+     "lek": "tlenek-azotu-wziewny",
+     "dzialanie": "aktywator"
+    }
+   ]
+  },
+  "dhodh@leflunomid": {
+   "nazwa": "dehydrogenaza kwasu dihydroorotowego (DHODH)",
+   "cel_bazowy": "dhodh",
+   "filtr": "leflunomid",
+   "leki": [
+    {
+     "lek": "leflunomid",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "il-1@kanakinumab": {
+   "nazwa": "interleukina 1 (IL-1α, IL-1β)",
+   "cel_bazowy": "il-1",
+   "filtr": "kanakinumab",
+   "leki": [
+    {
+     "lek": "kanakinumab",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "impdh@-rybawiryna": {
+   "nazwa": "dehydrogenaza monofosforanu inozyny (IMPDH)",
+   "cel_bazowy": "impdh",
+   "filtr": "-rybawiryna",
+   "leki": [
+    {
+     "lek": "mykofenolan-mofetylu",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "jak1@tofacytynib+upadacytynib": {
+   "nazwa": "kinaza Janusowa 1 (JAK1)",
+   "cel_bazowy": "jak1",
+   "filtr": "tofacytynib+upadacytynib",
+   "leki": [
+    {
+     "lek": "tofacytynib",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "upadacytynib",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "jak2@-tofacytynib": {
+   "nazwa": "kinaza Janusowa 2 (JAK2)",
+   "cel_bazowy": "jak2",
+   "filtr": "-tofacytynib",
+   "leki": [
+    {
+     "lek": "barycytynib",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ruksolitynib",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "jak2@-tofacytynib+ruksolitynib": {
+   "nazwa": "kinaza Janusowa 2 (JAK2)",
+   "cel_bazowy": "jak2",
+   "filtr": "-tofacytynib+ruksolitynib",
+   "leki": [
+    {
+     "lek": "barycytynib",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "kanal-ca-typu-l@-propafenon": {
+   "nazwa": "kanał wapniowy typu L (zależny od potencjału, VOCC)",
+   "cel_bazowy": "kanal-ca-typu-l",
+   "filtr": "-propafenon",
+   "leki": [
+    {
+     "lek": "amiodaron",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "amlodypina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "bencyklan",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "cynaryzyna",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "diltiazem",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "flunaryzyna",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "nifedypina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "werapamil",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "klewidypina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "nimodypina",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "kanal-k-atp@diazoksyd+acetoheksamid+chlorpropamid+glibenklamid+gliklazyd+glikwidon+glimepiryd+glipizyd+tolazamid+tolbutamid+nateglinid+repaglinid": {
+   "nazwa": "kanał potasowy zależny od ATP (K-ATP; Kir6.x + SUR)",
+   "cel_bazowy": "kanal-k-atp",
+   "filtr": "diazoksyd+acetoheksamid+chlorpropamid+glibenklamid+gliklazyd+glikwidon+glimepiryd+glipizyd+tolazamid+tolbutamid+nateglinid+repaglinid",
+   "leki": [
+    {
+     "lek": "glibenklamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "gliklazyd",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "glikwidon",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "glimepiryd",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "nateglinid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "repaglinid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "acetoheksamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "chlorpropamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "diazoksyd",
+     "dzialanie": "otwieracz kanału"
+    },
+    {
+     "lek": "glipizyd",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "tolazamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "tolbutamid",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "kanal-k-atp@minoksydyl+nikorandyl+lewozymendan": {
+   "nazwa": "kanał potasowy zależny od ATP (K-ATP; Kir6.x + SUR)",
+   "cel_bazowy": "kanal-k-atp",
+   "filtr": "minoksydyl+nikorandyl+lewozymendan",
+   "leki": [
+    {
+     "lek": "lewozymendan",
+     "dzialanie": "otwieracz"
+    },
+    {
+     "lek": "minoksydyl",
+     "dzialanie": "otwieracz"
+    },
+    {
+     "lek": "nikorandyl",
+     "dzialanie": "otwieracz"
+    }
+   ]
+  },
+  "kanal-k-bramkowany-napieciem@amifamprydyna": {
+   "nazwa": "kanał K⁺ bramkowany napięciem (Kv, w tym hERG/IKr)",
+   "cel_bazowy": "kanal-k-bramkowany-napieciem",
+   "filtr": "amifamprydyna",
+   "leki": [
+    {
+     "lek": "amifamprydyna",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "kanal-na-bramkowany-napieciem@antyarytmiczne": {
+   "nazwa": "kanał sodowy bramkowany napięciem (NaV) (leki przeciwarytmiczne)",
+   "cel_bazowy": "kanal-na-bramkowany-napieciem",
+   "filtr": "antyarytmiczne",
+   "leki": [
+    {
+     "lek": "amiodaron",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "chinidyna",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "fenytoina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "lidokaina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "propafenon",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "dyzopiramid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "flekainid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "meksyletyna",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "prokainamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "wernakalant",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "kanal-na-bramkowany-napieciem@mebeweryna": {
+   "nazwa": "kanał sodowy bramkowany napięciem (NaV)",
+   "cel_bazowy": "kanal-na-bramkowany-napieciem",
+   "filtr": "mebeweryna",
+   "leki": [
+    {
+     "lek": "mebeweryna",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "kanal-na-bramkowany-napieciem@osrodkowe": {
+   "nazwa": "kanał sodowy bramkowany napięciem (NaV) (leki przeciwpadaczkowe i inne ośrodkowe)",
+   "cel_bazowy": "kanal-na-bramkowany-napieciem",
+   "filtr": "osrodkowe",
+   "leki": [
+    {
+     "lek": "felbamat",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "fenytoina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "karbamazepina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "kwas-walproinowy",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "lamotrygina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "ryluzol",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "topiramat",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "zonisamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "cenobamat",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "eslikarbazepina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "fosfenytoina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "lakozamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "okskarbazepina",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "prymidon",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "rufinamid",
+     "dzialanie": "bloker"
+    },
+    {
+     "lek": "tolperyzon",
+     "dzialanie": "bloker"
+    }
+   ]
+  },
+  "mtor@-zotarolimus+umirolimus": {
+   "nazwa": "kinaza mTOR",
+   "cel_bazowy": "mtor",
+   "filtr": "-zotarolimus+umirolimus",
+   "leki": [
+    {
+     "lek": "ewerolimus",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "syrolimus",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "nf-kb@sulfasalazyna": {
+   "nazwa": "czynnik transkrypcyjny NF-κB",
+   "cel_bazowy": "nf-kb",
+   "filtr": "sulfasalazyna",
+   "leki": [
+    {
+     "lek": "sulfasalazyna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde3@-teofilina": {
+   "nazwa": "fosfodiesteraza typu 3 (PDE3)",
+   "cel_bazowy": "pde3",
+   "filtr": "-teofilina",
+   "leki": [
+    {
+     "lek": "lewozymendan",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "milrynon",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "cylostazol",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "enoksymon",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "ensifentryna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde3@cylostazol": {
+   "nazwa": "fosfodiesteraza typu 3 (PDE3)",
+   "cel_bazowy": "pde3",
+   "filtr": "cylostazol",
+   "leki": [
+    {
+     "lek": "cylostazol",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde4@apremilast": {
+   "nazwa": "fosfodiesteraza typu 4 (PDE4A–D)",
+   "cel_bazowy": "pde4",
+   "filtr": "apremilast",
+   "leki": [
+    {
+     "lek": "apremilast",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde4@drotaweryna": {
+   "nazwa": "fosfodiesteraza typu 4 (PDE4A–D)",
+   "cel_bazowy": "pde4",
+   "filtr": "drotaweryna",
+   "leki": [
+    {
+     "lek": "drotaweryna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde4@roflumilast": {
+   "nazwa": "fosfodiesteraza typu 4 (PDE4A–D)",
+   "cel_bazowy": "pde4",
+   "filtr": "roflumilast",
+   "leki": [
+    {
+     "lek": "roflumilast",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde5@-awanafil+wardenafil": {
+   "nazwa": "fosfodiesteraza 5 (PDE5)",
+   "cel_bazowy": "pde5",
+   "filtr": "-awanafil+wardenafil",
+   "leki": [
+    {
+     "lek": "syldenafil",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "tadalafil",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde@-teofilina+aminofilina+doksofilina": {
+   "nazwa": "fosfodiesterazy nukleotydów cyklicznych (nieselektywnie)",
+   "cel_bazowy": "pde",
+   "filtr": "-teofilina+aminofilina+doksofilina",
+   "leki": [
+    {
+     "lek": "dipirydamol",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "papaweryna",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "pentoksyfilina",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde@dipirydamol": {
+   "nazwa": "fosfodiesterazy nukleotydów cyklicznych (nieselektywnie)",
+   "cel_bazowy": "pde",
+   "filtr": "dipirydamol",
+   "leki": [
+    {
+     "lek": "dipirydamol",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde@papaweryna": {
+   "nazwa": "fosfodiesterazy nukleotydów cyklicznych (nieselektywnie)",
+   "cel_bazowy": "pde",
+   "filtr": "papaweryna",
+   "leki": [
+    {
+     "lek": "papaweryna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "pde@teofilina+aminofilina+doksofilina": {
+   "nazwa": "fosfodiesterazy nukleotydów cyklicznych (nieselektywnie)",
+   "cel_bazowy": "pde",
+   "filtr": "teofilina+aminofilina+doksofilina",
+   "leki": [
+    {
+     "lek": "teofilina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "aminofilina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "doksofilina",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "proces-aktyna-w-wydzielinie@-alfa-chymotrypsyna": {
+   "nazwa": "filamenty aktynowe w wydzielinie",
+   "cel_bazowy": "proces-aktyna-w-wydzielinie",
+   "filtr": "-alfa-chymotrypsyna",
+   "leki": [
+    {
+     "lek": "gelsolina",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "proces-denaturacja-bialek-blon@-metenamina+jodyna+powidon-jodowany+podchloryn-sodu+chloramina": {
+   "nazwa": "denaturacja białek i uszkodzenie błon lipidowych (środki odkażające)",
+   "cel_bazowy": "proces-denaturacja-bialek-blon",
+   "filtr": "-metenamina+jodyna+powidon-jodowany+podchloryn-sodu+chloramina",
+   "leki": [
+    {
+     "lek": "chlorheksydyna",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "etanol",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "eugenol",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "aldehyd-glutarowy",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "chlorchinaldol",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "chlorek-benzalkonium",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "chlorek-cetylopirydyniowy",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "oktenidyna",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "formaldehyd",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "kliochinol",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "tymol",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "proces-detoksykacja-amoniaku@laktuloza+laktitol": {
+   "nazwa": "wytwarzanie, wchłanianie i usuwanie amoniaku",
+   "cel_bazowy": "proces-detoksykacja-amoniaku",
+   "filtr": "laktuloza+laktitol",
+   "leki": [
+    {
+     "lek": "laktuloza",
+     "dzialanie": "inny"
+    },
+    {
+     "lek": "laktitol",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "proces-detoksykacja-amoniaku@ornityna+fenylomaslan-glicerolu": {
+   "nazwa": "wytwarzanie, wchłanianie i usuwanie amoniaku",
+   "cel_bazowy": "proces-detoksykacja-amoniaku",
+   "filtr": "ornityna+fenylomaslan-glicerolu",
+   "leki": [
+    {
+     "lek": "ornityna",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "fenylomaslan-glicerolu",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "proces-substytucja-enzymow-trawiennych@-laktaza": {
+   "nazwa": "substytucja enzymów trawiennych",
+   "cel_bazowy": "proces-substytucja-enzymow-trawiennych",
+   "filtr": "-laktaza",
+   "leki": [
+    {
+     "lek": "pankreatyna",
+     "dzialanie": "inny"
+    }
+   ]
+  },
+  "proces-synteza-puryn@azatiopryna+merkaptopuryna": {
+   "nazwa": "synteza puryn de novo (proces)",
+   "cel_bazowy": "proces-synteza-puryn",
+   "filtr": "azatiopryna+merkaptopuryna",
+   "leki": [
+    {
+     "lek": "azatiopryna",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "merkaptopuryna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "proces-zakwaszanie-lizosomow@hydroksychlorochina+chlorochina": {
+   "nazwa": "zakwaszenie lizosomów i obróbka antygenu (proces)",
+   "cel_bazowy": "proces-zakwaszanie-lizosomow",
+   "filtr": "hydroksychlorochina+chlorochina",
+   "leki": [
+    {
+     "lek": "chlorochina",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "hydroksychlorochina",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "receptor-5ht3@-mirtazapina+wortioksetyna": {
+   "nazwa": "receptor 5-HT₃",
+   "cel_bazowy": "receptor-5ht3",
+   "filtr": "-mirtazapina+wortioksetyna",
+   "leki": [
+    {
+     "lek": "granisetron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "metoklopramid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ondansetron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "alosetron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dolasetron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "palonosetron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tropisetron",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-a2a@-istradefilina+preladenant+tozadenant": {
+   "nazwa": "receptor adenozynowy A₂A",
+   "cel_bazowy": "receptor-a2a",
+   "filtr": "-istradefilina+preladenant+tozadenant",
+   "leki": [
+    {
+     "lek": "kofeina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "regadenoson",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-alfa1@fenylefryna": {
+   "nazwa": "receptor α₁-adrenergiczny",
+   "cel_bazowy": "receptor-alfa1",
+   "filtr": "fenylefryna",
+   "leki": [
+    {
+     "lek": "fenylefryna",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-alfa1@fenylefryna+noradrenalina+adrenalina+adrenalina-w-znieczuleniu-miejscowym+midodryna+ksylometazolina+nafazolina+oksymetazolina+prazosyna+doksazosyna+terazosyna+urapidyl+fentolamina+fenoksybenzamina+karwedylol+labetalol": {
+   "nazwa": "receptor α₁-adrenergiczny",
+   "cel_bazowy": "receptor-alfa1",
+   "filtr": "fenylefryna+noradrenalina+adrenalina+adrenalina-w-znieczuleniu-miejscowym+midodryna+ksylometazolina+nafazolina+oksymetazolina+prazosyna+doksazosyna+terazosyna+urapidyl+fentolamina+fenoksybenzamina+karwedylol+labetalol",
+   "leki": [
+    {
+     "lek": "adrenalina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "doksazosyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "fentolamina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "fenylefryna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "karwedylol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ksylometazolina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "midodryna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "noradrenalina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "urapidyl",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "adrenalina-w-znieczuleniu-miejscowym",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "fenoksybenzamina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "labetalol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nafazolina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "oksymetazolina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prazosyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "terazosyna",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-alfa1@tamsulozyna+alfuzosyna+doksazosyna+terazosyna": {
+   "nazwa": "receptor α₁-adrenergiczny",
+   "cel_bazowy": "receptor-alfa1",
+   "filtr": "tamsulozyna+alfuzosyna+doksazosyna+terazosyna",
+   "leki": [
+    {
+     "lek": "doksazosyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "alfuzosyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tamsulozyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "terazosyna",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-alfa2@brymonidyna": {
+   "nazwa": "receptor α₂-adrenergiczny",
+   "cel_bazowy": "receptor-alfa2",
+   "filtr": "brymonidyna",
+   "leki": [
+    {
+     "lek": "brymonidyna",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-androgenowy@bikalutamid+flutamid+nilutamid+enzalutamid+apalutamid+darolutamid+cyproteron": {
+   "nazwa": "receptor androgenowy (AR)",
+   "cel_bazowy": "receptor-androgenowy",
+   "filtr": "bikalutamid+flutamid+nilutamid+enzalutamid+apalutamid+darolutamid+cyproteron",
+   "leki": [
+    {
+     "lek": "apalutamid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "bikalutamid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyproteron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "darolutamid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "enzalutamid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "flutamid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nilutamid",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-androgenowy@testosteron+mesterolon": {
+   "nazwa": "receptor androgenowy (AR)",
+   "cel_bazowy": "receptor-androgenowy",
+   "filtr": "testosteron+mesterolon",
+   "leki": [
+    {
+     "lek": "mesterolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "testosteron",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-beta1@tymolol+betaksolol": {
+   "nazwa": "receptor β₁-adrenergiczny",
+   "cel_bazowy": "receptor-beta1",
+   "filtr": "tymolol+betaksolol",
+   "leki": [
+    {
+     "lek": "betaksolol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tymolol",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-beta2@fenoterol+salbutamol+terbutalina": {
+   "nazwa": "receptor β₂-adrenergiczny",
+   "cel_bazowy": "receptor-beta2",
+   "filtr": "fenoterol+salbutamol+terbutalina",
+   "leki": [
+    {
+     "lek": "fenoterol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "salbutamol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "terbutalina",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-beta2@tymolol": {
+   "nazwa": "receptor β₂-adrenergiczny",
+   "cel_bazowy": "receptor-beta2",
+   "filtr": "tymolol",
+   "leki": [
+    {
+     "lek": "tymolol",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-d2@agonisci": {
+   "nazwa": "receptor dopaminowy D₂ (agoniści)",
+   "cel_bazowy": "receptor-d2",
+   "filtr": "agonisci",
+   "leki": [
+    {
+     "lek": "apomorfina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "arypiprazol",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "bromokryptyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "buspiron",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "chlorpromazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "chlorprotyksen",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cynaryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "domperydon",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dopamina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "flunaryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "flupentyksol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "haloperydol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "kabergolina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "klozapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "kwetiapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "metoklopramid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "olanzapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "pergolid",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "pramipeksol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prochlorperazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "prometazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "rysperydon",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "sertyndol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "sulpiryd",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tietylperazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "zyprazydon",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "amisulpryd",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "brekspiprazol",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "chinagolid",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "dihydroergokryptyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "droperydol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "flufenazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "itopryd",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "karyprazyna",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "lewomepromazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "opipramol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "paliperydon",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "perazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "perfenazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "pimozyd",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "pirybedyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "promazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ropinirol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "rotygotyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tiapryd",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tiorydazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "zuklopentyksol",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-d2@metoklopramid+domperydon+itopryd": {
+   "nazwa": "receptor dopaminowy D₂",
+   "cel_bazowy": "receptor-d2",
+   "filtr": "metoklopramid+domperydon+itopryd",
+   "leki": [
+    {
+     "lek": "domperydon",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "metoklopramid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "itopryd",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-ep@-mizoprostol+dinoproston": {
+   "nazwa": "receptory prostaglandyny E (EP₁–EP₄)",
+   "cel_bazowy": "receptor-ep",
+   "filtr": "-mizoprostol+dinoproston",
+   "leki": [
+    {
+     "lek": "alprostadyl",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-ep@dinoproston+mizoprostol": {
+   "nazwa": "receptory prostaglandyny E (EP₁–EP₄)",
+   "cel_bazowy": "receptor-ep",
+   "filtr": "dinoproston+mizoprostol",
+   "leki": [
+    {
+     "lek": "mizoprostol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "dinoproston",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-ep@mizoprostol": {
+   "nazwa": "receptory prostaglandyny E (EP₁–EP₄)",
+   "cel_bazowy": "receptor-ep",
+   "filtr": "mizoprostol",
+   "leki": [
+    {
+     "lek": "mizoprostol",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-estrogenowy@-fulwestrant+elacestrant+raloksyfen+bazedoksyfen+arzoksyfen+lazofoksyfen+klomifen+izoflawony-sojowe+estrogeny-htz": {
+   "nazwa": "receptor estrogenowy (ERα, ERβ)",
+   "cel_bazowy": "receptor-estrogenowy",
+   "filtr": "-fulwestrant+elacestrant+raloksyfen+bazedoksyfen+arzoksyfen+lazofoksyfen+klomifen+izoflawony-sojowe+estrogeny-htz",
+   "leki": [
+    {
+     "lek": "dietylstylbestrol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "estetrol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "estradiol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "estriol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "estrogeny",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "estrogeny-koniugowane",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "etynyloestradiol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "ospemifen",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "prasteron",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "tamoksyfen",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "tybolon",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-estrogenowy@raloksyfen+bazedoksyfen": {
+   "nazwa": "receptor estrogenowy (ERα, ERβ)",
+   "cel_bazowy": "receptor-estrogenowy",
+   "filtr": "raloksyfen+bazedoksyfen",
+   "leki": [
+    {
+     "lek": "bazedoksyfen",
+     "dzialanie": "częściowy agonista / inny"
+    },
+    {
+     "lek": "raloksyfen",
+     "dzialanie": "SERM (antagonista w piersi, agonista w kości)"
+    }
+   ]
+  },
+  "receptor-estrogenowy@tamoksyfen+fulwestrant+raloksyfen+elacestrant": {
+   "nazwa": "receptor estrogenowy (ERα, ERβ)",
+   "cel_bazowy": "receptor-estrogenowy",
+   "filtr": "tamoksyfen+fulwestrant+raloksyfen+elacestrant",
+   "leki": [
+    {
+     "lek": "fulwestrant",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "elacestrant",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "raloksyfen",
+     "dzialanie": "SERM (antagonista w piersi, agonista w kości)"
+    },
+    {
+     "lek": "tamoksyfen",
+     "dzialanie": "częściowy agonista"
+    }
+   ]
+  },
+  "receptor-eta@-sparsentan": {
+   "nazwa": "receptor endotelinowy ETA",
+   "cel_bazowy": "receptor-eta",
+   "filtr": "-sparsentan",
+   "leki": [
+    {
+     "lek": "ambryzentan",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "bozentan",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "macytentan",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-fp@-dinoprost+karboprost": {
+   "nazwa": "receptor prostaglandyny F (FP)",
+   "cel_bazowy": "receptor-fp",
+   "filtr": "-dinoprost+karboprost",
+   "leki": [
+    {
+     "lek": "latanoprost",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "bimatoprost",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tafluprost",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "trawoprost",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "unoproston",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-fp@dinoprost+karboprost": {
+   "nazwa": "receptor prostaglandyny F (FP)",
+   "cel_bazowy": "receptor-fp",
+   "filtr": "dinoprost+karboprost",
+   "leki": [
+    {
+     "lek": "dinoprost",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "karboprost",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-glikokortykosteroidowy@-fludrokortyzon+mifepryston+wamorolon": {
+   "nazwa": "receptor glikokortykosteroidowy (GR)",
+   "cel_bazowy": "receptor-glikokortykosteroidowy",
+   "filtr": "-fludrokortyzon+mifepryston+wamorolon",
+   "leki": [
+    {
+     "lek": "betametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "budezonid",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "cyklezonid",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "deksametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydrokortyzon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prednizolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prednizon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "beklometazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "flutykazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "glikokortykosteroidy",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "klobetazol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "metyloprednizolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "mometazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "triamcynolon",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-glikokortykosteroidowy@hydrokortyzon+betametazon+mometazon+flutykazon+triamcynolon+metyloprednizolon+deksametazon+prednizolon+klobetazol": {
+   "nazwa": "receptor glikokortykosteroidowy (GR)",
+   "cel_bazowy": "receptor-glikokortykosteroidowy",
+   "filtr": "hydrokortyzon+betametazon+mometazon+flutykazon+triamcynolon+metyloprednizolon+deksametazon+prednizolon+klobetazol",
+   "leki": [
+    {
+     "lek": "betametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "deksametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydrokortyzon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prednizolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "flutykazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "klobetazol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "metyloprednizolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "mometazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "triamcynolon",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-glikokortykosteroidowy@prednizon+prednizolon+metyloprednizolon+deksametazon+hydrokortyzon": {
+   "nazwa": "receptor glikokortykosteroidowy (GR)",
+   "cel_bazowy": "receptor-glikokortykosteroidowy",
+   "filtr": "prednizon+prednizolon+metyloprednizolon+deksametazon+hydrokortyzon",
+   "leki": [
+    {
+     "lek": "deksametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydrokortyzon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prednizolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prednizon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "metyloprednizolon",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-glikokortykosteroidowy@triamcynolon+metyloprednizolon+betametazon+deksametazon": {
+   "nazwa": "receptor glikokortykosteroidowy (GR)",
+   "cel_bazowy": "receptor-glikokortykosteroidowy",
+   "filtr": "triamcynolon+metyloprednizolon+betametazon+deksametazon",
+   "leki": [
+    {
+     "lek": "betametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "deksametazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "metyloprednizolon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "triamcynolon",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-gnrh@leuprorelina+gozerelina+tryptorelina+histrelina+degareliks+relugoliks": {
+   "nazwa": "receptor GnRH",
+   "cel_bazowy": "receptor-gnrh",
+   "filtr": "leuprorelina+gozerelina+tryptorelina+histrelina+degareliks+relugoliks",
+   "leki": [
+    {
+     "lek": "degareliks",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "gozerelina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "histrelina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "leuprorelina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "relugoliks",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tryptorelina",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-h1@antyhistaminowe": {
+   "nazwa": "receptor histaminowy H₁ (leki przeciwhistaminowe)",
+   "cel_bazowy": "receptor-h1",
+   "filtr": "antyhistaminowe",
+   "leki": [
+    {
+     "lek": "antazolina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "azelastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cetyryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyproheptadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "desloratadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "difenhydramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dimenhydrynat",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "feksofenadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "hydroksyzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ketotyfen",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "klemastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "loratadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "prometazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "rupatadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "astemizol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyklizyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "doksylamina",
+     "dzialanie": "odwrotny agonista"
+    },
+    {
+     "lek": "ebastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "lewocetyryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "lewokabastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "meklizyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "mizolastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "triprolidyna",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-h1@histamina": {
+   "nazwa": "receptor histaminowy H₁",
+   "cel_bazowy": "receptor-h1",
+   "filtr": "histamina",
+   "leki": [
+    {
+     "lek": "histamina",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-h1@oun": {
+   "nazwa": "receptor histaminowy H₁ (działanie w OUN)",
+   "cel_bazowy": "receptor-h1",
+   "filtr": "oun",
+   "leki": [
+    {
+     "lek": "amitryptylina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "antazolina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "chlorpromazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "chlorprotyksen",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cynaryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyproheptadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "difenhydramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dimenhydrynat",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "doksepina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "flunaryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "histamina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydroksyzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "imipramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ketotyfen",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "klemastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "klomipramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "klozapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "kwetiapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "mianseryna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "mirtazapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nefopam",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nortryptylina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "olanzapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "prometazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tietylperazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "astemizol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "betahistyna",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "cyklizyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dezypramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "doksylamina",
+     "dzialanie": "odwrotny agonista"
+    },
+    {
+     "lek": "ebastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "lewomepromazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "meklizyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "mizolastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "opipramol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "promazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "triprolidyna",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-ifnar@-interferon-beta": {
+   "nazwa": "receptor interferonu typu I (IFNAR)",
+   "cel_bazowy": "receptor-ifnar",
+   "filtr": "-interferon-beta",
+   "leki": [
+    {
+     "lek": "interferon-alfa",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "peginterferon-alfa-2a",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-il-4-alfa@-pitrakinra": {
+   "nazwa": "łańcuch α receptora IL-4 (IL-4Rα)",
+   "cel_bazowy": "receptor-il-4-alfa",
+   "filtr": "-pitrakinra",
+   "leki": [
+    {
+     "lek": "dupilumab",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m1@oun": {
+   "nazwa": "receptor muskarynowy M₁ (działanie w OUN)",
+   "cel_bazowy": "receptor-m1",
+   "filtr": "oun",
+   "leki": [
+    {
+     "lek": "atropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cynaryzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "difenhydramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dimenhydrynat",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "hioscyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "pirenzepina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "prometazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tietylperazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "benzatropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "biperyden",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyklizyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "meklizyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "triheksyfenidyl",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m1@pirenzepina": {
+   "nazwa": "receptor muskarynowy M₁",
+   "cel_bazowy": "receptor-m1",
+   "filtr": "pirenzepina",
+   "leki": [
+    {
+     "lek": "pirenzepina",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m3@-klozapina+tropikamid+cyklopentolat+acetylocholina+metacholina+muskaryna+karbachol": {
+   "nazwa": "receptor muskarynowy M₃ („gruczołowy”)",
+   "cel_bazowy": "receptor-m3",
+   "filtr": "-klozapina+tropikamid+cyklopentolat+acetylocholina+metacholina+muskaryna+karbachol",
+   "leki": [
+    {
+     "lek": "amitryptylina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "antazolina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "atropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "betanechol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "butylobromek-hioscyny",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "chlorpromazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "chlorprotyksen",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyproheptadyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "difenhydramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dimenhydrynat",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "doksepina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "hioscyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "hydroksyzyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "imipramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ipratropium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "klemastyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "klomipramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nefopam",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nortryptylina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "olanzapina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "paroksetyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "petydyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "pilokarpina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "prometazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tiotropium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "aklidynium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "darifenacyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "dezypramina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "doksylamina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "glikopironium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "lewomepromazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "oksybutynina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "oksytropium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "promazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "rewefenacyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "solifenacyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tiorydazyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tolterodyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "trospium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "umeklidynium",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m3@atropina+butylobromek-hioscyny": {
+   "nazwa": "receptor muskarynowy M₃ („gruczołowy”)",
+   "cel_bazowy": "receptor-m3",
+   "filtr": "atropina+butylobromek-hioscyny",
+   "leki": [
+    {
+     "lek": "atropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "butylobromek-hioscyny",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m3@atropina+butylobromek-hioscyny+betanechol": {
+   "nazwa": "receptor muskarynowy M₃ („gruczołowy”)",
+   "cel_bazowy": "receptor-m3",
+   "filtr": "atropina+butylobromek-hioscyny+betanechol",
+   "leki": [
+    {
+     "lek": "atropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "betanechol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "butylobromek-hioscyny",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m3@ipratropium+oksytropium+tiotropium+aklidynium+glikopironium+umeklidynium+rewefenacyna+atropina+metacholina": {
+   "nazwa": "receptor muskarynowy M₃ („gruczołowy”)",
+   "cel_bazowy": "receptor-m3",
+   "filtr": "ipratropium+oksytropium+tiotropium+aklidynium+glikopironium+umeklidynium+rewefenacyna+atropina+metacholina",
+   "leki": [
+    {
+     "lek": "atropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "ipratropium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tiotropium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "aklidynium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "glikopironium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "metacholina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "oksytropium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "rewefenacyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "umeklidynium",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-m3@pilokarpina+karbachol": {
+   "nazwa": "receptor muskarynowy M₃ („gruczołowy”)",
+   "cel_bazowy": "receptor-m3",
+   "filtr": "pilokarpina+karbachol",
+   "leki": [
+    {
+     "lek": "pilokarpina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "karbachol",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-m3@tropikamid+atropina+cyklopentolat+pilokarpina+hioscyna": {
+   "nazwa": "receptor muskarynowy M₃ („gruczołowy”)",
+   "cel_bazowy": "receptor-m3",
+   "filtr": "tropikamid+atropina+cyklopentolat+pilokarpina+hioscyna",
+   "leki": [
+    {
+     "lek": "atropina",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "hioscyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "pilokarpina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tropikamid",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "cyklopentolat",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-mu-opioidowy@-bupropion-z-naltreksonem+samidorfan+tianeptyna+olicerydyna": {
+   "nazwa": "receptor opioidowy μ (MOR)",
+   "cel_bazowy": "receptor-mu-opioidowy",
+   "filtr": "-bupropion-z-naltreksonem+samidorfan+tianeptyna+olicerydyna",
+   "leki": [
+    {
+     "lek": "buprenorfina",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "eluksadolina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "fentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "kodeina",
+     "dzialanie": "agonista (prolek morfiny)"
+    },
+    {
+     "lek": "loperamid",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "metadon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "morfina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "nalokson",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "naltrekson",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "petydyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tramadol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "alfentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "alwimopan",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "buprenorfina-z-naloksonem",
+     "dzialanie": "częściowy agonista / antagonista"
+    },
+    {
+     "lek": "butorfanol",
+     "dzialanie": "agonista-antagonista"
+    },
+    {
+     "lek": "difenoksylat",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "dihydrokodeina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "folkodeina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydrokodon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydromorfon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "metylnaltrekson",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nalbufina",
+     "dzialanie": "agonista-antagonista"
+    },
+    {
+     "lek": "naldemedyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "naloksegol",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "octan-lewometadylu",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "oksykodon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "remifentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "sufentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tapentadol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "trimebutyna",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-mu-opioidowy@oun": {
+   "nazwa": "receptor opioidowy μ (MOR) (działanie w OUN)",
+   "cel_bazowy": "receptor-mu-opioidowy",
+   "filtr": "oun",
+   "leki": [
+    {
+     "lek": "buprenorfina",
+     "dzialanie": "częściowy agonista"
+    },
+    {
+     "lek": "bupropion-z-naltreksonem",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "fentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "kodeina",
+     "dzialanie": "agonista (prolek morfiny)"
+    },
+    {
+     "lek": "metadon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "morfina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "nalokson",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "naltrekson",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "petydyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "samidorfan",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "tramadol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "alfentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "buprenorfina-z-naloksonem",
+     "dzialanie": "częściowy agonista / antagonista"
+    },
+    {
+     "lek": "butorfanol",
+     "dzialanie": "agonista-antagonista"
+    },
+    {
+     "lek": "difenoksylat",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "dihydrokodeina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "folkodeina",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydrokodon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "hydromorfon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "nalbufina",
+     "dzialanie": "agonista-antagonista"
+    },
+    {
+     "lek": "naldemedyna",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "octan-lewometadylu",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "oksykodon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "olicerydyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "remifentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "sufentanyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tapentadol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "tianeptyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "trimebutyna",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-nn@-galantamina": {
+   "nazwa": "receptor nikotynowy neuronalny Nn",
+   "cel_bazowy": "receptor-nn",
+   "filtr": "-galantamina",
+   "leki": [
+    {
+     "lek": "heksametonium",
+     "dzialanie": "antagonista"
+    },
+    {
+     "lek": "nikotyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "trimetafan",
+     "dzialanie": "antagonista"
+    }
+   ]
+  },
+  "receptor-ppar-alfa@-muraglitazar+tezaglitazar": {
+   "nazwa": "receptor PPAR-α",
+   "cel_bazowy": "receptor-ppar-alfa",
+   "filtr": "-muraglitazar+tezaglitazar",
+   "leki": [
+    {
+     "lek": "fenofibrat",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "gemfibrozyl",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "bezafibrat",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "cyprofibrat",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-ppar-gamma@pioglitazon+rozyglitazon": {
+   "nazwa": "receptor PPAR-γ",
+   "cel_bazowy": "receptor-ppar-gamma",
+   "filtr": "pioglitazon+rozyglitazon",
+   "leki": [
+    {
+     "lek": "pioglitazon",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "rozyglitazon",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-trpv1@-paracetamol": {
+   "nazwa": "receptor waniloidowy TRPV1",
+   "cel_bazowy": "receptor-trpv1",
+   "filtr": "-paracetamol",
+   "leki": [
+    {
+     "lek": "kapsaicyna",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-v2@-tolwaptan+koniwaptan": {
+   "nazwa": "receptor wazopresynowy V₂",
+   "cel_bazowy": "receptor-v2",
+   "filtr": "-tolwaptan+koniwaptan",
+   "leki": [
+    {
+     "lek": "desmopresyna",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "wazopresyna",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-vdr@-kalcypotriol+takalcytol": {
+   "nazwa": "receptor witaminy D (VDR)",
+   "cel_bazowy": "receptor-vdr",
+   "filtr": "-kalcypotriol+takalcytol",
+   "leki": [
+    {
+     "lek": "alfakalcydol",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "cholekalcyferol",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "kalcyfediol",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "kalcytriol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "dihydrotachysterol",
+     "dzialanie": "agonista / substrat/prekursor"
+    },
+    {
+     "lek": "dokserkalcyferol",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "ergokalcyferol",
+     "dzialanie": "substrat/prekursor"
+    },
+    {
+     "lek": "parykalcytol",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "receptor-vdr@kalcypotriol+takalcytol": {
+   "nazwa": "receptor witaminy D (VDR)",
+   "cel_bazowy": "receptor-vdr",
+   "filtr": "kalcypotriol+takalcytol",
+   "leki": [
+    {
+     "lek": "kalcypotriol",
+     "dzialanie": "agonista"
+    },
+    {
+     "lek": "takalcytol",
+     "dzialanie": "agonista"
+    }
+   ]
+  },
+  "syntaza-tymidylanowa@flucytozyna": {
+   "nazwa": "syntaza tymidylanowa",
+   "cel_bazowy": "syntaza-tymidylanowa",
+   "filtr": "flucytozyna",
+   "leki": [
+    {
+     "lek": "flucytozyna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "tnf-alfa@-benzydamina+pentoksyfilina+etanercept": {
+   "nazwa": "czynnik martwicy nowotworów α (TNF-α)",
+   "cel_bazowy": "tnf-alfa",
+   "filtr": "-benzydamina+pentoksyfilina+etanercept",
+   "leki": [
+    {
+     "lek": "infliksymab",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "adalimumab",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "certolizumab-pegol",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "golimumab",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "tnf-alfa@adalimumab+infliksymab+etanercept+golimumab": {
+   "nazwa": "czynnik martwicy nowotworów α (TNF-α)",
+   "cel_bazowy": "tnf-alfa",
+   "filtr": "adalimumab+infliksymab+etanercept+golimumab",
+   "leki": [
+    {
+     "lek": "infliksymab",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "adalimumab",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "etanercept",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "golimumab",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "tubulina@kolchicyna": {
+   "nazwa": "tubulina (mikrotubule)",
+   "cel_bazowy": "tubulina",
+   "filtr": "kolchicyna",
+   "leki": [
+    {
+     "lek": "kolchicyna",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  },
+  "wegloanhydraza@-topiramat+zonisamid+mafenid": {
+   "nazwa": "anhydraza węglanowa (izoformy II i IV)",
+   "cel_bazowy": "wegloanhydraza",
+   "filtr": "-topiramat+zonisamid+mafenid",
+   "leki": [
+    {
+     "lek": "acetazolamid",
+     "dzialanie": "inhibitor"
+    },
+    {
+     "lek": "dorzolamid",
+     "dzialanie": "inhibitor"
+    }
+   ]
+  }
+ },
+ "tkanki": {
+  "tk-dziaslo": {
+   "nazwa": "dziąsło i przyzębie",
+   "opis": "Polekowy przerost dziąseł: fenytoina, cyklosporyna i blokery kanałów wapniowych (najczęściej nifedypina, rzadziej amlodypina, diltiazem, werapamil); połączenie cyklosporyny z nifedypiną nasila przerost. Nasila go płytka nazębna, więc podstawą jest higiena i kontrola periodontologiczna; w razie potrzeby zamiana leku (np. takrolimus zamiast cyklosporyny) lub gingiwektomia.",
+   "leki": [
+    "amlodypina",
+    "diltiazem",
+    "fenytoina",
+    "nifedypina",
+    "werapamil",
+    "cyklosporyna"
+   ]
+  },
+  "tk-jezyk": {
+   "nazwa": "język i smak",
+   "opis": "Zaburzenia smaku (metaliczny lub gorzki posmak): metronidazol i tynidazol, klarytromycyna, terbinafina (może utrzymywać się tygodniami), kaptopryl i inne inhibitory ACE, metformina, propafenon, lit, penicylamina, sole złota, jodki, Z-leki (zopiklon, zolpidem – gorzki smak), gefapiksant, acetazolamid (smak napojów gazowanych), chlorheksydyna. Zmiany języka: czarny nalot po solach bizmutu (niegroźny, to nie grzybica), brunatne przebarwienie po chlorheksydynie, czarny włochaty język i kandydoza po długiej antybiotykoterapii, obrzęk naczynioruchowy po inhibitorach ACE, późne dyskinezy języka po metoklopramidzie. Gładki, piekący, zanikowy język (Huntera) to objaw niedoboru B₁₂, folianów, B₂, B₆ – leczy się go suplementacją.",
+   "leki": [
+    "acetazolamid",
+    "azelastyna",
+    "chlorheksydyna",
+    "cyjanokobalamina",
+    "eszopiklon",
+    "kaptopryl",
+    "klarytromycyna",
+    "kwas-foliowy",
+    "metformina",
+    "metoklopramid",
+    "metronidazol",
+    "nirmatrelwir",
+    "penicylamina",
+    "pirydoksyna",
+    "propafenon",
+    "ramipryl",
+    "sole-litu",
+    "terbinafina",
+    "tynidazol",
+    "zaleplon",
+    "zolpidem",
+    "zopiklon",
+    "alacepryl",
+    "benazepryl",
+    "chinapryl",
+    "cylazapryl",
+    "dokuzynian-sodu",
+    "fozynopryl",
+    "gefapiksant",
+    "jodek-potasu",
+    "maribawir",
+    "moweltypryl",
+    "peryndopryl",
+    "ryboflawina",
+    "sole-bizmutu",
+    "sole-zlota",
+    "telawancyna",
+    "trandolapryl"
+   ]
+  },
+  "tk-kosc": {
+   "nazwa": "kość wyrostka zębodołowego",
+   "opis": "MRONJ: martwica kości szczęk związana z lekami antyresorpcyjnymi (bisfosfoniany – największe ryzyko przy dużych dawkach i.v. w onkologii, np. zoledronian; denozumab; opisywana także po romosozumabie) i antyangiogennymi. Ryzyko w osteoporozie jest małe, rośnie z czasem leczenia. Przed leczeniem sanacja jamy ustnej; w trakcie zabiegi możliwie mało urazowe z kontrolą gojenia. Bisfosfoniany pozostają w kości latami, działanie denozumabu ustępuje po ok. 6 miesiącach.",
+   "leki": [
+    "kwas-alendronowy",
+    "kwas-etydronowy",
+    "kwas-ibandronowy",
+    "kwas-pamidronowy",
+    "kwas-ryzedronowy",
+    "kwas-zoledronowy",
+    "denozumab",
+    "kwas-klodronowy",
+    "kwas-tyludronowy",
+    "romosozumab"
+   ]
+  },
+  "tk-miazga": {
+   "nazwa": "miazga i nerw",
+   "opis": "Leki miejscowo znieczulające przenikają przez błonę aksonu w postaci niezjonizowanej zasady, a od strony cytoplazmy blokują (w postaci kationu) kanały sodowe bramkowane napięciem (NaV) → brak potencjału czynnościowego; najpierw wypadają cienkie włókna bólowe. W ropniu i ostrym zapaleniu miazgi kwaśne środowisko zwiększa frakcję zjonizowaną leku (słaba zasada), mniej leku wnika do nerwu → słabsze znieczulenie. Wazokonstryktor (adrenalina, felipresyna) zmniejsza wchłanianie do krwi → dłuższe działanie, mniejsza toksyczność ogólna i mniejsze krwawienie w polu zabiegowym.",
+   "leki": [
+    "artykaina",
+    "bupiwakaina",
+    "lidokaina",
+    "prokaina",
+    "ropiwakaina",
+    "adrenalina-w-znieczuleniu-miejscowym",
+    "chloroprokaina",
+    "felipresyna",
+    "lewobupiwakaina",
+    "mepiwakaina",
+    "prylokaina"
+   ]
+  },
+  "tk-naczynia": {
+   "nazwa": "naczynia: krwawienie po zabiegu",
+   "opis": "Krwawienie po ekstrakcji nasilają: leki przeciwkrzepliwe (VKA, DOAC, heparyny i fondaparynuks), przeciwpłytkowe (ASA, inhibitory P2Y₁₂, dipirydamol), NLPZ (odwracalnie hamują COX-1 płytek), SSRI/SNRI (płytki tracą serotoninę; zwłaszcza z NLPZ lub ASA), kwas walproinowy; u chorego na VKA także leki podnoszące INR (metronidazol, flukonazol, mikonazol, kotrymoksazol). Prostej ekstrakcji zwykle nie poprzedza się odstawieniem leku: przy VKA sprawdza się INR (< 4), przy DOAC pomija się dawkę poranną lub przyjmuje lek po zabiegu; stosuje się hemostazę miejscową (szwy, opatrunek, płukanie kwasem traneksamowym). U chorych z łagodną hemofilią A lub vWD typu 1 – desmopresyna z antyfibrynolitykiem; w małopłytkowości w chorobie wątroby – awatrombopag/lusutrombopag przed zabiegiem.",
+   "leki": [
+    "acenokumarol",
+    "apiksaban",
+    "cytalopram",
+    "dabigatran",
+    "desmopresyna",
+    "diklofenak",
+    "dipirydamol",
+    "duloksetyna",
+    "enoksaparyna",
+    "escytalopram",
+    "flukonazol",
+    "fluoksetyna",
+    "fluwoksamina",
+    "fondaparynuks",
+    "heparyna-niefrakcjonowana",
+    "ibuprofen",
+    "ketoprofen",
+    "klopidogrel",
+    "kotrymoksazol",
+    "kwas-acetylosalicylowy",
+    "kwas-traneksamowy",
+    "kwas-walproinowy",
+    "metronidazol",
+    "paroksetyna",
+    "prasugrel",
+    "rywaroksaban",
+    "sertralina",
+    "tokoferol",
+    "tykagrelor",
+    "tyklopidyna",
+    "warfaryna",
+    "wenlafaksyna",
+    "awatrombopag",
+    "dalteparyna",
+    "edoksaban",
+    "indometacyna",
+    "ketorolak",
+    "kwas-aminometylobenzoesowy",
+    "kwas-epsilon-aminokapronowy",
+    "kwasy-omega-3",
+    "lusutrombopag",
+    "mikonazol",
+    "milnacypran",
+    "nadroparyna",
+    "naproksen",
+    "piroksykam"
+   ]
+  },
+  "tk-sluzowka": {
+   "nazwa": "błona śluzowa jamy ustnej",
+   "opis": "Suchość (kserostomia) daje działanie antycholinergiczne: cholinolityki (także LAMA i leki na pęcherz nadreaktywny), TLPD, leki przeciwhistaminowe I generacji, fenotiazyny i część innych neuroleptyków; także agoniści α₂ (klonidyna, moksonidyna), sympatykomimetyki i wziewne β₂-mimetyki. Kserostomia sprzyja próchnicy szyjek, kandydozie i gorszej retencji protez (leczenie: pilokarpina, gdy ślinianki zachowane). Kandydozie sprzyjają wziewne i ogólne glikokortykosteroidy oraz antybiotyki szerokowidmowe; leczy się ją miejscowo nystatyną, natamycyną, azolami (mikonazol – nie przy warfarynie) lub flukonazolem. Owrzodzenia i zapalenie śluzówki: metotreksat i inne cytostatyki, nikorandyl, penicylamina, sole złota, proguanil; nagłe owrzodzenia z gorączką u chorego na metamizolu, tiamazolu lub propylotiouracylu sugerują agranulocytozę. Przebarwienia: chlorochina/hydroksychlorochina (szaroniebieskie, podniebienie), chlorheksydyna (brunatne, zewnętrzne). Benzokaina i tetrakaina znieczulają powierzchniowo śluzówkę.",
+   "leki": [
+    "amitryptylina",
+    "amoksycylina",
+    "amoksycylina-z-klawulanianem",
+    "antazolina",
+    "atropina",
+    "benzokaina",
+    "budezonid",
+    "bupropion",
+    "bupropion-z-naltreksonem",
+    "butylobromek-hioscyny",
+    "chinidyna",
+    "chlorheksydyna",
+    "chlorochina",
+    "chlorpromazyna",
+    "chlorprotyksen",
+    "cyklezonid",
+    "cynaryzyna",
+    "cyproheptadyna",
+    "difenhydramina",
+    "dimenhydrynat",
+    "doksepina",
+    "doksycyklina",
+    "duloksetyna",
+    "fenoterol",
+    "flukonazol",
+    "formoterol",
+    "hioscyna",
+    "hydroksychlorochina",
+    "hydroksyzyna",
+    "imipramina",
+    "indakaterol",
+    "ipratropium",
+    "ketotyfen",
+    "klemastyna",
+    "klindamycyna",
+    "klomipramina",
+    "klonidyna",
+    "klotrymazol",
+    "metamizol",
+    "metotreksat",
+    "metyldopa",
+    "metylfenidat",
+    "moksonidyna",
+    "nabilon",
+    "natamycyna",
+    "nefopam",
+    "nikorandyl",
+    "nortryptylina",
+    "nystatyna",
+    "olanzapina",
+    "paroksetyna",
+    "penicylamina",
+    "pilokarpina",
+    "pirenzepina",
+    "prednizolon",
+    "prednizon",
+    "proguanil",
+    "prometazyna",
+    "propylotiouracyl",
+    "salbutamol",
+    "salmeterol",
+    "terbutalina",
+    "tetracyklina",
+    "tiamazol",
+    "tietylperazyna",
+    "tiotropium",
+    "tyzanidyna",
+    "aklidynium",
+    "amfepramon",
+    "beklometazon",
+    "benzatropina",
+    "biperyden",
+    "cyklizyna",
+    "cyklobenzapryna",
+    "darifenacyna",
+    "deksamfetamina",
+    "dezypramina",
+    "doksylamina",
+    "dronabinol",
+    "dyzopiramid",
+    "fentermina",
+    "flutykazon",
+    "glikokortykosteroidy",
+    "glikopironium",
+    "guanfacyna",
+    "izotretynoina",
+    "lewomepromazyna",
+    "metyloprednizolon",
+    "mikonazol",
+    "mometazon",
+    "oksybutynina",
+    "oksytetracyklina",
+    "oksytropium",
+    "olodaterol",
+    "opipramol",
+    "pankreatyna",
+    "promazyna",
+    "rewefenacyna",
+    "rylmenidyna",
+    "sole-zlota",
+    "solifenacyna",
+    "tetrakaina",
+    "tolterodyna",
+    "triheksyfenidyl",
+    "trimetafan",
+    "trospium",
+    "umeklidynium",
+    "wilanterol",
+    "zalcytabina"
+   ]
+  },
+  "tk-szkliwo": {
+   "nazwa": "szkliwo",
+   "opis": "Fluor działa głównie miejscowo: na powierzchni szkliwa tworzy fluorek wapnia (rezerwuar F⁻) i fluorohydroksyapatyt, hamuje demineralizację i wspiera remineralizację, a w płytce hamuje enolazę bakterii → profilaktyka próchnicy. Nadmiar fluoru w okresie mineralizacji (do ok. 8. r.ż.) daje fluorozę szkliwa. Chlorheksydyna i chlorek cetylopirydyniowy barwią szkliwo z zewnątrz (brunatny osad, nasilany przez herbatę, kawę, wino) – przebarwienie usuwalne profesjonalnym oczyszczaniem. Tetracykliny wbudowują się głównie w zębinę (zob. zębina), mogą też dać hipoplazję szkliwa.",
+   "leki": [
+    "chlorheksydyna",
+    "chlorek-cetylopirydyniowy",
+    "fluor"
+   ]
+  },
+  "tk-zebina": {
+   "nazwa": "zębina",
+   "opis": "Tetracykliny chelatują wapń i wbudowują się w mineralizującą się zębinę (w mniejszym stopniu w szkliwo, może wystąpić hipoplazja szkliwa) → trwałe przebarwienia wewnątrzpochodne: początkowo żółte, z czasem pod wpływem światła brunatnoszare. Ryzyko od II trymestru ciąży do ok. 8. r.ż., dlatego tetracyklin nie stosuje się w ciąży i u dzieci < 8 lat; krótką kurację doksycykliną (słabiej wiąże wapń) uznaje się za bezpieczną. Minocyklina może przebarwiać zęby (niebieskoszaro) także u dorosłych.",
+   "leki": [
+    "demeklocyklina",
+    "doksycyklina",
+    "tetracyklina",
+    "tetracykliny",
+    "minocyklina",
+    "oksytetracyklina"
+   ]
+  }
+ },
+ "pokrycie": {
+  "cele_atlas": 491,
+  "cele_przypiete": 489,
+  "B_wszystkie": 555,
+  "B_osiagalne": 555,
+  "B_glebiej": 555
+ }
+}

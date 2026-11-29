@@ -1,0 +1,4418 @@
+[
+  {
+    "id": "physio-cx-001",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Kiedy jest największe stężenie (miano) przeciwciał w układzie ABO?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Noworodki"
+      },
+      {
+        "id": "b",
+        "text": "U dzieci do 10 roku życia."
+      },
+      {
+        "id": "c",
+        "text": "U osób w wieku 16-18 lat."
+      },
+      {
+        "id": "d",
+        "text": "Do 20 roku życia."
+      },
+      {
+        "id": "e",
+        "text": "Do 40 roku życia."
+      }
+    ],
+    "explanation": "Produkcja naturalnych przeciwciał (izaglutynin) klasy IgM w układzie ABO wzrasta po urodzeniu (ekspozycja na antygeny bakteryjne jelit), osiąga szczyt ok. 8-10 roku życia, a następnie powoli spada wraz z wiekiem. Noworodki praktycznie nie mają własnych izaglutynin."
+  },
+  {
+    "id": "physio-cx-002",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Rytm serca jest miarowy, gdy różnica w czasie trwania kolejnych odstępach RR wynosi nie więcej niż:",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,16 s"
+      },
+      {
+        "id": "b",
+        "text": "0,8 s"
+      },
+      {
+        "id": "c",
+        "text": "0,5 s"
+      },
+      {
+        "id": "d",
+        "text": "1,6 s"
+      },
+      {
+        "id": "e",
+        "text": "0,2 s"
+      }
+    ],
+    "explanation": "Zgodnie ze standardami elektrokardiografii, rytm uznajemy za miarowy (regularny), jeśli różnica między najkrótszym a najdłuższym odstępem RR nie przekracza 0,16 s (czyli 4 małych kratek przy przesuwie 25 mm/s)."
+  },
+  {
+    "id": "physio-cx-003",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Prawidłowy współczynnik sedymentacji OB powyżej 65 roku życia wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "110 mm/h"
+      },
+      {
+        "id": "b",
+        "text": "Do 20 mm/h"
+      },
+      {
+        "id": "c",
+        "text": "1-2 mm/h"
+      },
+      {
+        "id": "d",
+        "text": "10-12 mm/h"
+      },
+      {
+        "id": "e",
+        "text": "3-15 mm/h"
+      }
+    ],
+    "explanation": "Standardowa norma OB dla dorosłych to <10 mm/h (M) i <20 mm/h (K). Choć fizjologicznie OB rośnie z wiekiem (wzór: wiek/2), w testach jednokrotnego wyboru często oczekuje się zaznaczenia standardowej górnej granicy normy, czyli ok. 20 mm/h. Wartości >100 to już patologia (np. szpiczak)."
+  },
+  {
+    "id": "physio-cx-004",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Skrótem aVR oznaczamy elektrodę czynną zlokalizowaną na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prawym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "Lewym przedramieniu"
+      },
+      {
+        "id": "c",
+        "text": "Klatce piersiowe"
+      },
+      {
+        "id": "d",
+        "text": "Prawym podudziu"
+      },
+      {
+        "id": "e",
+        "text": "Lewym podudziu"
+      }
+    ],
+    "explanation": "aVR = augmented Voltage Right arm. Elektroda badająca (dodatnia) znajduje się na prawym przedramieniu/nadgarstku (czerwona klamra). Patrzy ona na serce \"od góry i z prawej strony\", dlatego załamki w aVR są fizjologicznie ujemne."
+  },
+  {
+    "id": "physio-cx-005",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Jak nazywa się pojemność - maksymalny powolny wydech po uprzednim maksymalnym wdechu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pojemność życiowa"
+      },
+      {
+        "id": "b",
+        "text": "Pojemność oddechowa"
+      },
+      {
+        "id": "c",
+        "text": "Zapasowa pojemność wydechowa"
+      },
+      {
+        "id": "d",
+        "text": "Czynnościowa pojemność zalegająca"
+      },
+      {
+        "id": "e",
+        "text": "Szczytowy przepływ powietrza wydechowego"
+      }
+    ],
+    "explanation": "Pojemność życiowa (VC - Vital Capacity) to całkowita ilość powietrza, jaką można usunąć z płuc po maksymalnym wdechu. VC = TV (objętość oddechowa) + IRV (zapasowa wdechowa) + ERV (zapasowa wydechowa)."
+  },
+  {
+    "id": "physio-cx-006",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Co nie wpływa na pole widzenia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rozmieszczenie receptorów światłoczułych na siatkówce"
+      },
+      {
+        "id": "b",
+        "text": "Akomodacja oka"
+      },
+      {
+        "id": "c",
+        "text": "Układ kostny czaszki"
+      },
+      {
+        "id": "d",
+        "text": "Barwa światła padającego na siatkówkę"
+      },
+      {
+        "id": "e",
+        "text": "Energia światła padającego na siatkówkę"
+      }
+    ],
+    "explanation": "Akomodacja to zmiana kształtu soczewki w celu ostrego widzenia przedmiotów z różnych odległości (oś przód-tył). Nie zmienia ona zakresu widzenia obwodowego (pola widzenia). Natomiast nos, łuki brwiowe (kości), rodzaj czopków (barwa) i jasność (energia) mają wpływ na to, co i jak szeroko widzimy."
+  },
+  {
+    "id": "physio-cx-007",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Prawidłowym miejscem osłuchiwania zastawki pnia płucnego jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "II Przestrzeń międzyżebrowa po stronie prawej przy mostku"
+      },
+      {
+        "id": "b",
+        "text": "IV Przestrzeń międzyżebrowa po stronie lewej przy mostku"
+      },
+      {
+        "id": "c",
+        "text": "IV Przestrzeń międzyżebrowa po stronie prawej przy mostku"
+      },
+      {
+        "id": "d",
+        "text": "V Przestrzeń międzyżebrowa po stronie lewej w linii środkowo-obojczykowej"
+      },
+      {
+        "id": "e",
+        "text": "II przestrzeń międzyżebrowa po stronie lewej przy mostku"
+      }
+    ],
+    "explanation": "Zastawka pnia płucnego (Pulmonary valve) -> II lewe międzyżebrze. Mnemonicznie: Płuco jest po obu stronach, ale serce bardziej po lewej, więc II lewa. (II prawa to Aorta, V lewa to Mitralna, IV prawa/lewa przy mostku to Trójdzielna)."
+  },
+  {
+    "id": "physio-cx-008",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Jak się zakwalifikuje wynik Próby Rinniego 68s/24s?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rinne dodatni"
+      },
+      {
+        "id": "b",
+        "text": "Rinne fałszywie dodatni"
+      },
+      {
+        "id": "c",
+        "text": "Rinne ujemny"
+      },
+      {
+        "id": "d",
+        "text": "Rinne fałszywie ujemny"
+      },
+      {
+        "id": "e",
+        "text": "Rinne hiperdodatni"
+      }
+    ],
+    "explanation": "Próba Rinnego porównuje przewodnictwo powietrzne (68s) z kostnym (24s). Fizjologicznie słyszymy drogą powietrzną 2x dłużej niż kostną. Tutaj 68s > 24s, więc wynik jest prawidłowy, co oznaczamy jako \"Rinne dodatni\" (+)."
+  },
+  {
+    "id": "physio-cx-009",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Zielona elektroda kończynowa podczas wykonywania klasycznego badania EKG jest zlokalizowana na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "prawym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "lewym podudziu"
+      },
+      {
+        "id": "c",
+        "text": "lewym przedramieniu"
+      },
+      {
+        "id": "d",
+        "text": "prawym ramieniu"
+      },
+      {
+        "id": "e",
+        "text": "prawym podudziu"
+      }
+    ],
+    "explanation": "Zasada świateł drogowych: Prawa ręka (Czerwony), Lewa ręka (Żółty), Lewa noga (Zielony). Prawa noga to uziemienie (Czarny). Zatem zielona = lewe podudzie."
+  },
+  {
+    "id": "physio-cx-010",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "O lewogramie mówimy wówczas, gdy oś elektryczna serca znajduje się w przedziale:",
+    "options": [
+      {
+        "id": "a",
+        "text": "od 0 do 60 stopni"
+      },
+      {
+        "id": "b",
+        "text": "od 60 do 120 stopni"
+      },
+      {
+        "id": "c",
+        "text": "od 0 do -90 stopni"
+      },
+      {
+        "id": "d",
+        "text": "od -30 do -90 stopni"
+      },
+      {
+        "id": "e",
+        "text": "od 90 do 180 stopni"
+      }
+    ],
+    "explanation": "Normogram to zazwyczaj -30° do +90°. Lewogram (odchylenie osi w lewo - LAD) występuje, gdy oś jest bardziej ujemna niż -30°, czyli w przedziale od -30° do -90°. Przedział 0 do -90 (opcja C) obejmuje też część normy (0 do -30), więc D jest precyzyjniejszą definicją patologicznego lewogramu."
+  },
+  {
+    "id": "physio-cx-012",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Czas krwawienia badany metodą Duke'a wynosi prawidłowo:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-2 min"
+      },
+      {
+        "id": "b",
+        "text": "2-6 min"
+      },
+      {
+        "id": "c",
+        "text": "1-4 min"
+      },
+      {
+        "id": "d",
+        "text": "6-10 min"
+      },
+      {
+        "id": "e",
+        "text": "2-4 min"
+      }
+    ],
+    "explanation": "Metoda Duke'a (nakłucie płatka ucha) ma normę zazwyczaj 2-4 minuty (niektóre źródła podają 1-3 min). Jest to test oceniający pierwotną hemostazę (płytki krwi i naczynia)."
+  },
+  {
+    "id": "physio-cx-013",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Podczas próby Schwabacha analizowanym parametrem jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "możliwość słyszenia przy zatkanym przewodzie słuchowym zewnętrznym"
+      },
+      {
+        "id": "b",
+        "text": "wrażliwość na wysokość dźwięku"
+      },
+      {
+        "id": "c",
+        "text": "czas przewodnictwa kostnego"
+      },
+      {
+        "id": "d",
+        "text": "czas przewodnictwa kostnego i powietrznego"
+      },
+      {
+        "id": "e",
+        "text": "czas przewodnictwa powietrznego"
+      }
+    ],
+    "explanation": "Próba Schwabacha porównuje czas przewodnictwa KOSTNEGO pacjenta z czasem przewodnictwa kostnego badającego (zakładając, że badający ma słuch idealny). Skrócony czas u pacjenta sugeruje odbiorcze uszkodzenie słuchu."
+  },
+  {
+    "id": "physio-cx-014",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Zakres normy stężenia hemoglobiny we krwi u dorosłej kobiety wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2,5-4,5 g/dl"
+      },
+      {
+        "id": "b",
+        "text": "12-16 g/dl"
+      },
+      {
+        "id": "c",
+        "text": "14-18,7 g/dl"
+      },
+      {
+        "id": "d",
+        "text": "4-10,7 g/dl"
+      },
+      {
+        "id": "e",
+        "text": "7-15g/dl"
+      }
+    ],
+    "explanation": "Norma hemoglobiny (Hb) dla kobiet to zazwyczaj 12-16 g/dl. Dla mężczyzn jest nieco wyższa (ok. 13-18 g/dl) ze względu na działanie testosteronu stymulującego erytropoezę."
+  },
+  {
+    "id": "physio-cx-015",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Aby obliczyć wskaźnik MCHC należy znać:",
+    "options": [
+      {
+        "id": "a",
+        "text": "stężenie hemoglobiny we krwi, liczbę krwinek czerwonych i hematokryt"
+      },
+      {
+        "id": "b",
+        "text": "stężenie hemoglobiny we krwi i hematokryt"
+      },
+      {
+        "id": "c",
+        "text": "stężenie hemoglobiny we krwi i liczbę krwinek czerwonych"
+      },
+      {
+        "id": "d",
+        "text": "liczbę krwinek czerwonych i hematokryt"
+      },
+      {
+        "id": "e",
+        "text": "jedynie stężenie hemoglobiny we krwi"
+      }
+    ],
+    "explanation": "MCHC (Mean Corpuscular Hemoglobin Concentration) to średnie stężenie hemoglobiny w krwince. Wzór: MCHC = Hb / Hct (Hemoglobina dzielona przez Hematokryt). Zatem potrzebujemy tych dwóch parametrów."
+  },
+  {
+    "id": "physio-cx-016",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Załamek P w zapisie EKG jest obrazem:",
+    "options": [
+      {
+        "id": "a",
+        "text": "skurczu przedsionków"
+      },
+      {
+        "id": "b",
+        "text": "skurczu komór"
+      },
+      {
+        "id": "c",
+        "text": "depolaryzacji komór"
+      },
+      {
+        "id": "d",
+        "text": "repolaryzacji komór"
+      },
+      {
+        "id": "e",
+        "text": "depolaryzacji przedsionków"
+      }
+    ],
+    "explanation": "EKG rejestruje zjawiska elektryczne, nie mechaniczne! Załamek P to DEPOLARYZACJA (pobudzenie) przedsionków. Mechaniczny skurcz przedsionków następuje ułamek sekundy po załamku P."
+  },
+  {
+    "id": "physio-cx-017",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Ile procent całkowitej ilości leukocytów we krwi obwodowej dorosłego człowieka stanowią prawidłowo limfocyty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2-4%"
+      },
+      {
+        "id": "b",
+        "text": "20-40%"
+      },
+      {
+        "id": "c",
+        "text": "4-8%"
+      },
+      {
+        "id": "d",
+        "text": "20-45%"
+      },
+      {
+        "id": "e",
+        "text": "20-50%"
+      }
+    ],
+    "explanation": "W rozmazie krwi obwodowej najwięcej jest neutrofili (60-70%), a na drugim miejscu są limfocyty (20-45%). Pamiętaj mnemonicznie: \"Never Let Monkeys Eat Bananas\" (Neutro > Lympho > Mono > Eo > Baso). Opcja D też jest bliska, ale 20-40% to najbardziej klasyczna norma."
+  },
+  {
+    "id": "physio-cx-018",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Zakres normy krwinek białych we krwi u dorosłego zdrowego mężczyzny wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "100-450 tys./mm3"
+      },
+      {
+        "id": "b",
+        "text": "2,5-4,5 tys./mm3"
+      },
+      {
+        "id": "c",
+        "text": "5-15 tys./mm3"
+      },
+      {
+        "id": "d",
+        "text": "3,5-5 mln/mm3"
+      },
+      {
+        "id": "e",
+        "text": "4-10 tys./mm3"
+      }
+    ],
+    "explanation": "Standardowa norma leukocytów (WBC) to 4-10 tys./mm³ (lub 4-10 G/L). Wartości rzędu milionów ( d) dotyczą erytrocytów, a setek tysięcy ( a) - płytek krwi."
+  },
+  {
+    "id": "physio-cx-019",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Odruchem monosynaptycznym nie jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "odruch kolanowy"
+      },
+      {
+        "id": "b",
+        "text": "odruch brzuszny górny"
+      },
+      {
+        "id": "c",
+        "text": "odruch ze ścięgna Achillesa"
+      },
+      {
+        "id": "d",
+        "text": "odruch z m. dwugłowego ramienia"
+      },
+      {
+        "id": "e",
+        "text": "odruch z m. trójgłowego ramienia"
+      }
+    ],
+    "explanation": "Odruchy głębokie (rozciągowe), takie jak kolanowy, z Achillesa, z bicepsa/tricepsa, są monosynaptyczne (najszybsze). Odruchy skórne (powierzchniowe), takie jak odruch brzuszny, są polisynaptyczne (sygnał biegnie dłuższą drogą, angażując interneurony)."
+  },
+  {
+    "id": "physio-cx-021",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Prawidłowym miejscem osłuchiwania zastawki pnia płucnego jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "II przestrzeń międzyżebrowa po stronie lewej przy mostku"
+      },
+      {
+        "id": "b",
+        "text": "II przestrzeń międzyżebrowa po stronie prawej przy mostku"
+      },
+      {
+        "id": "c",
+        "text": "IV przestrzeń międzyżebrowa po stronie lewej przy mostku"
+      },
+      {
+        "id": "d",
+        "text": "V przestrzeń międzyżebrowa w linii środkowo-obojczykowej lewej"
+      },
+      {
+        "id": "e",
+        "text": "IV przestrzeń międzyżebrowa po stronie prawej przy mostku"
+      }
+    ],
+    "explanation": "🫀 Punkty osłuchiwania zastawek - mnemotechnika \"APT-M\": Aorta = II PRAWA, Płucna = II LEWA, Trójdzielna = IV prawa, Mitralna = V lewa (koniuszek). Zastawka pnia płucnego II przestrzeń międzyżebrowa po stronie LEWEJ przy mostku."
+  },
+  {
+    "id": "physio-cx-022",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Zakres normy stężenia hemoglobiny we krwi u kobiety ciężarnej wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "13,0-16,5 g/dl"
+      },
+      {
+        "id": "b",
+        "text": "11,0-14,0 g/dl"
+      },
+      {
+        "id": "c",
+        "text": "12,0-16,0 g/dl"
+      },
+      {
+        "id": "d",
+        "text": "10,0-12,5 g/dl"
+      },
+      {
+        "id": "e",
+        "text": "14,0-18,0 g/dl"
+      }
+    ],
+    "explanation": "U kobiety ciężarnej norma Hb wynosi 11-14 g/dl. Jest niższa niż u nieciężarnej (12-16 g/dl) z powodu HEMODYLUCJI - objętość osocza wzrasta o ~50%, a masa erytrocytów tylko o ~25%. To fizjologiczna \"niedokrwistość ciążowa\"."
+  },
+  {
+    "id": "physio-cx-023",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Ośrodek odruchu kolanowego zlokalizowany jest w rdzeniu kręgowym w segmentach:",
+    "options": [
+      {
+        "id": "a",
+        "text": "L4-S1"
+      },
+      {
+        "id": "b",
+        "text": "S1-S2"
+      },
+      {
+        "id": "c",
+        "text": "L2-L4"
+      },
+      {
+        "id": "d",
+        "text": "L1-L2"
+      },
+      {
+        "id": "e",
+        "text": "Th10-Th12"
+      }
+    ],
+    "explanation": "Ośrodki odruchów kończyny dolnej: odruch KOLANOWY = L2-L4 (n. udowy), odruch ACHILLESA = S1-S2 (n. piszczelowy). Mnemotechnika: \"L2-4 = koLano\", \"S1-2 = Stopa (Achilles)\"."
+  },
+  {
+    "id": "physio-cx-024",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "W niedosłuchu przewodzeniowym wynik próby Rinniego (PP/PK) będzie wyglądał następująco:",
+    "options": [
+      {
+        "id": "a",
+        "text": "30s / 10s"
+      },
+      {
+        "id": "b",
+        "text": "45s / 15s"
+      },
+      {
+        "id": "c",
+        "text": "60s / 20s"
+      },
+      {
+        "id": "d",
+        "text": "15s / 25s"
+      },
+      {
+        "id": "e",
+        "text": "40s / 12s"
+      }
+    ],
+    "explanation": "Próba Rinniego: wynik = PP/PK (powietrzne/kostne). Prawidłowo PP > PK (stosunek ~3:1) = Rinne (+). W niedosłuchu PRZEWODZENIOWYM: PK > PP = Rinne (-). Tylko w odpowiedzi D drugi numer (kostne) jest WIĘKSZY od pierwszego (powietrzne)."
+  },
+  {
+    "id": "physio-cx-025",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Zielona elektroda kończynowa podczas wykonywania klasycznego badania EKG jest zlokalizowana na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "prawym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "lewym przedramieniu"
+      },
+      {
+        "id": "c",
+        "text": "prawym podudziu"
+      },
+      {
+        "id": "d",
+        "text": "lewym ramieniu"
+      },
+      {
+        "id": "e",
+        "text": "lewym podudziu"
+      }
+    ],
+    "explanation": "Elektrody EKG - mnemotechnika \"światła drogowe zgodnie z zegarem\": CZERWONA = prawa ręka, ŻÓŁTA = lewa ręka, ZIELONA = lewa noga, CZARNA = prawa noga (uziemienie)."
+  },
+  {
+    "id": "physio-cx-027",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Ciśnienie tętnicze 112/80 mmHg wg nowej klasyfikacji należy uznać za:",
+    "options": [
+      {
+        "id": "a",
+        "text": "niepodwyższone"
+      },
+      {
+        "id": "b",
+        "text": "podwyższone"
+      },
+      {
+        "id": "c",
+        "text": "nadciśnienie tętnicze"
+      },
+      {
+        "id": "d",
+        "text": "optymalne"
+      },
+      {
+        "id": "e",
+        "text": "prawidłowe"
+      }
+    ],
+    "explanation": "🩺 NOWA KLASYFIKACJA 2024: Niepodwyższone: <120/70 mmHg | Podwyższone: 120-139/70-89 mmHg | Nadciśnienie: ≥140/90 mmHg. Wynik 112/80: SBP 112 < 120 (niepodwyższone), ale DBP 80 jest w zakresie 70-89 (podwyższone). Klasyfikujemy wg WYŻSZEJ kategorii PODWYŻSZONE. W starej klasyfikacji ESC to było \"prawidłowe\" (80-84 mmHg dla DBP)."
+  },
+  {
+    "id": "physio-cx-028",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Aby obliczyć wskaźnik MCV należy znać:",
+    "options": [
+      {
+        "id": "a",
+        "text": "stężenie hemoglobiny oraz wartość hematokrytu"
+      },
+      {
+        "id": "b",
+        "text": "stężenie hemoglobiny oraz liczbę erytrocytów"
+      },
+      {
+        "id": "c",
+        "text": "liczbę erytrocytów oraz wartość hematokrytu"
+      },
+      {
+        "id": "d",
+        "text": "stężenie hemoglobiny, liczbę erytrocytów i hematokryt"
+      },
+      {
+        "id": "e",
+        "text": "jedynie wartość hematokrytu i objętość krwi"
+      }
+    ],
+    "explanation": "Wskaźniki czerwonokrwinkowe: MCV = HCT/RBC (objętość), MCH = Hb/RBC (masa), MCHC = Hb/HCT (stężenie). Do MCV potrzebujesz HEMATOKRYTU i LICZBY ERYTROCYTÓW. Hemoglobina nie jest potrzebna."
+  },
+  {
+    "id": "physio-cx-029",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "O osi pośredniej (prawidłowej) serca mówimy, gdy oś elektryczna znajduje się w przedziale:",
+    "options": [
+      {
+        "id": "a",
+        "text": "od +60° do +120°"
+      },
+      {
+        "id": "b",
+        "text": "od 0° do +60°"
+      },
+      {
+        "id": "c",
+        "text": "od +90° do +180°"
+      },
+      {
+        "id": "d",
+        "text": "od -30° do +90°"
+      },
+      {
+        "id": "e",
+        "text": "od -90° do 0°"
+      }
+    ],
+    "explanation": "Oś elektryczna serca: OŚ POŚREDNIA (norma): od -30° do +90°. Odchylenie w lewo (LAD): < -30°. Odchylenie w prawo (RAD): > +90°. Typowa oś u dorosłego: +30° do +60°."
+  },
+  {
+    "id": "physio-cx-030",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Skrót TV oznacza w badaniu spirometrycznym:",
+    "options": [
+      {
+        "id": "a",
+        "text": "całkowitą pojemność płuc"
+      },
+      {
+        "id": "b",
+        "text": "zapasową objętość wdechową"
+      },
+      {
+        "id": "c",
+        "text": "czynnościową pojemność zalegającą"
+      },
+      {
+        "id": "d",
+        "text": "pojemność życiową płuc"
+      },
+      {
+        "id": "e",
+        "text": "objętość oddechową"
+      }
+    ],
+    "explanation": "Skróty spirometryczne: TV (Tidal Volume) = objętość oddechowa (~500 ml), IRV = zapasowa obj. wdechowa, TLC = całkowita pojemność płuc, FRC = czynnościowa poj. zalegająca, VC = pojemność życiowa."
+  },
+  {
+    "id": "physio-cx-031",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Badanie czasu protrombinowego (PT) służy do oceny przebiegu:",
+    "options": [
+      {
+        "id": "a",
+        "text": "wyłącznie wewnątrzpochodnego szlaku krzepnięcia"
+      },
+      {
+        "id": "b",
+        "text": "zewnątrzpochodnego szlaku oraz wspólnej drogi końcowej"
+      },
+      {
+        "id": "c",
+        "text": "wyłącznie wspólnej drogi końcowej krzepnięcia"
+      },
+      {
+        "id": "d",
+        "text": "wewnątrzpochodnego szlaku oraz wspólnej drogi końcowej"
+      },
+      {
+        "id": "e",
+        "text": "wyłącznie zewnątrzpochodnego szlaku krzepnięcia"
+      }
+    ],
+    "explanation": "🩸 PT (czas protrombinowy) = szlak ZEWNĄTRZPOCHODNY (VII + czynnik tkankowy) + WSPÓLNA DROGA (X, V, II, I). APTT = szlak WEWNĄTRZPOCHODNY + wspólna droga. Mnemotechnika: \"PT = PaTrzysz na Zewnątrz\"."
+  },
+  {
+    "id": "physio-cx-036",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Zakres normy limfocytów we krwi u dorosłego zdrowego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "500-1500/μl"
+      },
+      {
+        "id": "b",
+        "text": "5000-10000/μl"
+      },
+      {
+        "id": "c",
+        "text": "1000-5000/μl"
+      },
+      {
+        "id": "d",
+        "text": "150-400/μl"
+      },
+      {
+        "id": "e",
+        "text": "10000-15000/μl"
+      }
+    ],
+    "explanation": "Norma limfocytów: 1000-5000/μl (20-45% WBC). Dla porównania: neutrofile 2000-7500/μl, monocyty 200-800/μl, eozynofile 50-400/μl, bazofile 10-100/μl. Limfocyty to druga najliczniejsza populacja."
+  },
+  {
+    "id": "physio-cx-037",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Zakres prawidłowych wartości OB u 60-letniego zdrowego mężczyzny wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-5 mm/h"
+      },
+      {
+        "id": "b",
+        "text": "1-20 mm/h"
+      },
+      {
+        "id": "c",
+        "text": "1-10 mm/h"
+      },
+      {
+        "id": "d",
+        "text": "1-30 mm/h"
+      },
+      {
+        "id": "e",
+        "text": "3-15 mm/h"
+      }
+    ],
+    "explanation": "OB rośnie z wiekiem! ALE W PYTAANIU LEKKA PODPUCHA!!! Norma dla mężczyzn: 3-15 mm/h. Dopiero POWYŻEJ 65 roku życia norma OB: 1-20 mm/h."
+  },
+  {
+    "id": "physio-cx-038",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Osoba posiadająca tzw. słaby antygen D (Dᵘ), gdy jest dawcą krwi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "jej krew jest klasyfikowana jako Rh(-)"
+      },
+      {
+        "id": "b",
+        "text": "jej krew jest klasyfikowana jako Rh nieokreślony"
+      },
+      {
+        "id": "c",
+        "text": "nie może być dawcą krwi pełnej"
+      },
+      {
+        "id": "d",
+        "text": "jej krew jest klasyfikowana jako Rh(+)"
+      },
+      {
+        "id": "e",
+        "text": "wymaga specjalnego oznaczenia Dᵘ na etykiecie"
+      }
+    ],
+    "explanation": "Słaby antygen D - zasada ostrożności: jako DAWCA Rh(+) (ma antygen D, może uczulić biorcę Rh-!), jako BIORCA Rh(-) (sam może się uczulić na \"pełny\" D). \"Dawca daje znak że ma D\"."
+  },
+  {
+    "id": "physio-cx-039",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Prawidłowa szybkość obniżania ciśnienia w mankiecie podczas pomiaru RR metodą Korotkowa wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "5-10 mmHg/s"
+      },
+      {
+        "id": "b",
+        "text": "10-15 mmHg/s"
+      },
+      {
+        "id": "c",
+        "text": "0,5-1 mmHg/s"
+      },
+      {
+        "id": "d",
+        "text": "15-20 mmHg/s"
+      },
+      {
+        "id": "e",
+        "text": "2-3 mmHg/s"
+      }
+    ],
+    "explanation": "🩺 Prawidłowa szybkość wypuszczania powietrza: 2-3 mmHg/s. Za szybko zaniżone SBP, zawyżone DBP. Za wolno zastój żylny, dyskomfort, zawyżenie DBP."
+  },
+  {
+    "id": "physio-cx-040",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Leukopenia bez oznak choroby może wystąpić u osób:",
+    "options": [
+      {
+        "id": "a",
+        "text": "po intensywnym wysiłku fizycznym"
+      },
+      {
+        "id": "b",
+        "text": "po obfitym posiłku białkowym"
+      },
+      {
+        "id": "c",
+        "text": "w stanie silnego stresu emocjonalnego"
+      },
+      {
+        "id": "d",
+        "text": "po gorącej kąpieli lub saunie"
+      },
+      {
+        "id": "e",
+        "text": "intensywnie odchudzających się"
+      }
+    ],
+    "explanation": "LEUKOPENIA fizjologiczna: przy intensywnym odchudzaniu/głodzeniu (niedobory białka produkcja w szpiku). LEUKOCYTOZA występuje: po wysiłku, w stresie, po posiłku, po kąpieli, w ciąży - czyli opcje A-D powodują wzrost, nie spadek WBC."
+  },
+  {
+    "id": "physio-cx-041",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Prawidłowy czas krwawienia oznaczany metodą Duke'a wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2-4 minuty"
+      },
+      {
+        "id": "b",
+        "text": "5-8 minut"
+      },
+      {
+        "id": "c",
+        "text": "8-12 minut"
+      },
+      {
+        "id": "d",
+        "text": "30-60 sekund"
+      },
+      {
+        "id": "e",
+        "text": "12-15 minut"
+      }
+    ],
+    "explanation": "🩸 Czas krwawienia Duke'a: nakłucie płatka ucha ocena czasu do ustania krwawienia. Norma: 2-4 min. Zależy od: płytek (liczba i funkcja) oraz naczyń. NIE zależy od czynników krzepnięcia! Czas krzepnięcia (Lee-White): 4-10 min."
+  },
+  {
+    "id": "physio-cx-042",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Próba Schwabacha polega na porównaniu:",
+    "options": [
+      {
+        "id": "a",
+        "text": "przewodnictwa powietrznego i kostnego u badanego"
+      },
+      {
+        "id": "b",
+        "text": "słyszenia dźwięku w obu uszach badanego"
+      },
+      {
+        "id": "c",
+        "text": "przewodnictwa powietrznego badanego z badającym"
+      },
+      {
+        "id": "d",
+        "text": "czasu słyszenia dźwięku przy różnych częstotliwościach"
+      },
+      {
+        "id": "e",
+        "text": "przewodnictwa kostnego badanego z przewodnictwem kostnym badającego"
+      }
+    ],
+    "explanation": "Próby słuchowe: RINNE = porównanie PP vs PK u badanego, WEBER = lateralizacja (sklepienie czaszki), SCHWABACH = porównanie PK BADANEGO z PK BADAJĄCEGO (referencja). Schwabach skrócony = niedosłuch odbiorczy, wydłużony = przewodzeniowy."
+  },
+  {
+    "id": "physio-cx-043",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Antygeny A i B układu AB0 występują na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "wyłącznie na powierzchni erytrocytów"
+      },
+      {
+        "id": "b",
+        "text": "wyłącznie na powierzchni leukocytów i płytek"
+      },
+      {
+        "id": "c",
+        "text": "erytrocytach, leukocytach, płytkach i wielu komórkach tkankowych"
+      },
+      {
+        "id": "d",
+        "text": "wyłącznie w osoczu jako antygeny rozpuszczalne"
+      },
+      {
+        "id": "e",
+        "text": "erytrocytach i w osoczu, ale nie na innych komórkach"
+      }
+    ],
+    "explanation": "Antygeny AB0 = glikoproteiny/glikolipidy obecne SZEROKO: erytrocyty, leukocyty, płytki, komórki nabłonkowe, śródbłonek, wydzieliny (u wydzielaczy). To odróżnia AB0 od Rh - antygeny Rh są TYLKO na erytrocytach!"
+  },
+  {
+    "id": "physio-cx-044",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Zakres normy stężenia hemoglobiny we krwi u dorosłej kobiety nieciężarnej wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "14,0-18,0 g/dl"
+      },
+      {
+        "id": "b",
+        "text": "11,0-14,0 g/dl"
+      },
+      {
+        "id": "c",
+        "text": "10,0-12,0 g/dl"
+      },
+      {
+        "id": "d",
+        "text": "12,0-16,0 g/dl"
+      },
+      {
+        "id": "e",
+        "text": "13,5-17,5 g/dl"
+      }
+    ],
+    "explanation": "Normy Hb: MĘŻCZYŹNI 14-18 g/dl, KOBIETY NIECIĘŻARNE 12-16 g/dl, KOBIETY CIĘŻARNE 11-14 g/dl. Różnica M/K wynika z: testosteronu (erytropoeza) i menstruacji (zapasy Fe)."
+  },
+  {
+    "id": "physio-cx-045",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Aby obliczyć wartość MCHC należy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "podzielić stężenie hemoglobiny przez liczbę erytrocytów"
+      },
+      {
+        "id": "b",
+        "text": "podzielić wartość hematokrytu przez liczbę erytrocytów"
+      },
+      {
+        "id": "c",
+        "text": "podzielić stężenie hemoglobiny przez wartość hematokrytu"
+      },
+      {
+        "id": "d",
+        "text": "pomnożyć stężenie hemoglobiny przez wartość hematokrytu"
+      },
+      {
+        "id": "e",
+        "text": "podzielić liczbę erytrocytów przez stężenie hemoglobiny"
+      }
+    ],
+    "explanation": "Wskaźniki: MCV = HCT/RBC (objętość), MCH = Hb/RBC (masa), MCHC = Hb/HCT × 100 (stężenie Hb w krwinkach). MCHC to jedyny wskaźnik, który NIE zależy od liczby erytrocytów - tylko od Hb i HCT."
+  },
+  {
+    "id": "physio-cx-046",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Żółta elektroda kończynowa w klasycznym EKG jest umieszczona na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "prawym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "lewym podudziu"
+      },
+      {
+        "id": "c",
+        "text": "prawym podudziu"
+      },
+      {
+        "id": "d",
+        "text": "lewym przedramieniu"
+      },
+      {
+        "id": "e",
+        "text": "lewym ramieniu powyżej łokcia"
+      }
+    ],
+    "explanation": "Elektrody EKG - \"światła drogowe zgodnie z zegarem\": czerwona = PRAWA ręka, żółta = LEWA ręka, zielona = LEWA noga, czarna = PRAWA noga. Żółta = L = Left arm = lewe przedramię."
+  },
+  {
+    "id": "physio-cx-047",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Zakres prawidłowych wartości OB u młodej zdrowej kobiety wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-20 mm/h"
+      },
+      {
+        "id": "b",
+        "text": "1-15 mm/h"
+      },
+      {
+        "id": "c",
+        "text": "1-10 mm/h"
+      },
+      {
+        "id": "d",
+        "text": "1-30 mm/h"
+      },
+      {
+        "id": "e",
+        "text": "1-5 mm/h"
+      }
+    ],
+    "explanation": "OB - normy wg płci: MĘŻCZYŹNI 3-15 mm/h, KOBIETY 1-10 mm/h. Kobiety mają wyższe OB z powodu niższego HCT i zmian hormonalnych. OB rośnie z wiekiem u obu płci."
+  },
+  {
+    "id": "physio-cx-048",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Zespół QRS w elektrokardiogramie obrazuje:",
+    "options": [
+      {
+        "id": "a",
+        "text": "repolaryzację mięśniówki komór serca"
+      },
+      {
+        "id": "b",
+        "text": "depolaryzację mięśniówki przedsionków serca"
+      },
+      {
+        "id": "c",
+        "text": "przewodzenie przez węzeł przedsionkowo-komorowy"
+      },
+      {
+        "id": "d",
+        "text": "repolaryzację mięśniówki przedsionków serca"
+      },
+      {
+        "id": "e",
+        "text": "depolaryzację mięśniówki komór serca"
+      }
+    ],
+    "explanation": "Elementy EKG: P = depolaryzacja przedsionków, QRS = DEPOLARYZACJA KOMÓR, T = repolaryzacja komór. Repolaryzacja przedsionków (Ta) jest maskowana przez QRS. Prawidłowy QRS: 60-100 ms."
+  },
+  {
+    "id": "physio-cx-049",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Prawidłowy odsetek limfocytów w leukogramie zdrowego dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "50-70%"
+      },
+      {
+        "id": "b",
+        "text": "20-45%"
+      },
+      {
+        "id": "c",
+        "text": "2-8%"
+      },
+      {
+        "id": "d",
+        "text": "1-4%"
+      },
+      {
+        "id": "e",
+        "text": "60-80%"
+      }
+    ],
+    "explanation": "Leukogram: neutrofile 50-70%, LIMFOCYTY 20-45%, monocyty 2-8%, eozynofile 1-4%, bazofile 0-1%. Limfocyty to druga najliczniejsza populacja. U dzieci proporcje odwrócone (więcej limfocytów)."
+  },
+  {
+    "id": "physio-cx-050",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Ciśnienie tętnicze 110/85 mmHg według nowej klasyfikacji należy uznać za:",
+    "options": [
+      {
+        "id": "a",
+        "text": "niepodwyższone"
+      },
+      {
+        "id": "b",
+        "text": "podwyższone"
+      },
+      {
+        "id": "c",
+        "text": "nadciśnienie tętnicze"
+      },
+      {
+        "id": "d",
+        "text": "wysokie prawidłowe"
+      },
+      {
+        "id": "e",
+        "text": "izolowane nadciśnienie rozkurczowe"
+      }
+    ],
+    "explanation": "🩺 NOWA KLASYFIKACJA 2024: Niepodwyższone: <120/70 mmHg | Podwyższone: 120-139/70-89 mmHg | Nadciśnienie: ≥140/90 mmHg. Wynik 110/85: SBP 110 < 120 (niepodwyższone), ale DBP 85 jest w zakresie 70-89 (podwyższone). Klasyfikujemy wg WYŻSZEJ kategorii PODWYŻSZONE. W starej klasyfikacji ESC to było \"wysokie prawidłowe\" (85-89 mmHg dla DBP). To \"żółta lampka\" - zalecana modyfikacja stylu życia!"
+  },
+  {
+    "id": "physio-cx-051",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Drugi ton serca (S2) jest spowodowany:",
+    "options": [
+      {
+        "id": "a",
+        "text": "zamknięciem zastawek przedsionkowo-komorowych"
+      },
+      {
+        "id": "b",
+        "text": "otwarciem zastawek półksiężycowatych"
+      },
+      {
+        "id": "c",
+        "text": "szybkim napełnianiem komór krwią"
+      },
+      {
+        "id": "d",
+        "text": "skurczem przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "zamknięciem zastawek półksiężycowatych aorty i pnia płucnego"
+      }
+    ],
+    "explanation": "🫀 Tony serca: S1 = zamknięcie zastawek AV (mitralna + trójdzielna) = początek skurczu, S2 = zamknięcie zastawek PÓŁKSIĘŻYCOWATYCH (aortalna + płucna) = początek rozkurczu. S2 jest krótszy i wyższy niż S1."
+  },
+  {
+    "id": "physio-cx-053",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Skrót VC w badaniu spirometrycznym oznacza:",
+    "options": [
+      {
+        "id": "a",
+        "text": "objętość oddechową"
+      },
+      {
+        "id": "b",
+        "text": "czynnościową pojemność zalegającą"
+      },
+      {
+        "id": "c",
+        "text": "całkowitą pojemność płuc"
+      },
+      {
+        "id": "d",
+        "text": "pojemność życiową płuc"
+      },
+      {
+        "id": "e",
+        "text": "zapasową objętość wydechową"
+      }
+    ],
+    "explanation": "Skróty: VC (Vital Capacity) = POJEMNOŚĆ ŻYCIOWA = TV + IRV + ERV (~4,7 l). TV = objętość oddechowa, FRC = czynnościowa poj. zalegająca, TLC = całkowita pojemność płuc, ERV = zapasowa obj. wydechowa."
+  },
+  {
+    "id": "physio-cx-054",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "W barwieniu metodą Pappenheima ziarnistości zasadochłonne (bazofilów) barwią się na kolor:",
+    "options": [
+      {
+        "id": "a",
+        "text": "różowy"
+      },
+      {
+        "id": "b",
+        "text": "pomarańczowy"
+      },
+      {
+        "id": "c",
+        "text": "fioletowy do granatowego"
+      },
+      {
+        "id": "d",
+        "text": "niebieski jasny"
+      },
+      {
+        "id": "e",
+        "text": "czerwony"
+      }
+    ],
+    "explanation": "Barwienie MGG/Pappenheim - ziarnistości: BAZOFILE = fioletowe/granatowe (zasadochłonne = wiążą barwniki zasadowe), EOZYNOFILE = czerwone/pomarańczowe (kwasochłonne), NEUTROFILE = różowo-fioletowe (obojętnochłonne)."
+  },
+  {
+    "id": "physio-cx-056",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Największą objętością/pojemnością w układzie oddechowym jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "pojemność życiowa (VC)"
+      },
+      {
+        "id": "b",
+        "text": "całkowita pojemność płuc (TLC)"
+      },
+      {
+        "id": "c",
+        "text": "czynnościowa pojemność zalegająca (FRC)"
+      },
+      {
+        "id": "d",
+        "text": "pojemność wdechowa (IC)"
+      },
+      {
+        "id": "e",
+        "text": "zapasowa objętość wdechowa (IRV)"
+      }
+    ],
+    "explanation": "Hierarchia objętości: TLC (~6 l) > VC (~4,7 l) > FRC (~2,5 l) > IC (~3,5 l) > IRV (~3 l) > ERV (~1,5 l) > RV (~1,2 l) > TV (~0,5 l). TLC = VC + RV = wszystko co mieści się w płucach."
+  },
+  {
+    "id": "physio-cx-057",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Zakres normy krwinek białych (WBC) we krwi u dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "4-10 tys./mm³"
+      },
+      {
+        "id": "b",
+        "text": "10-15 tys./mm³"
+      },
+      {
+        "id": "c",
+        "text": "1-4 tys./mm³"
+      },
+      {
+        "id": "d",
+        "text": "15-20 tys./mm³"
+      },
+      {
+        "id": "e",
+        "text": "2-6 tys./mm³"
+      }
+    ],
+    "explanation": "Norma WBC: 4-10 tys./mm³ (= 4-10 × 10⁹/l = G/l). <4 tys. = leukopenia, >10 tys. = leukocytoza. U noworodków norma wyższa (do 30 tys.). Fizjologiczna leukocytoza: wysiłek, stres, ciąża, posiłek."
+  },
+  {
+    "id": "physio-cx-058",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Przy standardowej prędkości przesuwu papieru EKG wynoszącej 25 mm/s, jedna mała kratka (1 mm) odpowiada czasowi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,02 s (20 ms)"
+      },
+      {
+        "id": "b",
+        "text": "0,04 s (40 ms)"
+      },
+      {
+        "id": "c",
+        "text": "0,1 s (100 ms)"
+      },
+      {
+        "id": "d",
+        "text": "0,2 s (200 ms)"
+      },
+      {
+        "id": "e",
+        "text": "0,5 s (500 ms)"
+      }
+    ],
+    "explanation": "Przeliczniki EKG przy 25 mm/s: 1 mm (mała kratka) = 0,04 s = 40 ms, 5 mm (duża kratka) = 0,2 s = 200 ms. Przy 50 mm/s: 1 mm = 0,02 s. Ważne do oceny czasów trwania załamków i odstępów!"
+  },
+  {
+    "id": "physio-cx-059",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Wskaźnik MCH oznacza:",
+    "options": [
+      {
+        "id": "a",
+        "text": "średnie stężenie hemoglobiny w krwince czerwonej"
+      },
+      {
+        "id": "b",
+        "text": "średnią objętość krwinki czerwonej"
+      },
+      {
+        "id": "c",
+        "text": "średnią masę hemoglobiny w jednej krwince czerwonej"
+      },
+      {
+        "id": "d",
+        "text": "całkowitą masę hemoglobiny we krwi"
+      },
+      {
+        "id": "e",
+        "text": "procentową zawartość hemoglobiny w hematokrycie"
+      }
+    ],
+    "explanation": "MCH = Mean Corpuscular Hemoglobin = średnia MASA Hb w JEDNEJ krwince. Wzór: MCH = Hb/RBC. Norma: 27-31 pg. A = MCHC (stężenie), B = MCV (objętość). MCH = hipochromia, MCH = makrocytoza."
+  },
+  {
+    "id": "physio-cx-060",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Zakres normy MCHC (średniego stężenia hemoglobiny w krwince) wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "27-31 g/dl"
+      },
+      {
+        "id": "b",
+        "text": "80-100 g/dl"
+      },
+      {
+        "id": "c",
+        "text": "20-25 g/dl"
+      },
+      {
+        "id": "d",
+        "text": "32-36 g/dl"
+      },
+      {
+        "id": "e",
+        "text": "40-50 g/dl"
+      }
+    ],
+    "explanation": "Normy wskaźników: MCV = 80-100 fl, MCH = 27-31 pg, MCHC = 32-36 g/dl (lub %). MCHC to najbardziej stały wskaźnik - rzadko przekracza 36 (bo Hb nie może być bardziej \"upakowana\"). MCHC = hipochromia."
+  },
+  {
+    "id": "physio-cx-061",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Do odruchów monosynaptycznych zalicza się:",
+    "options": [
+      {
+        "id": "a",
+        "text": "odruch rogówkowy"
+      },
+      {
+        "id": "b",
+        "text": "odruch cofania kończyny"
+      },
+      {
+        "id": "c",
+        "text": "odruch źreniczny na światło"
+      },
+      {
+        "id": "d",
+        "text": "odruch kaszlowy"
+      },
+      {
+        "id": "e",
+        "text": "odruch rozciągowy (np. kolanowy)"
+      }
+    ],
+    "explanation": "Odruchy MONOSYNAPTYCZNE = 1 synapsa (włókno Ia motoneuron α) = tylko odruchy ROZCIĄGOWE (miotatyczne): kolanowy, Achillesa, bicepsa, tricepsa. Wszystkie inne (rogówkowy, cofania, źreniczny, kaszlowy) są WIELOSYNAPTYCZNE."
+  },
+  {
+    "id": "physio-cx-063",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Modyfikacja Korotkowa metody Riva-Rocci polega na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "użyciu dwóch mankietów jednocześnie"
+      },
+      {
+        "id": "b",
+        "text": "pomiarze ciśnienia na obu kończynach"
+      },
+      {
+        "id": "c",
+        "text": "użyciu elektronicznego czujnika ciśnienia"
+      },
+      {
+        "id": "d",
+        "text": "zastosowaniu mankietu na udzie zamiast ramieniu"
+      },
+      {
+        "id": "e",
+        "text": "zastosowaniu stetoskopu do osłuchiwania tonów nad tętnicą"
+      }
+    ],
+    "explanation": "🩺 Historia pomiaru RR: RIVA-ROCCI (1896) = metoda palpacyjna (wyczuwanie tętna), KOROTKOW (1905) = OSŁUCHIWANIE tonów stetoskopem. Modyfikacja Korotkowa dodała osłuchiwanie - stąd nazwa \"metoda Riva-Rocci w modyfikacji Korotkowa\"."
+  },
+  {
+    "id": "physio-cx-064",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Aparat Wrighta służy do pomiaru:",
+    "options": [
+      {
+        "id": "a",
+        "text": "pojemności życiowej płuc"
+      },
+      {
+        "id": "b",
+        "text": "objętości zalegającej"
+      },
+      {
+        "id": "c",
+        "text": "szczytowego przepływu wydechowego (PEF)"
+      },
+      {
+        "id": "d",
+        "text": "czynnościowej pojemności zalegającej"
+      },
+      {
+        "id": "e",
+        "text": "całkowitej pojemności płuc"
+      }
+    ],
+    "explanation": "Aparat WRIGHTA (peak flow meter) = prosty pikflometr do pomiaru PEF (Peak Expiratory Flow = szczytowy przepływ wydechowy). Używany w domu przez astmatyków do monitorowania. Nie mierzy objętości statycznych!"
+  },
+  {
+    "id": "physio-cx-065",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Zakres normy liczby krwinek czerwonych we krwi u dorosłej kobiety wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "4,5-5,5 mln/mm³"
+      },
+      {
+        "id": "b",
+        "text": "3,5-5,2 mln/mm³"
+      },
+      {
+        "id": "c",
+        "text": "5,0-6,0 mln/mm³"
+      },
+      {
+        "id": "d",
+        "text": "2,5-4,0 mln/mm³"
+      },
+      {
+        "id": "e",
+        "text": "4,2-5,4 mln/mm³"
+      }
+    ],
+    "explanation": "Normy RBC: MĘŻCZYŹNI 4,2-5,4 mln/mm³, KOBIETY 3,5-5,2 mln/mm³. Kobiety mają niższe RBC (menstruacja, brak testosteronu). E = norma męska! Noworodki ~7 mln/mm³ (poliglobulia fizjologiczna)."
+  },
+  {
+    "id": "physio-cx-066",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Receptorem pobudzanym podczas wywoływania odruchu źrenicznego na światło jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "pręcik lub czopek siatkówki"
+      },
+      {
+        "id": "b",
+        "text": "komórka zwojowa siatkówki"
+      },
+      {
+        "id": "c",
+        "text": "receptor w mięśniu zwieraczu źrenicy"
+      },
+      {
+        "id": "d",
+        "text": "receptor w mięśniu rozwieraczu źrenicy"
+      },
+      {
+        "id": "e",
+        "text": "receptor w rogówce"
+      }
+    ],
+    "explanation": "Odruch źreniczny - łuk: FOTORECEPTOR (pręcik/czopek) komórka dwubiegunowa komórka zwojowa n. II okolica przedpokrywowa jądro E-W n. III zwieracz źrenicy. Receptor = fotoreceptor, nie komórka zwojowa (to neuron, nie receptor)."
+  },
+  {
+    "id": "physio-cx-067",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Skrót PEF w badaniach czynnościowych układu oddechowego oznacza:",
+    "options": [
+      {
+        "id": "a",
+        "text": "szczytowy przepływ wdechowy"
+      },
+      {
+        "id": "b",
+        "text": "przepływ końcowo-wydechowy"
+      },
+      {
+        "id": "c",
+        "text": "pojemność ekspiracyjną forsowną"
+      },
+      {
+        "id": "d",
+        "text": "szczytowy przepływ wydechowy"
+      },
+      {
+        "id": "e",
+        "text": "ciśnienie końcowo-wydechowe"
+      }
+    ],
+    "explanation": "PEF = Peak Expiratory Flow = SZCZYTOWY PRZEPŁYW WYDECHOWY. Maksymalny przepływ osiągany podczas forsownego wydechu. Norma zależna od płci, wieku, wzrostu (~400-700 l/min). PEF w obturacji (astma, POChP)."
+  },
+  {
+    "id": "physio-cx-068",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Zakres normy hematokrytu u dorosłej kobiety wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "40-54%"
+      },
+      {
+        "id": "b",
+        "text": "30-35%"
+      },
+      {
+        "id": "c",
+        "text": "37-47%"
+      },
+      {
+        "id": "d",
+        "text": "50-60%"
+      },
+      {
+        "id": "e",
+        "text": "25-32%"
+      }
+    ],
+    "explanation": "🩸 Normy HCT: MĘŻCZYŹNI 40-54%, KOBIETY 37-47%. A = norma męska. HCT = % objętości krwi zajmowany przez erytrocyty. HCT = poliglobulia lub odwodnienie, HCT = niedokrwistość lub przewodnienie."
+  },
+  {
+    "id": "physio-cx-069",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Czarna elektroda kończynowa w klasycznym EKG jest zlokalizowana na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "lewym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "prawym przedramieniu"
+      },
+      {
+        "id": "c",
+        "text": "lewym podudziu"
+      },
+      {
+        "id": "d",
+        "text": "klatce piersiowej w okolicy serca"
+      },
+      {
+        "id": "e",
+        "text": "prawym podudziu"
+      }
+    ],
+    "explanation": "Elektrody EKG: czerwona = prawa ręka, żółta = lewa ręka, zielona = lewa noga, CZARNA = PRAWA NOGA (uziemienie - nie uczestniczy w pomiarze, tylko redukuje zakłócenia)."
+  },
+  {
+    "id": "physio-cx-070",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "W jakim miejscu należy osłuchiwać zastawkę aorty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "II przestrzeń międzyżebrowa po stronie prawej przy mostku"
+      },
+      {
+        "id": "b",
+        "text": "II przestrzeń międzyżebrowa po stronie lewej przy mostku"
+      },
+      {
+        "id": "c",
+        "text": "IV przestrzeń międzyżebrowa po stronie prawej przy mostku"
+      },
+      {
+        "id": "d",
+        "text": "V przestrzeń międzyżebrowa w linii środkowo-obojczykowej lewej"
+      },
+      {
+        "id": "e",
+        "text": "IV przestrzeń międzyżebrowa po stronie lewej przy mostku"
+      }
+    ],
+    "explanation": "🫀 Punkty osłuchiwania - \"APT-M\": AORTA = II PRAWA przy mostku, Płucna = II lewa, Trójdzielna = IV prawa, Mitralna = V lewa (koniuszek). A = płucna (częsty błąd - mylenie stron w II przestrzeni!)."
+  },
+  {
+    "id": "physio-cx-071",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Tablice Ishihary służą do:",
+    "options": [
+      {
+        "id": "a",
+        "text": "badania widzenia barwnego"
+      },
+      {
+        "id": "b",
+        "text": "badania ostrości wzroku"
+      },
+      {
+        "id": "c",
+        "text": "badania pola widzenia"
+      },
+      {
+        "id": "d",
+        "text": "badania widzenia przestrzennego"
+      },
+      {
+        "id": "e",
+        "text": "badania adaptacji do ciemności"
+      }
+    ],
+    "explanation": "Tablice ISHIHARY = badanie WIDZENIA BARWNEGO (rozpoznawanie ślepoty barw). Tablice Snellena = ostrość wzroku, perymetr = pole widzenia, test Langa = widzenie przestrzenne."
+  },
+  {
+    "id": "physio-cx-072",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Odprowadzenia aVR, aVL i aVF w klasycznym EKG należą do odprowadzeń:",
+    "options": [
+      {
+        "id": "a",
+        "text": "dwubiegunowych kończynowych"
+      },
+      {
+        "id": "b",
+        "text": "jednobiegunowych kończynowych wzmocnionych"
+      },
+      {
+        "id": "c",
+        "text": "jednobiegunowych przedsercowych"
+      },
+      {
+        "id": "d",
+        "text": "dwubiegunowych przedsercowych"
+      },
+      {
+        "id": "e",
+        "text": "przełykowych"
+      }
+    ],
+    "explanation": "Klasyfikacja odprowadzeń: I, II, III = dwubiegunowe kończynowe (Einthoven), aVR/aVL/aVF = JEDNOBIEGUNOWE KOŃCZYNOWE WZMOCNIONE (Goldberger), V1-V6 = jednobiegunowe przedsercowe (Wilson). \"a\" = augmented = wzmocnione."
+  },
+  {
+    "id": "physio-cx-073",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Zwiększenie odsetka eozynofilów w leukogramie ponad górną wartość zakresu normy nosi nazwę:",
+    "options": [
+      {
+        "id": "a",
+        "text": "eozynopenia"
+      },
+      {
+        "id": "b",
+        "text": "bazofilia"
+      },
+      {
+        "id": "c",
+        "text": "eozynofilia"
+      },
+      {
+        "id": "d",
+        "text": "neutrofilia"
+      },
+      {
+        "id": "e",
+        "text": "monocytoza"
+      }
+    ],
+    "explanation": "Terminologia: = \"-filia\" lub \"-cytoza\", = \"-penia\". EOZYNOFILIA = eozynofilów (>4%). Występuje w: alergiach, pasożytach, chorobach autoimmunologicznych. Eozynopenia = eozynofilów."
+  },
+  {
+    "id": "physio-cx-074",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Wartość ciśnienia tętniczego rozkurczowego uznawana za NIEPODWYŻSZONE (wg nowej klasyfikacji) u dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "70-89 mmHg"
+      },
+      {
+        "id": "b",
+        "text": "85-89 mmHg"
+      },
+      {
+        "id": "c",
+        "text": "≥90 mmHg"
+      },
+      {
+        "id": "d",
+        "text": "80-84 mmHg"
+      },
+      {
+        "id": "e",
+        "text": "<70 mmHg"
+      }
+    ],
+    "explanation": "🩺 NOWA KLASYFIKACJA 2024 dla DBP: Niepodwyższone: <70 mmHg | Podwyższone: 70-89 mmHg | Nadciśnienie: ≥90 mmHg. STARA klasyfikacja ESC: optymalne <80, prawidłowe 80-84, wysokie prawidłowe 85-89, nadciśnienie I° 90-99. Pytanie o \"niepodwyższone\" <70 mmHg!"
+  },
+  {
+    "id": "physio-cx-075",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Na jaki kolor barwią się jądra bazofilów w barwieniu metodą May-Grünwalda-Giemsy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "czerwony"
+      },
+      {
+        "id": "b",
+        "text": "niebieski jasny"
+      },
+      {
+        "id": "c",
+        "text": "pomarańczowy"
+      },
+      {
+        "id": "d",
+        "text": "różowy"
+      },
+      {
+        "id": "e",
+        "text": "fioletowy"
+      }
+    ],
+    "explanation": "Barwienie MGG: JĄDRA wszystkich komórek barwią się na FIOLETOWO (chromatyna jest zasadochłonna). Ziarnistości różnią się: bazofile = fioletowe/granatowe, eozynofile = czerwone, neutrofile = różowo-fioletowe."
+  },
+  {
+    "id": "physio-cx-076",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Tętno jest to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "liczba skurczów serca na minutę"
+      },
+      {
+        "id": "b",
+        "text": "różnica między ciśnieniem skurczowym a rozkurczowym"
+      },
+      {
+        "id": "c",
+        "text": "objętość krwi przepływającej przez naczynie w jednostce czasu"
+      },
+      {
+        "id": "d",
+        "text": "siła z jaką krew uderza o ściany naczyń"
+      },
+      {
+        "id": "e",
+        "text": "fala ciśnieniowa rozprzestrzeniająca się wzdłuż ścian naczyń tętniczych"
+      }
+    ],
+    "explanation": "TĘTNO = FALA CIŚNIENIOWA rozprzestrzeniająca się wzdłuż ścian tętnic. Prędkość fali (~5-8 m/s) >> prędkość przepływu krwi (~0,5 m/s). B = częstość rytmu serca, C = ciśnienie tętna."
+  },
+  {
+    "id": "physio-cx-077",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Czynnik Rh jest to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "przeciwciało anty-D"
+      },
+      {
+        "id": "b",
+        "text": "antygen D"
+      },
+      {
+        "id": "c",
+        "text": "antygen A lub B"
+      },
+      {
+        "id": "d",
+        "text": "białko osocza"
+      },
+      {
+        "id": "e",
+        "text": "czynnik krzepnięcia"
+      }
+    ],
+    "explanation": "Czynnik Rh = ANTYGEN D na powierzchni erytrocytów. Rh+ = ma antygen D, Rh- = brak antygenu D. Przeciwciało anty-D powstaje dopiero PO ekspozycji na krew Rh+."
+  },
+  {
+    "id": "physio-cx-078",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Jakie przeciwciała z zakresu grup głównych występują fizjologicznie w osoczu osoby z grupą krwi 0 Rh(-)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko anty-A"
+      },
+      {
+        "id": "b",
+        "text": "tylko anty-B"
+      },
+      {
+        "id": "c",
+        "text": "anty-A, anty-B i anty-D"
+      },
+      {
+        "id": "d",
+        "text": "anty-A i anty-B"
+      },
+      {
+        "id": "e",
+        "text": "brak przeciwciał"
+      }
+    ],
+    "explanation": "🩸 Grupa 0 Rh(-): ma ANTY-A i ANTY-B (bo nie ma antygenów A ani B). NIE ma anty-D fizjologicznie! Przeciwciała anty-D powstają tylko po uczuleniu (transfuzja/ciąża)."
+  },
+  {
+    "id": "physio-cx-079",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "W jakim miejscu należy przyłożyć stroik podczas wykonywania próby Webera?",
+    "options": [
+      {
+        "id": "a",
+        "text": "do wyrostka sutkowatego kości skroniowej"
+      },
+      {
+        "id": "b",
+        "text": "przed zewnętrznym otworem słuchowym"
+      },
+      {
+        "id": "c",
+        "text": "na czoło"
+      },
+      {
+        "id": "d",
+        "text": "za małżowiną uszną"
+      },
+      {
+        "id": "e",
+        "text": "do sklepienia czaszki (kość ciemieniowa, linia środkowa)"
+      }
+    ],
+    "explanation": "Próby stroikowe: WEBER = SKLEPIENIE CZASZKI (linia środkowa) - porównuje oba uszy, RINNE i SCHWABACH = wyrostek SUTKOWATY. Weber bada lateralizację dźwięku."
+  },
+  {
+    "id": "physio-cx-081",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Antygeny D z układu Rh występują:",
+    "options": [
+      {
+        "id": "a",
+        "text": "na powierzchni krwinek czerwonych"
+      },
+      {
+        "id": "b",
+        "text": "w osoczu krwi"
+      },
+      {
+        "id": "c",
+        "text": "na powierzchni leukocytów"
+      },
+      {
+        "id": "d",
+        "text": "na powierzchni płytek krwi"
+      },
+      {
+        "id": "e",
+        "text": "na wszystkich komórkach jądrzastych"
+      }
+    ],
+    "explanation": "Antygeny układu Rh występują TYLKO na ERYTROCYTACH! To odróżnia je od antygenów AB0, które są na wielu komórkach. Antygeny Rh to białka błonowe, nie ma ich w wydzielinach."
+  },
+  {
+    "id": "physio-cx-086",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Kiedy w organizmie powstaje przeciwciało anty-D?",
+    "options": [
+      {
+        "id": "a",
+        "text": "jest obecne od urodzenia"
+      },
+      {
+        "id": "b",
+        "text": "powstaje w pierwszych miesiącach życia"
+      },
+      {
+        "id": "c",
+        "text": "po ekspozycji na krew z antygenem D (transfuzja lub ciąża)"
+      },
+      {
+        "id": "d",
+        "text": "po każdej transfuzji krwi"
+      },
+      {
+        "id": "e",
+        "text": "w odpowiedzi na infekcje bakteryjne"
+      }
+    ],
+    "explanation": "🩸 Przeciwciała anty-D NIE są \"naturalne\". Powstają TYLKO po UCZULENIU: 1) Transfuzja krwi Rh+ osobie Rh-, 2) Ciąża (krew płodu Rh+ u matki Rh-). PIERWSZY kontakt nie daje reakcji, DRUGI może być katastrofalny!"
+  },
+  {
+    "id": "physio-cx-087",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Do funkcji krwinek czerwonych NIE należy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "transport tlenu"
+      },
+      {
+        "id": "b",
+        "text": "transport CO₂"
+      },
+      {
+        "id": "c",
+        "text": "fagocytoza patogenów"
+      },
+      {
+        "id": "d",
+        "text": "buforowanie pH krwi"
+      },
+      {
+        "id": "e",
+        "text": "magazynowanie żelaza"
+      }
+    ],
+    "explanation": "Funkcje ERYTROCYTÓW: transport O₂, transport CO₂, buforowanie (Hb), magazyn żelaza. FAGOCYTOZA to funkcja LEUKOCYTÓW (neutrofili, makrofagów)! Erytrocyty nie mają jądra ani organelli."
+  },
+  {
+    "id": "physio-cx-088",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Odprowadzenie w elektrokardiografii to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "pojedyncza elektroda na skórze pacjenta"
+      },
+      {
+        "id": "b",
+        "text": "zapis aktywności elektrycznej serca"
+      },
+      {
+        "id": "c",
+        "text": "przewód łączący pacjenta z aparatem"
+      },
+      {
+        "id": "d",
+        "text": "układ co najmniej 2 elektrod połączonych z elektrokardiografem"
+      },
+      {
+        "id": "e",
+        "text": "wzmacniacz sygnału elektrycznego"
+      }
+    ],
+    "explanation": "ODPROWADZENIE EKG = układ CO NAJMNIEJ 2 ELEKTROD połączonych z aparatem, rejestrujący różnicę potencjałów. Dwubiegunowe: 2 elektrody aktywne. Jednobiegunowe: 1 aktywna + punkt odniesienia."
+  },
+  {
+    "id": "physio-cx-090",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Zakres prawidłowej liczby retikulocytów we krwi dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "5-15‰ (0,5-1,5%)"
+      },
+      {
+        "id": "b",
+        "text": "15-25‰ (1,5-2,5%)"
+      },
+      {
+        "id": "c",
+        "text": "1-3‰ (0,1-0,3%)"
+      },
+      {
+        "id": "d",
+        "text": "25-50‰ (2,5-5%)"
+      },
+      {
+        "id": "e",
+        "text": "50-100‰ (5-10%)"
+      }
+    ],
+    "explanation": "Norma RETIKULOCYTÓW: 5-15‰ = 0,5-1,5%. Wskaźnik aktywności erytropoezy. Retikulocytoza: po krwotoku, hemolizie, leczeniu niedokrwistości. Retikulocytopenia: niedokrwistość aplastyczna."
+  },
+  {
+    "id": "physio-cx-091",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Oś widzenia to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "linia łącząca środek rogówki ze środkiem soczewki"
+      },
+      {
+        "id": "b",
+        "text": "linia prostopadła do płaszczyzny rogówki"
+      },
+      {
+        "id": "c",
+        "text": "linia łącząca środki krzywizn rogówki i soczewki"
+      },
+      {
+        "id": "d",
+        "text": "linia łącząca oglądany przedmiot ze środkiem plamki żółtej przez punkty kardynalne oka"
+      },
+      {
+        "id": "e",
+        "text": "kierunek padania promieni świetlnych na siatkówkę"
+      }
+    ],
+    "explanation": "OŚ WIDZENIA = linia od oglądanego przedmiotu przez punkty kardynalne oka do PLAMKI ŻÓŁTEJ. OŚ OPTYCZNA = przez środki powierzchni łamiących. Oś widzenia ≠ oś optyczna (różnią się o ~5°)."
+  },
+  {
+    "id": "physio-cx-092",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Aby przeliczyć stężenie hemoglobiny z g/dl na mmol/l należy pomnożyć przez:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,61"
+      },
+      {
+        "id": "b",
+        "text": "10"
+      },
+      {
+        "id": "c",
+        "text": "0,1"
+      },
+      {
+        "id": "d",
+        "text": "2,5"
+      },
+      {
+        "id": "e",
+        "text": "0,62"
+      }
+    ],
+    "explanation": "Przeliczniki Hb: g/dl mmol/l: ×0,62 | mmol/l g/dl: ×1,61. Przykład: 15 g/dl × 0,62 = 9,3 mmol/l. Odwrotnie: 9,3 × 1,61 = 15 g/dl."
+  },
+  {
+    "id": "physio-cx-094",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Zakres normy liczby krwinek czerwonych we krwi u dorosłego mężczyzny wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "3,5-5,2 mln/mm³"
+      },
+      {
+        "id": "b",
+        "text": "5,5-6,5 mln/mm³"
+      },
+      {
+        "id": "c",
+        "text": "4,2-5,4 mln/mm³"
+      },
+      {
+        "id": "d",
+        "text": "3,0-4,5 mln/mm³"
+      },
+      {
+        "id": "e",
+        "text": "4,0-6,0 mln/mm³"
+      }
+    ],
+    "explanation": "Normy RBC: MĘŻCZYŹNI 4,2-5,4 mln/mm³, KOBIETY 3,5-5,2 mln/mm³. Mężczyźni mają więcej dzięki testosteronowi i braku menstruacji. A = norma dla kobiet."
+  },
+  {
+    "id": "physio-cx-095",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Odruch bezwarunkowy to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "wyuczona reakcja na bodziec warunkowy"
+      },
+      {
+        "id": "b",
+        "text": "świadoma odpowiedź na bodziec zewnętrzny"
+      },
+      {
+        "id": "c",
+        "text": "stereotypowa, genetycznie uwarunkowana, nieuświadomiona reakcja efektora na bodziec wyzwolona przy udziale OUN"
+      },
+      {
+        "id": "d",
+        "text": "reakcja niezależna od układu nerwowego"
+      },
+      {
+        "id": "e",
+        "text": "odpowiedź tylko na bodźce bólowe"
+      }
+    ],
+    "explanation": "ODRUCH BEZWARUNKOWY = wrodzona, STEREOTYPOWA, GENETYCZNIE uwarunkowana, NIEUŚWIADOMIONA reakcja efektora przy udziale OUN. Przykłady: kolanowy, źreniczny, ssania. WARUNKOWY = wyuczony (Pawłow)."
+  },
+  {
+    "id": "physio-cx-096",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Zakres prawidłowego stężenia hemoglobiny we krwi dorosłego mężczyzny wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "12,0-16,0 g/dl"
+      },
+      {
+        "id": "b",
+        "text": "11,0-14,0 g/dl"
+      },
+      {
+        "id": "c",
+        "text": "10,0-13,0 g/dl"
+      },
+      {
+        "id": "d",
+        "text": "13,5-18,0 g/dl"
+      },
+      {
+        "id": "e",
+        "text": "15,0-20,0 g/dl"
+      }
+    ],
+    "explanation": "Normy Hb: MĘŻCZYŹNI 13,5-18 g/dl (8,4-11,2 mmol/l), KOBIETY nieciężarne 12-16 g/dl, ciężarne 11-14 g/dl. A = kobiety nieciężarne, B = ciężarne."
+  },
+  {
+    "id": "physio-cx-097",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Pojemność życiowa płuc (VC) to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "objętość powietrza pozostająca w płucach po maksymalnym wydechu"
+      },
+      {
+        "id": "b",
+        "text": "maksymalna objętość powietrza jaką można usunąć z płuc podczas maksymalnego wydechu po maksymalnym wdechu"
+      },
+      {
+        "id": "c",
+        "text": "objętość powietrza wdychana podczas spokojnego oddechu"
+      },
+      {
+        "id": "d",
+        "text": "całkowita objętość powietrza w płucach"
+      },
+      {
+        "id": "e",
+        "text": "objętość powietrza w przestrzeni martwej"
+      }
+    ],
+    "explanation": "VC = POJEMNOŚĆ ŻYCIOWA = max objętość między max WDECHEM a max WYDECHEM = TV + IRV + ERV (~4,7 l). NIE zawiera RV! A = RV, C = TV, D = TLC."
+  },
+  {
+    "id": "physio-cx-098",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Odprowadzenie V2 w klasycznym EKG należy do odprowadzeń:",
+    "options": [
+      {
+        "id": "a",
+        "text": "dwubiegunowych kończynowych"
+      },
+      {
+        "id": "b",
+        "text": "jednobiegunowych przedsercowych"
+      },
+      {
+        "id": "c",
+        "text": "jednobiegunowych kończynowych"
+      },
+      {
+        "id": "d",
+        "text": "dwubiegunowych przedsercowych"
+      },
+      {
+        "id": "e",
+        "text": "wzmocnionych kończynowych"
+      }
+    ],
+    "explanation": "V1-V6 = odprowadzenia JEDNOBIEGUNOWE PRZEDSERCOWE (Wilsona). Elektroda aktywna na klatce piersiowej, punkt odniesienia = centralna końcówka Wilsona. V2 = IV międzyżebrze, lewa strona mostka."
+  },
+  {
+    "id": "physio-cx-099",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Zwiększenie odsetka limfocytów w leukogramie ponad górną wartość normy nosi nazwę:",
+    "options": [
+      {
+        "id": "a",
+        "text": "limfocytoza"
+      },
+      {
+        "id": "b",
+        "text": "limfopenia"
+      },
+      {
+        "id": "c",
+        "text": "leukocytoza"
+      },
+      {
+        "id": "d",
+        "text": "neutrofilia"
+      },
+      {
+        "id": "e",
+        "text": "monocytoza"
+      }
+    ],
+    "explanation": "LIMFOCYTOZA = limfocytów >45%. Przyczyny: infekcje wirusowe (EBV, CMV), białaczki limfatyczne. LIMFOPENIA = <20%. Leukocytoza = ogólny wzrost WBC."
+  },
+  {
+    "id": "physio-cx-100",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "W jakim miejscu należy badać uderzenie koniuszkowe serca (fizjologicznie)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IV przestrzeń międzyżebrowa lewa przy mostku"
+      },
+      {
+        "id": "b",
+        "text": "II przestrzeń międzyżebrowa prawa przy mostku"
+      },
+      {
+        "id": "c",
+        "text": "VI przestrzeń międzyżebrowa lewa w linii pachowej przedniej"
+      },
+      {
+        "id": "d",
+        "text": "III przestrzeń międzyżebrowa lewa przy mostku"
+      },
+      {
+        "id": "e",
+        "text": "V przestrzeń międzyżebrowa lewa w linii środkowo-obojczykowej"
+      }
+    ],
+    "explanation": "Uderzenie koniuszkowe fizjologicznie: V PRZESTRZEŃ MIĘDZYŻEBROWA LEWA w linii ŚRODKOWO-OBOJCZYKOWEJ. Przesunięcie w lewo = powiększenie serca. Badamy palpacyjnie."
+  },
+  {
+    "id": "physio-cx-101",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Reguła Landsteinera mówi, że:",
+    "options": [
+      {
+        "id": "a",
+        "text": "w osoczu mogą znajdować się tylko przeciwciała dla antygenów nieobecnych na własnych krwinkach"
+      },
+      {
+        "id": "b",
+        "text": "grupa krwi dziedziczy się autosomalnie dominująco"
+      },
+      {
+        "id": "c",
+        "text": "transfuzja krwi niezgodnej grupowo zawsze prowadzi do śmierci"
+      },
+      {
+        "id": "d",
+        "text": "antygeny grup krwi występują tylko na erytrocytach"
+      },
+      {
+        "id": "e",
+        "text": "przeciwciała grup krwi powstają tylko po transfuzji"
+      }
+    ],
+    "explanation": "🩸 REGUŁA LANDSTEINERA: w osoczu mogą być TYLKO przeciwciała, dla których ANTYGENY NIE występują na własnych krwinkach. Np. grupa A ma antygen A w osoczu anty-B (nie anty-A!)."
+  },
+  {
+    "id": "physio-cx-102",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Jakie przeciwciała występują fizjologicznie w osoczu osoby z grupą krwi B Rh(-)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "anty-B"
+      },
+      {
+        "id": "b",
+        "text": "anty-A i anty-B"
+      },
+      {
+        "id": "c",
+        "text": "anty-A"
+      },
+      {
+        "id": "d",
+        "text": "anty-D"
+      },
+      {
+        "id": "e",
+        "text": "anty-A i anty-D"
+      }
+    ],
+    "explanation": "Grupa B Rh(-): ma antygen B w osoczu ANTY-A (reguła Landsteinera). NIE ma anty-D fizjologicznie. NIE ma anty-B (bo ma antygen B). \"Masz B, więc masz anty-A\"."
+  },
+  {
+    "id": "physio-cx-103",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Odruch konsensualny to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "zwężenie źrenicy tylko po stronie oświetlanej"
+      },
+      {
+        "id": "b",
+        "text": "rozszerzenie źrenic w ciemności"
+      },
+      {
+        "id": "c",
+        "text": "zwężenie źrenicy przy patrzeniu na bliski przedmiot"
+      },
+      {
+        "id": "d",
+        "text": "odruchowe zwężenie obu źrenic gdy światło pada tylko na jedną z nich"
+      },
+      {
+        "id": "e",
+        "text": "nierówność źrenic"
+      }
+    ],
+    "explanation": "ODRUCH KONSENSUALNY = zwężenie OBYDWU źrenic przy oświetleniu JEDNEGO oka. Droga przez jądra Edingera-Westphala jest OBUSTRONNA. Brak odruchu konsensualnego = uszkodzenie n. III po stronie nieoświetlanej."
+  },
+  {
+    "id": "physio-cx-104",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Pierwszy ton serca (S1) jest spowodowany:",
+    "options": [
+      {
+        "id": "a",
+        "text": "zamknięciem zastawek półksiężycowatych"
+      },
+      {
+        "id": "b",
+        "text": "zamknięciem zastawek przedsionkowo-komorowych i drganiem strun ścięgnistych"
+      },
+      {
+        "id": "c",
+        "text": "szybkim napełnianiem komór"
+      },
+      {
+        "id": "d",
+        "text": "skurczem przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "otwarciem zastawek przedsionkowo-komorowych"
+      }
+    ],
+    "explanation": "🫀 TON I (S1) = zamknięcie zastawek AV (mitralna + trójdzielna) + drganie strun ścięgnistych i mm. brodawkowatych. Oznacza POCZĄTEK skurczu. Ton głuchy, niski: \"LUB\"."
+  },
+  {
+    "id": "physio-cx-105",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Trzeci ton serca (S3) jest spowodowany:",
+    "options": [
+      {
+        "id": "a",
+        "text": "zamknięciem zastawek półksiężycowatych"
+      },
+      {
+        "id": "b",
+        "text": "skurczem przedsionków"
+      },
+      {
+        "id": "c",
+        "text": "zamknięciem zastawek przedsionkowo-komorowych"
+      },
+      {
+        "id": "d",
+        "text": "szybkim wypełnieniem komór krwią napływającą z przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "otwarciem zastawek półksiężycowatych"
+      }
+    ],
+    "explanation": "🫀 TON III (S3) = faza SZYBKIEGO NAPEŁNIANIA komór. Fizjologiczny u młodych. U dorosłych >40 lat = PATOLOGICZNY (\"galop komorowy\") niewydolność serca. TON IV = skurcz przedsionków."
+  },
+  {
+    "id": "physio-cx-106",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Prawidłowy czas krzepnięcia krwi metodą kropelkową wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "30 sekund - 1 minuta"
+      },
+      {
+        "id": "b",
+        "text": "8-12 minut"
+      },
+      {
+        "id": "c",
+        "text": "15-20 minut"
+      },
+      {
+        "id": "d",
+        "text": "poniżej 30 sekund"
+      },
+      {
+        "id": "e",
+        "text": "2-6 minut"
+      }
+    ],
+    "explanation": "🩸 Czas KRZEPNIĘCIA metodą kropelkową: 2-6 min. Nie mylić z czasem KRWAWIENIA (Duke): też 2-4 min, ale to co innego! Krzepnięcie = kaskada czynników osoczowych. Krwawienie = płytki + naczynia."
+  },
+  {
+    "id": "physio-cx-107",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "W jakim miejscu należy osłuchiwać zastawkę mitralną?",
+    "options": [
+      {
+        "id": "a",
+        "text": "II przestrzeń międzyżebrowa prawa przy mostku"
+      },
+      {
+        "id": "b",
+        "text": "II przestrzeń międzyżebrowa lewa przy mostku"
+      },
+      {
+        "id": "c",
+        "text": "IV przestrzeń międzyżebrowa prawa przy mostku"
+      },
+      {
+        "id": "d",
+        "text": "V przestrzeń międzyżebrowa lewa przyśrodkowo od linii środkowo-obojczykowej"
+      },
+      {
+        "id": "e",
+        "text": "IV przestrzeń międzyżebrowa lewa przy mostku"
+      }
+    ],
+    "explanation": "🫀 Punkty osłuchiwania \"APT-M\": Aorta II prawa, Płucna II lewa, Trójdzielna IV prawa, MITRALNA = V LEWA (koniuszek, przyśrodkowo od linii środkowo-obojczykowej)."
+  },
+  {
+    "id": "physio-cx-108",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Oś elektryczna serca to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "anatomiczna oś długa serca"
+      },
+      {
+        "id": "b",
+        "text": "kierunek przepływu krwi przez serce"
+      },
+      {
+        "id": "c",
+        "text": "wypadkowy wektor depolaryzacji komór w płaszczyźnie czołowej"
+      },
+      {
+        "id": "d",
+        "text": "linia łącząca węzeł SA z węzłem AV"
+      },
+      {
+        "id": "e",
+        "text": "kierunek skurczu mięśnia sercowego"
+      }
+    ],
+    "explanation": "OŚ ELEKTRYCZNA = WYPADKOWY WEKTOR depolaryzacji KOMÓR w płaszczyźnie CZOŁOWEJ. Normogram: 0° do +90°. Oś elektryczna ≠ oś anatomiczna! Zależy od: położenia serca, przewagi komory, zaburzeń przewodzenia."
+  },
+  {
+    "id": "physio-cx-110",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Receptorami pobudzonymi podczas badania odruchu kolanowego są:",
+    "options": [
+      {
+        "id": "a",
+        "text": "nocyceptory"
+      },
+      {
+        "id": "b",
+        "text": "mechanoreceptory skóry"
+      },
+      {
+        "id": "c",
+        "text": "chemoreceptory"
+      },
+      {
+        "id": "d",
+        "text": "termoreceptory"
+      },
+      {
+        "id": "e",
+        "text": "proprioreceptory (wrzeciona mięśniowe)"
+      }
+    ],
+    "explanation": "Odruch kolanowy = rozciągowy. Receptor = WRZECIONO MIĘŚNIOWE (proprioreceptor) w m. czworogłowym. Uderzenie rozciągnięcie pobudzenie wrzeciona włókna Ia motoneuron α skurcz."
+  },
+  {
+    "id": "physio-cx-111",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Zakres normy MCH wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "32-36 pg"
+      },
+      {
+        "id": "b",
+        "text": "80-100 pg"
+      },
+      {
+        "id": "c",
+        "text": "27-31 pg"
+      },
+      {
+        "id": "d",
+        "text": "15-20 pg"
+      },
+      {
+        "id": "e",
+        "text": "40-50 pg"
+      }
+    ],
+    "explanation": "Normy: MCH 27-31 pg (masa), MCV 80-100 fl (objętość), MCHC 32-36 g/dl (stężenie). A = MCHC, B = MCV! MCH = hipochromia, MCH = makrocytoza."
+  },
+  {
+    "id": "physio-cx-112",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Miarą ostrości wzroku jest:",
+    "options": [
+      {
+        "id": "a",
+        "text": "pole widzenia w stopniach"
+      },
+      {
+        "id": "b",
+        "text": "zdolność akomodacji oka"
+      },
+      {
+        "id": "c",
+        "text": "zdolność rozdzielcza oka (najmniejsza odległość kątowa ~1 minuta)"
+      },
+      {
+        "id": "d",
+        "text": "wrażliwość na światło"
+      },
+      {
+        "id": "e",
+        "text": "zdolność rozróżniania barw"
+      }
+    ],
+    "explanation": "OSTROŚĆ WZROKU = ZDOLNOŚĆ ROZDZIELCZA = najmniejsza odległość KĄTOWA między punktami rozpoznawanymi jako oddzielne. Prawidłowo ~1 MINUTA KĄTOWA. Badamy tablicami Snellena."
+  },
+  {
+    "id": "physio-cx-113",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Dlaczego w klasycznym EKG nie jest widoczna repolaryzacja przedsionków?",
+    "options": [
+      {
+        "id": "a",
+        "text": "przedsionki nie ulegają repolaryzacji"
+      },
+      {
+        "id": "b",
+        "text": "jest maskowana przez zespół QRS"
+      },
+      {
+        "id": "c",
+        "text": "repolaryzacja przedsionków jest zbyt wolna"
+      },
+      {
+        "id": "d",
+        "text": "elektrody są zbyt daleko od przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "repolaryzacja zachodzi jednocześnie z depolaryzacją"
+      }
+    ],
+    "explanation": "Repolaryzacja przedsionków (załamek Ta) istnieje, ale jest MASKOWANA przez ZESPÓŁ QRS! Czasowo pokrywa się z depolaryzacją komór, a amplituda QRS jest większa. Widoczna przy bloku AV."
+  },
+  {
+    "id": "physio-cx-114",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "W odprowadzeniu III klasycznego EKG elektroda dodatnia (+) znajduje się na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "lewym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "prawym przedramieniu"
+      },
+      {
+        "id": "c",
+        "text": "prawym podudziu"
+      },
+      {
+        "id": "d",
+        "text": "lewym podudziu"
+      },
+      {
+        "id": "e",
+        "text": "klatce piersiowej"
+      }
+    ],
+    "explanation": "Odprowadzenia Einthovena: I = R(-) L(+), II = R(-) F(+), III = L(-) F(+). W III: elektroda (+) na LEWEJ NODZE (F = foot = zielona), (-) na lewej ręce."
+  },
+  {
+    "id": "physio-cx-117",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Wysokość (amplituda) tętna zależna jest głównie od:",
+    "options": [
+      {
+        "id": "a",
+        "text": "częstości akcji serca"
+      },
+      {
+        "id": "b",
+        "text": "ciśnienia rozkurczowego"
+      },
+      {
+        "id": "c",
+        "text": "lepkości krwi"
+      },
+      {
+        "id": "d",
+        "text": "długości naczyń"
+      },
+      {
+        "id": "e",
+        "text": "wielkości objętości wyrzutowej serca"
+      }
+    ],
+    "explanation": "WYSOKOŚĆ tętna = ciśnienie tętna (PP) ∝ OBJĘTOŚĆ WYRZUTOWA. Im więcej krwi wyrzuca serce, tym większa \"fala\". Tętno wysokie = niedomykalność aortalna. Tętno niskie = stenoza aortalna."
+  },
+  {
+    "id": "physio-cx-118",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Odstęp ST w EKG obrazuje:",
+    "options": [
+      {
+        "id": "a",
+        "text": "okres od końca depolaryzacji komór do końca ich repolaryzacji"
+      },
+      {
+        "id": "b",
+        "text": "depolaryzację przedsionków"
+      },
+      {
+        "id": "c",
+        "text": "przewodzenie przedsionkowo-komorowe"
+      },
+      {
+        "id": "d",
+        "text": "depolaryzację komór"
+      },
+      {
+        "id": "e",
+        "text": "skurcz izowolumetryczny"
+      }
+    ],
+    "explanation": "ODSTĘP ST = od końca QRS do KOŃCA T = cała repolaryzacja komór. ODCINEK ST = od końca QRS do początku T = faza plateau. Uniesienie ST = zawał STEMI. Obniżenie ST = niedokrwienie."
+  },
+  {
+    "id": "physio-cx-119",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Wskaźnik Tiffeneau jest to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "procentowy stosunek FEV1 do pojemności życiowej (VC)"
+      },
+      {
+        "id": "b",
+        "text": "stosunek objętości zalegającej do TLC"
+      },
+      {
+        "id": "c",
+        "text": "maksymalny przepływ wydechowy"
+      },
+      {
+        "id": "d",
+        "text": "objętość oddechowa w spoczynku"
+      },
+      {
+        "id": "e",
+        "text": "czynnościowa pojemność zalegająca"
+      }
+    ],
+    "explanation": "TIFFENEAU = FEV1/VC × 100%. Norma 75-80%. <70% = OBTURACJA (astma, POChP). W restrykcji Tiffeneau N lub . FEV1 = natężona objętość wydechowa 1-sekundowa."
+  },
+  {
+    "id": "physio-cx-120",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Gdzie należy umieścić żółtą elektrodę kończynową podczas wykonywania klasycznego badania EKG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "na prawym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "na lewym podudziu"
+      },
+      {
+        "id": "c",
+        "text": "na prawym podudziu"
+      },
+      {
+        "id": "d",
+        "text": "na lewym przedramieniu"
+      },
+      {
+        "id": "e",
+        "text": "na klatce piersiowej"
+      }
+    ],
+    "explanation": "Elektrody: czerwona = PRAWA ręka, ŻÓŁTA = LEWA RĘKA (przedramię), zielona = lewa noga, czarna = prawa noga. Żółta = L = Left arm."
+  },
+  {
+    "id": "physio-cx-121",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Ostrość wzroku to (definicja):",
+    "options": [
+      {
+        "id": "a",
+        "text": "zdolność widzenia odległych przedmiotów"
+      },
+      {
+        "id": "b",
+        "text": "zakres pola widzenia w stopniach"
+      },
+      {
+        "id": "c",
+        "text": "zdolność do rozpoznawania dwóch leżących blisko siebie punktów jako oddzielnych"
+      },
+      {
+        "id": "d",
+        "text": "zdolność akomodacji soczewki"
+      },
+      {
+        "id": "e",
+        "text": "zdolność adaptacji do ciemności"
+      }
+    ],
+    "explanation": "OSTROŚĆ WZROKU = zdolność do rozpoznawania DWÓCH BLISKICH PUNKTÓW jako ODDZIELNYCH = zdolność rozdzielcza. Prawidłowo ~1 minuta kątowa. Mierzymy tablicami Snellena."
+  },
+  {
+    "id": "physio-cx-122",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Czas krwawienia zależy od:",
+    "options": [
+      {
+        "id": "a",
+        "text": "liczby płytek krwi, ich funkcji i stanu ściany naczyń"
+      },
+      {
+        "id": "b",
+        "text": "stężenia fibrynogenu w osoczu"
+      },
+      {
+        "id": "c",
+        "text": "aktywności czynników krzepnięcia"
+      },
+      {
+        "id": "d",
+        "text": "stężenia protrombiny"
+      },
+      {
+        "id": "e",
+        "text": "poziomu witaminy K"
+      }
+    ],
+    "explanation": "🩸 Czas KRWAWIENIA = hemostaza PIERWOTNA: 1) PŁYTKI (liczba i funkcja), 2) NACZYNIA (ściana). NIE zależy od czynników krzepnięcia! Czas KRZEPNIĘCIA = hemostaza wtórna (czynniki osoczowe)."
+  },
+  {
+    "id": "physio-cx-123",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Indeks/wskaźnik barwny krwi to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "stężenie hemoglobiny w g/dl"
+      },
+      {
+        "id": "b",
+        "text": "stosunek procentowej zawartości hemoglobiny do procentowej liczby erytrocytów"
+      },
+      {
+        "id": "c",
+        "text": "liczba erytrocytów w 1 mm³"
+      },
+      {
+        "id": "d",
+        "text": "wartość hematokrytu"
+      },
+      {
+        "id": "e",
+        "text": "średnia objętość krwinki"
+      }
+    ],
+    "explanation": "WSKAŹNIK BARWNY = (%Hb) / (%RBC). Informuje o względnym stężeniu Hb w krwinkach. Norma 0,85-1,1. <0,85 = hipochromia, >1,1 = hiperchromia."
+  },
+  {
+    "id": "physio-cx-124",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Wartość hematokrytu zależy od:",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko liczby krwinek czerwonych"
+      },
+      {
+        "id": "b",
+        "text": "liczby krwinek, objętości krwinek i objętości osocza"
+      },
+      {
+        "id": "c",
+        "text": "stężenia hemoglobiny"
+      },
+      {
+        "id": "d",
+        "text": "ciśnienia osmotycznego osocza"
+      },
+      {
+        "id": "e",
+        "text": "lepkości krwi"
+      }
+    ],
+    "explanation": "🩸 HCT zależy od: 1) LICZBY krwinek (RBC HCT), 2) OBJĘTOŚCI krwinek (MCV HCT), 3) OBJĘTOŚCI OSOCZA (odwodnienie osocze HCT pozorny)."
+  },
+  {
+    "id": "physio-cx-125",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Co oznacza skrót MCHC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "średnia objętość krwinki czerwonej"
+      },
+      {
+        "id": "b",
+        "text": "średnia masa hemoglobiny w krwince"
+      },
+      {
+        "id": "c",
+        "text": "średnie stężenie hemoglobiny w krwince czerwonej"
+      },
+      {
+        "id": "d",
+        "text": "całkowita masa hemoglobiny we krwi"
+      },
+      {
+        "id": "e",
+        "text": "minimalna zawartość hemoglobiny w krwince"
+      }
+    ],
+    "explanation": "MCHC = Mean Corpuscular Hemoglobin Concentration = ŚREDNIE STĘŻENIE Hb w krwince. Wzór: Hb/HCT × 100. Norma 32-36 g/dl. A = MCV, B = MCH."
+  },
+  {
+    "id": "physio-cx-126",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Zakres prawidłowej liczby płytek krwi u dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "150-400 tys./mm³"
+      },
+      {
+        "id": "b",
+        "text": "50-100 tys./mm³"
+      },
+      {
+        "id": "c",
+        "text": "500-800 tys./mm³"
+      },
+      {
+        "id": "d",
+        "text": "10-50 tys./mm³"
+      },
+      {
+        "id": "e",
+        "text": "1-2 mln/mm³"
+      }
+    ],
+    "explanation": "🩸 Norma PLT: 150-400 tys./mm³ (= 150-400 × 10⁹/l). <150 tys. = małopłytkowość, >400 tys. = nadpłytkowość. Krwawienia spontaniczne przy <20-30 tys."
+  },
+  {
+    "id": "physio-cx-127",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Jakie grupy krwi może mieć potomstwo rodziców z grupą B Rh(-)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko B Rh(-)"
+      },
+      {
+        "id": "b",
+        "text": "B Rh(-) lub 0 Rh(-)"
+      },
+      {
+        "id": "c",
+        "text": "A, B, AB lub 0"
+      },
+      {
+        "id": "d",
+        "text": "B Rh(-) lub B Rh(+)"
+      },
+      {
+        "id": "e",
+        "text": "tylko 0 Rh(-)"
+      }
+    ],
+    "explanation": "B Rh(-) × B Rh(-): Genotypy IᴮIᴮ lub IᴮIᵒ. Jeśli oboje IᴮIᵒ potomstwo: B lub 0. Rh: dd × dd = tylko dd (Rh-). Możliwe: B Rh(-) lub 0 Rh(-)."
+  },
+  {
+    "id": "physio-cx-128",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Prawidłowy odsetek eozynofilów w leukogramie zdrowego dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2-4%"
+      },
+      {
+        "id": "b",
+        "text": "10-15%"
+      },
+      {
+        "id": "c",
+        "text": "20-45%"
+      },
+      {
+        "id": "d",
+        "text": "50-70%"
+      },
+      {
+        "id": "e",
+        "text": "0-1%"
+      }
+    ],
+    "explanation": "Leukogram: neutrofile 50-70%, limfocyty 20-45%, monocyty 2-8%, EOZYNOFILE 2-4%, bazofile 0-1%. Eozynofilia >4% = alergia, pasożyty, choroby autoimmunologiczne."
+  },
+  {
+    "id": "physio-cx-129",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Prawidłowy odsetek neutrofilów w leukogramie zdrowego dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "20-45%"
+      },
+      {
+        "id": "b",
+        "text": "2-8%"
+      },
+      {
+        "id": "c",
+        "text": "0-1%"
+      },
+      {
+        "id": "d",
+        "text": "80-90%"
+      },
+      {
+        "id": "e",
+        "text": "60-70%"
+      }
+    ],
+    "explanation": "NEUTROFILE = najliczniejsza populacja WBC: 60-70%. A = limfocyty, C = monocyty, D = bazofile. Neutrofilia = infekcje bakteryjne, stres, stany zapalne."
+  },
+  {
+    "id": "physio-cx-130",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Prawidłowy odsetek monocytów w leukogramie zdrowego dorosłego człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "20-45%"
+      },
+      {
+        "id": "b",
+        "text": "50-70%"
+      },
+      {
+        "id": "c",
+        "text": "0-1%"
+      },
+      {
+        "id": "d",
+        "text": "4-8%"
+      },
+      {
+        "id": "e",
+        "text": "10-15%"
+      }
+    ],
+    "explanation": "MONOCYTY: 4-8% (lub 2-8%). Prekursory makrofagów tkankowych. Monocytoza = przewlekłe infekcje, choroby autoimmunologiczne, nowotwory. A = limfocyty, B = neutrofile, C = bazofile."
+  },
+  {
+    "id": "physio-cx-131",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Wielkość pola widzenia zależy od:",
+    "options": [
+      {
+        "id": "a",
+        "text": "rozmieszczenia receptorów na siatkówce, anatomii oka i ilości energii pochłoniętej przez siatkówkę"
+      },
+      {
+        "id": "b",
+        "text": "długości fali świetlnej"
+      },
+      {
+        "id": "c",
+        "text": "ostrości wzroku"
+      },
+      {
+        "id": "d",
+        "text": "średnicy źrenicy"
+      },
+      {
+        "id": "e",
+        "text": "zdolności akomodacji soczewki"
+      }
+    ],
+    "explanation": "Pole widzenia zależy od: 1) rozmieszczenia receptorów, 2) anatomii oka (nos, brwi ograniczają), 3) ilości ENERGII. NIE zależy od długości fali! Największe dla bieli, najmniejsze dla zieleni."
+  },
+  {
+    "id": "physio-cx-132",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Cecha EKG (cechowanie) jest to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "prędkość przesuwu papieru"
+      },
+      {
+        "id": "b",
+        "text": "wychylenie od linii izoelektrycznej przyporządkowujące 1mV amplitudę 10mm"
+      },
+      {
+        "id": "c",
+        "text": "częstość rytmu serca"
+      },
+      {
+        "id": "d",
+        "text": "położenie osi elektrycznej serca"
+      },
+      {
+        "id": "e",
+        "text": "czas trwania zespołu QRS"
+      }
+    ],
+    "explanation": "CECHA EKG = wychylenie odpowiadające 1 mV standardowo 10 mm. Służy do kalibracji. Można zmienić na 5 mm/mV lub 20 mm/mV. \"Schodek\" na początku zapisu."
+  },
+  {
+    "id": "physio-cx-133",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Receptorami pobudzanymi podczas wywoływania odruchu ze ścięgna Achillesa są:",
+    "options": [
+      {
+        "id": "a",
+        "text": "receptory ścięgniste Golgiego"
+      },
+      {
+        "id": "b",
+        "text": "receptory pierścienno-spiralne we wrzecionach mięśniowych"
+      },
+      {
+        "id": "c",
+        "text": "nocyceptory"
+      },
+      {
+        "id": "d",
+        "text": "mechanoreceptory skóry"
+      },
+      {
+        "id": "e",
+        "text": "receptory kłębków szyjnych"
+      }
+    ],
+    "explanation": "Odruchy rozciągowe - receptor = WRZECIONO MIĘŚNIOWE (zakończenia PIERŚCIENNO-SPIRALNE typu Ia). Receptory Golgiego pośredniczą w odruchu ODWROTNYM (hamującym)."
+  },
+  {
+    "id": "physio-cx-134",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "W LICZNIKU ułamka Rinniego wpisujemy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "czas przewodnictwa kostnego"
+      },
+      {
+        "id": "b",
+        "text": "różnicę czasów przewodnictwa"
+      },
+      {
+        "id": "c",
+        "text": "stosunek przewodnictw"
+      },
+      {
+        "id": "d",
+        "text": "czas przewodnictwa powietrznego"
+      },
+      {
+        "id": "e",
+        "text": "amplitudę dźwięku"
+      }
+    ],
+    "explanation": "Ułamek Rinniego = PP/PK (Powietrzne na górze, Kostne na dole). LICZNIK = czas przewodnictwa POWIETRZNEGO. Np. 60s/20s = Rinne (+)."
+  },
+  {
+    "id": "physio-cx-135",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Czynnościowa pojemność zalegająca (FRC) jest to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "objętość powietrza po maksymalnym wydechu"
+      },
+      {
+        "id": "b",
+        "text": "maksymalna objętość powietrza w płucach"
+      },
+      {
+        "id": "c",
+        "text": "objętość wydychana podczas spokojnego oddechu"
+      },
+      {
+        "id": "d",
+        "text": "objętość przestrzeni martwej"
+      },
+      {
+        "id": "e",
+        "text": "objętość powietrza w płucach na koniec normalnego wydechu"
+      }
+    ],
+    "explanation": "FRC = powietrze w płucach po SPOKOJNYM WYDECHU = ERV + RV (~2,5 l). \"Pozycja spoczynkowa\" układu oddechowego. A = RV, B = TLC. FRC nie można zmierzyć spirometrem."
+  },
+  {
+    "id": "physio-cx-136",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Indeks/wskaźnik barwny krwi jest to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "stosunek procentowej zawartości Hb do procentowej liczby RBC"
+      },
+      {
+        "id": "b",
+        "text": "stężenie hemoglobiny w g/dl"
+      },
+      {
+        "id": "c",
+        "text": "liczba erytrocytów w 1 mm³"
+      },
+      {
+        "id": "d",
+        "text": "wartość hematokrytu"
+      },
+      {
+        "id": "e",
+        "text": "średnia objętość krwinki"
+      }
+    ],
+    "explanation": "WSKAŹNIK BARWNY = (%Hb) / (%RBC). Norma 0,85-1,1. <0,85 = hipochromia, >1,1 = hiperchromia. Informuje o względnym stężeniu Hb w krwinkach."
+  },
+  {
+    "id": "physio-cx-137",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Wartość hematokrytu zależy od:",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko liczby krwinek czerwonych"
+      },
+      {
+        "id": "b",
+        "text": "liczby krwinek, objętości krwinek i objętości osocza"
+      },
+      {
+        "id": "c",
+        "text": "stężenia hemoglobiny"
+      },
+      {
+        "id": "d",
+        "text": "ciśnienia osmotycznego osocza"
+      },
+      {
+        "id": "e",
+        "text": "lepkości krwi"
+      }
+    ],
+    "explanation": "🩸 HCT zależy od: 1) LICZBY krwinek, 2) OBJĘTOŚCI krwinek (MCV), 3) OBJĘTOŚCI OSOCZA. Odwodnienie osocze HCT pozorny."
+  },
+  {
+    "id": "physio-cx-138",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Do czynników przyspieszających OB NIE należy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "spadek stosunku albuminy/globuliny"
+      },
+      {
+        "id": "b",
+        "text": "wzrost stosunku lecytyna/cholesterol"
+      },
+      {
+        "id": "c",
+        "text": "zwiększenie liczby krwinek czerwonych"
+      },
+      {
+        "id": "d",
+        "text": "zwiększenie zawartości hemoglobiny w krwinkach"
+      },
+      {
+        "id": "e",
+        "text": "zmniejszenie liczby krwinek czerwonych"
+      }
+    ],
+    "explanation": "PRZYSPIESZAJĄ OB: albuminy/globuliny, lecytyna/cholesterol, Hb, RBC. ZWIĘKSZENIE liczby RBC SPOWALNIA OB (więcej krwinek = większy opór opadania)."
+  },
+  {
+    "id": "physio-cx-139",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Jakie grupy krwi może mieć potomstwo rodziców z grupą B Rh(-)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko B Rh(-)"
+      },
+      {
+        "id": "b",
+        "text": "A, B, AB lub 0"
+      },
+      {
+        "id": "c",
+        "text": "B Rh(-) lub B Rh(+)"
+      },
+      {
+        "id": "d",
+        "text": "B Rh(-) lub 0 Rh(-)"
+      },
+      {
+        "id": "e",
+        "text": "tylko 0 Rh(-)"
+      }
+    ],
+    "explanation": "B Rh(-) × B Rh(-): Genotypy IᴮIᴮ lub IᴮIᵒ. Jeśli oboje IᴮIᵒ B lub 0. Rh: dd × dd = tylko dd. Możliwe: B Rh(-) lub 0 Rh(-)."
+  },
+  {
+    "id": "physio-cx-140",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Jakie przeciwciała występują fizjologicznie u osoby z grupą A Rh(-)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "anty-A"
+      },
+      {
+        "id": "b",
+        "text": "anty-A i anty-B"
+      },
+      {
+        "id": "c",
+        "text": "anty-D"
+      },
+      {
+        "id": "d",
+        "text": "anty-B i anty-D"
+      },
+      {
+        "id": "e",
+        "text": "anty-B"
+      }
+    ],
+    "explanation": "Grupa A Rh(-): ma antygen A w osoczu ANTY-B (reguła Landsteinera). NIE ma anty-A ani anty-D fizjologicznie."
+  },
+  {
+    "id": "physio-cx-142",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Pojemność wdechowa (IC) to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "objętość wdychana podczas spokojnego oddechu"
+      },
+      {
+        "id": "b",
+        "text": "maksymalna objętość jaką można wdechnąć po spokojnym wydechu (TV + IRV)"
+      },
+      {
+        "id": "c",
+        "text": "maksymalna objętość płuc"
+      },
+      {
+        "id": "d",
+        "text": "objętość zalegająca plus ERV"
+      },
+      {
+        "id": "e",
+        "text": "pojemność życiowa minus RV"
+      }
+    ],
+    "explanation": "IC = POJEMNOŚĆ WDECHOWA = TV + IRV = ~3,5 l. Max objętość do WDECHNU od pozycji spoczynkowej. IC = VC - ERV = TLC - FRC."
+  },
+  {
+    "id": "physio-cx-144",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Odstęp PQ w EKG obrazuje:",
+    "options": [
+      {
+        "id": "a",
+        "text": "depolaryzację przedsionków oraz przewodzenie przez węzeł AV i pęczek Hisa"
+      },
+      {
+        "id": "b",
+        "text": "tylko depolaryzację przedsionków"
+      },
+      {
+        "id": "c",
+        "text": "depolaryzację komór"
+      },
+      {
+        "id": "d",
+        "text": "repolaryzację przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "skurcz izowolumetryczny"
+      }
+    ],
+    "explanation": "ODSTĘP PQ = P + odcinek PQ = 0,12-0,20 s. Obejmuje: depolaryzację przedsionków + przewodzenie przez węzeł AV, pęczek Hisa, odnogi. Wydłużony = blok AV I°."
+  },
+  {
+    "id": "physio-cx-151",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Załamek T w EKG obrazuje:",
+    "options": [
+      {
+        "id": "a",
+        "text": "depolaryzację komór"
+      },
+      {
+        "id": "b",
+        "text": "depolaryzację przedsionków"
+      },
+      {
+        "id": "c",
+        "text": "repolaryzację przedsionków"
+      },
+      {
+        "id": "d",
+        "text": "skurcz przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "repolaryzację komór"
+      }
+    ],
+    "explanation": "Załamek T = REPOLARYZACJA KOMÓR. Prawidłowo dodatni w większości odprowadzeń. T ujemny = niedokrwienie. T szpiczasty = hiperkaliemia. T spłaszczony = hipokaliemia."
+  },
+  {
+    "id": "physio-cx-152",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Załamek U w EKG:",
+    "options": [
+      {
+        "id": "a",
+        "text": "zawsze jest obecny i obrazuje depolaryzację komór"
+      },
+      {
+        "id": "b",
+        "text": "obrazuje skurcz przedsionków"
+      },
+      {
+        "id": "c",
+        "text": "jest patologiczny i wymaga leczenia"
+      },
+      {
+        "id": "d",
+        "text": "nie zawsze występuje, prawdopodobnie repolaryzacja włókien Purkinjego"
+      },
+      {
+        "id": "e",
+        "text": "występuje tylko przy tachykardii"
+      }
+    ],
+    "explanation": "Załamek U - mały, ZA załamkiem T. NIE ZAWSZE występuje. Geneza: prawdopodobnie repolaryzacja włókien Purkinjego. WYSOKI U = HIPOKALIEMIA!"
+  },
+  {
+    "id": "physio-cx-154",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Odstęp QT w EKG obrazuje:",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko depolaryzację komór"
+      },
+      {
+        "id": "b",
+        "text": "tylko repolaryzację komór"
+      },
+      {
+        "id": "c",
+        "text": "przewodzenie przedsionkowo-komorowe"
+      },
+      {
+        "id": "d",
+        "text": "czas trwania skurczu przedsionków"
+      },
+      {
+        "id": "e",
+        "text": "depolaryzację i repolaryzację komór"
+      }
+    ],
+    "explanation": "Odstęp QT = QRS + ST + T = CAŁA aktywność elektryczna komór. Długi QT ryzyko torsade de pointes. QTc >440-460 ms = wydłużony."
+  },
+  {
+    "id": "physio-cx-155",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Odstęp RR w EKG obrazuje:",
+    "options": [
+      {
+        "id": "a",
+        "text": "czas depolaryzacji komór"
+      },
+      {
+        "id": "b",
+        "text": "czas repolaryzacji komór"
+      },
+      {
+        "id": "c",
+        "text": "czas trwania jednego cyklu serca"
+      },
+      {
+        "id": "d",
+        "text": "przewodzenie przez węzeł AV"
+      },
+      {
+        "id": "e",
+        "text": "okres refrakcji"
+      }
+    ],
+    "explanation": "RR = odległość między szczytami R = czas JEDNEGO CYKLU SERCA. HR 75/min RR ~800 ms. HR = 60/RR(s). Różnica RR >0,16 s = arytmia."
+  },
+  {
+    "id": "physio-cx-156",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Wartość ciśnienia skurczowego PODWYŻSZONEGO (wg nowej klasyfikacji) wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "<120 mmHg"
+      },
+      {
+        "id": "b",
+        "text": "120-139 mmHg"
+      },
+      {
+        "id": "c",
+        "text": "130-139 mmHg"
+      },
+      {
+        "id": "d",
+        "text": "≥140 mmHg"
+      },
+      {
+        "id": "e",
+        "text": "160-179 mmHg"
+      }
+    ],
+    "explanation": "🩺 NOWA KLASYFIKACJA 2024 dla SBP: Niepodwyższone: <120 mmHg | Podwyższone: 120-139 mmHg | Nadciśnienie: ≥140 mmHg. STARA klasyfikacja ESC: optymalne <120, prawidłowe 120-129, wysokie prawidłowe 130-139, nadciśnienie I° 140-159, II° 160-179, III° ≥180. Nowa klasyfikacja jest prostsza - łączy stare \"prawidłowe\" i \"wysokie prawidłowe\" w jedną kategorię \"podwyższone\"!"
+  },
+  {
+    "id": "physio-cx-157",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Ośrodek odruchu ze ścięgna Achillesa zlokalizowany jest w:",
+    "options": [
+      {
+        "id": "a",
+        "text": "segmentach L2-L4"
+      },
+      {
+        "id": "b",
+        "text": "segmentach C5-C6"
+      },
+      {
+        "id": "c",
+        "text": "segmentach Th8-Th10"
+      },
+      {
+        "id": "d",
+        "text": "segmentach S1-S2"
+      },
+      {
+        "id": "e",
+        "text": "rdzeniu przedłużonym"
+      }
+    ],
+    "explanation": "Ośrodki: biceps C5-C6, triceps C6-C7, kolanowy L2-L4, ACHILLESA S1-S2. Odruch Achillesa = n. piszczelowy m. trójgłowy łydki."
+  },
+  {
+    "id": "physio-cx-158",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Ośrodek odruchu z mięśnia dwugłowego ramienia zlokalizowany jest w:",
+    "options": [
+      {
+        "id": "a",
+        "text": "segmentach C5-C6"
+      },
+      {
+        "id": "b",
+        "text": "segmentach C6-C7"
+      },
+      {
+        "id": "c",
+        "text": "segmentach L2-L4"
+      },
+      {
+        "id": "d",
+        "text": "segmentach S1-S2"
+      },
+      {
+        "id": "e",
+        "text": "segmentach Th1-Th2"
+      }
+    ],
+    "explanation": "Odruch z BICEPSA = C5-C6 (n. mięśniowo-skórny). Odruch z TRICEPSA = C6-C7. \"5-6 zginamy, 6-7 prostujemy\"."
+  },
+  {
+    "id": "physio-cx-159",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Ośrodek odruchu z mięśnia trójgłowego ramienia zlokalizowany jest w:",
+    "options": [
+      {
+        "id": "a",
+        "text": "segmentach C5-C6"
+      },
+      {
+        "id": "b",
+        "text": "segmentach L2-L4"
+      },
+      {
+        "id": "c",
+        "text": "segmentach S1-S2"
+      },
+      {
+        "id": "d",
+        "text": "segmentach C3-C4"
+      },
+      {
+        "id": "e",
+        "text": "segmentach C6-C7"
+      }
+    ],
+    "explanation": "Odruch z TRICEPSA = C6-C7 (głównie C7), n. promieniowy. Uderzenie w ścięgno wyprost przedramienia."
+  },
+  {
+    "id": "physio-cx-160",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "Elektroda czynna (+) w odprowadzeniu III znajduje się na:",
+    "options": [
+      {
+        "id": "a",
+        "text": "lewym przedramieniu"
+      },
+      {
+        "id": "b",
+        "text": "prawym przedramieniu"
+      },
+      {
+        "id": "c",
+        "text": "lewym podudziu"
+      },
+      {
+        "id": "d",
+        "text": "prawym podudziu"
+      },
+      {
+        "id": "e",
+        "text": "klatce piersiowej"
+      }
+    ],
+    "explanation": "Odprowadzenia Einthovena: I = L(+)-R(-), II = F(+)-R(-), III = F(+)-L(-). W III: (+) na LEWEJ NODZE (F = foot = zielona)."
+  },
+  {
+    "id": "physio-cx-161",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Od czego zależy czas trwania odruchu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "od typu bodźca"
+      },
+      {
+        "id": "b",
+        "text": "od temperatury ciała"
+      },
+      {
+        "id": "c",
+        "text": "od wieku badanego"
+      },
+      {
+        "id": "d",
+        "text": "od liczby neuronów (synaps) w łuku odruchowym"
+      },
+      {
+        "id": "e",
+        "text": "od pory dnia"
+      }
+    ],
+    "explanation": "Czas odruchu zależy od LICZBY SYNAPS. Każda synapsa = opóźnienie ~0,5 ms. Odruchy MONOSYNAPTYCZNE szybsze niż WIELOSYNAPTYCZNE."
+  },
+  {
+    "id": "physio-cx-162",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "b",
+    "is_active": true,
+    "text": "Charakterystyczne cechy przeciwciał w układzie Rh (vs AB0):",
+    "options": [
+      {
+        "id": "a",
+        "text": "są obecne od urodzenia"
+      },
+      {
+        "id": "b",
+        "text": "przechodzą przez łożysko, są IgG, powstają po uczuleniu"
+      },
+      {
+        "id": "c",
+        "text": "są klasy IgM"
+      },
+      {
+        "id": "d",
+        "text": "nie przechodzą przez łożysko"
+      },
+      {
+        "id": "e",
+        "text": "aktywują dopełniacz silniej niż anty-A/B"
+      }
+    ],
+    "explanation": "🩸 Anty-Rh: IgG (małe, PRZECHODZĄ przez łożysko!), powstają PO UCZULENIU. Anty-AB0: IgM (duże, NIE przechodzą), są \"naturalne\"."
+  },
+  {
+    "id": "physio-cx-163",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "d",
+    "is_active": true,
+    "text": "Zakres częstotliwości dźwięków słyszalnych przez człowieka wynosi:",
+    "options": [
+      {
+        "id": "a",
+        "text": "20-200 Hz"
+      },
+      {
+        "id": "b",
+        "text": "100-10000 Hz"
+      },
+      {
+        "id": "c",
+        "text": "1000-50000 Hz"
+      },
+      {
+        "id": "d",
+        "text": "16-20000 Hz"
+      },
+      {
+        "id": "e",
+        "text": "50-5000 Hz"
+      }
+    ],
+    "explanation": "Słyszalność: 16 (20) - 20000 Hz. <16 Hz = infradźwięki, >20000 Hz = ultradźwięki. Największa czułość: 1000-4000 Hz (mowa)."
+  },
+  {
+    "id": "physio-cx-165",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Od czego zależy czas krzepnięcia (vs czas krwawienia)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "od osoczowych czynników krzepnięcia"
+      },
+      {
+        "id": "b",
+        "text": "od liczby płytek krwi"
+      },
+      {
+        "id": "c",
+        "text": "od stanu ściany naczyń"
+      },
+      {
+        "id": "d",
+        "text": "od czynnika von Willebranda"
+      },
+      {
+        "id": "e",
+        "text": "od funkcji płytek"
+      }
+    ],
+    "explanation": "🩸 Czas KRZEPNIĘCIA = czynniki OSOCZOWE (kaskada I-XIII). Czas KRWAWIENIA = PŁYTKI + NACZYNIA (hemostaza pierwotna). Wydłużone krzepnięcie = hemofilia."
+  },
+  {
+    "id": "physio-cx-167",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "a",
+    "is_active": true,
+    "text": "Stany fizjologiczne powodujące wzrost OB u mężczyzny:",
+    "options": [
+      {
+        "id": "a",
+        "text": "intensywny wysiłek, obfity posiłek, gorąca kąpiel, stres"
+      },
+      {
+        "id": "b",
+        "text": "sen, odpoczynek"
+      },
+      {
+        "id": "c",
+        "text": "głodzenie, odwodnienie"
+      },
+      {
+        "id": "d",
+        "text": "hipotermia"
+      },
+      {
+        "id": "e",
+        "text": "nadmiar erytrocytów"
+      }
+    ],
+    "explanation": "Fizjologiczny OB: WYSIŁEK, POSIŁEK, GORĄCA KĄPIEL, STRES. Także: ciąża, miesiączka. OB w: policytemii, sferocytozie."
+  },
+  {
+    "id": "physio-cx-168",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "e",
+    "is_active": true,
+    "text": "Odstęp QT w EKG zawiera elementy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "tylko zespół QRS"
+      },
+      {
+        "id": "b",
+        "text": "załamek P + zespół QRS"
+      },
+      {
+        "id": "c",
+        "text": "tylko załamek T"
+      },
+      {
+        "id": "d",
+        "text": "odcinek PQ + zespół QRS"
+      },
+      {
+        "id": "e",
+        "text": "zespół QRS + odcinek ST + załamek T"
+      }
+    ],
+    "explanation": "QT = od początku Q do końca T = QRS + ST + T = CAŁA aktywność komór (depolaryzacja + repolaryzacja). ~360-400 ms, zależy od HR."
+  },
+  {
+    "id": "physio-cx-170",
+    "topic_id": "PHYS-CX",
+    "source_code": null,
+    "batch_label": null,
+    "correct_option_id": "c",
+    "is_active": true,
+    "text": "W jakiej fazie cyklu sercowego powstaje uderzenie koniuszkowe?",
+    "options": [
+      {
+        "id": "a",
+        "text": "podczas rozkurczu izotonicznego"
+      },
+      {
+        "id": "b",
+        "text": "podczas szybkiego napełniania komór"
+      },
+      {
+        "id": "c",
+        "text": "podczas skurczu izotonicznego"
+      },
+      {
+        "id": "d",
+        "text": "podczas powolnego napełniania komór"
+      },
+      {
+        "id": "e",
+        "text": "podczas wyrzutu krwi"
+      }
+    ],
+    "explanation": "Uderzenie koniuszkowe = faza SKURCZU IZOTONICZNEGO. W następstwie wyrzutu krwi z komór dochodzi do obniżenia podstawy serca, rotacji oraz wypchnięcia koniuszka serca do przodu."
+  }
+]

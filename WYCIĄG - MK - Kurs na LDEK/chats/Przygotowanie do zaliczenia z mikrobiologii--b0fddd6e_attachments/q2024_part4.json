@@ -1,0 +1,147 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-235",
+      "text": "Bakteria zdolna do przeżycia zarówno w warunkach tlenowych jak i beztlenowych, należąca do Gram-ujemnych, której optymalnym podłożem hodowlanym jest agar czekoladowy, to:",
+      "options": [
+        "Haemophilus influenzae",
+        "Neisseria meningitidis",
+        "Moraxella catarrhalis",
+        "Veillonella parvula",
+        "Bordetella pertussis"
+      ],
+      "correct": "a",
+      "explanation": "***Haemophilus influenzae*** = **Gram-UJEMNA pałeczka**, ***fakultatywny anaerob*** (rośnie tlenowo i beztlenowo, ale lepiej z 5-10% CO2 — kapnofil). Podłoże: ***agar CZEKOLADOWY*** (Q106/2019) — agar z **lizowaną krwią**, dzięki czemu uwolnione są ***czynniki X (hemina)*** i ***V (NAD)*** niezbędne do wzrostu *Haemophilus* (klasyczna mnemotechnika: ***X = heme, V = vitamin B3***). Na agarze krwawym (nielizowany) *H. influenzae* nie rośnie samodzielnie — chyba że obok rośnie ***S. aureus*** uwalniający NAD → ***satellite phenomenon*** (zjawisko satelityzmu, klasyczna diagnostyka). Stąd **A**. Pułapki — *inne wymagania tlenowe/podłoża*: **(B) N. meningitidis** — ***BEZWZGLĘDNY TLENOWIEC*** (kapnofil), też rośnie na agarze czekoladowym, ale NIE jest fakultatywnym anaerobem. Niuans: oba klasycznie rosną na czekoladzie, ale tylko *Haemophilus* fakultatywny. **(C) Moraxella catarrhalis** (= *Branhamella*) — **bezwzględny tlenowiec** (Q231/2024). **(D) V. parvula** — Gram(-) ziarniak ***BEZWZGLĘDNY BEZTLENOWIEC***; rośnie na podłożach beztlenowych, nie czekoladowy. **(E) B. pertussis** — wymaga specjalnego podłoża **Bordet-Gengou** (z agaru ziemniaczanego + glicerolu + krwi), nie czekoladowego. Klucz: ***Haemophilus = X + V = fakultatywny = czekolada***."
+    },
+    {
+      "id": "mju-zal-236",
+      "text": "Podłożem hodowlanym z wyboru dla Porphyromonas gingivalis jest:",
+      "options": [
+        "agar Sabouraud (selektywny dla grzybów, niskie pH 5,6)",
+        "agar MacConkey (selektywny dla Gram(-) Enterobacteriaceae)",
+        "agar Schaedlera z witaminą K i heminą (bogate, beztlenowe)",
+        "agar Löwensteina-Jensena (z zielenią malachitową dla prątków)",
+        "agar Thayer-Martin (selektywny dla Neisseria gonorrhoeae)"
+      ],
+      "correct": "c",
+      "explanation": "***Porphyromonas gingivalis*** ma **3 wymagania hodowlane**: **(1) BEZWZGLĘDNIE BEZTLENOWE** warunki (anaerostat, GasPak, komora beztlenowa); **(2) BOGATE PODŁOŻE** z dodatkami: **HEMINĄ** (Fe³⁺ porfirynowe — *P. gingivalis* nie syntetyzuje hemu, musi go uzyskać z zewnątrz; stąd nazwa **Porphyromonas** od *„porphyrin"* — Q119/2019, Q222/2024); **WITAMINĄ K** (menadion, niezbędna do syntezy chinonów oddechowych); **(3) DŁUGI CZAS INKUBACJI** (5-10 dni). Klasyczne podłoże spełniające: ***agar Schaedlera z heminą i witaminą K1*** — *„złoty standard"* dla bezwzględnych beztlenowców jamy ustnej (też *Prevotella*, *Fusobacterium*, *Treponema socranskii*). Charakterystyczne **CZARNE KOLONIE** po 5-7 dniach (gromadzenie hem-Fe w błonie zewnętrznej). Stąd **C**. Pułapki — *podłoża dla innych bakterii*: **(A) Sabouraud** — dla *Candida* (Q160/2025, Q44/2023). **(B) MacConkey** — dla Gram(-) Enterobacteriaceae (z fioletem krystalicznym + solami żółci jako inhibitorami Gram+), różnicowanie laktozo-fermentujących (różowe) od nie- (bezbarwne). **(D) Löwenstein-Jensen** — dla *Mycobacterium* (Q46/2023). **(E) Thayer-Martin** — selektywny dla *Neisseria gonorrhoeae* z VCNT (wancomycin, kolistyna, nystatyna, trimetoprim). Klucz: ***P. gingivalis = beztlenowo + hemina + wit K + Schaedler***."
+    },
+    {
+      "id": "mju-zal-237",
+      "text": "Który z poniższych enzymów bakteryjnych NIE przyczynia się do osłabienia spójności tkanek gospodarza?",
+      "options": [
+        "kolagenaza (degradacja kolagenu — głównego składnika ECM)",
+        "hialuronidaza (rozkład kwasu hialuronowego — ”cement międzykomórkowy")",
+        "chondroitynosulfataza (rozkład siarczanów chondroityny — chrząstki)",
+        "peptydaza (proteoliza białek tkanki łącznej)",
+        "peroksydaza (enzym OXR, np. mieloperoksydaza neutrofili)"
+      ],
+      "correct": "e",
+      "explanation": "**Peroksydaza** (*peroxidase*) = **NIE jest enzymem rozkładającym tkanki**! To **enzym oksydacyjno-redukcyjny** wykorzystywany przede wszystkim przez **NEUTROFILE i makrofagi** jako **broń przeciwdrobnoustrojowa**: ***mieloperoksydaza (MPO)*** + H2O2 + Cl⁻ → tworzy ***podchloryn (HOCl)*** = silny utleniacz zabijający bakterie wewnątrz fagosomu (**oxidative burst**). Bakterie same NIE wytwarzają peroksydazy do atakowania tkanek (chociaż mają katalazy do detoksykacji H2O2 z neutrofili — *S. aureus* katalaza+, paciorkowce katalaza−). **Peroksydaza w ślinie** (ślinowa LPO + laktoperoksydaza) ma funkcję **OBRONNĄ** śliny — utlenia tiocyjanian (SCN⁻) do hipotiocyjanianu (OSCN⁻) → antybakteryjnie hamuje *S. mutans*. Stąd **E = wyjątek = NIE osłabia tkanek**. Pozostałe (A-D) — **wszystkie ROZKŁADAJĄ tkanki** (typowe enzymy zjadliwości bakterii periodontologicznych): **(A) Kolagenaza** — *P. gingivalis* (kolagenaza Z, Mcp), *T. denticola* (dentilizyna), *AA* — degradacja kolagenu typu I (kość, więzadło przyzębne!) → utrata przyczepu. **(B) Hialuronidaza** — *„spreading factor"* — *S. pyogenes*, *S. aureus* (HAS), *Clostridium* — rozkład kwasu hialuronowego → ułatwia rozprzestrzenianie po tkankach. **(C) Chondroitynosulfataza** — siarczany chondroityny w macierzy chrząstki/tkanki łącznej → uszkodzenie. **(D) Peptydaza** — ogólnie proteazy (np. gingipainy *P. gingivalis*, Q119/2019). Klucz: ***peroksydaza = enzym obronny gospodarza, nie atakujący tkanki***."
+    },
+    {
+      "id": "mju-zal-238",
+      "text": "Oceń poniższe zdania: ”Bakterie rosnące na stałym podłożu (w biofilmie) mają bardziej zaawansowany metabolizm niż bakterie planktoniczne; bakterie w biofilmie są bardziej oporne na środki dezynfekcyjne.”",
+      "options": [
+        "obie tezy prawdziwe ZE związkiem przyczynowym",
+        "obie tezy prawdziwe BEZ związku przyczynowego",
+        "pierwsza prawda, druga fałszywa",
+        "pierwsza fałszywa, druga prawdziwa",
+        "obie tezy fałszywe"
+      ],
+      "correct": "a",
+      "explanation": "**Obie tezy prawdziwe + ZE związkiem przyczynowym**. **Mechanizm**: bakterie w **BIOFILMIE** (na stałym podłożu) różnią się drastycznie od **planktonicznych** (w roztworze) — to inny **fenotyp** ekspresji genowej. **(1) ZAAWANSOWANY METABOLIZM** — w biofilmie funkcjonuje *quorum sensing* (autoinduktory: AHL u Gram(-), AIP u Gram(+), AI-2 uniwersalny — Q103/2019, Q161/2025) → koordynacja ekspresji ~30% genów: produkcja **macierzy EPS** (polisacharydy, eDNA, białka, Q165/2025), enzymów degradujących, **persister cells** (dormant — przeżywają każdy antybiotyk!), gradienty metaboliczne (warstwa zewnętrzna aerobowa, wewnętrzna anaerobowa — koegzystencja tlenowców i beztlenowców), **division of labor** między subpopulacjami. **(2) OPORNOŚĆ NA DEZYNFEKTY** wynika **bezpośrednio** z punktu 1: **(a)** macierz EPS jako *fizyczna bariera dyfuzyjna* (środek nie dociera do głębokich warstw); **(b)** *persister cells* nie metabolizują → niewrażliwe na antybiotyki celujące w metabolizm (β-laktamy, aminoglikozydy); **(c)** *podwyższona ekspresja pomp efflux* (MexAB-OprM u *Pseudomonas*); **(d)** *horyzontalny transfer genów oporności* w biofilmie (HGT 1000× efektywniejszy niż w roztworze). Bakterie w biofilmie są **10-1000× OPORNIEJSZE** na antybiotyki i dezynfekty niż planktoniczne (oporność do antybiotyków na *Pseudomonas* w mukowiscydozie). Klucz: ***biofilm = inny fenotyp = oporność = problem kliniczny*** (CDC szacuje że **80% przewlekłych infekcji** to biofilmy: protezy, cewniki, mukowiscydoza, periodontitis, próchnica, otitis media chroniczne). Stąd **A**. Pułapki: pozostałe (B-E) odwrócone lub zerwane zależności."
+    },
+    {
+      "id": "mju-zal-239",
+      "text": "Oceń poniższe zdania: ”Actinomyces viscosus jest jednym z PIERWSZYCH drobnoustrojów kolonizujących powierzchnię zęba; ziarniaki są od niego UZALEŻNIONE, ponieważ potrzebują produktów metabolizmu A. viscosus do wzrostu.”",
+      "options": [
+        "obie tezy prawdziwe ZE związkiem przyczynowym",
+        "obie tezy prawdziwe BEZ związku przyczynowego",
+        "pierwsza prawda, druga fałszywa",
+        "pierwsza fałszywa, druga prawdziwa",
+        "obie tezy fałszywe"
+      ],
+      "correct": "e",
+      "explanation": "**OBIE TEZY FAŁSZYWE**. **Teza 1 (FAŁSZ)**: ***Actinomyces viscosus*** **NIE JEST pierwszym kolonizatorem** osłonki nabytej szkliwa. Pierwsi to **ZIARNIAKI Gram-DODATNIE i Gram-UJEMNE** (Q187/2025) — paciorkowce mitis-group (***S. sanguinis***, ***S. mitis***, ***S. oralis***, ***S. gordonii***) + Gram(-) *Neisseria*, *Veillonella*. *Actinomyces viscosus* przychodzi **PÓŹNIEJ (24-48h)** jako ***wczesny kolonizator drugiej fali*** — buduje korn-cob structures z paciorkowcami (Q162/2025). **Teza 2 (FAŁSZ)**: ***RELACJA JEST ODWROTNA*** — to *Actinomyces* **koagreguje Z paciorkowcami** i wykorzystuje **odsłonięte galaktozylowe receptory** po neuraminidazie paciorkowców mitis (Q174/2025) — czyli *Actinomyces* potrzebuje paciorkowców, nie odwrotnie! Ziarniaki nie są od *A. viscosus* uzależnione metabolicznie — mają własną fermentację cukrów. Stąd **E**. Pułapki — wszystkie inne kombinacje (A-D) zakładają jakąś prawdę, której tu nie ma. Klucz dydaktyczny — **sukcesja biofilmu** (Q187/2025): **(1) pionerzy** (0-24h): ziarniaki Gram(+) i (-) — paciorkowce mitis + Neisseria + Veillonella; **(2) wczesni kolonizatorzy** (24-72h): *Actinomyces*, *Corynebacterium*, *Capnocytophaga*; **(3) bridge** (72h-1 tydz.): *Fusobacterium nucleatum*; **(4) późni** (>1 tydz., kieszonka): czerwony kompleks *P. gingivalis*, *T. denticola*, *T. forsythia* (Q163/2025). **Flaga źródłowa**: oryginał używał oznaczeń E/F/G/H/I (klucz G), przekonwertowane na standardowe ABCDE z kluczem E."
+    },
+    {
+      "id": "mju-zal-240",
+      "text": "W autoklawie parowym NIE można sterylizować:",
+      "options": [
+        "płynów infuzyjnych i wody do iniekcji (cykl płynów, 121°C)",
+        "wielorazowych narzędzi z polietylenu (PE topi się przy 121°C)",
+        "instrumentów ostrych chirurgicznych (skalpele, kleszczyki)",
+        "szklanych naczyń laboratoryjnych (probówki, kolby Erlenmeyera)",
+        "metalowych narzędzi chirurgicznych ze stali nierdzewnej"
+      ],
+      "correct": "b",
+      "explanation": "**Polietylen (PE)** = termoplast o **temperaturze topnienia 105-130°C** (LDPE) lub 130-135°C (HDPE) — **TOPI SIĘ w autoklawie!** Autoklaw używa 121°C × 15 min lub 134°C × 3-18 min — w obu cyklach PE **deformuje się i topi**. Dla wyrobów z PE/polipropylenu/PCV używa się ***niskotemperaturowych metod***: **(1) Tlenek etylenu (EtO)** — alkilacja (Q158/2025); **(2) Plazma niskotemperaturowa (Sterrad)** — H2O2 + RF; **(3) Promieniowanie gamma** (zwykle przemysłowe, dla zapakowanych jednorazówek). Stąd **B**. Pozostałe (A, C, D, E) — **WSZYSTKIE można sterylizować w autoklawie**: **(A) Płyny infuzyjne** — **cykl płynów** w autoklawie (121°C × 30-60 min, wolniejsze schładzanie aby uniknąć eksplozji butelki przez nagłe wrzenie). **(C) Narzędzia ostre** — można, ale ***tępią ostrza*** (ekspozycja na parę pod ciśnieniem); preferowana **suchego ciepła sterylizacja** dla skalpeli i wierteł stomatologicznych (160°C × 60 min lub 180°C × 30 min). **(D) Szkło** — klasyczne, autoklawowanie probówek/kolb (121°C × 20 min). **(E) Metale stali nierdzewnej** — autoklawowanie najpopularniejsze; mogą **korodować przy długotrwałym używaniu** (sole z wody/destylowana woda preferowana). **Flaga źródłowa**: oryginalny PDF zawiera odpowiedź C ”majtów xd" jako żart autora — podmieniono na sensowną ”instrumentów ostrych chirurgicznych" (wciąż jako poprawny wybór 1 z 4 wariantów *„można sterylizować w autoklawie"*). Klucz: PE = topi się = NIE autoklaw."
+    },
+    {
+      "id": "mju-zal-241",
+      "text": "Najczęściej izolowanym paciorkowcem z głębokiej kieszonki poddziąsłowej w przewlekłym periodontitis jest:",
+      "options": [
+        "Streptococcus anginosus (grupa anginosus)",
+        "Streptococcus mitis (grupa mitis, naddziąsłowy)",
+        "Streptococcus salivarius (grupa salivarius, grzbiet języka)",
+        "Streptococcus gordonii (grupa mitis, pionier osłonki)",
+        "Streptococcus sanguinis (grupa mitis, pionier zdrowej płytki)"
+      ],
+      "correct": "a",
+      "explanation": "***Streptococcus anginosus*** (grupa anginosus, dawniej *„S. milleri group"* — obejmuje *S. anginosus*, *S. intermedius*, *S. constellatus*) jest **najczęściej izolowanym paciorkowcem z PODDZIĄSŁOWEJ płytki** w głębokich kieszonkach periodontalnych. **Cechy grupy anginosus**: mikroaerofilne, kapnofilne (preferują 5-10% CO2 + niskie O2), β-hemoliza najczęściej, tworzą małe (<0,5 mm) ”micro" kolonie (stąd ”milleri"). Klinicznie ważne: **kategoria abscess-formers** — *S. anginosus group* jest klasycznym patogenem **ropni** (mózgu, wątroby, śródpiersia, jamy brzusznej) + zakażeń poliminobakteryjnych z beztlenowcami; w periodontologii dominują w **głębokich kieszonkach (>5 mm)**, towarzysząc czerwonemu kompleksowi. **Flaga walidatorska**: To **dyskusyjne** — klasycznie głęboka kieszonka dominują **beztlenowcami Gram(-)** (kompleks czerwony Q163/2025), a nie paciorkowcami. Niemniej z **paciorkowców** najczęściej tam izolowany jest *S. anginosus* (pytanie *„jakim paciorkowcem"* — nie jakim mikroorganizmem ogólnie). Pozostałe to **paciorkowce NADDZIĄSŁOWE/ślinowe** (nie kieszonki): **(B) S. mitis** — naddziąsłowa płytka, pionier osłonki nabytej (Q153/2025). **(C) S. salivarius** — grzbiet języka, ślina (Q123/2019, Q164/2025). **(D) S. gordonii** — naddziąsłowy, koagreguje z *Actinomyces* (Q174/2025 mechanizm). **(E) S. sanguinis** — naddziąsłowy pionier zdrowej płytki, antagonista *S. mutans*. Klucz: ***anginosus = ”abscess-former" = głębokie infekcje, w tym poddziąsłowe***."
+    },
+    {
+      "id": "mju-zal-242",
+      "text": "Za próchnicę cementu korzeniowego w największym stopniu odpowiadają bakterie z rodzaju:",
+      "options": [
+        "Streptococcus (zwłaszcza S. mutans)",
+        "Lactobacillus (acidophilus, casei)",
+        "Actinomyces (naeslundii, viscosus, israelii)",
+        "Veillonella (parvula, atypica)",
+        "Capnocytophaga (gingivalis, ochracea)"
+      ],
+      "correct": "c",
+      "explanation": "***Actinomyces*** = **dominujący rodzaj w próchnicy cementu korzeniowego** (*root caries*) — zwłaszcza ***A. naeslundii*** + ***A. viscosus*** + ***Rothia dentocariosa*** (Q116/2019, Q190/2025). **Mechanizm**: cement korzenia ma ***NIŻSZY próg demineralizacji*** (krytyczne pH ~6,2-6,7 vs 5,5 dla szkliwa) → łatwiej rozpuszcza się w słabszych kwasach; *Actinomyces* fermentuje cukry do kwasu mlekowego i octowego — wystarczające dla cementu. Dodatkowo: cement to ***chropowata*** powierzchnia (Q40/2025-Q190 — włókna Sharpey'a, kanaliki resorpcyjne) → ułatwiona adhezja *Actinomyces* (jego nitkowate fimbrie). Próchnica korzenia = ***choroba seniorów*** po recesji dziąseł (zazwyczaj >60 r.ż.); klasycznie obejmuje **całą obwódkę** odsłoniętego korzenia (vs próchnica szkliwa zaczynająca się w bruzdach/przestrzeniach stycznych). Stąd **C**. Pułapki — *inne rodzaje w próchnicy*: **(A) Streptococcus mutans** — KLASYCZNIE w **próchnicy SZKLIWA** (pionier demineralizacji, Q10/2023); w cemencie ROLA POMOCNICZA. **(B) Lactobacillus** — w **głębokiej próchnicy zębiny** (kwasooporny do pH 3,5-4, Q110/2019); też w cemencie towarzyszący *Actinomyces*. **(D) Veillonella** — *anty-kariogenne* (rozkład lactate, Q228/2024). **(E) Capnocytophaga** — periodontopatogen (Q195/2025), NIE próchnica. Klucz mnemoniczny: **próchnica szkliwa = ***mutans*** + paciorkowce**; **próchnica zębiny = + ***Lactobacillus***; **próchnica cementu/korzenia = ***Actinomyces*** + Rothia** (Q216/2024)."
+    },
+    {
+      "id": "mju-zal-243",
+      "text": "Pierwszym mikroorganizmem osiadającym na powierzchni nowej protezy ruchomej (akryl) jest:",
+      "options": [
+        "Streptococcus mutans (kariogenny ziarniak)",
+        "Streptococcus sanguinis (pionier zdrowej płytki, mitis-group)",
+        "Candida albicans (pierwotny patogen stomatopatii protetycznej)",
+        "Lactobacillus casei (kwasooporna pałeczka)",
+        "Actinomyces viscosus (Gram+ pałeczka nitkowata)"
+      ],
+      "correct": "b",
+      "explanation": "***Streptococcus sanguinis*** (dawniej *S. sanguis*) = **pierwotny kolonizator akrylowej powierzchni protezy** — analogicznie do osłonki nabytej szkliwa (Q187/2025, Q11/2023). Sekwencja kolonizacji protezy: **(1) Osłonka nabyta na akrylu** — białka śliny adsorbują na akrylu w ciągu **minut po założeniu protezy** (głównie mucyny, statheryny, PRP-1 — Q205/2024). **(2) Pierwsi kolonizatorzy** (24h) — ziarniaki paciorkowców mitis-group: ***S. sanguinis***, ***S. oralis***, ***S. mitis*** + *Neisseria*, *Veillonella*. **(3) Wczesni kolonizatorzy** (24-72h) — *Actinomyces*, *Corynebacterium*. **(4) Późni** + ***Candida albicans*** (po ~5-7 dniach z niewłaściwą higieną) — początek **stomatopatii protetycznej** (Q214/2024). Stąd **B**. Pułapki — *bakterie późniejszych etapów lub innych nisz*: **(A) S. mutans** — kariogenny, **nie pionier zdrowej płytki/protezy** (rośnie w już dojrzałym biofilmie z bruzdami szkliwa). **(C) Candida albicans** — pojawia się LATER w sekwencji, jest patogenem stomatopatii ale nie pierwotnym kolonizatorem — najpierw musi być osłonka bakteryjna. **(D) Lactobacillus** — głęboka próchnica zębiny (Q216/2024). **(E) A. viscosus** — wczesny kolonizator (24-72h), nie pierwotny (Q239/2024). Klucz dydaktyczny: **sukcesja na protezie ≈ sukcesja na szkliwie** (akryl naśladuje powierzchnię szkliwa w mechanizmie adsorpcji osłonki nabytej), z **różnicą** że akryl jest bardziej porowaty + chropowaty mikroskopowo → **biofilm gęstszy + bardziej oporny na czyszczenie** → łatwiejsza kolonizacja *Candida* po pionierach."
+    },
+    {
+      "id": "mju-zal-244",
+      "text": "Promienica (actinomycosis) jest wywoływana przez:",
+      "options": [
+        "Actinomyces israelii (klasyczna ”lumpy jaw"; szczęka, dolna)",
+        "Nocardia asteroides (częściowo kwasoodporna, immunosupresja)",
+        "Mycobacterium tuberculosis (gruźlica klasyczna)",
+        "Streptomyces somaliensis (madurakon, mycetoma)",
+        "Corynebacterium diphtheriae (błonica)"
+      ],
+      "correct": "a",
+      "explanation": "Powtórka z 2019 (Q122) i 2025 (Q200) — ***Actinomyces israelii*** = **klasyczny patogen PROMIENICY** (*actinomycosis*) — przewlekła, granulomatozno-ropna choroba zakaźna z powolnym progresem przez tygodnie-miesiące. **Forma szyjno-twarzowa (50-70% przypadków)**: ***”lumpy jaw"*** = twardy, niebolesny obrzęk policzka/szczęki/dna jamy ustnej, **przetoki skórne z wydzielaniem ropy** zawierającej patognomoniczne ***ziarna siarkowe*** (*sulfur granules*) — żółtawe agregaty Actinomyces wielkości 0,1-1 mm widoczne gołym okiem. Czynniki ryzyka: ekstrakcja zęba, uraz jamy ustnej, zła higiena, obniżona odporność. Diagnostyka: hodowla **5-7 dni beztlenowo na agarze Schaedlera** (Q200/2025) — kolonie ***”molar tooth"*** kremowobiałe + obraz mikroskopowy ziaren siarkowych + Gram+ pałeczki nitkowate ”branching" (rozgałęziające się). **Leczenie**: ***penicylina G iv. w dużych dawkach (10-20 mln j./d × 4-6 tyg.), potem amoksycylina p.o. × 6-12 miesięcy*** — *Actinomyces* jest **bardzo wrażliwy** na β-laktamy. Stąd **A**. Pułapki — *podobne morfologicznie/klinicznie patogeny* (kategoria nitkowatych Gram+ chorobotwórczych): **(B) Nocardia asteroides** — Gram+ pałeczka nitkowata, ale ***częściowo KWASOODPORNA*** (modified ZN+), **TLENOWA** (Actinomyces beztlenowy!), wywołuje **nocardiosis** (płuc, mózg, skóra) u **immunosupresyjnych** — *„false TB"*. **(C) M. tuberculosis** — gruźlica, kwasoodporny prątek. **(D) Streptomyces somaliensis** — *madurakon* (madura foot), nitkowate Gram+ ”actinomycetales", ale aktywne w glebie + mycetoma w krajach tropikalnych. **(E) C. diphtheriae** — błonica, NIE promienica, choć obie ”coryne-form Gram+ pałeczki". Klucz: ***actinomycosis = A. israelii + szczęka + ziarna siarkowe + ”molar tooth" + penicylina × miesiące***."
+    },
+    {
+      "id": "mju-zal-245",
+      "text": "Wskaż zdanie FAŁSZYWE dotyczące bakterii:",
+      "options": [
+        "rozmnażają się przez podział binarny (binary fission, zwykle co 20 min - 24h)",
+        "niektóre posiadają plazmidy z genami oporności na antybiotyki",
+        "niektóre wytwarzają otoczki polisacharydowe lub polipeptydowe",
+        "rozmnażają się przez sporulację (tworzenie przetrwalników)",
+        "większość ma peptydoglikan w ścianie komórkowej (z wyjątkiem Mycoplasma)"
+      ],
+      "correct": "d",
+      "explanation": "**Sporulacja u bakterii to PROCES OBRONNY**, **NIE rozmnażanie!** Stąd **D = FAŁSZ**. **Sporulacja** = tworzenie ***ENDOSPORY*** (przetrwalnika wewnętrznego, *endospore*) — wyspecjalizowanej **formy spoczynkowej** odpornej na ciepło, wysuszenie, dezynfekty, promieniowanie, ekstremalne pH. **Mechanizm**: w warunkach niedoboru składników odżywczych (głód) → komórka wegetatywna ulega asymetrycznemu podziałowi → **mniejsza komórka córka (forespore)** jest **otaczana** przez drugą komórkę → wytwarzanie **wielowarstwowej otoczki** (cortex, coat, exosporium) + **dipikolinian wapnia (DPA)** w cytoplazmie + obniżenie wody do <30% → metabolicznie **NIEAKTYWNY przetrwalnik** może przeżyć dziesiątki/setki lat (klasyczne odkrycie: 250-milionletni *Bacillus permians* w soli — żywy!). **Z JEDNEJ komórki powstaje JEDEN przetrwalnik** = NIE rozmnażanie! W odpowiednich warunkach przetrwalnik → **kiełkowanie** (germination) → wraca do formy wegetatywnej. **Sporujące bakterie**: tylko 2 rodzaje Gram+ — ***Bacillus*** (tlenowiec: *B. anthracis* wąglik, *B. cereus*, *B. subtilis*, *B. atrophaeus*; *Geobacillus stearothermophilus*) i ***Clostridium*** (beztlenowiec: *C. tetani* tężec, *C. botulinum* botulizm, *C. perfringens* zgorzel, *C. difficile* C. diff colitis) — Q39/2025-Q189, Q146/2019. Pozostałe (A-C, E) — **prawdziwe**: **(A) podział binarny** — klasyczny mechanizm rozmnażania bakterii (jedna → dwie), czas generacji od 20 min (*E. coli* w optymalnych warunkach) do 24h (*Mycobacterium tuberculosis*). **(B) plazmidy R** — geny oporności (Q204/2024). **(C) otoczki** — polisacharydowe (większość) lub polipeptydowe (*B. anthracis* — Q225/2024). **(E) peptydoglikan** — uniwersalny składnik ściany bakterii, **wyjątek** to ***Mycoplasma*** (brak ściany od narodzin gatunku, Q186/2025). Klucz: ***rozmnażanie = podział binarny; sporulacja = obrona, nie reprodukcja***. **Flaga źródłowa**: PDF zawiera dopisek autora ”jakoś tak" — pomijam, klucz jednoznaczny."
+    }
+  ]
+}

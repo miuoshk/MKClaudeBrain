@@ -1,0 +1,219 @@
+-- ============================================================
+-- HISLEK-e2017-1d | Q842–Q865 | 24 pytania | Part D/4 (OSTATNI)
+-- source: 'LDEK 2017 sesja 1'
+-- UPDATE question_count na końcu — uruchamiaj po A, B, C
+-- ============================================================
+
+-- Q842 → HIST-18-087 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-087','HIST-18','Jaki hormon pełni rolę w katabolizmie białek?',
+'[{"id":"a","text":"prolaktyna"},{"id":"b","text":"mineralokortykoidy"},{"id":"c","text":"glikokortykoidy"},{"id":"d","text":"lipotropina"},{"id":"e","text":"oksytocyna"}]'::jsonb,'c',
+$E$**Glikokortykoidy (głównie KORTYZOL)** — wytwarzane przez **warstwę pasmowatą kory nadnerczy** — główne hormony stresu. **Efekt KATABOLICZNY na białka**: pobudzają **proteolizę w mięśniach szkieletowych** (ubikwityna-proteasom) → uwolnione aminokwasy do wątroby → **glukoneogeneza**; długotrwały hiperkortyzolizm → zanik mięśni, osłabienie (zespół Cushinga). Inne działania: **lipoliza** (redystrybucja tłuszczu — twarz „księżycowata", garb bawoli), **hiperglikemia** (pobudzenie PEPCK, G6Pase, insulinooporność), **immunosupresja** (cytokiny↓, limfocyty T↓), **przeciwzapalne** (aneksyna-1 → hamowanie fosfolipazy A2). **Prolaktyna** (A) — laktacja. **Mineralokortykoidy** (B) — aldosteron, retencja Na+. **Lipotropina** (D) — z POMC, mobilizacja lipidów. **Oksytocyna** (E) — skurcze macicy. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-842','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q843 → HIST-18-088 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-088','HIST-18','Jaka część nadnerczy odpowiedzialna jest za produkcję hormonów płciowych?',
+'[{"id":"a","text":"warstwa siatkowata kory"},{"id":"b","text":"warstwa kłębkowata kory"},{"id":"c","text":"warstwa pasmowata"},{"id":"d","text":"rdzeń nadnerczy"},{"id":"e","text":"brak danych w PDF"}]'::jsonb,'a',
+$E$**Kora nadnerczy** — trzy warstwy (GFR — od zewnątrz): (1) **KŁĘBKOWATA (glomerulosa)** — ~15%, produkuje **ALDOSTERON** (mineralokortykoid); regulacja przez angiotensynę II (RAA) i K+. (2) **PASMOWATA (fasciculata)** — ~75%, produkuje **KORTYZOL** (glukokortykoid); regulacja przez ACTH. (3) **SIATKOWATA (reticularis)** — ~10%, produkuje **ANDROGENY** — **DHEA, siarczan DHEA, androstendion**; regulacja przez ACTH. Klucz A — warstwa siatkowata = hormony płciowe. **Rdzeń nadnerczy** (D) — komórki chromafinowe produkujące **katecholaminy** (adrenalina, noradrenalina) — system współczulny. Mnemonic: **GFR** (jak przesączanie nerkowe) = Glukokortykoid (Pasmowata), Filtrat=Mineralokortykoid (Kłębkowata), Reticularis=Androgeny.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-843','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q844 → HIST-14-087 (T14=Pokarmowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-14-087','HIST-14','Cholecystokinina:',
+'[{"id":"a","text":"pobudza wydzielanie gastryny"},{"id":"b","text":"zwalnia opróżnianie żołądka poprzez skurcz zwieracza odźwiernika"},{"id":"c","text":"pobudza wydzielanie gruczołów trzustkowych"},{"id":"d","text":"B i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$**Cholecystokinina (CCK)** — hormon peptydowy wydzielany przez **komórki I** dwunastnicy i jelita czczego w odpowiedzi na **tłuszcze i białka** w treści. Funkcje: (B) **Zwalnia opróżnianie żołądka** — skurcz zwieracza odźwiernika + hamowanie motoryki żołądka → czas na trawienie tłuszczu w dwunastnicy. POPRAWNE. (C) **Pobudza trzustkę zewnątrzwydzielniczą** — wydzielanie enzymów trawiennych z komórek pęcherzykowych (amylaza, lipaza, trypsynogen, chymotrypsynogen). POPRAWNE. Dodatkowo CCK: **skurcz pęcherzyka żółciowego** + rozkurcz zwieracza Oddiego → wyrzut żółci; działa jako neuromodulator sytości w OUN. (A) **Gastryna** — pobudzana przez aminokwasy, rozciąganie żołądka, n. błędny; CCK NIE pobudza gastryny. BŁĄD. Klucz: D (B i C).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-844','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q845 → HIST-16-038 (T16=Górny PK/jama ust.)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-038','HIST-16','Wskaż zdanie prawidłowe:',
+'[{"id":"a","text":"ślinianka podżuchwowa wydziela wyłącznie wydzielinę surowiczą"},{"id":"b","text":"gruczoły podniebienia miękkiego występują w błonie podśluzowej, a twardego w śluzowej właściwej i wydzielają wydzielinę śluzową"},{"id":"c","text":"gruczoły językowe przednie występują w błonie śluzowej właściwej i wydzielają wyłącznie wydzielinę śluzową"},{"id":"d","text":"gruczoły policzkowe występują w błonie podśluzowej i wydzielają wyłącznie wydzielinę śluzową"},{"id":"e","text":"gruczoły migdałkowe występują w błonie śluzowej właściwej i wydzielają wydzielinę surowiczą"}]'::jsonb,'b',
+$E$Klucz autora **B** — szczegóły gruczołów jamy ustnej. (B) **Gruczoły podniebienia miękkiego** w **podśluzowej** (podniebienie miękkie ma podśluzową), gruczoły **podniebienia twardego** w **blaszce właściwej śluzówki** (bez typowej podśluzowej — śluzówka bezpośrednio na okostnej), **typ śluzowy** — KLUCZ B. (A) Ślinianka podżuchwowa — **MIESZANA** (~80% surowiczy + 20% śluzowy z półksiężycami Giannuzziego), NIE wyłącznie surowicza. BŁĄD. (C) Gruczoły językowe przednie (Blandina-Nuhna) — w mięśniówce języka, **MIESZANE** (przewaga śluzowej). Nie wyłącznie śluzowe. BŁĄD. (D) Gruczoły policzkowe — w podśluzowej, **MIESZANE**, nie wyłącznie śluzowe. BŁĄD. (E) Gruczoły migdałkowe — głównie **ŚLUZOWE**, nie surowicze. BŁĄD. Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-845','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q846 → HIST-16-039 (T16=Górny PK/jama ust.)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-039','HIST-16','Wskaż element, który nie należy do składu miazgi zęba:',
+'[{"id":"a","text":"komórki kształtu gwiaździstego"},{"id":"b","text":"liczne naczynia krwionośne"},{"id":"c","text":"pas / warstwa Weila"},{"id":"d","text":"włókna kolagenowe"},{"id":"e","text":"cementoblasty"}]'::jsonb,'e',
+$E$**Miazga zęba (pulpa dentis)** — specjalna tk. łączna galaretowata w jamie zębowej. Skład: (A) **Komórki gwiaździste** — mezenchymopodobne z wypustkami łączącymi się gap junctions, w centralnej strefie miazgi. (B) **Naczynia krwionośne** — wchodzą przez otwór wierzchołkowy, gęsta sieć kapilarna; miazga bardzo bogato unaczyniona. (C) **Warstwa Weila** — cienka strefa **pod odontoblastami** na obwodzie miazgi, uboga w komórki, bogata w włókna Raschkowa i kapilary (strefa wolna od komórek). (D) **Włókna kolagenowe** — głównie kolagen I i III w substancji podstawnej. (E) **CEMENTOBLASTY** — komórki tworzące **CEMENT** (twarda tkanka korzenia zęba od zewnątrz). Leżą **w OZĘBNEJ (periodontium)**, NIE w miazdze. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-846','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q847 → HIST-16-040 (T16=Górny PK/jama ust.)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-040','HIST-16','Z woreczka zębowego powstaje:',
+'[{"id":"a","text":"szkliwo i cement"},{"id":"b","text":"miazga"},{"id":"c","text":"zębina i miazga zęba"},{"id":"d","text":"cement i ozębna"},{"id":"e","text":"szkliwo i ozębna"}]'::jsonb,'d',
+$E$**Woreczek zębowy (dental sac/follicle)** — mezenchymalna struktura otaczająca rozwijający się ząb. Pochodne: (1) **CEMENTOBLASTY → CEMENT** (cementum) — twarda tkanka pokrywająca korzeń; (2) **FIBROBLASTY → OZĘBNA (periodontium)** — tk. łączna włóknista z włóknami Sharpey'a mocująca ząb; (3) osteoblasty → kość wyrostka zębodołowego. Klucz: D (cement i ozębna). **Brodawka zębowa** (mezenchymalna): **ZĘBINA** (odontoblasty) i **MIAZGA** (komórki centralne) — opcje B i C dotyczą brodawki. **Narząd szkliwotwórczy** — ektodermalny (listewka zębowa) → **SZKLIWO** (ameloblasty) — stąd opcje A i E (ze szkliwem) są błędne. Klasyczne rozróżnienie: woreczek = cement + ozębna + kość; brodawka = zębina + miazga; narząd = szkliwo. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-847','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q848 → HIST-20-045 (T20=Zmysły)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-20-045','HIST-20','Gruczoły Bowmana:',
+'[{"id":"a","text":"wytwarzają wydzielinę surowiczą"},{"id":"b","text":"wytwarzają wydzielinę śluzową"},{"id":"c","text":"posiadają długie przewody wyprowadzające"},{"id":"d","text":"A i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$**Gruczoły Bowmana** w **nabłonku węchowym** jamy nosowej (okolicA węchowa) — **SUROWICZE** (klucz A) w blaszce właściwej. Wydzielają **wodnistą wydzielinę** zawierającą: **OBP (odorant-binding proteins)** — wiążą cząsteczki zapachu i transportują do receptorów na rzęskach **komórek węchowych** (neurony dwubiegunowe), **IgA, lizozym, laktoferrynę** (obrona), **enzymy detoksykacyjne** (CYP P450 — neutralizacja toksycznych zapachów). Wydzielina nawilża nabłonek i umożliwia odbiór zapachów. **KRÓTKIE PRZEWODY** uchodzą bezpośrednio na powierzchnię nabłonka węchowego — C błąd (nie długie). Uwaga: „Bowman" ma też inne znaczenia — torebka Bowmana w nerce i błona Bowmana w rogówce — tu chodzi o gruczoły węchowe. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-848','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q849 → HIST-15-053 (T15=Oddechowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-053','HIST-15','Wskaż zdanie nieprawidłowe o jamie nosowej:',
+'[{"id":"a","text":"okolica oddechowa jest pokryta nabłonkiem migawkowym"},{"id":"b","text":"w błonie węchowej występują komórki nerwowe dwubiegunowe"},{"id":"c","text":"komórki podporowe są płaskie i biorą udział w regeneracji nabłonka"},{"id":"d","text":"narząd przylemieszowy Jacobsona pełni funkcje sensoryczne"},{"id":"e","text":"w błonie śluzowej występują anastomozy tętniczo-żylne"}]'::jsonb,'c',
+$E$Klucz **C** — zdanie nieprawidłowe. **Nabłonek węchowy** zawiera: (1) **Komórki węchowe (czuciowe)** — **neurony dwubiegunowe** z dendrytem z pęcherzykiem węchowym (rzęski z receptorami) i aksonem przez blaszkę sitową do opuszki węchowej (B — POPRAWNE). (2) **Komórki podporowe (sustentacyjne)** — **WYSOKIE WALCOWATE**, NIE płaskie; pełnią funkcję podporowo-metaboliczną, NIE regeneracyjną (C — BŁĄD). (3) **Komórki podstawne** — sferyczne, **komórki macierzyste** → regenerują komórki węchowe (unikalna neurogeneza u dorosłego!). Pozostałe: (A) Okolica oddechowa — nabłonek wielorzędowy walcowaty migawkowy; (D) narząd Jacobsona — szczątkowy, sensoryczny; (E) anastomozy tętniczo-żylne w małżowinach — ogrzewanie powietrza wdechowego. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-849','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q850 → HIST-15-054 (T15=Oddechowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-054','HIST-15','W krtani występuje / występują:',
+'[{"id":"a","text":"nabłonek wielorzędowy walcowaty migawkowy"},{"id":"b","text":"nabłonek wielowarstwowy płaski"},{"id":"c","text":"nabłonek wielowarstwowy walcowaty"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$**Krtań** pokryta **dwoma głównymi rodzajami nabłonka**: (A) **NABŁONEK WIELORZĘDOWY WALCOWATY MIGAWKOWY** — wyściela większość krtani (nadgłośnia z wyjątkiem nagłośni od strony językowej, podgłośnia). Z komórkami kubkowymi; rzęski transportują wydzielinę ku górze. POPRAWNE. (B) **NABŁONEK WIELOWARSTWOWY PŁASKI NIEROGOWACIEJĄCY** — wyściela **STRUNY GŁOSOWE PRAWDZIWE (plica vocalis)**, nagłośnię od strony językowej, górną część nadgłośni. Mechanicznie odporny na wibracje podczas fonacji. POPRAWNE. **Nabłonek wielowarstwowy walcowaty** (C) — w spojówce, niektórych odcinkach cewki moczowej, ale **nie w krtani**. BŁĄD. Klucz: D (A i B). Zapamiętaj: struny głosowe prawdziwe = wielowarstwowy płaski; reszta krtani = wielorzędowy migawkowy.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-850','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q851 → HIST-02-007 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-007','HIST-02','Z której pary kieszonek skrzelowych rozwija się przewód słuchowy zewnętrzny i jama bębenkowa?',
+'[{"id":"a","text":"I"},{"id":"b","text":"II"},{"id":"c","text":"III i IV"},{"id":"d","text":"V"},{"id":"e","text":"A i B"}]'::jsonb,'a',
+$E$**Jama bębenkowa + trąbka słuchowa (Eustachiusza)** — z **WEWNĘTRZNEJ I PARY KIESZONEK GARDŁOWYCH (PHARYNGEAL POUCHES)** — wpuklenia endodermy. **Przewód słuchowy zewnętrzny** — z **I BRUZDY SKRZELOWEJ (branchial groove)** — ektodermalnej. **Błona bębenkowa** — na granicy I bruzdy (ektoderma) i I kieszonki (endoderma), 3-warstwowa z mezodermalnym środkiem. Klucz A — I para. Pochodne pozostałych: **II** — migdałki podniebienne; **III** — przytarczyce dolne + grasica; **IV** — przytarczyce górne + komórki C tarczycy (ciałko ostatecznoskrzelowe); **V** — często jako część IV. Klasyka embriologii — zespół DiGeorge (22q11.2): wada III/IV kieszonki → brak grasicy (immunodeficyt T) + brak przytarczyc (hipokalcemia). Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-851','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q852 → HIST-02-008 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-008','HIST-02','Z której pary kieszonek skrzelowych rozwijają się przytarczyce?',
+'[{"id":"a","text":"II"},{"id":"b","text":"III"},{"id":"c","text":"IV"},{"id":"d","text":"B i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$**Przytarczyce** z **DWÓCH PAR kieszonek gardłowych** (klucz D = B + C): (1) **III KIESZONKA GARDŁOWA** → **PRZYTARCZYCE DOLNE** + **GRASICA** (wspólny prymordium); migracja kaudalna i przyśrodkowa — grasica do śródpiersia, przytarczyce dolne w dół (paradoksalnie niżej, choć z wyższej anatomicznie III kieszonki). (2) **IV KIESZONKA GARDŁOWA** → **PRZYTARCZYCE GÓRNE** + **CIAŁKO OSTATECZNOSKRZELOWE** (komórki C tarczycy — kalcytonina). Klucz: D (B + C = III + IV). **Mnemonic: 3,4 = parathyroideae** (3 = dolne + grasica; 4 = górne + komórki C). Klinika: **zespół DiGeorge (22q11.2)** — wada III/IV kieszonki → brak grasicy (agammaglobulinemia T-zależna) + brak przytarczyc (hipokalcemia, tężyczka) + wady serca i twarzy.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-852','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q853 → HIST-19-094 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-094','HIST-19','Kiedy powstają oocyty I rzędu?',
+'[{"id":"a","text":"pomiędzy 8.–30. tygodniem życia płodowego"},{"id":"b","text":"pomiędzy 5.–7. miesiącem życia płodowego"},{"id":"c","text":"zaraz po urodzeniu"},{"id":"d","text":"po osiągnięciu dojrzałości płciowej"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'a',
+$E$**Oogeneza płodowa**: (1) 3.–6. tydzień: **oogonia** (PGC migrujące z pęcherzyka żółtkowego) namnażają się mitotycznie; (2) od **~8. tygodnia** oogonia wchodzą w **mejozę I** → stają się **OOCYTAMI I RZĘDU** — mejoza zatrzymuje się w **profazie I (diploten)**; (3) do **~30. tygodnia** większość oocytów I rzędu otoczona komórkami pęcherzykowymi → **pęcherzyki pierwotne (primordial follicles)**. Klucz A (8.–30. tydzień). Liczba oocytów maleje przez atrezję: ~7 mln (szczyt) → ~1–2 mln przy urodzeniu → ~300–400 tys. w dojrzewaniu → ~400–500 owuluje w życiu. **Wszystkie oocyty kobiety powstają przed urodzeniem** — klucz A. Mejoza I kończy się dopiero **tuż przed owulacją**; mejoza II — po zapłodnieniu. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-853','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q854 → HIST-02-009 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-009','HIST-02','Triada Gregga dotyczy:',
+'[{"id":"a","text":"głuchoty"},{"id":"b","text":"zaćmy"},{"id":"c","text":"wady serca"},{"id":"d","text":"różyczki"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'d',
+$E$**Triada Gregga** to klasyczne **trzy objawy WRODZONEGO ZESPOŁU RÓŻYCZKI** (CRS): (1) **wady serca** — PDA, zwężenie tętnicy płucnej, VSD/ASD; (2) **zaćma wrodzona** — obustronna, gęste zmętnienie soczewki; też retinopatia „sól i pieprz", mikroftalmia; (3) **głuchota czuciowo-nerwowa** — uszkodzenie ślimaka i narządu Cortiego. Klucz D — triada Gregga **DOTYCZY RÓŻYCZKI** (zakażenie wirusem Rubella w I trymestrze). Opisana przez **Normana Gregga** (Australia, 1941) — pierwszy dowód teratogenności zakażenia wirusowego. Im wcześniejsze zakażenie, tym poważniejsze wady (do 8. tygodnia = organogeneza). Inne objawy CRS: mikrocefalia, plamica (blueberry muffin), IUGR. Profilaktyka: szczepienie MMR. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-854','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q855 → HIST-02-010 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-010','HIST-02','Wskaż zdanie prawidłowe o stadium woreczków końcowych:',
+'[{"id":"a","text":"płuca przypominają utkanie gruczołowe"},{"id":"b","text":"od tego momentu oskrzela i oskrzeliki posiadają światło"},{"id":"c","text":"pojawiają się pneumocyty typu I i II"},{"id":"d","text":"trwa od 17. do 25. tygodnia"},{"id":"e","text":"liczba pęcherzyków płucnych wzrasta z około 50 do 300 milionów"}]'::jsonb,'c',
+$E$**Stadium woreczków końcowych/sakkularnych (24.–38. tydz.)** — kluczowe! Powstają **woreczki pęcherzykowe (sacculi)** z **pełnym różnicowaniem pneumocytów**: **PNEUMOCYTY TYPU I** (płaskie, ~95% powierzchni, wymiana gazowa) i **TYPU II** (sześcienne, ~5%, produkują **SURFAKTANT** — od 24.–26. tygodnia; od 35. tygodnia klinicznie wystarczający). Klucz C. Pozostałe opcje nie pasują do tego stadium: (A) „Utkanie gruczołowe" — stadium **pseudogruczołowe** (5.–17. tydz.); (B) Światło oskrzelików — stadium **kanalikowe** (16.–25. tydz.); (D) 17.–25. tydzień — to **kanalikowe**; (E) wzrost pęcherzyków 50→300 mln — stadium **pęcherzykowe** (od 36. tydz. do 8. roku życia). Klinika: niedobór surfaktantu u wcześniaków → RDS (respiratory distress syndrome); kortykosteroidy matce przyspieszają dojrzewanie. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-855','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q856 → HIST-02-011 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-011','HIST-02','Wskaż zdanie nieprawidłowe o otworze owalnym:',
+'[{"id":"a","text":"występuje w przegrodzie przedsionkowej"},{"id":"b","text":"umożliwia przepływ krwi z przedsionka lewego do prawego"},{"id":"c","text":"po urodzeniu zamyka się w 70–80% przypadków"},{"id":"d","text":"jeśli po urodzeniu pozostaje otwarty, występują objawy w PDF"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'b',
+$E$**OTWÓR OWALNY (foramen ovale)** — fizjologiczne połączenie w **przegrodzie przedsionkowej** serca płodowego (A — POPRAWNE). Funkcja: **klapowe połączenie z prawego do lewego przedsionka** — utlenowana krew z żyły głównej dolnej (przez prawy przedsionek) kierowana do lewego przedsionka, omijając niefunkcjonalne płuca. Mechanizm: zastawka pierwotna i wtórna tworzy jednokierunkowy zawór (prawa → lewa). Po urodzeniu: pierwsze wdechy → ↓opór płucny → ↑ciśnienie w lewym przedsionku → zamknięcie zastawki → po 3 miesiącach anatomiczne zarośnięcie. (C) Zamknięcie w 70–80% — w 20–30% **PFO (patent foramen ovale)** — często bezobjawowe, ryzyko zatorów paradoksalnych → udar. POPRAWNE statystycznie. Klucz B — **NIEPRAWIDŁOWE**: otwór owalny umożliwia przepływ **z PRAWEGO do LEWEGO**, NIE z lewego do prawego. Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-856','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q857 → HIST-02-012 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-012','HIST-02','W stadium moruli znajduje / znajdują się:',
+'[{"id":"a","text":"2 blastomery"},{"id":"b","text":"4 blastomery"},{"id":"c","text":"7–8 blastomerów"},{"id":"d","text":"12–16 blastomerów"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'d',
+$E$**MORULA** (łac. morum = jeżyna) — 3.–4. doba po zapłodnieniu, **12–32 blastomery** (typowo **12–16** — klucz D). Sekwencja: zygota → 2 komórki (~30 godz.) → 4 → 8 (kompakcja, E-kadheryny, polarność wewn./zewn.) → **MORULA** (12–16 blastomerów) → wchodzi do macicy. Blastomery wewnętrzne → **EMBRIOBLAST/ICM** → zarodek + amnion; zewnętrzne → **TROFOBLAST** → łożysko. (4.–5. doba): kawitacja → **BLASTOCYSTA** z jamą blastocelu. (6.–7. doba): implantacja w endometrium. **Gastrula** — III tydzień: gastrulacja, 3 listki zarodkowe. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-857','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q858 → HIST-17-049 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-049','HIST-17','Z czego powstają narządy układu moczowego?',
+'[{"id":"a","text":"z mezodermy przyśrodkowej"},{"id":"b","text":"z mezodermy przyosiowej"},{"id":"c","text":"z mezodermy pośredniej / nefrotomu"},{"id":"d","text":"z mezodermy bocznej"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'c',
+$E$**Narządy układu moczowego** rozwijają się z **MEZODERMY POŚREDNIEJ (intermediate mesoderm) = NEFROTOMU** — paskowatego obszaru mezodermy między somitami a mezodermą boczną. Klucz C. **Klasyfikacja mezodermy** (od osi ciała na zewnątrz): (1) **MEZODERMA PRZYOSIOWA (paraxial)** = somity → mięśnie szkieletowe, kręgi, skóra właściwa; (2) **MEZODERMA POŚREDNIA = NEFROTOM** → **nerki** (pronefros → mezonefros → metanefros), **moczowody** (pączek moczowodowy z przewodu Wolffa), **gonady**; (3) **MEZODERMA BOCZNA (lateral plate)** → somatopleura (ściana ciała) i splanchnopleura (układ pokarmowy, krążenie). **Pęcherz moczowy** — z zatoki moczowo-płciowej (endoderma), ale trójkąt z mezodermy moczowodów. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-858','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q859 → HIST-02-013 (T2=Embriologia)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-013','HIST-02','Wady wynikające z nieprawidłowego różnicowania komórek w tkanki to:',
+'[{"id":"a","text":"dysrupcje"},{"id":"b","text":"deformacje"},{"id":"c","text":"malformacje"},{"id":"d","text":"embriopatie"},{"id":"e","text":"dysplazje"}]'::jsonb,'e',
+$E$**Klasyfikacja wad wrodzonych**: (E) **DYSPLAZJE** — wady z **nieprawidłowego różnicowania komórek w tkanki** (klucz). Przykłady: dysplazje kostne (achondroplazja), dysplazja nerek, dysplazja nabłonkowa szyjki. (C) **MALFORMACJE** — pierwotne nieprawidłowości morfogenezy narządu (wadliwy program organogenezy): wady cewy nerwowej, wady serca, przepuklina przeponowa. (A) **DYSRUPCJE** — wtórne uszkodzenia prawidłowo rozwijającego się narządu przez czynnik zewnętrzny: taśmy owodniowe → amputacje palców; niedokrwienia. (B) **DEFORMACJE** — zniekształcenia przez mechaniczne siły w macicy: wady z małowodzia (Sekwencja Pottera), stóp. (D) **EMBRIOPATIE** — szerokie pojęcie wad z okresu zarodkowego (<8 tygodni) wywołanych przez teratogen (alkohol → FAS, talidomid, infekcje). Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-859','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q860 → HIST-03-034 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-034','HIST-03','Wybierz zdanie prawidłowe o ryboforynie:',
+'[{"id":"a","text":"uczestniczy w transporcie podjednostek rybosomów do cytoplazmy"},{"id":"b","text":"rozprasza składniki jąderka w interfazie"},{"id":"c","text":"wiąże rybosomy z białkami błonowymi siateczki śródplazmatycznej"},{"id":"d","text":"uczestniczy w obróbce pre-mRNA, rozpoczynając wycinanie intronów"},{"id":"e","text":"bierze udział w syntezie rybosomów"}]'::jsonb,'c',
+$E$**RYBOFORYNA (ribophorin I i II)** — białko błonowe **RER (siateczki śródplazmatycznej szorstkiej)**, ~65 kDa. Główna funkcja: **WIĄZANIE RYBOSOMÓW** do błony RER — wchodzi w skład **kompleksu translokacyjnego (translokon SEC61 + OST)** odpowiedzialnego za syntezę białek wydzielanych. Mechanizm: rybosom w cytozolu + peptyd sygnałowy + SRP → receptor SRP na RER → ryboforyna + translokon SEC61 wiążą rybosom do błony → translacja przez kanał transbłonowy → białko do światła RER → N-glikozylacja przez **OST** → fałdowanie (BiP, kalneksyna) → Golgi → wydzielanie. Ryboforyna warunkuje właściwe przyłączenie rybosomów i N-glikozylację białek wydzielanych. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-860','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q861 → HIST-03-035 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-035','HIST-03','Co jest łączone w splicingu alternatywnym?',
+'[{"id":"a","text":"ogon poli-A"},{"id":"b","text":"czapeczka"},{"id":"c","text":"eksony"},{"id":"d","text":"introny"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'c',
+$E$**SPLICING** — wycinanie intronów i **ŁĄCZENIE EKSONÓW** w dojrzałe mRNA. Wykonywany przez **SPLICEOSOM** — kompleks snRNP (U1, U2, U4, U5, U6) + ~200 białek. Mechanizm: rozpoznanie 5' splice site (GT) i 3' splice site (AG) → wycięcie intronu jako **lariat (lasso)** → ligacja eksonów. **SPLICING ALTERNATYWNY** — z jednego pre-mRNA powstają różne mRNA przez **różne sposoby ŁĄCZENIA EKSONÓW** (klucz C): pomijanie eksonów (exon skipping), alternatywne miejsca splicingu, retencja intronu, eksony wzajemnie wykluczające się. Znaczenie: ~95% genów ludzkich ma splicing alternatywny → z ~20 000 genów → ~100 000+ białek. Klasyk: tropomiozyna, CD45. **Ogon poli-A** (A) i **czapeczka 7-MeG** (B) — inne procesy obróbki pre-mRNA (poliadenylacja, capping). Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-861','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q862 → HIST-03-036 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-036','HIST-03','W której fazie cyklu komórkowego występuje największe stężenie cyklin?',
+'[{"id":"a","text":"G0"},{"id":"b","text":"G1"},{"id":"c","text":"S"},{"id":"d","text":"G2"},{"id":"e","text":"M"}]'::jsonb,'e',
+$E$Klucz autora **E (faza M)** — odnosi się do **CYKLINY B**, która osiąga **peak tuż przed i w fazie M**. Pełna sekwencja cyklin: **CYKLINA D** (G1 wczesna, CDK4/6) → **CYKLINA E** (G1 późna/S, CDK2) → **CYKLINA A** (S + G2, CDK2 i CDK1) → **CYKLINA B** (G2/wczesna M, CDK1). Kompleks **CDK1–cyklina B = MPF (M-phase Promoting Factor)** — aktywowany przez defosforylację Cdc25 → uruchomienie mitozy: rozpad otoczki jądrowej, kondensacja chromatyny, formowanie wrzeciona. Po anafazie cyklina B gwałtownie degradowana przez **APC/C** → ubikwitynacja → proteasom → wyjście z mitozy. Klucz E (peak cykliny B = M) — podręcznikowo zasadny. Ogólne „cykliny" mają różne peaki (D = G1, A = S/G2), stąd niejednoznaczność pytania, ale klucz autora E zachowany. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-862','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q863 → HIST-03-037 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-037','HIST-03','Wybierz zdanie prawidłowe o cyklinach:',
+'[{"id":"a","text":"są to białka łączące się z kinazami"},{"id":"b","text":"hamują procesy cyklu komórkowego"},{"id":"c","text":"biorą udział w regulacji cyklu komórkowego"},{"id":"d","text":"A i C"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'d',
+$E$**CYKLINY** — białka regulatorowe cyklu komórkowego: (A) **ŁĄCZĄ SIĘ Z CDK (cyclin-dependent kinases)** — cyklina = podjednostka regulatorowa, CDK = katalityczna (ser/thr kinaza). Cyklina aktywuje CDK (zmiana konformacji) → fosforylacja substratów (Rb, laminy, histon H1). POPRAWNE. (C) **REGULUJĄ CYKL KOMÓRKOWY** — cykliczne narastanie i degradacja (D→E→A→B) napędza progresję G1→S→G2→M. POPRAWNE. (B) **HAMUJĄ PROCESY CYKLU** — BŁĄD: cykliny **NAPĘDZAJĄ** cykl. Hamowanie — **CKI (CDK inhibitors)**: INK4 (p15, p16 — hamują CDK4/6-cyklina D), CIP/KIP (**p21** indukowane przez p53 → zatrzymanie G1/S przy uszkodzeniu DNA, **p27, p57**). Degradacja cyklin przez ubikwitynację: SCF (dla G1/S cyklin), APC/C (dla cykliny B w M). Klucz: D (A i C).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-863','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q864 → HIST-03-038 (T3=Bio komórki) [DO WERYFIKACJI → klucz 'a']
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-038','HIST-03','Białko G to:',
+'[{"id":"a","text":"efektor"},{"id":"b","text":"ligand"},{"id":"c","text":"receptor błonowy"},{"id":"d","text":"wtórny przekaźnik"},{"id":"e","text":"Brak w PDF"}]'::jsonb,'a',
+$E$Klucz autora „DO WERYFIKACJI" — pytanie miesza terminologię dwóch odrębnych grup: (1) **MAŁE BIAŁKA G (small GTPases, ~21 kDa)** — Ras, Rho, Rab, Ran, Arf — **molekularne przełączniki GTP/GDP**, działające jako transdusery sygnału wewnętrznego; (2) **HETEROTRIMERYCZNE BIAŁKA G (αβγ)** — sprzężone z GPCR; ligand → GPCR → wymiana GDP→GTP na podjednostce α → α-GTP aktywuje **EFEKTOR** (np. cyklaza adenylanowa Gαs → cAMP; fosfolipaza C Gαq → IP3 + DAG) → **wtórne przekaźniki**. Białko G jest **TRANSDUSEREM** (pomiędzy receptorem a efektorem), nie samym efektorem ani ligand, ani receptor, ani wtórnym przekaźnikiem. Opcja A (efektor) — w szerokim sensie najbliższa, bo białko G „efektuuje" sygnał od receptora. Klucz A przyjęty jako „najmniej błędny" spośród dostępnych opcji. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-864','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q865 → HIST-03-039 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-039','HIST-03','DAG i IP3 są:',
+'[{"id":"a","text":"przekaźnikami wtórnymi"},{"id":"b","text":"agonistami"},{"id":"c","text":"antagonistami"},{"id":"d","text":"efektorami"},{"id":"e","text":"A i D"}]'::jsonb,'a',
+$E$**DAG (diacyloglicerol)** i **IP3 (inozytol-1,4,5-trifosforan)** to klasyczne **WTÓRNE PRZEKAŹNIKI** w szlaku Gαq. Mechanizm: ligand (Ach M1/M3, angiotensyna II AT1, α1-adrenergiki, GnRH) → GPCR-Gαq → aktywacja **PLC-β** (fosfolipaza C-β) → cięcie **PIP2** (błonowego fosfolipidu): **IP3** (rozpuszczalny → do cytoplazmy) + **DAG** (zostaje w błonie). IP3 → receptor IP3R na SER → **wyrzut Ca²⁺** z magazynów ER do cytoplazmy (↑[Ca²⁺] ~100x). DAG + Ca²⁺ → aktywacja **PKC** → fosforylacja substratów → skurcz mięśni gładkich, wydzielanie, proliferacja. Inne wtórne przekaźniki: **cAMP, cGMP, Ca²⁺, NO**. (B) Agoniści — ligandy wiążące receptor; (C) antagoniści — blokujący receptor; (D) efektory — enzymy produkujące wtórne przekaźniki (PLC, cyklaza adenylanowa). Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-865','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- ============================================================
+-- UPDATE question_count — po wgraniu Parts A, B, C
+-- ============================================================
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-01' AND is_active=true) WHERE id='HIST-01';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-02' AND is_active=true) WHERE id='HIST-02';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-03' AND is_active=true) WHERE id='HIST-03';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-04' AND is_active=true) WHERE id='HIST-04';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-05' AND is_active=true) WHERE id='HIST-05';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-08' AND is_active=true) WHERE id='HIST-08';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-09' AND is_active=true) WHERE id='HIST-09';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-10' AND is_active=true) WHERE id='HIST-10';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-11' AND is_active=true) WHERE id='HIST-11';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-12' AND is_active=true) WHERE id='HIST-12';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-13' AND is_active=true) WHERE id='HIST-13';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-14' AND is_active=true) WHERE id='HIST-14';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-15' AND is_active=true) WHERE id='HIST-15';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-16' AND is_active=true) WHERE id='HIST-16';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-17' AND is_active=true) WHERE id='HIST-17';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-18' AND is_active=true) WHERE id='HIST-18';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-19' AND is_active=true) WHERE id='HIST-19';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-20' AND is_active=true) WHERE id='HIST-20';

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Podręcznik · szukaj i zrozum</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F5A33}a:hover{color:#173A2A}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="min-height: 1500px; background: {{c.bg}}; font-family: 'Hanken Grotesk', Arial, sans-serif; padding: 48px 48px 64px; box-sizing: border-box">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; padding: 24px 0 8px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Podręcznik Kurs na LDEK</p>
+<h1 style="margin: 0; font-size: 40px; line-height: 44px; font-weight: 800; letter-spacing: -0.03em; color: {{c.ink}}">Czego chcesz się dowiedzieć?</h1>
+<label style="display: flex; align-items: center; gap: 12px; width: 100%; max-width: 760px; height: 60px; padding: 0 12px 0 22px; box-sizing: border-box; border-radius: 999px; border: 2px solid {{c.primary}}; background: {{c.surface}}">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{c.muted}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Szukaj w podręczniku</span>
+<input type="search" readOnly value="{{r.query}}" style="flex: 1; height: 100%; border: 0; outline: none; background: transparent; font-size: 18px; font-weight: 600; color: {{c.ink}}">
+<kbd style="display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 6px; border: 1px solid {{c.line}}; font-family: inherit; font-size: 12px; font-weight: 600; color: {{c.muted2}}">Ctrl K</kbd>
+</label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center">
+<span style="font-size: 13px; color: {{c.muted2}}">Spróbuj:</span>
+<sc-for list="{{chips}}" as="ch" hint-placeholder-count="3">
+<button type="button" onClick="{{ch.pick}}" style="{{ch.style}}">{{ch.label}}</button>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 12.5px; color: {{c.muted2}}">Skrót, pytanie albo literówka. „kiesznka czy szczelina” też zadziała.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 999 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 28px 32px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; background: {{c.okBg}}; color: {{c.ok}}; font-size: 12px; font-weight: 700">{{r.kind}}</span>
+<span style="display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12px; font-weight: 600">Periodontologia</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 999px; border: 1px solid {{c.line}}; color: {{c.muted}}; font-size: 12px; font-weight: 600"><span style="width: 6px; height: 6px; border-radius: 50%; background: {{c.muted}}"></span>często pytane</span>
+</div>
+<h2 style="margin: 0; font-size: 30px; line-height: 36px; font-weight: 800; letter-spacing: -0.03em; color: {{c.ink}}">{{r.title}}</h2>
+
+<div style="background: {{c.hero}}; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.heroText}}">W jednym zdaniu</p>
+<p style="margin: 0; font-size: 18px; line-height: 27px; font-weight: 700; color: #EFE4C6">{{r.one}}</p>
+</div>
+
+<sc-if value="{{r.isCompare}}" hint-placeholder-val="{{ true }}">
+<div style="border: 1px solid {{c.line}}; border-radius: 18px; overflow-x: auto">
+<div style="min-width: 560px">
+<div style="display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); gap: 12px; padding: 12px 20px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}"><span></span><span>Szczelina</span><span>Kieszonka rzekoma</span><span>Kieszonka przyzębna</span></div>
+<div style="display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">Dno względem CEJ</span><span>na wysokości CEJ</span><span>na wysokości CEJ</span><span style="font-weight: 700">poniżej CEJ</span></div>
+<div style="display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">Utrata przyczepu</span><span>nie</span><span>nie</span><span style="font-weight: 700">tak</span></div>
+<div style="display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">Skąd głębokość</span><span>do 3 mm, zdrowe przyzębie</span><span>przerost dziąsła w górę</span><span>przyczep cofa się w dół</span></div>
+<div style="display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">Co oznacza</span><span>norma</span><span>zapalenie dziąseł, przerost</span><span>zapalenie przyzębia</span></div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{r.isSingle}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{r.points}}" as="p" hint-placeholder-count="3">
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 24px; color: {{c.ink}}"><span style="flex: 0 0 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: #E9A53A"></span><span>{{p}}</span></div>
+</sc-for>
+</div>
+</sc-if>
+
+<div style="background: {{c.soft}}; border-radius: 18px; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Łańcuch</p>
+<p style="margin: 0; font-size: 15px; line-height: 23px; color: {{c.ink}}">{{r.chain}}</p>
+</div>
+
+<div style="border-top: 1px solid {{c.line}}; padding-top: 12px">
+<button type="button" onClick="{{toggleWyt}}" aria-expanded="{{wytOpen}}" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 44px; background: none; border: 0; padding: 0; font-size: 14px; font-weight: 700; color: {{c.ink}}; cursor: pointer">Wytłumacz mi prościej<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.muted2}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></button>
+<sc-if value="{{wytOpen}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 24px; color: {{c.ink}}">{{r.simple}}</p>
+</sc-if>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px">
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: {{c.primary}}; color: #EFE4C6; font-size: 14px; font-weight: 700; text-decoration: none">Czytaj w podręczniku: {{r.where}}</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid {{c.line}}; color: {{c.ink}}; font-size: 14px; font-weight: 700; text-decoration: none">{{r.qs}}</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid {{c.line}}; color: {{c.ink}}; font-size: 14px; font-weight: 700; text-decoration: none">{{r.cards}}</a>
+</div>
+<p style="margin: 0; font-size: 12.5px; line-height: 16px; font-weight: 500; color: {{c.muted2}}">Źródło: {{r.src}}</p>
+</section>
+
+<section style="background: {{c.soft}}; border: 1px solid {{c.soft}}; border-radius: 22px; padding: 20px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1 1 300px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Sprawdź od razu</p>
+<p style="margin: 0; font-size: 16px; line-height: 23px; font-weight: 700; color: {{c.ink}}">{{r.check}}</p>
+</div>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: {{c.surface}}; border: 1px solid {{c.line}}; color: {{c.ink}}; font-size: 14px; font-weight: 700; text-decoration: none">Odpowiedz</a>
+</section>
+</div>
+
+<aside style="flex: 1 1 280px; max-width: 340px; display: flex; flex-direction: column; gap: 16px">
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0 0 8px; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Powiązane</p>
+<sc-for list="{{r.related}}" as="rel" hint-placeholder-count="4">
+<a href="#" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-top: 1px solid {{c.line}}; text-decoration: none"><span style="font-size: 14px; font-weight: 700; color: {{c.ink}}">{{rel.name}}</span><span style="font-size: 12.5px; color: {{c.muted2}}">{{rel.rel}}</span></a>
+</sc-for>
+</section>
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Inni szukali też</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<span style="display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12.5px; font-weight: 600">CPITN kody</span>
+<span style="display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12.5px; font-weight: 600">stopnie furkacji</span>
+<span style="display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12.5px; font-weight: 600">BL/wiek</span>
+<span style="display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12.5px; font-weight: 600">Cairo RT1–RT3</span>
+</div>
+</section>
+<p style="margin: 0; font-size: 12.5px; line-height: 16px; font-weight: 500; color: {{c.muted2}}">Odpowiedź składamy wyłącznie z treści podręcznika i haseł. Gdy czegoś nie ma, mówimy to wprost.</p>
+</aside>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["jasny","ciemny"],"default":"jasny"},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { q: 'cmp', wyt: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const dark = (this.props.theme ?? 'jasny') === 'ciemny';
+    const c = dark ? {
+      bg: '#173A2A', surface: '#1D4332', soft: '#19392A', chip: '#19392A', line: '#34563D', ink: '#EFE4C6', muted: '#D6D9BF', muted2: '#B3BA97',
+      primary: '#4A6E52', okBg: '#2E5434', ok: '#B9C09E', hero: '#2A5231', heroText: '#D6D9BF'
+    } : {
+      bg: '#F7F3E8', surface: '#FFFFFF', soft: '#EDE6D6', chip: '#F1ECDD', line: '#CFDBD1', ink: '#173A2A', muted: '#4A6E52', muted2: '#56695B',
+      primary: '#2F5A33', okBg: '#E4ECE5', ok: '#2F5A33', hero: '#2F5A33', heroText: '#D5E0D7'
+    };
+    const R = {
+      cmp: {
+        query: 'kieszonka czy szczelina?', kind: 'Porównanie', isCompare: true, isSingle: false,
+        title: 'Szczelina, kieszonka rzekoma i kieszonka przyzębna',
+        one: 'Rozstrzyga położenie dna względem CEJ: tylko w kieszonce przyzębnej dno leży poniżej CEJ, bo tylko tam doszło do utraty przyczepu.',
+        points: [],
+        chain: 'Płytka → zapalenie → przyczep łącznotkankowy cofa się poniżej CEJ → dno schodzi dowierzchołkowo → kieszonka przyzębna. Przerost dziąsła pogłębia pomiar bez utraty przyczepu → kieszonka rzekoma.',
+        simple: 'Głębokość to za mało, bo ta sama liczba milimetrów może powstać na dwa sposoby: dziąsło urosło w górę albo przyczep zszedł w dół. Choroba przyzębia zaczyna się dopiero wtedy, gdy zszedł przyczep. Dlatego patrzysz, gdzie jest dno względem CEJ, a nie tylko ile ma milimetrów.',
+        where: 'rozdz. 5 § 4', qs: '6 pytań o to', cards: 'Karta porównawcza',
+        src: 'Górska R. (red.), Periodontologia, wyd. 3.1, rozdz. 5, s. 57',
+        check: 'Pacjent ma PD 5 mm, a dno kieszonki leży na wysokości CEJ. Jaka to kieszonka?',
+        related: [{ name: 'Kliniczna utrata przyczepu CAL', rel: 'mierzy to, co odróżnia kieszonkę przyzębną' }, { name: 'Głębokość sondowania PD', rel: 'liczba, która sama nie rozstrzyga' }, { name: 'Przerost dziąsła', rel: 'przyczyna kieszonki rzekomej' }, { name: 'Zapalenie dziąseł a zapalenie przyzębia', rel: 'różnicuj' }]
+      },
+      cal: {
+        query: 'CAL', kind: 'Hasło · wskaźnik', isCompare: false, isSingle: true,
+        title: 'Kliniczna utrata przyczepu CAL',
+        one: 'CAL to odległość od połączenia szkliwno-cementowego (CEJ) do dna kieszonki. Punkt startu jest stały, więc pokazuje rzeczywistą utratę przyczepu.',
+        points: ['Mierzysz od CEJ do dna kieszonki, nie od brzegu dziąsła.', 'Recesja = CAL − PD.', 'Przy przeroście dziąsła CAL może być mniejszy od PD.'],
+        chain: 'Przyczep cofa się → dno kieszonki schodzi → CAL rośnie, nawet gdy PD stoi w miejscu, bo brzeg dziąsła zszedł razem z dnem.',
+        simple: 'CEJ to stała kreska na zębie. Mierzysz od niej, więc wynik nie zależy od tego, czy dziąsło akurat jest obrzęknięte albo cofnięte.',
+        where: 'rozdz. 5 § 4', qs: '10 pytań o to', cards: '2 karty',
+        src: 'Górska R. (red.), Periodontologia, wyd. 3.1, rozdz. 5, s. 57, 62',
+        check: 'PD 5 mm, CAL 7 mm. Ile wynosi recesja?',
+        related: [{ name: 'Głębokość sondowania PD', rel: 'para' }, { name: 'Recesja dziąsła', rel: 'liczysz z CAL i PD' }, { name: 'Stopnie zapalenia przyzębia', rel: 'CAL wyznacza stadium' }, { name: 'Wskaźnik BL/wiek', rel: 'ocena progresji' }]
+      },
+      bop: {
+        query: 'bop', kind: 'Hasło · wskaźnik', isCompare: false, isSingle: true,
+        title: 'Krwawienie przy zgłębnikowaniu BoP',
+        one: 'BoP to odsetek miejsc, które krwawią po delikatnym sondowaniu. Zapis jest zero-jedynkowy, więc mierzy rozległość zapalenia, a nie jego nasilenie.',
+        points: ['Każde miejsce: krwawi albo nie krwawi.', 'Wynik w procentach miejsc.', 'O nasileniu zapalenia mówi GI, nie BoP.'],
+        chain: 'Zapalenie → kruchy nabłonek kieszonki → sonda uszkadza naczynia → krwawienie. Liczy się, ile miejsc krwawi, a nie jak mocno.',
+        simple: 'Sprawdzasz każde miejsce jak lampkę: zapalona albo zgaszona. Na koniec liczysz, ile lampek się zapaliło.',
+        where: 'rozdz. 5 § 3', qs: '8 pytań o to', cards: '2 karty',
+        src: 'Górska R. (red.), Periodontologia, wyd. 3.1, rozdz. 5, s. 56, 62–64',
+        check: 'Czy BoP 40% oznacza silniejsze zapalenie niż BoP 20%?',
+        related: [{ name: 'Wskaźnik dziąsłowy GI', rel: 'różnicuj: nasilenie, nie rozległość' }, { name: 'Wskaźnik płytki API', rel: 'para w badaniu' }, { name: 'Kody CPITN i PSR', rel: 'kod 1 = krwawienie' }, { name: 'Głębokość sondowania PD', rel: 'badane tą samą sondą' }]
+      }
+    };
+    const chipStyle = (on) => 'height: 32px; padding: 0 14px; border-radius: 999px; cursor: pointer; font-size: 13px; ' + (on ? 'border: 1px solid ' + c.primary + '; background: ' + c.primary + '; color: #EFE4C6; font-weight: 700;' : 'border: 1px solid ' + c.line + '; background: ' + c.surface + '; color: ' + c.ink + '; font-weight: 600;');
+    const chips = [['cmp', 'kieszonka czy szczelina?'], ['cal', 'CAL'], ['bop', 'bop']].map(([k, label]) => ({ label, style: chipStyle(s.q === k), pick: () => this.setState({ q: k, wyt: false }) }));
+    return { c, r: R[s.q], chips, wytOpen: s.wyt, toggleWyt: () => this.setState({ wyt: !s.wyt }) };
+  }
+}
+</script>
+</body>
+</html>

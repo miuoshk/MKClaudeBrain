@@ -1,0 +1,322 @@
+REVISION BRIEF #3 — "Kurs na LDEK" Learning Module
+New screens + minor fixes from iteration 2. Apply ALL changes below.
+
+=================================================================
+MINOR FIXES FROM ITERATION 2 (apply first)
+=================================================================
+
+1. DASHED BORDERS: Still visible on multiple screens. These are Stitch selection indicators, NOT part of the design. Remove ALL dashed cyan/teal borders from every screen. Final renders must be clean.
+
+2. SUBJECT CARD ICONS (Moje przedmioty screen): The icons on subject cards (tooth, star, denture, etc.) are currently filled/golden glyphs. They must be monoline outline icons — 1.5px stroke, no fill, rgba(255,255,255,0.5) default color. Same style as sidebar navigation icons. Keep the icons thematically appropriate per subject but render them as outlines.
+
+3. CONFIDENCE RATING BUTTONS (Feedback View): The three buttons ("Nie wiedzialem", "Troche wiedzialem", "Wiedzialem na pewno") lost their color tints from iteration 1. Restore:
+   - "Nie wiedzialem" — red tint: rgba(248,113,113,0.08) background, #F87171 icon/dot
+   - "Troche wiedzialem" — gold tint: rgba(201,168,76,0.08) background, #C9A84C icon/dot
+   - "Wiedzialem na pewno" — green tint: rgba(74,222,128,0.08) background, #4ADE80 icon/dot
+
+4. EMPTY "+" CARD (Moje przedmioty screen, bottom-right): Remove the empty card with "+" icon. Students do not add subjects — these are defined by the curriculum. Replace with nothing (let the grid end naturally) or a subtle "Wiecej przedmiotow wkrotce" muted placeholder if the row needs filling.
+
+5. USER PROFILE — MISSING ACCOUNT SECTION: Add below "Wyglad" section, above "Osiagniecia":
+   Section header: "KONTO" (same uppercase letterspaced style)
+   - "Zmien haslo" — text link, text-secondary, lock icon
+   - "Usun konto" — text link, #F87171 (error red), trash icon
+   - Below "Usun konto": small muted text "Tej operacji nie mozna cofnac"
+
+6. TREND POPRAWNOSCI (30 DNI) — LINE CHART MISSING from Statistics screen. It was present in iteration 1 but disappeared in iteration 2. Restore it. Gold line, gold area fill at 10% opacity. Place it below the radar chart, same width.
+
+7. CROSS-SUBJECT SMART SESSION CTA (Moje przedmioty screen): Add a full-width gold-bordered card below the subject grid:
+   - Heading: "Inteligentna sesja — wszystkie przedmioty" — DM Serif Display, 18px
+   - Subtitle: "Algorytm wybierze pytania z roznych przedmiotow na podstawie Twoich najslabszych obszarow" — DM Sans 14px, text-secondary
+   - CTA: "Rozpocznij mieszana sesje" — gold button, right-aligned
+   - This is different from "Nowa Sesja" in the sidebar. This is a cross-subject adaptive session.
+
+=================================================================
+NEW SCREEN — SESSION SUMMARY (post-session debrief)
+=================================================================
+
+This screen appears after the student finishes a study session (clicks "Zakoncz sesje" or completes all questions). It is the reward screen — the payoff for effort. It must feel satisfying, data-rich, and motivating. Think: Strava post-run summary meets medical exam analytics.
+
+LAYOUT: Full-width main content area (sidebar can be expanded or collapsed, student's choice). No session top bar — we are OUT of the session now.
+
+TOP BAR:
+- Breadcrumb: Rok 4 / Stomatologia zachowawcza / Podsumowanie sesji
+- Right side: standard (streak, notifications, avatar)
+
+-----------------------------------------------------------------
+SECTION 1: SESSION HERO (celebratory but clinical)
+-----------------------------------------------------------------
+
+Full-width card, subtle gold top border (3px).
+
+Left side:
+- "Sesja zakonczona" — DM Serif Display, 24px, white
+- Session metadata row (DM Sans 13px, text-muted):
+  "Stomatologia zachowawcza · Tryb: Nauka · 25 pytan · 18 min 42 s"
+
+Center — BIG SCORE:
+- Circular progress ring, large (120px diameter)
+- Percentage inside: e.g., "76%" in DM Mono, 40px, gold
+- Label below ring: "Poprawnych odpowiedzi" — DM Sans 14px, text-secondary
+- Ring color: gold fill on dark track
+- Below ring: comparison with previous session:
+  "Poprzednia sesja: 68% (+8%)" — small text, green arrow-up if improved, red arrow-down if declined
+
+Right side — quick stats column (stacked vertically):
+- "Czas: 18 min 42 s" — clock icon + DM Mono
+- "Sredni czas/pytanie: 44 s" — timer icon + DM Mono
+- "Seria bez bledu: 7" — flame icon + DM Mono, gold if it's a personal best
+- "Nowe pytania: 12" — sparkle icon + DM Mono
+- "Powtorki: 13" — repeat icon + DM Mono
+
+-----------------------------------------------------------------
+SECTION 2: ANSWER BREAKDOWN (per-question results)
+-----------------------------------------------------------------
+
+Horizontal bar or strip showing all 25 questions as small squares/dots:
+- Green square = correct
+- Red square = incorrect
+- Gold outline square = correct but marked "Nie wiedzialem" (lucky guess — flagged for review)
+
+This gives an instant visual pattern of the session. Clusters of red = weak areas.
+
+Below the strip, expandable details:
+- Clicking a square scrolls to that question's mini-summary (question text truncated to 1 line + your answer + correct answer + topic tag)
+- Or show a compact table:
+  | # | Temat | Twoja odp. | Poprawna | Czas | Pewnosc |
+  Correct rows: subtle green left border
+  Incorrect rows: subtle red left border
+  Rows where confidence was "Nie wiedzialem" but answer correct: gold left border (lucky guess)
+
+Toggle: "Pokaz tylko bledne" filter button — filters to only incorrect answers for focused review.
+
+-----------------------------------------------------------------
+SECTION 3: TOPIC PERFORMANCE (how did each topic within the subject go)
+-----------------------------------------------------------------
+
+Horizontal bar chart or breakdown cards:
+- Each topic covered in this session gets a row:
+  - Topic name (e.g., "Wypelnienia kompozytowe")
+  - Mini bar: X correct / Y total (e.g., "4/5" with green fill, or "1/4" with mostly red fill)
+  - Percentage
+  - Trend arrow vs. historical accuracy on this topic
+
+Sorted by accuracy ascending (worst topics first — actionable).
+
+-----------------------------------------------------------------
+SECTION 4: RADAR EVOLUTION (the Valkyria feel)
+-----------------------------------------------------------------
+
+This is the emotional centerpiece. Two overlaid radar charts:
+
+BEFORE radar (muted, dashed line, rgba(255,255,255,0.15)):
+- Shows the student's mastery across all 8 subject areas BEFORE this session
+
+AFTER radar (solid gold line, gold fill at 15% opacity):
+- Shows mastery AFTER this session, incorporating the new results
+
+The visual should clearly show where the radar expanded (improvement) and where it stayed the same. Even small improvements become visible and satisfying.
+
+Chart specs:
+- 8 axes: ZACH, CHIR, ORTO, PEDO, PROTET, PERIO, ENDO, RADIO (same as Statistics screen)
+- Axis labels in DM Sans 11px
+- "Przed sesja" / "Po sesji" legend, small, top-right of chart
+- If the session only covered one subject, the expansion will be visible on that one axis — that's fine. It still looks rewarding.
+
+Below the radar:
+- "+2.3% Stomatologia zachowawcza" — the specific delta for the session's subject, gold text, with up-arrow icon
+- "Ogolne opanowanie: 47% → 48.2%" — overall mastery change
+
+-----------------------------------------------------------------
+SECTION 5: RECOMMENDATIONS & NEXT STEPS
+-----------------------------------------------------------------
+
+Card with brain/lightbulb icon:
+- Heading: "Co dalej?" — DM Serif Display, 18px
+- AI-generated recommendations based on session results:
+  - "Powtorz: Wypelnienia kompozytowe — 1/4 poprawnych, wymaga pracy" — repeat icon, red-tinted
+  - "Mocna strona: Materialy glass-jonomerowe — 5/5 poprawnych" — checkmark icon, green-tinted
+  - "Zaplanowano powtorke za 3 dni na podstawie Twojego wyniku" — calendar icon, text-secondary
+
+Action buttons row:
+- "Rozpocznij kolejna sesje" — gold button, primary CTA
+- "Powtorz bledne pytania (6)" — sage outline button, secondary CTA
+- "Wroc do przedmiotu" — text link, muted
+
+-----------------------------------------------------------------
+SECTION 6: XP & STREAK UPDATE (bridge to gamification)
+-----------------------------------------------------------------
+
+Small card at the bottom or floating notification-style:
+- "+125 XP za te sesje" — DM Mono, gold
+- "Streak: 14 → 15 dni" — flame icon, gold, with micro-animation suggestion
+- If a badge was earned: "Nowe osiagniecie: Seria 15 dni!" — badge icon + name
+- This section is the hook into the gamification system (detailed in the next section).
+
+=================================================================
+NEW SCREEN — GAMIFICATION & LEADERBOARD
+=================================================================
+
+Accessible via "Streak i cel dzienny" in the sidebar, or expanded into its own dedicated view. This is NOT childish gamification — it is elegant, clinical, competitive. Think: chess.com ranking system meets medical residency milestones.
+
+TOP BAR:
+- Breadcrumb: Rok 4 / Osiagniecia i ranking
+- Right side: standard
+
+-----------------------------------------------------------------
+SECTION 1: PLAYER CARD (personal stats hero)
+-----------------------------------------------------------------
+
+Full-width card, gold accent border.
+
+Left column:
+- User avatar (MN initials circle, 64px)
+- Name: "Marek Nowak" — DM Serif Display, 20px
+- Title/rank: "Rezydent III stopnia" — DM Sans 14px, gold (rank title based on XP tier)
+- XP bar: thin progress bar showing XP toward next rank
+  - "2,450 / 3,000 XP do nastepnego poziomu" — DM Sans 12px, text-muted
+  - Bar fill: gold gradient
+
+Center column — key lifetime stats (DM Mono):
+- "12,340 pytan rozwiazanych" — total questions answered
+- "78.4% srednia trafnosc" — lifetime accuracy
+- "15 dni streak" — current streak with flame icon
+- "47h 23m laczny czas nauki" — total study time
+
+Right column:
+- Current rank badge — large, elegant, centered
+  - Visual: a shield/crest shape, monoline, gold stroke, with rank number or Roman numeral inside
+  - Rank name below: "Rezydent III"
+
+RANK TIERS (show as a horizontal progression below the player card):
+  Tier 1: Praktykant (0–500 XP) — bronze tint
+  Tier 2: Asystent (500–1500 XP) — silver tint
+  Tier 3: Rezydent I (1500–3000 XP) — gold tint
+  Tier 4: Rezydent II (3000–5000 XP) — gold tint, double border
+  Tier 5: Rezydent III (5000–8000 XP) — gold tint, triple detail
+  Tier 6: Specjalista (8000–12000 XP) — platinum/white-gold tint
+  Tier 7: Mistrz LDEK (12000+ XP) — diamond/iridescent accent
+
+Show all tiers as a horizontal track with the current position highlighted. Past tiers = filled, future = muted outline. This gives a sense of progression journey.
+
+XP EARNING RULES (shown as a small collapsible "Jak zdobywac XP?" section):
+  - Poprawna odpowiedz: +5 XP
+  - Poprawna odpowiedz na trudne pytanie: +10 XP
+  - Seria 5 poprawnych z rzedu: +15 XP bonus
+  - Ukonczenie sesji (min. 10 pytan): +20 XP
+  - Codzienna aktywnosc (streak): +10 XP/dzien
+  - Powtorka w terminie (spaced repetition): +8 XP
+
+-----------------------------------------------------------------
+SECTION 2: LEADERBOARD
+-----------------------------------------------------------------
+
+Card with table layout:
+
+Header row: "Ranking — Stomatologia, Rok 4" — DM Serif Display, 18px
+Subtitle: "Ostatnie 30 dni" — with time filter pills (7 dni | 30 dni | Wszystko)
+Secondary filter: "Moj rok" | "Cala Polska" toggle
+
+Leaderboard table columns:
+| Pozycja | Uzytkownik | Poziom | XP (okres) | Trafnosc | Streak |
+
+Top 3 highlighted:
+  #1 — gold row tint, small trophy/crown icon
+  #2 — silver row tint
+  #3 — bronze row tint
+
+Current user's row — always visible, highlighted with gold left border:
+  If in top 20: shown in place
+  If below top 20: pinned at bottom of visible list with "..." separator and their actual position
+
+Privacy: Usernames can be real names or anonymized ("Student_847"). User chooses in settings. Show initials avatar circles next to names.
+
+Rows show:
+  - Position number (DM Mono, 16px)
+  - Initials circle (24px) + display name (DM Sans 14px)
+  - Rank badge mini icon (tiny version of their tier crest)
+  - XP earned in selected period (DM Mono, gold if top 3)
+  - Accuracy % (color-coded: green >75%, gold 50-75%, red <50%)
+  - Streak days with mini flame icon
+
+Hover on a row: subtle highlight, no click action (privacy — no viewing other people's profiles).
+
+-----------------------------------------------------------------
+SECTION 3: ACHIEVEMENTS GRID
+-----------------------------------------------------------------
+
+Section heading: "Osiagniecia" — DM Serif Display, 20px
+Subtitle: "12 / 32 odblokowanych" — DM Sans 14px, text-muted
+
+Grid: 4 columns, cards for each achievement.
+
+Each achievement card:
+  - Icon: monoline, centered, 32px (medical/academic themed)
+  - Title: DM Sans 14px, weight 600 (e.g., "Nocny Maratonczyk")
+  - Description: DM Sans 12px, text-muted (e.g., "Rozwiaz 50 pytan po 22:00")
+  - Progress bar (if partially complete): e.g., "34/50 pytan" with thin bar
+
+States:
+  UNLOCKED: full opacity, gold icon color, subtle gold border glow
+  IN PROGRESS: full opacity, muted icon, progress bar visible
+  LOCKED: 40% opacity, lock icon overlay, description hidden ("???")
+
+Achievement categories (use these in the mockup — all medically themed, no childish names):
+
+Study Milestones:
+  - "Pierwsza sesja" — Complete your first study session
+  - "Setka" — Answer 100 questions
+  - "Tysiac pytan" — Answer 1,000 questions
+  - "Maraton" — Answer 100 questions in a single day
+  - "Nocny Maratonczyk" — Answer 50 questions after 22:00
+
+Accuracy:
+  - "Perfekcyjna sesja" — Score 100% on a session of 25+ questions
+  - "Snajper" — Maintain 90%+ accuracy over 7 consecutive days
+  - "Mistrz trudnych" — Answer 50 hard-difficulty questions correctly
+
+Consistency:
+  - "Tygodniowy rytm" — 7-day streak
+  - "Miesieczna dyscyplina" — 30-day streak
+  - "Kwartalna konsekwencja" — 90-day streak
+
+Mastery:
+  - "Ekspert zachowawczej" — Reach 90% mastery in Stomatologia zachowawcza
+  - "Wszechstronny" — Reach 50% mastery in all 8 subjects
+  - "Gotowy na LDEK" — Reach 80% predicted exam readiness
+
+Special:
+  - "Pomocna dlon" — Participate in 10 question discussions
+  - "Odkrywca bledow" — Report 5 verified question errors
+  - "Wczesny ptak" — Study before 6:00 AM
+
+-----------------------------------------------------------------
+SECTION 4: DAILY/WEEKLY CHALLENGES (rotating goals)
+-----------------------------------------------------------------
+
+Small card section, 2-3 active challenges at a time:
+
+Each challenge card:
+  - Challenge name: "Wyzwanie dnia: Periodontologia" — DM Sans 14px, weight 600
+  - Description: "Odpowiedz na 15 pytan z periodontologii z >70% trafnoscia" — DM Sans 13px, text-muted
+  - Progress: "8/15 pytan · 75% trafnosc" — DM Mono
+  - Reward: "+50 XP" — gold pill
+  - Time remaining: "Pozostalo: 6h 23m" — DM Mono, text-muted
+  - Progress bar: proportional fill
+
+Challenge types:
+  - Daily: resets every 24h, focused on a specific subject or question count
+  - Weekly: larger goals, reset every Monday
+  - Special event: tied to exam dates ("Tydzien przed LDEK: 50 pytan dziennie")
+
+=================================================================
+SCREENS TO GENERATE
+=================================================================
+
+1. NEW: Session Summary (post-session debrief with score hero, answer breakdown, topic performance, radar evolution before/after, recommendations, XP update)
+2. NEW: Gamification & Leaderboard (player card with rank, XP progression, leaderboard table, achievements grid, daily challenges)
+3. REVISED: Moje przedmioty (fix icons to monoline, remove "+" card, add cross-subject session CTA)
+4. REVISED: Feedback View (restore confidence rating color tints)
+5. REVISED: Statistics (restore trend line chart)
+6. REVISED: User Profile (add Konto section with password change and account deletion)
+
+All screens: dark mode, same color system, same fonts, NO emoji, NO dashed selection borders, NO cartoon avatars, NO decorative filler. Premium, clinical, data-rich.

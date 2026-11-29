@@ -1,0 +1,291 @@
+ID: CEM-BIO1-057
+TEMAT: BIP-04
+TYP: T-OCEN
+KLUCZ: c
+ZASADA: Odstąpienie od leczenia (art. 38 uzlek): wczesne uprzedzenie, wskazanie innego świadczeniodawcy, zgoda przełożonego w stosunku pracy, wpis w dokumentacji.
+WYJAŚNIENIE: Odstąpienie od leczenia jest wykluczone, gdy zachodzi przypadek z **art. 30** uzlek, czyli zwłoka groziłaby utratą życia, ciężkim uszkodzeniem ciała lub ciężkim rozstrojem zdrowia.
+STWIERDZENIA:
+1 | P | Wczesne uprzedzenie pacjenta lub przedstawiciela | Art. 38 ust. 2 uzlek nakazuje dostatecznie wcześnie uprzedzić pacjenta, jego przedstawiciela ustawowego bądź opiekuna faktycznego.
+2 | P | Wskazanie realnej możliwości leczenia gdzie indziej | Ten sam przepis nakazuje wskazać realne możliwości uzyskania świadczenia u innego lekarza lub w podmiocie leczniczym.
+3 | F | Konsultacja zamiaru z innym lekarzem | Art. 38 nie przewiduje konsultacji; obowiązek konsultacji z drugim lekarzem należy do świadczeń bez zgody pacjenta (art. 33–35). | Lekarz odstępuje od leczenia bez obowiązku konsultowania tej decyzji z innym lekarzem.
+4 | P | Zgoda przełożonego w stosunku pracy lub służbie | Art. 38 ust. 3: lekarz zatrudniony w ramach stosunku pracy lub służby odstępuje od leczenia przy poważnych powodach po uzyskaniu zgody przełożonego.
+5 | P | Uzasadnienie i wpis w dokumentacji | Art. 38 ust. 4 nakłada obowiązek uzasadnienia i odnotowania odstąpienia od leczenia w dokumentacji medycznej.
+PIVOT: 3 | konsultacja z drugim lekarzem należy do art. 33–35, nie do art. 38
+PUŁAPKA: Konsultacja z innym lekarzem brzmi rozsądnie i pojawia się w sąsiednich przepisach, ale art. 38 jej nie wymaga.
+PROJEKT:
+dowód: [uzlek__2023 art. 38 ust. 2] „lekarz ma obowiązek dostatecznie wcześnie uprzedzić o tym pacjenta lub jego przedstawiciela ustawowego bądź opiekuna faktycznego i wskazać realne możliwości uzyskania tego świadczenia u innego lekarza lub w podmiocie leczniczym”
+dowód: [uzlek__2023 art. 38 ust. 3] „Jeżeli lekarz wykonuje swój zawód na podstawie stosunku pracy lub w ramach służby, może nie podjąć lub odstąpić od leczenia, jeżeli istnieją poważne ku temu powody, po uzyskaniu zgody swojego przełożonego”
+dowód: [uzlek__2023 art. 38 ust. 4] „W przypadku odstąpienia od leczenia lekarz ma obowiązek uzasadnić i odnotować ten fakt w dokumentacji medycznej”
+pewność: 3
+---
+ID: CEM-BIO1-058
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Pacjent może żądać, by lekarz zasięgnął opinii innego lekarza lub zwołał konsylium; lekarz może odmówić, gdy uzna żądanie za bezzasadne.
+WYJAŚNIENIE:
+Pytanie dotyczy prawa pacjenta do świadczeń zdrowotnych. **Art. 6 ust. 3** ustawy o prawach pacjenta daje pacjentowi prawo żądania obu czynności: opinii innego lekarza i zwołania konsylium lekarskiego.
+
+Prawo to nie jest bezwarunkowe w skutku: lekarz może odmówić, jeżeli uzna żądanie za bezzasadne, a żądanie i odmowę odnotowuje się w dokumentacji medycznej. Analogiczne prawo dotyczy opinii innej pielęgniarki lub położnej. Po stronie lekarza odpowiada temu art. 37 uzlek.
+PIVOT: d | zakres żądania: opinia innego lekarza i konsylium
+DLACZEGO-NIE:
+a: Ustawa o prawach pacjenta wprost przyznaje pacjentowi prawo żądania opinii innego lekarza lub zwołania konsylium.
+b: Prawo dotyczy zarówno lekarza, jak i pielęgniarki lub położnej, a nie wyłącznie personelu pielęgniarskiego.
+d: Żądanie może dotyczyć również zwołania konsylium lekarskiego, nie wyłącznie opinii innego lekarza.
+e: Pacjent kieruje żądanie bezpośrednio do lekarza; ustawa nie wymaga wcześniejszego zgłoszenia sprawy Rzecznikowi Praw Pacjenta.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 6 ust. 3] „Pacjent ma prawo żądać, aby udzielający mu świadczeń zdrowotnych: 1) lekarz zasięgnął opinii innego lekarza lub zwołał konsylium lekarskie”
+dowód: [prawa_pacjenta__2023 art. 6 ust. 4] „Lekarz może odmówić zwołania konsylium lekarskiego lub zasięgnięcia opinii innego lekarza, jeżeli uzna, że żądanie”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory nie zawierają typowego błędu wartego osobnej przestrogi.
+---
+ID: CEM-BIO1-059
+TEMAT: BIP-03
+TYP: T-OCEN
+KLUCZ: d
+ZASADA: Osoba bliska: małżonek, krewny do 2. stopnia, powinowaty do 2. stopnia w linii prostej, przedstawiciel ustawowy, partner, osoba wskazana.
+WYJAŚNIENIE: Definicja z **art. 3 ust. 1 pkt 2** ustawy o prawach pacjenta jest zamknięta; uzlek odsyła do niej przy informowaniu o stanie zdrowia pacjenta.
+STWIERDZENIA:
+1 | P | Małżonek | Małżonek otwiera ustawowy katalog osób bliskich.
+2 | P | Osoba pozostająca we wspólnym pożyciu | Partner we wspólnym pożyciu jest osobą bliską bez względu na formalny związek.
+3 | F | Każdy krewny i powinowaty do 3. stopnia | Ustawa obejmuje krewnych do drugiego stopnia i powinowatych do drugiego stopnia w linii prostej, nie każdego krewnego lub powinowatego do trzeciego stopnia. | Osobą bliską jest krewny do drugiego stopnia lub powinowaty do drugiego stopnia w linii prostej.
+4 | P | Przedstawiciel ustawowy | Przedstawiciel ustawowy pacjenta jest wymieniony w definicji osoby bliskiej.
+5 | F | Wyłącznie osoba wskazana | Osoba wskazana przez pacjenta to tylko jedna z kategorii; definicja obejmuje też małżonka, krewnych, powinowatych, przedstawiciela i partnera. | Osoba wskazana przez pacjenta jest jedną z kilku ustawowych kategorii osób bliskich.
+PIVOT: 3 | granica stopnia pokrewieństwa i powinowactwa: drugi stopień
+PUŁAPKA: Trzeci stopień i linia boczna powinowactwa (np. szwagier) wykraczają poza definicję osoby bliskiej.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 3 ust. 1 pkt 2] „osoba bliska – małżonka, krewnego do drugiego stopnia lub powinowatego do drugiego stopnia w linii prostej, przedstawiciela ustawowego, osobę pozostającą we wspólnym pożyciu lub osobę wskazaną przez pacjenta”
+pewność: 3
+---
+ID: CEM-BIO1-060
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: d
+ZASADA: Sąd lekarski orzeka wyłącznie kary korporacyjne z art. 83 ustawy o izbach lekarskich; kary pozbawienia wolności nie orzeka.
+WYJAŚNIENIE:
+Pozbawienie wolności jest karą kryminalną, którą orzeka wyłącznie sąd powszechny na podstawie kodeksu karnego. Sąd lekarski orzeka w postępowaniu w przedmiocie odpowiedzialności zawodowej i ma do dyspozycji tylko zamknięty katalog z **art. 83 ust. 1** ustawy o izbach lekarskich.
+
+Katalog obejmuje: upomnienie, naganę, karę pieniężną, zakaz pełnienia funkcji kierowniczych (1–5 lat), ograniczenie zakresu czynności (6 miesięcy – 2 lata), zawieszenie prawa wykonywania zawodu (1–5 lat) i pozbawienie prawa wykonywania zawodu.
+PIVOT: c | najsurowsza kara korporacyjna: pozbawienie PWZ
+DLACZEGO-NIE:
+a: Trafne: upomnienie jest najłagodniejszą karą z katalogu sądu lekarskiego.
+b: Trafne: nagana należy do kar, które sąd lekarski może orzec.
+c: Trafne: pozbawienie prawa wykonywania zawodu to najsurowsza kara w katalogu sądu lekarskiego.
+e: Trafne: kara pieniężna mieści się w katalogu kar orzekanych przez sąd lekarski.
+PUŁAPKA: Pozbawienie prawa wykonywania zawodu brzmi jak kara sądu karnego, a jest najsurowszą karą korporacyjną.
+PROJEKT:
+dowód: [izby_lekarskie__aktualny art. 83 ust. 1] „Sąd lekarski może orzekać następujące kary: 1) upomnienie; 2) nagana; 3) kara pieniężna;”
+dowód: [izby_lekarskie__aktualny art. 83 ust. 1 pkt 6] „zawieszenie prawa wykonywania zawodu na okres od roku do pięciu lat”
+dowód: [izby_lekarskie__aktualny art. 83 ust. 1 pkt 7] „pozbawienie prawa wykonywania zawodu, o którym mowa w art. 5”
+pewność: 3
+---
+ID: CEM-BIO1-061
+TEMAT: BIP-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Deklaracja Helsińska WMA (1964) określa etyczne zasady badań medycznych z udziałem ludzi.
+WYJAŚNIENIE:
+**Deklaracja Helsińska** przyjęta przez Światowe Stowarzyszenie Lekarzy w Helsinkach w 1964 r. jest podstawowym międzynarodowym dokumentem etyki badań medycznych z udziałem ludzi: świadoma zgoda, ocena ryzyka i korzyści, niezależna komisja etyczna.
+
+Pozostałe tematy mają osobne dokumenty WMA: bazy danych i biobanki (Deklaracja z Tajpej), tortury (Deklaracja Tokijska), stwierdzanie śmierci (Deklaracja z Sydney), strajk głodowy (Deklaracja z Malty).
+
+W październiku 2024 r. WMA ponownie znowelizowała Deklarację Helsińską i zmieniła jej tytuł na zasady badań z udziałem ludzkich uczestników.
+PIVOT: a | badania z udziałem ludzi a bazy danych i biobanki
+DLACZEGO-NIE:
+a: Bazy danych dotyczących zdrowia i biobanki reguluje Deklaracja WMA z Tajpej, nie Deklaracja Helsińska.
+c: Udział lekarzy w torturach i poniżającym traktowaniu więźniów dotyczy Deklaracja Tokijska WMA.
+d: Stwierdzanie śmierci wiąże się z Deklaracją z Sydney WMA, nie z Deklaracją Helsińską.
+e: Postępowanie wobec strajkujących głodowo reguluje Deklaracja WMA z Malty.
+PUŁAPKA: Deklaracja z Tajpej o biobankach uzupełnia Deklarację Helsińską i bywa z nią mylona.
+PROJEKT:
+dowód-www: [https://www.wma.net/policies-post/wma-declaration-of-helsinki/] „WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants”
+dowód-www: [https://www.wma.net/policies-post/wma-declaration-of-helsinki/] „Adopted by the 18th WMA General Assembly, Helsinki, Finland, June 1964”
+pewność: 3
+aktualność: 75. Zgromadzenie Ogólne WMA (Helsinki, październik 2024) znowelizowało Deklarację; tytuł mówi o „Human Participants” zamiast „Human Subjects”; zakres przedmiotowy bez zmian.
+---
+ID: CEM-BIO1-062
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: d
+ZASADA: Zakaz udziału lekarza w pozbawianiu życia, torturach i poniżającym traktowaniu to norma Kodeksu Etyki Lekarskiej (art. 74 KEL).
+WYJAŚNIENIE:
+Cytowane zdanie to dosłowne brzmienie **art. 74 Kodeksu Etyki Lekarskiej** w wersji obowiązującej do końca 2024 r. Zakaz wywodzi się z Deklaracji Tokijskiej WMA.
+
+Ustawa o zawodach lekarza i lekarza dentysty, ustawa o prawach pacjenta i kodeks karny nie zawierają takiego sformułowania; tortury penalizuje kodeks karny, ale innymi słowami i bez odniesienia do lekarzy.
+
+Od 1 stycznia 2025 r. obowiązuje znowelizowany Kodeks Etyki Lekarskiej, w którym zakaz udziału w torturach i innym okrutnym lub poniżającym traktowaniu zawiera art. 80.
+PIVOT: a | źródło normy: kodeks deontologiczny, nie ustawa
+DLACZEGO-NIE:
+a: Ustawa o zawodach lekarza i lekarza dentysty nie zawiera tego zdania; to norma deontologiczna Kodeksu Etyki Lekarskiej.
+b: Ustawa o prawach pacjenta reguluje prawa pacjenta, a nie zakaz udziału lekarza w torturach.
+c: Zdanie wynika z Kodeksu Etyki Lekarskiej, więc twierdzenie o braku podstawy w KEL jest błędne.
+e: Kodeks karny nie zawiera tego sformułowania; cytat pochodzi z Kodeksu Etyki Lekarskiej.
+PROJEKT:
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „Lekarz nie może uczestniczyć w akcie pozbawiania życia, asystować w torturowaniu lub innym poniżającym traktowaniu człowieka.”
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Lekarzowi nie wolno brać udziału w zadawaniu tortur albo wykonywaniu innych okrutnych”
+pewność: 3
+aktualność: KEL znowelizowany uchwałą NZL (2024), obowiązuje od 1.01.2025; odpowiednikiem dawnego art. 74 jest art. 80 (inne brzmienie, ta sama treść normy).
+---
+ID: CEM-BIO1-063
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Pacjent poniżej 16 lat dostaje informację w zakresie i formie potrzebnej do leczenia, a lekarz wysłuchuje jego zdania; pełną informację dostaje przedstawiciel.
+WYJAŚNIENIE:
+Pacjentka ma **14 lat**, czyli nie ukończyła 16 lat. Pełną informację o stanie zdrowia i zabiegu lekarz przekazuje przedstawicielowi ustawowemu, a małoletniej udziela informacji **w zakresie i formie potrzebnej** do prawidłowego przebiegu leczenia i wysłuchuje jej zdania.
+
+Obowiązek informowania dziecka wynika z ustawy (art. 31 ust. 7 uzlek, art. 9 ust. 7 ustawy o prawach pacjenta) i nie zależy od prośby małoletniej. Granica 16 lat zmienia zakres: od 16. roku życia pacjent ma prawo do pełnej informacji, a jego zgoda jest wymagana obok zgody przedstawiciela.
+PIVOT: b | informowanie dziecka z mocy ustawy, bez warunku jego prośby
+DLACZEGO-NIE:
+a: Małoletnia poniżej 16 lat również ma prawo do informacji, choć w zakresie i formie potrzebnej do leczenia.
+b: Obowiązek informowania dziecka nie zależy od jego wyraźnej prośby; przysługuje z mocy ustawy.
+d: Usunięcie kamienia to świadczenie zdrowotne wymagające zgody przedstawiciela, więc obowiązek informacyjny nie odpada.
+e: Zgodę za 14-latkę wyraża przedstawiciel ustawowy, a nie wyłącznie ona sama; informację dostają oboje.
+PROJEKT:
+dowód: [uzlek__2023 art. 31 ust. 7] „Pacjentowi, który nie ukończył 16 lat, lekarz udziela informacji w zakresie i formie potrzebnej do prawidłowego przebiegu procesu diagnostycznego lub terapeutycznego i wysłuchuje jego zdania”
+dowód: [prawa_pacjenta__2023 art. 9 ust. 7] „Pacjent małoletni, który nie ukończył 16 lat, ma prawo do uzyskania od osoby wykonującej zawód medyczny informacji”
+pewność: 3
+treść: opcja c zawiera literówkę „małoletnią, w ale w zakresie”; opcja e „wyłączenie” zamiast „wyłącznie” | propozycja: c: „lekarz dentysta informuje oprócz przedstawiciela ustawowego również małoletnią, ale w zakresie i w formie potrzebnej do prawidłowego przebiegu procesu diagnostycznego lub terapeutycznego, i wysłuchuje jej zdania”; e: „lekarz dentysta informuje wyłącznie małoletnią, ponieważ ze względu na niewielką skalę zabiegu wystarczająca jest jej zgoda”
+uwaga: Pułapka pominięta — PIVOT pokrywa główny błąd.
+---
+ID: CEM-BIO1-064
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: b
+ZASADA: Obowiązkowe OC zawiera podmiot wykonujący działalność leczniczą, w tym lekarz w indywidualnej praktyce; pracownika chroni OC pracodawcy.
+WYJAŚNIENIE:
+Obowiązek zawarcia umowy ubezpieczenia OC ciąży na **podmiocie wykonującym działalność leczniczą**. Lekarz dentysta w indywidualnej praktyce lekarskiej sam jest takim podmiotem, więc art. 18 ust. 1 pkt 5 ustawy o działalności leczniczej wymaga od niego własnej polisy OC.
+
+Lekarz zatrudniony na umowę o pracę, niezależnie od jej rodzaju (na czas nieokreślony, określony, na okres próbny, na zastępstwo), udziela świadczeń w imieniu pracodawcy; szkody pacjentów pokrywa obowiązkowe OC podmiotu leczniczego.
+PIVOT: a | forma wykonywania zawodu: działalność lecznicza a stosunek pracy
+DLACZEGO-NIE:
+a: Umowa na zastępstwo to nadal stosunek pracy; obowiązkowe OC zawiera pracodawca, nie zatrudniony lekarz.
+c: Pracownik na czas nieokreślony działa w imieniu pracodawcy, którego obejmuje obowiązkowe OC podmiotu leczniczego.
+d: Umowa na czas określony nie tworzy indywidualnego obowiązku OC; ubezpiecza się podmiot wykonujący działalność leczniczą.
+e: Okres próbny to stosunek pracy, więc obowiązek OC spoczywa na pracodawcy.
+PUŁAPKA: Rodzaj umowy o pracę nie ma znaczenia; liczy się to, czy lekarz sam wykonuje działalność leczniczą.
+PROJEKT:
+dowód: [dzialalnosc_lecznicza__2023 art. 18 ust. 1] „Lekarz wykonujący działalność leczniczą jako indywidualną praktykę lekarską jest obowiązany spełniać następujące warunki”
+dowód: [dzialalnosc_lecznicza__2023 art. 18 ust. 1 pkt 5] „zawrzeć umowę ubezpieczenia odpowiedzialności cywilnej w zakresie określonym w art. 25 ust. 1 pkt 1”
+pewność: 3
+---
+ID: CEM-BIO1-065
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Prawo do leczenia bólu jest odrębnym prawem pacjenta (art. 20a ustawy o prawach pacjenta), niezależnym od stanu terminalnego.
+WYJAŚNIENIE:
+**Art. 20a** ustawy o prawach pacjenta wprost stanowi, że pacjent ma prawo do leczenia bólu. Prawo jest samodzielne, nie pośrednie, i nie ogranicza się do stanów terminalnych.
+
+Po stronie podmiotu leczniczego tworzy trzy obowiązki: określenie stopnia natężenia bólu, leczenie bólu i monitorowanie skuteczności tego leczenia. Przepis dotyczy każdego pacjenta, także w gabinecie stomatologicznym.
+PIVOT: a | prawo wyrażone wprost w odrębnym przepisie
+DLACZEGO-NIE:
+a: Prawo do leczenia bólu jest wyrażone wprost w art. 20a, a nie jedynie pośrednio przez prawo do świadczeń.
+b: Prawo do leczenia bólu nie ogranicza się do stanów terminalnych i ma własną podstawę w art. 20a.
+c: Ustawodawca wypowiada się wprost w ustawie o prawach pacjenta i Rzeczniku Praw Pacjenta.
+e: Prawo do leczenia bólu zawiera ustawa o prawach pacjenta, nie ustawa o zawodach lekarza i lekarza dentysty.
+PUŁAPKA: Prawo do umierania w spokoju i godności (art. 20) sąsiaduje z art. 20a, ale leczenie bólu przysługuje każdemu pacjentowi.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 20a] „Pacjent ma prawo do leczenia bólu. 2. Podmiot udzielający świadczeń zdrowotnych jest obowiązany podejmować działania polegające na określeniu stopnia natężenia bólu”
+pewność: 3
+---
+ID: CEM-BIO1-066
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Badanie osoby ubezwłasnowolnionej całkowicie: zgoda przedstawiciela ustawowego, a gdy pacjent ma rozeznanie, dodatkowo jego zgoda.
+WYJAŚNIENIE:
+Za osobę **ubezwłasnowolnioną całkowicie** zgodę na badanie wyraża przedstawiciel ustawowy. Jeżeli pacjent jest w stanie **z rozeznaniem** wypowiedzieć opinię w sprawie badania, konieczna jest ponadto jego zgoda (art. 32 ust. 4 uzlek).
+
+Ubezwłasnowolnienie odbiera zdolność do czynności prawnych, ale nie odbiera głosu w sprawach własnego ciała. Zgoda pacjenta jest więc warunkowa: zależy od jego faktycznego rozeznania, a nie od życzenia opiekuna.
+PIVOT: d | zgoda podwójna: przedstawiciel plus pacjent z rozeznaniem
+DLACZEGO-NIE:
+b: Zgoda samego pacjenta jest potrzebna tylko wtedy, gdy potrafi z rozeznaniem wypowiedzieć opinię, a nie zawsze.
+c: O konieczności zgody pacjenta decyduje jego rozeznanie, nie oczekiwanie opiekuna prawnego.
+d: Zgoda opiekuna nie wystarcza wyłącznie, gdy pacjent z rozeznaniem może wypowiedzieć opinię o badaniu.
+e: Opiekun faktyczny może zgodzić się na badanie osoby niezdolnej do zgody, ale za ubezwłasnowolnionego całkowicie zgodę wyraża przedstawiciel ustawowy.
+PROJEKT:
+dowód: [uzlek__2023 art. 32 ust. 4] „W przypadku osoby całkowicie ubezwłasnowolnionej zgodę wyraża przedstawiciel ustawowy tej osoby. Jeżeli osoba taka jest w stanie z rozeznaniem wypowiedzieć opinię w sprawie badania, konieczne jest ponadto uzyskanie zgody tej osoby”
+pewność: 3
+uwaga: Pułapka pominięta — PIVOT obejmuje główny błąd.
+---
+ID: CEM-BIO1-067
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Klauzula sumienia (art. 39 uzlek) przysługuje każdemu lekarzowi, także lekarzowi dentyście, z wyjątkiem przypadków z art. 30.
+WYJAŚNIENIE:
+**Art. 39** uzlek pozwala lekarzowi powstrzymać się od świadczeń niezgodnych z jego sumieniem. Zgodnie z **art. 3 ust. 1** uzlek pojęcie lekarza bez bliższego określenia obejmuje również lekarza dentystę, więc klauzula sumienia przysługuje także dentystom.
+
+Granice są ustawowe: klauzula nie działa w stanie nagłym z art. 30 (zwłoka grozi utratą życia lub ciężkim uszczerbkiem). Lekarz odnotowuje odmowę w dokumentacji, a w stosunku pracy lub służbie uprzednio powiadamia pisemnie przełożonego.
+PIVOT: b | zakres pojęcia „lekarz” w uzlek obejmuje lekarza dentystę
+DLACZEGO-NIE:
+a: Przepisy wspominają o dentystach pośrednio: art. 3 ust. 1 uzlek rozciąga pojęcie lekarza na lekarza dentystę.
+b: Klauzula sumienia z art. 39 uzlek nie dotyczy tylko lekarzy medycyny; obejmuje też lekarzy dentystów.
+c: Klauzula przysługuje pielęgniarkom na podstawie innej ustawy, ale lekarzom dentystom także, na podstawie uzlek.
+d: Lekarzom dentystom przysługuje klauzula sumienia na podstawie uzlek, więc nie jest ona zastrzeżona dla lekarzy i ratowników.
+PROJEKT:
+dowód: [uzlek__2023 art. 3 ust. 1] „Ilekroć w przepisach ustawy jest mowa o lekarzu bez bliższego określenia, rozumie się przez to również lekarza dentystę”
+dowód: [uzlek__2023 art. 39] „Lekarz może powstrzymać się od wykonania świadczeń zdrowotnych niezgodnych z jego sumieniem, z zastrzeżeniem art. 30”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory są jednorodne.
+---
+ID: CEM-BIO1-068
+TEMAT: BIP-05
+TYP: T-OCEN
+KLUCZ: d
+ZASADA: Eksperymentu badawczego nie wolno prowadzić na dziecku poczętym, osobie ubezwłasnowolnionej, żołnierzu i osobie pozbawionej wolności.
+WYJAŚNIENIE: Zakazy z **art. 23a ust. 1** uzlek dotyczą eksperymentu badawczego; małoletni i kobiety w ciąży mogą w eksperymentach uczestniczyć pod dodatkowymi warunkami.
+STWIERDZENIA:
+1 | F | Kobiety w ciąży a eksperyment badawczy | Art. 23a ust. 1 nie wymienia kobiet w ciąży; zakaz obejmuje dziecko poczęte, osobę ubezwłasnowolnioną, żołnierza i osobę pozbawioną wolności. | Kobieta w ciąży nie figuruje w katalogu zakazów eksperymentu badawczego.
+2 | F | Kobiety w ciąży a eksperyment leczniczy | Art. 21 ust. 2 dopuszcza udział kobiet ciężarnych w eksperymencie leczniczym, wymagając szczególnie wnikliwej oceny ryzyka dla matki i dziecka poczętego. | Udział kobiety ciężarnej w eksperymencie leczniczym wymaga szczególnie wnikliwej oceny ryzyka.
+3 | P | Dziecko poczęte | Art. 23a ust. 1 pkt 1 zabrania eksperymentu badawczego na dziecku poczętym.
+4 | F | Małoletni w eksperymencie badawczym | Art. 23a ust. 2 dopuszcza udział małoletniego po łącznym spełnieniu trzech warunków, m.in. braku możliwości przeprowadzenia badania na pełnoletnich. | Małoletni może uczestniczyć w eksperymencie badawczym po łącznym spełnieniu warunków art. 23a ust. 2.
+5 | P | Osoba ubezwłasnowolniona | Art. 23a ust. 1 pkt 2 zabrania eksperymentu badawczego na osobie ubezwłasnowolnionej.
+PIVOT: 1 | kobieta w ciąży a dziecko poczęte w katalogu zakazów
+PUŁAPKA: Zakaz chroni dziecko poczęte, ale nie wymienia kobiety w ciąży; to dwa różne podmioty w przepisie.
+PROJEKT:
+dowód: [uzlek__2023 art. 23a ust. 1] „Zabrania się przeprowadzania eksperymentu badawczego na: 1) dziecku poczętym; 2) osobie ubezwłasnowolnionej”
+dowód: [uzlek__2023 art. 21 ust. 2] „Udział w eksperymencie leczniczym kobiet ciężarnych wymaga szczególnie wnikliwej oceny związanego z tym ryzyka dla matki i dziecka poczętego”
+dowód: [uzlek__2023 art. 23a ust. 2] „Udział w eksperymencie badawczym uczestnika będącego osobą małoletnią jest dozwolony po łącznym spełnieniu następujących warunków”
+pewność: 3
+---
+ID: CEM-BIO1-069
+TEMAT: BIP-02
+TYP: T-OCEN
+KLUCZ: b
+ZASADA: KEL: lekarz nie wykracza poza swoje umiejętności zawodowe, a gdy zadanie je przewyższa, zwraca się do bardziej kompetentnego kolegi.
+WYJAŚNIENIE: **Art. 10 KEL** wiąże granicę działania z umiejętnościami lekarza, a nie z formalną specjalizacją; wyjątek stanowią przypadki nagłe.
+STWIERDZENIA:
+1 | P | Nieprzekraczanie umiejętności zawodowych | Art. 10 ust. 1 KEL: lekarz nie powinien wykraczać poza swoje umiejętności zawodowe w czynnościach diagnostycznych, zapobiegawczych, leczniczych i orzeczniczych.
+2 | F | Granice dziedziny specjalizacji | KEL wiąże granicę z umiejętnościami lekarza, nie z dziedziną specjalizacji; lekarz może działać poza nią w granicach swoich umiejętności. | Granicą działania są umiejętności zawodowe lekarza, nie formalna dziedzina specjalizacji.
+3 | P | Zwrócenie się do bardziej kompetentnego kolegi | Art. 10 ust. 2 KEL: gdy zakres czynności przewyższa umiejętności lekarza, powinien on zwrócić się do bardziej kompetentnego kolegi.
+4 | F | Każda czynność najpierw pod nadzorem | KEL nie przewiduje takiego obowiązku; lekarz z prawem wykonywania zawodu działa samodzielnie w granicach swoich umiejętności. | Lekarz wykonuje czynności samodzielnie, a pomocy szuka, gdy zadanie przekracza jego umiejętności.
+5 | F | Stałe zasięganie opinii starszego kolegi | KEL każe zwrócić się do kolegi, gdy zakres czynności przewyższa umiejętności lekarza, a nie zawsze w miarę możliwości. | Opinii bardziej kompetentnego kolegi zasięga się, gdy zadanie przekracza umiejętności lekarza.
+PIVOT: 2 | umiejętności zawodowe a formalna specjalizacja
+PUŁAPKA: Specjalizacja i umiejętności to nie to samo; KEL mówi wyłącznie o umiejętnościach.
+PROJEKT:
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „Lekarz nie powinien wykraczać poza swoje umiejętności zawodowe”
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „winien się zwrócić do bardziej kompetentnego kolegi”
+pewność: 3
+uwaga: W KEL obowiązującym od 1.01.2025 art. 10 mówi o „kompetencjach zawodowych” i o zwróceniu się „do innego bardziej kompetentnego lekarza” — treść normy bez zmian, klucz aktualny.
+---
+ID: CEM-BIO1-070
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Świadczenie bez zgody jest dopuszczalne, gdy pacjent wymaga niezwłocznej pomocy, nie może wyrazić zgody i brak kontaktu z przedstawicielem.
+WYJAŚNIENIE:
+Wyjątek od zasady zgody tworzy **art. 33 ust. 1** uzlek: pacjent wymaga **niezwłocznej pomocy lekarskiej**, ze względu na stan zdrowia lub wiek nie może wyrazić zgody, a porozumienie z przedstawicielem ustawowym lub opiekunem faktycznym jest niemożliwe.
+
+Decyzję lekarz w miarę możliwości konsultuje z innym lekarzem i odnotowuje okoliczności w dokumentacji medycznej. Zgody pacjenta nie zastępuje żadna decyzja administracyjna przełożonego, kierownika, konsultanta ani komisji etycznej.
+PIVOT: e | źródło uprawnienia: stan pacjenta, nie zgoda instytucji
+DLACZEGO-NIE:
+a: Zgoda przełożonego nie zastępuje zgody pacjenta; przesłanki działania bez zgody wynikają ze stanu pacjenta.
+b: Powiadomienie kierownika placówki nie legalizuje świadczenia udzielonego bez zgody pacjenta.
+c: Konsultant wojewódzki nie ma kompetencji do zastępowania zgody pacjenta na świadczenie.
+e: Komisja etyczna nie wyraża zgody za pacjenta na świadczenie zdrowotne; zezwolenie zastępcze wydaje sąd opiekuńczy.
+PROJEKT:
+dowód: [uzlek__2023 art. 33 ust. 1] „Badanie lub udzielenie pacjentowi innego świadczenia zdrowotnego bez jego zgody jest dopuszczalne, jeżeli wymaga on niezwłocznej pomocy lekarskiej, a ze względu na stan zdrowia lub wiek nie może wyrazić zgody”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory są jednorodne (zgoda instytucji).

@@ -1,0 +1,90 @@
+-- ============================================================
+-- HIST-22: EMBRIOLOGIA OGÓLNA I EMBRIOGENEZA NARZĄDÓW
+-- Nowy temat — INSERT + migracja istniejących pytań
+-- ============================================================
+-- KROK 1: Utwórz temat HIST-22
+-- ============================================================
+
+INSERT INTO topics (id, subject_id, display_order, title, description, question_count, is_active)
+VALUES (
+  'HIST-22',
+  'histologia',
+  22,
+  'Embriologia ogólna i embriogeneza narządów',
+  'Bruzdkowanie, gastrulacja, listki zarodkowe, embriogeneza układu nerwowego, krążenia, oddechowego, pokarmowego, moczowo-płciowego i kości.',
+  0,
+  true
+)
+ON CONFLICT (id) DO UPDATE SET
+  title        = EXCLUDED.title,
+  description  = EXCLUDED.description,
+  is_active    = EXCLUDED.is_active;
+
+-- ============================================================
+-- KROK 2: Migracja istniejących pytań embriologicznych
+--         do topic_id = 'HIST-22'
+-- 22 pytań z 7 różnych tematów
+-- ============================================================
+
+-- Z HIST-09 (Tkanka nerwowa — pytania o embriologię OUN)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-001'; -- Q24  rdzeń móżdżku, blaszki grzbietowo-boczne
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-002'; -- Q26  rozszczep kręgosłupa
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-012'; -- Q197 rdzeń przedłużony — blaszki brzuszno-boczne
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-013'; -- Q198 międzymózgowie — blaszki grzbietowe
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-019'; -- Q294 powtórka rdzeń przedłużony
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-020'; -- Q295 powtórka międzymózgowie
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-022'; -- Q316 jądra czuciowe n. V
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-023'; -- Q336 zgięcia mózgowia
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-025'; -- Q347 warstwy neuroepithelium rdzenia
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-026'; -- Q351 wady kręgosłupa / cewy nerwowej
+
+-- Z HIST-08 (Kości — kostnienie embrionalne kości twarzoczaszki)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-08-006'; -- Q213 kostnienie błoniaste kości czaszki i szczęki
+
+-- Z HIST-11 (Układ krążenia — embriologia serca i krążenia)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-11-003'; -- Q58  fałdowanie zarodka/serce
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-11-007'; -- Q171 embriologia wątroby i krążenia wrotnego
+
+-- Z HIST-14 (Układ pokarmowy — embriologia jelit i dróg oddechowych)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-14-032'; -- Q170 jelito środkowe vs nabłonek oddechowy FAŁSZYWE
+
+-- Z HIST-15 (Układ oddechowy — embriologia dróg oddechowych)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-15-005'; -- Q64  embriologia układu oddechowego/nagłośnia
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-15-011'; -- Q104 etapy embriologii płuc FAŁSZYWE
+
+-- Z HIST-19 (Układ rozrodczy — embriologia wczesna i gastrulacja)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-018'; -- Q142 cytotrofoblast i bruzdkowanie FAŁSZYWE
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-019'; -- Q144 gastrulacja FAŁSZYWE
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-024'; -- Q180 cytotrofoblast i bruzdkowanie (powtórka)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-025'; -- Q181 gastrulacja (powtórka)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-035'; -- Q289 homologie zewnętrznych narządów płciowych
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-042'; -- Q360 gastrulacja/smuga pierwotna
+
+-- ============================================================
+-- KROK 3: Aktualizacja question_count po migracji
+-- (starych tematów i nowego HIST-22)
+-- ============================================================
+
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-08' AND is_active = true) WHERE id = 'HIST-08';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-09' AND is_active = true) WHERE id = 'HIST-09';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-11' AND is_active = true) WHERE id = 'HIST-11';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-14' AND is_active = true) WHERE id = 'HIST-14';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-15' AND is_active = true) WHERE id = 'HIST-15';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-19' AND is_active = true) WHERE id = 'HIST-19';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-22' AND is_active = true) WHERE id = 'HIST-22';
+
+-- ============================================================
+-- WERYFIKACJA (odkomentuj jeśli chcesz sprawdzić)
+-- ============================================================
+
+-- SELECT topic_id, COUNT(*) FROM questions
+-- WHERE id IN (
+--   'HIST-09-001','HIST-09-002','HIST-09-012','HIST-09-013',
+--   'HIST-09-019','HIST-09-020','HIST-09-022','HIST-09-023',
+--   'HIST-09-025','HIST-09-026','HIST-08-006','HIST-11-003',
+--   'HIST-11-007','HIST-14-032','HIST-15-005','HIST-15-011',
+--   'HIST-19-018','HIST-19-019','HIST-19-024','HIST-19-025',
+--   'HIST-19-035','HIST-19-042'
+-- )
+-- GROUP BY topic_id;
+-- Oczekiwany wynik: wszystkie 22 wiersze z topic_id = 'HIST-22'

@@ -1,0 +1,39 @@
+-- ============================================================
+-- HISTOLOGIA — Batch HISLEK-e2023-3
+-- Źródło: LDEK 2023 sesja 3
+-- Liczba pytań: 1  (ID 360)
+-- Temat: Embriologia ogólna (gastrulacja) → HIST-19
+-- Kontynuacja numeracji: HIST-19-042
+-- ============================================================
+
+INSERT INTO questions (
+  id, topic_id, text, options, correct_option_id,
+  explanation, source_exam, source_code, question_type, is_active
+)
+VALUES
+
+('HIST-19-042','HIST-19',
+ 'Wskaż zdanie prawdziwe:',
+ '[{"id":"a","text":"Smuga pierwotna powstaje na powierzchni hipoblastu"},{"id":"b","text":"Od momentu pojawienia się smugi pierwotnej możliwe jest wyznaczenie powierzchni brzusznej i grzbietowej zarodka"},{"id":"c","text":"Mezoderma wewnątrzzarodkowa powstaje z komórek epiblastu"},{"id":"d","text":"B, C"},{"id":"e","text":"A, B"}]'::jsonb,
+ 'd',
+ $E$**Gastrulacja** — kluczowy etap **3. tygodnia rozwoju** (~15.-17. dzień): dwuwarstwowa tarcza zarodkowa (epiblast + hipoblast) → trójwarstwowa. **Smuga pierwotna** powstaje na **powierzchni EPIBLASTU** (NIE hipoblastu — stąd A fałszywe), w środkowej linii tylnej części tarczy, z **guzkiem pierwotnym Hensena** na końcu cefalicznym. **B prawdziwe**: pojawienie smugi wyznacza **osie zarodka**: głowowo-ogonową (smuga w części ogonowej), lewo-prawą, **grzbietowo-brzuszną** (epiblast → grzbietowa, hipoblast → brzuszna). **C prawdziwe**: komórki **epiblastu** migrują w bruzdę pierwotną (EMT — przejście epitelialno-mezenchymalne) i rozchodzą się między warstwami dając trzy listki: komórki zastępujące hipoblast → **endoderma**; warstwa pośrednia → **MEZODERMA WEWNĄTRZZARODKOWA** (somity, mezoderma boczna i pośrednia → mięśnie, szkielet, krew, naczynia, nerki, gonady); pozostałe → **ektoderma**. **Struna grzbietowa** z komórek migrujących przez guzek Hensena w kierunku doczołowym — induktor neurulacji. Klinicznie: **potworniaki krzyżowo-guziczne (sacrococcygeal teratoma)** — resztki smugi pierwotnej, zawierają tkanki z 3 listków (zęby, włosy, chrząstka, nabłonki), dziewczynki 4× częściej, leczenie chirurgiczne; **situs inversus/heterotaxia** — zaburzenia osi lewo-prawej (defekty rzęsek węzła Hensena, geny NODAL, LEFTY); **bliźnięta zrośnięte** — niepełny rozdział smugi pierwotnej ~13.-15. dnia.$E$,
+ 'LDEK 2023 sesja 3','HISLEK-e2023-3-360','single_choice',true)
+
+ON CONFLICT (id) DO UPDATE SET
+  text              = EXCLUDED.text,
+  options           = EXCLUDED.options,
+  correct_option_id = EXCLUDED.correct_option_id,
+  explanation       = EXCLUDED.explanation,
+  source_exam       = EXCLUDED.source_exam,
+  source_code       = EXCLUDED.source_code;
+
+-- ============================================================
+-- KROK 2: Aktualizacja question_count
+-- ============================================================
+
+UPDATE topics SET question_count = (
+  SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-19' AND is_active = true
+) WHERE id = 'HIST-19';
+
+-- Weryfikacja:
+-- SELECT id, question_count FROM topics WHERE id = 'HIST-19';

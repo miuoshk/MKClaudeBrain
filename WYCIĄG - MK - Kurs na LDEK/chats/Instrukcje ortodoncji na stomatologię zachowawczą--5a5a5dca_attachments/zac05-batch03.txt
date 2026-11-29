@@ -1,0 +1,655 @@
+ID: ZAC05B3-001
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłowe określenie synonimiczne dla niecałkowitego rozwoju zębiny typu II:
+
+A. zęby Hutchinsona
+B. zęby Turnera
+C. zęby Capdeponta
+D. zęby Pflügera
+E. zęby śnieżne, czyli zęby pokryte śniegiem, o obszarach mętnego białego szkliwa w rejonie przysiecznym
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Niecałkowity rozwój zębiny typu II określany jest jako **dziedziczna opalizująca zębina** lub **zęby Capdeponta** (hereditary opalescent dentine, Capdepont teeth). Zaburzenie występuje samodzielnie, dziedziczy się autosomalnie dominująco i pojawia się z częstością 1:8000. **Zęby Hutchinsona** to zęby sieczne w kile wrodzonej, **zęby Turnera** powstają wskutek zapalenia okołowierzchołkowego poprzednika mlecznego, **zęby Pflügera** dotyczą kształtu pierwszych trzonowców, a **zęby śnieżne** to postać niecałkowitego rozwoju **szkliwa**, nie zębiny.
+
+PROJEKT:
+encja: synonimy niecałkowitego rozwoju zębiny typu II
+dowód: [5.4.3] "dziedziczna opalizująca zębina lub zęby Capdeponta"
+A: mutacja=jednostka | kotwica=realna nazwa zębów o zmienionej morfologii | granica=zęby Hutchinsona to zęby sieczne w kile wrodzonej
+B: mutacja=jednostka | kotwica=realna nazwa zmiany rozwojowej z tego samego rozdziału | granica=ząb Turnera powstaje wskutek zapalenia okołowierzchołkowego zęba mlecznego
+C: KLUCZ
+D: mutacja=jednostka | kotwica=realna nazwa zęba o nieprawidłowym kształcie | granica=ząb Pflügera dotyczy kształtu korony pierwszych trzonowców
+E: mutacja=tkanka | kotwica=realna nazwa postaci zaburzenia rozwojowego z tego samego rozdziału | granica=zęby śnieżne to postać niecałkowitego rozwoju szkliwa, nie zębiny
+
+---
+
+ID: ZAC05B3-002
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Które zaburzenie rozwojowe zębiny dziedziczy się jako cecha związana z chromosomem X?
+
+A. krzywica oporna na witaminę D
+B. niecałkowity rozwój zębiny typu II
+C. hipofosfatazja
+D. niecałkowity rozwój zębiny typu I
+E. dysplazja zębiny typu II, przebiegająca z komorą w kształcie płomienia częściowo zamkniętą przez zębiniaki
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Krzywica oporna na witaminę D** (krzywica hipofosfatemiczna) dziedziczy się jako cecha **związana z chromosomem X**. Niecałkowity rozwój zębiny typu II dziedziczy się natomiast **autosomalnie dominująco**, hipofosfatazja — **autosomalnie dominująco lub recesywnie**, a niecałkowity rozwój zębiny typu I towarzyszy osteogenesis imperfecta dziedziczonej jako cecha **autosomalna recesywna lub dominująca**. Sposób dziedziczenia ma znaczenie praktyczne przy poradnictwie genetycznym i ocenie ryzyka u rodzeństwa pacjenta.
+
+PROJEKT:
+encja: sposób dziedziczenia zaburzeń rozwojowych zębiny
+dowód: [5.4.4] "jest dziedziczona jako cecha związana z chromosomem X"
+A: KLUCZ
+B: mutacja=sposób dziedziczenia | kotwica=realne zaburzenie zębiny z tego samego rozdziału | granica=dziedziczy się jako cecha dominująca autosomalna
+C: mutacja=sposób dziedziczenia | kotwica=realne zaburzenie mineralizacji z tego samego rozdziału | granica=dziedziczy się autosomalnie dominująco lub recesywnie
+D: mutacja=sposób dziedziczenia | kotwica=realne zaburzenie zębiny towarzyszące chorobie ogólnoustrojowej | granica=towarzyszy osteogenesis imperfecta dziedziczonej autosomalnie
+E: mutacja=sposób dziedziczenia | kotwica=realne zaburzenie zębiny z prawdziwym opisem radiologicznym | granica=dysplazja zębiny typu II nie jest wiązana z dziedziczeniem przez chromosom X
+
+---
+
+ID: ZAC05B3-003
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące niecałkowitego rozwoju zębiny typu II:
+
+A. szkliwo ma prawidłową budowę histologiczną
+B. połączenie szkliwno-zębinowe jest spłaszczone, zamiast prawidłowego przebiegu muszelkowego
+C. zębina zawiera zwiększoną zawartość substancji organicznych i wody
+D. bardziej zaawansowane zmiany stwierdza się w uzębieniu stałym niż mlecznym
+E. korony mają baniasty kształt, a korzenie są skrócone i cienkie
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Bardziej zaawansowane zmiany stwierdza się w uzębieniu **mlecznym niż stałym**, a nie odwrotnie — to typowa dla tego zaburzenia zależność, widoczna też w tym, że korony zębów mlecznych ścierają się do brzegu dziąsła w ciągu około dwóch lat. Pozostałe stwierdzenia są prawdziwe: szkliwo ma **prawidłową budowę**, połączenie szkliwno-zębinowe jest **spłaszczone** (zamiast muszelkowego, falistego), zębina zawiera **zwiększoną ilość substancji organicznych i wody**, a korony są **baniaste** z krótkimi, cienkimi korzeniami.
+
+PROJEKT:
+encja: obraz histologiczny i kliniczny niecałkowitego rozwoju zębiny typu II
+dowód: [5.4.3] "Bardziej zaawansowane zmiany stwierdza się w uzębieniu mlecznym niż stałym."
+A: mutacja=cecha | kotwica=prawdziwy wynik badania histologicznego | granica=szkliwo rzeczywiście ma prawidłową budowę w tym zaburzeniu
+B: mutacja=cecha | kotwica=prawdziwy opis zmienionego połączenia szkliwno-zębinowego | granica=spłaszczenie DEJ jest rzeczywistą cechą tego zaburzenia
+C: mutacja=cecha | kotwica=prawdziwy wynik analizy chemicznej zębiny | granica=zwiększona zawartość substancji organicznych i wody jest rzeczywistą cechą
+D: KLUCZ
+E: mutacja=cecha | kotwica=prawdziwy opis morfologii koron i korzeni | granica=baniasty kształt koron i krótkie korzenie są rzeczywistymi cechami
+
+---
+
+ID: ZAC05B3-004
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Częstość występowania niecałkowitego rozwoju zębiny typu II wynosi:
+
+A. 1:800
+B. 1:80 000
+C. 1:8000, przy dziedziczeniu jako cecha dominująca autosomalna, z bardziej zaawansowanymi zmianami w uzębieniu mlecznym
+D. 1:8000
+E. 1:80
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Niecałkowity rozwój zębiny typu II występuje z częstością **1:8000** i dziedziczy się jako cecha dominująca autosomalna. Pozostałe wartości różnią się od prawidłowej o rząd wielkości w jedną lub drugą stronę — to typowa pułapka polegająca na przesunięciu przecinka w zapisie proporcji. Wartość ta jest przy tym jedyną częstością podaną liczbowo wśród pierwotnych genetycznie uwarunkowanych zaburzeń zębiny.
+
+PROJEKT:
+encja: częstość występowania niecałkowitego rozwoju zębiny typu II
+dowód: [5.4.3] "dziedziczone jako cecha dominująca autosomalna i występuje z częstością 1:8000"
+A: mutacja=rząd wielkości | kotwica=proporcja o zbliżonym zapisie, dziesięciokrotnie częstsza | granica=zaburzenie występuje z częstością 1:8000, nie 1:800
+B: mutacja=rząd wielkości | kotwica=proporcja o zbliżonym zapisie, dziesięciokrotnie rzadsza | granica=zaburzenie występuje z częstością 1:8000, nie 1:80 000
+C: mutacja=długość opisu | kotwica=zawiera prawidłową wartość wraz z prawdziwymi cechami dodatkowymi | granica=treść jest zgodna z prawdą, ale rozbudowana ponad zakres pytania o samą częstość
+D: KLUCZ
+E: mutacja=rząd wielkości | kotwica=proporcja o zbliżonym zapisie, stukrotnie częstsza | granica=zaburzenie występuje z częstością 1:8000, nie 1:80
+
+---
+
+ID: ZAC05B3-005
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U 4-letniego dziecka stwierdzono samoistną utratę zębów mlecznych bez cech resorpcji korzeni, przy poziomym zaniku wyrostka zębodołowego i braku innych objawów ogólnych. W badaniach dodatkowych należy spodziewać się:
+
+A. podwyższonego stężenia fosfatazy zasadowej w surowicy
+B. hiperbilirubinemii z podwyższonym stężeniem biliwerdyny
+C. zwiększonego wydalania uroporfiryny i koproporfiryny z moczem
+D. hipofosfatemii z prawidłowym stężeniem fosfatazy zasadowej
+E. bardzo niskiego stężenia fosfatazy zasadowej w surowicy i nadmiaru fosfoetanoloaminy w moczu
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Obraz odpowiada **hipofosfatazji**: przedwczesne wypadanie zębów mlecznych **przed 5. rokiem życia**, **korzenie nieresorbowane**, **poziomy zanik wyrostka zębodołowego** wynikający z braku możliwości przyczepiania się ozębnej do cementu. W surowicy występują **bardzo niskie stężenia** niespecyficznej tkankowej fosfatazy zasadowej oraz **nadmiar fosfoetanoloaminy** wydzielanej z moczem — stężenie enzymu jest więc obniżone, a nie podwyższone. Uroporfiryna i koproporfiryna gromadzą się we wrodzonej porfirii, a hiperbilirubinemia dotyczy chorób przebiegających z przebarwieniem zębów, nie ich przedwczesną utratą.
+
+PROJEKT:
+encja: rozpoznanie hipofosfatazji na podstawie obrazu klinicznego i badań dodatkowych
+dowód: [5.4.4] "upośledzeniem działania niespecyficznej tkankowej fosfatazy zasadowej"
+A: mutacja=kierunek | kotwica=fosfataza zasadowa jest realnie kluczowym enzymem w tym zaburzeniu | granica=jej stężenie w surowicy jest bardzo niskie, nie podwyższone
+B: mutacja=jednostka | kotwica=hiperbilirubinemia jest realną przyczyną zmian w zębach | granica=powoduje przebarwienia, a nie przedwczesną utratę zębów
+C: mutacja=jednostka | kotwica=porfiryny gromadzą się w realnym zaburzeniu metabolicznym opisanym w rozdziale | granica=wrodzona porfiria powoduje przebarwienie zębów, nie ich utratę
+D: mutacja=parametr | kotwica=hipofosfatemia występuje w realnej chorobie z tego samego rozdziału | granica=w hipofosfatazji obniżone jest stężenie fosfatazy zasadowej, nie fosforanów przy prawidłowym enzymie
+E: KLUCZ
+
+---
+
+ID: ZAC05B3-006
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących niecałkowitego rozwoju zębiny typu I:
+
+1) Stanowi jeden z objawów osteogenesis imperfecta.
+2) U podłoża zaburzenia leży nieprawidłowe dojrzewanie kolagenu.
+3) Objawem towarzyszącym jest żółta twardówka i wrodzona ślepota.
+4) Zmiany są bardziej zaawansowane w zębach stałych niż mlecznych.
+5) Objawami choroby są skłonność do złamań kości, zmiany stawowe i postępująca głuchota.
+
+A. 1, 2, 4 i 5
+B. tylko 5
+C. 1, 2 i 3
+D. 2, 3 i 4
+E. 1, 2 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Niecałkowity rozwój zębiny typu I stanowi objaw **osteogenesis imperfecta**, w której występuje pierwotny defekt matrycy kości i zębów związany z **nieprawidłowym dojrzewaniem kolagenu**. Objawami choroby są **skłonność do złamań kości, zmiany stawowe i postępująca głuchota**, a także **niebieska** — nie żółta — twardówka; wrodzona ślepota nie należy do jej obrazu. Zaawansowanie zmian jest przy tym **większe w zębach mlecznych niż stałych**, a nie odwrotnie.
+
+PROJEKT:
+encja: obraz kliniczny niecałkowitego rozwoju zębiny typu I i osteogenesis imperfecta
+prawda: 1, 2, 5
+fałsz: 3 — [5.4.4] "skłonność do złamań kości, zmiany stawowe, niebieska twardówka i postępująca głuchota"; 4 — [5.4.4] "zaawansowanie zmian jest większe w zębach mlecznych niż stałych"
+dowód: [5.4.4] "nieprawidłowym dojrzewaniem kolagenu"
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o zaawansowaniu zmian | granica=zmiany są bardziej zaawansowane w zębach mlecznych niż stałych
+B: mutacja=usunięcie pozycji 1, 2 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o objawach ogólnych | granica=pomija związek z osteogenesis imperfecta i mechanizm kolagenowy
+C: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o twardówce | granica=twardówka jest niebieska, a wrodzona ślepota nie należy do obrazu choroby
+D: mutacja=podmiana pozycji 1, 5 na 3, 4 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=twardówka jest niebieska, a zmiany bardziej zaawansowane w uzębieniu mlecznym
+E: KLUCZ
+
+---
+
+ID: ZAC05B3-007
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U dziecka stwierdzono przetoki wokół zębów mlecznych bez cech próchnicy, a na radiogramach powiększone komory z rogami sięgającymi granicy szkliwno-zębinowej. Najbardziej prawdopodobnym rozpoznaniem jest:
+
+A. hipofosfatazja
+B. niecałkowity rozwój zębiny typu II
+C. odontodysplazja regionalna
+D. krzywica oporna na witaminę D
+E. dysplazja zębiny typu I
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Obraz odpowiada **krzywicy opornej na witaminę D** (hipofosfatemicznej). Powiększone komory z **rogami sięgającymi granicy szkliwno-zębinowej** sprawiają, że pęknięcie szkliwa daje bezpośredni kontakt miazgi ze środowiskiem jamy ustnej, prowadząc do jej obumarcia i **zmian okołowierzchołkowych z przetokami** — mimo braku próchnicy. W hipofosfatazji dominuje przedwczesna utrata zębów bez resorpcji korzeni, a w niecałkowitym rozwoju zębiny typu II obserwuje się **obliterację** komór, czyli obraz odwrotny do powiększonych jam zębowych.
+
+PROJEKT:
+encja: rozpoznanie krzywicy opornej na witaminę D na podstawie obrazu radiologicznego
+dowód: [5.4.4] "powiększone komory z rogami sięgającymi granicy szkliwno-zębinowej"
+A: mutacja=jednostka | kotwica=realne zaburzenie mineralizacji z tego samego rozdziału | granica=w hipofosfatazji dominuje przedwczesna utrata zębów bez resorpcji korzeni
+B: mutacja=jednostka | kotwica=realne zaburzenie zębiny z rozrzedzeniem struktury kostnej wokół wierzchołków | granica=cechuje je obliteracja komór, a nie ich powiększenie
+C: mutacja=jednostka | kotwica=realne zaburzenie z powiększoną komorą w obrazie radiologicznym | granica=w odontodysplazji szkliwo i zębina są bardzo cienkie i nie różnią się kontrastem
+D: KLUCZ
+E: mutacja=jednostka | kotwica=realne zaburzenie zębiny opisane w tym samym rozdziale | granica=w dysplazji zębiny typu I występuje obliteracja jam zębowych, nie ich powiększenie
+
+---
+
+ID: ZAC05B3-008
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między barwą zęba a grubością pokrywającego go szkliwa:
+
+A. zęby pokryte grubym, nieprzezroczystym szkliwem przybierają odcień żółtobrązowy, a pokryte cienkim, transparentnym — szary
+B. zęby pokryte transparentnym szkliwem przybierają odcień żółtobrązowy, a pokryte grubym, nieprzezroczystym — szary
+C. grubość szkliwa nie wpływa na barwę zęba, która zależy wyłącznie od barwy zębiny
+D. zęby są bardziej żółte w okolicy brzegu siecznego, gdzie warstwa szkliwa jest grubsza
+E. barwa zęba zależy wyłącznie od stopnia uwapnienia zębiny, a nie od właściwości optycznych szkliwa
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zęby pokryte **transparentnym szkliwem przybierają odcień żółtobrązowy**, spowodowany refleksem zębiny, natomiast zęby pokryte **grubym, nieprzezroczystym szkliwem są szare** — opcja A odwraca tę zależność. Z tego samego mechanizmu wynika, że zęby są bardziej **żółte w części przyszyjkowej**, gdzie szkliwo jest cieńsze, a **niebieskawe w okolicy brzegu siecznego**, gdzie warstwa szkliwa jest grubsza i pozbawiona zębiny. Barwa zależy więc zarówno od samego szkliwa i jego transparencji, jak i od prześwitującej zębiny.
+
+PROJEKT:
+encja: zależność między transparencją i grubością szkliwa a barwą zęba
+dowód: [5.5] "Zęby pokryte transparentnym szkliwem przybierają odcień żółtobrązowy"
+A: mutacja=kierunek | kotwica=zawiera obie realne zależności, w odwróconym przypisaniu | granica=to transparentne szkliwo daje odcień żółtobrązowy, a grube — szary
+B: KLUCZ
+C: mutacja=zależność | kotwica=refleks zębiny rzeczywiście współtworzy barwę zęba | granica=barwa zależy też od samego szkliwa i jego transparencji
+D: mutacja=lokalizacja | kotwica=grubość szkliwa realnie różni się w obrębie korony | granica=przy brzegu siecznym zęby są niebieskawe, a żółte przyszyjkowo
+E: mutacja=zależność | kotwica=stopień uwapnienia jest realnym czynnikiem wpływającym na transparencję | granica=uwapnienie i grubość dotyczą szkliwa i wprost warunkują barwę zęba
+
+---
+
+ID: ZAC05B3-009
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klasyfikacji przebarwień zewnątrzpochodnych według Nathoo:
+
+1) Typ N1 to bezbarwny materiał, który po związaniu z zębem ulega reakcji chemicznej.
+2) Typ N2 to barwny materiał zmieniający kolor po związaniu się z zębem i ciemniejący z upływem czasu.
+3) Typ N3 obejmuje kawę, herbatę, wino i chromogenne bakterie.
+4) Wyróżnia się dwa rodzaje przebarwień zewnątrzpochodnych.
+5) Chlorheksydyna jest przykładem przebarwienia typu N1.
+
+A. wszystkie wymienione
+B. 2, 3 i 4
+C. tylko 4
+D. tylko 3
+E. tylko 2
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie 2: **typ N2** to barwny materiał, który **zmienia kolor po związaniu się z zębem, ciemniejąc z upływem czasu** (barwniki pożywienia). Definicje typów N1 i N3 są zamienione: **typ N1** to barwny materiał wiążący się z zębem i przebarwiający go na podobny kolor (kawa, herbata, wino, chromogenne bakterie, metale), a **typ N3** to materiał **bezbarwny**, ulegający reakcji chemicznej (m.in. chlorheksydyna, pożywienie bogate w węglowodany). System Nathoo wyróżnia przy tym **trzy**, nie dwa rodzaje przebarwień.
+
+PROJEKT:
+encja: klasyfikacja przebarwień zewnątrzpochodnych według Nathoo
+prawda: 2
+fałsz: 1 — [5.5] "typ 1 (N1) – barwny materiał (chromogen) wiąże się z powierzchnią zęba i powoduje przebarwienie na podobny kolor"; 3 — [5.5] "typ 3 (N3) – bezbarwny materiał wiąże się z zębem i ulega reakcji chemicznej"; 4 — [5.5] "wyróżnia się trzy rodzaje przebarwień zewnątrzpochodnych"; 5 — [5.5] "typ 3 (N3) – bezbarwny materiał wiąże się z zębem i ulega reakcji chemicznej"
+dowód: [5.5] "typ 2 (N2) – barwny materiał zmienia kolor po związaniu się z zębem, ciemniejąc z upływem czasu"
+A: mutacja=dodanie pozycji 1, 3, 4, 5 | kotwica=sugeruje pełną zgodność wszystkich definicji | granica=cztery z pięciu stwierdzeń zamieniają definicje typów albo ich liczbę
+B: mutacja=dodanie pozycji 3, 4 | kotwica=łączy prawdziwą pozycję z dwiema fałszywymi o typie N3 i liczbie typów | granica=kawa i herbata należą do typu N1, a typów jest trzy
+C: mutacja=podmiana pozycji 2 na 4 | kotwica=pojedyncza pozycja, konstrukcyjnie analogiczna do klucza | granica=system Nathoo wyróżnia trzy rodzaje przebarwień, nie dwa
+D: mutacja=podmiana pozycji 2 na 3 | kotwica=pojedyncza pozycja, konstrukcyjnie analogiczna do klucza | granica=kawa, herbata i chromogenne bakterie należą do typu N1
+E: KLUCZ
+
+---
+
+ID: ZAC05B3-010
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe zestawienie zaburzenia endokrynologicznego z barwą zębów:
+
+A. nadczynność przedniego płata przysadki — zęby żółtoszare
+B. niedoczynność tarczycy — zęby niebieskobiałe, o wyraźnie zwiększonej transparencji brzegu siecznego
+C. niedomoga nadnerczy — zęby żółte
+D. nadczynność grasicy — zęby niebieskobiałe
+E. nadczynność tarczycy — zęby niebieskobiałe
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W **niedoczynności tarczycy** zęby są **mlecznobiałe**, a nie niebieskobiałe — ta ostatnia barwa charakteryzuje **nadczynność** grasicy i tarczycy. Zestawienie w opcji B odwraca więc barwę przypisaną niedoczynności i nadczynności tego samego gruczołu, co czyni je najtrudniejszym do wychwycenia. Pozostałe pary są zestawione prawidłowo: nadczynność przedniego płata przysadki — zęby żółtoszare, niedomoga nadnerczy — żółte, nadczynność grasicy i tarczycy — niebieskobiałe.
+
+PROJEKT:
+encja: przyporządkowanie barwy zębów do zaburzeń endokrynologicznych
+dowód: [5.5.1] "W nadczynności przedniego płata przysadki zęby są żółtoszare, w niedomodze nadnerczy – żółte"
+A: mutacja=para | kotwica=prawidłowe zestawienie z opisu zaburzeń endokrynologicznych | granica=nadczynności przysadki rzeczywiście odpowiada barwa żółtoszara
+B: KLUCZ
+C: mutacja=para | kotwica=prawidłowe zestawienie z opisu zaburzeń endokrynologicznych | granica=niedomodze nadnerczy rzeczywiście odpowiada barwa żółta
+D: mutacja=para | kotwica=prawidłowe zestawienie z opisu zaburzeń endokrynologicznych | granica=nadczynności grasicy rzeczywiście odpowiada barwa niebieskobiała
+E: mutacja=para | kotwica=prawidłowe zestawienie z opisu zaburzeń endokrynologicznych | granica=nadczynności tarczycy rzeczywiście odpowiada barwa niebieskobiała
+
+---
+
+ID: ZAC05B3-011
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących przebarwień tetracyklinowych:
+
+1) Przebarwienie daje czerwoną fluorescencję w świetle ultrafioletowym.
+2) Anomalia wynika z chelacji tetracyklin z wapniem hydroksyapatytów, głównie szkliwa.
+3) Dla zębów mlecznych krytyczny jest okres od 5. do 6. miesiąca życia płodowego do 1. roku życia dziecka.
+4) Doksycyklina przebarwia zęby w bardzo znacznym stopniu.
+5) Dla uzębienia stałego krytyczny jest okres od urodzenia do 8. roku życia.
+
+A. 1, 2, 3 i 5
+B. 3 i 4
+C. 1, 2 i 3
+D. 1 i 5
+E. 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 3 i 5: dla zębów mlecznych krytyczny jest okres **od 5.–6. miesiąca życia płodowego do 1. roku życia**, a dla uzębienia stałego — **od urodzenia do 8. roku życia**. Przebarwienie tetracyklinowe daje **złotą**, a nie czerwoną fluorescencję (czerwona charakteryzuje wrodzoną porfirię). Chelacja zachodzi z wapniem hydroksyapatytów **głównie zębiny**, nie szkliwa, a **doksycyklina** przebarwia zęby w **niewielkim** stopniu.
+
+PROJEKT:
+encja: mechanizm, okresy krytyczne i cechy przebarwień tetracyklinowych
+prawda: 3, 5
+fałsz: 1 — [5.5.2] "złotą fluorescencję w świetle ultrafioletowym"; 2 — [5.5.2] "chelacji z wapniem hydroksyapatytów, głównie zębiny"; 4 — [5.5.2] "doksycyklina przebarwia zęby w niewielkim stopniu"
+dowód: [5.5.2] "dla uzębienia stałego krytyczny jest okres od urodzenia do 8. roku życia"
+A: mutacja=dodanie pozycji 1, 2 | kotwica=łączy prawdziwy zestaw z dwiema fałszywymi pozycjami o fluorescencji i tkance | granica=fluorescencja jest złota, a chelacja zachodzi głównie w zębinie
+B: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o doksycyklinie | granica=doksycyklina przebarwia zęby w niewielkim stopniu
+C: mutacja=podmiana pozycji 5 na 1, 2 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=fluorescencja jest złota, a chelacja dotyczy głównie zębiny
+D: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o fluorescencji | granica=przebarwienie tetracyklinowe daje złotą fluorescencję
+E: KLUCZ
+
+---
+
+ID: ZAC05B3-012
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U 17-letniej pacjentki leczonej od kilku miesięcy z powodu trądziku stwierdzono niebieskoszare przebarwienie koron zębów stałych, przy prawidłowym uzębieniu przed rozpoczęciem terapii. Najbardziej prawdopodobną przyczyną jest:
+
+A. przyjmowanie minocykliny
+B. przyjmowanie oksytetracykliny w okresie odontogenezy
+C. wrodzona porfiria ujawniona w okresie dojrzewania
+D. przebarwienie zewnątrzpochodne typu N2 według Nathoo
+E. przebarwienie po chlorheksydynie zawartej w płukankach
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Minocyklina** — półsyntetyczna pochodna tetracykliny podawana podczas **leczenia trądziku** — przebarwia zarówno zęby rozwijające się, jak i **zęby już wyrznięte**, co tłumaczy zmianę u pacjentki z wcześniej prawidłowym uzębieniem. **Korony ulegają przebarwieniu na kolor niebieskoszary**, a korzenie na ciemnozielony. Klasyczne tetracykliny, w tym oksytetracyklina, działają natomiast wyłącznie w okresie odontogenezy — u 17-latki jest on już zakończony. Wrodzona porfiria daje przebarwienia obecne od wyrznięcia zębów i czerwoną fluorescencję, a przebarwienia po chlorheksydynie są żółtobrązowe lub czarne i zewnątrzpochodne.
+
+PROJEKT:
+encja: przebarwienie zębów wyrzniętych po minocyklinie stosowanej w leczeniu trądziku
+dowód: [5.5.2] "Korony zębów ulegają przebarwieniu na kolor niebieskoszary, a korzenie na ciemnozielony"
+A: KLUCZ
+B: mutacja=lek i okres | kotwica=oksytetracyklina jest realną tetracykliną przebarwiającą zęby | granica=działa w okresie odontogenezy, zakończonym u 17-latki
+C: mutacja=jednostka | kotwica=wrodzona porfiria realnie powoduje przebarwienie zębów | granica=daje przebarwienia obecne od wyrznięcia i czerwoną fluorescencję
+D: mutacja=mechanizm | kotwica=przebarwienia typu N2 realnie ciemnieją z upływem czasu | granica=są zewnątrzpochodne i wiążą się z barwnikami pożywienia, nie z lekiem
+E: mutacja=czynnik | kotwica=chlorheksydyna jest realną przyczyną przebarwień zębów | granica=powoduje przebarwienia żółtobrązowe lub czarne, zewnątrzpochodne
+
+---
+
+ID: ZAC05B3-013
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących przebarwień związanych z hiperbilirubinemią:
+
+1) Bilirubina rozkłada się do czerwonej uroporfiryny odkładającej się w tkankach zęba.
+2) Rozmieszczenie przebarwienia jest skorelowane z okresem hiperbilirubinemii.
+3) W chorobie hemolitycznej noworodków przebarwione są zęby, których rozwój odbywał się do czasu urodzenia.
+4) Przebarwienie w chorobie hemolitycznej noworodków wynika z odłożenia biliwerdyny w warstwie zębiny przylegającej do szkliwa.
+5) W żółtaczce noworodków zęby mleczne przebarwiają się na kolor żółtawobrązowy.
+
+A. 2 i 5
+B. 1, 2, 4 i 5
+C. 2, 3, 4 i 5
+D. tylko 3
+E. 1, 2, 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 2, 3, 4 i 5. Rozmieszczenie przebarwienia jest **skorelowane z okresem hiperbilirubinemii**, w chorobie hemolitycznej noworodków przebarwione są zęby rozwijające się **do czasu urodzenia** (bo schorzenie leczy się transfuzją natychmiast po porodzie), przebarwienie wynika z odłożenia **biliwerdyny w warstwie zębiny przylegającej do szkliwa**, a w żółtaczce noworodków zęby mleczne przebarwiają się na **żółtawobrązowo**. Fałszywe jest wyłącznie stwierdzenie 1: bilirubina rozkłada się do **zielonej biliwerdyny**, a nie czerwonej uroporfiryny, która powstaje we wrodzonej porfirii.
+
+PROJEKT:
+encja: mechanizm i obraz przebarwień w stanach przebiegających z hiperbilirubinemią
+prawda: 2, 3, 4, 5
+fałsz: 1 — [5.5.1] "Bilirubina rozkłada się do zielonej biliwerdyny"
+dowód: [5.5.1] "Rozmieszczenie przebarwienia jest skorelowane z okresem hiperbilirubinemii."
+A: mutacja=usunięcie pozycji 3, 4 | kotwica=zachowuje dwie z czterech prawdziwych pozycji | granica=pomija fakty o chorobie hemolitycznej noworodków i lokalizacji biliwerdyny
+B: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o produkcie rozpadu | granica=bilirubina rozkłada się do zielonej biliwerdyny, nie do uroporfiryny
+C: KLUCZ
+D: mutacja=usunięcie pozycji 2, 4, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija trzy pozostałe prawdziwe fakty o mechanizmie przebarwień
+E: mutacja=podmiana pozycji 5 na 1 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=produktem rozpadu bilirubiny jest zielona biliwerdyna
+
+---
+
+ID: ZAC05B3-014
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Zaburzeniem, w którym zęby wykazują czerwoną fluorescencję w świetle ultrafioletowym, jest:
+
+A. przebarwienie tetracyklinowe
+B. wrodzona porfiria
+C. alkaptonuria
+D. wrodzona niedrożność przewodów żółciowych
+E. cystowate zwłóknienie trzustki
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Czerwona fluorescencja** w świetle ultrafioletowym jest cechą **wrodzonej porfirii**, w której uroporfiryna i koproporfiryna gromadzą się w tkance kostnej i zębach, dając zabarwienie różowobrązowe, czerwonoszare lub ciemnobrązowe. Przebarwienie tetracyklinowe daje natomiast fluorescencję **złotą** — to najbliższa pułapka, bo oba zjawiska wykrywa się tą samą metodą. Alkaptonuria powoduje przebarwienie niebieskoczarne, niedrożność przewodów żółciowych — intensywnie zielone, a cystowate zwłóknienie trzustki — brązowoszare, żadne bez opisanej fluorescencji.
+
+PROJEKT:
+encja: rozpoznawanie zaburzeń po barwie fluorescencji zębów w świetle UV
+dowód: [5.5.1] "wykazują czerwoną fluorescencję w świetle ultrafioletowym"
+A: mutacja=jednostka | kotwica=realne zaburzenie wykrywane tą samą metodą, w świetle ultrafioletowym | granica=przebarwienie tetracyklinowe daje fluorescencję złotą, nie czerwoną
+B: KLUCZ
+C: mutacja=jednostka | kotwica=realna choroba metaboliczna powodująca przebarwienie zębów | granica=alkaptonuria daje przebarwienie niebieskoczarne, bez opisanej fluorescencji
+D: mutacja=jednostka | kotwica=realna przyczyna przebarwienia zębów u dzieci | granica=daje przebarwienie intensywnie zielone, bez opisanej fluorescencji
+E: mutacja=jednostka | kotwica=realna choroba ogólnoustrojowa powodująca przebarwienie zębów | granica=daje przebarwienie brązowoszare, bez opisanej fluorescencji
+
+---
+
+ID: ZAC05B3-015
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Krytyczny okres powstawania przebarwień tetracyklinowych w uzębieniu stałym obejmuje:
+
+A. okres od urodzenia do 8. roku życia
+B. okres od 5. do 6. miesiąca życia płodowego do 1. roku życia
+C. okres od 1. do 5. roku życia
+D. wyłącznie ostatni trymestr ciąży
+E. okres od urodzenia do 12. roku życia, obejmujący pełną mineralizację wszystkich zębów stałych z wyjątkiem trzecich trzonowców
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Dla uzębienia stałego krytyczny jest okres **od urodzenia do 8. roku życia**. Dla zębów **mlecznych** krytyczny jest natomiast okres od **5.–6. miesiąca życia płodowego** (tetracykliny przechodzą przez barierę łożyskową) **do 1. roku życia dziecka** — to najbliższa pułapka, bo dotyczy tego samego leku, ale innego uzębienia. Z tych okresów wynika praktyczne zalecenie: tetracyklin nie powinno się przepisywać kobietom w ostatnim trymestrze ciąży ani dzieciom poniżej 8. roku życia bez wskazań życiowych.
+
+PROJEKT:
+encja: krytyczny okres powstawania przebarwień tetracyklinowych w uzębieniu stałym
+dowód: [5.5.2] "dla uzębienia stałego krytyczny jest okres od urodzenia do 8. roku życia"
+A: KLUCZ
+B: mutacja=uzębienie | kotwica=realny okres krytyczny podany w tym samym akapicie | granica=dotyczy zębów mlecznych, nie stałych
+C: mutacja=okres | kotwica=przedział mieszczący się wewnątrz prawidłowego okresu | granica=okres krytyczny zaczyna się od urodzenia i trwa do 8. roku życia
+D: mutacja=okres | kotwica=ostatni trymestr ciąży jest realnie wymieniany w zaleceniach dotyczących tetracyklin | granica=to zalecenie profilaktyczne, a nie okres krytyczny dla uzębienia stałego
+E: mutacja=granica wieku | kotwica=mineralizacja zębów stałych rzeczywiście trwa dłużej niż do 8. roku życia | granica=okres krytyczny dla przebarwień kończy się na 8. roku życia
+
+---
+
+ID: ZAC05B3-016
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który materiał lub preparat przebarwia tkanki zęba na kolor żółtobrązowy wskutek łączenia się z siarczkiem pochodzenia bakteryjnego?
+
+A. 8% fluorek cyny(II)
+B. azotan srebra
+C. amalgamat
+D. chlorek cynku z żelazocyjankiem potasu
+E. cermety i AH26
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**8% fluorek cyny(II)**, stosowany w celach zapobiegawczych, przebarwia zęby na kolor **żółtobrązowy** z powodu **łączenia się cyny z siarczkiem pochodzenia bakteryjnego**. Analogiczny mechanizm — tworzenie siarczku — dotyczy preparatów żelaza, ale nie pozostałych wymienionych materiałów. **Azotan srebra** przebarwia tkanki na czarno, **amalgamat** na ciemnoszaro, **chlorek cynku z żelazocyjankiem potasu** na żółto (bez udziału siarczku), a **cermety i AH26** na szaro, przez dodatek soli srebra.
+
+PROJEKT:
+encja: przyporządkowanie materiałów stomatologicznych do barwy i mechanizmu przebarwienia
+dowód: [5.5.2] "8% fluorek cyny(II) przebarwia zęby na kolor żółtobrązowy"
+A: KLUCZ
+B: mutacja=materiał | kotwica=realny preparat przebarwiający tkanki zęba | granica=azotan srebra przebarwia tkanki na kolor czarny
+C: mutacja=materiał | kotwica=realny materiał wypełniający przebarwiający tkanki zęba | granica=amalgamat daje zabarwienie ciemnoszare, zwłaszcza u osób młodych
+D: mutacja=mechanizm | kotwica=realny preparat dający przebarwienie żółte | granica=przebarwia na żółto, ale bez udziału siarczku bakteryjnego
+E: mutacja=materiał | kotwica=realne materiały stomatologiczne przebarwiające tkanki zęba | granica=przebarwiają na szaro wskutek dodatku soli srebra
+
+---
+
+ID: ZAC05B3-017
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących rozwojowych zaburzeń cementu:
+
+1) W hipofosfatazji występuje różnego stopnia aplazja i dysplazja cementu.
+2) W dysplazji obojczykowo-czaszkowej stwierdza się nadmiar cementu komórkowego.
+3) We wrodzonej wielorakiej cementozie występuje całkowity brak cementu w rejonie wierzchołkowym.
+4) W zespole Papillona–Lefèvre'a występuje nieprawidłowa struktura cementu.
+5) W dystroficznej postaci pęcherzowego złuszczania nabłonka warstwa cementu komórkowego jest cieńsza i lepiej uwapniona.
+
+A. 1, 2, 4 i 5
+B. 1 i 4
+C. 2 i 4
+D. 1 i 3
+E. tylko 2
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 1 i 4: w **hipofosfatazji** występuje różnego stopnia **aplazja i dysplazja cementu**, a w **zespole Papillona–Lefèvre'a** — **nieprawidłowa struktura cementu**. Pozostałe stwierdzenia odwracają opisy: w dysplazji obojczykowo-czaszkowej stwierdza się **brak** cementu komórkowego, we wrodzonej wielorakiej cementozie — **rozlane masy** cementu komórkowego w rejonie wierzchołkowym (a nie jego brak), a w dystroficznej postaci pęcherzowego złuszczania nabłonka warstwa cementu komórkowego jest **gruba i gorzej uwapniona**.
+
+PROJEKT:
+encja: rozwojowe zaburzenia cementu w zespołach dziedzicznych
+prawda: 1, 4
+fałsz: 2 — [5.4.4] "dysplazji obojczykowo-czaszkowej (dysplasia cleidocranialis ) (brak"; 3 — [5.4.4] "gigantoform cementoma) (rozlane masy cementu komórkowego w rejonie wierzchołkowym)"; 5 — [5.4.4] "gruba warstwa cementu komórkowego gorzej uwapnionego"
+dowód: [5.4.4] "hipofosfatazji (różnego stopnia aplazja i dysplazja cementu)"
+A: mutacja=dodanie pozycji 2, 5 | kotwica=łączy prawdziwy zestaw z dwiema fałszywymi pozycjami o ilości cementu | granica=w dysplazji obojczykowo-czaszkowej brakuje cementu komórkowego, a w postaci dystroficznej jest go dużo
+B: KLUCZ
+C: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej | granica=w dysplazji obojczykowo-czaszkowej występuje brak cementu komórkowego, nie jego nadmiar
+D: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o cementozie | granica=we wrodzonej wielorakiej cementozie występują rozlane masy cementu, nie jego brak
+E: mutacja=podmiana pozycji 1, 4 na 2 | kotwica=izoluje jedno fałszywe stwierdzenie o dysplazji obojczykowo-czaszkowej | granica=w tym zespole stwierdza się brak cementu komórkowego
+
+---
+
+ID: ZAC05B3-018
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który środek chemiczny nie jest stosowany do wybielania przebarwionych zębów?
+
+A. nadtlenek wodoru
+B. nadtlenek karbamidu
+C. azotan srebra, wykorzystywany do impregnacji tkanek zęba, po którym uzyskuje się trwałe rozjaśnienie zębiny przy zachowaniu jej struktury
+D. nadboran sodu
+E. nadtlenek mocznika
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Do wybielania stosuje się **nadtlenek wodoru, nadtlenek karbamidu (czyli nadtlenek mocznika) oraz nadboran sodu** — zabieg można wspomagać termokatalitycznie lub laserem, przyżyciowo albo w zębach po leczeniu kanałowym. **Azotan srebra** działa odwrotnie: stosowany do impregnacji **przebarwia tkanki zęba na kolor czarny**. Warto zauważyć, że nadtlenek karbamidu i nadtlenek mocznika to ta sama substancja pod dwiema nazwami, więc obie odpowiedzi opisują ten sam realny środek wybielający.
+
+PROJEKT:
+encja: środki chemiczne stosowane do wybielania zębów
+dowód: [5.5.2] "nadtlenek wodoru, nadtlenek karbamidu"
+A: mutacja=środek | kotwica=realny, wprost wymieniony środek wybielający | granica=nadtlenek wodoru należy do środków wybielających
+B: mutacja=środek | kotwica=realny, wprost wymieniony środek wybielający | granica=nadtlenek karbamidu należy do środków wybielających
+C: KLUCZ
+D: mutacja=środek | kotwica=realny, wprost wymieniony środek wybielający | granica=nadboran sodu należy do środków wybielających
+E: mutacja=nazwa | kotwica=synonim nadtlenku karbamidu, wprost podany w nawiasie | granica=nadtlenek mocznika to ta sama substancja co nadtlenek karbamidu
+
+---
+
+ID: ZAC05B3-019
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących fizjologicznej barwy zębów:
+
+1) Barwa prawidłowego szkliwa waha się od niebieskobiałej i szarobiałej do żółtawej.
+2) Zęby przednie szczęki są bielsze niż zęby żuchwy.
+3) Zęby mleczne są białożółte, a stałe mlecznobiałe.
+4) Zęby są bardziej żółte w przyszyjkowej części korony, gdzie szkliwo jest cieńsze.
+5) Barwa zęba różni się nie tylko między zębami, lecz także w obrębie tego samego zęba.
+
+A. 2, 4 i 5
+B. 1, 4 i 5
+C. tylko 1
+D. 2, 3 i 5
+E. 1, 2, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 1, 4 i 5: barwa prawidłowego szkliwa waha się **od niebieskobiałej i szarobiałej do żółtawej**, zęby są **bardziej żółte przyszyjkowo**, gdzie szkliwo jest cieńsze, a barwa różni się **zarówno między zębami, jak i w obrębie tego samego zęba**. Dwa pozostałe stwierdzenia odwracają rzeczywiste zależności: to zęby przednie **żuchwy** są bielsze niż zęby szczęki, a zęby **mleczne są mlecznobiałe**, natomiast stałe — białożółte.
+
+PROJEKT:
+encja: fizjologiczne zróżnicowanie barwy zębów
+prawda: 1, 4, 5
+fałsz: 2 — [5.5] "Zęby przednie żuchwy są bielsze niż zęby szczęki"; 3 — [5.5] "mlecznobiałe, a zęby stałe – białożółte"
+dowód: [5.5] "Barwa prawidłowego szkliwa waha się od niebieskobiałej, szarobiałej do żółtawej"
+A: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o łukach zębowych | granica=to zęby przednie żuchwy są bielsze niż zęby szczęki
+B: KLUCZ
+C: mutacja=usunięcie pozycji 4, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija zróżnicowanie barwy w obrębie korony i między zębami
+D: mutacja=podmiana pozycji 1, 4 na 2, 3 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=przewaga bieli dotyczy żuchwy, a zęby mleczne są mlecznobiałe
+E: mutacja=dodanie pozycji 2 | kotwica=łączy prawdziwy zestaw z fałszywym stwierdzeniem o łukach zębowych | granica=to zęby przednie żuchwy, nie szczęki, są bielsze
+
+---
+
+ID: ZAC05B3-020
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących postępowania w przebarwieniach zębów:
+
+1) Przebarwień zewnątrzpochodnych można się dosyć łatwo pozbyć przez profesjonalne usunięcie złogów nazębnych.
+2) Bardziej nasilone przebarwienia eliminuje się przez wybielanie środkami chemicznymi.
+3) Wybielanie można wspomagać termokatalitycznie lub laserem.
+4) Wybielanie przyżyciowe dotyczy zębów pozbawionych miazgi po leczeniu kanałowym.
+5) Przebarwione powierzchnie można maskować kompozytem, licówkami ceramicznymi lub koronami.
+
+A. 1, 2, 4 i 5
+B. 2 i 5
+C. 1, 2, 3 i 4
+D. 1, 2, 3 i 5
+E. 1, 3 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 1, 2, 3 i 5: przebarwienia zewnątrzpochodne usuwa się **profesjonalnym oczyszczeniem złogów** i pastami wybielającymi, nasilone — **wybielaniem chemicznym**, które można **wspomagać termokatalitycznie lub laserem**, a powierzchnie przebarwione można **maskować kompozytem, licówkami lub koronami**. Fałszywe jest stwierdzenie 4: wybielanie **przyżyciowe** dotyczy zębów **z żywą miazgą**, natomiast zęby pozbawione miazgi po leczeniu kanałowym wybiela się **nieprzyżyciowo**.
+
+PROJEKT:
+encja: metody postępowania w przebarwieniach zębów
+prawda: 1, 2, 3, 5
+fałsz: 4 — [5.5.2] "stosowanych w zębach z żywą miazgą (przyżyciowo) lub w zębach pozbawionych miazgi w wyniku leczenia kanałowego (nieprzyżyciowo)"
+dowód: [5.5.2] "nadtlenek wodoru, nadtlenek karbamidu"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o wybielaniu przyżyciowym | granica=wybielanie przyżyciowe dotyczy zębów z żywą miazgą
+B: mutacja=usunięcie pozycji 1, 3 | kotwica=zachowuje dwie z czterech prawdziwych pozycji | granica=pomija usuwanie złogów i możliwość wspomagania wybielania
+C: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=zęby po leczeniu kanałowym wybiela się nieprzyżyciowo
+D: KLUCZ
+E: mutacja=podmiana pozycji 2, 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=wybielanie przyżyciowe dotyczy zębów z zachowaną miazgą
+
+---

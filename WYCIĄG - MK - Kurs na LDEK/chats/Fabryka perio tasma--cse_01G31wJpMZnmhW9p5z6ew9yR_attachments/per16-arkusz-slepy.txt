@@ -1,0 +1,391 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER16-001
+
+Który opis relacji między cukrzycą a zapaleniem przyzębia jest prawidłowy?
+
+A. Cukrzyca sprzyja rozwojowi zapalenia przyzębia, a skuteczne leczenie periodontologiczne nie zmienia poziomu hemoglobiny glikowanej.
+B. Zapalenie przyzębia pogarsza kontrolę glikemii, a wyrównanie glikemii nie wpływa na przebieg zapalenia przyzębia.
+C. Cukrzyca nasila zapalenie przyzębia, a aktywne zapalenie przyzębia pogarsza kontrolę glikemii.
+D. Zależność jest obustronna, ale ogranicza się do cukrzycy typu pierwszego, ponieważ destrukcja komórek β wysp Langerhansa przebiega na podłożu autoimmunologicznym.
+E. Zależność jest obustronna, a jej podstawą jest odmienny patomechanizm w cukrzycy typu pierwszego i typu drugiego.
+
+### PER16-002
+
+Pojedynczy pomiar hemoglobiny glikowanej odzwierciedla kontrolę glikemii pacjenta z okresu:
+
+A. ostatnich 24 godzin
+B. ostatnich 7 dni
+C. ostatniego miesiąca
+D. ostatnich trzech miesięcy
+E. ostatnich sześciu miesięcy
+
+### PER16-003
+
+Oceń poprawność stwierdzeń dotyczących wpływu hiperglikemii na tkanki przyzębia:
+
+1) W cukrzycy typu drugiego hiperglikemia wynika głównie z autoimmunologicznego zniszczenia komórek β wysp Langerhansa.
+2) Hiperglikemia sprzyja powstawaniu zaawansowanych produktów końcowej glikacji.
+3) Patomechanizm łączący cukrzycę z chorobą przyzębia jest inny w cukrzycy typu pierwszego niż w cukrzycy typu drugiego.
+4) Poziom kontroli glikemii nie ma znaczenia dla ryzyka wystąpienia zapalenia przyzębia.
+5) Hiperglikemia prowadzi do zmian gatunkowych w mikrobiomie płytki nazębnej.
+
+A. 2 i 5
+B. 1, 2, 3 i 5
+C. 1 i 4
+D. tylko 2
+E. 1 i 5
+
+### PER16-004
+
+Pacjent z cukrzycą leczony insuliną traci przytomność podczas skalingu poddziąsłowego, a wykonanie testu glukozy z nakłucia palca jest w tych warunkach niemożliwe. Postępowaniem z wyboru jest:
+
+A. doustne podanie glukozy w postaci tabletek z dekstrozą
+B. domięśniowe podanie 1 mg glukagonu bez wzywania pomocy medycznej
+C. podanie napoju zawierającego dwie do czterech łyżeczek cukru
+D. domięśniowe podanie 1 mg glukagonu i natychmiastowe wezwanie pomocy medycznej
+E. odroczenie postępowania do czasu potwierdzenia hipoglikemii testem glukozy z nakłucia palca
+
+### PER16-005
+
+Wartość progowa hemoglobiny glikowanej, poniżej której kontrolę glikemii u pacjenta z cukrzycą uznaje się za prawidłową, wynosi:
+
+A. 5,5%, czyli 37 mmol/mol
+B. 6%, czyli 42 mmol/mol
+C. 6,4%, czyli 47 mmol/mol
+D. 6,5%, czyli 48 mmol/mol
+E. 7%, czyli 53 mmol/mol
+
+### PER16-006
+
+Do schorzeń jamy ustnej, na które oprócz choroby przyzębia szczególnie podatni są pacjenci z nieuregulowaną cukrzycą, należą:
+
+A. kserostomia, infekcje grzybicze, liszaj płaski i leukoplakia włochata
+B. kserostomia, infekcje grzybicze, pemfigoid błon śluzowych i nawracające owrzodzenia
+C. nadmierne wydzielanie śliny, infekcje grzybicze, liszaj płaski i nawracające owrzodzenia
+D. kserostomia, infekcje wirusowe, liszaj płaski i nawracające owrzodzenia
+E. kserostomia, infekcje grzybicze, liszaj płaski i nawracające owrzodzenia
+
+### PER16-007
+
+U pacjenta z cukrzycą i nadciśnieniem tętniczym, przyjmującego amlodypinę, stwierdzono przerost tkanek dziąseł przy suboptymalnej higienie jamy ustnej. Postępowaniem pierwszego rzutu jest:
+
+A. intensywny skaling pod- i naddziąsłowy połączony z poprawą higieny jamy ustnej
+B. chirurgiczne usunięcie przerośniętych tkanek dziąsła podczas najbliższej wizyty
+C. kontakt z lekarzem nadzorującym leczenie hipotensyjne w celu zmiany grupy leków
+D. odstawienie blokera kanału wapniowego na czas leczenia periodontologicznego
+E. miejscowe zastosowanie antyseptyku w kieszonkach z odroczeniem skalingu do czasu ustąpienia przerostu dziąseł
+
+### PER16-008
+
+Oceń poprawność stwierdzeń dotyczących postępowania z pacjentem chorującym równocześnie na cukrzycę i zapalenie przyzębia:
+
+1) W klasyfikacji z 2017 roku zrezygnowano z odrębnego rozpoznania zapalenia przyzębia związanego z cukrzycą.
+2) Cukrzycę u pacjenta z zapaleniem przyzębia uwzględnia się w diagnozie klinicznej jako czynnik ryzyka.
+3) Wytyczne z 2018 roku dotyczące chorób przyzębia i cukrzycy powstały wspólnie z Amerykańską Akademią Periodontologii.
+4) Brak poprawy stanu przyzębia mimo intensywnego leczenia jest wskazaniem do skierowania pacjenta na oznaczenie hemoglobiny glikowanej.
+5) Informowanie pacjenta o powiązaniu cukrzycy z chorobą przyzębia przypisano lekarzom ogólnym, a nie stomatologom.
+
+A. 1, 2 i 3
+B. 1, 2 i 4
+C. 1, 2, 3 i 4
+D. tylko 5
+E. 1, 3 i 4
+
+### PER16-009
+
+Pacjent z zaawansowanym zapaleniem przyzębia i rozpoznaną chorobą sercowo-naczyniową wymaga skalingu poddziąsłowego. Zabieg należy zaplanować:
+
+A. na jedną wizytę obejmującą całe uzębienie, aby skrócić łączny czas ekspozycji na bakteriemię
+B. na wizyty nie dłuższe niż 30-45 minut, aby ograniczyć wyrzut mediatorów zapalnych
+C. na wizyty trwające nie krócej niż 90 minut, aby ograniczyć liczbę zabiegów
+D. dopiero po ustąpieniu objawów choroby serca i odstawieniu leków przeciwpłytkowych
+E. w sesjach kwadrantowych poprzedzonych osłonową antybiotykoterapią ogólną z powodu ryzyka bakteriemii towarzyszącej instrumentacji poddziąsłowej u pacjenta obciążonego kardiologicznie
+
+### PER16-010
+
+Aktywacja receptorów Toll-podobnych na makrofagach ściany naczynia zapoczątkowuje produkcję cytokin promiażdżycowych, którymi są:
+
+A. IL-2 i IFN-γ
+B. IL-4 i IL-10
+C. IL-1β i IL-18
+D. IL-6 i IL-8
+E. TNF-α i IL-17A
+
+### PER16-011
+
+Oceń poprawność stwierdzeń dotyczących obecności bakterii przyzębia w blaszkach miażdżycowych:
+
+1) Z blaszek miażdżycowych wyhodowano żywe periopatogeny pochodzące z kieszonek przyzębnych.
+2) Profil DNA bakteryjnego blaszek miażdżycowych odpowiadał profilowi z kieszonek i rowków dziąsłowych.
+3) Obecność DNA bakterii przyzębia w blaszkach miażdżycowych wykazano metodą PCR.
+4) Miażdżyca tętnic, podobnie jak choroba przyzębia, jest procesem zapalnym.
+5) Wykrycie DNA bakterii przyzębia w blaszce dowodzi związku przyczynowo-skutkowego z miażdżycą.
+
+A. tylko 4
+B. 2, 3, 4 i 5
+C. 1 i 3
+D. 3 i 4
+E. 1 i 2
+
+### PER16-012
+
+Wskaż prawidłowy opis ewolucji stanowisk towarzystw naukowych wobec związku choroby przyzębia z chorobami sercowo-naczyniowymi:
+
+A. W 2012 roku uznano związek przyczynowo-skutkowy, a w 2019 roku wycofano się z tego stanowiska wobec słabości badań interwencyjnych.
+B. Stanowisko z 2012 roku odrzucało nawet współistnienie obu chorób w tych samych grupach pacjentów.
+C. W 2012 roku uznano dowody za niewystarczające dla związku przyczynowo-skutkowego, a w 2019 roku taki związek uznano.
+D. Stanowisko z 2019 roku uznaje związek przyczynowo-skutkowy, a jego znaczenie dotyczy głównie leczenia rozwiniętych chorób sercowo-naczyniowych.
+E. Oba stanowiska tłumaczą współwystępowanie obu chorób podobnymi czynnikami ryzyka i nie wypowiadają się o zależności przyczynowo-skutkowej.
+
+### PER16-013
+
+Oceń poprawność stwierdzeń dotyczących udziału układu odpornościowego w nadciśnieniu tętniczym i skutków leczenia periodontologicznego:
+
+1) Myszy pozbawione limfocytów B i T nie rozwijały nadciśnienia mimo podawania substancji silnie podnoszących ciśnienie.
+2) Udział mechanizmów immunologicznych w powstawaniu nadciśnienia opisano wcześniej niż w miażdżycy.
+3) Limfocyty T naciekają narządy regulujące ciśnienie bez udziału komórek prezentujących antygen.
+4) Skuteczne leczenie zapalenia przyzębia pozwala oczekiwać resorpcji istniejących blaszek miażdżycowych.
+5) Obniżenie ciśnienia tętniczego po leczeniu periodontologicznym było silniejsze u pacjentów młodszych.
+
+A. 1 i 5
+B. 3 i 5
+C. 1, 2, 3, 4 i 5
+D. tylko 1
+E. 1 i 2
+
+### PER16-014
+
+Do gabinetu zgłasza się pacjent z uogólnionym zapaleniem przyzębia, bez rozpoznanej choroby sercowo-naczyniowej. Postępowaniem zgodnym z rekomendacjami jest:
+
+A. ograniczenie się do leczenia przyzębia, ponieważ ryzyko sercowo-naczyniowe wynika z odrębnych mechanizmów
+B. skierowanie pacjenta na koronarografię przed rozpoczęciem leczenia periodontologicznego
+C. odroczenie intensywnej terapii przyzębia do czasu oceny kardiologicznej
+D. poinformowanie pacjenta o podwyższonym ryzyku sercowo-naczyniowym oraz ograniczenie postępowania do okresowego skalingu naddziąsłowego z instruktażem higieny
+E. poinformowanie pacjenta o podwyższonym ryzyku sercowo-naczyniowym i jak najszybsze rozpoczęcie intensywnej terapii przyzębia
+
+### PER16-015
+
+Oceń poprawność stwierdzeń dotyczących opieki periodontologicznej nad pacjentem obciążonym kardiologicznie:
+
+1) Pacjentowi z chorobą sercowo-naczyniową i zdrowym przyzębiem zaleca się szczegółowe badanie periodontologiczne co pięć lat.
+2) U pacjenta z chorobą sercowo-naczyniową bez zapalenia przyzębia planuje się wizyty z okresowym skalingiem naddziąsłowym.
+3) Uznanie związku przyczynowo-skutkowego obu chorób ma największe znaczenie dla profilaktyki chorób sercowo-naczyniowych.
+4) Skuteczne leczenie zapalenia przyzębia może przyczynić się do zmniejszenia liczby przyjmowanych leków hipotensyjnych.
+5) Pacjentów z rozpoznaną chorobą sercowo-naczyniową pomija się w leczeniu periodontologicznym z powodu ryzyka bakteriemii.
+
+A. 2, 3 i 4
+B. 1, 2 i 3
+C. tylko 2
+D. 1, 2 i 4
+E. 4 i 5
+
+### PER16-016
+
+Oceń poprawność stwierdzeń dotyczących związku zapalenia przyzębia z wcześniactwem i niską masą urodzeniową:
+
+1) W pierwszej obserwacji kliniczno-kontrolnej ryzyko urodzenia noworodka z niską masą u kobiet z zapaleniem przyzębia było ponad siedmiokrotnie wyższe.
+2) Zapalenie przyzębia i wcześniactwo nie mają wspólnych czynników ryzyka, co ułatwia interpretację badań obserwacyjnych.
+3) Metaanaliza wykazała istotne zwiększenie ryzyka wcześniactwa u kobiet z zapaleniem przyzębia, z przedziałem ufności od 1,33 do 1,95.
+4) W obu polskich badaniach kliniczno-kontrolnych zgodnie potwierdzono istotny związek zapalenia przyzębia z wcześniactwem.
+5) Najwyższy odsetek wcześniactwa notuje się w krajach najbardziej rozwiniętych.
+
+A. 1, 3, 4 i 5
+B. 2 i 5
+C. 1 i 3
+D. tylko 3
+E. 3 i 5
+
+### PER16-017
+
+Oceń poprawność stwierdzeń dotyczących mechanizmów łączących zapalenie przyzębia z powikłaniami neonatologicznymi:
+
+1) Głównym periopatogenem docierającym do łożyska i płynu owodniowego jest Aggregatibacter actinomycetemcomitans.
+2) Mediatory zapalne przenoszone z krwią hamują miejscowe wydzielanie PGE2 przez łożysko.
+3) Metaanaliza badań interwencyjnych wykazała ochronny wpływ leczenia niechirurgicznego przed wcześniactwem.
+4) Kieszonka przyzębna jest źródłem IL-1β, IL-6 i TNF-α przenoszonych przez surowicę krwi.
+5) Niechirurgiczne leczenie zapalenia przyzębia w ciąży działa ochronnie wobec niskiej masy urodzeniowej noworodka.
+
+A. 2 i 5
+B. 4 i 5
+C. 1, 4 i 5
+D. 1 i 3
+E. tylko 5
+
+### PER16-018
+
+Zapalenie przyzębia u kobiety w ciąży zwiększa ryzyko rozwoju cukrzycy ciężarnych:
+
+A. pięciokrotnie
+B. sześciokrotnie
+C. siedmiokrotnie
+D. ośmiokrotnie
+E. dziesięciokrotnie
+
+### PER16-019
+
+Prawidłowa charakterystyka preeklampsji to:
+
+A. nadciśnienie tętnicze z równolegle występującym białkomoczem, rozwijające się po 20. tygodniu ciąży
+B. nadciśnienie tętnicze z równolegle występującym białkomoczem, rozwijające się przed 20. tygodniem ciąży
+C. nadciśnienie tętnicze bez białkomoczu, ujawniające się w drugiej połowie ciąży
+D. nietolerancja węglowodanów ujawniająca się w czasie ciąży i ustępująca zwykle po porodzie
+E. nadciśnienie tętnicze z białkomoczem, występujące u około 10% ciężarnych i uznawane obecnie za pierwszą przyczynę śmiertelności matki i płodu
+
+### PER16-020
+
+Prawidłowa ocena wpływu leczenia periodontologicznego na wystąpienie preeklampsji to stwierdzenie, że:
+
+A. leczenie niechirurgiczne zmniejsza ryzyko preeklampsji o około jedną trzecią
+B. leczenie niechirurgiczne eradykuje periopatogeny z kieszonek, znosząc ekspozycję matki
+C. leczenie niechirurgiczne obniża stężenie biomarkerów prozapalnych w surowicy i krwi pępowinowej
+D. w badaniach kohortowych i interwencyjnych zgodnie nie wykazano zależności między zapaleniem przyzębia a preeklampsją, co zamyka dyskusję nad tym powiązaniem
+E. dotychczasowe badania interwencyjne nie potwierdziły ochronnego działania leczenia periodontologicznego wobec preeklampsji
+
+### PER16-021
+
+Oceń poprawność stwierdzeń dotyczących preeklampsji i jej powiązań periodontologicznych:
+
+1) W narządzie łożyskowo-płodowym kobiet z preeklampsją częściej wykrywano Porphyromonas gingivalis, Tannerella forsythia i Eikenella corrodens.
+2) W dysregulacji ciśnienia krwi w preeklampsji mogą uczestniczyć bakterie jamy ustnej redukujące azotany do azotynów.
+3) Niechirurgiczne leczenie zapalenia przyzębia u ciężarnej eradykuje periopatogeny z kieszonek przyzębnych.
+4) Po leczeniu niechirurgicznym u ciężarnych obserwowano istotny spadek stężenia TNF-α w surowicy.
+5) Mediatory przechodzące z przyzębia do łożyska indukują w nim niedotlenienie i stres oksydacyjny.
+
+A. 2 i 4
+B. 2, 3 i 5
+C. tylko 2
+D. 1, 2 i 5
+E. 1, 4 i 5
+
+### PER16-022
+
+U ciężarnej z zapaleniem przyzębia leczenie niechirurgiczne wdraża się w II trymestrze, a rekomendowany protokół obejmuje:
+
+A. całościowe odkażanie jamy ustnej wykonane w ciągu jednej doby
+B. skaling i wygładzanie korzeni z ogólną antybiotykoterapią osłonową
+C. przeciwbakteryjną terapię fotodynamiczną z miejscowym jodopowidonem
+D. skaling i wygładzanie korzeni w kwadrantach, uzupełnione podawaniem niskich dawek doksycykliny w schemacie prowadzonym przez kilka tygodni po zabiegu
+E. skaling w kwadrantach z poddziąsłową irygacją 0,2% roztworem chlorheksydyny
+
+### PER16-023
+
+Prawidłowy opis zależności między zapaleniem przyzębia a COVID-19 to stwierdzenie, że:
+
+A. zakażenie SARS-CoV-2 nasila przebieg zapalenia przyzębia, natomiast zaawansowane zapalenie przyzębia nie zmienia przebiegu COVID-19
+B. zaawansowane zapalenie przyzębia nasila przebieg COVID-19, natomiast zakażenie SARS-CoV-2 nie zmienia stanu przyzębia
+C. periopatogeny aspirowane do dróg oddechowych zmniejszają ekspresję receptorów ACE2 w oskrzelach i płucach
+D. receptory ACE2 wykazują w jamie ustnej największą ekspresję w nabłonku kieszonek przyzębnych, będących głównym rezerwuarem koronawirusa
+E. zależność ta może być dwukierunkowa, a oba schorzenia nasilają wzajemnie swój przebieg
+
+### PER16-024
+
+Wskaż stwierdzenie, które nie jest prawdziwe dla chorych na COVID-19 z zapaleniem przyzębia w stadiach 2-4 w porównaniu ze stadiami 0-1:
+
+A. ryzyko powikłań COVID-19 było ponad trzykrotnie wyższe
+B. ryzyko zgonu z powodu COVID-19 było około dwukrotnie wyższe
+C. ryzyko hospitalizacji na oddziale intensywnej terapii było 3,5 razy wyższe
+D. ryzyko potrzeby wspomagania wentylacji płuc było 4,5 razy wyższe
+E. surowicze stężenia HbA1c i CRP oraz leukocytoza były istotnie wyższe u chorych z zaawansowanym zapaleniem przyzębia
+
+### PER16-025
+
+Po uwzględnieniu wieku i zachowań higienicznych przebycie COVID-19 zwiększało ryzyko ciężkiego zapalenia przyzębia:
+
+A. około 7 razy
+B. około 11 razy
+C. około 14 razy
+D. około 17 razy
+E. około 20 razy
+
+### PER16-026
+
+Oceń poprawność stwierdzeń dotyczących związku zapalenia przyzębia z reumatoidalnym zapaleniem stawów:
+
+1) Obecność przeciwciał antycytrulinowych jest cechą swoistą dla zapalenia przyzębia.
+2) U pacjentów z rozpoznanym reumatoidalnym zapaleniem stawów cechy zapalenia przyzębia stwierdzono u 62% badanych.
+3) Czynnikiem wirulencji Porphyromonas gingivalis jest deiminaza peptydyloargininowa.
+4) Oba schorzenia cechuje podwyższony poziom IL-1, IL-6, IL-8, TNFα oraz PGE₂.
+5) Leczenie chorych na reumatoidalne zapalenie stawów inhibitorem kinaz poprawia także stan tkanek przyzębia.
+
+A. 1, 3, 4 i 5
+B. 4 i 5
+C. 2, 3, 4 i 5
+D. tylko 1
+E. 1, 2, 3 i 5
+
+### PER16-027
+
+Mechanizm wiążący zakażenie Porphyromonas gingivalis z reumatoidalnym zapaleniem stawów polega na:
+
+A. rozkładzie białka τ przez gingipainę i postępującym uszkodzeniu neuronów
+B. deiminacji reszt lizynowych białek gospodarza przez enzym bakteryjny
+C. cytrulinacji reszt argininowych białek gospodarza przez deiminazę peptydyloargininową
+D. bezpośrednim zasiedleniu błony maziowej stawów przez komórki Porphyromonas gingivalis
+E. wytwarzaniu przeciwciał skierowanych przeciw lipopolisacharydowi bakteryjnemu, reagujących krzyżowo z kolagenem błony maziowej stawu
+
+### PER16-028
+
+Który opis powiązania zapalenia przyzębia z chorobą Alzheimera nie jest prawdziwy?
+
+A. W mózgu osób z chorobą Alzheimera wykazano obecność Porphyromonas gingivalis.
+B. Stężenie gingipainy jest niższe u osób z chorobą Alzheimera niż u osób zdrowych.
+C. Gingipaina rozkłada białko τ, niezbędne do prawidłowego funkcjonowania neuronów.
+D. Utrata zębów u chorych na Alzheimera wiązała się niezależnie z zaburzeniami funkcji poznawczych, narastającymi wraz z liczbą utraconych zębów.
+E. Obecność periopatogenu w mózgu może prowadzić do aktywacji mikrogleju.
+
+### PER16-029
+
+Wskaż prawidłowy opis stanu wiedzy o powiązaniach zapalenia przyzębia z chorobami neurodegeneracyjnymi:
+
+A. Zależność przyczynowo-skutkową wykazano dla choroby Parkinsona, a dla choroby Alzheimera jej nie potwierdzono.
+B. Ogólnoustrojowy stan zapalny zwiększa skuteczność bariery krew-mózg w utrzymaniu homeostazy ośrodkowego układu nerwowego.
+C. Leczenie protetyczne u chorych na Alzheimera przyspieszało progresję zaburzeń poznawczych.
+D. Chorzy na chorobę Parkinsona i chorobę Alzheimera odwiedzają gabinety stomatologiczne częściej niż populacja ogólna, co kompensuje ich trudności higieniczne.
+E. Dla choroby Parkinsona nie udowodniono zależności przyczynowo-skutkowej z zapaleniem przyzębia.
+
+### PER16-030
+
+Oceń poprawność stwierdzeń dotyczących opieki periodontologicznej nad pacjentem z chorobą neurodegeneracyjną:
+
+1) Choroba Parkinsona jest przewlekłą postępującą chorobą degeneracyjną ośrodkowego układu nerwowego.
+2) Pacjent z chorobą Parkinsona lub Alzheimera utrzymuje higienę jamy ustnej na poziomie populacji ogólnej.
+3) Przewlekły stan zapalny związany z chorobami przyzębia postuluje się jako czynnik ryzyka chorób neurodegeneracyjnych.
+4) Pacjent z chorobą neurodegeneracyjną powinien być objęty opieką interdyscyplinarną z udziałem lekarza dentysty.
+5) Bakteryjny lipopolisacharyd uszczelnia barierę krew-mózg, ograniczając jej przepuszczalność.
+
+A. 2, 3 i 4
+B. 3, 4 i 5
+C. 2 i 3
+D. 1, 3 i 4
+E. tylko 4

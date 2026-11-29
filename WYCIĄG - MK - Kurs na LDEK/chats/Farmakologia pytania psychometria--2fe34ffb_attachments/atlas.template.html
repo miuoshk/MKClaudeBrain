@@ -1,0 +1,296 @@
+<title>Atlas celów i leków</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: sticky toolbar; left = mapa celów (ściana kafli wg rodzaju celu) lub lista leków; right = karta szczegółów (na telefonie: arkusz na całym ekranie) */
+:root{
+  --bg:#eef1ee; --panel:#ffffff; --ink:#18211e; --muted:#5b6762; --line:#d5dcd8; --soft:#e3e9e5;
+  --accent:#1f5f8b; --accent-ink:#ffffff; --b:#a8432a; --b-bg:#f7e4dd;
+  --t-gpcr:#2f6f9f; --t-jono:#6a4fa3; --t-jadr:#9a5b17; --t-kin:#a8432a; --t-enz:#2f7a55; --t-kanal:#0f7b84; --t-trans:#7a6a1c; --t-mikro:#8a3a6b; --t-proc:#6b7570; --t-inny:#56606b;
+  --a-ago:#2f7a55; --a-anta:#b03a2e; --a-inh:#b06a10; --a-mod:#6a4fa3; --a-sub:#56606b;
+  --stoma:#e6f0f6; --stoma-line:#9fc3da;
+  --f-disp:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r:6px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121816; --panel:#1a2220; --ink:#e4ebe7; --muted:#9aa8a2; --line:#2e3a36; --soft:#232d2a;
+  --accent:#7fb6dd; --accent-ink:#0f1a22; --b:#f0a58e; --b-bg:#3a2520;
+  --t-gpcr:#7fb6dd; --t-jono:#b8a2e6; --t-jadr:#e2a35e; --t-kin:#f0a58e; --t-enz:#7fcfa4; --t-kanal:#6fd0d6; --t-trans:#d6c66a; --t-mikro:#e19ac6; --t-proc:#a7b2ad; --t-inny:#a9b4c0;
+  --a-ago:#7fcfa4; --a-anta:#f19a90; --a-inh:#f0bf6e; --a-mod:#b8a2e6; --a-sub:#a9b4c0;
+  --stoma:#1c2a33; --stoma-line:#3e6680; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121816; --panel:#1a2220; --ink:#e4ebe7; --muted:#9aa8a2; --line:#2e3a36; --soft:#232d2a;
+  --accent:#7fb6dd; --accent-ink:#0f1a22; --b:#f0a58e; --b-bg:#3a2520;
+  --t-gpcr:#7fb6dd; --t-jono:#b8a2e6; --t-jadr:#e2a35e; --t-kin:#f0a58e; --t-enz:#7fcfa4; --t-kanal:#6fd0d6; --t-trans:#d6c66a; --t-mikro:#e19ac6; --t-proc:#a7b2ad; --t-inny:#a9b4c0;
+  --a-ago:#7fcfa4; --a-anta:#f19a90; --a-inh:#f0bf6e; --a-mod:#b8a2e6; --a-sub:#a9b4c0;
+  --stoma:#1c2a33; --stoma-line:#3e6680; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-body);padding-inline:16px;padding-block:0}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:14px 10px;border-bottom:1px solid var(--line);display:grid;gap:10px}
+.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+h1{font:700 1.55rem/1.1 var(--f-disp);margin:0;letter-spacing:-.01em;text-wrap:balance}
+.stats{font:500 .78rem var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.search{position:relative;flex:1 1 260px;min-width:0}
+.search input{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.results{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);max-height:60vh;overflow:auto;box-shadow:0 8px 24px rgb(0 0 0 / .18);z-index:9}
+.results button{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;padding:8px 12px;border:0;background:none;cursor:pointer}
+.results button:hover,.results button.on{background:var(--soft)}
+.results .k{font:500 .7rem var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;flex:0 0 3.2em}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:none;padding:8px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+select{padding:8px 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);max-width:100%}
+.tog{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);cursor:pointer;user-select:none}
+.tog input{accent-color:var(--b)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.8rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:20px;padding-block:16px 40px}
+.left{min-width:0}
+.group{margin-block:0 22px}
+.group h2{font:600 .78rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;grid-auto-flow:dense}
+.tile{position:relative;text-align:left;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:4px;background:var(--panel);padding:8px 10px 8px 9px;cursor:pointer;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tile:hover{border-color:var(--c)}
+.tile.on{outline:2px solid var(--c);outline-offset:1px}
+.tile .n{font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.tile .c{font:500 .72rem var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.tile.s2{grid-column:span 2}
+.tile.s2 .n{font:700 1.05rem/1.2 var(--f-disp)}
+.tile.s3{grid-column:span 2;grid-row:span 2;justify-content:space-between}
+.tile.s3 .n{font:700 1.3rem/1.15 var(--f-disp)}
+.tile.s3 .c{font-size:.8rem}
+.list{display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:9px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;width:100%}
+.row:hover{background:var(--soft)}
+.row .nm{font-weight:600}
+.row .gr{grid-column:1/-1;color:var(--muted);font-size:.88rem}
+.letter{font:700 1.2rem var(--f-disp);color:var(--accent);padding:14px 4px 4px}
+.empty{color:var(--muted);padding:24px 4px}
+
+.detail{position:sticky;top:calc(var(--toph,150px) + 12px);align-self:start;max-height:calc(100vh - var(--toph,150px) - 28px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 18px 22px}
+.dhead{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:6px}
+.crumbs{display:flex;gap:6px;align-items:center;min-width:0}
+.icon-btn{border:1px solid var(--line);background:var(--bg);border-radius:var(--r);padding:4px 10px;cursor:pointer;font-size:.85rem}
+.close{display:none}
+.kind{font:500 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--c,var(--muted))}
+.detail h3{font:700 1.5rem/1.15 var(--f-disp);margin:4px 0 8px;text-wrap:balance;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-block:6px 12px}
+.chip{font:500 .72rem var(--f-mono);padding:2px 7px;border-radius:3px;background:var(--soft);color:var(--muted);border:0}
+button.chip{cursor:pointer}
+.bdg{font:700 .7rem var(--f-mono);padding:2px 6px;border-radius:3px;background:var(--b-bg);color:var(--b);letter-spacing:.04em;white-space:nowrap}
+dl.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:8px 0 16px}
+dl.facts dt{font:500 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:3px}
+dl.facts dd{margin:0}
+.sec{font:600 .74rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:18px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.act{font:600 .78rem var(--f-body);color:var(--ac);margin:12px 0 4px;display:flex;gap:8px;align-items:center}
+.act::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.drug{display:block;width:100%;text-align:left;border:0;background:none;padding:6px 6px;border-radius:4px;cursor:pointer}
+.drug:hover{background:var(--soft)}
+.drug .nm{font-weight:600}
+.drug .ef{display:block;color:var(--muted);font-size:.88rem}
+.tgt{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;width:100%;text-align:left;border:1px solid var(--line);border-left:4px solid var(--c);background:var(--bg);border-radius:4px;padding:7px 10px;cursor:pointer;margin-bottom:6px}
+.pill{font:600 .72rem var(--f-body);color:var(--ac);border:1px solid var(--ac);border-radius:999px;padding:0 8px;white-space:nowrap}
+.mech{font-size:1.02rem;margin:4px 0 8px}
+.eff{color:var(--muted)}
+ul.pts{margin:4px 0;padding-left:1.1em}
+ul.pts li{margin:2px 0}
+.stoma{background:var(--stoma);border:1px solid var(--stoma-line);border-radius:6px;padding:10px 12px;margin-top:14px}
+.stoma b{font:600 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;display:block;margin-bottom:2px}
+.card{border:1px dashed var(--line);border-radius:6px;padding:10px 12px;margin-top:8px}
+.card .q{font-weight:600}
+.card button{margin-top:8px}
+.sib{display:flex;flex-wrap:wrap;gap:6px}
+.sib button{border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:3px 8px;cursor:pointer;font-size:.88rem}
+.hint{color:var(--muted);font-size:.92rem}
+.hint p{margin:0 0 10px}
+.mono{font-family:var(--f-mono);font-size:.8rem}
+@media (max-width:900px){
+  .main{grid-template-columns:minmax(0,1fr)}
+  .detail{position:fixed;inset:0;top:0;max-height:none;border-radius:0;z-index:20;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px calc(env(safe-area-inset-bottom,0px) + 24px)}
+  .detail.idle{display:none}
+  .close{display:inline-block}
+  .tile.s3{grid-row:span 1}
+}
+@media (prefers-reduced-motion:no-preference){.tile,.row,.drug{transition:background-color .12s,border-color .12s}}
+</style>
+
+<div class="top" id="top">
+  <div class="brand">
+    <h1>Atlas celów i leków</h1>
+    <span class="stats" id="stats"></span>
+  </div>
+  <div class="bar">
+    <div class="search">
+      <input id="q" type="search" placeholder="Szukaj leku, receptora, enzymu…" autocomplete="off" aria-label="Szukaj leku lub celu">
+      <div class="results" id="res" hidden></div>
+    </div>
+    <div class="seg" role="group" aria-label="Widok">
+      <button id="v-map" aria-pressed="true">Mapa celów</button>
+      <button id="v-list" aria-pressed="false">Leki A–Z</button>
+    </div>
+    <select id="blok" aria-label="Blok zajęć"></select>
+    <label class="tog" for="onlyB"><input type="checkbox" id="onlyB"> <span class="bdg">B</span> bardzo często pytane</label>
+  </div>
+  <div class="legend" id="legend"></div>
+</div>
+
+<div class="main">
+  <div class="left" id="left"></div>
+  <aside class="detail" id="detail" aria-live="polite"></aside>
+</div>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function(){
+const D=JSON.parse(document.getElementById('data').textContent);
+const T=new Map(D.cele.map(c=>[c.id,c])), L=new Map(D.leki.map(l=>[l.id,l]));
+const BL=new Map(D.bloki.map(b=>[b.blok,b]));
+const RODZ=[['receptor GPCR','gpcr','Receptory GPCR'],['receptor jonotropowy','jono','Receptory jonotropowe'],['receptor jądrowy','jadr','Receptory jądrowe'],['receptor kinazowy','kin','Receptory kinazowe'],['kanał jonowy','kanal','Kanały jonowe'],['transporter','trans','Transportery i pompy'],['enzym','enz','Enzymy'],['struktura drobnoustroju','mikro','Struktury drobnoustrojów'],['inny','inny','Inne cele'],['proces','proc','Procesy (bez jednego celu)']];
+const RK=Object.fromEntries(RODZ.map(r=>[r[0],r]));
+const ACT=[['agonista','ago','Agoniści'],['częściowy agonista','ago','Częściowi agoniści'],['aktywator','ago','Aktywatory i induktory'],['otwieracz','ago','Otwieracze'],['modulator allosteryczny (+)','mod','Modulatory allosteryczne (+)'],['modulator allosteryczny (−)','mod','Modulatory allosteryczne (−)'],['antagonista','anta','Antagoniści'],['odwrotny agonista','anta','Odwrotni agoniści'],['bloker','anta','Blokery'],['inhibitor','inh','Inhibitory'],['substrat/prekursor','sub','Substraty i prekursory'],['inny','sub','Inne działanie']];
+const AK=Object.fromEntries(ACT.map(a=>[a[0],a]));
+const col=r=>`var(--t-${(RK[r]||RK['inny'])[1]})`;
+const acol=a=>`var(--a-${(AK[a]||AK['inny'])[1]})`;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
+// index: cel -> leki
+const byT=new Map();
+for(const l of D.leki) for(const x of l.cele){ if(!byT.has(x.cel)) byT.set(x.cel,[]); byT.get(x.cel).push([l,x.dzialanie]); }
+const st={view:'map',blok:'',onlyB:false,sel:null,hist:[]};
+try{const s=JSON.parse(localStorage.getItem('atlas-ui')||'{}'); if(s.view) st.view=s.view; if(s.blok!==undefined) st.blok=s.blok; st.onlyB=!!s.onlyB;}catch(e){}
+const save=()=>{try{localStorage.setItem('atlas-ui',JSON.stringify({view:st.view,blok:st.blok,onlyB:st.onlyB}))}catch(e){}};
+const pass=l=>(!st.blok||l.bloki.includes(st.blok))&&(!st.onlyB||l.B);
+const $=id=>document.getElementById(id);
+
+$('stats').textContent=`${D.cele.length} celów · ${D.leki.length} leków · ${D.leki.filter(l=>l.B).length} oznaczonych B · ${D.bloki.length} bloków`;
+$('blok').innerHTML='<option value="">Wszystkie bloki</option>'+D.bloki.map(b=>`<option value="${b.blok}">${b.blok} · ${esc(b.tytul)}</option>`).join('');
+$('legend').innerHTML=RODZ.map(r=>`<span><i class="sw" style="background:var(--t-${r[1]})"></i>${r[2]}</span>`).join('');
+const setTopH=()=>document.documentElement.style.setProperty('--toph',$('top').offsetHeight+'px');
+addEventListener('resize',setTopH);
+
+function renderLeft(){
+  $('v-map').setAttribute('aria-pressed',st.view==='map'); $('v-list').setAttribute('aria-pressed',st.view==='list');
+  $('blok').value=st.blok; $('onlyB').checked=st.onlyB;
+  const el=$('left');
+  if(st.view==='map'){
+    let html='';
+    for(const r of RODZ){
+      const items=D.cele.filter(c=>(c.rodzaj||'inny')===r[0]).map(c=>[c,(byT.get(c.id)||[]).filter(([l])=>pass(l)).length]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]||a[0].nazwa.localeCompare(b[0].nazwa,'pl'));
+      if(!items.length) continue;
+      html+=`<section class="group"><h2><i class="sw" style="background:var(--t-${r[1]})"></i>${r[2]} <span class="mono">${items.length}</span></h2><div class="wall">`;
+      for(const [c,n] of items){
+        const s=n>=15?'s3':n>=6?'s2':'';
+        html+=`<button class="tile ${s}${st.sel&&st.sel[0]==='t'&&st.sel[1]===c.id?' on':''}" style="--c:${col(c.rodzaj)}" data-t="${c.id}"><span class="n">${esc(c.nazwa)}</span><span class="c">${n} ${n===1?'lek':(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?'leki':'leków'}</span></button>`;
+      }
+      html+='</div></section>';
+    }
+    el.innerHTML=html||'<p class="empty">Brak celów dla tych filtrów.</p>';
+  } else {
+    const ls=D.leki.filter(pass); let html='<div class="list">',cur='';
+    for(const l of ls){
+      const f=fold(l.nazwa)[0].toUpperCase();
+      if(f!==cur){cur=f; html+=`<div class="letter">${esc(f)}</div>`;}
+      html+=`<button class="row" data-l="${l.id}"><span class="nm">${esc(l.nazwa)}</span>${l.B?'<span class="bdg">B</span>':'<span></span>'}<span class="gr">${esc(l.grupa)}</span></button>`;
+    }
+    el.innerHTML=ls.length?html+'</div>':'<p class="empty">Brak leków dla tych filtrów.</p>';
+  }
+}
+
+function blokChips(bl){return bl.map(b=>`<span class="chip" title="${esc((BL.get(b)||{}).tytul||'')}">${b} · ${esc((BL.get(b)||{}).tytul||'')}</span>`).join('');}
+function list(title,arr){return arr&&arr.length?`<div class="sec">${title}</div><ul class="pts">${arr.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';}
+function head(){
+  const back=st.hist.length?`<button class="icon-btn" id="back">← Wstecz</button>`:'<span></span>';
+  return `<div class="dhead"><div class="crumbs">${back}</div><button class="icon-btn close" id="close">Zamknij</button></div>`;
+}
+function showTarget(id){
+  const c=T.get(id); if(!c) return;
+  const ds=(byT.get(id)||[]).slice().sort((a,b)=>(b[0].B-a[0].B)||a[0].nazwa.localeCompare(b[0].nazwa,'pl'));
+  let h=head()+`<div class="kind" style="--c:${col(c.rodzaj)}">${esc(c.rodzaj||'cel')}</div><h3>${esc(c.nazwa)}</h3><div class="chips">${blokChips(c.bloki||[])}</div><dl class="facts">`;
+  for(const [k,lab] of [['lokalizacja','Gdzie'],['sygnal','Sygnał'],['efekt','Efekt pobudzenia'],['ligand','Ligand']]) if(c[k]) h+=`<dt>${lab}</dt><dd>${esc(c[k])}</dd>`;
+  h+='</dl><div class="sec">Leki działające na ten cel</div>';
+  const groups=new Map();
+  for(const [l,a] of ds){ if(!groups.has(a)) groups.set(a,[]); groups.get(a).push(l); }
+  for(const a of ACT.map(x=>x[0]).filter(a=>groups.has(a)).concat([...groups.keys()].filter(a=>!AK[a]))){
+    h+=`<div class="act" style="--ac:${acol(a)}">${esc((AK[a]||[a,'',a])[2])} · ${groups.get(a).length}</div>`;
+    for(const l of groups.get(a)) h+=`<button class="drug" data-l="${l.id}"><span class="nm">${esc(l.nazwa)}</span> ${l.B?'<span class="bdg">B</span>':''}<span class="ef">${esc(l.efekt||l.grupa)}</span></button>`;
+  }
+  return h;
+}
+function showDrug(id){
+  const l=L.get(id); if(!l) return;
+  let h=head()+`<div class="kind">${esc(l.grupa)}</div><h3>${esc(l.nazwa)} ${l.B?'<span class="bdg" title="bardzo często pytane">B</span>':''}</h3><div class="chips">${blokChips(l.bloki)}${l.strony?`<span class="chip">s. ${esc(l.strony)}</span>`:''}</div>`;
+  h+='<div class="sec">Cele</div>';
+  for(const x of l.cele){const c=T.get(x.cel)||{nazwa:x.cel,rodzaj:'inny'}; h+=`<button class="tgt" style="--c:${col(c.rodzaj)}" data-t="${x.cel}"><span class="pill" style="--ac:${acol(x.dzialanie)}">${esc(x.dzialanie)}</span><span>${esc(c.nazwa)}</span></button>`;}
+  h+=`<div class="sec">Mechanizm → efekt</div><div class="mech">${esc(l.mechanizm)}</div>${l.efekt?`<div class="eff">${esc(l.efekt)}</div>`:''}`;
+  h+=list('Wskazania',l.wskazania)+list('Działania niepożądane',l.dn)+list('Przeciwwskazania',l.przeciwwskazania)+list('Interakcje',l.interakcje);
+  if(l.stomatologia) h+=`<div class="stoma"><b>W gabinecie</b>${esc(l.stomatologia)}</div>`;
+  const x0=l.cele[0]; if(x0){const sib=(byT.get(x0.cel)||[]).filter(([m,a])=>m.id!==l.id&&a===x0.dzialanie).map(([m])=>m).slice(0,14);
+    if(sib.length) h+=`<div class="sec">Ten sam cel, to samo działanie</div><div class="sib">${sib.map(m=>`<button data-l="${m.id}">${esc(m.nazwa)}</button>`).join('')}</div>`;}
+  for(const k of l.karty||[]){const c=D.karty[k]; if(!c) continue;
+    h+=`<div class="sec">Sprawdź się ${c.czestosc==='B'?'<span class="bdg">B</span>':''}</div><div class="card"><div class="q">${esc(c.przod)}</div><ul class="pts" hidden id="a-${k}">${c.tyl.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><button class="icon-btn" data-ans="${k}">Pokaż odpowiedź</button></div>`;}
+  return h;
+}
+function intro(){
+  const top=D.cele.map(c=>[c,(byT.get(c.id)||[]).length]).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  return `<div class="kind">Jak czytać</div><h3>Cel → leki → efekt</h3><div class="hint"><p>Każdy kafel to cel leku: receptor, enzym, kanał, transporter albo struktura drobnoustroju. Im więcej leków na nim działa, tym większy kafel.</p><p>Kliknij cel, żeby zobaczyć leki pogrupowane według działania (agoniści, antagoniści, inhibitory). Kliknij lek, żeby zobaczyć jego cele, mechanizm, wskazania, działania niepożądane i kartę do sprawdzenia się.</p><p><span class="bdg">B</span> oznacza zagadnienie bardzo często pojawiające się na wejściówkach i egzaminie.</p></div><div class="sec">Najbardziej obłożone cele</div>${top.map(([c,n])=>`<button class="tgt" style="--c:${col(c.rodzaj)}" data-t="${c.id}"><span>${esc(c.nazwa)}</span><span class="mono">${n}</span></button>`).join('')}`;
+}
+function renderDetail(){
+  const d=$('detail');
+  if(!st.sel){d.innerHTML=intro(); d.classList.add('idle'); return;}
+  d.classList.remove('idle');
+  d.innerHTML=st.sel[0]==='t'?showTarget(st.sel[1]):showDrug(st.sel[1]);
+  d.scrollTop=0;
+}
+function open(kind,id,push=true){
+  if(push&&st.sel) st.hist.push(st.sel);
+  st.sel=[kind,id];
+  try{history.replaceState(null,'','#'+(kind==='t'?'cel-':'lek-')+id);}catch(e){}
+  renderDetail();
+  document.querySelectorAll('.tile.on').forEach(e=>e.classList.remove('on'));
+  if(kind==='t'){const t=document.querySelector(`.tile[data-t="${CSS.escape(id)}"]`); if(t) t.classList.add('on');}
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-ans]'); if(a){const u=$('a-'+a.dataset.ans); u.hidden=!u.hidden; a.textContent=u.hidden?'Pokaż odpowiedź':'Ukryj odpowiedź'; return;}
+  if(e.target.closest('#back')){st.sel=st.hist.pop()||null; renderDetail(); return;}
+  if(e.target.closest('#close')){st.sel=null; st.hist=[]; renderDetail(); return;}
+  const t=e.target.closest('[data-t]'); if(t){open('t',t.dataset.t,!!e.target.closest('#detail')); hideRes(); return;}
+  const l=e.target.closest('[data-l]'); if(l){open('l',l.dataset.l,!!e.target.closest('#detail')); hideRes(); return;}
+  if(!e.target.closest('.search')) hideRes();
+});
+$('v-map').onclick=()=>{st.view='map';save();renderLeft();};
+$('v-list').onclick=()=>{st.view='list';save();renderLeft();};
+$('blok').onchange=e=>{st.blok=e.target.value;save();renderLeft();};
+$('onlyB').onchange=e=>{st.onlyB=e.target.checked;save();renderLeft();};
+// search
+const IDX=[...D.leki.map(l=>({k:'lek',id:l.id,n:l.nazwa,s:fold(l.nazwa+' '+l.grupa),B:l.B})),...D.cele.map(c=>({k:'cel',id:c.id,n:c.nazwa,s:fold(c.nazwa+' '+c.id),B:false}))];
+let act=-1;
+function hideRes(){$('res').hidden=true;act=-1;}
+$('q').addEventListener('input',()=>{
+  const q=fold($('q').value.trim()); const r=$('res');
+  if(q.length<2){hideRes();return;}
+  const hits=IDX.filter(x=>x.s.includes(q)).sort((a,b)=>(fold(b.n).startsWith(q)-fold(a.n).startsWith(q))||(a.k===b.k?0:a.k==='cel'?-1:1)||a.n.localeCompare(b.n,'pl')).slice(0,40);
+  r.innerHTML=hits.length?hits.map((x,i)=>`<button ${x.k==='cel'?'data-t':'data-l'}="${x.id}"><span class="k">${x.k}</span><span>${esc(x.n)}</span>${x.B?' <span class="bdg">B</span>':''}</button>`).join(''):'<div class="empty">Nic nie znaleziono.</div>';
+  r.hidden=false; act=-1;
+});
+$('q').addEventListener('keydown',e=>{
+  const bs=[...$('res').querySelectorAll('button')]; if(!bs.length) return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault(); act=(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length; bs.forEach((b,i)=>b.classList.toggle('on',i===act)); bs[act].scrollIntoView({block:'nearest'});}
+  if(e.key==='Enter'){(bs[act]||bs[0]).click();}
+  if(e.key==='Escape') hideRes();
+});
+renderLeft(); setTopH();
+const h=location.hash.slice(1);
+if(h.startsWith('cel-')&&T.has(h.slice(4))) open('t',h.slice(4),false);
+else if(h.startsWith('lek-')&&L.has(h.slice(4))) open('l',h.slice(4),false);
+else renderDetail();
+})();
+</script>

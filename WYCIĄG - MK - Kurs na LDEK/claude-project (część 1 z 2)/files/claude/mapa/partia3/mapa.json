@@ -1,0 +1,727 @@
+{
+ "wersja": "1.1",
+ "wezly": [
+  {
+   "id": "cialo",
+   "poziom": 1,
+   "rodzice": [],
+   "tytul": "Człowiek",
+   "krotko": "Człowiek",
+   "svg": "svg/cialo.svg",
+   "intro": {
+    "h": "Gdzie w ciele działa lek?",
+    "p": "Kliknij narząd, żeby zobaczyć cele molekularne i leki, które w nie trafiają. Narządy ze strzałką › mają kolejny poziom: przekrój narządu, a potem komórkę lub synapsę.",
+    "lancuch": "Ciało → narząd → tkanka lub komórka → cel molekularny (receptor, enzym, kanał, transporter) → lek. Ten sam cel w kilku narządach = działanie lecznicze w jednym i niepożądane w drugim."
+   },
+   "quiz": "W którym narządzie działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "serce",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Serce · układ przewodzący",
+   "krotko": "Serce",
+   "svg": "svg/serce.svg",
+   "intro": {
+    "h": "Rozrusznik, przewodzenie, skurcz",
+    "p": "Kliknij węzeł SA, węzeł AV, pęczek Hisa albo mięsień. Każdy obszar zbiera kilka celów z atlasu: kanały, receptory i pompę.",
+    "lancuch": "Węzeł SA (prąd If, HCN) nadaje rytm → węzeł AV (kanały Ca²⁺ typu L) opóźnia przewodzenie → pęczek Hisa i włókna Purkinjego (szybki Na⁺) → kardiomiocyty: Ca²⁺ wyzwala skurcz, K⁺ repolaryzuje. Leki przeciwarytmiczne celują w kolejne ogniwa."
+   },
+   "quiz": "Gdzie w sercu działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "nefron",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Nerka · nefron",
+   "krotko": "Nefron",
+   "svg": "svg/nefron.svg",
+   "intro": {
+    "h": "Gdzie działają leki moczopędne?",
+    "p": "Kliknij odcinek nefronu, żeby zobaczyć jego transportery i leki.",
+    "lancuch": "Im wcześniej w nefronie lek blokuje wchłanianie Na⁺, tym więcej sodu dociera dalej, ale późniejsze odcinki część odzyskują. Pętlowe (NKCC2) działają najsilniej, tiazydy (NCC) słabiej, oszczędzające potas (ENaC, MR) najsłabiej, ale chronią K⁺."
+   },
+   "quiz": "W którym odcinku nefronu działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "jama-ustna",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Jama ustna",
+   "krotko": "Jama ustna",
+   "svg": "svg/jama-ustna.svg",
+   "intro": {
+    "h": "Leki oczami stomatologa",
+    "p": "Kliknij strukturę jamy ustnej. Zęby otwierają przekrój zęba z tkankami.",
+    "lancuch": "Śluzówka: suchość (działanie antycholinergiczne) → próchnica i kandydoza. Dziąsła: polekowy przerost. Wargi: opryszczka (HSV). Język: zaburzenia smaku. Ślinianki dojdą w kolejnej partii."
+   },
+   "quiz": "Gdzie w jamie ustnej widać działanie lub skutek uboczny: {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "zab",
+   "poziom": 3,
+   "rodzice": [
+    "jama-ustna"
+   ],
+   "tytul": "Ząb w przekroju",
+   "krotko": "Ząb",
+   "svg": "svg/zab.svg",
+   "intro": {
+    "h": "Tkanki zęba i leki",
+    "p": "Kliknij tkankę zęba, żeby zobaczyć leki, które ją zmieniają, i co z tego wynika przy fotelu.",
+    "lancuch": "Szkliwo: fluor. Zębina: tetracykliny (przebarwienia). Miazga i nerw: znieczulenie miejscowe (NaV). Dziąsło i ozębna: polekowy przerost. Kość wyrostka: MRONJ. Naczynia: krwawienie po ekstrakcji."
+   },
+   "quiz": "Gdzie w zębie działa lub szkodzi {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "synapsa-adrenergiczna",
+   "poziom": 3,
+   "rodzice": [
+    "sciana-naczynia",
+    "serce"
+   ],
+   "tytul": "Synapsa adrenergiczna",
+   "krotko": "Synapsa adrenergiczna",
+   "svg": "svg/synapsa-adrenergiczna.svg",
+   "intro": {
+    "h": "Gdzie celują leki układu współczulnego?",
+    "p": "Kliknij element synapsy: enzym, transporter albo receptor. Zobaczysz leki, które w niego trafiają.",
+    "lancuch": "Synteza (tyrozyna → DOPA → dopamina → NA) → pęcherzyk (VMAT2) → uwalnianie → receptory α i β → koniec działania: wychwyt (NET) i rozkład (MAO, COMT)."
+   },
+   "quiz": "Gdzie w synapsie działa {lek}?",
+   "atrybucja": "Ilustracja własna (schemat ZENIT)."
+  },
+  {
+   "id": "patogeny",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Drobnoustroje i pasożyty",
+   "krotko": "Patogeny",
+   "svg": "svg/patogeny.svg",
+   "intro": {
+    "h": "W co celują leki przeciwdrobnoustrojowe?",
+    "p": "Kliknij drobnoustrój. Bakteria i HIV ze strzałką › mają przekrój ze strukturami, w które trafiają leki.",
+    "lancuch": "Toksyczność wybiórcza: lek trafia w strukturę, której człowiek nie ma (ściana peptydoglikanowa, rybosom 70S, ergosterol, odwrotna transkryptaza) albo która jest wyraźnie inna (DHFR bakterii, β-tubulina robaków). Im bardziej cel podobny do ludzkiego, tym więcej działań niepożądanych."
+   },
+   "quiz": "Na jaki drobnoustrój działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "bakteria",
+   "poziom": 3,
+   "rodzice": [
+    "patogeny"
+   ],
+   "tytul": "Bakteria w przekroju",
+   "krotko": "Bakteria",
+   "svg": "svg/bakteria.svg",
+   "intro": {
+    "h": "Gdzie trafiają antybiotyki?",
+    "p": "Kliknij strukturę bakterii: ścianę, błonę, cytoplazmę, rybosomy albo nukleoid.",
+    "lancuch": "Ściana (β-laktamy, glikopeptydy) → błona (polimyksyny, daptomycyna) → cytoplazma: foliany (sulfonamidy + trimetoprim) → rybosom 30S (aminoglikozydy, tetracykliny) i 50S (makrolidy, linkozamidy, linezolid) → DNA: gyraza i topoizomeraza IV (fluorochinolony), polimeraza RNA (ryfampicyna)."
+   },
+   "quiz": "W którą strukturę bakterii trafia {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "hiv",
+   "poziom": 3,
+   "rodzice": [
+    "patogeny"
+   ],
+   "tytul": "Wirion HIV",
+   "krotko": "HIV",
+   "svg": "svg/hiv.svg",
+   "intro": {
+    "h": "Cykl HIV i leki",
+    "p": "Kliknij element wirionu, żeby zobaczyć leki blokujące ten etap.",
+    "lancuch": "Przyłączenie (gp120 → CD4 + CCR5: marawirok) → fuzja (gp41: enfuwirtyd) → odwrotna transkrypcja (NRTI, NNRTI) → integracja (INSTI) → dojrzewanie (inhibitory proteazy) i kapsyd (lenakapawir)."
+   },
+   "quiz": "Który etap cyklu HIV blokuje {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "mozg",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Mózg · przekroje",
+   "krotko": "Mózg",
+   "svg": "svg/mozg.svg",
+   "intro": {
+    "h": "Gdzie w OUN działa lek?",
+    "p": "Lewy obraz: przekrój strzałkowy (kora, podwzgórze, przysadka, pień i rdzeń). Prawy: przekrój czołowy (jądra podstawy, wzgórze, hipokamp). Obszary ze strzałką › otwierają synapsę.",
+    "lancuch": "Ten sam receptor w różnych miejscach daje różne efekty: D₂ w prążkowiu (objawy pozapiramidowe), w układzie mezolimbicznym (działanie przeciwpsychotyczne), w przysadce (hiperprolaktynemia) i w strefie chemowrażliwej (działanie przeciwwymiotne)."
+   },
+   "quiz": "W której części mózgu działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "synapsa-dopaminergiczna",
+   "poziom": 3,
+   "rodzice": [
+    "mozg"
+   ],
+   "tytul": "Synapsa dopaminergiczna",
+   "krotko": "Synapsa DA",
+   "svg": "svg/synapsa-dopaminergiczna.svg",
+   "intro": {
+    "h": "Choroba Parkinsona, psychozy, ADHD",
+    "p": "Kliknij enzym, transporter albo receptor synapsy dopaminergicznej.",
+    "lancuch": "Tyrozyna → L-DOPA (hydroksylaza tyrozyny) → dopamina (dekarboksylaza DOPA) → pęcherzyk (VMAT2) → receptory D₁ i D₂ → koniec działania: wychwyt (DAT), rozkład (MAO-B, COMT). Parkinson: dodajemy DA (lewodopa + karbidopa) lub hamujemy jej rozkład. Psychoza: blokujemy D₂."
+   },
+   "quiz": "Gdzie w synapsie dopaminergicznej działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "synapsa-serotoninergiczna",
+   "poziom": 3,
+   "rodzice": [
+    "mozg"
+   ],
+   "tytul": "Synapsa serotoninergiczna",
+   "krotko": "Synapsa 5-HT",
+   "svg": "svg/synapsa-serotoninergiczna.svg",
+   "intro": {
+    "h": "Depresja, lęk, wymioty",
+    "p": "Kliknij element synapsy serotoninergicznej.",
+    "lancuch": "Tryptofan → 5-HTP (hydroksylaza tryptofanu) → serotonina (AADC) → pęcherzyk (VMAT2) → receptory 5-HT (5-HT₃ to kanał jonowy, reszta to GPCR) → koniec działania: wychwyt (SERT, cel SSRI) i rozkład (MAO-A). SSRI + IMAO = ryzyko zespołu serotoninowego."
+   },
+   "quiz": "Gdzie w synapsie serotoninergicznej działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "synapsa-gaba",
+   "poziom": 3,
+   "rodzice": [
+    "mozg"
+   ],
+   "tytul": "Synapsa GABA-ergiczna",
+   "krotko": "Synapsa GABA",
+   "svg": "svg/synapsa-gaba.svg",
+   "intro": {
+    "h": "Padaczka, lęk, sen, znieczulenie",
+    "p": "Kliknij kanał, transporter, enzym albo receptor. Tu są też cele leków przeciwpadaczkowych na zakończeniu presynaptycznym.",
+    "lancuch": "Glutaminian → GABA (GAD) → pęcherzyk (SV2A: lewetyracetam) → receptor GABA-A (kanał Cl⁻: benzodiazepiny ↑częstość, barbiturany ↑czas otwarcia) i GABA-B (baklofen) → koniec: wychwyt (GAT-1: tiagabina), rozkład (transaminaza GABA: wigabatryna). Presynaptycznie hamujemy pobudzenie: kanał Na⁺ i Ca²⁺ (α₂δ)."
+   },
+   "quiz": "Gdzie w synapsie GABA-ergicznej działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "zoladek",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Żołądek · błona śluzowa i komórki gruczołów",
+   "krotko": "Żołądek",
+   "svg": "svg/zoladek.svg",
+   "intro": {
+    "h": "Kwas solny i ochrona śluzówki",
+    "p": "Od lewej: dół żołądkowy z nabłonkiem, komórka główna, komórka okładzinowa i komórka śluzowa. Kliknij komórkę albo jej część.",
+    "lancuch": "Histamina (H₂), acetylocholina (M₃) i gastryna pobudzają komórkę okładzinową → pompa protonowa wydziela H⁺ do kanalików → HCl. Prostaglandyny (EP₃) hamują wydzielanie i pobudzają śluz i HCO₃⁻. IPP blokują ostatni etap, więc działają najsilniej; NLPZ hamują COX-1 → mniej prostaglandyn → wrzody."
+   },
+   "quiz": "Gdzie w błonie śluzowej żołądka działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "jelito",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Jelito · kosmki i perystaltyka",
+   "krotko": "Jelito",
+   "svg": "svg/jelito.svg",
+   "intro": {
+    "h": "Wchłanianie, zapalenie, motoryka",
+    "p": "Kosmki jelitowe: światło, rąbek szczoteczkowy, enterocyt i blaszka właściwa. Po prawej odcinek jelita w skurczu perystaltycznym.",
+    "lancuch": "Lek w świetle (osmotyczne, wiążące, orlistat) → rąbek szczoteczkowy (α-glukozydaza, NPC1L1) → enterocyt (CYP3A4 i P-gp: pierwsze przejście) → blaszka właściwa (zapalenie w NChZJ) → mięśniówka i sploty (M₃, μ, 5-HT₄: zaparcia i biegunki)."
+   },
+   "quiz": "Gdzie w jelicie działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "watroba",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Wątroba · zrazik",
+   "krotko": "Wątroba",
+   "svg": "svg/watroba.svg",
+   "intro": {
+    "h": "Metabolizm i pierwsze przejście",
+    "p": "Zrazik wątrobowy: płytki hepatocytów, zatoki z krwią z żyły wrotnej i drogi żółciowe. Hepatocyty › otwierają komórkę.",
+    "lancuch": "Krew z jelit (żyła wrotna) → zatoki → hepatocyt: faza I (CYP450) i faza II (UGT, glutation) → metabolity do żółci lub krwi. Induktory CYP (ryfampicyna, karbamazepina) przyspieszają ten proces, inhibitory (klarytromycyna, azole) go zwalniają: stąd interakcje."
+   },
+   "quiz": "Gdzie w wątrobie działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "hepatocyt",
+   "poziom": 3,
+   "rodzice": [
+    "watroba"
+   ],
+   "tytul": "Hepatocyt",
+   "krotko": "Hepatocyt",
+   "svg": "svg/hepatocyt.svg",
+   "intro": {
+    "h": "Co robi hepatocyt z lekami i lipidami?",
+    "p": "Kliknij organellę: błonę, jądro, siateczkę gładką lub szorstką, mitochondria albo cytoplazmę.",
+    "lancuch": "Siateczka gładka: CYP450, UGT i reduktaza HMG-CoA (statyny). Siateczka szorstka: synteza czynników II, VII, IX, X (VKORC1: warfaryna) i apoB. Jądro: PPAR-α (fibraty). Cytoplazma: glutation wiąże NAPQI z paracetamolu (antidotum: acetylocysteina). Błona: receptor insulinowy, PCSK9 i receptor LDL."
+   },
+   "quiz": "Gdzie w hepatocycie działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "krzepniecie",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Krew · krzepnięcie",
+   "krotko": "Krzepnięcie",
+   "svg": "svg/krzepniecie.svg",
+   "intro": {
+    "h": "Płytki, kaskada, fibrynoliza",
+    "p": "Uszkodzone naczynie z czopem: płytki krwi, skrzep z włóknika, erytrocyty i ściana naczynia.",
+    "lancuch": "Uszkodzenie ściany → adhezja płytek (vWF) → aktywacja: TXA₂ (COX-1: ASA), ADP (P2Y₁₂: klopidogrel), trombina (PAR-1) → agregacja (GP IIb/IIIa) → kaskada: Xa → trombina → włóknik (heparyny przez antytrombinę, NOAC bezpośrednio) → fibrynoliza: plazminogen → plazmina (alteplaza; kwas traneksamowy ją hamuje)."
+   },
+   "quiz": "Gdzie w hemostazie działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "sciana-naczynia",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Naczynie · warstwy ściany",
+   "krotko": "Ściana naczynia",
+   "svg": "svg/sciana-naczynia.svg",
+   "intro": {
+    "h": "Skurcz i rozkurcz naczyń",
+    "p": "Warstwy tętnicy rozsunięte od góry: śródbłonek, błona wewnętrzna z blaszką sprężystą, mięśnie gładkie, przydanka z nerwami.",
+    "lancuch": "Śródbłonek wytwarza NO (bradykinina, ACh) → sGC w mięśniu gładkim → cGMP → rozkurcz (azotany, PDE5). Skurcz: Ca²⁺ przez kanały L (blokery kanału Ca), angiotensyna II (AT₁; ACE w śródbłonku), endotelina (ETA), NA z nerwów przydanki (α₁)."
+   },
+   "quiz": "Gdzie w ścianie naczynia działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "pluca",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Płuca · oskrzele i pęcherzyki",
+   "krotko": "Płuca",
+   "svg": "svg/pluca.svg",
+   "intro": {
+    "h": "Astma, POChP, nadciśnienie płucne",
+    "p": "Od lewej: zdrowe oskrzele, oskrzele w zapaleniu, oskrzelik z pęcherzykami i naczyniami.",
+    "lancuch": "Skurcz oskrzela: M₃ (ACh), leukotrieny (CysLT₁) → rozkurcz: β₂-mimetyki, cholinolityki, PDE. Zapalenie: GKS, przeciwciała anty-IgE i anty-IL-5. Pęcherzyki: surfaktant, włóknienie (pirfenidon, nintedanib). Naczynia płucne: endotelina, prostacyklina, NO/PDE5."
+   },
+   "quiz": "Gdzie w płucach działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "trzustka",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Trzustka · wyspa Langerhansa",
+   "krotko": "Trzustka",
+   "svg": "svg/trzustka.svg",
+   "intro": {
+    "h": "Insulina i leki przeciwcukrzycowe",
+    "p": "Środek: wyspa Langerhansa z komórkami β i naczyniami. Dookoła: pęcherzyki części zewnątrzwydzielniczej.",
+    "lancuch": "Glukoza → ATP w komórce β → zamknięcie kanału K-ATP → depolaryzacja → Ca²⁺ → wydzielanie insuliny. Pochodne sulfonylomocznika i glinidy zamykają K-ATP bez glukozy (ryzyko hipoglikemii). GLP-1 wzmacnia wydzielanie zależne od glukozy; DPP-4 rozkłada GLP-1, więc gliptyny przedłużają jego działanie."
+   },
+   "quiz": "Gdzie w trzustce działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "plytka-nm",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Płytka nerwowo-mięśniowa",
+   "krotko": "Płytka n-m",
+   "svg": "svg/plytka-nm.svg",
+   "intro": {
+    "h": "Zwiotczenie i odwrócenie blokady",
+    "p": "Zakończenie nerwu ruchowego z pęcherzykami ACh, szczelina i włókno mięśniowe z fałdami błony.",
+    "lancuch": "Impuls → Ca²⁺ → egzocytoza ACh (SNAP-25, synaptobrewina: toksyna botulinowa) → receptor Nm → depolaryzacja → RyR1 → Ca²⁺ → skurcz. AChE rozkłada ACh: neostygmina ją hamuje i odwraca blok niedepolaryzujący; sugammadeks wiąże rokuronium. Dantrolen blokuje RyR1 (hipertermia złośliwa)."
+   },
+   "quiz": "Gdzie w płytce nerwowo-mięśniowej działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "skora",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Skóra",
+   "krotko": "Skóra",
+   "svg": "svg/skora.svg",
+   "intro": {
+    "h": "Leki skórne i świąd",
+    "p": "Przekrój skóry: naskórek, skóra właściwa z mastocytem, naczynia i tkanka podskórna.",
+    "lancuch": "Naskórek: retinoidy (RAR), analogi wit. D (łuszczyca), antyseptyki. Skóra właściwa: GKS miejscowe, leki biologiczne (IL-23, IL-4/13). Mastocyt: histamina → H₁ (pokrzywka, świąd) → leki przeciwhistaminowe. Tkanka podskórna: miejsce wstrzyknięć insuliny; adipocyty (PPAR-γ)."
+   },
+   "quiz": "Gdzie w skórze działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "odpornosc",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Układ odpornościowy · komórki",
+   "krotko": "Odporność",
+   "svg": "svg/odpornosc.svg",
+   "intro": {
+    "h": "Immunosupresja i leki biologiczne",
+    "p": "Komórki: macierzysta szpiku, neutrofil, makrofag, limfocyty T i B, komórka dendrytyczna.",
+    "lancuch": "Komórka dendrytyczna prezentuje antygen (CD80/86: abatacept) → limfocyt T: kalcyneuryna (cyklosporyna, takrolimus) → IL-2 → mTOR (syrolimus) → proliferacja (MMF, azatiopryna, metotreksat) → makrofagi: TNF-α, IL-1, IL-6 (leki biologiczne) → limfocyt B: przeciwciała (CD20: rytuksymab)."
+   },
+   "quiz": "Na którą komórkę odpornościową działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "oko",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Oko",
+   "krotko": "Oko",
+   "svg": "svg/oko.svg",
+   "intro": {
+    "h": "Źrenica i jaskra",
+    "p": "Po lewej: gałka oczna z siatkówką. Po prawej: odcinek przedni (tęczówka, ciało rzęskowe, przepływ cieczy wodnistej).",
+    "lancuch": "Ciało rzęskowe wytwarza ciecz (β-blokery, α₂, inhibitory anhydrazy węglanowej zmniejszają produkcję) → ciecz płynie przez źrenicę → odpływ kątem przesączania (pilokarpina) i drogą naczyniówkowo-twardówkową (latanoprost). Tęczówka: M₃ zwęża, α₁ rozszerza źrenicę."
+   },
+   "quiz": "Gdzie w oku działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  },
+  {
+   "id": "kosc",
+   "poziom": 2,
+   "rodzice": [
+    "cialo"
+   ],
+   "tytul": "Kość i staw",
+   "krotko": "Kość i staw",
+   "svg": "svg/kosc.svg",
+   "intro": {
+    "h": "Osteoporoza, RZS, dna",
+    "p": "Po lewej staw zdrowy: kość, chrząstka, jama stawowa. Po prawej staw w reumatoidalnym zapaleniu stawów.",
+    "lancuch": "Osteoklast resorbuje kość (RANKL: denozumab; bisfosfoniany wiążą hydroksyapatyt i hamują syntazę FPP) → osteoblast odbudowuje (PTH: teryparatyd, sklerostyna: romosozumab). Dla stomatologa: MRONJ po bisfosfonianach i denozumabie. RZS: metotreksat, anty-TNF, JAK. Dna: kolchicyna, allopurynol."
+   },
+   "quiz": "Gdzie w kości lub stawie działa {lek}?",
+   "atrybucja": "Ilustracja bazowa: <a href=\"https://smart.servier.com\" target=\"_blank\" rel=\"noopener\">Servier Medical Art</a> (Servier), licencja <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Zmiany: wycięcie, kompozycja, warstwy interaktywne i podpisy."
+  }
+ ],
+ "tkanki": {
+  "tk-szkliwo": {
+   "n": "szkliwo",
+   "e": "Fluor działa głównie miejscowo: na powierzchni szkliwa tworzy fluorek wapnia (rezerwuar F⁻) i fluorohydroksyapatyt, hamuje demineralizację i wspiera remineralizację, a w płytce hamuje enolazę bakterii → profilaktyka próchnicy. Nadmiar fluoru w okresie mineralizacji (do ok. 8. r.ż.) daje fluorozę szkliwa. Chlorheksydyna i chlorek cetylopirydyniowy barwią szkliwo z zewnątrz (brunatny osad, nasilany przez herbatę, kawę, wino) – przebarwienie usuwalne profesjonalnym oczyszczaniem. Tetracykliny wbudowują się głównie w zębinę (zob. zębina), mogą też dać hipoplazję szkliwa.",
+   "leki": [
+    "fluor",
+    "chlorheksydyna",
+    "chlorek-cetylopirydyniowy"
+   ]
+  },
+  "tk-zebina": {
+   "n": "zębina",
+   "e": "Tetracykliny chelatują wapń i wbudowują się w mineralizującą się zębinę (w mniejszym stopniu w szkliwo, może wystąpić hipoplazja szkliwa) → trwałe przebarwienia wewnątrzpochodne: początkowo żółte, z czasem pod wpływem światła brunatnoszare. Ryzyko od II trymestru ciąży do ok. 8. r.ż., dlatego tetracyklin nie stosuje się w ciąży i u dzieci < 8 lat; krótką kurację doksycykliną (słabiej wiąże wapń) uznaje się za bezpieczną. Minocyklina może przebarwiać zęby (niebieskoszaro) także u dorosłych.",
+   "leki": [
+    "demeklocyklina",
+    "doksycyklina",
+    "minocyklina",
+    "oksytetracyklina",
+    "tetracyklina",
+    "tetracykliny"
+   ]
+  },
+  "tk-miazga": {
+   "n": "miazga i nerw",
+   "e": "Leki miejscowo znieczulające przenikają przez błonę aksonu w postaci niezjonizowanej zasady, a od strony cytoplazmy blokują (w postaci kationu) kanały sodowe bramkowane napięciem (NaV) → brak potencjału czynnościowego; najpierw wypadają cienkie włókna bólowe. W ropniu i ostrym zapaleniu miazgi kwaśne środowisko zwiększa frakcję zjonizowaną leku (słaba zasada), mniej leku wnika do nerwu → słabsze znieczulenie. Wazokonstryktor (adrenalina, felipresyna) zmniejsza wchłanianie do krwi → dłuższe działanie, mniejsza toksyczność ogólna i mniejsze krwawienie w polu zabiegowym.",
+   "leki": [
+    "artykaina",
+    "lidokaina",
+    "mepiwakaina",
+    "prylokaina",
+    "bupiwakaina",
+    "lewobupiwakaina",
+    "ropiwakaina",
+    "prokaina",
+    "chloroprokaina",
+    "adrenalina-w-znieczuleniu-miejscowym",
+    "felipresyna"
+   ]
+  },
+  "tk-naczynia": {
+   "n": "naczynia: krwawienie po zabiegu",
+   "e": "Krwawienie po ekstrakcji nasilają: leki przeciwkrzepliwe (VKA, DOAC, heparyny i fondaparynuks), przeciwpłytkowe (ASA, inhibitory P2Y₁₂, dipirydamol), NLPZ (odwracalnie hamują COX-1 płytek), SSRI/SNRI (płytki tracą serotoninę; zwłaszcza z NLPZ lub ASA), kwas walproinowy; u chorego na VKA także leki podnoszące INR (metronidazol, flukonazol, mikonazol, kotrymoksazol). Prostej ekstrakcji zwykle nie poprzedza się odstawieniem leku: przy VKA sprawdza się INR (< 4), przy DOAC pomija się dawkę poranną lub przyjmuje lek po zabiegu; stosuje się hemostazę miejscową (szwy, opatrunek, płukanie kwasem traneksamowym). U chorych z łagodną hemofilią A lub vWD typu 1 – desmopresyna z antyfibrynolitykiem; w małopłytkowości w chorobie wątroby – awatrombopag/lusutrombopag przed zabiegiem.",
+   "leki": [
+    "acenokumarol",
+    "apiksaban",
+    "awatrombopag",
+    "cytalopram",
+    "dabigatran",
+    "diklofenak",
+    "dipirydamol",
+    "duloksetyna",
+    "edoksaban",
+    "escytalopram",
+    "flukonazol",
+    "fluoksetyna",
+    "fluwoksamina",
+    "gingkolidy",
+    "indometacyna",
+    "ketoprofen",
+    "ketorolak",
+    "klopidogrel",
+    "kotrymoksazol",
+    "kwas-acetylosalicylowy",
+    "kwas-traneksamowy",
+    "kwasy-omega-3",
+    "lusutrombopag",
+    "metronidazol",
+    "milnacypran",
+    "naproksen",
+    "piroksykam",
+    "prasugrel",
+    "rywaroksaban",
+    "sertralina",
+    "tokoferol",
+    "tykagrelor",
+    "tyklopidyna",
+    "warfaryna",
+    "wenlafaksyna",
+    "heparyna-niefrakcjonowana",
+    "enoksaparyna",
+    "dalteparyna",
+    "nadroparyna",
+    "fondaparynuks",
+    "ibuprofen",
+    "paroksetyna",
+    "mikonazol",
+    "kwas-walproinowy",
+    "desmopresyna",
+    "kwas-epsilon-aminokapronowy",
+    "kwas-aminometylobenzoesowy"
+   ]
+  },
+  "tk-dziaslo": {
+   "n": "dziąsło i przyzębie",
+   "e": "Polekowy przerost dziąseł: fenytoina, cyklosporyna i blokery kanałów wapniowych (najczęściej nifedypina, rzadziej amlodypina, diltiazem, werapamil); połączenie cyklosporyny z nifedypiną nasila przerost. Nasila go płytka nazębna, więc podstawą jest higiena i kontrola periodontologiczna; w razie potrzeby zamiana leku (np. takrolimus zamiast cyklosporyny) lub gingiwektomia.",
+   "leki": [
+    "amlodypina",
+    "cyklosporyna",
+    "diltiazem",
+    "fenytoina",
+    "nifedypina",
+    "werapamil"
+   ]
+  },
+  "tk-kosc": {
+   "n": "kość wyrostka zębodołowego",
+   "e": "MRONJ: martwica kości szczęk związana z lekami antyresorpcyjnymi (bisfosfoniany – największe ryzyko przy dużych dawkach i.v. w onkologii, np. zoledronian; denozumab; opisywana także po romosozumabie) i antyangiogennymi. Ryzyko w osteoporozie jest małe, rośnie z czasem leczenia. Przed leczeniem sanacja jamy ustnej; w trakcie zabiegi możliwie mało urazowe z kontrolą gojenia. Bisfosfoniany pozostają w kości latami, działanie denozumabu ustępuje po ok. 6 miesiącach.",
+   "leki": [
+    "denozumab",
+    "kwas-alendronowy",
+    "kwas-etydronowy",
+    "kwas-ibandronowy",
+    "kwas-klodronowy",
+    "kwas-pamidronowy",
+    "kwas-ryzedronowy",
+    "kwas-tyludronowy",
+    "kwas-zoledronowy",
+    "romosozumab"
+   ]
+  },
+  "tk-sluzowka": {
+   "n": "błona śluzowa jamy ustnej",
+   "e": "Suchość (kserostomia) daje działanie antycholinergiczne: cholinolityki (także LAMA i leki na pęcherz nadreaktywny), TLPD, leki przeciwhistaminowe I generacji, fenotiazyny i część innych neuroleptyków; także agoniści α₂ (klonidyna, moksonidyna), sympatykomimetyki i wziewne β₂-mimetyki. Kserostomia sprzyja próchnicy szyjek, kandydozie i gorszej retencji protez (leczenie: pilokarpina, gdy ślinianki zachowane). Kandydozie sprzyjają wziewne i ogólne glikokortykosteroidy oraz antybiotyki szerokowidmowe; leczy się ją miejscowo nystatyną, natamycyną, azolami (mikonazol – nie przy warfarynie) lub flukonazolem. Owrzodzenia i zapalenie śluzówki: metotreksat i inne cytostatyki, nikorandyl, penicylamina, sole złota, proguanil; nagłe owrzodzenia z gorączką u chorego na metamizolu, tiamazolu lub propylotiouracylu sugerują agranulocytozę. Przebarwienia: chlorochina/hydroksychlorochina (szaroniebieskie, podniebienie), chlorheksydyna (brunatne, zewnętrzne). Benzokaina i tetrakaina znieczulają powierzchniowo śluzówkę.",
+   "leki": [
+    "aklidynium",
+    "amfepramon",
+    "amitryptylina",
+    "amoksycylina",
+    "amoksycylina-z-klawulanianem",
+    "antazolina",
+    "atropina",
+    "beklometazon",
+    "benzatropina",
+    "biperyden",
+    "budezonid",
+    "bupropion",
+    "bupropion-z-naltreksonem",
+    "butylobromek-hioscyny",
+    "chinidyna",
+    "chlorpromazyna",
+    "chlorprotyksen",
+    "cyklezonid",
+    "cyklizyna",
+    "cyklobenzapryna",
+    "cynaryzyna",
+    "cyproheptadyna",
+    "darifenacyna",
+    "deksamfetamina",
+    "dezypramina",
+    "difenhydramina",
+    "dimenhydrynat",
+    "doksepina",
+    "doksycyklina",
+    "doksylamina",
+    "dronabinol",
+    "duloksetyna",
+    "dyzopiramid",
+    "fenoterol",
+    "fentermina",
+    "flukonazol",
+    "flutykazon",
+    "formoterol",
+    "glikokortykosteroidy",
+    "glikopironium",
+    "guanfacyna",
+    "hioscyna",
+    "hydroksyzyna",
+    "imipramina",
+    "indakaterol",
+    "ipratropium",
+    "izotretynoina",
+    "ketotyfen",
+    "klemastyna",
+    "klindamycyna",
+    "klomipramina",
+    "klonidyna",
+    "klotrymazol",
+    "lewomepromazyna",
+    "metamizol",
+    "metotreksat",
+    "metyldopa",
+    "metylfenidat",
+    "metyloprednizolon",
+    "mikonazol",
+    "moksonidyna",
+    "mometazon",
+    "nabilon",
+    "natamycyna",
+    "nefopam",
+    "nikorandyl",
+    "nortryptylina",
+    "nystatyna",
+    "oksybutynina",
+    "oksytetracyklina",
+    "oksytropium",
+    "olanzapina",
+    "olodaterol",
+    "opipramol",
+    "paroksetyna",
+    "penicylamina",
+    "pilokarpina",
+    "pirenzepina",
+    "prednizolon",
+    "prednizon",
+    "proguanil",
+    "promazyna",
+    "prometazyna",
+    "propylotiouracyl",
+    "rewefenacyna",
+    "rylmenidyna",
+    "salbutamol",
+    "salmeterol",
+    "skopolamina",
+    "solifenacyna",
+    "terbutalina",
+    "tetracyklina",
+    "tiamazol",
+    "tietylperazyna",
+    "tiotropium",
+    "tolterodyna",
+    "triheksyfenidyl",
+    "trimetafan",
+    "trospium",
+    "tyzanidyna",
+    "umeklidynium",
+    "wilanterol",
+    "zalcytabina",
+    "chlorheksydyna",
+    "hydroksychlorochina",
+    "chlorochina",
+    "sole-zlota",
+    "pankreatyna",
+    "benzokaina",
+    "tetrakaina"
+   ]
+  },
+  "tk-jezyk": {
+   "n": "język i smak",
+   "e": "Zaburzenia smaku (metaliczny lub gorzki posmak): metronidazol i tynidazol, klarytromycyna, terbinafina (może utrzymywać się tygodniami), kaptopryl i inne inhibitory ACE, metformina, propafenon, lit, penicylamina, sole złota, jodki, Z-leki (zopiklon, zolpidem – gorzki smak), gefapiksant, acetazolamid (smak napojów gazowanych), chlorheksydyna. Zmiany języka: czarny nalot po solach bizmutu (niegroźny, to nie grzybica), brunatne przebarwienie po chlorheksydynie, czarny włochaty język i kandydoza po długiej antybiotykoterapii, obrzęk naczynioruchowy po inhibitorach ACE, późne dyskinezy języka po metoklopramidzie. Gładki, piekący, zanikowy język (Huntera) to objaw niedoboru B₁₂, folianów, B₂, B₆ – leczy się go suplementacją.",
+   "leki": [
+    "alacepryl",
+    "azelastyna",
+    "benazepryl",
+    "chinapryl",
+    "chlorheksydyna",
+    "cyjanokobalamina",
+    "cylazapryl",
+    "dokuzynian-sodu",
+    "eszopiklon",
+    "fozynopryl",
+    "gefapiksant",
+    "jodek-potasu",
+    "kaptopryl",
+    "klarytromycyna",
+    "kwas-foliowy",
+    "maribawir",
+    "metformina",
+    "metoklopramid",
+    "metronidazol",
+    "moweltypryl",
+    "nirmatrelwir",
+    "penicylamina",
+    "peryndopryl",
+    "pirydoksyna",
+    "propafenon",
+    "ramipryl",
+    "ryboflawina",
+    "sole-bizmutu",
+    "sole-zlota",
+    "telawancyna",
+    "terbinafina",
+    "trandolapryl",
+    "tynidazol",
+    "zaleplon",
+    "zolpidem",
+    "zopiklon",
+    "sole-litu",
+    "acetazolamid"
+   ]
+  }
+ }
+}

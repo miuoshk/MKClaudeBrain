@@ -1,0 +1,173 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-138",
+      "text": "Bakterie należące do rodzaju Veillonella są bezwzględnie beztlenowymi Gram-ujemnymi ziarenkowcami, często izolowanymi z jamy ustnej. Najczęściej spotykanym gatunkiem jest Veillonella parvula. Cechą charakterystyczną tego gatunku jest:",
+      "options": [
+        "wytwarzanie czynnika X",
+        "wytwarzanie czynnika indukującego epiteliotoksynę",
+        "przekształcanie kwasu mlekowego do kwasów: octowego i propionowego",
+        "przekształcanie kwasu pirogronowego do acetylo-CoA",
+        "przekształcanie kwasu mlekowego do kwasu akrylowego"
+      ],
+      "correct": "c",
+      "explanation": "Powtórka z 2022 (Q66) i 2023 (Q19) — ***Veillonella*** to **”uliczny śmieciarz”** jamy ustnej, fermentuje **kwas mlekowy** (produkowany przez *S. mutans*, *Lactobacillus*) do **kwasów: octowego i propionowego** + CO2 + H2. Metabolizm odbywa się przez **szlak metylomalonyl-CoA / sukcynian** (klasyczna fermentacja propionianowa). Sumarycznie: **redukcja najsilniejszego kariogennego kwasu** → potencjalna funkcja **anty-kariogenne** w biofilmie. Pułapki: **(A) czynnik X (hemina)** — produkuje gospodarz (z hemu), nie *Veillonella*; potrzebne dla *Haemophilus* (Q106). **(B) epiteliotoksyna** — niespecyficzny czynnik. **(D) pirogronian → acetylo-CoA** — ogólny szlak fermentacji glukozy w cyklu Krebsa, nie specyficzny dla *Veillonella* (która nie fermentuje glukozy w ogóle!). **(E) kwas akrylowy** — atypowy produkt, brak znaczenia klinicznego. Klucz: *Veillonella = lactate → acetate + propionate*."
+    },
+    {
+      "id": "mju-zal-139",
+      "text": "Do hodowli Bordetella pertussis najczęściej stosuje się:",
+      "options": [
+        "agar z mąką kukurydzianą",
+        "podłoże Robron",
+        "podłoże Bordeta-Gengou",
+        "podłoże Bairda-Parkera",
+        "bulion z żółcią"
+      ],
+      "correct": "c",
+      "explanation": "***Bordetella pertussis*** (krztusiec, *whooping cough*) — Gram(-) pałeczka, niezwykle wymagająca w hodowli. **Podłoże Bordet-Gengou** (1906) to klasyk — zawiera **ekstrakt ziemniaków + glicerol + krew baranią/króliczą + sole + agar**, niskie pH ~6,8. Kolonie *B. pertussis* rosną wolno (3-7 dni), drobne, błyszczące, *mercury-droplet appearance*. Klinicznie: diagnostyka rzadko hodowlana dzisiaj (bardzo wymagająca) — głównie **PCR z wymazu nosogardłowego** + serologia (anty-PT IgG). Pułapki: **(A) mąka kukurydziana** — *Candida albicans* (test germ tube i chlamydospor). **(B) Robron** — nazwa nietypowa, prawdopodobnie nieistniejąca pożywka standardowa. **(D) Baird-Parker** — gronkowce (selektor dla *S. aureus*, redukcja telluru → czarne kolonie). **(E) bulion z żółcią** — test selektywny dla *Streptococcus pneumoniae* lub *Salmonella* (bile broth)."
+    },
+    {
+      "id": "mju-zal-140",
+      "text": "Bakterie te rosną w atmosferze tlenu z dodatkiem 5-10% CO2. Na agarze z krwią rosną w postaci białych, przejrzystych kolonii nie powodując hemolizy. Wewnętrzna struktura kolonii przypomina kształtem gwiazdę. Powyższy opis dotyczy:",
+      "options": [
+        "Haemophilus influenzae",
+        "Capnocytophaga gingivalis",
+        "Eikenella corrodens",
+        "Aggregatibacter actinomycetemcomitans",
+        "Bordetella pertussis"
+      ],
+      "correct": "d",
+      "explanation": "***Aggregatibacter actinomycetemcomitans*** — patognomoniczna **”gwiazda” w kolonii** (*star-shaped center*, *„dental burr"*) — Gram(-) pałeczka kapnofilna z charakterystycznym wzorem wzrostu, gdzie wewnątrz kolonii widoczne są radialne ”promienie” jak gwiazda (mikroskopowo). Dodatkowo: **kapnofil** (5-10% CO2) ✓, **brak hemolizy** ✓, kolonie **przejrzyste/białe**. Klinicznie: kluczowy patogen **dziecięcego/agresywnego periodontitis** (Q25 z 2023, Q112 — leukotoksyna niszczy neutrofile). Pułapki: **(A) Haemophilus influenzae** — kapnofil ✓, ale nie ma struktury gwiazdy; preferuje agar **czekoladowy**, nie krwawy. **(B) Capnocytophaga gingivalis** — *„capno"* = kapnofilna, ale tworzy **rozpełzające się** kolonie (*gliding motility*). **(C) Eikenella corrodens** — *corroding* = **wżerająca się** w agar (kolonie z zagłębieniami — Q125), inny obraz. **(E) Bordetella pertussis** — *„mercury droplet"*, nie gwiazda. Klucz: gwiazda w środku kolonii = ***AA***."
+    },
+    {
+      "id": "mju-zal-141",
+      "text": "Wskaż twierdzenie nieprawdziwe dotyczące Haemophilus spp.:",
+      "options": [
+        "niektóre gatunki mogą powodować chorobę przenoszoną drogą płciową",
+        "niektóre gatunki są otoczkowe",
+        "większość gatunków Haemophilus spp. posiada otoczkę",
+        "wytwarzają przetrwalniki",
+        "barwią się Gram-ujemnie i są nieruchliwe"
+      ],
+      "correct": "d",
+      "explanation": "***Haemophilus spp.*** **NIE wytwarza przetrwalników** — to Gram(-) pałeczki, a przetrwalniki są domeną tylko **dwóch rodzajów Gram-DODATNICH**: ***Bacillus*** (tlenowe — wąglik, *B. cereus*, *B. subtilis*) i ***Clostridium*** (beztlenowe — tężec, botulizm, *C. difficile*). Stąd opcja **D = NIEPRAWDA** = odpowiedź pytania. Pozostałe stwierdzenia prawdziwe: **(A)** *choroba STD* — ***Haemophilus ducreyi*** wywołuje **wrzód miękki** (*chancroid*, *ulcus molle*) — owrzodzenia narządów płciowych. **(B)** *niektóre gatunki otoczkowe* — *H. influenzae* typ b (Hib) ma otoczkę polirybityl-fosfanową (PRP) — cel szczepionki dla dzieci! **(C)** *większość ma otoczkę* — to słabsze stwierdzenie; *H. influenzae* dzieli się na otoczkowe (a-f, w tym Hib) i nieotoczkowe (NTHi, częstsze w dorosłych). **(E)** Gram(-), nieruchliwe ✓. Klucz: tylko *Bacillus* i *Clostridium* mają przetrwalniki — reszta NIE."
+    },
+    {
+      "id": "mju-zal-142",
+      "text": "Proces tyndalizacji:",
+      "options": [
+        "został zaprojektowany do skutecznej inaktywacji wirusów",
+        "służy do oceny zawiesiny bakteryjnej",
+        "wykorzystuje możliwość kiełkowania przetrwalników bakteryjnych w optymalnych warunkach środowiska",
+        "polega tylko na trzykrotnym podgrzaniu pożywki bakteryjnej w temperaturze około 80°C",
+        "polega na jednorazowym dwugodzinnym podgrzaniu roztworu do temperatury 80°C"
+      ],
+      "correct": "c",
+      "explanation": "**Tyndalizacja** (*fractional sterilization*, Tyndall 1875) — **frakcjonowane ogrzewanie z przerwami** w temperaturze poniżej wrzenia (60-100°C, np. **80-100°C przez 30 min**), powtarzane **3 razy w odstępach 24h**. **Mechanizm — to klucz**: pierwsze ogrzewanie zabija **formy wegetatywne**; przerwa daje czas **przetrwalnikom na wykiełkowanie** w optymalnych warunkach (T pokojowa, wilgotność, składniki odżywcze pożywki) → formy wegetatywne po kiełkowaniu; kolejne ogrzewania zabijają te nowo wykiełkowane bakterie. Stąd **C** — *wykorzystuje kiełkowanie przetrwalników* to istota metody. Pułapki: **(A)** *wirusy* — tyndalizacja głównie eliminuje bakterie/spory, nie wirusy. **(B)** *ocena zawiesiny* — to coś innego (np. McFarland, OD600), nie tyndalizacja. **(D)** *„tylko trzykrotne"* — niekompletne, brak wzmianki o **przerwach** (kluczowych). **(E)** *jednorazowe ogrzewanie* — to **pasteryzacja**, nie tyndalizacja. Klucz: tyndalizacja = **3 × ogrzewanie + 2 × przerwa**."
+    },
+    {
+      "id": "mju-zal-143",
+      "text": "Skuteczny proces mycia zanieczyszczonych narzędzi chirurgicznych przed ich sterylizacją polega na:",
+      "options": [
+        "umieszczeniu ich w 96% alkoholu etylowym",
+        "umieszczeniu ich we wrzącej wodzie",
+        "umieszczeniu ich w 90% izopropanolu",
+        "zastosowaniu zimnych wodnych roztworów myjących",
+        "zastosowaniu przed właściwym procesem mycia inkubacji w suszarce w temperaturze 180°C"
+      ],
+      "correct": "d",
+      "explanation": "**Mycie przed sterylizacją** to fundamentalny krok dekontaminacji (Q4 z 2023) — używa się **ZIMNYCH wodnych roztworów myjących** z **enzymami proteolitycznymi** (proteazy, lipazy) i **detergentami** (środki powierzchniowo-czynne, *surfactants*). Kluczowe: **temperatura <40°C** — wysoka temperatura **denaturuje białka** (krew, ślinę, tkanki) → trwale przyklejają się do powierzchni narzędzi, niemożliwe do usunięcia. Stąd zasada: ”nigdy gorąca woda na świeże białka”. Pułapki: **(A, C) alkohole** — denaturują i utrwalają białka, nie myją. **(B) wrząca woda** — fatalne (białka się przykleją na zawsze; klinika: krew zaschnięta na wiertłach → nieusuwalna). **(E) 180°C suszarka** — to sterylizacja sucha (Q3/2023), nie mycie. Klucz kliniczny: **zimne, enzymatyczne, ultradźwiękowe mycie** → potem dezynfekcja → potem sterylizacja. Sekwencja jest święta."
+    },
+    {
+      "id": "mju-zal-144",
+      "text": "Sterylizacja to:",
+      "options": [
+        "monitorowany proces skutecznej inaktywacji drobnoustrojów",
+        "proces wykorzystujący tylko parę wodną nasyconą o temperaturze 121°C",
+        "proces dekantacji w ciśnieniu atmosferycznym",
+        "ogrzewanie narzędzi w temperaturze 80°C",
+        "proces polewania ran roztworem dezynfekującym"
+      ],
+      "correct": "a",
+      "explanation": "**Sterylizacja** — definicja ogólna: ***monitorowany* proces *skutecznej* inaktywacji drobnoustrojów** (wszystkich form życia, w tym **przetrwalników**). To kluczowe odróżnienie od **dezynfekcji** (formy wegetatywne, nie przetrwalniki). Wymogi: **(1) monitorowany** — kontrola fizyczna (wydruki cyklu), chemiczna (wskaźniki, Bowie-Dick), biologiczna (spory *G. stearothermophilus*); **(2) skuteczny** — *Sterility Assurance Level (SAL) 10⁻⁶* (1 na milion produktów może zawierać żywą bakterię). Stąd **A** = uniwersalna definicja. Pułapki: **(B)** *tylko para 121°C* — za wąskie; sterylizacja może być parowa (121/134°C), suchym ciepłem (160-180°C), tlenkiem etylenu, plazmą, radiacją γ, filtracją (Q3/2023, Q22/2022). **(C)** *dekantacja* — to po prostu zlewanie cieczy, nie sterylizacja. **(D) 80°C** — to *pasteryzacja*, niewystarczająca dla przetrwalników. **(E)** *polewanie ran* — to antyseptyka."
+    },
+    {
+      "id": "mju-zal-145",
+      "text": "Aseptyka to:",
+      "options": [
+        "oczyszczenie rany z zastosowaniem roztworu dezynfekującego",
+        "tworzenie barier między strefą skażoną i nieskażoną",
+        "inaktywacja drobnoustrojów w odpadach szpitalnych",
+        "niszczenie drobnoustrojów w zakażonym organizmie",
+        "określenie opisujące proces niszczenia drobnoustrojów w sepsie"
+      ],
+      "correct": "b",
+      "explanation": "**Aseptyka** (*a-septicus* = bez septyki, bez gnicia) = **postępowanie zapobiegawcze** — tworzenie i utrzymywanie środowiska **wolnego od drobnoustrojów**: **bariery sterylne**, jednorazowe rękawiczki, maski, fartuchy, sterylne pola operacyjne, *no-touch technique*. To podejście **proaktywne** — zapobiega kontaminacji *zanim do niej dojdzie*. Vs **Antyseptyka** = **postępowanie reaktywne** na zakażonej tkance/ranie (alkohol, jodyna, chlorheksydyna na skórze, błonach). Vs **Dezynfekcja** = inaktywacja drobnoustrojów na powierzchniach martwych (narzędzia, podłogi). Vs **Sterylizacja** = pełna eliminacja, w tym spór (Q144). Pułapki: **(A)** *oczyszczenie rany* — to **antyseptyka** (nie aseptyka). **(C)** *odpady* — *dezynfekcja* odpadów szpitalnych (autoklawowanie odpadów medycznych). **(D)** *niszczenie w organizmie* — to **antybiotykoterapia/leczenie**. **(E)** *sepsa* — to klinika ciężkiego zakażenia, nie procedura. Klucz: aseptyka = bariery, prewencja, sterylne pole; antyseptyka = działanie na tkance."
+    },
+    {
+      "id": "mju-zal-146",
+      "text": "Inaktywację prionów na powierzchni możemy przeprowadzić stosując:",
+      "options": [
+        "wodę utlenioną",
+        "70% alkohol etylowy",
+        "96% alkohol etylowy",
+        "10% roztwór KOH",
+        "formalinę"
+      ],
+      "correct": "d",
+      "explanation": "**Priony** (PrPSc — Q46 z 2023) to **najoporniejsze czynniki zakaźne** — brak kwasu nukleinowego, struktura β-arkusza odporna na konwencjonalne metody. Standardowo używa się **silnych zasad** denaturujących białka: **NaOH 1-2M** (najczęściej) lub **KOH 1-2M** (~10% roztwór) — alkaliczna hydroliza wiązań peptydowych niszczy strukturę PrPSc. Alternatywnie: **podchloryn sodu (NaOCl) 2%** lub kombinacja **134°C × 60min + alkaliczne mycie** (Q46/2023). Stąd **D = 10% KOH** zgodnie z kluczem 2019. Pułapki: **(A) woda utleniona (H2O2)** — utleniacz, działa na komórki, ale słabo na priony (nie denaturuje β-arkusza). **(B, C) alkohole** — utrwalają priony, **nie inaktywują**! (klasyczna pułapka — alkohole działają na otoczki lipidowe, ale nie na priony). **(E) formalina** — utrwalacz histopatologiczny, **stabilizuje** PrPSc (nie inaktywuje!) — kliniczna konsekwencja: tkanki utrwalone formaliną u pacjenta z CJD pozostają zakaźne. Klucz: priony = **zasada (NaOH/KOH) lub autoklaw 134°C × 60min**, nigdy alkohol/formalina."
+    },
+    {
+      "id": "mju-zal-147",
+      "text": "W autoklawie najczęściej jako czynnik sterylizujący stosuje się:",
+      "options": [
+        "ogrzane powietrze do temperatury 121°C",
+        "przegrzaną parę wodną",
+        "mieszaninę powietrza z parą wodną",
+        "nasyconą parę wodną",
+        "wilgotne powietrze wcześniej ogrzane do temperatury 121°C"
+      ],
+      "correct": "d",
+      "explanation": "**Autoklaw** = sterylizacja **nasyconą parą wodną** pod ciśnieniem. Klucz fizyczny: **para nasycona** to para w **równowadze termodynamicznej z wodą ciekłą** w danej temperaturze — *maksymalna* gęstość pary, jaką można osiągnąć przy danym ciśnieniu. To krytyczne, bo: **(1)** kondensacja pary na zimnym narzędziu oddaje **ciepło utajone** (~2260 kJ/kg) — błyskawiczne ogrzanie do T pary; **(2)** woda penetruje pory, materiały, opakowania; **(3)** zwilgocenie zwiększa skuteczność denaturacji białek bakterii. Parametry: **121°C × 15-30 min** (1 atm nadciśnienia) lub **134°C × 3-7 min** (2 atm nadciśnienia). Pułapki: **(A) ogrzane powietrze 121°C** — to opis **sterylizacji suchej** (ale w niższej T niż klasyczne 160-180°C, więc tu absurd). **(B) para przegrzana** (*superheated steam*) — *paradoksalnie* **gorzej steryluje**! Przegrzana = bez kropli wody = niska gęstość, słaba penetracja, nie kondensuje na narzędziach. To dlatego autoklawy mają precyzyjny pomiar nasycenia. **(C, E)** mieszaniny i powietrze — air pockets w autoklawie to *defekt*, nie standard."
+    },
+    {
+      "id": "mju-zal-148",
+      "text": "Która z poniższych cząsteczek w procesie dezynfekcji nie pełni roli utleniacza?",
+      "options": [
+        "nadtlenek wodoru",
+        "fenol",
+        "jod",
+        "podchloryn sodu",
+        "KMnO4"
+      ],
+      "correct": "b",
+      "explanation": "**Fenol (C6H5OH)** = klasyczny **denaturant białek i lipidów** — niszczy bakterie przez **uszkodzenie błony cytoplazmatycznej** (precypituje białka, rozpuszcza fosfolipidy). NIE jest utleniaczem! Mechanizm fenolu: penetruje błonę, przerywa jej integralność, wycieka cytoplazma, śmierć komórki. Pochodne (chlorofenole, krezole) mają wyższą aktywność. Pozostałe to **klasyczne utleniacze**: **(A) H2O2** — generuje wolne rodniki (•OH, najsilniejszy utleniacz biologiczny) — utlenia tłuszcze, białka, DNA bakterii. **(C) Jod** (I2 → I- + I+) — utleniacz halogenowy, jodynuje tyrozyny w białkach. **(D) Podchloryn sodu (NaOCl)** — w wodzie tworzy **HOCl** (kwas podchlorawy, ~80× silniejszy niż OCl- — Q76 z 2022, pH-dependent activity), aktywne utlenianie. **(E) KMnO4** — nadmanganian potasu, silny utleniacz (Mn⁷⁺ → Mn²⁺), historyczne zastosowanie antyseptyczne. Klucz: fenol = denaturacja, reszta = utlenianie."
+    },
+    {
+      "id": "mju-zal-149",
+      "text": "Produkt metabolizmu bakterii w największym stopniu odpowiedzialny za demineralizację szkliwa to:",
+      "options": [
+        "kwas masłowy",
+        "kwas octowy",
+        "kwas ortofosforowy (V)",
+        "kwas mlekowy",
+        "kwas propionowy"
+      ],
+      "correct": "d",
+      "explanation": "**Kwas mlekowy** (C3H6O3) = **kluczowy demineralizator szkliwa** — produkt fermentacji **homolaktycznej** *Streptococcus mutans* i *Lactobacillus*. Cechy: **(1)** mocny kwas organiczny (pKa = 3,86 — najmocniejszy z fermentacyjnych kwasów), **(2)** rozpuszcza hydroksyapatyt (Ca10(PO4)6(OH)2) przy **pH <5,5** (krytyczna wartość Stephana), **(3)** dyfunduje przez biofilm i porowate szkliwo, **(4)** chelatuje wapń. Klasyczna **krzywa Stephana**: pobranie cukru → spadek pH w 5-10 min do nadiru ~4,5 (utrzymuje się 20-40 min) → powrót do baseline po ~60 min. Pułapki — *słabsze kwasy*: **(A) kwas masłowy** (pKa 4,82), **(B) octowy** (4,76), **(E) propionowy** (4,87) — produkty Veillonella i innych beztlenowców, ale **słabsze**, mniej kariogenne. **(C) kwas ortofosforowy** — to silny kwas mineralny (z fosforanu trójwapniowego rozpuszczonego), używany w stomatologii (37% etching), ale **NIE produkowany metabolicznie** w jamie ustnej. Klucz: laktacydoza = próchnica."
+    },
+    {
+      "id": "mju-zal-150",
+      "text": "Wskaż zdanie fałszywe dotyczące próchnicy:",
+      "options": [
+        "próchnica korzeni częściej dotyczy osób starszych niż dzieci",
+        "demineralizacja szkliwa jest procesem poprzedzającym rozwój próchnicy",
+        "w procesie próchnicy gładkich powierzchni zębów wykazano decydującą rolę Streptococcus mitis",
+        "próchnica zębów jest chorobą wywoływaną przez mikroorganizmy wchodzące w skład naturalnej flory jamy ustnej",
+        "kwaśne środowisko jamy ustnej sprzyja rozwojowi próchnicy"
+      ],
+      "correct": "c",
+      "explanation": "**Decydującą rolę w próchnicy gładkich powierzchni zębów** odgrywa ***Streptococcus mutans*** (Q128), **NIE *S. mitis***. *S. mitis* to **pionier ZDROWEJ płytki** (grupa mitis: *S. oralis*, *S. sanguinis*, *S. mitis*, *S. gordonii* — Q11 z 2023) — paciorkowce zieleniące, kwasowrażliwe, NIE produkujące glukanów. Stąd **C** to **odwrócenie prawdy** = fałszywe zdanie = odpowiedź na pytanie. Mechanizm: *S. mutans* dzięki GTF tworzy **nierozpuszczalne glukany** (mutany) z sacharozy → matryca przylegania do **gładkich powierzchni** (które bez sacharozy są niedostępne dla bakterii). Bez glukanów *S. mutans* nie kolonizuje gładkich powierzchni. Pozostałe zdania prawdziwe: **(A)** próchnica korzeni — seniorzy (Q7/2023). **(B)** demineralizacja poprzedza ubytek (faza biała → brązowa → ubytek). **(D)** próchnica = choroba komensali (*S. mutans*, *Lactobacillus* są częścią normalnej flory, tylko w warunkach dysbiozy stają się patogenne). **(E)** kwasy → demineralizacja (Q149)."
+    }
+  ]
+}

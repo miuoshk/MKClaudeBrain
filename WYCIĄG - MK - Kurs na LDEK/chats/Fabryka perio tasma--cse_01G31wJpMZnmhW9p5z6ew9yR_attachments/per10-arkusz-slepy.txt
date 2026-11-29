@@ -1,0 +1,293 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER10-001
+
+Oceń poprawność stwierdzeń dotyczących terapii śluzówkowo-dziąsłowej:
+
+1) Ortodontyczna korekta pozycji zębów należy do niechirurgicznych składowych tej terapii.
+2) Terapia śluzówkowo-dziąsłowa ogranicza się do zabiegów chirurgicznych.
+3) Do chirurgicznej części terapii zalicza się zabiegi wydłużania koron klinicznych zębów.
+4) Celem terapii śluzówkowo-dziąsłowej jest przede wszystkim poprawa estetyki uśmiechu.
+5) Deformacja śluzówkowo-dziąsłowa to odbiegająca od normy relacja między brzegiem dziąsła a brzegiem kości wyrostka.
+
+A. 4 i 5
+B. 1, 2, 3 i 5
+C. 1 i 3
+D. 1 i 5
+E. tylko 1
+
+### PER10-002
+
+Cienki muszelkowaty biotyp przyzębia różni się od grubego płaskiego tym, że:
+
+A. pasmo dziąsła skeratynizowanego jest szersze, a jego powierzchnia mniej podatna na uraz
+B. punkty styczne koron leżą w ich części dowierzchołkowej, blisko brzegu kości wyrostka
+C. blaszka przedsionkowa kości jest gruba i osłania korzenie przed dehiscencjami
+D. wąskie, trójkątne korony przesuwają punkty styczne w stronę brzegu siecznego
+E. girlandy dziąsłowe są spłaszczone, a korony zębów szerokie i kwadratowe
+
+### PER10-003
+
+Za minimalnie pożądane dla zachowania zdrowego przyzębia uznaje się szerokości:
+
+A. 0,5 mm dziąsła przyczepionego i 1 mm dziąsła skeratynizowanego
+B. 1 mm dziąsła przyczepionego i 2 mm dziąsła skeratynizowanego
+C. 1 mm dziąsła skeratynizowanego i 2 mm dziąsła przyczepionego
+D. 2 mm dziąsła przyczepionego i 3 mm dziąsła skeratynizowanego
+E. 2 mm dziąsła przyczepionego i 4 mm dziąsła skeratynizowanego
+
+### PER10-004
+
+Wskaż prawidłowe stwierdzenie dotyczące szerokości dziąsła przyczepionego:
+
+A. otrzymuje się ją, odejmując głębokość szczeliny od szerokości dziąsła skeratynizowanego
+B. otrzymuje się ją, odejmując szerokość dziąsła skeratynizowanego od głębokości szczeliny
+C. mierzy się ją sondą od brzegu dziąsła do linii śluzówkowo-dziąsłowej
+D. jej wartość ujemna świadczy o wąskim, lecz zachowanym paśmie dziąsła przyczepionego
+E. wynik ujemny oznacza, że dno szczeliny dziąsłowej leży dokoronowo od linii śluzówkowo-dziąsłowej
+
+### PER10-005
+
+Do anatomicznych czynników recesjogennych zalicza się:
+
+A. urazową technikę szczotkowania zębów i uraz zgryzowy
+B. stan zapalny dziąsła oraz piercing warg i języka
+C. cienki muszelkowaty biotyp i nieprawidłowe przyczepy wędzidełek
+D. wady zgryzu i urazową technikę szczotkowania zębów
+E. dehiscencje blaszki przedsionkowej i utrzymujący się stan zapalny dziąsła
+
+### PER10-006
+
+Która cecha odróżnia recesję typu 3 według Cairo od recesji typu 2:
+
+A. utrata przyczepu w przestrzeniach międzyzębowych jest mniejsza niż na powierzchni przedsionkowej
+B. wysokość recesji na powierzchni przedsionkowej przekracza 3 mm, co przesądza o zaliczeniu do wyższego typu
+C. połączenie szkliwno-cementowe pozostaje niewyczuwalne sondą w przestrzeniach międzyzębowych
+D. całkowite pokrycie odsłoniętego korzenia jest w niej równie przewidywalne jak w typach niższych
+E. utrata przyczepu w przestrzeniach międzyzębowych przewyższa utratę na powierzchni przedsionkowej
+
+### PER10-007
+
+Pacjentka z cienkim biotypem przyzębia ma przy zębie 45 wąską strefę dziąsła skeratynizowanego, płytki przedsionek i wędzidełko penetrujące dziąsło brzeżne, a ząb ten ma być filarem uzupełnienia protetycznego z preparacją poddziąsłową. Wskazanym postępowaniem chirurgicznym jest:
+
+A. wolny przeszczep nabłonkowo-łącznotkankowy pobrany z podniebienia
+B. dowierzchołkowe przesunięcie płata śluzówkowo-okostnowego w tej okolicy
+C. pogłębienie przedsionka bez przeszczepu zmodyfikowaną metodą Kazanjiana
+D. dokoronowe przemieszczenie płata w celu pełnego pokrycia korzenia
+E. frenulektomia metodą romboidalną bez poszerzenia strefy dziąsła
+
+### PER10-008
+
+Wskaż prawidłowe stwierdzenie dotyczące wolnego przeszczepu dziąsłowego pobieranego z podniebienia:
+
+A. odtwarza barwę i fakturę dziąsła lepiej niż przeszczepy uszypułowane z okolicy sąsiedniej
+B. po wygojeniu bywa jaśniejszy od otaczającej błony śluzowej, co pogarsza efekt estetyczny
+C. zapewnia przewidywalne pokrycie odsłoniętego korzenia niezależnie od typu recesji
+D. cechuje go mała przewidywalność poszerzenia strefy dziąsła, dlatego ustąpił miejsca przesunięciu płata
+E. nabłonek podniebienia jest cieńszy i pozbawiony warstwy ziarnistej, dlatego przeszczep obkurcza się bardziej niż dziąsło
+
+### PER10-009
+
+Przesunięcie i stabilizacja przyczepu wędzidełka w nowym miejscu, poprzedzone przecięciem lub wycięciem jego części, to istota:
+
+A. frenulotomii wykonywanej prostopadle do przebiegu wędzidełka
+B. frenuloplastyki, korzystającej z elementów frenulotomii i frenulektomii
+C. frenulektomii metodą romboidalną z pionowym zszyciem brzegów rany
+D. plastyki V-Y Dieffenbacha, w której wycięty fragment przemieszcza się dokoronowo
+E. frenulotomii języka zaopatrywanej szwami wchłanialnymi w linii poziomej
+
+### PER10-010
+
+Oceń poprawność stwierdzeń dotyczących przygotowania pacjenta do zabiegu śluzówkowo-dziąsłowego:
+
+1) Wskaźnik krwawienia ocenia się w okolicy planowanego zabiegu, a nie dla całej jamy ustnej.
+2) Tkanki wolne od stanu zapalnego zawierają więcej włókien kolagenowych, co ułatwia precyzyjną kontrolę cięć.
+3) Płytkę podniebienną zakłada się po to, by przyspieszyć unaczynienie przeszczepu w miejscu biorczym.
+4) Przy pobraniu przeszczepu z podniebienia przygotowuje się płytkę ochraniającą podniebienie twarde.
+5) Rolę takiej płytki może pełnić użytkowana przez pacjenta ortodontyczna płytka retencyjna.
+
+A. 2, 4 i 5
+B. 2, 3 i 4
+C. tylko 1
+D. 1, 4 i 5
+E. 2, 3, 4 i 5
+
+### PER10-011
+
+U pacjentki bez recesji dziąsłowych, z cienkim biotypem przyzębia, planuje się leczenie ortodontyczne i odbudowy z brzegami umieszczonymi wewnątrz szczeliny dziąsłowej. Zalecanym postępowaniem jest:
+
+A. ograniczenie się do profilaktyki i pomiarów w rytmie takim jak przy biotypie grubym
+B. odroczenie wszelkich działań do chwili pojawienia się pierwszych recesji dziąsłowych
+C. wykonanie zabiegu pokrycia korzeni w całym uzębieniu przed rozpoczęciem leczenia
+D. rozważenie zabiegu w wybranych miejscach w celu ograniczenia przyszłego ryzyka
+E. zastąpienie pomiarów dokumentacją fotograficzną łuków zębowych od strony okluzalnej
+
+### PER10-012
+
+Oceń poprawność stwierdzeń dotyczących biotypów przyzębia:
+
+1) Gruby muszelkowaty biotyp cechuje grube włókniste dziąsło przy wąskiej strefie dziąsła skeratynizowanego.
+2) Jedną ze składowych definiujących biotyp jest morfotyp kości wyrostka szczęki i części zębodołowej żuchwy.
+3) U jednego pacjenta cechy różnych biotypów mogą występować przy różnych grupach zębów.
+4) Cienki muszelkowaty biotyp uznaje się za czynnik ryzyka u pacjentów z mnogimi i zaawansowanymi recesjami.
+5) Recesje dziąsłowe spotyka się tylko u pacjentów z cienkim muszelkowatym biotypem przyzębia.
+
+A. 2 i 3
+B. 2, 3, 4 i 5
+C. 1, 2, 3 i 4
+D. 1, 2, 4 i 5
+E. tylko 5
+
+### PER10-013
+
+Oceń poprawność stwierdzeń dotyczących recesji dziąsłowej:
+
+1) Co najmniej jedno miejsce z recesją ma połowa osób w wieku co najmniej 65 lat i 88% osób w wieku od 18 do 64 lat.
+2) Recesja powstaje wskutek dokoronowej migracji brzegu dziąsła w stosunku do połączenia szkliwno-cementowego.
+3) Recesje spotyka się także w zdrowym przyzębiu, przy krwawieniu podczas sondowania poniżej 10%.
+4) Recesję traktuje się jako zmianę patologiczną, a nie morfologiczną.
+5) Odsłonięte kanaliki zębinowe kontaktują się z miazgą, dlatego często powstaje nadwrażliwość powierzchni korzenia.
+
+A. 1, 2, 3 i 5
+B. 1 i 5
+C. 3, 4 i 5
+D. 3 i 5
+E. 3 i 4
+
+### PER10-014
+
+Wskaż zakresy szerokości dziąsła skeratynizowanego przypisane biotypom przyzębia:
+
+A. cienki muszelkowaty od 2,75 do 5,44 mm, gruby od 5,09 do 6,65 mm
+B. cienki muszelkowaty od 2,75 do 5,44 mm, gruby od 7,09 do 8,65 mm
+C. cienki muszelkowaty od 3,75 do 6,44 mm, gruby od 6,09 do 7,65 mm
+D. cienki muszelkowaty od 5,09 do 6,65 mm, gruby od 6,75 do 8,44 mm
+E. cienki muszelkowaty od 5,44 do 6,75 mm, gruby od 7,09 do 9,65 mm
+
+### PER10-015
+
+Do zadań testu pociągania dziąsła nie należy:
+
+A. ocena wpływu przyczepów mięśni na przebieg linii śluzówkowo-dziąsłowej
+B. pomiar szerokości dziąsła przyczepionego na powierzchni przedsionkowej
+C. potwierdzenie lub wykluczenie pociągania dziąsła brzeżnego
+D. ocena pozycji wędzidełek warg w stosunku do brzegu dziąsła
+E. badanie okolicy językowej w żuchwie z użyciem lusterka dentystycznego
+
+### PER10-016
+
+Oceń poprawność stwierdzeń dotyczących technik korekty wędzidełek:
+
+1) Frenulektomia metodą romboidalną polega na usunięciu wędzidełka dwoma cięciami tworzącymi romb.
+2) W plastyce V-Y Dieffenbacha wycięty w kształcie litery V fragment przyczepu stabilizuje się dowierzchołkowo.
+3) W modyfikacji metody romboidalnej szwami zaopatruje się część dokoronową, a biegun dowierzchołkowy pozostaje odsłonięty.
+4) Przy krótkim wędzidełku języka najistotniejsze są wskazania logopedyczne.
+5) Ranę po przecięciu wędzidełka języka pozostawia się do gojenia bez zakładania szwów.
+
+A. 2, 3, 4 i 5
+B. 2 i 4
+C. 1, 3 i 4
+D. 1, 2 i 3
+E. 1, 2 i 4
+
+### PER10-017
+
+Oceń poprawność stwierdzeń dotyczących klasyfikacji recesji dziąsłowych według Cairo:
+
+1) O przypisaniu recesji do danego typu decyduje jej wysokość mierzona na powierzchni przedsionkowej.
+2) W recesji typu 1 połączenie szkliwno-cementowe nie jest widoczne ani wyczuwalne sondą w przestrzeniach międzyzębowych.
+3) Leczenie recesji typu 1 cechuje wysoka przewidywalność całkowitego pokrycia korzenia.
+4) W recesji typu 2 utrata przyczepu w przestrzeniach międzyzębowych jest mniejsza lub równa utracie na powierzchni policzkowej.
+5) Wyniki leczenia recesji typu 3 są mniej przewidywalne niż w typach 1 i 2.
+
+A. 1, 3, 4 i 5
+B. tylko 3
+C. 2 i 5
+D. 1, 2, 3 i 4
+E. 2, 3, 4 i 5
+
+### PER10-018
+
+Po zabiegach na wędzidełkach do ponownego zrastania niepokrytych nabłonkiem brzegów rany dochodzi w odsetku wynoszącym:
+
+A. 5% przypadków
+B. 15% przypadków
+C. 40% przypadków
+D. 60% przypadków
+E. 75% przypadków
+
+### PER10-019
+
+Pacjent z wąską strefą dziąsła skeratynizowanego i płytkim przedsionkiem ma cienką i wiotką tkankę podniebienia, a celem leczenia jest zniesienie napięcia tkanek i ułatwienie oczyszczania zębów. Rozwiązaniem jest:
+
+A. dowierzchołkowe przesunięcie płata śluzówkowo-okostnowego w tym odcinku
+B. pogłębienie przedsionka bez przeszczepu zmodyfikowaną metodą Kazanjiana
+C. wolny przeszczep nabłonkowo-łącznotkankowy pobrany z błony śluzowej podniebienia
+D. dokoronowe przemieszczenie uprzednio poszerzonej strefy dziąsła w celu pokrycia korzenia
+E. frenulektomia metodą romboidalną z opatrunkiem periodontologicznym na odsłoniętą ranę
+
+### PER10-020
+
+Wskaż prawidłowe zestawienie pomiaru, liczby punktów przy zębie i użytego narzędzia:
+
+A. głębokość szczeliny w 2 punktach, sondą kalibrowaną co 3 mm
+B. szerokość dziąsła skeratynizowanego w 6 punktach, zagiętą sondą Nabersa kalibrowaną co 3 mm
+C. furkacje w wymiarze poziomym, zagiętą sondą kalibrowaną co 1 mm
+D. recesje dziąsłowe w 2 punktach, sondą kalibrowaną co 3 mm
+E. szerokość dziąsła skeratynizowanego w 2 punktach, sondą kalibrowaną co 1 mm
+
+### PER10-021
+
+Nieproporcjonalnie długa korona kliniczna zęba u dziecka w okresie biernego wyrzynania:
+
+A. nie oznacza recesji, dopóki połączenie szkliwno-cementowe pozostaje niewyczuwalne sondą
+B. jest wskazaniem do zabiegu pokrycia korzenia przed zakończeniem wyrzynania zęba
+C. świadczy o utracie przyczepu w przestrzeniach międzyzębowych, czyli o recesji typu 3
+D. bywa następstwem przedsionkowego wyrzynania zęba, co samo w sobie potwierdza recesję
+E. wynika z urazowej techniki szczotkowania i wymaga korekty nawyków higienicznych
+
+### PER10-022
+
+Oceń poprawność stwierdzeń dotyczących oceny ustawienia zębów w kości wyrostkowej:
+
+1) Ocenę przeprowadza się wstępnie badaniem palpacyjnym oraz patrząc na łuk zębowy od strony okluzalnej.
+2) Obecność stałej retencji po leczeniu ortodontycznym wyklucza dalsze ruchy korzeni zębów.
+3) Przedsionkowe ustawienie korzeni poprawia przewidywalność zabiegów odtwórczych tkanek miękkich.
+4) W uzasadnionych przypadkach badanie kliniczne uzupełnia się tomografią wiązki stożkowej.
+5) Potwierdzenie nieprawidłowej pozycji korzenia skłania do rozważenia ortodontycznej korekty jego położenia.
+
+A. 1 i 4
+B. 1, 3 i 4
+C. tylko 4
+D. 1, 4 i 5
+E. 1, 2 i 5

@@ -1,0 +1,318 @@
+DESIGN BRIEF — "Kurs na LDEK" Internal Learning Module
+
+Design a dark, premium web application interface for "Kurs na LDEK" — an adaptive AI-powered exam prep platform for Polish dental students preparing for the LDEK licensing exam.
+
+This is NOT a landing page. This is the internal logged-in learning module. The student has already selected their year (e.g., "Rok 4") and a subject (e.g., "Stomatologia zachowawcza"). Design the full in-app experience across multiple views.
+
+CRITICAL DESIGN CONSTRAINTS:
+- This must NOT look like generic AI-generated UI. No gradient blobs, no oversized hero sections with meaningless illustrations, no default Tailwind templates, no generic SaaS dashboards. Every element must feel intentional and crafted.
+- Reference the visual density and clarity of Linear, the gamification depth of Duolingo, and the editorial polish of Raycast — but wrapped in a dark, clinical, medical-grade aesthetic.
+- Use ONLY the fonts, colors, and radii specified below. Do not substitute or approximate.
+
+-----------------------------------------------------------------
+BRAND & DESIGN SYSTEM
+-----------------------------------------------------------------
+
+COLORS:
+  Background base:          #002A27
+  Card surface primary:     #1E3F44
+  Card surface secondary:   #1F4F5A
+  Accent dark greens:       #003932, #274E34
+  Interactive / hover sage: #367368
+  Gold (CTAs, streaks, active states, highlights): #C9A84C
+  Text primary:             #FFFFFF
+  Text secondary:           rgba(255, 255, 255, 0.65)
+  Text muted:               rgba(255, 255, 255, 0.4)
+  Success:                  #4ADE80
+  Error:                    #F87171
+  Warning/due:              #FBBF24
+
+TYPOGRAPHY:
+  Headings:  "DM Serif Display", serif — weight 400 only
+  Body:      "DM Sans", sans-serif — weights 400, 500, 600
+  Monospace (stats/numbers): "DM Mono" or "JetBrains Mono", monospace
+  Base body size: 15px. Line height: 1.55.
+  Do NOT use Inter, Poppins, or any other font. DM Serif Display and DM Sans only.
+
+RADII & SPACING:
+  Cards: 12–16px
+  Buttons: 8px
+  Pills / tags / badges: 24px (full-round)
+  Consistent 8px spacing grid
+
+ICONS:
+  Style: Monoline, 1.5px stroke, no fill. Lucide icon set or equivalent.
+  Size: 20px in navigation, 16px inline.
+  Color: rgba(255,255,255,0.65) default, #C9A84C for active state.
+  Do NOT use emoji anywhere. All icons must be clean SVG/vector monoline icons.
+
+SURFACES & DEPTH:
+  Use subtle 1px borders at rgba(255,255,255,0.06) to separate cards.
+  No heavy drop shadows. Use layered background colors for depth.
+  Subtle glassmorphism only where it adds function (e.g., floating overlays), not decoration.
+  Micro-interactions: hover lifts (translateY -2px + border color shift to sage), smooth transitions (200ms ease).
+
+-----------------------------------------------------------------
+LAYOUT STRUCTURE
+-----------------------------------------------------------------
+
+1. LEFT SIDEBAR (collapsible, ~260px wide)
+
+Top section:
+  - User avatar (40px circle) + user name + year badge pill (e.g., "Rok 4 · Stomatologia")
+
+Navigation items (monoline icon + label, vertically stacked):
+  - Pulpit (Dashboard)                — grid/home icon
+  - Moje przedmioty (My Subjects)     — book-open icon
+  - Sesja nauki (Study Session)       — brain/lightbulb icon
+  - Statystyki (Statistics)           — bar-chart icon
+  - Streak i cel dzienny (Streak)     — flame icon
+  - Ustawienia (Settings)             — cog/gear icon
+
+Active state: gold left border (3px), label color shifts to #C9A84C, icon color shifts to #C9A84C.
+Hover state: background shifts to rgba(255,255,255,0.04).
+
+Bottom of sidebar:
+  - "Kurs na LDEK" wordmark in DM Serif Display, small (14px)
+  - Tagline below in DM Sans italic, text-muted: "Kazde pytanie przybliza Cie do celu."
+
+Collapsed state: icons only, 64px wide, tooltip on hover.
+
+-----------------------------------------------------------------
+
+2. TOP BAR (sticky, ~56px height)
+
+Left: Breadcrumb trail in DM Sans 13px, text-secondary.
+  Format: Rok 4  /  Stomatologia zachowawcza  /  Wypelnienia kompozytowe
+  Separator: "/" or chevron-right icon (12px, text-muted).
+
+Right cluster:
+  - Quick search trigger (magnifying glass icon + "Szukaj..." label, Cmd+K hint), opens modal overlay
+  - Notification bell icon (gold dot indicator if unread, top-right of icon)
+  - Streak flame icon + day count in DM Mono (e.g., "12 dni"), gold color
+  - User avatar (32px) with dropdown chevron
+
+-----------------------------------------------------------------
+
+3. MAIN CONTENT — SUBJECT DASHBOARD VIEW
+
+This is what the student sees after selecting a subject. It is the hub.
+
+A) HERO STATS ROW (4 horizontal cards, equal width):
+
+  Card 1: "Opanowanie przedmiotu"
+    - Circular progress ring (gold fill on dark track), percentage in center (DM Mono, 28px, bold)
+    - Label below in DM Sans 13px
+
+  Card 2: "Pytania rozwiazane"
+    - Fraction display: "342 / 510" in DM Mono
+    - Thin horizontal progress bar below
+
+  Card 3: "Trafnosc odpowiedzi"
+    - Percentage in DM Mono (e.g., "78.4%")
+    - Trend indicator: small up/down arrow icon + delta vs. last 7 days (e.g., "+2.3%")
+    - Green arrow = improving, red = declining
+
+  Card 4: "Nastepna powtorka"
+    - Date or relative time ("za 2 dni" or "Dzisiaj!") in DM Mono
+    - If due today/overdue: gold pulsing dot indicator
+
+B) SMART STUDY ENGINE CTA (full-width card, prominent, gold border-left 3px):
+
+  Heading: "Inteligentna sesja nauki" — DM Serif Display, 20px
+  Subtitle: "Algorytm dobierze pytania na podstawie Twoich slabych punktow i harmonogramu powtórek" — DM Sans, 14px, text-secondary
+  Icon: brain or sparkle monoline icon, gold, 24px
+
+  Configuration row (inline before launch):
+    - Liczba pytan: segmented control [10 | 25 | 50 | Wlasna]
+    - Tryb: segmented control [Nauka | Egzamin | Powtorka]
+    - Limit czasu: toggle switch (off by default)
+  
+  CTA button: "Rozpocznij sesje" — gold background, dark text (#002A27), DM Sans 600, 8px radius
+
+C) TOPIC GRID (below the CTA):
+
+  Section heading: "Tematy" — DM Serif Display, 18px
+  View toggle in top-right: grid icon / list icon (small, text-muted, active = text-primary)
+
+  Each topic card:
+    - Topic name: DM Sans 15px, weight 600, white
+    - Progress bar: thin (4px), color-coded:
+        Red (#F87171) if < 40% mastered
+        Gold (#C9A84C) if 40–75%
+        Green (#4ADE80) if > 75%
+    - "X / Y pytan" — DM Sans 12px, text-muted
+    - "Ostatnio: 3 dni temu" — DM Sans 12px, text-muted
+    - Badges (small pills, 10px text):
+        Repeat icon + "Powtorka" pill if due for spaced repetition
+        Zap/lightning icon + "Slaby obszar" pill if AI flagged as weak
+    - CTA: "Powtorz" or "Rozpocznij" — small button, sage background on hover
+
+  List view alternative: compact table rows with same data, no cards.
+
+-----------------------------------------------------------------
+
+4. MAIN CONTENT — ACTIVE QUESTION VIEW (Study Session)
+
+Session top bar (replaces breadcrumb area):
+  - Left: topic label pill (small, rounded, card-surface background)
+  - Center: "Pytanie 7 / 25" in DM Sans 14px + thin progress bar below (gold fill)
+  - Right: timer display in DM Mono (if exam mode, e.g., "14:32"), "Zakoncz sesje" text button (text-muted, hover = error red)
+
+Question card (centered, max-width 740px):
+  - Question text: DM Sans 17px, line-height 1.6, white
+  - Optional image/diagram area: placeholder with dashed border, 16:9 ratio
+  - Answer options A through E:
+      Each option is a clickable card (full-width, stacked vertically, 8px gap)
+      Left: letter badge (A/B/C/D/E) in a 28px circle, card-surface background
+      Right: answer text, DM Sans 15px
+      Default state: 1px border rgba(255,255,255,0.08)
+      Hover: border shifts to #367368 (sage)
+      Selected: border shifts to #C9A84C (gold), letter badge fills gold with dark text
+      Only one selectable at a time.
+
+  - "Sprawdz" button: gold background, dark text, full-width or right-aligned, DM Sans 600
+  - Disabled until an answer is selected.
+
+-----------------------------------------------------------------
+
+5. MAIN CONTENT — QUESTION FEEDBACK VIEW (after answering)
+
+Replaces or overlays the question card area. The question text stays visible above.
+
+Feedback header:
+  - Correct: green checkmark circle icon + "Prawidlowa odpowiedz!" in green (#4ADE80), DM Sans 600
+  - Incorrect: red X circle icon + "Nieprawidlowa odpowiedz" in red (#F87171), DM Sans 600
+  - Correct answer highlighted: "Prawidlowa: B" with the option text, gold accent
+
+Explanation card (card-surface background, 16px padding):
+  - Heading: "Wyjasnienie" — DM Serif Display, 16px
+  - Body text: DM Sans 14px, line-height 1.65, text-secondary
+  - Support for bold terms, inline code-style highlights for medical terms
+
+Related topics row:
+  - Heading: "Powiazane zagadnienia" — DM Sans 13px, text-muted
+  - Horizontal list of clickable pills (topic names, sage border on hover)
+
+Action row:
+  - Bookmark icon + "Zapisz do notatek" — text button, text-secondary
+  - Flag icon + "Zglos blad" — text button, text-muted
+
+Confidence rating (critical for spaced repetition algorithm):
+  - Label: "Jak dobrze znales odpowiedz?" — DM Sans 14px
+  - Three buttons side by side:
+      "Nie wiedzialem" — subtle red-tinted card
+      "Troche wiedzialem" — subtle gold-tinted card
+      "Wiedzialem na pewno" — subtle green-tinted card
+  - Selected state: border + background tint intensifies
+
+Navigation:
+  - "Nastepne pytanie" button with arrow-right icon — gold, right-aligned
+
+-----------------------------------------------------------------
+
+6. STATISTICS / ANALYTICS VIEW
+
+Page heading: "Statystyki" — DM Serif Display, 24px
+
+Layout: 2-column grid for charts, full-width for heatmap.
+
+Widgets:
+
+  A) Weekly activity heatmap (full-width):
+    - GitHub-contribution-calendar style grid
+    - Color scale: text-muted (no activity) through gold tints to full #C9A84C
+    - 12 weeks visible, current week on right
+    - Tooltip on hover: date + question count
+
+  B) Subject mastery radar chart:
+    - Spider/radar chart, one axis per subject
+    - Fill: gold at 20% opacity, stroke: gold solid
+    - Axis labels: subject names in DM Sans 11px
+
+  C) Accuracy trend (line chart, last 30 days):
+    - Line color: gold
+    - Area fill: gold at 10% opacity
+    - Grid lines: rgba(255,255,255,0.06)
+    - Axis labels: DM Mono 11px, text-muted
+
+  D) Study time per day (bar chart):
+    - Bars: sage (#367368), today's bar: gold
+    - Y-axis: minutes, X-axis: last 14 days
+
+  E) Weakest topics (list card):
+    - Ranked list, top 5
+    - Each row: rank number + topic name + accuracy % + small "Powtorz" button
+    - Lowest accuracy at top, red-tinted percentage
+
+  F) Predicted exam readiness (featured card, gold border):
+    - Large number: e.g., "74%" in DM Mono, 48px, gold
+    - Label: "Przewidywana gotowosc do LDEK" in DM Sans
+    - Confidence range: "68–80%" in text-muted
+    - Disclaimer: "Na podstawie dotychczasowych wynikow" in DM Sans 12px
+
+-----------------------------------------------------------------
+
+7. USER PANEL / PROFILE (slide-out panel from right or modal overlay)
+
+Header:
+  - Large avatar (64px) + name + email below
+  - Edit profile icon button (pencil icon, top-right)
+
+Sections (stacked vertically, separated by 1px dividers):
+
+  Subscription:
+    - Status pill: "Aktywny" (green) or "Nieaktywny" (red)
+    - "Wazny do: 30.06.2027" — DM Sans, text-secondary
+    - "Zarzadzaj subskrypcja" — text link, gold
+
+  Study track:
+    - Current: "Stomatologia, Rok 4"
+    - Toggle/selector for switching tracks (Stomatologia / Lekarski)
+    - Year selector dropdown
+
+  Daily goal:
+    - "Cel dzienny: 25 pytan" with stepper control (+/-)
+    - Current streak display: flame icon + "12 dni" in gold
+
+  Notifications:
+    - Toggle rows: "Przypomnienie o powtorkach", "Nowe pytania", "Raport tygodniowy"
+
+  Appearance:
+    - Dark / Light mode toggle (default: dark)
+
+  Achievements grid:
+    - 3-column grid of badge circles
+    - Earned badges: gold icon + label below
+    - Locked badges: muted/dimmed icon + "?" or lock icon
+    - Examples: "100 pytan z rzedu", "7-dniowy streak", "Mistrz anatomii", "Nocny maratończyk"
+
+-----------------------------------------------------------------
+UX PRINCIPLES
+-----------------------------------------------------------------
+
+1. ZERO FRICTION: One click from dashboard to answering questions. The smart engine CTA must be the most prominent element on the subject dashboard.
+
+2. SPACED REPETITION VISIBILITY: Always surface what is due for review. Use subtle indicators (gold dots, pills, badge icons) — never hide this information behind a menu.
+
+3. CLINICAL GAMIFICATION: Streaks, badges, progress rings, predicted scores — but keep it sophisticated. No cartoon characters, no confetti explosions, no childish celebrations. A medical professional's tool, not a children's game.
+
+4. INFORMATION DENSITY DONE RIGHT: Dense but never cluttered. Use layered card backgrounds, consistent spacing, and typographic hierarchy to create readable density. Every pixel must earn its place.
+
+5. MOBILE-RESPONSIVE: Primary use is desktop, but the layout must degrade gracefully to tablet and mobile for quick review sessions on the go.
+
+6. POLISH LANGUAGE: All UI labels, buttons, microcopy, and placeholders must be in Polish exactly as specified above. Do not translate to English.
+
+7. NO AI SLOP: Do not add decorative gradients, floating orbs, abstract blob illustrations, or any visual filler that serves no function. If an element does not communicate data or enable an action, remove it.
+
+-----------------------------------------------------------------
+SCREENS TO GENERATE
+-----------------------------------------------------------------
+
+1. Subject Dashboard (the hub after selecting a subject — stats row, smart engine CTA, topic grid)
+2. Active Question View (mid-session — question with answer options, progress bar, timer)
+3. Question Feedback View (post-answer — explanation, related topics, confidence rating)
+4. Statistics Dashboard (heatmap, charts, predicted readiness)
+5. Sidebar expanded with User Profile panel open
+
+All screens in dark mode with the exact color system above.

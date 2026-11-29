@@ -1,0 +1,170 @@
+ID: CEM-BIO1-085
+TEMAT: BIP-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Model partnerski relacji lekarz–pacjent opiera się na zasadzie szacunku dla autonomii pacjenta.
+WYJAŚNIENIE:
+Model partnerski zastąpił paternalizm, w którym o leczeniu decydował lekarz. Jego fundamentem jest **szacunek dla autonomii pacjenta**: pacjent współdecyduje, a lekarz informuje i proponuje.
+
+Paternalizm opierał się na zasadzie działania dla dobra pacjenta, ale to lekarz określał, czym to dobro jest. Przesunięcie decyzji na pacjenta wyrażają w prawie świadoma zgoda i prawo do informacji.
+
+Niekrzywdzenie i sprawiedliwość obowiązują w obu modelach, więc nie odróżniają modelu partnerskiego od paternalistycznego.
+PIVOT: b | Dobro pacjenta to oś paternalizmu, nie modelu partnerskiego
+DLACZEGO-NIE:
+b: Działanie dla dobra pacjenta było zasadą przewodnią paternalizmu, w którym dobro określał lekarz bez udziału chorego.
+c: Niekrzywdzenie obowiązuje w każdym modelu relacji i nie wyznacza podziału decyzji między lekarza a pacjenta.
+d: Sprawiedliwość dotyczy rozdziału świadczeń między pacjentami, nie wewnętrznej relacji lekarz–pacjent.
+e: Ostrożność nie należy do czterech zasad bioetyki Beauchampa i Childressa i nie definiuje modelu partnerskiego.
+PUŁAPKA: Dobro pacjenta brzmi najbardziej szlachetnie, ale to właśnie ono uzasadniało paternalizm; model partnerski różni się oddaniem decyzji pacjentowi.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 16] „Pacjent ma prawo do wyrażenia zgody na udzielenie określonych świadczeń zdrowotnych lub odmowy takiej zgody”
+wiedza-ogólna: cztery zasady bioetyki Beauchampa i Childressa; autonomia jako fundament modelu partnerskiego (informed consent)
+pewność: 2
+---
+ID: CEM-BIO1-086
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Lekarz powinien starać się uzyskać także zgodę małoletniego, jeśli ten jest zdolny do świadomego jej wyrażenia.
+WYJAŚNIENIE:
+Kodeks Etyki Lekarskiej nakłada na lekarza powinność **starania się o zgodę małoletniego**, ale tylko wtedy, gdy małoletni jest **zdolny do świadomego wyrażenia zgody**. Ocenę tej zdolności przeprowadza lekarz.
+
+Zgoda przedstawiciela ustawowego pozostaje warunkiem prawnym, a zgoda dziecka jest wyrazem szacunku dla jego rozwijającej się autonomii. Art. 15 ust. 2 KEL nie wiąże tego obowiązku z wiekiem, lecz z rozeznaniem.
+
+Od 1 stycznia 2025 r. obowiązuje znowelizowany Kodeks Etyki Lekarskiej, w którym ta sama powinność (art. 16 ust. 3) odnosi zdolność do zgody do wieku i dojrzałości małoletniego.
+PIVOT: d | Warunkiem jest zdolność do świadomej zgody, nie sam fakt małoletniości
+DLACZEGO-NIE:
+b: KEL wprost wymaga starania się o zgodę małoletniego zdolnego do świadomego jej wyrażenia, więc obowiązek istnieje.
+c: Zgoda przedstawiciela ustawowego jest konieczna, ale KEL dodatkowo wymaga starań o zgodę świadomego małoletniego.
+d: Obowiązek nie obejmuje każdego małoletniego, tylko takiego, który jest zdolny do świadomego wyrażenia zgody.
+e: Lekarz nie decyduje samodzielnie; potrzebna jest zgoda przedstawiciela ustawowego, a w razie jej braku sądu opiekuńczego.
+PROJEKT:
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „W przypadku osoby niepełnoletniej, lekarz powinien starać się uzyskać także jej zgodę, o ile jest ona zdolna do świadomego wyrażenia tej zgody.” (KEL 2003, art. 15 ust. 2)
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „W przypadku osoby niepełnoletniej lekarz powinien starać się uzyskać także jej zgodę” (KEL 2025, art. 16 ust. 3)
+dowód: [uzlek__2023 art. 32 ust. 2] „Jeżeli pacjent jest małoletni lub niezdolny do świadomego wyrażenia zgody, wymagana jest zgoda jego przedstawiciela ustawowego”
+aktualność: od 1.01.2025 r. obowiązuje nowy KEL (uchwała Nadzwyczajnego XVI KZL z 18.05.2024 r.); powinność przeniesiona do art. 16 ust. 3, z oceną zdolności odpowiednio do wieku i dojrzałości — sens klucza bez zmian
+pewność: 3
+---
+ID: CEM-BIO1-087
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Zabieg o podwyższonym ryzyku u małoletniego 16+ wymaga pisemnej zgody przedstawiciela ustawowego i pisemnej zgody pacjenta.
+WYJAŚNIENIE:
+Zabieg operacyjny stwarzający **podwyższone ryzyko** wymaga zgody w **formie pisemnej**. U małoletniego zgodę wyraża przedstawiciel ustawowy, a gdy pacjent ukończył **16 lat**, wymagana jest także jego pisemna zgoda.
+
+Art. 34 ustawy o zawodach lekarza i lekarza dentysty tworzy tzw. zgodę kumulatywną: obie zgody są konieczne i obie pisemne. Forma ustna wystarcza przy zwykłych świadczeniach (art. 32), nie przy zabiegach z art. 34.
+
+Sąd opiekuński wchodzi w grę dopiero wtedy, gdy przedstawiciela nie ma, porozumienie jest niemożliwe albo pacjent 16+ sprzeciwia się zabiegowi.
+PIVOT: a | Przy podwyższonym ryzyku także zgoda pacjenta 16+ musi być pisemna
+DLACZEGO-NIE:
+a: Zgoda ustna pacjenta 16+ nie wystarcza, bo art. 34 ust. 4 wymaga jego zgody pisemnej.
+c: Zgoda sądu rodzinnego nie jest potrzebna, gdy przedstawiciel ustawowy i pacjent zgadzają się na zabieg.
+d: Sama zgoda małoletniego nie wystarcza; konieczna jest też pisemna zgoda przedstawiciela ustawowego.
+e: Sama zgoda przedstawiciela nie wystarcza, bo pacjent po ukończeniu 16 lat musi dodatkowo wyrazić zgodę pisemną.
+PROJEKT:
+dowód: [uzlek__2023 art. 34 ust. 1] „Lekarz może wykonać zabieg operacyjny albo zastosować metodę leczenia lub diagnostyki stwarzającą podwyższone ryzyko dla pacjenta, po uzyskaniu jego pisemnej zgody.”
+dowód: [uzlek__2023 art. 34 ust. 3] „wobec pacjenta małoletniego, ubezwłasnowolnionego bądź niezdolnego do świadomego wyrażenia pisemnej zgody, po uzyskaniu zgody jego przedstawiciela ustawowego”
+dowód: [uzlek__2023 art. 34 ust. 4] „Jeżeli pacjent ukończył 16 lat, wymagana jest także jego pisemna zgoda.”
+pewność: 3
+---
+ID: CEM-BIO1-088
+TEMAT: BIP-05
+TYP: SBA
+KLUCZ: e
+ZASADA: Eksperyment medyczny można rozpocząć wyłącznie po pozytywnej opinii niezależnej komisji bioetycznej o jego projekcie.
+WYJAŚNIENIE:
+Przed rozpoczęciem eksperymentu medycznego badacz musi uzyskać **pozytywną opinię niezależnej komisji bioetycznej** o projekcie. Art. 29 ust. 1 ustawy o zawodach lekarza i lekarza dentysty nie przewiduje tu udziału ministra ani komisji PAN.
+
+Komisja ocenia projekt w drodze uchwały pod kątem kryteriów etycznych, celowości i wykonalności. Jej opinia nie jest decyzją administracyjną, a od uchwały przysługuje odwołanie do Odwoławczej Komisji Bioetycznej.
+PIVOT: c | Opinię wydaje komisja bioetyczna, nie organ administracji rządowej
+DLACZEGO-NIE:
+a: Komisja Bioetyki przy Prezydium PAN nie opiniuje projektów eksperymentów; ustawa wskazuje komisję bioetyczną.
+b: Komisja ds. Etyki w Nauce PAN zajmuje się etyką środowiska naukowego, nie opiniowaniem eksperymentów medycznych.
+c: Minister zdrowia powołuje Odwoławczą Komisję Bioetyczną, ale nie wydaje opinii o projekcie eksperymentu.
+d: Minister nauki nie ma kompetencji do opiniowania projektów eksperymentów medycznych.
+PROJEKT:
+dowód: [uzlek__2023 art. 29 ust. 1] „Eksperyment medyczny może być przeprowadzony wyłącznie po wyrażeniu pozytywnej opinii o projekcie przez niezależną komisję bioetyczną.”
+pewność: 3
+---
+ID: CEM-BIO1-089
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: e
+ZASADA: Opiekun faktyczny to osoba sprawująca bez obowiązku ustawowego stałą opiekę nad pacjentem, który jej wymaga.
+WYJAŚNIENIE:
+Ustawa o prawach pacjenta definiuje **opiekuna faktycznego** jako osobę sprawującą **bez obowiązku ustawowego** stałą opiekę nad pacjentem, który ze względu na wiek, stan zdrowia albo stan psychiczny takiej opieki wymaga.
+
+Kluczowy jest stan faktyczny, nie akt prawny: nikt tej osoby nie wyznacza (ani sąd, ani notariusz, ani pacjent). Opiekun z mocy prawa lub z wyboru sądu to przedstawiciel ustawowy, a osoba wskazana przez pacjenta mieści się w pojęciu osoby bliskiej.
+PIVOT: d | Opiekun faktyczny działa bez obowiązku ustawowego, nie z mocy prawa
+DLACZEGO-NIE:
+a: Notariusz nie wyznacza opiekuna faktycznego; jego status wynika z samego faktu sprawowania stałej opieki.
+b: Osoba wyznaczona przez sąd jest opiekunem prawnym lub kuratorem, czyli przedstawicielem ustawowym.
+c: Osoba wskazana przez pacjenta do wglądu w dokumentację to osoba upoważniona, a nie opiekun faktyczny.
+d: Opieka z mocy prawa cechuje przedstawiciela ustawowego, a opiekun faktyczny działa bez obowiązku ustawowego.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 3 ust. 1 pkt 1] „opiekun faktyczny – osobę sprawującą, bez obowiązku ustawowego, stałą opiekę nad pacjentem, który ze względu na wiek, stan zdrowia albo stan psychiczny opieki takiej wymaga”
+pewność: 3
+---
+ID: CEM-BIO1-090
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Lekarz leczy zgodnie z aktualną wiedzą medyczną i nie stosuje metod uznanych za szkodliwe, nawet gdy zaleca je wytyczna.
+WYJAŚNIENIE:
+Gdy wiarygodne dane jednoznacznie wskazują, że zalecana metoda szkodzi, lekarz powinien **leczyć zgodnie z aktualną wiedzą medyczną**, także wbrew nieznowelizowanym wytycznym.
+
+Kodeks Etyki Lekarskiej zakazuje posługiwania się metodami **uznanymi przez naukę za szkodliwe** i każe kierować się skutecznością i bezpieczeństwem chorego. Wytyczne towarzystw naukowych są narzędziem, a nie źródłem obowiązku; ustawa również wiąże lekarza z aktualną wiedzą medyczną.
+
+Od 1 stycznia 2025 r. obowiązuje znowelizowany Kodeks Etyki Lekarskiej, w którym zakaz stosowania metod szkodliwych zawiera art. 6 ust. 2.
+PIVOT: b | Wytyczne nie zwalniają z zakazu stosowania metod uznanych za szkodliwe
+DLACZEGO-NIE:
+b: Trzymanie się wytycznych do czasu nowelizacji oznaczałoby świadome stosowanie metody szkodliwej, czego KEL zabrania.
+c: Kierowanie wszystkich takich chorych do ośrodków klinicznych nie jest wymagane; lekarz może sam leczyć zgodnie z aktualną wiedzą.
+d: Odmowa leczenia do czasu nowych wytycznych pozbawiałaby chorych pomocy, choć istnieje bezpieczne postępowanie.
+e: KEL odnosi się do tej sytuacji, bo wprost zakazuje stosowania metod uznanych przez naukę za szkodliwe.
+PROJEKT:
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „Lekarzowi nie wolno posługiwać się metodami uznanymi przez naukę za szkodliwe, bezwartościowe lub nie zweryfikowanymi naukowo.” (KEL 2003, art. 57 ust. 1)
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Lekarzowi nie wolno posługiwać się metodami niezweryfikowanymi naukowo” (KEL 2025, art. 6 ust. 2)
+dowód: [uzlek__2023 art. 4] „Lekarz ma obowiązek wykonywać zawód, zgodnie ze wskazaniami aktualnej wiedzy medycznej”
+aktualność: od 1.01.2025 r. nowy KEL — zakaz metod szkodliwych przeniesiony z art. 57 ust. 1 do art. 6 ust. 2; sens klucza bez zmian
+pewność: 3
+---
+ID: CEM-BIO1-091
+TEMAT: BIP-03
+TYP: T-OCEN
+KLUCZ: c
+ZASADA: Osoba bliska to m.in. małżonek, krewny do 2. stopnia i powinowaty do 2. stopnia w linii prostej, ale nie szwagier.
+WYJAŚNIENIE: Osobami bliskimi są małżonek, dziecko, rodzice i teściowie; rodzeństwo małżonka to powinowaci w linii bocznej, więc definicja ich nie obejmuje.
+STWIERDZENIA:
+1 | P | Małżonek pacjenta | Małżonek jest wymieniony w definicji osoby bliskiej wprost, jako pierwszy.
+2 | P | Dziecko pacjenta | Dziecko to krewny pierwszego stopnia w linii prostej, mieści się w krewnych do drugiego stopnia.
+3 | F | Rodzeństwo małżonka (szwagier, szwagierka) | Rodzeństwo małżonka to powinowaci drugiego stopnia, ale w linii bocznej; ustawa obejmuje powinowatych tylko w linii prostej. | Powinowaty do drugiego stopnia jest osobą bliską tylko w linii prostej, np. teść lub pasierb.
+4 | P | Teściowa lub teść pacjenta | Rodzice małżonka to powinowaci pierwszego stopnia w linii prostej.
+5 | P | Ojciec lub matka pacjenta | Rodzice to krewni pierwszego stopnia w linii prostej.
+PIVOT: 3 | Powinowactwo liczy się tylko w linii prostej
+PUŁAPKA: Szwagier wydaje się bliższy niż teściowa, ale ustawa obejmuje powinowatych wyłącznie w linii prostej.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 3 ust. 1 pkt 2] „osoba bliska – małżonka, krewnego do drugiego stopnia lub powinowatego do drugiego stopnia w linii prostej, przedstawiciela ustawowego, osobę pozostającą we wspólnym pożyciu lub osobę wskazaną przez pacjenta”
+uwaga: brat lub siostra małżonka stają się osobą bliską tylko wtedy, gdy pacjent ich wskaże — trzon pyta o definicję bez wskazania
+pewność: 3
+---
+ID: CEM-BIO1-092
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: b
+ZASADA: W sytuacjach wyjątkowych, przy niepomyślnym rokowaniu i dla dobra pacjenta, lekarz może ograniczyć informację o stanie zdrowia.
+WYJAŚNIENIE:
+Lekarz może **ograniczyć informację** o stanie zdrowia i rokowaniu w **sytuacjach wyjątkowych**, gdy **rokowanie jest niepomyślne**, a przemawia za tym dobro pacjenta. Decyzja należy do lekarza, bez zgody przełożonego.
+
+Art. 31 ust. 4 ustawy o zawodach lekarza i lekarza dentysty to wyjątek od obowiązku pełnej informacji. Lekarz informuje wtedy przedstawiciela ustawowego lub osobę upoważnioną, a na żądanie pacjenta musi udzielić mu pełnej informacji.
+PIVOT: d | Ograniczenie informacji nie wymaga zgody przełożonego
+DLACZEGO-NIE:
+a: Ustawa nie uzależnia ograniczenia informacji od zgody przełożonego, lecz od wyjątkowej sytuacji i niepomyślnego rokowania.
+c: Uprawnienie istnieje wprost w art. 31 ust. 4 ustawy o zawodach lekarza i lekarza dentysty.
+d: Przesłanki są trafne, ale dodatkowy wymóg zgody przełożonego nie występuje w przepisie.
+e: Przepis dotyczy każdego pacjenta z niepomyślnym rokowaniem, a nie tylko ubezwłasnowolnionych i małoletnich.
+PROJEKT:
+dowód: [uzlek__2023 art. 31 ust. 4] „W sytuacjach wyjątkowych, jeżeli rokowanie jest niepomyślne dla pacjenta, lekarz może ograniczyć informację o stanie zdrowia i o rokowaniu, jeżeli według oceny lekarza przemawia za tym dobro pacjenta.”
+pewność: 3
+---

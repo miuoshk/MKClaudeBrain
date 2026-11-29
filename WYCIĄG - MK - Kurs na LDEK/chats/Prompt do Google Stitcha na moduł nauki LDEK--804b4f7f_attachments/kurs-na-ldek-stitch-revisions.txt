@@ -1,0 +1,248 @@
+REVISION BRIEF — "Kurs na LDEK" Learning Module
+Follow-up corrections and additions. Apply ALL changes below to the existing design.
+
+=================================================================
+GLOBAL FIXES (apply across ALL screens)
+=================================================================
+
+1. AVATAR: Replace the cartoon/clipart avatar with a realistic photo placeholder or initials-in-circle (like Linear, Notion, Slack). The cartoon avatar destroys the premium feel. Use a 40px circle with the user's initials "MN" in DM Sans 600, background #274E34, text #C9A84C. No illustrations, no clipart, no cartoon faces.
+
+2. SIDEBAR CONSISTENCY: The sidebar must look identical across all screens. Currently there are minor inconsistencies in spacing and label rendering between screens. Lock it down: same font sizes, same padding, same icon alignment everywhere.
+
+3. FONTS — STRICT ENFORCEMENT: I see some labels that look like they might be system fonts or fallbacks. Every single piece of text must be:
+   - Headings / titles: DM Serif Display, 400
+   - Body / labels / buttons: DM Sans, 400/500/600
+   - Numbers / stats / counters / timers: DM Mono or JetBrains Mono
+   No exceptions. No Inter. No Poppins. No system defaults.
+
+4. DASHED BLUE BORDERS: I see dashed cyan/teal selection borders around UI elements in multiple screens. These appear to be Stitch's own selection indicators. Remove ALL dashed borders from the final designs. They are not part of the UI.
+
+=================================================================
+SCREEN 1 — SUBJECT DASHBOARD (hub after selecting a subject)
+=================================================================
+
+FIX: Progress ring on "Opanowanie przedmiotu" card
+- The ring is currently just an outline. Fill the arc proportionally (64% = ~230 degrees of arc filled). Gold (#C9A84C) fill on a dark muted track (rgba(255,255,255,0.08)). The percentage number sits centered inside the ring.
+
+FIX: Add "Powtorka" mode to smart session segmented control
+- Currently shows: Nauka | Egzamin
+- Must show: Nauka | Egzamin | Powtorka
+- "Powtorka" is the spaced repetition mode. It is a core feature, not optional.
+
+FIX: "Nastepna powtorka" card — increase urgency when due
+- When the value is "Dzisiaj!" or overdue, the card should have:
+  - A warm amber/gold tinted background (subtle, e.g., rgba(201,168,76,0.08))
+  - A pulsing gold dot (CSS animation, slow pulse)
+  - Bold text instead of regular weight
+- When the value is a future date ("za 3 dni"), keep it neutral as-is.
+
+ADD: Quick search (Cmd+K) in top bar
+- Between the breadcrumb and the right-side icons, add a search trigger:
+  - Magnifying glass icon + "Szukaj..." placeholder text + "Ctrl+K" hint badge
+  - Muted style: text-secondary, card-surface background, 8px radius, ~200px wide
+  - On click it would open a modal overlay (just show the trigger, not the modal)
+
+ADD: Completed topic state
+- Topic cards with mastery > 90% should have:
+  - A subtle green left border (3px, #4ADE80)
+  - A small checkmark icon next to the percentage
+  - CTA text changes to "Przejrzyj" (already done, good)
+
+=================================================================
+SCREEN 2 — ACTIVE QUESTION VIEW (mid-session quiz)
+=================================================================
+
+FIX: Add a thin progress bar under the session top bar
+- Full width, 3px height
+- Track: rgba(255,255,255,0.06)
+- Fill: gold (#C9A84C), proportional to current question (e.g., 7/25 = 28% filled)
+- This provides peripheral progress awareness without reading the "Pytanie 7/25" text.
+
+FIX: Sidebar should auto-collapse during study sessions
+- When entering a study session, the sidebar collapses to icon-only mode (64px wide) automatically.
+- Rationale: maximum focus on the question. The sidebar is a distraction during timed sessions.
+- User can manually expand it if needed by clicking the collapse toggle.
+
+ADD: Difficulty badge next to question code
+- Next to the "KOD: LDEK-2023-J-42" pill, add a difficulty pill:
+  - "Latwe" — green tinted pill (#4ADE80 text, rgba(74,222,128,0.1) bg)
+  - "Srednie" — gold tinted pill (#C9A84C text, rgba(201,168,76,0.1) bg)
+  - "Trudne" — red tinted pill (#F87171 text, rgba(248,113,113,0.1) bg)
+- Small, 10px DM Sans 600, 24px border-radius.
+
+FIX: Bottom action links — increase visibility of "Dyskusja (12)"
+- "Dyskusja (12)" is a community feature and a key differentiator. It should not be a muted text link.
+- Change to: chat-bubble icon + "Dyskusja" label + count badge (gold circle with "12" in dark text, like a notification badge).
+- Keep "Zglos blad" and "Zapisz na pozniej" as muted text links — those are secondary.
+
+=================================================================
+SCREEN 3 — QUESTION FEEDBACK VIEW (post-answer)
+=================================================================
+
+FIX: Session bar consistency
+- This screen currently shows breadcrumb navigation (Rok 4 > Stomatologia zachowawcza > Wypelnienia kompozytowe) instead of the session top bar used in the active question view.
+- Replace breadcrumb with the same session bar: topic pill + "Pytanie X/Y" + timer (if exam mode) + "Zakoncz sesje" button.
+- We are still inside the session. The navigation context should not change between question and feedback.
+
+FIX: "Nastepne pytanie" button — make it sticky
+- Currently at the very bottom of the screen, below the fold on long explanations.
+- Move to a sticky bottom bar (56px height, card-surface background, subtle top border).
+- Contents: left side = "Pytanie 42/120" progress text, right side = "Nastepne pytanie" gold button with arrow-right icon.
+- This ensures the student can always advance without scrolling.
+
+FIX: Move "Zapisz do notatek" and "Zglos blad" inline
+- Currently in a separate card column on the right side.
+- Move them to an inline action row directly under the explanation text, before the "Powiazane zagadnienia" section.
+- Format: icon + text link, horizontal row, spaced with 24px gap.
+- This puts them in the natural reading flow instead of a sidebar column.
+
+=================================================================
+SCREEN 4 — STATISTICS DASHBOARD
+=================================================================
+
+FIX: "Czas nauki" bar chart — fill the bars
+- Currently looks like empty placeholder. Bars should be filled:
+  - Default days: sage (#367368) fill
+  - Today / current day: gold (#C9A84C) fill
+  - Y-axis: hours or minutes, DM Mono 11px, text-muted
+  - X-axis: day abbreviations (Pon, Wt, Sr, Czw, Pt, Sob, Nd), current day in white/gold
+
+FIX: Radar chart — add more axes
+- Currently only 4 axes (Zachowawcza, Chirurgia, Ortodoncja, Pedodoncja).
+- LDEK covers many more disciplines. Expand to minimum 8 axes:
+  1. Stomatologia zachowawcza
+  2. Chirurgia stomatologiczna
+  3. Ortodoncja
+  4. Pedodoncja (Stomatologia dziecieca)
+  5. Protetyka
+  6. Periodontologia
+  7. Endodoncja
+  8. Radiologia stomatologiczna
+- Use abbreviated labels if needed (e.g., "Zachowawcza", "Chirurgia", "Protetyka", "Perio", "Endo", "Radio", "Orto", "Pedo").
+- 8 axes will create a proper octagon shape instead of the current square.
+
+ADD: Exam countdown
+- Add a card in the stats hero row or as a featured element:
+  - "Do LDEK jesien 2026" — label in DM Sans 13px, text-muted
+  - "147 dni" — large number in DM Mono, 36px, gold
+  - Thin progress bar showing how far through the prep period we are
+  - This contextualizes the predicted readiness score.
+
+ADD: Percentile comparison (anonymized)
+- Below or next to the "Przewidywana gotowosc" card, add:
+  - "Lepszy od 73% uzytkownikow" — DM Sans 14px, text-secondary
+  - Small horizontal bar showing percentile position (gold marker on a gray track)
+  - Label: "Na podstawie anonimowych danych uzytkownikow"
+- This is optional/toggleable by the user, but shown by default.
+
+ADD: Time range filter
+- Top-right of the statistics view, add a segmented control:
+  - 7 dni | 30 dni | 90 dni | Wszystko
+  - Default selected: "30 dni" (gold text + underline)
+  - Applies to: trend chart, activity heatmap, accuracy data, study time chart
+
+=================================================================
+SCREEN 5 — USER PROFILE PANEL
+=================================================================
+
+FIX: Avatar — same as global fix. Initials circle, not cartoon.
+
+FIX: Add "Raport tygodniowy" toggle to notifications
+- Currently shows: "Przypomnienie o powtorkach" (on), "Postepy znajomych" (off)
+- Add third toggle: "Raport tygodniowy" — weekly email summary of progress
+- Place it between the two existing toggles.
+
+REMOVE: "Postepy znajomych" toggle
+- This implies a social/friends feature that does not exist in V1.
+- Remove it entirely to avoid promising something that is not built.
+- Replace with "Raport tygodniowy" in its slot.
+
+ADD: Account data section
+- Above "Wyloguj sie" button, add a section:
+  - Section header: "KONTO" (same letterspacing uppercase style)
+  - "Zmien haslo" — text link, text-secondary
+  - "Usun konto" — text link, error red (#F87171), with a warning note:
+    "Tej operacji nie mozna cofnac. Wszystkie dane zostana trwale usuniete."
+
+=================================================================
+NEW SCREEN — SUBJECT SELECTION (before entering a subject)
+=================================================================
+
+This is the screen ABOVE the subject dashboard. The student has selected their year (Rok 4) and now sees all available subjects for that year. This screen is accessed via "Moje przedmioty" in the sidebar.
+
+TOP BAR:
+- Breadcrumb: "Rok 4" (single level, no deeper)
+- Right side: same as other screens (search trigger, streak, notifications, avatar)
+
+PAGE HEADER:
+- Heading: "Moje przedmioty" — DM Serif Display, 28px, white
+- Subtitle: "Rok 4 · Stomatologia" — DM Sans 15px, text-secondary
+- Right side of header: view toggle (grid icon / list icon) + sort dropdown ("Sortuj: Alfabet / Postep / Ostatnia aktywnosc")
+
+OVERALL PROGRESS BAR (full-width card, above the grid):
+- "Postep ogolny Roku 4" — label
+- Large horizontal progress bar, segmented by subject (each subject gets a proportional segment, color-coded by mastery)
+- Overall percentage on the right: e.g., "47% opanowania"
+- Below: "X / Y pytan rozwiazanych lacznie" in DM Mono, text-muted
+
+SUBJECT CARDS (grid, 3 columns on desktop, 2 on tablet, 1 on mobile):
+
+Each card contains:
+- Subject name: DM Sans 17px, weight 600, white (e.g., "Stomatologia zachowawcza")
+- Topic count: "12 tematow" — DM Sans 13px, text-muted
+- Question count: "510 pytan" — DM Sans 13px, text-muted
+- Progress bar: thin (4px), color-coded same as topic cards (red/gold/green based on mastery %)
+- Mastery percentage: DM Mono, right-aligned (e.g., "64%")
+- Last studied: "Ostatnio: wczoraj" or "Ostatnio: 5 dni temu" — DM Sans 12px, text-muted
+- Spaced repetition indicator: if any topics within this subject are due for review, show a small pill: repeat-icon + "3 tematy do powtorki" in gold
+- CTA: "Otworz" or "Kontynuuj" — text link with arrow-right icon, sage on hover
+
+Subjects to show in the mockup (realistic LDEK curriculum):
+  1. Stomatologia zachowawcza z endodoncja — 64%, 510 pytan
+  2. Chirurgia stomatologiczna — 41%, 320 pytan
+  3. Protetyka stomatologiczna — 55%, 480 pytan
+  4. Ortodoncja — 28%, 290 pytan
+  5. Stomatologia dziecieca — 72%, 210 pytan
+  6. Periodontologia — 38%, 340 pytan
+  7. Radiologia stomatologiczna — 83%, 180 pytan
+  8. Farmakologia stomatologiczna — 19%, 170 pytan
+
+Card states:
+- Not started (0%): muted, CTA = "Rozpocznij"
+- In progress: normal, CTA = "Kontynuuj"
+- High mastery (>80%): subtle green left border, CTA = "Przejrzyj"
+- Has due reviews: gold pill badge visible
+
+BOTTOM — Smart study CTA (same style as subject dashboard):
+- "Inteligentna sesja — wszystkie przedmioty" — a gold-bordered card that launches a cross-subject adaptive session mixing questions from all subjects weighted by weakness.
+- Subtitle: "Algorytm wybierze pytania z roznych przedmiotow na podstawie Twoich najslabszych obszarow"
+- CTA: "Rozpocznij mieszana sesje" — gold button
+
+=================================================================
+WHAT NOT TO CHANGE (these are good, keep them)
+=================================================================
+
+- Color palette and overall dark aesthetic — perfect, do not lighten
+- Sidebar navigation structure and items — correct
+- Topic cards layout and information density on subject dashboard — well done
+- Smart session CTA design and inline configuration — keep as-is (just add Powtorka mode)
+- Feedback view explanation card with bold terms and gold callout box — excellent
+- Confidence rating three-button design with color tints — keep
+- Statistics heatmap design and "Przewidywana gotowosc" card — keep, just add the fixes above
+- "Slabe ogniwa (Top 5)" list with Powtorz buttons — perfect
+- "Kurs na LDEK" branding and tagline placement in sidebar — keep
+- Session top bar design (topic pill + question counter + timer) — keep, just apply consistently
+- Code/session badge on questions (e.g., "LDEK-2023-J-42") — keep, great detail
+
+=================================================================
+SCREENS TO REGENERATE
+=================================================================
+
+1. NEW: Subject Selection screen ("Moje przedmioty" — grid of all subjects for the year)
+2. REVISED: Subject Dashboard (progress ring fix, Powtorka mode, search trigger, urgency on due card)
+3. REVISED: Active Question View (progress bar, collapsed sidebar, difficulty badge, Dyskusja visibility)
+4. REVISED: Feedback View (session bar consistency, sticky bottom nav, inline actions)
+5. REVISED: Statistics Dashboard (filled bar chart, 8-axis radar, countdown, percentile, time filter)
+6. REVISED: User Profile Panel (initials avatar, account section, fixed notifications)
+
+All screens in dark mode. Same color system. Same fonts. No emoji. No cartoon avatars. No decorative filler. No dashed selection borders.

@@ -1,0 +1,391 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER09-001
+
+Oceń poprawność stwierdzeń dotyczących faz gojenia rany w przyzębiu brzeżnym po zabiegu chirurgicznym:
+
+1) Skrzep powstający bezpośrednio po zamknięciu rany stanowi tymczasową macierz pozakomórkową i rezerwuar czynników wzrostu.
+2) Za tworzenie nowych naczyń krwionośnych w fazie proliferacji odpowiadają makrofagi.
+3) Granulocyty obojętnochłonne pojawiają się w obszarze rany dopiero w fazie proliferacji.
+4) Powstaniu blizny w fazie przebudowy towarzyszy wzrost liczby elementów komórkowych.
+5) Miofibroblasty powstające z fibroblastów zmniejszają objętość rany dzięki zdolności do skurczu.
+
+A. 4 i 5
+B. 1 i 5
+C. 1 i 3
+D. 1, 2, 4 i 5
+E. 3, 4 i 5
+
+### PER09-002
+
+Nowy przyczep łącznotkankowy po zabiegu chirurgicznym w przyzębiu powstaje po około:
+
+A. 24 godzinach
+B. 3 dniach
+C. 5 dniach
+D. 7 dniach
+E. 15 dniach
+
+### PER09-003
+
+U pacjenta z pionowym ubytkiem kostnym przy zębie trzonowym żuchwy planowany jest zabieg regeneracyjny w koncepcji minimalnie inwazyjnej; przestrzeń międzyzębowa ma szerokość 3 mm, a dostęp do pola zabiegowego jest utrudniony. Cięciem z wyboru jest:
+
+A. cięcie brzeżne na szczycie dziąsła wolnego
+B. cięcie u podstawy brodawki po stronie podniebiennej
+C. cięcie poprowadzone na szczycie bezzębnego wyrostka
+D. poziome cięcie oszczędzające brodawkę po stronie przedsionkowej
+E. skośne cięcie oszczędzające brodawkę po stronie przedsionkowej
+
+### PER09-004
+
+Zapadanie się błony zaporowej w głąb ubytku śródkostnego w trakcie gojenia jest bezpośrednim następstwem:
+
+A. skurczu tkankowego zachodzącego w fazie proliferacji
+B. przedwczesnej enzymatycznej degradacji błony kolagenowej
+C. hydrolizy poliestrów alifatycznych w płynach tkankowych
+D. dowierzchołkowej migracji komórek nabłonka szczeliny dziąsłowej
+E. resorpcji brzegu kości wyrostka zębodołowego wokół ubytku
+
+### PER09-005
+
+W pełnej regeneracji przyzębia nowo powstała kość wyrostka zębodołowego sięga poniżej połączenia szkliwno-cementowego o:
+
+A. 0,5 mm
+B. 1 mm
+C. 1,5 mm
+D. 2 mm
+E. 3 mm
+
+### PER09-006
+
+Podczas zabiegu regeneracyjnego ubytku śródkostnego operator po mechanicznym opracowaniu korzenia przygotowuje jego powierzchnię do aplikacji białek pochodnych macierzy szkliwa, usuwając warstwę mazistą. Kondycjonowanie przeprowadza się:
+
+A. 24% kwasem wersenowym przez 2 minuty
+B. 24% kwasem wersenowym przez 10 minut
+C. 10% kwasem poliakrylowym przez 2 minuty
+D. 37% kwasem ortofosforowym przez 30 sekund
+E. 0,2% roztworem chlorheksydyny przez 2 minuty
+
+### PER09-007
+
+Wskaż prawidłowe zestawienie modelu gojenia tkanek przyzębia z jego charakterystyką:
+
+A. adhezja kolagenu — zakotwiczenie włókien kolagenowych w nowo powstałym cemencie korzeniowym
+B. długi nabłonek łączący — odbudowa krótkiego przyczepu nabłonkowego i włókien Sharpeya
+C. regeneracja przyzębia — przyleganie włókien kolagenowych do cementu bez tworzenia nowego cementu
+D. nowy przyczep łącznotkankowy — połączenie włókien kolagenowych z nowo powstałą kością wyrostka
+E. nowy przyczep łącznotkankowy — zakotwiczenie włókien kolagenowych w nowym cemencie korzeniowym
+
+### PER09-008
+
+Oceń poprawność stwierdzeń dotyczących czynników warunkujących regenerację tkanek przyzębia:
+
+1) Regenerację przyzębia można potwierdzić na podstawie klinicznego zysku przyczepu i radiologicznego wypełnienia ubytku śródkostnego.
+2) Zdolność do regeneracji przyzębia wykazują komórki pochodzące z ozębnej.
+3) Fibronektyna należy do środków utrzymujących przestrzeń dla regeneratu w ubytku śródkostnym.
+4) Zszynowanie zębów o zwiększonej ruchomości zalicza się do metod pozabiegowej kontroli infekcji.
+5) Domowa i profesjonalna kontrola biofilmu po zabiegu należy do czynników sprzyjających regeneracji.
+
+A. 2 i 5
+B. 1, 2, 3 i 5
+C. 1 i 5
+D. 3 i 5
+E. 2, 3 i 4
+
+### PER09-009
+
+Które stwierdzenie prawidłowo opisuje błony nieresorbowalne stosowane w sterowanej regeneracji tkanek?
+
+A. ulegają enzymatycznemu rozkładowi przy udziale kolagenaz do aminokwasów
+B. tracą swoje właściwości mechaniczne w ciągu 30 dni od zabiegu
+C. wymagają usunięcia po 7 do 14 dniach od zabiegu, wraz ze zdjęciem szwów
+D. stanowią obecnie materiał z wyboru w chirurgii periodontologicznej
+E. wymagają drugiego zabiegu w celu ich usunięcia po 4 do 6 tygodniach
+
+### PER09-010
+
+Prawidłowym zestawieniem materiału stosowanego do augmentacji ubytku kostnego z jego właściwością biologiczną jest:
+
+A. wszczepy alloplastyczne — osteoindukcja wskutek uwalniania białek morfogenetycznych
+B. wszczepy ksenogenne — osteogeneza wskutek obecności żywych osteoblastów
+C. odwapniona kość liofilizowana — osteoindukcja wskutek uwalniania białek morfogenetycznych
+D. przeszczep kości autogennej — osteokondukcja bez zdolności do osteoindukcji i osteogenezy nawet przy zachowanych żywych komórkach
+E. odbiałczony minerał kostny wołowy — osteogeneza wskutek zachowania żywych komórek
+
+### PER09-011
+
+Które stwierdzenie dotyczące zastosowania białek pochodnych macierzy szkliwa jest prawdziwe?
+
+A. głównym wskazaniem do ich zastosowania są ubytki kości w furkacjach zębów wielokorzeniowych
+B. warunkiem skuteczności jest wypełnienie preparatem całej objętości ubytku śródkostnego
+C. główną frakcję zawartych w nim białek stanowią białka morfogenetyczne kości
+D. w ubytkach niepodtrzymujących stanowią jedyny materiał wypełniający, ponieważ same utrzymują przestrzeń dla regeneracji
+E. ich działanie opiera się na precypitacji białek na powierzchni opracowanego korzenia
+
+### PER09-012
+
+Oceń poprawność stwierdzeń dotyczących błon resorbowalnych stosowanych w chirurgii periodontologicznej:
+
+1) Błony kolagenowe ulegają rozkładowi na drodze hydrolizy, a produktem końcowym jest kwas mlekowy.
+2) Tempo rozkładu błony resorbowalnej można kontrolować, dobierając grubość materiału.
+3) Resorbowalne błony syntetyczne tracą swoje właściwości w ciągu 30 dni od zabiegu.
+4) Ekspozycja błony kolagenowej na środowisko jamy ustnej przyspiesza jej rozkład.
+5) Najczęściej stosowaną obecnie błoną jest błona nieresorbowalna ze szkieletem tytanowym.
+
+A. 1 i 4
+B. tylko 5
+C. 3 i 4
+D. 2 i 4
+E. 1, 2, 3 i 4
+
+### PER09-013
+
+Oceń poprawność stwierdzeń dotyczących przeszczepów i materiałów kościozastępczych:
+
+1) Obecność żywych komórek odróżnia przeszczep od wszczepu kościozastępczego.
+2) W leczeniu periodontologicznym stosuje się jedynie przeszczepy kości autogennej.
+3) Osteokondukcja polega na indukowaniu różnicowania komórek mezenchymalnych do osteoblastów.
+4) Trójfosforan wapnia cechuje się szybką resorpcją, a hydroksyapatyt jej nie ulega.
+5) Wszczepy ksenogenne pochodzenia wołowego wykazują właściwości osteoindukcyjne.
+
+A. 2, 3 i 4
+B. 1, 2 i 4
+C. 1, 2, 4 i 5
+D. 1 i 2
+E. 1, 3 i 5
+
+### PER09-014
+
+Wskaż sytuację kliniczną, w której przeszczepy i materiały kościozastępcze nie znajdują zastosowania:
+
+A. dwuścienny ubytek śródkostny w odcinku bocznym
+B. ubytek śródkostny z brakującą ścianą policzkową
+C. poziomy ubytek kości wyrostka zębodołowego
+D. ubytek kości w furkacji drugiego stopnia zęba trzonowego
+E. trójścienny ubytek śródkostny przy zębie przednim
+
+### PER09-015
+
+Oceń poprawność stwierdzeń dotyczących cięć wykonywanych w chirurgii periodontologicznej:
+
+1) Ostrze skalpela prowadzi się pod kątem ostrym do powierzchni tkanek miękkich, aby uzyskać cienkie brzegi płata.
+2) Cięcie paramarginalne prowadzi się zgodnie z przebiegiem girlandy dziąsłowej.
+3) Obustronne cięcia pionowe uwalniające prowadzą do powstania płata trapezowego.
+4) Cięcie przez kieszonkę wykonuje się w ścisłym kontakcie z koroną zęba.
+5) Cięcia pionowe należy prowadzić nad największą wypukłością korzenia w jego części środkowej.
+
+A. 2, 3 i 4
+B. 2, 4 i 5
+C. tylko 3
+D. 1, 2 i 5
+E. 1, 2, 3 i 4
+
+### PER09-016
+
+Wskaż prawidłowe ujęcie następstw wykonania cięć pionowych uwalniających:
+
+A. zwiększają mobilizację płata i poprawiają jego ukrwienie
+B. zwiększają mobilizację płata, lecz pogarszają jego ukrwienie
+C. ograniczają mobilizację płata i poprawiają jego ukrwienie
+D. ograniczają mobilizację płata i pogarszają jego ukrwienie
+E. zwiększają mobilizację płata bez wpływu na jego ukrwienie
+
+### PER09-017
+
+U pacjentki planowane jest poszerzenie strefy tkanek skeratynizowanych przez przesunięcie płata dowierzchołkowo, bez odsłaniania kości wyrostka zębodołowego. Płat należy wypreparować:
+
+A. na tępo raspatorem, jako płat pełnej grubości z okostną
+B. na tępo raspatorem, jako płat rozszczepiony bez okostnej
+C. na ostro skalpelem, jako płat pełnej grubości z okostną
+D. na ostro skalpelem, jako płat rozszczepiony bez okostnej
+E. na tępo raspatorem, jako płat złożony z przecięciem okostnej
+
+### PER09-018
+
+Oceń poprawność stwierdzeń dotyczących techniki szycia w chirurgii periodontologicznej:
+
+1) Szew prowadzi się od ruchomego do nieruchomego brzegu rany.
+2) Igłę chwyta się w jednej trzeciej odległości od jej ostrza.
+3) Węzły powinny leżeć poza linią cięcia, po ruchomej stronie brzegu rany.
+4) Najczęściej stosuje się igły o przekroju okrągłym, dzięki czemu tkanka płata nie ulega przecięciu.
+5) Nici monofilamentowe tworzą trwalszy węzeł niż nici polifilamentowe.
+
+A. 1 i 2
+B. 1 i 3
+C. 2 i 3
+D. 1, 3, 4 i 5
+E. tylko 1
+
+### PER09-019
+
+Oceń poprawność stwierdzeń dotyczących ubytków kości w przyzębiu i wskazań do leczenia chirurgicznego:
+
+1) Krater kostny jest ubytkiem podkostnym obejmującym dwa sąsiednie zęby.
+2) W ubytku nadkostnym dno kieszonki leży dowierzchołkowo w stosunku do brzegu kości wyrostka.
+3) Wśród ubytków śródściennych najrzadziej występują ubytki trójścienne.
+4) Wskazaniem do leczenia chirurgicznego jest kieszonka o głębokości 6 mm lub większej utrzymująca się po leczeniu niechirurgicznym.
+5) Poziomy ubytek kostny przy zębie przednim w kieszonce o takiej głębokości leczy się metodami niechirurgicznymi.
+
+A. 1, 2 i 3
+B. 1, 2, 3, 4 i 5
+C. 2, 4 i 5
+D. 1, 4 i 5
+E. 1 i 5
+
+### PER09-020
+
+Ubytek śródkostny przy zębie 45 obejmuje mniej niż jedną trzecią powierzchni korzenia i został oczyszczony z dostępu przedsionkowego, po czym zastosowano białka pochodne macierzy szkliwa. Ranę należy zamknąć:
+
+A. szwem węzełkowym kolistym prostym zakładanym dwuetapowo
+B. zmodyfikowanym pionowym szwem materacowym wewnętrznym
+C. poziomym szwem materacowym wewnętrznym prostym
+D. poziomym szwem materacowym wewnętrznym krzyżowym
+E. szyciem poziomowym łączącym szwy materacowe wewnętrzne po przecięciu okostnej
+
+### PER09-021
+
+Oceń poprawność stwierdzeń dotyczących opieki po periodontologicznym zabiegu regeneracyjnym:
+
+1) Szczotkowanie zębów w obszarze zabiegowym można rozpocząć w trzeciej dobie po zabiegu.
+2) Leczonych kieszonek nie sonduje się przez 6 do 9 miesięcy od zabiegu.
+3) Antybiotyk przy zastosowaniu biomateriałów podaje się przez siedem dni, rozpoczynając w dniu zabiegu lub dzień wcześniej.
+4) Standardowe oczyszczanie zębów po zastosowaniu błony zaporowej rozpoczyna się w tym samym czasie co po zabiegu z białkami macierzy szkliwa.
+5) Płukanie roztworem chlorheksydyny stosuje się jednorazowo, w dobie zabiegu.
+
+A. tylko 5
+B. 2 i 4
+C. 2 i 3
+D. 1, 2, 3 i 5
+E. 1 i 2
+
+### PER09-022
+
+Oceń poprawność stwierdzeń dotyczących oceny gojenia wczesnego po zabiegu regeneracyjnym:
+
+1) Wskaźnik wczesnego gojenia ocenia się w czternastej dobie po zabiegu.
+2) Trzeci stopień wskaźnika wczesnego gojenia odpowiada gojeniu wtórnemu.
+3) Obecność treści ropnej w ranie odpowiada najwyższemu stopniowi wskaźnika.
+4) Cienki fenotyp i wąskie brodawki międzyzębowe zwiększają prawdopodobieństwo utrudnionego gojenia.
+5) Przy utrudnionym gojeniu wizyty z profesjonalnym usuwaniem biofilmu powinny odbywać się co 7 dni.
+
+A. 1, 3 i 4
+B. 2, 3 i 5
+C. tylko 1
+D. 3, 4 i 5
+E. 1, 3, 4 i 5
+
+### PER09-023
+
+Igła najczęściej wykorzystywana w chirurgii periodontologicznej ma promień:
+
+A. 1/4 koła
+B. 3/8 koła
+C. 1/2 koła
+D. 5/8 koła
+E. 3/4 koła
+
+### PER09-024
+
+Wskaż prawidłową kolejność cięć w zmodyfikowanej operacji płatowej Widmana:
+
+A. cięcie wewnątrz kieszonki, cięcie paramarginalne, cięcie poziome oddzielające dziąsło od kości
+B. cięcie poziome oddzielające dziąsło od kości, cięcie paramarginalne, cięcie wewnątrz kieszonki
+C. cięcie paramarginalne, cięcie wewnątrz kieszonki, cięcie poziome oddzielające dziąsło od kości
+D. cięcie brzeżne, cięcie wewnątrz kieszonki, cięcie poziome oddzielające dziąsło od kości międzyzębowej
+E. cięcie paramarginalne, cięcie poziome oddzielające dziąsło od kości, cięcie wewnątrz kieszonki
+
+### PER09-025
+
+Które stwierdzenie dotyczące chirurgicznego oczyszczenia przyzębia po podniesieniu płata jest prawdziwe?
+
+A. polega na wycięciu pasa zmienionego zapalnie dziąsła cięciem paramarginalnym
+B. płat po oczyszczeniu przesuwa się dowierzchołkowo i stabilizuje szwami węzełkowymi
+C. jest metodą z wyboru przy poziomych ubytkach kostnych w odcinku przednim
+D. prowadzi do gojenia z odbudową nowego cementu i włókien ozębnej
+E. wskazaniem jest utrzymujący się stan zapalny przy zębach bocznych
+
+### PER09-026
+
+Po periodontologicznym zabiegu regeneracyjnym sondowanie leczonych kieszonek jest dopuszczalne najwcześniej po:
+
+A. 2 tygodniach
+B. 6 tygodniach
+C. 3 miesiącach
+D. 4 miesiącach
+E. 6 miesiącach
+
+### PER09-027
+
+Prawidłowym ujęciem zależności między morfologią ubytku śródkostnego a wynikiem leczenia regeneracyjnego jest:
+
+A. potencjał regeneracyjny nie zależy od głębokości ubytku, choć głębsze ubytki dają większą poprawę kliniczną
+B. potencjał regeneracyjny rośnie wraz z głębokością ubytku, a uzyskiwana poprawa kliniczna pozostaje od tej głębokości niezależna
+C. w ubytkach o większym kącie radiologicznym zysk klinicznego przyczepu jest większy
+D. ubytki jednościenne mają najlepszy, a ubytki trójścienne najsłabszy potencjał regeneracyjny
+E. dehiscencja przedsionkowej blaszki kostnej zwiększa potencjał regeneracyjny ubytku śródkostnego
+
+### PER09-028
+
+Wskaż prawidłowy opis wpływu czynników zależnych od operatora na wynik zabiegu regeneracyjnego:
+
+A. wydłużenie czasu trwania zabiegu wpływa niekorzystnie na przebieg gojenia
+B. wydłużenie czasu trwania zabiegu sprzyja dokładniejszemu oczyszczeniu i poprawia gojenie
+C. zastosowanie powiększenia i mikronarzędzi nie zmienia rokowania zabiegu
+D. dobór techniki zabiegowej należy do czynników związanych z morfologią ubytku
+E. doświadczenie operatora pozostaje bez wpływu na przebieg gojenia rany
+
+### PER09-029
+
+Leczenie resekcyjne ubytków kości w furkacjach zębów wielokorzeniowych przeprowadza się obecnie coraz rzadziej, ponieważ:
+
+A. wymaga uprzedniego szynowania zębów sąsiadujących z ubytkiem
+B. jego skuteczność zależy od stopnia rozbieżności korzeni zęba
+C. prowadzi do trwałego odsłonięcia furkacji i próchnicy korzenia zęba
+D. pogarsza parametry biomechaniczne zęba i grozi jego złamaniem
+E. wymaga jednoczasowej augmentacji tkanek miękkich wokół zęba
+
+### PER09-030
+
+Oceń poprawność stwierdzeń dotyczących ubytków kości w furkacjach zębów wielokorzeniowych:
+
+1) Trzon korzenia rozciąga się od połączenia szkliwno-cementowego do sklepienia furkacji.
+2) Tunelizacja jest jedynym zabiegiem resekcyjnym niewymagającym wcześniejszego leczenia endodontycznego.
+3) Resekcję korzenia wykonuje się najczęściej w zębach trzonowych żuchwy.
+4) Ubytek w furkacji stopnia III według Hampa jest wskazaniem do sterowanej regeneracji tkanek.
+5) W zębach trzonowych żuchwy wejście policzkowe do furkacji jest mniejsze od językowego.
+
+A. 1, 2, 3 i 5
+B. 3, 4 i 5
+C. 1, 2 i 5
+D. 1, 2 i 4
+E. tylko 5

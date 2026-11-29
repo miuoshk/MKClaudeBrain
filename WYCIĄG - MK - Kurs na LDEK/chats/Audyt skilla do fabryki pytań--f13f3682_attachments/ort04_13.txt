@@ -1,0 +1,412 @@
+ID: ORT04-001
+TEMAT: ORT-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących założeń klasyfikacji Angle'a:
+
+1) klasyfikację opisano w 1988 roku
+2) za klucz okluzji przyjęto pierwsze stałe zęby trzonowe dolne
+3) autor wyróżnił cztery klasy zwarciowe
+4) założono, że pozycja zębów kluczowych zmienia się wraz ze wzrostem podstawy kostnej
+5) klasyfikacja została zastąpiona przez system sześciu kluczy Andrewsa
+
+A. żadne z wymienionych
+B. tylko 5
+C. 1, 3 i 4
+D. tylko 4
+E. 2 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie pozycje są fałszywe. Klasyfikację opisano w **1899 roku**, a kluczem okluzji są pierwsze stałe zęby trzonowe **górne**, o których Angle założył, że mają **niezmienną pozycję** w stosunku do podstawy kostnej — dlatego zmiana wzajemnego ułożenia szóstek odbija dysproporcję w położeniu szczęk. Autor wyróżnił **trzy** klasy: I, II i III. Andrews wprowadził poprawki i sześć kluczy prawidłowego zgryzu, ale klasyfikacja Angle'a **nie została zastąpiona** — według Grabera żadna inna nie zastąpiła jej w odniesieniu do relacji przednio-tylnych.
+
+PROJEKT:
+encja: założenia klasyfikacji Angle'a
+prawda: żadne
+dowód: [5.1] Klasyfikacja Angle'a opisana w 1899 roku oparta jest na założeniu
+B: mutacja=dodanie pozycji 5 | kotwica=Andrews faktycznie wprowadził sześć kluczy | granica=klasyfikacja Angle'a nadal obowiązuje
+C: mutacja=dodanie pozycji 1, 3, 4 | kotwica=komplet dat i liczb brzmi wiarygodnie | granica=1899 rok, trzy klasy, pozycja niezmienna
+D: mutacja=dodanie pozycji 4 | kotwica=zmienność pozycji brzmi jak zdrowy rozsądek | granica=Angle założył niezmienność
+E: mutacja=dodanie pozycji 2, 4 | kotwica=szóstki dolne też uczestniczą w ocenie | granica=kluczem są zęby górne o stałej pozycji
+
+---
+
+ID: ORT04-002
+TEMAT: ORT-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących II klasy Angle'a:
+
+1) guzek policzkowy przedni górnej szóstki wpada między drugi ząb przedtrzonowy a pierwszy trzonowy dolny
+2) dolny łuk zębowy jest cofnięty względem górnego o szerokość guzka
+3) w grupie II zęby sieczne górne są wychylone, co zwiększa nagryz poziomy
+4) w tendencji do II klasy cofnięcie wynosi połowę szerokości guzka
+5) w grupie I zęby sieczne górne są ustawione prawidłowo lub wychylone
+
+A. tylko 5
+B. 2, 3, 4 i 5
+C. 1, 2, 4 i 5
+D. 1, 2, 3 i 4
+E. 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W II klasie guzek policzkowy przedni górnej szóstki wpada w przestrzeń **między drugim zębem przedtrzonowym a pierwszym trzonowym dolnym**, przez co dolny łuk jest cofnięty o **szerokość guzka**; w tendencji do II klasy guzek pokrywa pierwszy guzek policzkowy dolnej szóstki, czyli cofnięcie wynosi **połowę** tej szerokości. Podział na grupy dotyczy zębów siecznych: w **grupie I** są ustawione prawidłowo lub wychylone, co zwiększa nagryz poziomy. Fałszywy jest opis grupy II — tam zęby sieczne górne są **przechylone**, boczne mogą być wychylone i dowargowo obrócone, nagryz pionowy bywa pogłębiony, a poziomy normalny lub zmniejszony.
+
+PROJEKT:
+encja: II klasa Angle'a i jej grupy
+prawda: 1, 2, 4, 5
+dowód: [5.1] wpada w przestrzeń pomiędzy drugim zębem przedtrzonowym a pierwszym
+A: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=opis grupy I jest prawdziwy | granica=pomija trzy prawdziwe pozycje
+B: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=w grupie II sieczne są przechylone
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=wychylenie dotyczy grupy I
+E: mutacja=usunięcie pozycji 1, 2 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija definicję zwarciową klasy
+
+---
+
+ID: ORT04-003
+TEMAT: ORT-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłowy opis zwarcia w III klasie Angle'a:
+
+A. guzek policzkowy przedni górnej szóstki wpada w bruzdę między drugim a trzecim guzkiem policzkowym dolnej szóstki
+B. guzek policzkowy przedni górnej szóstki wpada w przednią bruzdę międzyguzkową dolnej szóstki
+C. guzek policzkowy przedni górnej szóstki pokrywa pierwszy guzek policzkowy dolnej szóstki
+D. guzek policzkowy przedni górnej szóstki wpada między drugi przedtrzonowiec a pierwszy trzonowiec dolny
+E. guzek policzkowy tylny górnej szóstki wpada w bruzdę między pierwszym a drugim guzkiem policzkowym dolnej szóstki, a dolny łuk jest cofnięty o połowę szerokości guzka
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W III klasie guzek policzkowy przedni pierwszego górnego trzonowca wpada w bruzdę **między drugim a trzecim guzkiem policzkowym** dolnej szóstki, czyli dalej ku tyłowi niż w klasie I. Dolny łuk jest wówczas ustawiony **do przodu** względem górnego o szerokość guzka, a zęby sieczne dolne stoją przed górnymi przy ujemnym nagryzie poziomym. Wpadanie w **przednią bruzdę międzyguzkową** opisuje klasę I, przestrzeń między drugim przedtrzonowcem a szóstką — klasę II, a pokrycie pierwszego guzka policzkowego — tendencję do II klasy. Wszystkie cztery opisy różnią się wyłącznie punktem odniesienia na dolnej szóstce.
+
+PROJEKT:
+encja: definicja zwarciowa III klasy Angle'a
+dowód: [5.1] wpada w bruzdę między drugim a trzecim policzkowym guzkiem pierwszego
+A: KLUCZ
+B: mutacja=punkt odniesienia | kotwica=prawidłowy opis, ale klasy I | granica=przednia bruzda to zgryz neutralny
+C: mutacja=punkt odniesienia | kotwica=prawidłowy opis, ale tendencji do II klasy | granica=pokrycie guzka to połowa szerokości
+D: mutacja=punkt odniesienia | kotwica=prawidłowy opis, ale klasy II | granica=przestrzeń przedtrzonowa to klasa II
+E: mutacja=guzek i kierunek | kotwica=rozbudowany opis z prawdziwymi elementami | granica=odniesieniem jest guzek przedni, łuk wysunięty
+
+---
+
+ID: ORT04-004
+TEMAT: ORT-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent 14 lat: brak zawiązka drugiego zęba przedtrzonowego w żuchwie po stronie prawej, pierwszy stały trzonowiec dolny przewędrował do przodu, klinicznie stwierdza się po tej stronie III klasę Angle'a. Postępowaniem diagnostycznym z wyboru jest:
+
+A. rozpoznanie III klasy szkieletowej i skierowanie do leczenia chirurgicznego
+B. rekonstrukcja położenia pierwszych zębów trzonowych podczas analizy modeli
+C. przyjęcie klasy kłowej jako jedynego kryterium rozpoznania
+D. uznanie klasyfikacji Angle'a za nieprzydatną i oparcie diagnozy wyłącznie na kącie ANB
+E. rozpoznanie tendencji do III klasy z powodu połowicznego przemieszczenia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Klasyfikacja Angle'a staje się **zawodna**, gdy z powodu braku zawiązka drugiego przedtrzonowca albo wczesnej utraty zęba mlecznego pierwszy stały trzonowiec przewędrował do przodu i ustawił się w **klasie pozornej**, niebędącej odbiciem jego uprzedniej pozycji względem bazy kostnej. Aby ustalić klasę rzeczywistą, podczas analizy modeli przeprowadza się **rekonstrukcję położenia** pierwszych zębów trzonowych. Rozpoznanie klasy szkieletowej na tej podstawie byłoby błędem, bo obraz zwarciowy jest artefaktem wędrówki zęba. Klasyfikacja nie staje się przez to nieprzydatna — wymaga jedynie korekty pomiaru.
+
+PROJEKT:
+encja: pozorna klasa Angle'a po wędrówce trzonowca
+dowód: [5.1] przewędrował do przodu, ustawiając się w pozornej klasie, niebędącej
+A: mutacja=wniosek diagnostyczny | kotwica=obraz kliniczny odpowiada III klasie | granica=to klasa pozorna, nie szkieletowa
+B: KLUCZ
+C: mutacja=kryterium | kotwica=klasa kłowa jest realnym uzupełnieniem | granica=stanowi uzupełnienie, nie zamiennik
+D: mutacja=zakres zawodności | kotwica=klasyfikacja rzeczywiście bywa zawodna | granica=wymaga rekonstrukcji, nie odrzucenia
+E: mutacja=stopień | kotwica=tendencja to realna kategoria pośrednia | granica=dotyczy połowy szerokości guzka, nie wędrówki
+
+---
+
+ID: ORT04-005
+TEMAT: ORT-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłowym opisem I klasy kłowej jest stwierdzenie, że kieł górny wpada w zagłębienie utworzone na styku:
+
+A. kła dolnego i zęba siecznego bocznego
+B. pierwszego i drugiego zęba przedtrzonowego
+C. drugiego przedtrzonowego i pierwszego trzonowego
+D. kła dolnego i pierwszego zęba przedtrzonowego
+E. zębów siecznych przyśrodkowego i bocznego
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W **I klasie kłowej** kieł górny wpada w zagłębienie utworzone na styku **kła dolnego i pierwszego zęba przedtrzonowego**. Przesunięcie punktu odniesienia o jedną pozycję do przodu — na styk kła dolnego z zębem siecznym bocznym — opisuje **II klasę kłową**, a o jedną do tyłu, na styk pierwszego i drugiego przedtrzonowca, **III klasę kłową**. Trzy definicje różnią się więc wyłącznie sąsiedztwem, w które trafia kieł górny. Klasyfikacja kłów powstała jako **uzupełnienie** klasyfikacji Angle'a, a mniejsze przemieszczenia określa się ułamkiem, na przykład 1/2 czy 1/4 danej klasy.
+
+PROJEKT:
+encja: I klasa kłowa
+dowód: [5.2] kieł górny wpada w zagłębienie utworzone na styku kła dolnego i
+A: mutacja=sąsiedztwo | kotwica=prawidłowy opis, ale II klasy kłowej | granica=to punkt odniesienia klasy II
+B: mutacja=sąsiedztwo | kotwica=prawidłowy opis, ale III klasy kłowej | granica=to punkt odniesienia klasy III
+C: mutacja=sąsiedztwo | kotwica=kolejne sąsiedztwo w tym samym szeregu | granica=nie występuje w klasyfikacji kłów
+D: KLUCZ
+E: mutacja=sąsiedztwo | kotwica=odcinek przedni, sąsiedztwo kła | granica=nie występuje w klasyfikacji kłów
+
+---
+
+ID: ORT04-006
+TEMAT: ORT-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż stwierdzenie, które nie odpowiada charakterystyce zgryzu prostego:
+
+A. brzegi zębów siecznych dolnych kontaktują z brzegami górnych
+B. jest postacią pośrednią między zgryzem głębokim a otwartym
+C. jego uzyskanie w leczeniu przodozgryzu oznacza wyleczenie wady
+D. przy zachowanym zaguzkowaniu w bokach uważany jest za prawidłowy
+E. nie występuje w nim szpara niedogryzowa
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zgryz prosty to postać **pośrednia**: brzegi zębów siecznych dolnych kontaktują z brzegami górnych, więc nie ma ani zwiększonego nagryzu pionowego, ani szpary niedogryzowej. Przy zachowaniu prawidłowego zaguzkowania w odcinkach bocznych uznaje się go za **prawidłowy**. Nie wolno go jednak utożsamiać z wyleczeniem: osiągnięcie zgryzu prostego w leczeniu **przodozgryzów czy zgryzów otwartych** nie jest wyleczeniem, ponieważ **grozi nawrotem** nieprawidłowości. To rozróżnienie ma bezpośrednie znaczenie przy planowaniu zakresu leczenia i retencji.
+
+PROJEKT:
+encja: zgryz prosty jako postać pośrednia
+dowód: [5.3] zgryzu prostego w leczeniu przodozgryzów czy zgryzów otwartych nie można
+A: mutacja=przynależność | kotwica=opis kontaktu brzegów | granica=to definicja zgryzu prostego
+B: mutacja=przynależność | kotwica=pojęcie pośredniości bywa mylące | granica=wprost nazwany postacią pośrednią
+C: KLUCZ
+D: mutacja=przynależność | kotwica=warunek zaguzkowania brzmi jak zastrzeżenie | granica=przy nim zgryz uznaje się za prawidłowy
+E: mutacja=przynależność | kotwica=brak szpary wynika z kontaktu brzegów | granica=szpara cechuje zgryz otwarty
+
+---
+
+ID: ORT04-007
+TEMAT: ORT-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących nagryzu pionowego:
+
+1) określa pionowe relacje zębów siecznych
+2) za prawidłową głębokość uważa się przykrywanie dolnych siecznych przez górne w 1/3 wysokości
+3) niektórzy autorzy uznają za normę przykrywanie w 1/2 wysokości
+4) w zgryzach otwartych występuje ujemny nagryz pionowy
+5) mierzy się go w zwarciu od ściany wargowej dolnego siekacza do brzegu siecznego górnego
+
+A. tylko 5
+B. 1, 2, 3 i 4
+C. 2, 3, 4 i 5
+D. 1, 3 i 4
+E. 1, 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Nagryz pionowy (*overbite*) określa **pionowe** relacje zębów siecznych; za prawidłową głębokość uznaje się przykrywanie dolnych siecznych przez górne w **1/3** ich wysokości, a niektórzy autorzy dopuszczają jako normę — jako wyraz zmian ewolucyjnych — przykrywanie w **1/2**. W zgryzach otwartych zjawisko jest odwrotne: pojawia się szpara niedogryzowa, nazywana **ujemnym nagryzem pionowym**. Fałszywy jest natomiast opis pomiaru — podany sposób dotyczy nagryzu **poziomego**. Nagryz pionowy mierzy się od rzutu brzegu siecznego przyśrodkowego górnego na ścianę wargową zęba dolnego i stąd do brzegu siecznego tego zęba.
+
+PROJEKT:
+encja: nagryz pionowy
+prawda: 1, 2, 3, 4
+dowód: [5.3] Nagryz pionowy (overbite) – określa pionowe relacje zębów siecznych
+A: mutacja=podmiana pozycji 1, 2, 3, 4 na 5 | kotwica=opis pomiaru brzmi technicznie | granica=to sposób pomiaru nagryzu poziomego
+C: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=to sposób pomiaru nagryzu poziomego
+D: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija wartość prawidłowej głębokości
+E: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=to sposób pomiaru nagryzu poziomego
+
+---
+
+ID: ORT04-008
+TEMAT: ORT-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zakres kąta ANB wskazujący na I klasę szkieletową wynosi:
+
+A. od 0 do 4 stopni
+B. od 4 do 8 stopni
+C. poniżej 0 stopni
+D. powyżej 4 stopni
+E. od 0 do 4 stopni przy jednoczesnym cofnięciu żuchwy względem szczęki o połowę szerokości guzka
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Większość badaczy ustala klasę szkieletową na podstawie pomiarów teleradiologicznych, a w nich wielkości **kąta ANB**: zakres **od 0 do 4 stopni** wskazuje na I klasę, **powyżej 4 stopni** na II, a **poniżej 0 stopni** na III. W I klasie szkieletowej szczęka jest **nieznacznie wysunięta** przed żuchwę, w II żuchwa jest względem szczęki cofnięta, a w III wysunięta. Rozbudowany wariant miesza dwa niezależne układy odniesienia: kąt ANB opisuje relację **szkieletową**, a szerokość guzka — relację **zwarciową** w klasyfikacji Angle'a. W klasach II i III wyróżnia się ponadto stopnie nasilenia: małe, średnie i duże.
+
+PROJEKT:
+encja: kąt ANB a klasa szkieletowa
+dowód: [5.4] kąta ANB wynoszący od 0 do 4° wskazuje na I klasę szkieletową
+A: KLUCZ
+B: mutacja=zakres | kotwica=sąsiaduje z prawidłowym przedziałem | granica=powyżej 4° to już II klasa
+C: mutacja=klasa | kotwica=prawdziwy zakres, ale III klasy | granica=wartości ujemne to klasa III
+D: mutacja=klasa | kotwica=prawdziwy zakres, ale II klasy | granica=powyżej 4° to klasa II
+E: mutacja=układ odniesienia | kotwica=zaczyna się od prawidłowego zakresu | granica=miesza kryterium szkieletowe ze zwarciowym
+
+---
+
+ID: ORT04-009
+TEMAT: ORT-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klas szkieletowych:
+
+1) w I klasie szkieletowej szczęka jest nieznacznie wysunięta przed żuchwę
+2) w II klasie żuchwa jest cofnięta w stosunku do szczęki
+3) w III klasie żuchwa jest wysunięta w stosunku do szczęki
+4) wielkość dysproporcji określa się jako małą, średnią i dużą
+5) klasę szkieletową ustala się najczęściej na podstawie analizy modeli gipsowych
+
+A. 1 i 2
+B. 3 i 5
+C. 1, 2, 4 i 5
+D. 1, 2 i 3
+E. 2 i 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są dwie pozycje: w **II klasie** żuchwa jest cofnięta w stosunku do szczęki, a w **III klasie** wysunięta. Opis I klasy jest odwrócony — to **szczęka** jest nieznacznie wysunięta przed żuchwę, a nie odwrotnie, więc sformułowanie w tej postaci trzeba czytać uważnie. Klasę szkieletową ustala się najczęściej na podstawie pomiarów **teleradiologicznych**, w szczególności kąta ANB, a nie analizy modeli gipsowych — modele służą do oceny relacji zwarciowych. Stopnie nasilenia dysproporcji określa się jako małe, średnie i duże, ale dotyczy to wyłącznie klas **II i III**.
+
+PROJEKT:
+encja: klasy szkieletowe
+prawda: 2, 3
+dowód: [5.4] W klasie II żuchwa w stosunku do szczęki jest cofnięta, a wysunięta
+A: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje prawdziwą pozycję o II klasie | granica=stopnie dotyczą tylko klas II i III
+B: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje prawdziwą pozycję o III klasie | granica=klasę ustala się teleradiologicznie
+C: mutacja=podmiana pozycji 3 na 1, 4, 5 | kotwica=zawiera prawdziwą pozycję o II klasie | granica=trzy dodane pozycje są nieścisłe
+D: mutacja=dodanie pozycji 1 | kotwica=zachowuje obie prawdziwe pozycje | granica=stopnie nasilenia dotyczą klas II i III
+E: KLUCZ
+
+---
+
+ID: ORT04-010
+TEMAT: ORT-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka 16 lat: zęby sieczne górne przechylone, sieczne boczne wychylone i dowargowo obrócone, nagryz pionowy pogłębiony, nagryz poziomy zmniejszony, dolny łuk cofnięty o szerokość guzka. Rozpoznaniem jest:
+
+A. II klasa Angle'a, grupa I
+B. III klasa Angle'a z ujemnym nagryzem poziomym
+C. tendencja do II klasy Angle'a, grupa II
+D. II klasa Angle'a, grupa II
+E. I klasa Angle'a z nieprawidłowym ustawieniem zębów w odcinku przednim i pogłębionym nagryzem pionowym
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Cofnięcie dolnego łuku o **pełną szerokość guzka** rozstrzyga między klasą II a tendencją do niej — przy tendencji cofnięcie wynosiłoby **połowę** tej szerokości. Podział na grupy zależy od ustawienia zębów siecznych: **grupa II** to sieczne górne **przechylone**, boczne wychylone i dowargowo obrócone, nagryz pionowy pogłębiony, a poziomy normalny lub zmniejszony. Grupa I obejmuje sieczne górne prawidłowe lub wychylone ze **zwiększonym** nagryzem poziomym — czyli obraz odwrotny w wymiarze poziomym. W I klasie ustawienie podstaw jest harmonijne, a nieprawidłowość ograniczona do odcinka przedniego.
+
+PROJEKT:
+encja: rozpoznanie II klasy Angle'a grupy II
+dowód: [5.1] Grupa II. Zęby sieczne górne są przechylone. Zęby sieczne boczne mogą
+A: mutacja=grupa | kotwica=prawidłowa klasa, błędna grupa | granica=grupa I ma zwiększony nagryz poziomy
+B: mutacja=klasa | kotwica=wada z wyraźnym zaburzeniem siecznych | granica=nagryz poziomy nie jest ujemny
+C: mutacja=stopień | kotwica=prawidłowa grupa, błędny stopień | granica=cofnięcie o pełną szerokość guzka
+D: KLUCZ
+E: mutacja=klasa | kotwica=poprawnie opisuje pogłębiony nagryz | granica=w I klasie łuk nie jest cofnięty
+
+---
+
+ID: ORT04-011
+TEMAT: ORT-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną zwarcia centralnego jest stwierdzenie, że:
+
+A. stanowi zakończenie swobodnego ruchu przywodzenia żuchwy
+B. jest tożsame z pojęciem zgryzu
+C. cechuje je największe oddalenie podstawy żuchwy od podstawy szczęki
+D. występuje wyłącznie w I klasie Angle'a
+E. stanowi zakończenie ruchu odwodzenia żuchwy przy maksymalnym zaguzkowaniu zębów obu łuków
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zwarcie centralne, zwane też naturalnym, stanowi zakończenie **swobodnego ruchu przywodzenia** żuchwy, cechuje je **maksymalne zaguzkowanie** zębów i **największe zbliżenie** podstawy żuchwy do podstawy szczęki. Wariant o oddaleniu podstaw odwraca tę relację przestrzenną. Rozbudowany wariant zamienia kierunek ruchu: **odwodzenie** to otwieranie ust, więc nie może kończyć się maksymalnym zaguzkowaniem. Zwarcia centralnego nie należy utożsamiać ze **zgryzem** — ten jest pojęciem **dynamicznym**, obejmującym różne wzajemne relacje żuchwy względem szczęki.
+
+PROJEKT:
+encja: zwarcie centralne
+dowód: [5.3] Zwarcie centralne, zwane też naturalnym, stanowi zakończenie swobodnego
+A: KLUCZ
+B: mutacja=tożsamość pojęć | kotwica=oba dotyczą relacji łuków | granica=zgryz jest pojęciem dynamicznym
+C: mutacja=kierunek relacji | kotwica=zachowuje właściwe struktury odniesienia | granica=podstawy są maksymalnie zbliżone
+D: mutacja=zakres | kotwica=I klasa uchodzi za normę | granica=zwarcie centralne występuje w każdej klasie
+E: mutacja=kierunek ruchu | kotwica=poprawnie opisuje zaguzkowanie | granica=to ruch przywodzenia, nie odwodzenia
+
+---
+
+ID: ORT04-012
+TEMAT: ORT-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który opis nagryzu poziomego jest prawidłowy?
+
+A. określa pionowe relacje zębów siecznych
+B. mierzy się go od brzegu siecznego dolnego do szyjki zęba górnego
+C. w tyłozgryzach jest ujemny
+D. w przodozgryzach jest powiększony
+E. określa przednio-tylną relację zębów siecznych
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Nagryz poziomy (*overjet*) określa **przednio-tylną** relację zębów siecznych i mierzy się go w zwarciu łuków od **ściany wargowej** zęba siecznego dolnego do **brzegu siecznego** zęba przyśrodkowego górnego. Relacje pionowe opisuje natomiast nagryz **pionowy** — to najczęstsze pomylenie obu pojęć. Kierunek zmian w wadach jest odwrotny do sugerowanego przez dwa warianty: **tyłozgryzy** cechuje różnego stopnia **powiększenie** nagryzu poziomego, a **przodozgryzy** nagryz **ujemny**, zwany też odwrotnym, obejmujący różne formy ustawienia dolnych siecznych przed górnymi.
+
+PROJEKT:
+encja: nagryz poziomy
+dowód: [5.3] Nagryz poziomy (overjet) – określa przednio-tylną relację zębów
+A: mutacja=wymiar | kotwica=prawidłowa definicja, ale nagryzu pionowego | granica=poziomy dotyczy relacji przednio-tylnej
+B: mutacja=punkty pomiaru | kotwica=oba punkty leżą na zębach siecznych | granica=mierzy się do brzegu siecznego górnego
+C: mutacja=kierunek w wadzie | kotwica=zachowuje związek z grupą wad | granica=w tyłozgryzach jest powiększony
+D: mutacja=kierunek w wadzie | kotwica=zachowuje związek z grupą wad | granica=w przodozgryzach jest ujemny
+E: KLUCZ
+
+---
+
+ID: ORT04-013
+TEMAT: ORT-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Kieł górny rzutuje osią długą na miejsce styku kła dolnego z zębem siecznym bocznym, przy czym przemieszczenie wynosi połowę szerokości kła dolnego. Prawidłowym zapisem jest:
+
+A. 1/2 I klasy kłowej
+B. 1/4 II klasy kłowej
+C. 1/2 II klasy kłowej
+D. 1/2 III klasy kłowej
+E. pełna II klasa kłowa
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rzutowanie osi długiej kła górnego na **styk kła dolnego z zębem siecznym bocznym** definiuje **II klasę kłową**, a gdy kieł górny jest przesunięty do przodu o mniej niż szerokość kła dolnego, określa się to ułamkiem — przy połowie tej szerokości zapis brzmi **1/2 II klasy kłowej**. Ułamek 1/4 opisywałby przemieszczenie mniejsze, a nie połowiczne. **III klasa kłowa** to zagłębienie na styku pierwszego i drugiego przedtrzonowca, czyli kierunek przeciwny. Pełna II klasa oznaczałaby przemieszczenie o całą szerokość kła, co przeczy warunkowi zadania.
+
+PROJEKT:
+encja: zapis ułamkowy klasy kłowej
+dowód: [5.2] przypadku kiedy kieł górny ustawiony jest do przodu o mniej niż
+A: mutacja=klasa | kotwica=ułamek prawidłowy, klasa błędna | granica=I klasa jest stanem prawidłowym, bez ułamków
+B: mutacja=ułamek | kotwica=prawidłowa klasa, mniejszy ułamek | granica=przemieszczenie wynosi połowę
+C: KLUCZ
+D: mutacja=klasa | kotwica=ułamek prawidłowy, kierunek odwrotny | granica=III klasa to styk przedtrzonowców
+E: mutacja=stopień | kotwica=klasa prawidłowa, brak ułamka | granica=pełna klasa to cała szerokość kła

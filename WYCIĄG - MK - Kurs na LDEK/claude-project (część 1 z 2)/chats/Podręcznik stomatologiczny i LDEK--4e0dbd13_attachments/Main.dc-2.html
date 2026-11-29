@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Podręcznik · czytnik rozdziału</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F5A33}a:hover{color:#173A2A}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="min-height: 2300px; background: {{c.bg}}; font-family: 'Hanken Grotesk', Arial, sans-serif; display: flex; flex-wrap: wrap;">
+
+<aside aria-label="Kurs na LDEK — menu nawigacji" style="flex: 1 1 240px; max-width: 260px; background: {{c.side}}; border-right: 1px solid {{c.sideLine}}; box-sizing: border-box; display: flex; flex-direction: column;">
+<div style="height: 64px; padding: 0 12px 0 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid {{c.sideLine}}">
+<a href="#" aria-label="Kurs na LDEK" style="text-decoration: none"><div style="display: flex; align-items: center; gap: 6px"><svg role="img" aria-label="Znak Kursu na LDEK" width="28" height="28" viewBox="122 122 1173 1173" style="display: block; flex-shrink: 0"><defs><mask id="kpodr" maskUnits="userSpaceOnUse" x="122" y="122" width="1173" height="1173"><path fill="#ffffff" d="M914.93,1135.06c-18.52,28.61-40.14,39.83-60.05,39.83-29.74,0-55.71-24.99-61.96-54.43-9.9-46.29-34.84-207.63-84.26-208.58-49.42.95-74.35,162.29-84.26,208.58-6.25,29.43-32.22,54.43-61.96,54.43-19.93,0-41.54-11.21-60.05-39.83-94.7-146.4-36.7-257.81-47.56-327.17-11.23-71.95-80.73-122.47-77.81-235.44,2.57-96.73,52.79-194.76,170.99-194.76,79.75,0,99.29,37.05,160.65,37.05s80.9-37.05,160.65-37.05c118.21,0,168.42,98.03,170.99,194.76,2.92,112.97-66.58,163.5-77.8,235.44-10.88,69.36,47.12,180.78-47.56,327.17Z"></path><path fill="#000000" stroke="#000000" stroke-width="0" stroke-linejoin="miter" stroke-miterlimit="8" d="M810.61,809.69l-31.31-35.58c-8.42-9.56-15.78-19.99-21.87-30.98l-2.8-5.06-26.7,57.73.87,1.09c2.3,2.88,4.62,5.64,6.88,8.22l31.33,35.6c49.4,56.15,75.89,126.86,74.6,199.12v.42c-.16,8.61-.31,17.52.12,26.25l.55,51.18c.08,7.54,6.98,13.44,15.71,13.44,6.06,0,11.45-2.96,14.08-7.72l4.91-8.9c6.52-11.83,11.04-24.23,13.44-36.85,7.21-38.01,7.19-75.03-.07-110.04-11.95-57.58-39.53-112.19-79.76-157.92ZM737.31,652.23l60.2,27.24-88.85-182.21-88.84,182.18,60.27-27.23.82,10.68c-.08,40.39-15.31,79.88-42.88,111.2l-31.31,35.58c-40.23,45.73-67.82,100.34-79.76,157.92-7.25,35-7.27,72.03-.07,110.04,2.4,12.62,6.93,25.02,13.45,36.86l4.91,8.89c2.63,4.76,8.020,7.72,14.08,7.72,8.73,0,15.63-5.91,15.71-13.45l.55-51.01c.44-8.91.28-17.82.14-26.44v-.41c-1.3-72.26,25.2-142.97,74.59-199.11l31.33-35.6c35.29-40.11,54.77-90.61,54.85-142.19l.82-10.67Z"></path></mask></defs><circle cx="708.66" cy="708.66" r="586.52" fill="#EFE4C6"></circle><rect x="122" y="122" width="1173" height="1173" fill="{{c.side}}" mask="url(#kpodr)"></rect><circle cx="708.66" cy="303.59" r="61.16" fill="#E9A53A"></circle></svg><div style="display: flex; flex-direction: column; gap: 1.7px; width: 40.2px"><span style="display: block; font-size: 11.81px; font-weight: 400; line-height: 0.8; white-space: nowrap; color: {{c.sideMuted}}">Kurs na</span><span style="display: block; font-size: 17px; font-weight: 800; line-height: 0.75; letter-spacing: -0.02em; white-space: nowrap; color: #EFE4C6">LDEK</span></div></div></a>
+</div>
+<div style="padding: 16px 16px 16px 20px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid {{c.sideLine}}">
+<span style="flex: 0 0 40px; height: 40px; border-radius: 50%; background: #2F5A33; color: #EFE4C6; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800">MK</span>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 auto"><span style="font-size: 14px; font-weight: 700; color: #EFE4C6">Miłosz Krysiak</span><span style="font-size: 12.5px; color: {{c.sideMuted}}">LDEK · 12 dni</span></div>
+</div>
+<nav aria-label="Główna nawigacja" style="padding: 16px 8px; display: flex; flex-direction: column; gap: 4px">
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 14px; text-decoration: none; font-size: 14px; font-weight: 500; color: {{c.sideText}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.sideMuted}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg>Pulpit</a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 14px; text-decoration: none; font-size: 14px; font-weight: 700; color: #EFE4C6; background: {{c.sideActive}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EFE4C6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"></path><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"></path></svg>Moje przedmioty</a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 14px; text-decoration: none; font-size: 14px; font-weight: 500; color: {{c.sideText}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.sideMuted}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6M8 13h8M8 17h5"></path></svg>Arkusze CEM</a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 14px; text-decoration: none; font-size: 14px; font-weight: 500; color: {{c.sideText}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.sideMuted}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>Statystyki</a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 14px; text-decoration: none; font-size: 14px; font-weight: 500; color: {{c.sideText}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.sideMuted}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg>Ustawienia</a>
+</nav>
+<div style="margin: 8px 16px; padding: 16px; border-radius: 14px; border: 1px solid {{c.sideLine}}; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.sideMuted}}">Do sesji zimowej 2027</span>
+<span style="font-size: 28px; line-height: 32px; font-weight: 800; letter-spacing: -0.03em; color: #EFE4C6; font-variant-numeric: tabular-nums">79 dni</span>
+<span style="font-size: 12.5px; color: {{c.sideMuted}}">1 lutego 2027</span></div>
+</aside>
+
+<div style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column">
+<header style="min-height: 64px; flex-shrink: 0; background: {{c.header}}; border-bottom: 1px solid {{c.line}}; padding: 12px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<nav aria-label="Ścieżka nawigacji" style="display: flex; align-items: center; gap: 6px; font-size: 13px; min-width: 0"><span style="color: {{c.muted}}; font-weight: 500">LDEK</span><span style="color: {{c.muted2}}">›</span><span style="color: {{c.muted}}; font-weight: 500">Periodontologia</span><span style="color: {{c.muted2}}">›</span><span style="color: {{c.ink}}; font-weight: 600">Podręcznik</span></nav>
+<button type="button" style="display: flex; align-items: center; gap: 10px; width: 300px; height: 36px; padding: 0 8px 0 12px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.input}}; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{c.muted2}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span style="flex: 1 1 auto; text-align: left; font-size: 13px; color: {{c.muted2}}">Szukaj hasła lub sekcji, np. CAL</span><kbd style="display: inline-flex; align-items: center; height: 20px; padding: 0 6px; border-radius: 6px; border: 1px solid {{c.line}}; font-family: inherit; font-size: 11px; font-weight: 600; color: {{c.muted2}}">Ctrl K</kbd></button>
+</header>
+
+<main style="padding: 32px 40px 64px; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Przedmiot kliniczny</p><h1 style="margin: 0; font-size: 28px; line-height: 32px; font-weight: 800; letter-spacing: -0.03em; color: {{c.ink}}">Periodontologia</h1></div>
+<div role="tablist" aria-label="Sekcje przedmiotu" style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.surface}}">
+<button type="button" role="tab" aria-selected="true" style="height: 32px; padding: 0 14px; border-radius: 999px; border: 0; font-size: 13px; font-weight: 700; background: {{c.primary}}; color: #EFE4C6; cursor: pointer">Podręcznik</button>
+<button type="button" role="tab" aria-selected="false" style="height: 32px; padding: 0 14px; border-radius: 999px; border: 0; font-size: 13px; font-weight: 500; background: transparent; color: {{c.muted}}; cursor: pointer">Karty do nauki</button>
+<button type="button" role="tab" aria-selected="false" style="height: 32px; padding: 0 14px; border-radius: 999px; border: 0; font-size: 13px; font-weight: 500; background: transparent; color: {{c.muted}}; cursor: pointer">Mapa i atlas</button>
+<button type="button" role="tab" aria-selected="false" style="height: 32px; padding: 0 14px; border-radius: 999px; border: 0; font-size: 13px; font-weight: 500; background: transparent; color: {{c.muted}}; cursor: pointer">Testy</button>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<aside aria-label="Sekcje rozdziału" style="flex: 1 1 220px; max-width: 260px; display: flex; flex-direction: column; gap: 16px">
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 16px 12px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0 0 8px 8px; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Rozdział 5 · sekcje</p>
+<sc-for list="{{toc}}" as="s" hint-placeholder-count="7">
+<a href="#" style="{{s.style}}"><span style="{{s.dotStyle}}"></span><span style="flex: 1;">{{s.title}}</span></a>
+</sc-for>
+</section>
+<section style="background: {{c.soft}}; border: 1px solid {{c.soft}}; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Postęp rozdziału</p>
+<p style="margin: 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em; color: {{c.ink}}; font-variant-numeric: tabular-nums">3<span style="font-size: 15px; font-weight: 700; color: {{c.muted}}"> / 7 sekcji</span></p>
+<span style="display: block; height: 6px; border-radius: 999px; background: {{c.track}}"><span style="display: block; height: 6px; border-radius: 999px; width: 43%; background: {{c.progress}}"></span></span>
+<p style="margin: 0; font-size: 12.5px; line-height: 16px; font-weight: 500; color: {{c.muted2}}">Test zamykający czeka na koniec rozdziału</p>
+</section>
+</aside>
+
+<article style="flex: 999 1 560px; min-width: 0; max-width: 760px; display: flex; flex-direction: column; gap: 20px">
+
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Rozdział 5</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 44px; font-weight: 800; letter-spacing: -0.03em; color: {{c.ink}}">Kliniczne badanie periodontologiczne</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12.5px; font-weight: 600">ok. 22 min</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; border: 1px solid {{c.line}}; color: {{c.muted}}; font-size: 12.5px; font-weight: 600"><span style="width: 6px; height: 6px; border-radius: 50%; background: {{c.muted}}"></span>Często pytane</span>
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12.5px; font-weight: 600">Górska, rozdz. 5, s. 53–66</span>
+</div>
+<div role="radiogroup" aria-label="Tryb czytania" style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.surface}}; width: fit-content; margin-top: 4px">
+<button type="button" role="radio" aria-checked="{{pelny}}" onClick="{{setPelny}}" style="{{pelnyBtn}}">Pełny tekst</button>
+<button type="button" role="radio" aria-checked="{{esencja}}" onClick="{{setEsencja}}" style="{{esencjaBtn}}">Tylko esencja</button>
+</div>
+</section>
+
+<section aria-labelledby="pre-h" style="background: {{c.soft}}; border: 1px solid {{c.soft}}; border-radius: 22px; padding: 20px 28px; display: flex; flex-direction: column; gap: 10px">
+<p id="pre-h" style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Zanim zaczniesz · 3 pytania</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: {{c.muted}}">Odpowiedz, zanim przeczytasz. Nawet zgadywanie pomaga zapamiętać to, co przeczytasz za chwilę. Wrócimy do tych pytań na końcu rozdziału.</p>
+<ol style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 22px; color: {{c.ink}}; display: flex; flex-direction: column; gap: 4px">
+<li>Od jakiego punktu mierzysz utratę przyczepu: od brzegu dziąsła czy od CEJ?</li>
+<li>Co znaczy kod 3 w badaniu przesiewowym CPITN?</li>
+<li>Dlaczego BoP mówi o rozległości zapalenia, a nie o jego nasileniu?</li>
+</ol>
+<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.okBg}}; color: {{c.ok}}; font-size: 12.5px; font-weight: 700; width: fit-content">Odpowiedziano 3 z 3</span>
+</section>
+
+<section aria-labelledby="sec-pomiary" style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 28px 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">§ 4 · często pytane</p>
+<h3 id="sec-pomiary" style="margin: 0; font-size: 24px; line-height: 30px; font-weight: 800; letter-spacing: -0.02em; color: {{c.ink}}">PD, CAL i recesja: trzy pomiary, jeden punkt odniesienia</h3>
+</div>
+
+<div style="background: {{c.hero}}; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.heroText}}">Zapamiętaj</p>
+<p style="margin: 0; font-size: 17px; line-height: 26px; font-weight: 700; color: #EFE4C6">CEJ się nie rusza, brzeg dziąsła tak. Dlatego CAL pokazuje rzeczywistą utratę przyczepu, a PD tylko głębokość kieszonki. Różnica między nimi to recesja.</p>
+</div>
+
+<sc-if value="{{pelny}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: {{c.ink}}">Przy badaniu przyzębia mierzysz sondą trzy odległości. Wszystkie kończą się w tym samym miejscu, na dnie kieszonki, ale zaczynają się w dwóch różnych punktach. <button type="button" onClick="{{showPd}}" style="{{termStyle}}">Głębokość sondowania (PD)</button> liczysz od brzegu dziąsła, który przesuwa się przy obrzęku albo recesji. <button type="button" onClick="{{showCal}}" style="{{termStyle}}">Kliniczną utratę przyczepu (CAL)</button> liczysz od połączenia szkliwno-cementowego, które jest stałe (s. 57).</p>
+</sc-if>
+
+<figure style="margin: 0; background: #FFFFFF; border: 1px solid {{c.line}}; border-radius: 18px; padding: 20px 24px 16px; display: flex; flex-direction: column; gap: 10px">
+<svg viewBox="0 0 640 380" role="img" aria-label="Schemat pomiaru PD, CAL i recesji na przekroju zęba" style="width: 100%; height: auto">
+<path d="M150 30 Q150 14 166 14 L238 14 Q254 14 254 30 L254 110 L150 110 Z" fill="#FFFFFF" stroke="#173A2A" stroke-width="2"></path>
+<path d="M150 110 L254 110 L246 250 Q232 352 202 362 Q172 352 158 250 Z" fill="#F7F3E8" stroke="#173A2A" stroke-width="2"></path>
+<path d="M262 160 Q276 150 300 150 L330 150 L330 370 L262 370 L262 300 Z" fill="#E4ECE5" stroke="#2F5A33" stroke-width="1.5"></path>
+<path d="M258 290 L330 290 L330 370 L250 370 Z" fill="#EDE6D6" stroke="#4A6E52" stroke-width="1.5"></path>
+<line x1="254" y1="160" x2="254" y2="285" stroke="#E9A53A" stroke-width="3"></line>
+<line x1="120" y1="110" x2="560" y2="110" stroke="#4A6E52" stroke-width="1.5" stroke-dasharray="5 5"></line>
+<line x1="262" y1="160" x2="560" y2="160" stroke="#4A6E52" stroke-width="1" stroke-dasharray="2 4"></line>
+<line x1="254" y1="285" x2="560" y2="285" stroke="#4A6E52" stroke-width="1" stroke-dasharray="2 4"></line>
+<text x="24" y="114" font-family="Hanken Grotesk, Arial, sans-serif" font-size="15" font-weight="700" fill="#173A2A">CEJ</text>
+<text x="342" y="196" font-family="Hanken Grotesk, Arial, sans-serif" font-size="14" fill="#2F5A33">dziąsło</text>
+<text x="342" y="334" font-family="Hanken Grotesk, Arial, sans-serif" font-size="14" fill="#4A6E52">kość wyrostka</text>
+<text x="160" y="72" font-family="Hanken Grotesk, Arial, sans-serif" font-size="14" fill="#56695B">korona</text>
+<path d="M450 160 L450 285 M444 160 L456 160 M444 285 L456 285" stroke="#173A2A" stroke-width="2"></path>
+<text x="440" y="228" text-anchor="end" font-family="Hanken Grotesk, Arial, sans-serif" font-size="15" font-weight="800" fill="#173A2A">PD 5 mm</text>
+<path d="M520 110 L520 285 M514 110 L526 110 M514 285 L526 285" stroke="#173A2A" stroke-width="2"></path>
+<text x="530" y="204" font-family="Hanken Grotesk, Arial, sans-serif" font-size="15" font-weight="800" fill="#173A2A">CAL</text>
+<text x="530" y="222" font-family="Hanken Grotesk, Arial, sans-serif" font-size="15" font-weight="800" fill="#173A2A">7 mm</text>
+<path d="M590 110 L590 160 M584 110 L596 110 M584 160 L596 160" stroke="#B87A1A" stroke-width="2"></path>
+<text x="560" y="96" font-family="Hanken Grotesk, Arial, sans-serif" font-size="14" font-weight="800" fill="#8A5A12">recesja 2 mm</text>
+<text x="342" y="156" font-family="Hanken Grotesk, Arial, sans-serif" font-size="13" fill="#56695B">brzeg dziąsła</text>
+<text x="342" y="281" font-family="Hanken Grotesk, Arial, sans-serif" font-size="13" fill="#56695B">dno kieszonki</text>
+</svg>
+<figcaption style="font-size: 13px; line-height: 18px; color: #4A6E52">Wszystkie trzy pomiary kończą się na dnie kieszonki. Recesja = CAL − PD, tutaj 7 − 5 = 2 mm. Schemat poglądowy, nie w skali.</figcaption>
+</figure>
+
+<sc-if value="{{pelny}}" hint-placeholder-val="{{ true }}">
+<div style="background: {{c.soft}}; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Łańcuch</p>
+<p style="margin: 0; font-size: 16px; line-height: 26px; color: {{c.ink}}">Przyczep cofa się dowierzchołkowo → dno kieszonki schodzi → CAL rośnie. Jeśli brzeg dziąsła schodzi razem z nim → <button type="button" onClick="{{showRec}}" style="{{termStyle}}">recesja</button> rośnie, a PD może się w ogóle nie zmienić. Dlatego sama PD nie wystarcza do oceny, ile przyczepu pacjent stracił.</p>
+</div>
+</sc-if>
+
+<div style="border: 1px solid {{c.line}}; border-radius: 18px; overflow-x: auto">
+<div style="min-width: 560px">
+<div style="display: grid; grid-template-columns: 96px 140px 140px minmax(0, 1fr); gap: 12px; padding: 12px 20px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}"><span>Pomiar</span><span>Od</span><span>Do</span><span>Liczby do zapamiętania</span></div>
+<div style="display: grid; grid-template-columns: 96px 140px 140px minmax(0, 1fr); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">PD</span><span>brzeg dziąsła</span><span>dno kieszonki</span><span>do 3 mm zdrowo; powyżej 5 mm do periodontologa (s. 56)</span></div>
+<div style="display: grid; grid-template-columns: 96px 140px 140px minmax(0, 1fr); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">CAL</span><span>CEJ</span><span>dno kieszonki</span><span>miara rzeczywistej utraty przyczepu (s. 57, 62)</span></div>
+<div style="display: grid; grid-template-columns: 96px 140px 140px minmax(0, 1fr); gap: 12px; padding: 14px 20px; border-top: 1px solid {{c.line}}; font-size: 14px; line-height: 20px; color: {{c.ink}}"><span style="font-weight: 800">Recesja</span><span>CEJ</span><span>brzeg dziąsła</span><span>recesja = CAL − PD (s. 57)</span></div>
+</div>
+</div>
+
+<div style="background: {{c.badBg}}; border: 1px solid {{c.bad}}; border-radius: 18px; padding: 18px 22px; display: flex; gap: 12px; align-items: flex-start">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.bad}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.bad}}">Co łatwo pomylić</p>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: {{c.ink}}">Gdy brzeg dziąsła leży nad CEJ (np. przy przeroście dziąsła), CAL jest mniejszy od PD. Zdanie „CAL jest zawsze większy od PD” jest fałszywe.</p>
+</div>
+</div>
+
+<sc-if value="{{pelny}}" hint-placeholder-val="{{ true }}">
+<div style="border-top: 1px solid {{c.line}}; padding-top: 14px">
+<button type="button" onClick="{{toggleWyt}}" aria-expanded="{{wytOpen}}" style="display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 44px; background: none; border: 0; padding: 0; font-size: 14px; font-weight: 700; color: {{c.ink}}; cursor: pointer">Wytłumacz mi prościej<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.muted2}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></button>
+<sc-if value="{{wytOpen}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 6px 0 0; font-size: 15px; line-height: 24px; color: {{c.ink}}">Wyobraź sobie słup przy brzegu jeziora. CEJ to farba namalowana na słupie, zawsze na tej samej wysokości. Brzeg dziąsła to poziom wody: raz wyżej, raz niżej. Jeśli mierzysz od wody, wynik zmienia się z pogodą. Jeśli od farby, widzisz, ile naprawdę wypłukało piasku spod słupa.</p>
+</sc-if>
+</div>
+</sc-if>
+
+<section aria-labelledby="q-h" style="border-top: 1px solid {{c.line}}; padding-top: 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><p id="q-h" style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Sprawdź się</p><span style="display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 999px; border: 1px solid {{c.line}}; color: {{c.muted}}; font-size: 12px; font-weight: 600"><span style="width: 6px; height: 6px; border-radius: 50%; background: {{c.muted}}"></span>często pytane</span></div>
+<p style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.015em; color: {{c.ink}}">Ile wynosi wysokość recesji dziąsła na powierzchni przedsionkowej, jeżeli głębokość kieszonki (PD) wynosi 5 mm, a utrata przyczepu łącznotkankowego (CAL) 7 mm?</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{options}}" as="o" hint-placeholder-count="5">
+<button type="button" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.badge}}">{{o.letter}}</span>{{o.text}}<span style="{{o.noteStyle}}">{{o.note}}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 14px; border-top: 1px solid {{c.line}}">
+<p style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 800; color: {{verdictColor}}">{{verdict}}</p>
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Zasada</p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700; color: {{c.ink}}">Recesja = CAL − PD. CAL 7 mm obejmuje kieszonkę i recesję, więc po odjęciu PD 5 mm zostają 2 mm.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px">
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: {{c.primary}}; color: #EFE4C6; font-size: 14px; font-weight: 700; text-decoration: none">Dalej: § 5 Furkacje i ruchomość</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid {{c.line}}; color: {{c.ink}}; font-size: 14px; font-weight: 700; text-decoration: none">Dodaj 2 karty CAL do powtórek</a>
+</div>
+</div>
+</sc-if>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 14px; background: {{c.chip}}">
+<span style="font-size: 12.5px; color: {{c.muted}}">Zaznacz fragment tekstu: zakreśl, dodaj notatkę albo zrób z niego kartę.</span>
+<a href="#" style="font-size: 12.5px; font-weight: 600; color: {{c.muted}}">Zgłoś zastrzeżenie</a>
+</div>
+</section>
+</article>
+
+<aside aria-label="Panel kontekstu" style="flex: 1 1 280px; max-width: 320px; display: flex; flex-direction: column; gap: 16px">
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Hasło</p>
+<h3 style="margin: 0; font-size: 18px; line-height: 24px; font-weight: 800; letter-spacing: -0.01em; color: {{c.ink}}">{{term.name}}</h3>
+<p style="margin: 0; font-size: 14px; line-height: 21px; color: {{c.ink}}">{{term.summary}}</p>
+<p style="margin: 0; font-size: 12.5px; line-height: 16px; font-weight: 500; color: {{c.muted2}}">Także: {{term.aliases}} · s. {{term.pages}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<a href="#" style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 13px; font-weight: 700; text-decoration: none">Karty ({{term.karty}})</a>
+<a href="#" style="display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 13px; font-weight: 700; text-decoration: none">Pytania ({{term.pytania}})</a>
+<a href="#" style="display: inline-flex; align-items: center; height: 32px; padding: 0 8px; font-size: 13px; font-weight: 700; color: {{c.muted}}">Pełne hasło</a>
+</div>
+</section>
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Twoje słabe miejsca</p>
+<p style="margin: 0; font-size: 12.5px; line-height: 16px; font-weight: 500; color: {{c.muted2}}">Z Twoich testów. Znacznik znika, gdy odpowiesz poprawnie.</p>
+<div style="display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid {{c.line}}; font-size: 14px; font-weight: 700; color: {{c.ink}}"><span>BoP</span><span style="color: {{c.bad}}; font-weight: 600; font-size: 12.5px">2 błędy</span></div>
+<div style="display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid {{c.line}}; font-size: 14px; font-weight: 700; color: {{c.ink}}"><span>Kody CPITN i PSR</span><span style="color: {{c.muted}}; font-weight: 600; font-size: 12.5px">niska pewność</span></div>
+</section>
+<section style="background: {{c.hero}}; border: 1px solid {{c.hero}}; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.heroText}}">Zapytaj podręcznik</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: {{c.heroText}}">Odpowiada tylko z rozdziałów Kursu na LDEK, z linkiem do sekcji. Najpierw zada Ci pytanie.</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: {{c.heroText}}">Twoje pytanie<input type="text" placeholder="Np. czym różni się kieszonka od szczeliny?" style="height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(239,228,198,0.25); background: rgba(239,228,198,0.08); color: #EFE4C6; font-family: inherit; font-size: 13px"></label>
+</section>
+<p style="margin: 0; font-size: 12.5px; line-height: 16px; font-weight: 500; color: {{c.muted2}}">Dane przykładowe</p>
+</aside>
+</div>
+</div>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["jasny","ciemny"],"default":"jasny"},"$preview":{"width":1440,"height":2300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { mode: 'pelny', term: 'cal', picked: null, wyt: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const dark = (this.props.theme ?? 'jasny') === 'ciemny';
+    const c = dark ? {
+      bg: '#173A2A', surface: '#1D4332', soft: '#19392A', chip: '#19392A', line: '#34563D', ink: '#EFE4C6', muted: '#D6D9BF', muted2: '#B3BA97',
+      primary: '#4A6E52', okBg: '#2E5434', ok: '#B9C09E', bad: '#F2B9AC', badBg: '#3A2A22', side: '#12301F', sideLine: '#34563D', sideText: '#D6D9BF',
+      sideMuted: '#B3BA97', sideActive: 'rgba(239,228,198,0.08)', header: '#12301F', input: '#19392A', hero: '#2A5231', heroText: '#D6D9BF', progress: '#B9C09E', track: '#34563D'
+    } : {
+      bg: '#F7F3E8', surface: '#FFFFFF', soft: '#EDE6D6', chip: '#F1ECDD', line: '#CFDBD1', ink: '#173A2A', muted: '#4A6E52', muted2: '#56695B',
+      primary: '#2F5A33', okBg: '#E4ECE5', ok: '#2F5A33', bad: '#8F2F22', badBg: '#F3D9D2', side: '#173A2A', sideLine: 'rgba(239,228,198,0.10)', sideText: '#AFC2B3',
+      sideMuted: '#9DB2A3', sideActive: '#2F5A33', header: '#FFFFFF', input: '#F1ECDD', hero: '#2F5A33', heroText: '#D5E0D7', progress: '#2F5A33', track: '#CFDBD1'
+    };
+    const terms = {
+      pd: { name: 'Głębokość sondowania PD', summary: 'PD to odległość od brzegu dziąsła do dna kieszonki. Do 3 mm przyzębie jest zdrowe, powyżej 5 mm pacjent powinien trafić do periodontologa.', aliases: 'PPD, probing depth, głębokość kieszonki', pages: '56, 62–64', karty: 1, pytania: 6 },
+      cal: { name: 'Kliniczna utrata przyczepu CAL', summary: 'CAL to odległość od połączenia szkliwno-cementowego (CEJ) do dna kieszonki. Punkt startu jest stały, więc CAL pokazuje rzeczywistą utratę przyczepu niezależnie od tego, gdzie akurat leży brzeg dziąsła.', aliases: 'clinical attachment loss, utrata przyczepu łącznotkankowego', pages: '57, 62', karty: 2, pytania: 10 },
+      rec: { name: 'Recesja dziąsła', summary: 'Recesja to dowierzchołkowe przesunięcie brzegu dziąsła z utratą przyczepu: CEJ staje się widoczne. Jej wysokość to CAL − PD.', aliases: 'recesja dziąsłowa, gingival recession, obnażenie korzenia', pages: '57', karty: 1, pytania: 9 }
+    };
+    const pill = (on) => 'height: 32px; padding: 0 14px; border-radius: 999px; border: 0; cursor: pointer; font-size: 13px; ' + (on ? 'font-weight: 700; background: ' + c.primary + '; color: #EFE4C6;' : 'font-weight: 500; background: transparent; color: ' + c.muted + ';');
+    const tocData = [
+      ['Zdrowe przyzębie i czynniki ryzyka', 'done'],
+      ['Badania przesiewowe: CPITN i PSR', 'done'],
+      ['Wskaźniki płytki i krwawienia', 'done'],
+      ['PD, CAL i recesja', 'current'],
+      ['Furkacje i ruchomość zębów', 'todo'],
+      ['Recesje według Cairo', 'todo'],
+      ['Kość na zdjęciu: BL/wiek', 'todo']
+    ];
+    const toc = tocData.map(([title, st], i) => ({
+      title: (i + 1) + '. ' + title,
+      style: 'display: flex; gap: 10px; align-items: center; min-height: 40px; padding: 0 10px; border-radius: 14px; text-decoration: none; font-size: 14px; line-height: 18px; ' + (st === 'current' ? 'background: ' + c.chip + '; color: ' + c.ink + '; font-weight: 700;' : 'color: ' + c.muted + '; font-weight: 500;'),
+      dotStyle: 'width: 8px; height: 8px; border-radius: 50%; flex: none; ' + (st === 'done' ? 'background: ' + c.progress + ';' : st === 'current' ? 'background: #E9A53A;' : 'background: ' + c.track + ';')
+    }));
+    const opts = [['A', 'przy takich pomiarach nie występuje recesja dziąseł'], ['B', '1 mm'], ['C', '2 mm'], ['D', '7 mm'], ['E', '12 mm']];
+    const correct = 'C';
+    const options = opts.map(([letter, text]) => {
+      let kind = 'idle';
+      if (s.picked) kind = letter === correct ? 'ok' : (letter === s.picked ? 'bad' : 'idle');
+      const border = kind === 'ok' ? c.ok : kind === 'bad' ? c.bad : c.line;
+      const bg = kind === 'ok' ? c.okBg : kind === 'bad' ? c.badBg : c.surface;
+      const strong = kind !== 'idle';
+      return {
+        letter, text,
+        style: 'display: flex; align-items: center; gap: 14px; min-height: 52px; width: 100%; text-align: left; padding: 8px 16px; box-sizing: border-box; border-radius: 14px; border: 1px solid ' + border + '; background: ' + bg + '; font-size: 16px; line-height: 22px; font-weight: ' + (strong ? 700 : 400) + '; color: ' + (strong || !s.picked ? c.ink : c.muted) + '; cursor: pointer;',
+        badge: 'flex: 0 0 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; ' + (strong ? 'background: ' + border + '; color: ' + (dark ? '#173A2A' : '#FFFFFF') + '; border: 1px solid ' + border + ';' : 'background: transparent; color: ' + c.muted2 + '; border: 1px solid ' + c.line + ';'),
+        note: kind === 'ok' ? 'Poprawna' : kind === 'bad' ? 'Twój wybór' : '',
+        noteStyle: 'margin-left: auto; font-size: 12.5px; font-weight: 600; color: ' + (kind === 'bad' ? c.bad : c.ok) + ';',
+        pick: () => this.setState({ picked: letter })
+      };
+    });
+    const ok = s.picked === correct;
+    return {
+      c,
+      pelny: s.mode === 'pelny',
+      esencja: s.mode === 'esencja',
+      pelnyBtn: pill(s.mode === 'pelny'),
+      esencjaBtn: pill(s.mode === 'esencja'),
+      setPelny: () => this.setState({ mode: 'pelny' }),
+      setEsencja: () => this.setState({ mode: 'esencja' }),
+      termStyle: 'background: none; border: 0; padding: 0; font-size: 16px; line-height: 26px; font-weight: 700; color: ' + c.ink + '; text-decoration: underline; text-decoration-color: #E9A53A; text-decoration-thickness: 2px; text-underline-offset: 4px; cursor: pointer;',
+      term: terms[s.term],
+      showPd: () => this.setState({ term: 'pd' }),
+      showCal: () => this.setState({ term: 'cal' }),
+      showRec: () => this.setState({ term: 'rec' }),
+      toc,
+      options,
+      answered: !!s.picked,
+      verdict: ok ? 'Poprawnie' : 'Niepoprawnie. Poprawna odpowiedź: C',
+      verdictColor: ok ? c.ok : c.bad,
+      wytOpen: s.wyt,
+      toggleWyt: () => this.setState({ wyt: !s.wyt })
+    };
+  }
+}
+</script>
+</body>
+</html>

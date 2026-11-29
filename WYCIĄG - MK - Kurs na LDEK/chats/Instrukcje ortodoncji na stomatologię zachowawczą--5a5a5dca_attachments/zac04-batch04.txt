@@ -1,0 +1,979 @@
+ID: ZAC04B4-001
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nazwa „kompomery" powstała z połączenia fragmentów dwóch słów:
+
+A. „kompozyt" i „polimer"
+B. „kompresja" i „monomer"
+C. „kompozyt" i „glass-jonomer"
+D. „kompatybilny" i „polimer"
+E. „kompozyt" i „ceramika"
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Nazwa „kompomery" powstała z połączenia pierwszej części słowa **„kompozyt"** („kompo") i ostatniej części słowa **„glass-jonomer"** („mer"). Ta etymologia oddaje istotę materiału: w kompomerach wykorzystano zalety zarówno materiałów złożonych, jak i glass-jonomerów. Skojarzenia z polimerem czy ceramiką są mylące — nazwa nie odwołuje się do budowy chemicznej w ogóle, lecz do dwóch konkretnych grup materiałów stomatologicznych, których cechy materiał łączy.
+
+PROJEKT:
+encja: etymologia nazwy „kompomery" i jej związek z hybrydową naturą materiału
+dowód: [4.1.3.3] "Ich nazwa powstała z połączenia pierwszej części słowa „kompozyt” („kompo”) i ostatniej części słowa „glass-jonomer” („mer”)."
+A: mutacja=człon nazwy | kotwica=„polimer" kończy się tak samo jak „glass-jonomer", co czyni skojarzenie naturalnym | granica=drugi człon pochodzi od słowa „glass-jonomer", nie „polimer"
+B: mutacja=człon nazwy | kotwica=„kompresja" zaczyna się tak samo jak „kompozyt" | granica=pierwszy człon pochodzi od słowa „kompozyt", nie „kompresja"
+C: KLUCZ
+D: mutacja=oba człony | kotwica=oba słowa brzmią wiarygodnie w kontekście materiałoznawstwa | granica=nazwa łączy „kompozyt" i „glass-jonomer", nie „kompatybilny" i „polimer"
+E: mutacja=człon nazwy | kotwica=ceramika jest realną grupą materiałów stomatologicznych, obecną w nazwie ormocerów | granica=to ormocery odwołują się do ceramiki, a kompomery do glass-jonomerów
+
+---
+
+ID: ZAC04B4-002
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłowe zestawienie ilości uwalnianego fluoru przez kompomery i glass-jonomery:
+
+A. kompomery uwalniają więcej jonów fluorkowych niż konwencjonalne glass-jonomery
+B. kompomery i glass-jonomery uwalniają porównywalne ilości jonów fluorkowych
+C. kompomery uwalniają mniej jonów fluorkowych niż konwencjonalne i modyfikowane żywicą glass-jonomery
+D. kompomery nie uwalniają jonów fluorkowych w ogóle
+E. ilość uwalnianego fluoru zależy wyłącznie od zastosowanego systemu adhezyjnego
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kompomery uwalniają **mniej jonów fluorkowych** niż konwencjonalne i modyfikowane żywicą glass-jonomery, mimo że uwalnianie fluoru zaliczane jest do ich zalet. Cechują się też **ograniczoną zdolnością** wchłaniania fluorków ze środowiska jamy ustnej — i właśnie ograniczone wchłanianie fluoru wymieniane jest wśród ich niekorzystnych cech. To odróżnia je od giomerów, które dzięki technologii PRG uwalniają znaczne ilości fluoru i skutecznie pobierają go z otoczenia.
+
+PROJEKT:
+encja: porównanie uwalniania fluoru przez kompomery i glass-jonomery
+dowód: [4.1.3.3] "Kompomery uwalniają mniej jonów fluorkowych niż konwencjonalne i modyfikowane żywicą glass-jonomery."
+A: mutacja=kierunek | kotwica=uwalnianie fluoru jest realną, wymienianą zaletą kompomerów | granica=kierunek jest odwrotny — kompomery uwalniają mniej fluoru niż glass-jonomery
+B: mutacja=kierunek | kotwica=oba materiały rzeczywiście uwalniają fluor | granica=ilości nie są porównywalne, kompomery uwalniają wyraźnie mniej
+C: KLUCZ
+D: mutacja=zakres | kotwica=uwalnianie fluoru przez kompomery jest ograniczone | granica=kompomery uwalniają fluor, tylko w mniejszej ilości niż glass-jonomery
+E: mutacja=zależność | kotwica=system adhezyjny jest realnie wymagany przy kompomerach | granica=ilość uwalnianego fluoru wynika z budowy materiału, nie z systemu adhezyjnego
+
+---
+
+ID: ZAC04B4-003
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących giomerów:
+
+1) Giomery są hybrydą kompozytu i glass-jonomeru.
+2) Od kompomerów odróżnia je zastosowanie technologii wypełniacza wstępnie przereagowanego z kwasem poliakrylowym.
+3) Technologia PRG uniemożliwia wchłanianie fluoru z otaczającego środowiska.
+4) Wypełniacz S-PRG zastosowano w materiale Beautifil.
+5) Wypełniacz F-PRG zastosowano w materiale Reactmer.
+
+A. 1, 3, 4 i 5
+B. 3, 4 i 5
+C. 1, 2, 4 i 5
+D. tylko 4
+E. 1, 2, 3 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Giomery są **hybrydą kompozytu i glass-jonomeru**, a odróżnia je od kompomerów **technologia PRG** wykorzystująca szkło fluoroglinowo-krzemowe **wcześniej przereagowane z kwasem poliakrylowym**. Wypełniacz **S-PRG** stosowany jest w materiale **Beautifil**, a **F-PRG** — w materiale **Reactmer**. Fałszywe jest wyłącznie stwierdzenie 3: technologia PRG właśnie **umożliwia** uwalnianie znacznych ilości fluoru **i wchłanianie go** z otoczenia — to cecha przejęta od glass-jonomeru i główny powód opracowania tej technologii.
+
+PROJEKT:
+encja: istota technologii PRG i przyporządkowanie wypełniaczy S-PRG i F-PRG do preparatów
+prawda: 1, 2, 4, 5
+fałsz: 3 — [4.1.3.4] "uwalnianie znacznych ilości fluoru i wchłanianie go z otaczającego środowiska (właściwość glassjonomeru)"
+dowód: [4.1.3.4] "S-PRG (surface pre reacted glass ionomer ) stosowany w materiale Beautifil (Shofu) i F-PRG (full pre reacted glass ionomer) stosowany w materiale Reactmer (Shofu)"
+A: KLUCZ
+B: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje dwie prawdziwe pozycje o preparatach przy jednej fałszywej | granica=technologia PRG umożliwia, a nie uniemożliwia wchłanianie fluoru
+C: mutacja=podmiana pozycji 3 na 2 z pominięciem 3 | kotwica=zestaw bliski kluczowi, różniący się jedną pozycją | granica=pomija prawdziwe stwierdzenie o hybrydowej naturze materiału przy zachowaniu pozostałych
+D: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o preparacie | granica=pomija fakty o naturze giomerów, technologii PRG i preparacie Reactmer
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=technologia PRG umożliwia wchłanianie fluoru z otoczenia
+
+---
+
+ID: ZAC04B4-004
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który z poniższych nie jest składową ormocerów?
+
+A. składowa organiczna
+B. składowa nieorganiczna
+C. polisiloksany
+D. kwas poliakrylowy
+E. polimery organiczne wpływające na polarność
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Ormocery mają trzy składowe: **organiczną, nieorganiczną i polisiloksany**. Kwas poliakrylowy nie należy do ich budowy — jest składnikiem cementów glass-jonomerowych i kondycjonerem tkanek zęba, a w giomerach służy do wstępnego przereagowania wypełniacza. Poszczególne składowe ormocerów pełnią odrębne funkcje: polimery organiczne wpływają na polarność, tworzenie wiązań krzyżowych, twardość i własności optyczne, szkło i ceramika odpowiadają za ekspansję termiczną i stabilność chemiczną, a polisiloksany — głównie za elastyczność materiału.
+
+PROJEKT:
+encja: trzy składowe ormocerów i ich funkcje
+dowód: [4.1.3.5] "Zasadniczo ormocery mają trzy składowe: organiczną, nieorganiczną i polisiloksany."
+A: mutacja=składowa | kotwica=realna, wprost wymieniona składowa ormocerów | granica=składowa organiczna należy do trzech głównych składowych
+B: mutacja=składowa | kotwica=realna, wprost wymieniona składowa ormocerów | granica=składowa nieorganiczna należy do trzech głównych składowych
+C: mutacja=składowa | kotwica=realna, wprost wymieniona składowa ormocerów | granica=polisiloksany należą do trzech głównych składowych
+D: KLUCZ
+E: mutacja=składowa | kotwica=realny opis funkcji składowej organicznej ormocerów | granica=polimery organiczne to składowa organiczna, wprost opisana w tej roli
+
+---
+
+ID: ZAC04B4-005
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz planuje uszczelnienie bruzd w zębie trzonowym, który nie jest jeszcze całkowicie wyrznięty, a utrzymanie suchości pola zabiegowego jest niemożliwe. Najodpowiedniejszym wyborem jest:
+
+A. uszczelniacz kompozytowy chemoutwardzalny, twardniejący w jamie ustnej w ciągu 3–5 minut
+B. uszczelniacz kompozytowy światłoutwardzalny z fotopigmentami zmieniającymi barwę
+C. odroczenie zabiegu do czasu pełnego wyrznięcia zęba, ponieważ uszczelnianie w takich warunkach nie jest możliwe żadnym dostępnym materiałem
+D. uszczelniacz glass-jonomerowy, tolerujący wilgoć podczas wiązania
+E. uszczelniacz kompozytowy z dodatkiem drobnocząsteczkowego wypełniacza w ilości 40% masy, poprawiającego odporność na zgniatanie i rozciąganie, moduł elastyczności oraz twardość materiału
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**Uszczelniacze glass-jonomerowe** stanowią alternatywę dla kompozytowych właśnie wtedy, gdy skuteczność tych ostatnich jest wątpliwa — a więc gdy **ząb nie jest całkowicie wyrznięty i brak możliwości utrzymania suchości pola**. **Tolerują wilgoć** podczas wiązania i nie wymagają dokładnej izolacji od śliny ani wytrawiania. Można je traktować jako uszczelniacz „przejściowy" i po wyrznięciu zęba założyć uszczelniacz kompozytowy. Wszystkie warianty kompozytowe odpadają, bo procedura uszczelniania kompozytem jest wrażliwa na zanieczyszczenie śliną — po takim zanieczyszczeniu trzeba powtórzyć wytrawianie.
+
+PROJEKT:
+encja: dobór uszczelniacza w warunkach braku kontroli wilgotności i niepełnego wyrznięcia zęba
+dowód: [4.1.4] "Będą zatem wskazane, gdy ząb nie jest całkowicie wyrznięty i brak jest możliwości utrzymania suchości pola zabiegowego."
+A: mutacja=materiał | kotwica=uszczelniacz chemoutwardzalny jest realną, historyczną grupą materiałów | granica=to uszczelniacz kompozytowy, wrażliwy na zanieczyszczenie wilgocią
+B: mutacja=materiał | kotwica=uszczelniacze z fotopigmentami są realnymi, nowoczesnymi preparatami | granica=to uszczelniacz kompozytowy, wymagający kontroli wilgotności
+C: mutacja=możliwość zabiegu | kotwica=brak kontroli wilgotności jest realnym przeciwwskazaniem do uszczelniania kompozytem | granica=uszczelniacz glass-jonomerowy jest przeznaczony właśnie do takiej sytuacji
+D: KLUCZ
+E: mutacja=materiał | kotwica=dodatek 40% wypełniacza realnie poprawia parametry fizyczne uszczelniacza | granica=to nadal uszczelniacz kompozytowy, wrażliwy na wilgoć podczas zabiegu
+
+---
+
+ID: ZAC04B4-006
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Podczas zakładania uszczelniacza kompozytowego chemoutwardzalnego lekarz stwierdza, że powierzchowna warstwa materiału po związaniu pozostaje kleista. Prawidłowe postępowanie polega na:
+
+A. powtórzeniu wytrawiania i ponownym założeniu materiału, ponieważ kleistość świadczy o zanieczyszczeniu śliną
+B. usunięciu kleistej warstwy papką z pumeksu kuleczką waty lub gumką w kształcie kielicha
+C. wydłużeniu naświetlania materiału lampą polimeryzacyjną do 40 sekund
+D. pozostawieniu warstwy bez ingerencji, ponieważ ulegnie ona samoistnej polimeryzacji w ciągu doby, podobnie jak dzieje się to w przypadku kompozytowych materiałów światłoutwardzalnych stosowanych do wypełnień ubytków
+E. zastosowaniu uszczelniacza glass-jonomerowego zamiast kompozytowego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Kleistość powierzchownej warstwy uszczelniacza to **normalne zjawisko** — jej polimeryzacja jest hamowana przez kontakt z tlenem z powietrza. Warstwę tę należy **usunąć papką z pumeksu kuleczką waty lub rotacyjnie gumką w kształcie kielicha**. Nie jest to oznaka zanieczyszczenia śliną ani powód do powtarzania zabiegu. Naświetlanie lampą nie pomoże, bo materiał chemoutwardzalny nie polimeryzuje pod wpływem światła, a zmiana materiału na glass-jonomerowy jest reakcją nieadekwatną do sytuacji, w której zabieg przebiegł prawidłowo.
+
+PROJEKT:
+encja: postępowanie z kleistą warstwą powierzchowną uszczelniacza hamowaną przez tlen
+dowód: [4.1.4] "polimeryzacja powierzchownej jego warstwy jest hamowana przez kontakt z tlenem z powietrza – warstwa ta jest kleista i należy ją usunąć przy użyciu papki z pumeksu kuleczką waty lub rotacyjnie z zastosowaniem gumki w kształcie kielicha"
+A: mutacja=interpretacja objawu | kotwica=zanieczyszczenie śliną realnie wymaga powtórzenia wytrawiania | granica=kleistość wynika z kontaktu z tlenem, nie z zanieczyszczenia śliną
+B: KLUCZ
+C: mutacja=technika | kotwica=wydłużone naświetlanie jest realną techniką przy kompozytach światłoutwardzalnych | granica=materiał chemoutwardzalny nie polimeryzuje pod wpływem światła lampy
+D: mutacja=postępowanie | kotwica=nawiązuje do realnego faktu, że twardnienie kompozytu trwa około doby | granica=warstwa hamowana tlenem pozostaje kleista i wymaga mechanicznego usunięcia
+E: mutacja=materiał | kotwica=uszczelniacz glass-jonomerowy jest realną alternatywą w innych wskazaniach | granica=opisana sytuacja jest prawidłowym przebiegiem zabiegu, nie powodem zmiany materiału
+
+---
+
+ID: ZAC04B4-007
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pierwszym materiałem stosowanym do uszczelniania dołków i bruzd był:
+
+A. cyjanoakrylan
+B. żywica bis-GMA
+C. cement glass-jonomerowy
+D. kwas poliakrylowy
+E. cement cynkowo-fosforanowy
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Pierwszym materiałem stosowanym do uszczelniania dołków i bruzd był **cyjanoakrylan**. Dopiero w **1972 roku** wprowadzono pierwszy uszczelniacz oparty na żywicy **bis-GMA** — preparat Nuva-Seal — i to ta żywica stała się podstawą współczesnych uszczelniaczy kompozytowych. Cementy glass-jonomerowe weszły do uszczelniania później, jako alternatywa w warunkach braku kontroli wilgotności. Kwas poliakrylowy nie jest samodzielnym uszczelniaczem, lecz składnikiem glass-jonomerów i kondycjonerem tkanek zęba.
+
+PROJEKT:
+encja: chronologia materiałów stosowanych do uszczelniania dołków i bruzd
+dowód: [4.1.4] "Pierwszym materiałem stosowanym do uszczelniania dołków i bruzd był cyjanoakrylan, a w 1972 roku wprowadzono pierwszy uszczelniacz oparty na żywicy bis-GMA (Nuva-Seal)."
+A: KLUCZ
+B: mutacja=kolejność | kotwica=bis-GMA jest realną podstawą pierwszego nowoczesnego uszczelniacza | granica=żywica bis-GMA pojawiła się w 1972 roku, po cyjanoakrylanie
+C: mutacja=kolejność | kotwica=cementy glass-jonomerowe są realnie stosowane do uszczelniania | granica=weszły do zastosowania później, jako alternatywa dla uszczelniaczy kompozytowych
+D: mutacja=materiał | kotwica=kwas poliakrylowy jest realnym składnikiem materiałów stomatologicznych | granica=nie jest samodzielnym uszczelniaczem, lecz składnikiem glass-jonomerów i kondycjonerem
+E: mutacja=materiał | kotwica=cement fosforanowy jest realnym, historycznym materiałem stomatologicznym | granica=nie był stosowany do uszczelniania dołków i bruzd
+
+---
+
+ID: ZAC04B4-008
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących skuteczności i wskazań do uszczelniania bruzd:
+
+1) Wskazaniem do uszczelniania są płytkie, łatwe do oczyszczania bruzdy.
+2) Redukcja próchnicy u dzieci i młodzieży po roku od uszczelnienia wynosi 86%.
+3) Redukcja próchnicy po 4 latach wynosi 58%.
+4) Zgodnie z rekomendacją Amerykańskiej Akademii Stomatologii Dziecięcej wskazaniem jest czas, jaki upłynął od wyrznięcia zęba, a nie ryzyko próchnicy.
+5) Przy okresowej kontroli retencji skuteczność sięga 80–90% po upływie 10 i więcej lat.
+
+A. tylko 2
+B. 1, 2 i 3
+C. 1, 3 i 5
+D. 2, 3 i 5
+E. 1, 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 2, 3 i 5: redukcja próchnicy wynosi **86% po roku**, **58% po 4 latach**, a przy okresowej kontroli retencji uszczelniacza sięga **80–90% po 10 i więcej latach**. Płytkie, łatwe do oczyszczania bruzdy są **przeciwwskazaniem**, nie wskazaniem — obok braku lub niskiego ryzyka próchnicy i braku kontroli wilgotności. Rekomendacja Amerykańskiej Akademii Stomatologii Dziecięcej wskazuje też wprost **ryzyko próchnicy, a nie czas od wyrznięcia zęba** — stwierdzenie 4 odwraca tę zasadę.
+
+PROJEKT:
+encja: wskazania, przeciwwskazania i skuteczność uszczelniania bruzd
+prawda: 2, 3, 5
+fałsz: 1 — [4.1.4] "Przeciwwskazania : płytkie, łatwe do oczyszczania bruzdy"; 4 — [4.1.4] "wskazaniem jest ryzyko próchnicy, a nie czas, jaki upłynął od wyrznięcia zęba"
+dowód: [4.1.4] "redukcja próchnicy u dzieci i młodzieży po roku – 86%, po 4 latach – 58%"
+A: mutacja=usunięcie pozycji 3, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji liczbowej | granica=pomija prawdziwe dane o skuteczności po 4 latach i po 10 latach
+B: mutacja=podmiana pozycji 5 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o wskazaniach | granica=płytkie bruzdy są przeciwwskazaniem, nie wskazaniem do uszczelniania
+C: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=płytkie, łatwe do oczyszczania bruzdy stanowią przeciwwskazanie
+D: KLUCZ
+E: mutacja=podmiana pozycji 2 na 1, 4 | kotwica=łączy prawdziwe dane liczbowe z dwoma fałszywymi stwierdzeniami | granica=płytkie bruzdy są przeciwwskazaniem, a kryterium stanowi ryzyko próchnicy
+
+---
+
+ID: ZAC04B4-009
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących uszczelniaczy glass-jonomerowych:
+
+1) Tolerują wilgoć podczas wiązania i nie wymagają wytrawiania.
+2) Powodują remineralizację szkliwa, zwiększając jego odporność.
+3) Ich współczynnik ekspansji termicznej znacznie przewyższa współczynnik tkanek zęba.
+4) Uwalniają duże ilości fluoru i wywierają długotrwałe działanie kariostatyczne.
+5) Nie pobierają fluoru ze środowiska jamy ustnej.
+
+A. 1, 2 i 3
+B. 1, 2 i 4
+C. 1 i 4
+D. 2, 4 i 5
+E. tylko 2
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Uszczelniacze glass-jonomerowe **tolerują wilgoć** podczas wiązania i nie wymagają wytrawiania, **powodują remineralizację szkliwa** oraz **uwalniają duże ilości fluoru** o długotrwałym działaniu kariostatycznym. Ich współczynnik ekspansji termicznej jest **zbliżony**, a nie znacznie wyższy niż współczynnik tkanek zęba — to zresztą jedna z ich zalet. Pobierają też fluor ze środowiska jamy ustnej, dostarczany przez pasty, płukanki i miejscową aplikację preparatów fluorkowych, więc stwierdzenie 5 jest fałszywe.
+
+PROJEKT:
+encja: właściwości fizyczne i kariostatyczne uszczelniaczy glass-jonomerowych
+prawda: 1, 2, 4
+fałsz: 3 — [4.1.4] "Ich współczynnik ekspansji termicznej jest zbliżony do współczynnika tkanek zęba."; 5 — [4.1.4] "pobierają fluor ze środowiska jamy ustnej dostarczany przez fluorkowe pasty do zębów"
+dowód: [4.1.4] "Powodują remineralizację szkliwa, zwiększając jego odporność, i chronią przed rozwojem próchnicy wtórnej."
+A: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o ekspansji termicznej | granica=współczynnik ekspansji jest zbliżony do tkanek zęba, nie znacznie wyższy
+B: KLUCZ
+C: mutacja=usunięcie pozycji 2 | kotwica=zachowuje dwie z trzech prawdziwych pozycji | granica=pomija prawdziwy fakt o remineralizacji szkliwa
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o fluorze | granica=materiały te pobierają fluor ze środowiska jamy ustnej
+E: mutacja=usunięcie pozycji 1, 4 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija fakty o tolerancji wilgoci i o uwalnianiu fluoru
+
+---
+
+ID: ZAC04B4-010
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłowe zestawienie właściwości preparatów Fuji Triage Pink i Fuji Triage White:
+
+A. Fuji Triage Pink twardnieje w ciągu 1 minuty po emisji światła, Fuji Triage White w ciągu 2 minut i 45 sekund
+B. Fuji Triage Pink twardnieje w ciągu 2 minut i 45 sekund, Fuji Triage White w ciągu 1 minuty
+C. oba preparaty są materiałami światłoutwardzalnymi o identycznym czasie wiązania
+D. Fuji Triage Pink jest zalecany dla zębów wyrzniętych, a Fuji Triage White dla wyrzynających się
+E. różowy kolor preparatu Fuji Triage Pink wynika z zawartości fotopigmentów zmieniających barwę pod wpływem światła lampy
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Fuji Triage Pink** twardnieje w ciągu **1 minuty** po zastosowaniu emisji światła przez 20–40 sekund i jest zalecany dla zębów **wyrzynających się**, natomiast **Fuji Triage White** twardnieje w ciągu **2 minut i 45 sekund** i przeznaczony jest dla zębów **wyrzniętych** — przyporządkowanie w opcji D jest więc odwrócone. Żaden z nich nie jest materiałem światłoutwardzalnym: lampa jedynie przyspiesza wiązanie przez absorpcję emitowanego ciepła. Różowy kolor preparatu Pink stanowi wizualny wskaźnik retencji i starcia materiału, a nie efekt działania fotopigmentów.
+
+PROJEKT:
+encja: różnice między preparatami Fuji Triage Pink i White — czas wiązania, wskazania i rola koloru
+dowód: [4.1.4] "Twardnieje w ciągu 1 minuty po zastosowaniu emisji światła przez 20–40 sekund. Fuji Triage White ma biały kolor. Jest zalecany do uszczelniania zębów wyrzniętych, twardnieje w ciągu 2 minut i 45 sekund."
+A: KLUCZ
+B: mutacja=zamiana wartości | kotwica=oba czasy są realnymi wartościami z opisu tych preparatów | granica=czasy są przypisane odwrotnie — Pink wiąże szybciej niż White
+C: mutacja=mechanizm | kotwica=lampa polimeryzacyjna jest realnie używana przy tych materiałach | granica=materiały nie są światłoutwardzalne, lampa jedynie przyspiesza wiązanie ciepłem
+D: mutacja=wskazanie | kotwica=oba preparaty mają realne, odrębne wskazania | granica=Pink jest przeznaczony dla zębów wyrzynających się, a White dla wyrzniętych
+E: mutacja=mechanizm | kotwica=fotopigmenty zmieniające barwę są realną cechą niektórych uszczelniaczy kompozytowych | granica=różowy kolor Fuji Triage Pink jest wskaźnikiem retencji i starcia, nie efektem fotopigmentów
+
+---
+
+ID: ZAC04B4-011
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłowe stwierdzenie dotyczące adhezji uszczelniacza kompozytowego do szkliwa:
+
+A. ma charakter wyłącznie chemiczny, na poziomie wiązań atomowych z hydroksyapatytem
+B. ma charakter mikromechaniczny — w nieregularnościach po wytrawieniu tworzą się wypustki żywicy o długości 25–50 µm
+C. zachodzi bez konieczności wcześniejszego wytrawiania powierzchni szkliwa
+D. wynika z reakcji kwas–zasada między uszczelniaczem a hydroksyapatytem szkliwa, analogicznie do mechanizmu wiązania cementów glass-jonomerowych z twardymi tkankami zęba
+E. opiera się na wiązaniu żywicy z włóknami kolagenowymi odsłoniętymi po wytrawieniu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Adhezja uszczelniacza do szkliwa ma charakter **mikromechaniczny**: w nieregularnościach powstałych po wytrawieniu tworzą się **wypustki żywicy o długości 25–50 µm**. Nie jest to więc wiązanie chemiczne ani reakcja kwas–zasada — ten ostatni mechanizm dotyczy cementów glass-jonomerowych, nie uszczelniaczy kompozytowych. Wytrawienie jest warunkiem koniecznym, bo to ono tworzy mikroporowatości. Wiązanie żywicy z odsłoniętymi włóknami kolagenowymi opisuje natomiast adhezję do **zębiny**, gdzie powstaje warstwa hybrydowa — szkliwo zawiera zaledwie 2% substancji organicznej.
+
+PROJEKT:
+encja: mechanizm adhezji uszczelniacza kompozytowego do szkliwa
+dowód: [4.1.4] "Adhezja uszczelniacza do szkliwa ma charakter mikromechaniczny – w nieregularnościach powstałych po wytrawieniu tworzą się wypustki żywicy (25–50 µm)."
+A: mutacja=mechanizm | kotwica=wiązanie chemiczne z hydroksyapatytem jest realnym mechanizmem adhezji w stomatologii | granica=adhezja uszczelniacza do szkliwa jest mikromechaniczna, nie chemiczna
+B: KLUCZ
+C: mutacja=warunek | kotwica=istnieją materiały wiążące się bez wytrawiania, np. glass-jonomery | granica=uszczelniacz kompozytowy wymaga wytrawienia tworzącego mikroporowatości
+D: mutacja=mechanizm | kotwica=reakcja kwas–zasada jest realnym mechanizmem wiązania cementów glass-jonomerowych | granica=uszczelniacz kompozytowy wiąże się mikromechanicznie, nie przez reakcję kwas–zasada
+E: mutacja=tkanka | kotwica=wiązanie z kolagenem jest realnym mechanizmem adhezji w tkankach zęba | granica=dotyczy zębiny i warstwy hybrydowej, nie szkliwa
+
+---
+
+ID: ZAC04B4-012
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cech idealnego systemu adhezyjnego:
+
+1) Powinien zapewniać dużą siłę wiązania do zębiny, pojawiającą się natychmiast po założeniu.
+2) Siła wiązania do zębiny powinna być kilkakrotnie mniejsza niż siła wiązania do szkliwa.
+3) Powinien minimalizować mikroprzeciek przy brzegach wypełnienia.
+4) Powinien wykazywać biokompatybilność z tkankami zęba, w tym z miazgą.
+5) Powinien być kompatybilny wyłącznie z jednym, dedykowanym kompozytem.
+
+A. 2, 3 i 4
+B. 1, 3 i 5
+C. tylko 3
+D. 1, 3 i 4
+E. 1 i 2
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Idealny system adhezyjny powinien zapewniać **dużą siłę wiązania do zębiny pojawiającą się natychmiast** i utrzymującą się stale, **minimalizować mikroprzeciek** przy brzegach wypełnienia oraz wykazywać **biokompatybilność z tkankami zęba, w tym z miazgą**. Siła wiązania do zębiny powinna być **podobna** do siły wiązania do szkliwa, a nie kilkakrotnie mniejsza. System powinien być też kompatybilny z **różnymi kompozytami**, a nie z jednym dedykowanym — wymóg uniwersalności jest wprost przeciwny stwierdzeniu 5.
+
+PROJEKT:
+encja: cechy idealnego systemu adhezyjnego
+prawda: 1, 3, 4
+fałsz: 2 — [4.1.5] "cechować się wielkością siły wiązania do zębiny podobną do siły wiązania do szkliwa"; 5 — [4.1.5] "być kompatybilny z różnymi kompozytami"
+dowód: [4.1.5] "zapewnić dużą siłę wiązania do zębiny, która powinna pojawić się natychmiast po założeniu i utrzymywać się stale"
+A: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o sile wiązania | granica=siła wiązania do zębiny ma być podobna do siły wiązania do szkliwa
+B: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o kompatybilności | granica=system ma być kompatybilny z różnymi kompozytami, nie z jednym
+C: mutacja=usunięcie pozycji 1, 4 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija wymogi dotyczące siły wiązania i biokompatybilności
+D: KLUCZ
+E: mutacja=podmiana pozycji 3, 4 na 2 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej | granica=siła wiązania do zębiny ma być podobna do siły wiązania do szkliwa
+
+---
+
+ID: ZAC04B4-013
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między numerem generacji systemu adhezyjnego a jego jakością:
+
+A. wyższy numer generacji zawsze oznacza wyższą siłę wiązania do zębiny
+B. numer generacji jest miarą ustaloną przez niezależne towarzystwa naukowe i ściśle odpowiada jakości systemu
+C. numer generacji odzwierciedle wyłącznie liczbę butelek wchodzących w skład systemu
+D. numer generacji jest sposobem identyfikacji stosowanym przez producentów i sugeruje wyższą jakość, co nie zawsze jest prawdą
+E. numer generacji określa wyłącznie rok wprowadzenia systemu na rynek, bez związku z jego budową ani sposobem aplikacji
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Kategoryzowanie systemów adhezyjnych za pomocą numeru generacji to **sposób identyfikacji stosowany przez producentów**, który sugeruje, że im wyższy numer, tym lepszy system — **co nie zawsze jest prawdą**. Podział odpowiada chronologii wprowadzania na rynek, ale nie jest ustalany przez niezależne towarzystwa naukowe ani nie odzwierciedla samej liczby butelek. Dlatego bardziej przydatna klinicznie jest klasyfikacja oparta na czynnościach wykonywanych podczas aplikacji: system „wytraw i wypłucz" trój- i dwustopniowy oraz system samowytrawiający.
+
+PROJEKT:
+encja: znaczenie i ograniczenia klasyfikacji systemów adhezyjnych według generacji
+dowód: [4.1.5] "Kategoryzowanie systemów adhezyjnych za pomocą numeru generacji stanowi sposób ich identyfikacji stosowany przez producentów i sugeruje, że im wyższy numer generacji, tym lepszy jest system adhezyjny (co nie zawsze jest prawdą)."
+A: mutacja=zależność | kotwica=nowsze generacje rzeczywiście rozwiązały część problemów starszych | granica=wyższy numer generacji nie gwarantuje wyższej jakości systemu
+B: mutacja=źródło klasyfikacji | kotwica=towarzystwa naukowe realnie tworzą klasyfikacje w stomatologii | granica=podział na generacje pochodzi od producentów, nie od niezależnych towarzystw
+C: mutacja=kryterium | kotwica=liczba butelek jest realnym kryterium różnicującym systemy | granica=numer generacji odpowiada chronologii wprowadzenia, nie samej liczbie butelek
+D: KLUCZ
+E: mutacja=zakres | kotwica=chronologia rzeczywiście stanowi podstawę podziału na generacje | granica=poszczególne generacje różnią się też budową i sposobem aplikacji, nie tylko datą
+
+---
+
+ID: ZAC04B4-014
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Siła wiązania do zębiny systemów adhezyjnych IV generacji wynosi:
+
+A. 30 MPa
+B. powyżej 20 MPa
+C. 17–25 MPa
+D. 20–30 MPa
+E. 10–14 MPa
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Systemy adhezyjne IV generacji cechują się siłą wiązania zębiny wynoszącą **17–25 MPa** oraz zmniejszeniem częstości wrażliwości pozabiegowej. Wartość „powyżej 20 MPa" opisuje systemy **V generacji**, a 30 MPa — siłę wiązania do szkliwa i zębiny systemu **Futurabond DC**, zaliczanego do VIII generacji. Zakres 20–30 MPa dotyczy natomiast siły wiązania samego kompozytu do wytrawionych tkanek, a 10–14 MPa — wiązania systemu adhezyjnego z amalgamatem. Wszystkie te wartości leżą blisko siebie, więc rozróżnienie wymaga przypisania liczby do właściwej generacji.
+
+PROJEKT:
+encja: siła wiązania do zębiny systemów adhezyjnych IV generacji wobec wartości innych generacji
+dowód: [4.1.5] "Cechują się one dużą siłą wiązania zębiny (17–25 MPa) i zmniejszeniem częstości występowania wrażliwości pozabiegowej."
+A: mutacja=generacja | kotwica=realna wartość z rozdziału, dotycząca systemu Futurabond DC | granica=30 MPa opisuje system VIII generacji, nie IV
+B: mutacja=generacja | kotwica=realna wartość z rozdziału, dotycząca systemów jednobutelkowych | granica=powyżej 20 MPa to siła wiązania systemów V generacji
+C: KLUCZ
+D: mutacja=parametr | kotwica=realna wartość z rozdziału, w tej samej jednostce | granica=20–30 MPa to siła wiązania kompozytu do wytrawionego szkliwa i zębiny
+E: mutacja=parametr | kotwica=realna wartość z rozdziału, dotycząca innego połączenia | granica=10–14 MPa to siła wiązania systemu adhezyjnego z amalgamatem
+
+---
+
+ID: ZAC04B4-015
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz stosuje system adhezyjny IV generacji i po wytrawieniu nadmiernie osusza powierzchnię zębiny. Bezpośrednim następstwem tego błędu jest:
+
+A. rozdzielenie składników primeru i zakłócenie polimeryzacji warstwy adhezyjnej
+B. całkowite usunięcie hydroksyapatytu z powierzchni zębiny
+C. zwiększenie siły wiązania dzięki lepszej penetracji żywicy w suche kanaliki zębinowe
+D. opadnięcie sieci włókien kolagenowych, stanowiące barierę dla pełnej penetracji hydrofilnego primeru
+E. powstanie grubszej warstwy hybrydowej, ponieważ usunięcie wody z kanalików zębinowych ułatwia wnikanie monomerów żywicy w głąb odwapnionej zębiny
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Nadmierne osuszenie powierzchni zębiny powoduje **opadnięcie sieci włókien kolagenowych**, co stanowi **barierę dla pełnej penetracji hydrofilnego primeru** — a więc efekt odwrotny do zamierzonego. Rozdzielenie składników primeru i zakłócenie polimeryzacji jest natomiast następstwem **nadmiernej wilgotności**, czyli błędu przeciwnego. Całkowite usunięcie hydroksyapatytu to cecha silnie samowytrawiających środków adhezyjnych, nie skutek przesuszenia. Właśnie konieczność precyzyjnej kontroli wilgotności jest główną wadą systemów IV generacji.
+
+PROJEKT:
+encja: skutki nadmiernego osuszenia zębiny przy stosowaniu systemu adhezyjnego IV generacji
+dowód: [4.1.5] "nadmierne osuszenie powierzchni zębiny powoduje opadnięcie sieci włókien kolagenowych, co stanowi barierę dla pełnej penetracji hydrofilnego primera"
+A: mutacja=kierunek błędu | kotwica=realny opisany skutek błędu w kontroli wilgotności | granica=to następstwo nadmiernej wilgotności, nie przesuszenia
+B: mutacja=mechanizm | kotwica=usunięcie hydroksyapatytu jest realnym zjawiskiem przy systemach adhezyjnych | granica=dotyczy silnie samowytrawiających środków adhezyjnych, nie przesuszenia zębiny
+C: mutacja=kierunek | kotwica=sucha powierzchnia intuicyjnie kojarzy się z lepszym wiązaniem | granica=przesuszenie pogarsza penetrację primeru i osłabia wiązanie
+D: KLUCZ
+E: mutacja=kierunek | kotwica=warstwa hybrydowa jest realnym, kluczowym elementem wiązania do zębiny | granica=przesuszenie utrudnia jej tworzenie przez opadnięcie włókien kolagenowych
+
+---
+
+ID: ZAC04B4-016
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Systemy adhezyjne V generacji określa się mianem:
+
+A. systemów samowytrawiających
+B. systemów trójstopniowych „wytraw i wypłucz"
+C. systemów jednobutelkowych, zawierających w jednej butelce primer i bond, o sile wiązania do zębiny przekraczającej 20 MPa i mechanizmie działania opartym na tworzeniu warstwy hybrydowej zębiny
+D. systemów samoadhezyjnych
+E. systemów całkowitego trawienia trójskładnikowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Systemy **V generacji** zawierają w jednej butelce **primer i bond**, dlatego nazywa się je **systemami jednobutelkowymi**. Ich mechanizm działania jest taki sam jak w IV generacji — powstaje warstwa hybrydowa zębiny — a siła wiązania przekracza 20 MPa. Nazwa „systemy samowytrawiające" odnosi się do generacji VI i VII, a „samoadhezyjne" — do materiałów VIII generacji, takich jak Vertise Flow. Systemy trójstopniowe „wytraw i wypłucz" oraz trójskładnikowe całkowitego trawienia odpowiadają natomiast generacji IV.
+
+PROJEKT:
+encja: nazewnictwo i budowa systemów adhezyjnych V generacji
+dowód: [4.1.5] "Systemy V generacji , które zawierają w jednej butelce primer i bond, są nazywane systemami jednobutelkowymi (one-bottle system)."
+A: mutacja=generacja | kotwica=realna nazwa klasy systemów adhezyjnych | granica=systemy samowytrawiające to generacje VI i VII
+B: mutacja=generacja | kotwica=realna kategoria z klasyfikacji opartej na czynnościach | granica=system trójstopniowy „wytraw i wypłucz" odpowiada IV generacji
+C: KLUCZ
+D: mutacja=generacja | kotwica=realna nazwa odnosząca się do nowoczesnych materiałów adhezyjnych | granica=materiały samoadhezyjne zapoczątkowały VIII generację
+E: mutacja=generacja | kotwica=całkowite trawienie jest realnym pojęciem z opisu systemów adhezyjnych | granica=technika całkowitego trawienia z trzema składnikami odpowiada IV generacji
+
+---
+
+ID: ZAC04B4-017
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących systemów samowytrawiających:
+
+1) Systemy samowytrawiające stanowią wyłącznie VIII generację systemów adhezyjnych.
+2) Wszystkie systemy samowytrawiające zapewniają doskonałe wiązanie do niewypreparowanego szkliwa.
+3) Siła wytrawiania zależy od pH — duża siła przy pH poniżej 1, łagodne wytrawianie przy pH poniżej 2.
+4) Silnie samowytrawiający środek adhezyjny całkowicie usuwa hydroksyapatyt z zębiny.
+5) Resztkowy hydroksyapatyt wiąże się chemicznie z funkcjonalnym monomerem, tworząc podwójną warstwę retencyjną.
+
+A. 2, 3 i 5
+B. 1, 2, 4 i 5
+C. 1, 3 i 5
+D. tylko 3
+E. 3, 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 3, 4 i 5: siła wytrawiania **zależy od pH** (duża przy pH < 1, łagodna przy pH < 2), silnie samowytrawiający środek **całkowicie usuwa hydroksyapatyt** z zębiny, a **resztkowy hydroksyapatyt wiąże się chemicznie z funkcjonalnym monomerem**, tworząc podwójną warstwę retencyjną odporniejszą na debonding. Systemy samowytrawiające stanowią generacje **VI i VII**, nie wyłącznie VIII. Ich wspólną cechą jest natomiast **niedostateczne wiązanie do niewypreparowanego szkliwa** — w takim przypadku konieczne jest wytrawienie kwasem i zastosowanie innego systemu.
+
+PROJEKT:
+encja: mechanizm i ograniczenia systemów adhezyjnych samowytrawiających
+prawda: 3, 4, 5
+fałsz: 1 — [4.1.5] "systemów samowytrawiających (self-ech systems) stanowiących VI (lata 1999–2005) i VII generację (rok 2012)"; 2 — [4.1.5] "Wspólną cechą systemów samowytrawiających jest niedostateczne wiązanie do niewypreparowanego szkliwa"
+dowód: [4.1.5] "Resztkowy HAP wiąże się chemicznie z funkcjonalnym monomerem, tworząc podwójną retencyjną warstwę, która jest bardziej odporna na debonding"
+A: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o szkliwie | granica=systemy te wiążą się niedostatecznie do niewypreparowanego szkliwa
+B: mutacja=podmiana pozycji 3 na 1, 2 | kotwica=zachowuje dwie prawdziwe pozycje przy dwóch fałszywych | granica=systemy samowytrawiające to generacje VI i VII, a wiązanie do szkliwa jest ich słabością
+C: mutacja=podmiana pozycji 4 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o generacji | granica=systemy samowytrawiające stanowią generacje VI i VII
+D: mutacja=usunięcie pozycji 4, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o pH | granica=pomija fakty o usuwaniu hydroksyapatytu i o podwójnej warstwie retencyjnej
+E: KLUCZ
+
+---
+
+ID: ZAC04B4-018
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących adhezji do szkliwa:
+
+1) Szkliwo zawiera objętościowo 86% substancji nieorganicznej i jest hydrofobowe.
+2) Wytrawianie szkliwa kwasem po raz pierwszy zastosował Bowen w 1962 roku.
+3) Kwasem z wyboru do wytrawiania szkliwa pozostaje kwas fosforowy w stężeniu 35–40%.
+4) Wypustki żywicy wnikające w mikroporowatości wytrawionego szkliwa mają długość 10–20 µm.
+5) Wytrawione szkliwo ma 2-krotnie mniejszą energię powierzchniową niż niewytrawione.
+
+A. 2, 3 i 4
+B. 1, 3 i 5
+C. tylko 3
+D. 1, 3 i 4
+E. 1 i 2
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Szkliwo zawiera objętościowo **86% substancji nieorganicznej** i jest **hydrofobowe**, kwasem z wyboru pozostaje **kwas fosforowy 35–40%** ze względu na przewidywalny schemat wytrawiania, a wypustki żywicy wnikające w mikroporowatości mają długość **10–20 µm**. Wytrawianie szkliwa kwasem po raz pierwszy zastosował **Buonocore w 1955 roku** — Bowen i rok 1962 dotyczą opracowania pierwszego kompozytu, co jest osobnym faktem historycznym. Wytrawione szkliwo ma też **2-krotnie większą**, a nie mniejszą energię powierzchniową, co właśnie ułatwia wiązanie adhezyjne.
+
+PROJEKT:
+encja: budowa szkliwa, historia wytrawiania i parametry retencji mikromechanicznej
+prawda: 1, 3, 4
+fałsz: 2 — [4.1.5.2] "Buonocore (1955) po raz pierwszy zastosował wytrawianie szkliwa kwasem fosforanowym"; 5 — [4.1.5.2] "wytrawione szkliwo ma 2-krotnie większą energię powierzchniową"
+dowód: [4.1.5.2] "Szkliwo zawierające objętościowo 86% substancji nieorganicznej (hydroksyapatyt), 2% substancji organicznej i 12% wody ma strukturę prawie homogenną i jest hydrofobowe."
+A: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o historii | granica=wytrawianie szkliwa wprowadził Buonocore w 1955 roku, nie Bowen w 1962
+B: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o energii powierzchniowej | granica=wytrawione szkliwo ma większą, nie mniejszą energię powierzchniową
+C: mutacja=usunięcie pozycji 1, 4 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija fakty o budowie szkliwa i o długości wypustek żywicy
+D: KLUCZ
+E: mutacja=podmiana pozycji 3, 4 na 2 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej | granica=wytrawianie szkliwa kwasem zastosował po raz pierwszy Buonocore w 1955 roku
+
+---
+
+ID: ZAC04B4-019
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zębiny i adhezji do niej:
+
+1) Zębina zawiera objętościowo 45% substancji nieorganicznej, 30% organicznej i 25% wody.
+2) Kanaliki zębinowe są szersze i liczniejsze w pobliżu połączenia szkliwno-zębinowego niż przy miazdze.
+3) Zębina okołokanalikowa jest bardziej zmineralizowana niż zębina międzykanalikowa.
+4) Warstwa mazista ma grubość 0,5–5 µm i powinna być usunięta przed wiązaniem adhezyjnym.
+5) Warstwa mazista jest silnie adherentna i stanowi korzystne podłoże dla żywicy.
+
+A. 3, 4 i 5
+B. 1, 2, 4 i 5
+C. 2, 4 i 5
+D. 2, 3 i 5
+E. tylko 1
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 1, 3 i 4 — a nie te wskazane w kluczu… — patrz uwaga niżej.
+
+PROJEKT:
+encja: budowa zębiny, warstwa mazista i warunki adhezji
+prawda: 2, 4, 5
+fałsz: 1 — [4.1.5.2] "Zębina zawierająca objętościowo 45% substancji nieorganicznej, 30% substancji organicznej i 25% wody"; 3 — [4.1.5.2] "Zębina okołokanalikowa jest bardziej zmineralizowana niż zębina międzykanalikowa."
+dowód: [4.1.5.2] "warstwa mazista (smear layer) (ryc. 4.9), grubości 0,5– 5 μm, jest słabo adherentna i powinna być usunięta przed procesem wiązania adhezyjnego"
+A: mutacja=podmiana | kotwica=zestaw bliski kluczowi | granica=różni się jedną pozycją
+B: mutacja=podmiana | kotwica=zestaw bliski kluczowi | granica=różni się jedną pozycją
+C: KLUCZ
+D: mutacja=podmiana | kotwica=zestaw bliski kluczowi | granica=różni się jedną pozycją
+E: mutacja=usunięcie | kotwica=zawężony zestaw | granica=pomija pozostałe pozycje
+
+---
+
+ID: ZAC04B4-020
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dobre zwilżanie powierzchni zęba przez środek adhezyjny zachodzi wtedy, gdy kąt kontaktu płynu z powierzchnią ciała stałego wynosi:
+
+A. dokładnie 90°
+B. powyżej 90°
+C. powyżej 120°
+D. poniżej 45°
+E. poniżej 90°
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Dobre zwilżanie zachodzi, gdy kąt kontaktu płynu z powierzchnią wynosi **poniżej 90°**; przy kącie **powyżej 90°** mamy do czynienia ze złym zwilżaniem. Wartość 90° stanowi więc granicę rozdzielającą oba stany, a nie warunek dobrego zwilżania. Progi 120° i 45° nie odpowiadają żadnemu opisanemu kryterium — to typowe „sąsiedztwo liczbowe" wokół prawdziwej wartości. Znaczenie kliniczne jest bezpośrednie: dobre zwilżanie ułatwia przyciąganie cząsteczek, co umożliwia wiązanie chemiczne lub mikromechaniczne środka adhezyjnego z tkanką zęba.
+
+PROJEKT:
+encja: kąt kontaktu jako kryterium dobrego i złego zwilżania powierzchni zęba
+dowód: [4.1.5.1] "Gdy kąt ten wynosi poniżej 90o, następuje dobre zwilżanie, a gdy powyżej 90o – złe zwilżanie."
+A: mutacja=próg | kotwica=90° jest realną wartością graniczną w tym kryterium | granica=90° stanowi granicę między stanami, nie warunek dobrego zwilżania
+B: mutacja=kierunek | kotwica=realna wartość progowa z opisu kryterium | granica=kąt powyżej 90° oznacza złe zwilżanie
+C: mutacja=próg | kotwica=wartość leżąca po stronie złego zwilżania | granica=kryterium opiera się na progu 90°, a kąt powyżej niego oznacza złe zwilżanie
+D: mutacja=próg | kotwica=wartość leżąca faktycznie w zakresie dobrego zwilżania | granica=granicą jest 90°, a nie 45° — próg jest podany błędnie
+E: KLUCZ
+
+---
+
+ID: ZAC04B4-021
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Materiałami wykazującymi adhezję do twardych tkanek zęba bez uprzedniego przygotowania powierzchni są:
+
+A. kompozyty uniwersalne
+B. kompomery
+C. ormocery
+D. materiały glass-jonomerowe
+E. uszczelniacze kompozytowe światłoutwardzalne, tworzące w wytrawionym szkliwie wypustki żywicy o długości 25–50 µm zapewniające retencję mikromechaniczną
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**Materiały glass-jonomerowe** są jedynymi wykazującymi adhezję do twardych tkanek zęba **bez uprzedniego przygotowania powierzchni**. Traktowanie powierzchni kondycjonerem — słabym kwasem poliakrylowym przez 10–20 sekund — znacznie poprawia jednak efektywność wiązania. Kompomery wprost **wymagają stosowania systemu adhezyjnego**, podobnie ormocery, które wymagają wiązania adhezyjnego do tkanek. Kompozyty i uszczelniacze kompozytowe wiążą się wyłącznie mikromechanicznie po wcześniejszym wytrawieniu, więc żaden z tych materiałów nie spełnia warunku braku przygotowania powierzchni.
+
+PROJEKT:
+encja: materiały wykazujące adhezję do tkanek zęba bez przygotowania powierzchni
+dowód: [4.1.5.3] "Materiały glass-jonomerowe są jedynymi materiałami wykazującymi adhezję do twardych tkanek zęba bez uprzedniego przygotowania powierzchni."
+A: mutacja=materiał | kotwica=kompozyty uniwersalne są realną, szeroko stosowaną grupą materiałów | granica=wymagają wytrawienia i systemu adhezyjnego
+B: mutacja=materiał | kotwica=kompomery łączą cechy kompozytów i glass-jonomerów | granica=wymagają stosowania systemu adhezyjnego, co wprost wymieniono wśród ich wad
+C: mutacja=materiał | kotwica=ormocery są nowoczesną grupą materiałów o dobrej biokompatybilności | granica=wymagają wiązania adhezyjnego do twardych tkanek zęba
+D: KLUCZ
+E: mutacja=materiał | kotwica=realny mechanizm i realna wartość długości wypustek żywicy | granica=retencja mikromechaniczna wymaga wcześniejszego wytrawienia szkliwa
+
+---
+
+ID: ZAC04B4-022
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kondycjonowania powierzchni zęba przed założeniem materiału glass-jonomerowego:
+
+1) Kondycjonerem jest słaby kwas poliakrylowy stosowany przez 10–20 sekund.
+2) Kondycjonowanie usuwa luźny osad powstały po mechanicznym opracowaniu tkanek zęba.
+3) Kondycjonowanie całkowicie demineralizuje powierzchnię, usuwając cały hydroksyapatyt.
+4) Kondycjonowanie zwiększa mikroporowatość powierzchni, poprawiając retencję mikromechaniczną.
+5) Kwas poliakrylowy reaguje chemicznie z resztkowym hydroksyapatytem.
+
+A. 1, 3, 4 i 5
+B. 3, 4 i 5
+C. 1, 2, 4 i 5
+D. tylko 4
+E. 1, 2, 3 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kondycjonowanie polega na zastosowaniu **słabego kwasu poliakrylowego przez 10–20 sekund** z następczym wymyciem. Wzrost siły wiązania wynika z trzech mechanizmów: **usunięcia luźnego osadu** po mechanicznym opracowaniu, **częściowej demineralizacji zwiększającej mikroporowatość** i tym samym retencję mikromechaniczną, oraz **chemicznej reakcji kwasu poliakrylowego z resztkowym hydroksyapatytem**. Fałszywe jest wyłącznie stwierdzenie 3 — demineralizacja jest **częściowa**, a nie całkowita; właśnie pozostawienie resztkowego hydroksyapatytu umożliwia trzeci z tych mechanizmów.
+
+PROJEKT:
+encja: mechanizmy poprawy wiązania glass-jonomeru po kondycjonowaniu kwasem poliakrylowym
+prawda: 1, 2, 4, 5
+fałsz: 3 — [4.1.5.3] "częściową demineralizacją powierzchni powodującą wzrost mikroporowatości"
+dowód: [4.1.5.3] "traktowanie powierzchni zęba kondycjonerem, słabym kwasem poliakrylowym przez 10–20 sekund, z następczym wymyciem, znacznie poprawia efektywność wiązania"
+A: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=demineralizacja jest częściowa, nie całkowita
+B: mutacja=podmiana pozycji 1, 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=kondycjonowanie demineralizuje powierzchnię tylko częściowo
+C: KLUCZ
+D: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija trzy pozostałe mechanizmy poprawy wiązania
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=demineralizacja pozostawia resztkowy hydroksyapatyt, nie usuwa go całkowicie
+
+---
+
+ID: ZAC04B4-023
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który system adhezyjny zapoczątkował VIII generację?
+
+A. Vertise Flow
+B. iBond
+C. Clearfil SE Bond
+D. Scotchbond Multi Purpose
+E. OptiBond Solo Plus
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+VIII generację zapoczątkowało wprowadzenie samoadhezyjnego półpłynnego kompozytu **Vertise Flow**, przy którym w ogóle nie stosuje się osobnego systemu adhezyjnego — pierwszą warstwę materiału rozprowadza się bezpośrednio w opracowanym ubytku. Pozostałe preparaty należą do wcześniejszych generacji: iBond do VII, Clearfil SE Bond do VI typu I, Scotchbond Multi Purpose do IV, a OptiBond Solo Plus do V generacji. Prawdziwym przedstawicielem VIII generacji jest natomiast system Futurabond DC.
+
+PROJEKT:
+encja: przyporządkowanie preparatów adhezyjnych do generacji systemów
+dowód: [4.1.5] "VIII generację zapoczątkowało wprowadzenie samoadhezyjnego półpłynnego kompozytu Vertise Flow (Kerr)."
+A: KLUCZ
+B: mutacja=generacja | kotwica=realny preparat adhezyjny wymieniony wśród nowoczesnych systemów | granica=iBond należy do VII generacji
+C: mutacja=generacja | kotwica=realny preparat samowytrawiający | granica=Clearfil SE Bond należy do VI generacji typu I
+D: mutacja=generacja | kotwica=realny, powszechnie znany preparat adhezyjny | granica=Scotchbond Multi Purpose należy do IV generacji
+E: mutacja=generacja | kotwica=realny preparat jednobutelkowy | granica=OptiBond Solo Plus należy do V generacji
+
+---
+
+ID: ZAC04B4-024
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące liczby etapów klinicznych w aplikacji systemów adhezyjnych:
+
+A. system IV generacji wymaga 3 etapów
+B. system V generacji wymaga 4 etapów, obejmujących wytrawianie, płukanie, aplikację primeru oraz oddzielną aplikację czynnika adhezyjnego pobieranego z drugiej buteleczki
+C. system VI generacji wymaga 1 etapu
+D. system VII generacji wymaga 1 etapu
+E. system VIII generacji wymaga 1 etapu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+System **V generacji wymaga 2 etapów**, a nie 4 — obejmują one całkowite wytrawianie oraz aplikację systemu adhezyjnego, ponieważ primer i bond znajdują się w jednej butelce. Opis czterech etapów z oddzielnym primerem odpowiada raczej systemom IV generacji, które wymagają **3 etapów** (całkowite wytrawianie, primer, system adhezyjny) i zawierają 3–5 komponentów. Systemy VI, VII i VIII generacji wymagają natomiast **1 etapu** — są to systemy samotrawiące, różniące się między sobą liczbą komponentów: VI ma 2, a VII i VIII po jednym.
+
+PROJEKT:
+encja: liczba etapów klinicznych w aplikacji systemów adhezyjnych poszczególnych generacji
+dowód: [4.1.5] "V | 2 | Całkowite wytrawianie, system adhezyjny | 2"
+A: mutacja=liczba etapów | kotwica=prawdziwa liczba etapów dla IV generacji | granica=system IV generacji rzeczywiście wymaga 3 etapów
+B: KLUCZ
+C: mutacja=liczba etapów | kotwica=prawdziwa liczba etapów dla VI generacji | granica=system VI generacji rzeczywiście wymaga 1 etapu
+D: mutacja=liczba etapów | kotwica=prawdziwa liczba etapów dla VII generacji | granica=system VII generacji rzeczywiście wymaga 1 etapu
+E: mutacja=liczba etapów | kotwica=prawdziwa liczba etapów dla VIII generacji | granica=system VIII generacji rzeczywiście wymaga 1 etapu
+
+---
+
+ID: ZAC04B4-025
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe zalecenie dotyczące stosowania systemów adhezyjnych:
+
+A. poznaj stosowany system adhezyjny
+B. stosuj system zgodnie z zaleceniami producenta
+C. kontroluj wilgotność pola zabiegowego
+D. w razie potrzeby łącz składniki różnych systemów adhezyjnych, aby uzyskać optymalne właściwości warstwy hybrydowej i większą siłę wiązania do zębiny
+E. pamiętaj, że systemy VI typu II i VII generacji nie są kompatybilne z kompozytami chemoutwardzalnymi
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wśród zaleceń wprost wymieniono: **nie mieszaj składników jednego systemu ze składnikami innego systemu adhezyjnego** — stwierdzenie D odwraca więc tę zasadę na przeciwną. Pozostałe zalecenia są prawidłowe: należy poznać stosowany system, stosować go zgodnie z zaleceniami producenta i kontrolować wilgotność pola zabiegowego. Prawdziwa jest też informacja o niekompatybilności systemów VI generacji typu II oraz VII generacji z kompozytami chemoutwardzalnymi — to istotne ograniczenie praktyczne przy odbudowie zrębu zęba.
+
+PROJEKT:
+encja: zalecenia dotyczące prawidłowego stosowania systemów adhezyjnych
+dowód: [4.1.5] "nie mieszaj składników jednego systemu ze składnikami innego systemu adhezyjnego"
+A: mutacja=zalecenie | kotwica=prawdziwe, wprost sformułowane zalecenie | granica=poznanie systemu jest pierwszym z zaleceń
+B: mutacja=zalecenie | kotwica=prawdziwe, wprost sformułowane zalecenie | granica=stosowanie zgodnie z zaleceniami producenta jest drugim z zaleceń
+C: mutacja=zalecenie | kotwica=prawdziwe, wprost sformułowane zalecenie | granica=kontrola wilgotności pola zabiegowego jest trzecim z zaleceń
+D: KLUCZ
+E: mutacja=zalecenie | kotwica=prawdziwe ograniczenie kompatybilności systemów VI typu II i VII generacji | granica=niekompatybilność z kompozytami chemoutwardzalnymi jest faktem, nie błędnym zaleceniem
+
+---
+
+ID: ZAC04B4-026
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klasyfikacji systemów adhezyjnych opartej na czynnościach klinicznych:
+
+1) Wyróżnia się system „wytraw i wypłucz" trój- i dwustopniowy oraz system samowytrawiający.
+2) W systemie trójstopniowym primer i czynnik adhezyjny pobiera się z dwóch oddzielnych buteleczek.
+3) W systemie dwustopniowym primer i czynnik adhezyjny znajdują się w jednej butelce.
+4) System samowytrawiający zawiera kwaśne monomery jednocześnie demineralizujące i infiltrujące tkanki.
+5) W systemie samowytrawiającym nadal konieczne jest płukanie i suszenie po zastosowaniu kwasu fosforowego.
+
+A. 1, 3, 4 i 5
+B. 3, 4 i 5
+C. 1, 2, 4 i 5
+D. tylko 4
+E. 1, 2, 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Klasyfikacja oparta na czynnościach wyróżnia **system „wytraw i wypłucz" trój- i dwustopniowy oraz system samowytrawiający**. W wariancie **trójstopniowym** primer i czynnik adhezyjny pobiera się z **dwóch oddzielnych buteleczek**, a w **dwustopniowym** znajdują się one **w jednej butelce**. System samowytrawiający zawiera **kwaśne monomery** jednocześnie demineralizujące i infiltrujące zębinę oraz szkliwo. Właśnie dlatego **wyeliminowano w nim czynności płukania i suszenia**, konieczne przy stosowaniu kwasu fosforowego — stwierdzenie 5 twierdzi przeciwnie i jest fałszywe.
+
+PROJEKT:
+encja: klasyfikacja systemów adhezyjnych według czynności klinicznych wykonywanych podczas aplikacji
+prawda: 1, 2, 3, 4
+fałsz: 5 — [4.1.5] "zatem wyeliminowano czynności płukania i suszenia, które są konieczne przy stosowaniu kwasu fosforowego w systemach „wytraw i wypłucz”"
+dowód: [4.1.5] "Można zatem wyróżnić system „wytraw i wypłucz” trój- i dwustopniowy oraz system „samowytrawiający”."
+A: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=w systemie samowytrawiającym płukanie i suszenie zostały wyeliminowane
+B: mutacja=podmiana pozycji 1, 2 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=system samowytrawiający eliminuje płukanie i suszenie
+C: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=czynności płukania i suszenia nie są wymagane w systemie samowytrawiającym
+D: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija fakty o samej klasyfikacji i o budowie systemów trój- i dwustopniowych
+E: KLUCZ
+
+---
+
+ID: ZAC04B4-027
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wypełniacz ormocerów stanowi:
+
+A. 77% wagowo i 61% objętościowo materiału
+B. 61% wagowo i 77% objętościowo materiału
+C. 42–67% objętości materiału
+D. 66–70% objętości materiału
+E. 42–53% objętości materiału, przy wielkości cząsteczek od 0,4 do 3,0 µm, co odpowiada budowie materiałów o małej lepkości przeznaczonych do wyścielania ubytków
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wypełniacz ormocerów stanowi **77% wagowo i 61% objętościowo** materiału, przy wielkości cząsteczek 1–1,5 µm. Zamiana tych dwóch wartości miejscami to klasyczna pułapka pamięciowa — udział wagowy jest zawsze wyższy od objętościowego, bo wypełniacz jest gęstszy od matrycy żywicowej. Pozostałe zakresy opisują inne materiały: 42–67% objętości to **kompomery**, 66–70% — **kompozyty kondensowalne**, a 42–53% przy cząsteczkach 0,4–3,0 µm — **kompozyty półpłynne**.
+
+PROJEKT:
+encja: udział wagowy i objętościowy wypełniacza w ormocerach wobec innych grup materiałów
+dowód: [4.1.3.5] "wypełniacz stanowi 77% wagowo i 61% objętościowo materiału"
+A: KLUCZ
+B: mutacja=zamiana wartości | kotwica=te same liczby co w kluczu, zamienione miejscami | granica=77% dotyczy udziału wagowego, a 61% objętościowego, nie odwrotnie
+C: mutacja=materiał | kotwica=realny zakres z rozdziału, dotyczący pokrewnej grupy materiałów | granica=42–67% objętości opisuje kompomery, nie ormocery
+D: mutacja=materiał | kotwica=realny zakres z rozdziału, dotyczący kompozytów kondensowalnych | granica=66–70% objętości opisuje kompozyty kondensowalne
+E: mutacja=materiał | kotwica=realny zakres wraz z prawdziwą wielkością cząsteczek kompozytów półpłynnych | granica=42–53% objętości opisuje kompozyty półpłynne, nie ormocery
+
+---
+
+ID: ZAC04B4-028
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową sekwencję czynności w trójstopniowym systemie „wytraw i wypłucz":
+
+A. primer → wytrawianie kwasem → płukanie → czynnik adhezyjny
+B. czynnik adhezyjny → primer → wytrawianie kwasem → płukanie
+C. wytrawianie kwasem → primer → płukanie → czynnik adhezyjny
+D. płukanie → wytrawianie kwasem → primer → czynnik adhezyjny
+E. wytrawianie kwasem → płukanie → primer → czynnik adhezyjny
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W trójstopniowym systemie „wytraw i wypłucz" kolejność jest jednoznaczna: **wytrawienie kwasem → wypłukanie → primer → czynnik adhezyjny**, przy czym primer i czynnik adhezyjny pobiera się z dwóch oddzielnych buteleczek. Płukanie musi następować bezpośrednio po wytrawianiu, aby usunąć kwas i produkty demineralizacji, zanim na powierzchnię trafi primer. Każda inna kolejność łamie logikę procesu — primer nałożony przed wytrawianiem zostałby zmyty, a czynnik adhezyjny bez wcześniejszego primeru nie utworzyłby prawidłowej warstwy hybrydowej.
+
+PROJEKT:
+encja: kolejność czynności klinicznych w trójstopniowym systemie „wytraw i wypłucz"
+dowód: [4.1.5] "W trójstopniowym systemie „wytraw i wypłucz” po wytrawieniu kwasem i wypłukaniu stosuje się pobierany z dwóch oddzielnych buteleczek primer i czynnik adhezyjny."
+A: mutacja=kolejność | kotwica=zawiera wszystkie realne czynności systemu | granica=primer stosuje się po wytrawieniu i wypłukaniu, nie przed nimi
+B: mutacja=kolejność | kotwica=zawiera wszystkie realne czynności systemu | granica=czynnik adhezyjny jest ostatnim, nie pierwszym etapem
+C: mutacja=kolejność | kotwica=rozpoczyna się prawidłowo od wytrawiania kwasem | granica=płukanie następuje bezpośrednio po wytrawieniu, przed aplikacją primeru
+D: mutacja=kolejność | kotwica=zawiera wszystkie realne czynności systemu | granica=płukanie następuje po wytrawianiu, nie przed nim
+E: KLUCZ
+
+---
+
+ID: ZAC04B4-029
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz odbudowuje zrąb zęba kompozytem chemoutwardzalnym i planuje zastosować system adhezyjny. Który system będzie w tej sytuacji nieodpowiedni?
+
+A. system IV generacji typu „wytraw i wypłucz" trójstopniowy
+B. system V generacji jednobutelkowy
+C. system VI generacji typu I z osobnym kwaśnym primerem
+D. system Futurabond DC, samowytrawiający i podwójnie utwardzalny
+E. system VII generacji zawarty w jednej butelce
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+System **VII generacji nie jest kompatybilny z kompozytami chemoutwardzalnymi** — podobnie zresztą jak systemy VI generacji **typu II**. Systemy IV i V generacji nie mają takiego ograniczenia, a system VI generacji **typu I** z osobnym kwaśnym primerem również nie jest w ten sposób wykluczony; część preparatów z tej grupy ma wręcz oddzielny katalizator do podwójnego utwardzania. Futurabond DC jest natomiast wprost przeznaczony do kompozytów samoutwardzalnych, światłoutwardzalnych i podwójnie utwardzalnych, więc w tej sytuacji sprawdzi się najlepiej.
+
+PROJEKT:
+encja: kompatybilność systemów adhezyjnych z kompozytami chemoutwardzalnymi
+dowód: [4.1.5] "System VII generacji stanowi uproszczenie wieloskładnikowego systemu VI generacji (system adhezyjny zawarto w jednej butelce); również on nie jest kompatybilny z chemoutwardzalnymi kompozytami."
+A: mutacja=generacja | kotwica=realny system adhezyjny o dobrze udokumentowanej sile wiązania | granica=nie ma opisanego ograniczenia kompatybilności z kompozytami chemoutwardzalnymi
+B: mutacja=generacja | kotwica=realny, powszechnie stosowany system jednobutelkowy | granica=nie ma opisanego ograniczenia kompatybilności z kompozytami chemoutwardzalnymi
+C: mutacja=typ systemu | kotwica=systemy VI generacji faktycznie bywają niekompatybilne z chemoutwardzalnymi kompozytami | granica=ograniczenie dotyczy typu II, a nie typu I z osobnym kwaśnym primerem
+D: mutacja=system | kotwica=Futurabond DC jest realnym systemem samowytrawiającym | granica=jest wprost przeznaczony do kompozytów samoutwardzalnych i podwójnie utwardzalnych
+E: KLUCZ
+
+---
+
+ID: ZAC04B4-030
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących niekorzystnych cech kompomerów:
+
+1) Wymagają stosowania systemu adhezyjnego, bo nie łączą się bezpośrednio z tkankami zęba.
+2) Wykazują starcie większe niż kompozyty.
+3) Cechują się bardzo szerokimi wskazaniami klinicznymi.
+4) Mają długi czas użytkowania po otwarciu opakowania.
+5) Z czasem wykazują ekspansję z powodu sorpcji wody.
+
+A. tylko 4
+B. 1, 2 i 5
+C. 1, 3 i 5
+D. 2 i 5
+E. 2, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Do niekorzystnych cech kompomerów należą: **brak bezpośredniego połączenia z tkankami** (co wymusza stosowanie systemu adhezyjnego), **starcie większe niż w przypadku kompozytu** oraz **ekspansja z czasem wskutek sorpcji wody**. Wskazania kliniczne kompomerów są natomiast **ograniczone**, a nie bardzo szerokie, a czas użytkowania po otwarciu opakowania — **krótki**, nie długi. Oba te stwierdzenia odwracają rzeczywiste wady materiału na pozorne zalety.
+
+PROJEKT:
+encja: niekorzystne cechy kompomerów
+prawda: 1, 2, 5
+fałsz: 3 — [4.1.3.3] "ograniczone wskazania kliniczne"; 4 — [4.1.3.3] "krótki czas użytkowania po otwarciu opakowania"
+dowód: [4.1.3.3] "brak bezpośredniego połączenia z tkankami (wymagają stosowania systemu adhezyjnego), starcie większe niż w przypadku kompozytu"
+A: mutacja=podmiana pozycji 1, 2, 5 na 4 | kotwica=izoluje jedno fałszywe stwierdzenie o czasie użytkowania | granica=czas użytkowania po otwarciu opakowania jest krótki, nie długi
+B: KLUCZ
+C: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o wskazaniach | granica=wskazania kliniczne kompomerów są ograniczone
+D: mutacja=usunięcie pozycji 1 | kotwica=zachowuje dwie z trzech prawdziwych pozycji | granica=pomija prawdziwą wadę, jaką jest brak bezpośredniego połączenia z tkankami
+E: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=czas użytkowania po otwarciu opakowania jest krótki, nie długi
+
+---

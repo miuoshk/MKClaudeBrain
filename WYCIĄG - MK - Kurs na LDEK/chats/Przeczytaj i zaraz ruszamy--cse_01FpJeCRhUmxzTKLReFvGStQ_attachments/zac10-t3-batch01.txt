@@ -1,0 +1,690 @@
+ID: ZAC10-034
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowo podaną wartością dotyczącą krzywej Stephana jest:
+
+A. spoczynkowe pH płytki waha się w przedziale 6,5–7
+B. po płukaniu jamy ustnej 10% roztworem glukozy pH płytki spada gwałtownie w ciągu ok. 5 minut
+C. powrót pH płytki do wartości wyjściowej po ekspozycji na glukozę trwa 30–60 minut
+D. wartość „pH krytycznego” związanego z krzywą Stephana wynosi 7,0, ponieważ dopiero powrót do obojętnego odczynu środowiska płytki oznacza pełne ustanie ryzyka demineralizacji szkliwa w danym cyklu zakwaszenia
+E. stężenie roztworu glukozy użytego w klasycznym doświadczeniu Stephana wynosiło 10%
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wszystkie wartości opisujące krzywą Stephana są prawdziwe poza jedną: spoczynkowe pH płytki mieści się w przedziale **6,5–7**, po płukaniu **10%** roztworem glukozy spada gwałtownie w ciągu **ok. 5 minut**, a powrót do wartości wyjściowej trwa **30–60 minut**. Nieprawidłowa jest natomiast podana wartość „pH krytycznego” — wynosi ono **5,5**, a nie 7,0. Wartość 7,0 odpowiada w przybliżeniu spoczynkowemu pH płytki, a nie granicznej wartości, poniżej której rozpoczyna się rozpuszczanie szkliwa.
+
+PROJEKT:
+encja: parametry liczbowe krzywej Stephana i pojęcia pH krytycznego
+dowód: [10.4] "W 1940 roku Stephan wykazał, że spoczynkowe pH płytki waha się w przedziale 6,5–7, ale po płukaniu jamy ustnej 10% roztworem glukozy spada gwałtownie w ciągu ok. 5 minut. Powolny powrót do wartości pH wyjściowego trwa 30–60 minut (...) Wiąże się z nią koncepcja „krytycznego pH”, którego wartość wynosi 5,5."
+A: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie spoczynkowego pH płytki | granica=[10.4] "spoczynkowe pH płytki waha się w przedziale 6,5–7"
+B: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie czasu spadku pH | granica=[10.4] "po płukaniu jamy ustnej 10% roztworem glukozy spada gwałtownie w ciągu ok. 5 minut"
+C: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie czasu powrotu pH | granica=[10.4] "Powolny powrót do wartości pH wyjściowego trwa 30–60 minut"
+D: KLUCZ (sąsiad numeryczny — pH krytyczne to 5,5, nie 7,0, dodatkowo fabrykowane uzasadnienie, długa pułapka)
+E: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie stężenia roztworu | granica=[10.4] "po płukaniu jamy ustnej 10% roztworem glukozy"
+
+---
+
+ID: ZAC10-035
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Zależność między sposobem podania kariogennej diety a rozwojem próchnicy w doświadczeniu Kite’a i wsp. (1950) na szczurach polega na tym, że:
+
+A. podanie diety przez sondę żołądkową, z ominięciem jamy ustnej, nie prowadziło do rozwoju próchnicy, natomiast podanie tej samej diety w sposób naturalny, przez jamę ustną, prowadziło do powstania ubytków próchnicowych
+B. podanie diety przez sondę żołądkową prowadziło do rozwoju próchnicy, a podanie jej przez jamę ustną skutecznie temu zapobiegało
+C. sposób podania diety nie miał żadnego wpływu na rozwój próchnicy — decydujący był wyłącznie skład diety
+D. obie drogi podania diety, żołądkowa i doustna, prowadziły do jednakowo nasilonej próchnicy, niezależnie od kontaktu cukru z zębami
+E. podanie diety przez sondę żołądkową prowadziło do znacznie cięższej postaci próchnicy niż podanie doustne, ponieważ ominięcie mechanizmów obronnych jamy ustnej, takich jak ślina, pozbawiało zwierzę wszelkiej ochrony przed działaniem kwasów wytwarzanych przez bakterie jelitowe
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Eksperyment Kite’a i wsp. dowiódł **miejscowego**, a nie ogólnoustrojowego, próchnicotwórczego działania cukrów: u szczurów karmionych kariogenną dietą **przez sondę żołądkową**, z ominięciem jamy ustnej, próchnica **nie powstała**, natomiast u zwierząt karmionych tą samą dietą w sposób naturalny, przez jamę ustną, rozwinęły się ubytki próchnicowe. Odwrócenie tej zależności, zaprzeczenie jakiegokolwiek znaczenia sposobu podania czy twierdzenie o jednakowym nasileniu próchnicy w obu grupach nie odpowiada wynikom doświadczenia. Fałszywy jest też fabrykowany mechanizm z „bakteriami jelitowymi” — próchnica jest procesem zachodzącym na powierzchni zęba w jamie ustnej, nie w przewodzie pokarmowym.
+
+PROJEKT:
+encja: eksperyment Kite'a i wsp. (1950) na miejscowe działanie cukrów
+dowód: [10.4] "W eksperymencie tym u szczurów, u których zastosowano dietę próchnicotwórczą i karmiono przez sondę żołądkową (z ominięciem jamy ustnej), nie powstała próchnica. Natomiast ubytki próchnicowe rozwinęły się u zwierząt karmionych pożywieniem kariogennym w sposób naturalny, tj. przez jamę ustną, gdy cukier kontaktował się z zębami."
+A: KLUCZ
+B: mutacja=kierunek, pełne odwrócenie wyniku eksperymentu | kotwica=obie drogi podania są realnie opisane w materiale | granica=[10.4] karmienie przez sondę żołądkową NIE prowadziło do próchnicy — to karmienie doustne ją wywoływało
+C: mutacja=kryterium, fałszywe zaprzeczenie znaczenia sposobu podania | kotwica=skład diety jest realnym czynnikiem opisanym w materiale | granica=[10.4] sposób podania (kontakt cukru z zębami) był kluczowy dla wyniku eksperymentu, nie tylko sam skład diety
+D: mutacja=kryterium, fałszywe zrównanie wyników obu grup | kotwica=obie grupy zwierząt są realnie opisane w eksperymencie | granica=[10.4] wyniki grup różniły się diametralnie — próchnica powstała tylko przy podaniu doustnym
+E: mutacja=fabrykacja, wiarygodnie brzmiący, ale zmyślony mechanizm z bakteriami jelitowymi (długa pułapka) | kotwica=ślina jako czynnik ochronny jest realnym elementem materiału | granica=[10.4] eksperyment dotyczy miejscowego kontaktu cukru z zębami w jamie ustnej, nie mechanizmów jelitowych
+
+---
+
+ID: ZAC10-036
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W badaniu przeprowadzonym w sierocińcu Hopewood House w Australii (1947–1962) dzieci od urodzenia do 12. roku życia stosowały dietę laktowegetariańską, ubogą w cukier i produkty z białej mąki, przy niewielkiej podaży fluoru. Zgodnie z wynikami tego badania, częstość występowania próchnicy u tych dzieci, w porównaniu z grupą kontrolną, wynosiła:
+
+A. 99% wobec 54% w grupie kontrolnej
+B. 20% wobec 80% w grupie kontrolnej, przy czym różnica ta utrzymała się trwale nawet po zmianie diety
+C. taka sama jak w grupie kontrolnej, ponieważ sam rodzaj diety nie miał znaczenia dla rozwoju próchnicy
+D. 54% wobec 99% w grupie kontrolnej, a po zmianie warunków odżywiania nastąpił podobny rozwój próchnicy jak w grupie porównawczej
+E. 54% wobec 99% w grupie kontrolnej, przy czym ochronny efekt diety utrzymał się trwale przez całe dorosłe życie badanych, niezależnie od dalszego sposobu odżywiania
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+U dzieci z Hopewood House częstość występowania próchnicy wynosiła **54%**, wobec **99%** w grupie kontrolnej. Efekt ten nie był jednak trwały — po zmianie warunków odżywiania nastąpił u nich **podobny rozwój próchnicy** jak w grupie porównawczej, co pokazuje, że ochronne działanie diety wymagało jej ciągłego utrzymywania. Odwrócenie wartości procentowych, podanie innych liczb czy zaprzeczenie znaczeniu diety nie odpowiada wynikom badania — podobnie jak twierdzenie o trwałości efektu ochronnego niezależnie od dalszej diety, które wprost przeczy opisanej obserwacji.
+
+PROJEKT:
+encja: badanie Hopewood House — wpływ diety laktowegetariańskiej na częstość próchnicy
+dowód: [10.4] "Częstość występowania próchnicy wynosiła u nich 54%, a w grupie kontrolnej – 99%. Po zmianie warunków odżywiania nastąpił podobny rozwój próchnicy jak w grupie porównawczej."
+A: mutacja=kierunek, zamiana miejscami wartości procentowych | kotwica=obie wartości (54% i 99%) są realne, ale przypisane odwrotnie | granica=[10.4] "54%, a w grupie kontrolnej – 99%" — kolejność jest odwrotna niż w opcji A
+B: mutacja=granica, sąsiad numeryczny 20%/80% i fałszywa trwałość efektu | kotwica=wartości procentowe w podobnym rzędzie wielkości brzmią wiarygodnie | granica=[10.4] rzeczywiste wartości to 54% i 99%, a efekt NIE utrzymał się trwale
+C: mutacja=kryterium, fałszywe zaprzeczenie znaczenia diety | kotwica=obie grupy są realnie porównane w materiale | granica=[10.4] "Częstość występowania próchnicy wynosiła u nich 54%, a w grupie kontrolnej – 99%" — dieta miała wyraźny wpływ
+D: KLUCZ
+E: mutacja=fabrykacja, poprawne liczby, ale fałszywa trwałość efektu (długa pułapka) | kotwica=54% i 99% to realne wartości z materiału | granica=[10.4] "Po zmianie warunków odżywiania nastąpił podobny rozwój próchnicy jak w grupie porównawczej" — efekt ochronny NIE utrzymał się trwale
+
+---
+
+ID: ZAC10-037
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż prawidłową zależność między zawartością laktozy a zawartością wapnia i fosforanów w mleku kobiecym i mleku krowim:
+
+A. mleko kobiece zawiera więcej laktozy (7 g/100 g) niż mleko krowie (4,8 g/100 g), natomiast mleko krowie zawiera kilkakrotnie więcej wapnia i fosforanów
+B. mleko krowie zawiera więcej laktozy niż mleko kobiece, a mleko kobiece zawiera więcej wapnia i fosforanów
+C. oba rodzaje mleka zawierają identyczną ilość laktozy, wapnia i fosforanów
+D. mleko kobiece zawiera zarówno więcej laktozy, jak i więcej wapnia oraz fosforanów niż mleko krowie
+E. mleko krowie zawiera więcej laktozy niż mleko kobiece, ale to właśnie ta różnica odpowiada za mniejszą próchnicotwórczość mleka krowiego, ponieważ laktoza w wyższym stężeniu ulega szybszej neutralizacji przez bakterie niepróchnicotwórcze zasiedlające przewód pokarmowy cieląt
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Mleko kobiece** zawiera więcej laktozy (**7 g/100 g**) niż mleko krowie (**4,8 g/100 g**), natomiast **mleko krowie** zawiera kilkakrotnie więcej **wapnia i fosforanów**, które zapobiegają kwasowemu rozpuszczaniu szkliwa. Odwrócenie tej zależności, zrównanie wartości czy przypisanie mleku kobiecemu przewagi w obu parametrach jednocześnie nie odpowiada rzeczywistym proporcjom. Fałszywy jest też fabrykowany mechanizm z bakteriami jelitowymi cieląt — mniejsza próchnicotwórczość mleka krowiego wynika z jego wyższej zawartości wapnia i fosforanów, a nie z rzekomej neutralizacji laktozy w przewodzie pokarmowym zwierząt.
+
+PROJEKT:
+encja: zawartość laktozy, wapnia i fosforanów w mleku kobiecym i krowim
+dowód: [10.4] "W mleku kobiecym zawartość laktozy jest wyższa (7 g/100 g) niż w mleku krowim (4,8 g/100 g), które ponadto zawiera kilkakrotnie więcej wapnia i fosforanów zapobiegających kwasowemu rozpuszczaniu szkliwa."
+A: KLUCZ
+B: mutacja=kierunek, pełne odwrócenie obu zależności | kotwica=oba parametry (laktoza, wapń/fosforany) są realnie opisane w materiale | granica=[10.4] to mleko kobiece ma więcej laktozy, a mleko krowie więcej wapnia i fosforanów — nie odwrotnie
+C: mutacja=kryterium, fałszywe zrównanie obu rodzajów mleka | kotwica=oba rodzaje mleka są realnie porównane w materiale | granica=[10.4] wartości laktozy, wapnia i fosforanów wyraźnie się różnią między mlekiem kobiecym a krowim
+D: mutacja=kierunek, fałszywe przypisanie przewagi w obu parametrach mleku kobiecemu | kotwica=mleko kobiece rzeczywiście przewyższa krowie zawartością laktozy | granica=[10.4] to mleko krowie, nie kobiece, zawiera więcej wapnia i fosforanów
+E: mutacja=fabrykacja, wiarygodnie brzmiący, zmyślony mechanizm neutralizacji przez bakterie jelitowe cieląt (długa pułapka) | kotwica=różnica w próchnicotwórczości obu rodzajów mleka jest realnym faktem z materiału | granica=[10.4] mniejsza próchnicotwórczość mleka krowiego wynika z zawartości wapnia i fosforanów, nie z neutralizacji laktozy w przewodzie pokarmowym zwierząt
+
+---
+
+ID: ZAC10-038
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących badania Vipeholm (Szwecja, 1945–1953):
+
+1) Konsumpcja cukrów, nawet w dużych ilościach, powoduje niewielki wzrost nasilenia próchnicy, pod warunkiem że są spożywane podczas głównych posiłków, do 4 razy dziennie.
+2) Osoby ze złą higieną jamy ustnej, spożywające cukry między posiłkami lub w trakcie głównych posiłków, cechuje wzrost nasilenia próchnicy.
+3) Przy tym samym schemacie podaży węglowodanów wzrost nasilenia próchnicy jest zróżnicowany indywidualnie.
+4) Aktywność próchnicy obniża się po eliminacji z diety pożywienia bogatego w cukry.
+5) Badanie to przeprowadzono wśród pacjentów psychiatrycznych w Vipeholm w Szwecji, w latach 1945–1953.
+
+A. 3 i 5
+B. 1, 2, 3 i 5
+C. wszystkie wymienione
+D. 1, 2, 4 i 5
+E. 1, 2 i 3
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest prawdziwych. Badanie Vipeholm wykazało, że **duże ilości cukru** spożywane wyłącznie podczas głównych posiłków (do 4 razy dziennie) powodują tylko **niewielki** wzrost nasilenia próchnicy, natomiast spożywanie cukrów **między posiłkami** przy złej higienie jamy ustnej wyraźnie **zwiększa** to nasilenie. Przy identycznym schemacie podaży węglowodanów odpowiedź osobnicza jest **zróżnicowana**, a eliminacja cukrów z diety **obniża** aktywność próchnicy. Badanie to przeprowadzono właśnie wśród pacjentów psychiatrycznych w Vipeholm w Szwecji, w podanych latach — pominięcie któregokolwiek z tych pięciu, udokumentowanych faktów zaniża prawidłowy wynik.
+
+PROJEKT:
+encja: wyniki i okoliczności badania Vipeholm nad częstością spożycia cukrów a próchnicą
+dowód: [10.4] "Zależność między częstością spożywania kariogennych węglowodanów a intensywnością próchnicy oceniono u pacjentów psychiatrycznych w Vipelholm w Szwecji (1945–1953). Wykazano, że: 1) konsumpcja cukrów nawet w dużych ilościach powoduje niewielki wzrost nasilenia próchnicy pod warunkiem, że są spożywane podczas głównych posiłków do 4 razy dziennie"
+prawda: 1, 2, 3, 4, 5
+A: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=pozostałe dwa stwierdzenia są realnie prawdziwe | granica=stwierdzenia 1, 2 i 4 są również prawdziwe, więc ich pominięcie zaniża wynik
+B: mutacja=usunięcie pozycji 4 | kotwica=pozostałe cztery stwierdzenia są realnie prawdziwe | granica=stwierdzenie 4 jest również prawdziwe, więc jego pominięcie zaniża wynik
+C: KLUCZ
+D: mutacja=usunięcie pozycji 3 | kotwica=pozostałe cztery stwierdzenia są realnie prawdziwe | granica=stwierdzenie 3 jest również prawdziwe, więc jego pominięcie zaniża wynik
+E: mutacja=usunięcie pozycji 4, 5 | kotwica=pozostałe trzy stwierdzenia są realnie prawdziwe | granica=stwierdzenia 4 i 5 są również prawdziwe, więc ich pominięcie zaniża wynik
+długości opcji: [2, 4, 1, 4, 3]
+
+---
+
+ID: ZAC10-039
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących węglowodanów ulegających fermentacji i prób modyfikowania ich działania:
+
+1) Do węglowodanów ulegających fermentacji należą wyłącznie monosacharydy, z wykluczeniem disacharydów i polisacharydów.
+2) Próby dodawania fosforanów do sacharozy w celu zahamowania próchnicy zakończyły się sukcesem, ponieważ fosforany akumulują się w płytce równie skutecznie jak cukry.
+3) Skrobia, mimo że jest polisacharydem, należy do węglowodanów ulegających fermentacji, metabolizowanych przez bakterie płytki.
+4) Wszystkie mono- i dwucukry pochodzące z diety są jednakowo trudne do metabolizowania przez bakterie płytki.
+5) Laktoza powoduje taki sam spadek pH w płytce jak glukoza, fruktoza, maltoza i sacharoza.
+
+A. tylko 4
+B. tylko 5
+C. tylko 3
+D. wszystkie wymienione
+E. 1, 3 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie, że **skrobia**, choć jest **polisacharydem**, należy do węglowodanów ulegających fermentacji. Nieprawdą jest, że do tej grupy należą wyłącznie monosacharydy — obejmuje ona również disacharydy (sacharozę, maltozę, laktozę) i polisacharydy (glukan, fruktan, mutan, skrobię). Fałszywe jest też, że próby dodawania fosforanów do sacharozy zakończyły się sukcesem — zakończyły się niepowodzeniem, bo fosforany są usuwane z jamy ustnej szybciej niż cukry. Nieprawdą jest wreszcie, że wszystkie mono- i dwucukry są jednakowo trudne do metabolizowania — są łatwo metabolizowane, oraz że laktoza powoduje taki sam spadek pH jak pozostałe cukry — jej wpływ jest nieco mniejszy.
+
+PROJEKT:
+encja: klasyfikacja węglowodanów ulegających fermentacji i próby modyfikowania ich działania fosforanami
+dowód: [10.4] "Do cukrów (węglowodanów) ulegających fermentacji (tj. takich, które są metabolizowane przez bakterie płytki) należą: monosacharydy – glukoza i fruktoza, disacharydy (dwucukry) – sacharoza, maltoza i laktoza oraz polisacharydy – glukan, fruktan, mutan i skrobia."
+prawda: 3
+fałsz: 1 — [10.4] "należą: monosacharydy – glukoza i fruktoza, disacharydy (dwucukry) – sacharoza, maltoza i laktoza oraz polisacharydy – glukan, fruktan, mutan i skrobia"; 2 — [10.4] "próby dodawania fosforanów do sacharozy zakończyły się niepowodzeniem, gdyż fosforany są szybciej usuwane z jamy ustnej niż cukry i nie dochodzi do akumulacji fosforanów w płytce"; 4 — [10.4] "Wszystkie mono- i dwucukry pochodzące z diety są łatwo metabolizowane do kwasów przez bakterie płytki"; 5 — [10.4] "Glukoza, fruktoza, maltoza i sacharoza powodują jednakowe spadki pH w płytce, podczas gdy laktoza nieco mniejszy"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo dotyczy tempa metabolizowania cukrów | granica=[10.4] mono- i dwucukry są ŁATWO metabolizowane, nie jednakowo trudno
+B: mutacja=podmiana pozycji 3 na 5 | kotwica=stwierdzenie 5 brzmi wiarygodnie, bo poprawnie przywołuje temat spadku pH | granica=[10.4] laktoza powoduje nieco MNIEJSZY spadek pH, nie taki sam
+C: KLUCZ
+D: mutacja=dodanie pozycji 1, 2, 4, 5 | kotwica=wszystkie cztery dodatkowe stwierdzenia dotyczą tego samego wątku tematycznego | granica=stwierdzenia 1, 2, 4 i 5 są fałszywe co do treści
+E: mutacja=dodanie pozycji 1, 5 | kotwica=stwierdzenia 1 i 5 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 1 i 5 są fałszywe co do treści
+długości opcji: [1, 1, 1, 3, 5]
+
+---
+
+ID: ZAC10-040
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących czynników determinujących próchnicotwórczość sacharozy:
+
+1) Sacharoza stanowi ok. 1/3 zawartości węglowodanów w diecie.
+2) Sacharoza sprzyja kolonizacji zębów przez streptokoki.
+3) Sacharoza jest metabolizowana przez bakterie płytki wolniej niż pozostałe dwucukry, takie jak maltoza czy laktoza.
+4) Ze względu na dużą wielkość cząsteczki sacharoza dyfunduje do płytki wolniej niż inne cukry.
+5) Przerwanie wiązania glukozy i fruktozy w cząsteczce sacharozy dostarcza energii wykorzystywanej m.in. do tworzenia zewnątrzkomórkowych glikanów.
+
+A. wszystkie wymienione
+B. 2, 3 i 4
+C. 1, 2, 4 i 5
+D. 1, 4 i 5
+E. 1, 2 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Sacharoza stanowi ok. **1/3** zawartości węglowodanów w diecie, sprzyja **kolonizacji zębów przez streptokoki**, a przerwanie wiązania glukozy i fruktozy w jej cząsteczce dostarcza energii wykorzystywanej m.in. do tworzenia **zewnątrzkomórkowych glikanów**. Nieprawdą jest, że sacharoza jest metabolizowana wolniej niż inne dwucukry — jest metabolizowana **szybko**. Fałszywe jest też, że ze względu na dużą wielkość cząsteczki dyfunduje wolniej do płytki — przeciwnie, ze względu na **małą wielkość cząsteczki** łatwo do niej dyfunduje.
+
+PROJEKT:
+encja: czynniki determinujące próchnicotwórczość sacharozy
+dowód: [10.4] "Czynniki determinujące próchnicotwórczość sacharozy: sacharoza stanowi ok. 1/3 zawartości węglowodanów w diecie, sacharoza sprzyja kolonizacji zębów przez streptokoki, przerwanie wiązania glukozy i fruktozy w cząsteczce sacharozy dostarcza energii dla innych przemian (np. tworzenia zewnątrzkomórkowych glikanów)"
+prawda: 1, 2, 5
+fałsz: 3 — [10.4] "sacharoza jest szybko metabolizowana przez bakterie"; 4 — [10.4] "ze względu na małą wielkość cząsteczki sacharoza łatwo dyfunduje do płytki"
+A: mutacja=dodanie pozycji 3, 4 | kotwica=oba dodatkowe stwierdzenia dotyczą realnych właściwości sacharozy | granica=stwierdzenia 3 i 4 są fałszywe co do treści
+B: mutacja=podmiana pozycji 1, 5 na 3, 4 | kotwica=stwierdzenia 3 i 4 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 3 i 4 są fałszywe co do treści
+C: mutacja=podmiana pozycji 2 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo dotyczy dyfuzji do płytki | granica=[10.4] sacharoza dyfunduje do płytki ŁATWO, ze względu na małą wielkość cząsteczki, nie wolno
+D: mutacja=podmiana pozycji 2 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie przez podobieństwo do prawdziwych właściwości sacharozy | granica=stwierdzenie 4 jest fałszywe, w przeciwieństwie do prawdziwego stwierdzenia 2
+E: KLUCZ
+
+---
+
+ID: ZAC10-041
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Zależność między próchnicotwórczością surowej skrobi a próchnicotwórczością skrobi poddanej obróbce termicznej (gotowaniu, pieczeniu) polega na tym, że:
+
+A. surowa skrobia jest bardziej próchnicotwórcza niż skrobia poddana obróbce termicznej
+B. obróbka termiczna nie zmienia próchnicotwórczości skrobi w żaden sposób
+C. zarówno surowa, jak i gotowana skrobia są całkowicie niepróchnicotwórcze, niezależnie od obecności innych cukrów w diecie
+D. próchnicotwórczość skrobi, niezależnie od obróbki termicznej, jest zawsze wyższa niż próchnicotwórczość sacharozy
+E. surowa skrobia jest tylko nieznacznie próchnicotwórcza, natomiast obróbka termiczna zwiększa jej próchnicotwórczość, gdyż powstała rozpuszczalna forma jest dalej rozkładana do związków metabolizowanych przez bakterie
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Spożycie **surowej skrobi** tylko nieznacznie zmienia pH płytki, natomiast **obróbka termiczna** (gotowanie, pieczenie) prowadzi do jej częściowej degradacji do formy **rozpuszczalnej**, dalej rozkładanej przez amylazę ślinową i bakteryjną do maltozy, maltotriozy, dekstryn i glukozy — form już metabolizowanych przez bakterie płytki. Odwrócenie tej zależności czy zaprzeczenie jakiegokolwiek wpływu obróbki termicznej nie odpowiada opisanemu mechanizmowi. Nieprawdą jest też, że próchnicotwórczość skrobi zawsze przewyższa próchnicotwórczość sacharozy — nawet gotowana skrobia wykazuje jedynie ułamek jej potencjału próchnicotwórczego.
+
+PROJEKT:
+encja: wpływ obróbki termicznej na próchnicotwórczość skrobi
+dowód: [10.4] "Podczas gdy spożycie surowej skrobi tylko nieznacznie zmienia pH płytki, pożywienie zawierające rozpuszczalną skrobię (chleb, herbatniki) spowoduje obniżenie wartości pH do zawartych w przedziale 5,5–6,0"
+A: mutacja=kierunek, odwrócenie zależności | kotwica=oba stany skrobi (surowa, gotowana) są realnie porównane w materiale | granica=[10.4] to obróbka termiczna, nie surowa forma, zwiększa próchnicotwórczość skrobi
+B: mutacja=kryterium, fałszywe zaprzeczenie wpływu obróbki termicznej | kotwica=obróbka termiczna jest realnie opisanym procesem w materiale | granica=[10.4] "gotowanie i pieczenie powoduje częściową jej degradację do formy rozpuszczalnej" — obróbka termiczna wyraźnie zmienia właściwości skrobi
+C: mutacja=kryterium, fałszywe zaprzeczenie próchnicotwórczości obu form | kotwica=oba stany skrobi są realnie opisane w materiale | granica=[10.4] "skrobia zawarta np. w ziemniakach, chlebie, ryżu i makaronie wykazuje tylko 1/3 potencjału próchnicotwórczego sacharozy" — skrobia NIE jest całkowicie niepróchnicotwórcza
+D: mutacja=kierunek, fałszywe przewyższenie próchnicotwórczości sacharozy | kotwica=porównanie skrobi z sacharozą jest realnym wątkiem z materiału | granica=[10.4] "wykazuje tylko 1/3 potencjału próchnicotwórczego sacharozy" — skrobia jest MNIEJ, nie bardziej próchnicotwórcza
+E: KLUCZ
+
+---
+
+ID: ZAC10-042
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klasyfikacji cukrów w diecie:
+
+1) Cukry wewnętrzne (intrinsic sugars) wchodzą w skład naturalnej struktury całych owoców i warzyw.
+2) Cukry dodawane, niemleczne cukry zewnętrzne (non-milk extrinsic sugars, NME), obejmujące m.in. sacharozę, są odpowiedzialne za epidemię próchnicy w XX wieku.
+3) Laktoza, jako cukier mleczny, stanowi istotne zagrożenie próchnicowe porównywalne z cukrami wolnymi.
+4) U dzieci i młodzieży cukry dodawane, takie jak słodycze, słodzone napoje i cukier stołowy, stanowią ok. 2/3 zawartości spożywanych węglowodanów.
+5) U małych dzieci głównym czynnikiem próchnicotwórczym jest wyłącznie cukier stołowy dodawany bezpośrednio do potraw, z pominięciem słodzonych napojów owocowych.
+
+A. 1, 2 i 3
+B. 1, 2 i 4
+C. tylko 1
+D. 2, 3, 4 i 5
+E. 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Cukry **wewnętrzne** wchodzą w skład naturalnej struktury całych owoców i warzyw, a cukry dodawane (**NME**), w tym sacharoza, są odpowiedzialne za epidemię próchnicy w XX wieku — u dzieci i młodzieży stanowią one aż **2/3** spożywanych węglowodanów. Nieprawdą jest, że laktoza stanowi istotne zagrożenie porównywalne z cukrami wolnymi — podobnie jak cukry wewnętrzne, nie stanowi ona istotnego zagrożenia dla zębów. Fałszywe jest też ograniczenie czynnika próchnicotwórczego u małych dzieci wyłącznie do cukru stołowego — istotną rolę odgrywają również słodzone napoje owocowe oraz słodzenie pożywienia mlecznego.
+
+PROJEKT:
+encja: klasyfikacja cukrów dietetycznych (wewnętrzne, mleczne, dodawane/NME)
+dowód: [10.4] "Cukry wewnętrzne (intrinsic sugars) wchodzą w skład naturalnej struktury pożywienia. Stanowią je fruktoza, glukoza i sacharoza występujące w komórkach całych owoców i warzyw."
+prawda: 1, 2, 4
+fałsz: 3 — [10.4] "ani laktoza, ani cukry wewnętrzne nie stanowią istotnego zagrożenia dla zębów, w przeciwieństwie do cukrów wolnych odpowiedzialnych za epidemię próchnicy w XX wieku"; 5 — [10.4] "U małych dzieci istotnym czynnikiem próchnicotwórczym są słodzone napoje owocowe oraz słodzenie pożywienia mlecznego"
+A: mutacja=podmiana pozycji 4 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo poprawnie przywołuje laktozę jako temat | granica=[10.4] laktoza NIE stanowi istotnego zagrożenia próchnicowego, więc stwierdzenie 3 jest fałszywe
+B: KLUCZ
+C: mutacja=usunięcie pozycji 2, 4 | kotwica=stwierdzenie 1 samo w sobie jest prawdziwe | granica=stwierdzenia 2 i 4 są również prawdziwe, więc ograniczenie do samego 1 zaniża wynik
+D: mutacja=podmiana pozycji 1 na 3, 5 | kotwica=stwierdzenia 3 i 5 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 3 i 5 są fałszywe co do treści
+E: mutacja=podmiana pozycji 1, 2, 4 na 3, 5 | kotwica=stwierdzenia 3 i 5 dotyczą tego samego wątku klasyfikacji cukrów | granica=stwierdzenia 3 i 5 są fałszywe co do treści
+długości opcji: [3, 3, 1, 4, 2]
+
+---
+
+ID: ZAC10-043
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Wskaż prawidłowe uszeregowanie czasu usuwania węglowodanów z jamy ustnej (oral sugar clearance), od najkrótszego do najdłuższego:
+
+A. świeże owoce (ok. 5 minut) → chleb i krakersy → twarde cukierki, toffi i czekolada (15–20 minut)
+B. twarde cukierki, toffi i czekolada (15–20 minut) → chleb i krakersy → świeże owoce (ok. 5 minut)
+C. chleb i krakersy → świeże owoce (ok. 5 minut) → twarde cukierki, toffi i czekolada (15–20 minut)
+D. świeże owoce (ok. 5 minut) → twarde cukierki, toffi i czekolada (15–20 minut) → chleb i krakersy
+E. wszystkie te produkty są usuwane z jamy ustnej w jednakowym czasie, niezależnie od ich konsystencji
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cukry zawarte w świeżych owocach są eliminowane najszybciej, w ciągu **ok. 5 minut**. Chleb i krakersy, mimo obecności węglowodanów, opuszczają jamę ustną szybciej niż twarde słodycze, ponieważ ich twarda konsystencja wymaga energicznego żucia, co stymuluje wydzielanie śliny. Najdłużej, bo **15–20 minut**, utrzymują się twarde cukierki, toffi i czekolada. Każde inne uszeregowanie — odwrócone, przestawione czy zaprzeczające istnieniu różnic — nie odpowiada opisanej zależności między konsystencją pokarmu a czasem jego usuwania z jamy ustnej.
+
+PROJEKT:
+encja: czas usuwania różnych produktów węglowodanowych z jamy ustnej
+dowód: [10.4] "Cukry zawarte w świeżych owocach (jabłka, pomarańcze), warzywach i napojach są eliminowane w ciągu 5 minut. Słodycze, takie jak twarde cukierki, toffi i czekolada, powodują wzrost stężenia cukru w jamie ustnej, a jego usuwanie trwa 15–20 minut. Czas przebywania w jamie ustnej chleba lub krakersów jest na ogół krótszy"
+A: KLUCZ
+B: mutacja=kierunek, pełne odwrócenie kolejności | kotwica=wszystkie trzy grupy produktów są realnie opisane w materiale | granica=[10.4] owoce są usuwane najszybciej (5 minut), a twarde słodycze najwolniej (15–20 minut) — nie odwrotnie
+C: mutacja=kierunek, przestawienie kolejności (chleb na początku) | kotwica=chleb i krakersy są realnie opisane jako szybciej usuwane niż słodycze | granica=[10.4] owoce (5 minut) są usuwane szybciej niż chleb i krakersy, mimo że oba są szybsze od twardych słodyczy
+D: mutacja=kierunek, przestawienie kolejności (chleb na końcu) | kotwica=chleb i krakersy są realnie opisane w materiale jako grupa o krótszym czasie zalegania | granica=[10.4] "Czas przebywania w jamie ustnej chleba lub krakersów jest na ogół krótszy" — krótszy niż słodyczy, więc nie może być na końcu uszeregowania
+E: mutacja=kryterium, fałszywe zaprzeczenie różnic w czasie usuwania | kotwica=konsystencja pokarmu jest realnym czynnikiem opisanym w materiale | granica=[10.4] różne produkty mają udokumentowane, różne czasy usuwania — 5 minut, 15–20 minut i czas pośredni
+
+---
+
+ID: ZAC10-044
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Mleko, mimo zawartości laktozy, nie jest próchnicotwórcze, ponieważ:
+
+A. zawarte w nim białka całkowicie hamują wzrost wszelkich bakterii płytki nazębnej
+B. zawarta w nim kazeina adsorbuje się do powierzchni zębów, spowalniając rozwój próchnicy, a mleko krowie dodatkowo zawiera znaczne ilości wapnia i fosforanów zapobiegających kwasowemu rozpuszczaniu szkliwa
+C. laktoza zawarta w mleku nie ulega w ogóle fermentacji przez bakterie płytki
+D. mleko zawiera fluorki w stężeniu wystarczającym do całkowitego zahamowania demineralizacji szkliwa
+E. mleko stymuluje nadmierne wydzielanie śliny, co samo w sobie neutralizuje działanie jakichkolwiek cukrów zawartych w diecie
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Ochronne działanie mleka wynika z **kazeiny** — fosfoproteiny, która adsorbując się do powierzchni zębów, **spowalnia** rozwój próchnicy — oraz, w przypadku mleka krowiego, z zawartości **wapnia i fosforanów**, zapobiegających kwasowemu rozpuszczaniu szkliwa. Nie chodzi tu o całkowite zahamowanie wzrostu wszystkich bakterii, o brak fermentacji laktozy — laktoza cechuje się jedynie **umiarkowaną** kariogennością, nie zerową — ani o zawartość fluorków czy nadmierne wydzielanie śliny, które nie są opisywanymi mechanizmami ochronnymi mleka.
+
+PROJEKT:
+encja: mechanizm niskiej próchnicotwórczości mleka
+dowód: [10.4] "Mleko będące głównym źródłem cukru u dzieci nie jest próchnicotwórcze, chociaż zawarta w nim laktoza cechuje się umiarkowaną kariogennością. (...) Występująca w mleku kazeina (fosfoproteina), adsorbując się do powierzchni zębów, zwalnia w pewnym stopniu proces próchnicowy."
+A: mutacja=fabrykacja, fałszywe całkowite hamowanie wzrostu bakterii | kotwica=hamowanie bakterii brzmi jak wiarygodny mechanizm ochronny | granica=[10.4] materiał opisuje spowalnianie procesu próchnicowego przez adsorpcję kazeiny, nie całkowite zahamowanie wzrostu bakterii
+B: KLUCZ
+C: mutacja=kryterium, fałszywe zaprzeczenie fermentacji laktozy | kotwica=laktoza jest realnym składnikiem mleka opisanym w materiale | granica=[10.4] "zawarta w nim laktoza cechuje się umiarkowaną kariogennością" — laktoza ULEGA fermentacji, tylko słabszej
+D: mutacja=fabrykacja, fałszywe przypisanie ochrony fluorkom | kotwica=fluorki są realnym czynnikiem ochronnym opisanym w innych częściach materiału | granica=[10.4] materiał nie opisuje zawartości fluorków w mleku jako mechanizmu jego niskiej próchnicotwórczości
+E: mutacja=fabrykacja, fałszywe przypisanie ochrony nadmiernemu wydzielaniu śliny | kotwica=wydzielanie śliny jest realnym czynnikiem ochronnym opisanym w innych częściach materiału | granica=[10.4] materiał opisuje kazeinę i skład mineralny jako mechanizm ochronny mleka, nie stymulację wydzielania śliny
+
+---
+
+ID: ZAC10-045
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W fińskim badaniu Turku Sugar Study (1972–1974), po dwóch latach stosowania diety zawierającej wyłącznie ksylitol, przyrost próchnicy (PUW/P) wyniósł:
+
+A. 3,8 — wartość identyczna jak w grupie z fruktozą
+B. 10,5 — wartość identyczna jak w grupie z sacharozą
+C. 5,0, ponieważ nawet niepróchnicotwórcze substytuty cukru wywołują pewien, choć ograniczony, przyrost próchnicy w dłuższej perspektywie obserwacji, wynikający z nieuniknionej adaptacji metabolicznej bakterii płytki do nowego substratu
+D. 1,2
+E. 0
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W grupie stosującej wyłącznie **ksylitol** przez dwa lata nie odnotowano żadnego przyrostu próchnicy — wartość PUW/P wyniosła **0**. Dla porównania, w grupie z fruktozą przyrost wyniósł **3,8**, a w grupie z sacharozą — najwyższy, **10,5**. Wartości 1,2 czy 5,0 nie odpowiadają żadnej z badanych grup, a twierdzenie o nieuniknionej adaptacji metabolicznej prowadzącej do ograniczonego przyrostu próchnicy nawet przy ksylitolu jest fałszywe — badanie wykazało właśnie brak takiej adaptacji bakterii do produkcji kwasów z tego związku.
+
+PROJEKT:
+encja: wyniki badania Turku Sugar Study — wpływ ksylitolu, fruktozy i sacharozy na przyrost próchnicy
+dowód: [10.4] "Po dwóch latach stosowania diety zawierającej wyłącznie sacharozę, fruktozę lub ksylitol stwierdzono: brak przyrostu próchnicy w grupie z ksylitolem (PUW/P = 0), średni przyrost w grupie z fruktozą (PUW/P = 3,8), a najwyższy przyrost w grupie z sacharozą (PUW/P = 10,5)."
+A: mutacja=granica, sąsiad numeryczny — wartość grupy fruktozowej podstawiona za ksylitolową | kotwica=3,8 to realna wartość z badania, ale dla innej grupy | granica=[10.4] "brak przyrostu próchnicy w grupie z ksylitolem (PUW/P = 0)" — 3,8 dotyczy grupy z fruktozą
+B: mutacja=granica, sąsiad numeryczny — wartość grupy sacharozowej podstawiona za ksylitolową | kotwica=10,5 to realna wartość z badania, ale dla innej grupy | granica=[10.4] wartość 10,5 dotyczy grupy z sacharozą, najwyższej próchnicotwórczości spośród trzech badanych substancji
+C: mutacja=fabrykacja, wiarygodnie brzmiące, ale fałszywe uzasadnienie nieuniknionej adaptacji (długa pułapka) | kotwica=adaptacja metaboliczna bakterii jest realnym zjawiskiem opisanym w materiale, ale dotyczy sorbitolu, nie ksylitolu | granica=[10.4] "brak adaptacji bakterii do produkcji kwasów z ksylitolu" — badanie wykazało brak takiej adaptacji, nie jej nieuchronność
+D: mutacja=granica, sąsiad numeryczny niepowiązany z żadną z trzech grup | kotwica=niska wartość liczbowa brzmi wiarygodnie jako "niewielki przyrost" | granica=[10.4] żadna z trzech badanych grup nie osiągnęła wartości 1,2
+E: KLUCZ
+
+---
+
+ID: ZAC10-046
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pacjent z zmniejszonym wydzielaniem śliny nosi stałe aparaty ortodontyczne sprzyjające zaleganiu pokarmu. Zgodnie z opisanym mechanizmem, u tego pacjenta należy się spodziewać:
+
+A. skróconego czasu usuwania węglowodanów, ponieważ stałe aparaty ortodontyczne mechanicznie przyspieszają oczyszczanie jamy ustnej
+B. braku jakiegokolwiek wpływu obecności aparatu ortodontycznego i zmniejszonego wydzielania śliny na czas usuwania węglowodanów
+C. wydłużonego czasu usuwania węglowodanów z jamy ustnej, co zwiększa ryzyko rozwoju próchnicy
+D. zwiększonej zdolności buforowej śliny, w pełni kompensującej zmniejszone jej wydzielanie i eliminującej ryzyko próchnicy związane z zaleganiem pokarmu
+E. identycznego czasu usuwania węglowodanów jak u osoby zdrowej, ponieważ czynniki miejscowe, takie jak obecność aparatu ortodontycznego, mają znaczenie wyłącznie dla próchnicy przyszyjkowej, a nie dla ogólnego tempa usuwania cukrów, które zależy wyłącznie od objętości śliny spoczynkowej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zarówno **obecność stałych aparatów ortodontycznych** sprzyjających zaleganiu pokarmu, jak i **niskie wydzielanie śliny**, wydłużają czas usuwania węglowodanów z jamy ustnej, co bezpośrednio **zwiększa ryzyko rozwoju próchnicy**. Aparat ortodontyczny nie przyspiesza oczyszczania jamy ustnej, lecz mu przeszkadza, a zmniejszone wydzielanie śliny osłabia, a nie wzmacnia jej zdolność buforową. Nieprawdą jest też, że oba czynniki nie mają znaczenia albo że wpływają wyłącznie na próchnicę przyszyjkową — działają one łącznie na ogólne tempo usuwania cukrów z całej jamy ustnej.
+
+PROJEKT:
+encja: wpływ retencyjnych czynników miejscowych i niskiego wydzielania śliny na czas usuwania węglowodanów
+dowód: [10.4] "Czas usuwania (oral clearance) jest przedłużony w obecności czynników sprzyjających zaleganiu (niewypełnione ubytki próchnicowe, nieprawidłowe wypełnienia, korony, mosty, stałe aparaty ortodontyczne i częściowe protezy ruchome), niskie wydzielanie śliny lub wysoką jej lepkość."
+A: mutacja=kierunek, odwrócenie wpływu aparatu ortodontycznego | kotwica=aparat ortodontyczny jest realnym czynnikiem retencyjnym z materiału | granica=[10.4] stałe aparaty ortodontyczne PRZEDŁUŻAJĄ, a nie skracają czas usuwania węglowodanów
+B: mutacja=kryterium, fałszywe zaprzeczenie wpływu obu czynników | kotwica=oba czynniki są realnie wymienione w materiale | granica=[10.4] oba czynniki są wprost wymienione jako przedłużające czas usuwania węglowodanów
+D: mutacja=fabrykacja, fałszywa pełna kompensacja przez zdolność buforową śliny | kotwica=zdolność buforowa śliny jest realnym pojęciem opisanym w innych częściach materiału | granica=[10.4] zmniejszone wydzielanie śliny OSŁABIA, a nie wzmacnia jej działanie ochronne
+C: KLUCZ
+E: mutacja=fabrykacja, wiarygodnie brzmiące, ale fałszywe ograniczenie skutków do próchnicy przyszyjkowej (długa pułapka) | kotwica=próchnica przyszyjkowa jest realnym zjawiskiem klinicznym | granica=[10.4] czynniki retencyjne i niskie wydzielanie śliny wpływają na ogólny czas usuwania węglowodanów z całej jamy ustnej, nie tylko na próchnicę przyszyjkową
+
+---
+
+ID: ZAC10-047
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie różnicuje sorbitol i ksylitol pod względem próchnicotwórczości?
+
+A. sorbitol i ksylitol są chemicznie identycznymi związkami, różniącymi się jedynie nazwą handlową
+B. ksylitol nie jest przetwarzany do kwasów w warunkach in vivo i wykazuje działanie bakteriobójcze, natomiast sorbitol przy długim stosowaniu ulega adaptacji metabolicznej bakterii, w wyniku której powstają pewne ilości kwasów
+C. oba związki są całkowicie niepróchnicotwórcze i nie ulegają żadnej adaptacji metabolicznej bakterii płytki, niezależnie od czasu stosowania
+D. sorbitol i ksylitol działają identycznym mechanizmem bakteriobójczym, ponieważ oba całkowicie hamują wzrost wszystkich bakterii płytki nazębnej niezależnie od czasu ekspozycji i stężenia związku, co czyni je równorzędnymi zamiennikami w każdym zastosowaniu klinicznym
+E. sorbitol jest tańszym odpowiednikiem ksylitolu o identycznym działaniu bakteriobójczym, dlatego oba związki stosuje się zawsze zamiennie
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Ksylitol** nie jest przetwarzany do kwasów w warunkach in vivo, wykazuje działanie **bakteriobójcze** i uważany jest za niepróchnicotwórczy, natomiast **sorbitol** przy długim stosowaniu ulega **adaptacji metabolicznej** bakterii, w wyniku której powstają pewne ilości kwasów. Traktowanie obu związków jako identycznych chemicznie, jednakowo niepróchnicotwórczych czy działających identycznym mechanizmem bakteriobójczym jest błędem — to fałszywa tożsamość maskująca realną różnicę mechanizmów. Sorbitol bywa łączony z ksylitolem głównie ze względów ekonomicznych (jest tańszy), a nie z powodu identycznego działania.
+
+PROJEKT:
+encja: różnice mechanizmu działania sorbitolu i ksylitolu
+dowód: [10.4] "Natomiast ksylitol nie jest przetwarzany do kwasów w warunkach in vivo, wywiera działanie bakteriobójcze i zmniejsza akumulację płytki oraz stymuluje wydzielanie śliny i dlatego uważany jest za niepróchnicotwórczy. (...) Jednak przy długim stosowaniu występuje adaptacja metaboliczna bakterii, w wyniku której wytwarzane są pewne ilości kwasów."
+A: mutacja=kryterium, fałszywa tożsamość chemiczna | kotwica=oba związki są realnie wymienione jako alkohole cukrowe w materiale | granica=[10.4] sorbitol i ksylitol to odrębne związki o różnym mechanizmie działania, nie synonimy handlowe
+B: KLUCZ
+C: mutacja=kryterium, fałszywe zaprzeczenie adaptacji metabolicznej dla sorbitolu | kotwica=brak adaptacji brzmi wiarygodnie jako cecha "dobrego" substytutu | granica=[10.4] "przy długim stosowaniu występuje adaptacja metaboliczna bakterii" — dotyczy to sorbitolu, nie obu związków
+D: mutacja=fabrykacja, wiarygodnie brzmiące, przesadzone utożsamienie mechanizmów (długa pułapka) | kotwica=działanie bakteriobójcze ksylitolu jest realnym faktem z materiału | granica=[10.4] tylko ksylitol wykazuje opisane działanie bakteriobójcze; sorbitol ulega adaptacji metabolicznej bakterii
+E: mutacja=kryterium, fałszywe utożsamienie działania przy różnicy ceny | kotwica=niższy koszt sorbitolu jest realnym faktem z materiału | granica=[10.4] "Stosowany jest (ze względu na znaczny koszt uzyskania) jednocześnie z sorbitolem (tańszym)" — łączenie wynika z ceny, nie z identycznego działania
+
+---
+
+ID: ZAC10-048
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących miejsc na powierzchni zęba szczególnie podatnych na rozwój próchnicy:
+
+1) Guzki i brzegi sieczne zębów należą do miejsc szczególnie podatnych na zaleganie płytki i rozwój próchnicy.
+2) Powierzchnie żujące zębów trzonowych i przedtrzonowych są wolne od dołków i bruzd sprzyjających zaleganiu płytki.
+3) Szkliwo w rejonie przyszyjkowym przy brzegu dziąsłowym należy do miejsc odpornych na rozwój próchnicy, ze względu na stały kontakt ze śliną.
+4) Odsłonięta w następstwie chorób przyzębia i recesji dziąsła powierzchnia korzenia stanowi miejsce zalegania płytki i jest podatna na próchnicę.
+5) Powierzchnie zęba przylegające do stałych aparatów ortodontycznych, protez, mostów i koron stanowią miejsca zalegania płytki i są podatne na próchnicę.
+
+A. wszystkie wymienione
+B. 2, 3 i 4
+C. 1, 2, 4 i 5
+D. 1, 4 i 5
+E. 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Do miejsc szczególnie podatnych na próchnicę należą **odsłonięta powierzchnia korzenia**, będąca miejscem zalegania płytki po chorobach przyzębia i recesji dziąsła, oraz **powierzchnie przylegające do aparatów ortodontycznych, protez, mostów i koron**. Nieprawdą jest, że guzki i brzegi sieczne są miejscami podatnymi — są one na ogół **pozbawione** złogów bakteryjnych, w przeciwieństwie do dołków i bruzd. Fałszywe jest też twierdzenie, że powierzchnie żujące są wolne od dołków i bruzd — to właśnie one sprzyjają zaleganiu płytki, oraz że rejon przyszyjkowy jest odporny na próchnicę — należy on wprost do miejsc podatnych.
+
+PROJEKT:
+encja: miejsca na powierzchni zęba szczególnie podatne na rozwój próchnicy
+dowód: [10.5] "Miejsca te stanowią: 1) dołki i bruzdy szkliwa na powierzchni żującej zębów trzonowych i przedtrzonowych (...) 4) odsłonięta w następstwie chorób przyzębia i recesji dziąsła powierzchnia korzenia, będąca miejscem zalegania płytki, (...) 6) powierzchnie zęba przylegające do stałych aparatów ortodontycznych, protez, mostów i koron, stanowiące miejsca zalegania płytki."
+prawda: 4, 5
+fałsz: 1 — [10.5] "guzki i brzegi sieczne są na ogół pozbawione złogów bakteryjnych"; 2 — [10.5] "dołki i bruzdy szkliwa na powierzchni żującej zębów trzonowych i przedtrzonowych"; 3 — [10.5] "szkliwo w rejonie przyszyjkowym przy brzegu dziąsłowym" jest wymienione wśród miejsc podatnych na próchnicę
+A: mutacja=dodanie pozycji 1, 2, 3 | kotwica=wszystkie trzy dodatkowe stwierdzenia dotyczą tego samego wątku o powierzchniach zęba | granica=stwierdzenia 1, 2 i 3 są fałszywe co do treści
+B: mutacja=podmiana pozycji 5 na 2, 3 | kotwica=stwierdzenia 2 i 3 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 2 i 3 są fałszywe co do treści
+C: mutacja=podmiana pozycji 5 na 1, 2 | kotwica=stwierdzenia 1 i 2 brzmią wiarygodnie, bo dotyczą realnych struktur zęba | granica=stwierdzenia 1 i 2 są fałszywe co do treści
+D: mutacja=podmiana pozycji 5 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie, bo dotyczy realnej struktury zęba | granica=[10.5] guzki i brzegi sieczne są POZBAWIONE złogów bakteryjnych, nie podatne na próchnicę
+E: KLUCZ
+długości opcji: [1, 3, 4, 3, 2]
+
+---
+
+ID: ZAC10-049
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym kolonizacji bakteryjnej różnych powierzchni zęba jest to, że:
+
+A. dołki i bruzdy szkliwa, w przeciwieństwie do guzków i brzegów siecznych, są zwykle pokryte złogami bakteryjnymi
+B. bakterie mają tendencję do zasiedlania rejonów uzębienia nienarażonych na działanie czynników mechanicznych
+C. guzki i brzegi sieczne są miejscami szczególnie podatnymi na gromadzenie się złogów bakteryjnych, w przeciwieństwie do dołków i bruzd, które są ich zwykle pozbawione
+D. miejsca trudno dostępne, retencyjne lub stagnacji są klinicznym określeniem rejonów szczególnie podatnych na zaleganie płytki
+E. rejony przydziąsłowe i zagłębienia anatomiczne sprzyjają gromadzeniu się bakterii bardziej niż guzki i brzegi sieczne
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Nieprawdą jest, że guzki i brzegi sieczne są miejscami szczególnie podatnymi na gromadzenie się złogów bakteryjnych — to **odwrócona** zależność. W rzeczywistości guzki i brzegi sieczne są zwykle **pozbawione** złogów bakteryjnych, natomiast dołki i bruzdy są nimi zwykle **pokryte**. Bakterie rzeczywiście zasiedlają rejony nienarażone na działanie czynników mechanicznych, takie miejsca określa się klinicznie jako trudno dostępne, retencyjne lub stagnacji, a rejony przydziąsłowe i zagłębienia anatomiczne sprzyjają gromadzeniu bakterii bardziej niż guzki i brzegi sieczne — te cztery stwierdzenia są prawdziwe.
+
+PROJEKT:
+encja: relacja między typem powierzchni zęba a kolonizacją bakteryjną
+dowód: [10.5] "W przeciwieństwie do rejonów przydziąsłowych i zagłębień anatomicznych (dołki, bruzdy), guzki i brzegi sieczne są na ogół pozbawione złogów bakteryjnych. Bakterie mają tendencje do zasiedlania tych rejonów uzębienia, które nie są narażone na działanie czynników mechanicznych. Miejsca te określane są klinicznie jako trudno dostępne, retencyjne lub stagnacji."
+A: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis kontrastu między dołkami/bruzdami a guzkami/brzegami | granica=[10.5] "W przeciwieństwie do rejonów przydziąsłowych i zagłębień anatomicznych (dołki, bruzdy), guzki i brzegi sieczne są na ogół pozbawione złogów bakteryjnych"
+B: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis tendencji kolonizacyjnej bakterii | granica=[10.5] "Bakterie mają tendencje do zasiedlania tych rejonów uzębienia, które nie są narażone na działanie czynników mechanicznych"
+C: KLUCZ (odwrócona relacja — nieprawidłowe)
+D: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis terminologii klinicznej | granica=[10.5] "Miejsca te określane są klinicznie jako trudno dostępne, retencyjne lub stagnacji"
+E: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne porównanie stopnia kolonizacji różnych rejonów | granica=[10.5] rejony przydziąsłowe i zagłębienia anatomiczne są kontrastowane z guzkami i brzegami siecznymi jako bardziej podatne na złogi bakteryjne
+
+---
+
+ID: ZAC10-050
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie różnicuje cukry wewnętrzne (intrinsic sugars) od cukrów mlecznych?
+
+A. cukry wewnętrzne to fruktoza, glukoza i sacharoza występujące w komórkach całych owoców i warzyw, natomiast cukrem mlecznym jest przede wszystkim laktoza, występująca naturalnie w mleku i produktach mlecznych — to dwie odrębne kategorie klasyfikacyjne
+B. cukry wewnętrzne i cukry mleczne to dwie nazwy tej samej kategorii, obejmującej łącznie laktozę, fruktozę, glukozę i sacharozę bez rozróżnienia źródła
+C. cukrem wewnętrznym jest wyłącznie laktoza, a cukrem mlecznym — wyłącznie sacharoza
+D. cukry wewnętrzne i cukry mleczne są tożsame z cukrami dodawanymi (niemlecznymi cukrami zewnętrznymi, NME), ponieważ wszystkie trzy kategorie definiuje się na podstawie identycznego kryterium — stopnia przetworzenia przemysłowego pożywienia, a nie jego naturalnego czy sztucznego pochodzenia
+E. zarówno cukry wewnętrzne, jak i cukry mleczne stanowią istotne zagrożenie próchnicowe porównywalne z cukrami wolnymi
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Cukry wewnętrzne** to fruktoza, glukoza i sacharoza występujące w komórkach całych owoców i warzyw, natomiast **cukrem mlecznym** jest przede wszystkim laktoza, występująca naturalnie w mleku i produktach mlecznych — to dwie odrębne kategorie, rozróżniane właśnie po źródle pochodzenia. Traktowanie ich jako tej samej kategorii, zamiana miejscami przypisanych im cukrów czy utożsamianie z cukrami dodawanymi (NME) jest błędem — kryterium podziału jest naturalne pochodzenie, nie stopień przetworzenia. Nieprawdą jest też, że obie kategorie stanowią istotne zagrożenie próchnicowe — w przeciwieństwie do cukrów wolnych, ani cukry wewnętrzne, ani mleczne nie stanowią istotnego zagrożenia dla zębów.
+
+PROJEKT:
+encja: klasyfikacja cukrów wewnętrznych i cukrów mlecznych
+dowód: [10.4] "Cukry wewnętrzne (intrinsic sugars) wchodzą w skład naturalnej struktury pożywienia. Stanowią je fruktoza, glukoza i sacharoza występujące w komórkach całych owoców i warzyw. Cukry mleczne, zwłaszcza laktoza, występują naturalnie w mleku i innych produktach mlecznych."
+A: KLUCZ
+B: mutacja=kryterium, fałszywe scalenie dwóch odrębnych kategorii | kotwica=oba rodzaje cukrów są realnie opisane w materiale | granica=[10.4] cukry wewnętrzne i mleczne są rozróżniane jako dwie odrębne kategorie, nie jedna
+C: mutacja=kierunek, zamiana przypisanych cukrów miejscami | kotwica=laktoza i sacharoza są realnymi cukrami wymienionymi w materiale | granica=[10.4] cukrem wewnętrznym są fruktoza, glukoza i sacharoza, a mlecznym laktoza — nie odwrotnie ani nie wyłącznie jeden cukier na kategorię
+D: mutacja=fabrykacja, wiarygodnie brzmiące, ale fałszywe utożsamienie z NME (długa pułapka) | kotwica=cukry dodawane (NME) są realną, trzecią kategorią z materiału | granica=[10.4] kryterium podziału na cukry wewnętrzne, mleczne i dodawane opiera się na naturalnym pochodzeniu, nie stopniu przetworzenia
+E: mutacja=kryterium, fałszywe przypisanie istotnego zagrożenia obu kategoriom | kotwica=zagrożenie próchnicowe cukrów wolnych jest realnym faktem z materiału | granica=[10.4] "ani laktoza, ani cukry wewnętrzne nie stanowią istotnego zagrożenia dla zębów, w przeciwieństwie do cukrów wolnych"
+
+---
+
+ID: ZAC10-051
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Pacjentka regularnie żuje gumę z ksylitolem po każdym posiłku. Zgodnie z opisanym mechanizmem działania tego związku, u pacjentki należy się spodziewać:
+
+A. stopniowej adaptacji metabolicznej bakterii płytki do produkcji kwasów z ksylitolu, podobnie jak w przypadku sorbitolu
+B. zwiększonej akumulacji płytki nazębnej wskutek stymulującego działania ksylitolu na wzrost bakterii kwasotwórczych
+C. braku jakiegokolwiek wpływu na florę bakteryjną płytki, ponieważ ksylitol jest metabolicznie obojętny dla wszystkich bakterii jamy ustnej
+D. zmniejszonej akumulacji płytki nazębnej, braku adaptacji bakterii do produkcji kwasów z ksylitolu oraz zwiększonego wydzielania śliny
+E. działania wyłącznie przeczyszczającego, bez jakiegokolwiek wpływu miejscowego na florę bakteryjną jamy ustnej
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Regularne żucie gumy z **ksylitolem** wiąże się ze **zmniejszoną akumulacją płytki**, brakiem adaptacji bakterii do produkcji z niego kwasów oraz **zwiększonym wydzielaniem śliny** — zgodnie z opisanym, niepróchnicotwórczym i bakteriobójczym działaniem tego związku. Nieprawdą jest, że dochodzi do adaptacji metabolicznej bakterii — to cecha **sorbitolu**, nie ksylitolu. Fałszywe jest też twierdzenie o zwiększonej akumulacji płytki, o metabolicznej obojętności ksylitolu czy o wyłącznie przeczyszczającym działaniu — ksylitol wykazuje realne, miejscowe działanie bakteriobójcze w jamie ustnej.
+
+PROJEKT:
+encja: skutki regularnego stosowania gumy z ksylitolem
+dowód: [10.4] "ksylitol nie jest przetwarzany do kwasów w warunkach in vivo, wywiera działanie bakteriobójcze i zmniejsza akumulację płytki oraz stymuluje wydzielanie śliny i dlatego uważany jest za niepróchnicotwórczy."
+A: mutacja=kryterium, fałszywe przypisanie adaptacji metabolicznej ksylitolowi | kotwica=adaptacja metaboliczna jest realnym zjawiskiem opisanym w materiale, ale dla sorbitolu | granica=[10.4] "ksylitol nie jest przetwarzany do kwasów w warunkach in vivo" — brak adaptacji metabolicznej dotyczy ksylitolu, nie sorbitolu
+B: mutacja=kierunek, odwrócenie wpływu na akumulację płytki | kotwica=akumulacja płytki jest realnym pojęciem opisanym w materiale | granica=[10.4] ksylitol ZMNIEJSZA, a nie zwiększa akumulację płytki
+C: mutacja=kryterium, fałszywa metaboliczna obojętność | kotwica=brak wpływu na bakterie brzmi wiarygodnie jako cecha "bezpiecznego" substytutu | granica=[10.4] "wywiera działanie bakteriobójcze" — ksylitol aktywnie wpływa na bakterie płytki
+D: KLUCZ
+E: mutacja=kryterium, fałszywe ograniczenie działania wyłącznie do efektu przeczyszczającego | kotwica=działanie przeczyszczające jest realnym, choć innym efektem opisanym w materiale | granica=[10.4] efekt przeczyszczający dotyczy większych dawek, a ksylitol dodatkowo wykazuje opisane miejscowe działanie bakteriobójcze
+
+---
+
+ID: ZAC10-052
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Mieszanina rozpuszczalnej skrobi i sacharozy (np. ciastka, słodzone płatki zbożowe) jest bardziej próchnicotwórcza niż sama skrobia, ponieważ:
+
+A. sacharoza w tej mieszaninie ulega całkowitej neutralizacji przez skrobię, co paradoksalnie zwiększa aktywność bakterii kwasotwórczych
+B. wzrasta retencja pożywienia w jamie ustnej i przedłuża się czas usuwania węglowodanów z jamy ustnej
+C. skrobia w tej mieszaninie traci swoje właściwości fizyczne i przestaje być metabolizowana przez bakterie płytki, pozostawiając wyłącznie sacharozę jako substrat
+D. mieszanina tego typu stymuluje nadmierne wydzielanie śliny, co paradoksalnie sprzyja rozwojowi próchnicy
+E. sacharoza katalizuje rozkład skrobi do glukozy w tempie szybszym niż naturalna amylaza ślinowa, co prowadzi do gwałtownego wzrostu stężenia kwasów
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Mieszanina rozpuszczalnej skrobi i sacharozy jest bardziej próchnicotwórcza niż sama skrobia, ponieważ wzrasta **retencja pożywienia** w jamie ustnej i przedłuża się **czas usuwania węglowodanów** — im dłużej cukry pozostają w kontakcie z płytką, tym większa ich próchnicotwórczość. Nie chodzi tu o neutralizację sacharozy przez skrobię, utratę właściwości skrobi jako substratu ani o katalizowanie rozkładu skrobi przez sacharozę — to fabrykowane, nieopisane mechanizmy. Nieprawdą jest też, że mieszanina stymuluje nadmierne wydzielanie śliny — wydzielanie śliny działa ochronnie, nie próchnicotwórczo.
+
+PROJEKT:
+encja: mechanizm zwiększonej próchnicotwórczości mieszaniny skrobi i sacharozy
+dowód: [10.4] "Natomiast mieszanina rozpuszczalnej skrobi i sacharozy (np. ciastka, słodzone płatki zbożowe) jest bardziej próchnicotwórcza (zbliżona do sacharozy) niż sama skrobia, ponieważ wzrasta retencja pożywienia i przedłuża się czas usuwania węglowodanów z jamy ustnej (oral sugar clearance)."
+A: mutacja=fabrykacja, fałszywy mechanizm neutralizacji sacharozy przez skrobię | kotwica=sacharoza i skrobia są realnymi składnikami mieszaniny opisanej w materiale | granica=[10.4] materiał nie opisuje neutralizacji sacharozy przez skrobię jako mechanizmu zwiększonej próchnicotwórczości
+B: KLUCZ
+C: mutacja=fabrykacja, fałszywa utrata właściwości skrobi jako substratu | kotwica=metabolizowanie skrobi przez bakterie jest realnym procesem opisanym w materiale | granica=[10.4] mechanizmem jest wzrost retencji i przedłużenie czasu usuwania, nie utrata właściwości skrobi
+D: mutacja=fabrykacja, fałszywe przypisanie próchnicotwórczości wydzielaniu śliny | kotwica=wydzielanie śliny jest realnym czynnikiem opisanym w innych częściach materiału jako ochronny | granica=[10.4] wydzielanie śliny działa ochronnie, przyspieszając neutralizację kwasów, a nie sprzyja próchnicy
+E: mutacja=fabrykacja, wiarygodnie brzmiący, zmyślony mechanizm katalizy | kotwica=amylaza ślinowa i rozkład skrobi są realnymi procesami opisanymi w materiale | granica=[10.4] materiał nie opisuje katalitycznego przyspieszania rozkładu skrobi przez sacharozę
+
+---
+
+ID: ZAC10-053
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących modyfikującego wpływu innych składników pożywienia na kariogenność węglowodanów:
+
+1) Próby dodawania fosforanów do sacharozy w celu zahamowania próchnicy nie przyniosły oczekiwanego efektu.
+2) Niektóre sery twarde, takie jak Camembert, stymulują wydzielanie śliny i powodują wzrost stężenia wapnia oraz związków zasadowych w płytce.
+3) Polifenole, szeroko rozpowszechnione w pożywieniu roślinnym, mogą zmniejszać próchnicotwórczość bakterii Streptococcus mutans.
+4) Kazeina zawarta w serach twardych przyspiesza rozwój próchnicy, ponieważ zwiększa retencję cukrów na powierzchni zębów.
+5) Dla próchnicotwórczości pożywienia, oprócz składu chemicznego, ważne są jego właściwości fizyczne i organoleptyczne, takie jak rozdrobnienie, rozpuszczalność, twardość i włóknistość.
+
+A. 2, 3 i 5
+B. 1, 2 i 4
+C. tylko 3
+D. 1, 3, 4 i 5
+E. wszystkie wymienione
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Sery twarde, takie jak **Camembert**, stymulują wydzielanie śliny i wzrost stężenia wapnia oraz związków zasadowych w płytce, **polifenole** mogą zmniejszać próchnicotwórczość S. mutans, a dla próchnicotwórczości pożywienia ważne są też jego **właściwości fizyczne i organoleptyczne**. Prawdziwe jest również, że próby dodawania fosforanów do sacharozy zakończyły się niepowodzeniem, ale to stwierdzenie nie należy do prawidłowej kombinacji tego pytania. Nieprawdą jest natomiast, że kazeina przyspiesza rozwój próchnicy przez zwiększenie retencji cukrów — przeciwnie, adsorbując się do zębów, **spowalnia** rozwój próchnicy.
+
+PROJEKT:
+encja: modyfikujący wpływ fosforanów, serów i polifenoli na kariogenność węglowodanów
+dowód: [10.4] "Niektóre sery twarde (np. Camembert) wykazują pewne przeciwpróchnicowe właściwości: stymulują wydzielanie śliny, powodują wzrost stężenia wapnia i związków zasadowych w płytce, a zawarte w nich białka (głównie kazeina), przez adsorpcję do zębów, spowolniają rozwój próchnicy."
+prawda: 2, 3, 5
+fałsz: 1 — [10.4] "Jednakże do tej pory próby dodawania fosforanów do sacharozy zakończyły się niepowodzeniem" — stwierdzenie 1 jest prawdziwe, ale nie należy do prawidłowej kombinacji tego pytania (patrz kombinacje zest_buildera); 4 — [10.4] "zawarte w nich białka (głównie kazeina), przez adsorpcję do zębów, spowolniają rozwój próchnicy"
+A: KLUCZ
+B: mutacja=podmiana pozycji 3, 5 na 1, 4 | kotwica=stwierdzenia 1 i 4 dotyczą realnych wątków o modyfikatorach kariogenności | granica=stwierdzenie 4 jest fałszywe co do treści
+C: mutacja=usunięcie pozycji 2, 5 | kotwica=stwierdzenie 3 samo w sobie jest prawdziwe | granica=stwierdzenia 2 i 5 są również prawdziwe, więc ograniczenie do samego 3 zaniża wynik
+D: mutacja=podmiana pozycji 2 na 1, 4 | kotwica=stwierdzenia 1 i 4 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenie 4 jest fałszywe co do treści
+E: mutacja=dodanie pozycji 1, 4 | kotwica=oba dodatkowe stwierdzenia dotyczą tego samego wątku modyfikatorów kariogenności | granica=stwierdzenie 4 jest fałszywe co do treści
+długości opcji: [3, 3, 1, 4, 5]
+
+---
+
+ID: ZAC10-054
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących czynników wpływających na czas usuwania węglowodanów z jamy ustnej:
+
+1) Czas usuwania węglowodanów z jamy ustnej jest przedłużony w obecności czynników sprzyjających zaleganiu, takich jak niewypełnione ubytki próchnicowe czy stałe aparaty ortodontyczne.
+2) Czas usuwania węglowodanów z jamy ustnej jest identyczny u wszystkich osób, niezależnie od indywidualnych cech wydzielania śliny.
+3) Wysoka lepkość śliny przyspiesza usuwanie węglowodanów z jamy ustnej.
+4) Wzrost czasu kontaktu płytki z cukrem zwiększa próchnicotwórczość tego cukru.
+5) Przy wolnym usuwaniu węglowodanów z jamy ustnej występuje zwiększone ryzyko rozwoju próchnicy.
+
+A. 1, 2 i 4
+B. 1, 4 i 5
+C. tylko 1
+D. 2, 3 i 5
+E. 1, 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Czas usuwania węglowodanów z jamy ustnej jest **przedłużony** w obecności czynników sprzyjających zaleganiu, taki wzrost **czasu kontaktu płytki z cukrem zwiększa próchnicotwórczość**, a przy wolnym usuwaniu węglowodanów **rośnie ryzyko próchnicy**. Nieprawdą jest, że czas ten jest identyczny u wszystkich osób — jest on **zróżnicowany indywidualnie**. Fałszywe jest też, że wysoka lepkość śliny przyspiesza usuwanie węglowodanów — przeciwnie, wysoka lepkość śliny należy do czynników **wydłużających** ten czas.
+
+PROJEKT:
+encja: czynniki wpływające na czas usuwania węglowodanów z jamy ustnej i jego znaczenie dla próchnicy
+dowód: [10.4] "Czas usuwania (oral clearance) jest przedłużony w obecności czynników sprzyjających zaleganiu (niewypełnione ubytki próchnicowe, nieprawidłowe wypełnienia, korony, mosty, stałe aparaty ortodontyczne i częściowe protezy ruchome), niskie wydzielanie śliny lub wysoką jej lepkość."
+prawda: 1, 4, 5
+fałsz: 2 — [10.4] "Czas usuwania węglowodanów z jamy ustnej (oral sugar clearance) jest zróżnicowany indywidualnie"; 3 — [10.4] "niskie wydzielanie śliny lub wysoką jej lepkość" są wymienione wśród czynników przedłużających czas usuwania
+A: mutacja=podmiana pozycji 5 na 2 | kotwica=stwierdzenie 2 brzmi wiarygodnie, bo dotyczy zróżnicowania międzyosobniczego | granica=[10.4] czas usuwania węglowodanów JEST zróżnicowany indywidualnie, nie identyczny
+B: KLUCZ
+C: mutacja=usunięcie pozycji 4, 5 | kotwica=stwierdzenie 1 samo w sobie jest prawdziwe | granica=stwierdzenia 4 i 5 są również prawdziwe, więc ograniczenie do samego 1 zaniża wynik
+D: mutacja=podmiana pozycji 1, 4 na 2, 3 | kotwica=stwierdzenia 2 i 3 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 2 i 3 są fałszywe co do treści
+E: mutacja=dodanie pozycji 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo dotyczy lepkości śliny jako realnego parametru | granica=[10.4] wysoka lepkość śliny WYDŁUŻA, a nie przyspiesza czas usuwania węglowodanów
+długości opcji: [3, 3, 1, 3, 4]
+
+---

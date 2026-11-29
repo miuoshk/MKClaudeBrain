@@ -1,0 +1,91 @@
+Migracja jest w repozytorium, ale **nie jest nałożona na produkcję**. Grant tabelowy `SELECT` dla `anon` i `authenticated` nadal obowiązuje. SQL wolno odpalić dopiero po wdrożeniu commita `2189171`, bo do tej pory sesja na produkcji selektuje `source_code`.
+
+## 1. Kolumny `public.questions`
+
+| ordinal | column_name | data_type |
+|---|---|---|
+| 1 | id | text |
+| 2 | topic_id | text |
+| 3 | text | text |
+| 4 | options | jsonb |
+| 5 | correct_option_id | text |
+| 6 | explanation | text |
+| 8 | source_exam | text |
+| 9 | source_code | text |
+| 10 | image_url | text |
+| 11 | is_active | boolean |
+| 12 | created_at | timestamptz |
+| 13 | question_type | text |
+| 14 | timer_seconds | integer |
+| 15 | learning_outcome | text |
+| 16 | correct_order | jsonb |
+| 17 | hotspots | jsonb |
+| 18 | drill_questions | jsonb |
+| 19 | identify_mode | text |
+| 20 | theme_label | text |
+| 21 | subtheme_label | text |
+| 22 | batch_label | text |
+| 23 | disable_option_shuffle | boolean |
+| 24 | tracks | ARRAY |
+| 25 | source | USER-DEFINED |
+| 26 | first_seen_session | text |
+| 27 | repeat_count | smallint |
+| 29 | explanation_status | text |
+| 30 | content_hash | text |
+| 31 | reserve_bucket | smallint |
+| 32 | explanation_blocks | jsonb |
+| 33 | explanation_legacy | text |
+| 34 | blocks_status | text |
+| 35 | blocks_source | text |
+| 36 | blocks_updated_at | timestamptz |
+
+Pozycji 7 i 28 nie ma — to usunięte kolumny, nie brakujące pola. Lista z zadania pokrywa się z bazą. Do grantu nie trzeba było nic dopisywać. Poza grantem zostają `source_exam`, `source_code`, `batch_label`. `theme_label` zostaje.
+
+## Granty dziś
+
+`anon` i `authenticated` mają tabelowy `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `REFERENCES`, `TRIGGER`, `TRUNCATE`. `information_schema.column_privileges` pokazuje `SELECT` na każdej kolumnie, w tym `source_exam` — to rozwinięcie grantu tabelowego, nie osobny grant kolumnowy. Stąd `REVOKE SELECT (source_exam)` nic by nie zmieniło.
+
+## 2. Kod, commit przed migracją
+
+`select('*')` i `questions(*)` na `questions` nie występują. Zagnieżdżenia, które są, mają jawną listę: `questions(text)`, `questions!inner(text, topics…)`, `questions!inner(id, is_active)`, `questions!inner(topics!inner(subject_id))`. Zostały. `select("*")` w kalkulatorze dotyczy `practices` i `material_catalog`, nie pytań.
+
+Jedyny studencki odczyt `source_code` / `source_exam` był w sesji. Po zmianie `rg` nie znajduje tych kolumn w żadnym `select()` studenta.
+
+| plik:linia | co robiło | na co zmienione |
+|---|---|---|
+| `features/session/server/loadQuestionsByIdsOrdered.ts:30` | trzy selekty sesji z `source_code`, a przy `includeSourceMeta` także `source_exam` | wspólna lista bez `source_code`, `source_exam`, `batch_label`; zostają `source`, `repeat_count`, `first_seen_session` |
+| `features/admin/server/loadAdminQuestionDetail.ts:58` | `createClient()` i selekt `source_exam`, `source_code`, `batch_label` | `requireAdminAccess()`, potem `createAdminClient()` |
+| `features/admin/server/adminActions.ts:337` | `UPDATE` payloadu z tymi trzema kolumnami klientem użytkownika, filtr `.eq("id")`, bez `.select()` po zapisie | `createAdminClient()` po `requireAdmin()` |
+
+Nie ma w `features/admin/**` `UPDATE`/`INSERT` na `questions` z `.select()` po zapisie ani filtra `WHERE` po tych kolumnach. `toggleQuestionActive` zostaje na kliencie użytkownika: czyta `topic_id` i zapisuje `is_active`, obie kolumny są w grancie.
+
+Pigułka CEM dalej bierze etykietę z `cem_sessions` przez `first_seen_session`. Etykieta uczelni brała tekst z `source_exam`; po tej zmianie spada do „Uczelnia”.
+
+Commity lokalne, bez pusha:
+
+- `2189171` — wycięcie odczytu z sesji i przejście admina na service role
+- `6bbb1c0` — `scripts/2026-10-10-questions-hide-provenance.sql`, wersja down i zdanie w `docs/ARCHITECTURE.md`
+
+## 3. Test grantu, transakcja wycofana
+
+Po probe `has_table_privilege('authenticated', 'questions', 'SELECT')` wróciło `true`, a `source_exam` dalej jest przyznane. Produkcja nietknięta.
+
+Jako `authenticated`, po `REVOKE` tabelowym i `GRANT` kolumnowym, w tej samej transakcji:
+
+```
+ERROR:  42501: permission denied for table questions
+HINT:   Grant the required privileges to the current role with: GRANT SELECT ON public.questions TO authenticated;
+```
+
+To był `SELECT source_exam FROM questions LIMIT 1`. Ten sam komunikat `42501` dla `source_code`, `batch_label` i `SELECT *`.
+
+```
+SELECT id, "text" FROM questions LIMIT 1;
+-- id=eng-u1-220  text=bakteria:
+```
+
+`WHERE theme_label = '__no_such_theme__'` przeszło bez błędu uprawnień.
+
+## Czego nie dało się kliknąć
+
+Konsola przeglądarki i przejście pulpit → siatka → sesja → przegląd → katalog → zapisane → podsumowanie wymagają nałożonego grantu na środowisku, z którego korzysta zalogowany student. Tego grantu nie nałożyłem, bo wdrożony kod nadal selektuje `source_code`. Po deployu `2189171` odpal `scripts/2026-10-10-questions-hide-provenance.sql`, potem te ścieżki. Panel admina czyta `source_exam` przez service role, więc po migracji dalej je pokaże.

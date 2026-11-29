@@ -1,0 +1,196 @@
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+192:Kurs na LDEK miuoshk$ git clone https://github.com/miuoshk/KursNaLDEK
+Cloning into 'KursNaLDEK'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+192:Kurs na LDEK miuoshk$ git clone https://github.com/TWOJ_USERNAME/kurs-na-ldek-app.git
+Cloning into 'kurs-na-ldek-app'...
+remote: Repository not found.
+fatal: repository 'https://github.com/TWOJ_USERNAME/kurs-na-ldek-app.git/' not found
+192:Kurs na LDEK miuoshk$ cd kurs-na-ldek-appgit clone https://github.com/miuoshk/KursNaLDEK
+bash: cd: kurs-na-ldek-appgit: No such file or directory
+192:Kurs na LDEK miuoshk$ cd KursNaLDEK
+192:KursNaLDEK miuoshk$ npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false
+Need to install the following packages:
+create-next-app@16.2.2
+Ok to proceed? (y) 
+
+Could not create a project called "KursNaLDEK" because of npm naming restrictions:
+    * name can no longer contain capital letters
+npm notice
+npm notice New minor version of npm available! 11.6.2 -> 11.12.1
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+npm notice To update run: npm install -g npm@11.12.1
+npm notice
+192:KursNaLDEK miuoshk$ npm install -g npm@11.12.1
+npm error code EACCES
+npm error syscall rename
+npm error path /usr/local/lib/node_modules/npm
+npm error dest /usr/local/lib/node_modules/.npm-i9nnxROI
+npm error errno -13
+npm error Error: EACCES: permission denied, rename '/usr/local/lib/node_modules/npm' -> '/usr/local/lib/node_modules/.npm-i9nnxROI'
+npm error     at async Object.rename (node:internal/fs/promises:787:10)
+npm error     at async moveFile (/usr/local/lib/node_modules/npm/node_modules/@npmcli/fs/lib/move-file.js:30:5)
+npm error     at async Promise.allSettled (index 0)
+npm error     at async [reifyPackages] (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:313:11)
+npm error     at async Arborist.reify (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:125:5)
+npm error     at async Install.exec (/usr/local/lib/node_modules/npm/lib/commands/install.js:150:5)
+npm error     at async Npm.exec (/usr/local/lib/node_modules/npm/lib/npm.js:208:9)
+npm error     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli/entry.js:67:5) {
+npm error   errno: -13,
+npm error   code: 'EACCES',
+npm error   syscall: 'rename',
+npm error   path: '/usr/local/lib/node_modules/npm',
+npm error   dest: '/usr/local/lib/node_modules/.npm-i9nnxROI'
+npm error }
+npm error
+npm error The operation was rejected by your operating system.
+npm error It is likely you do not have the permissions to access this file as the current user
+npm error
+npm error If you believe this might be a permissions issue, please double-check the
+npm error permissions of the file and its containing directories, or try running
+npm error the command again as root/Administrator.
+npm error A complete log of this run can be found in: /Users/miuoshk/.npm/_logs/2026-04-05T22_56_17_673Z-debug-0.log
+192:KursNaLDEK miuoshk$ npx plugins add vercel/vercel-plugin
+Need to install the following packages:
+plugins@1.2.7
+Ok to proceed? (y) y
+
+
+██████╗ ██╗     ██╗   ██╗ ██████╗ ██╗███╗   ██╗███████╗
+██╔══██╗██║     ██║   ██║██╔════╝ ██║████╗  ██║██╔════╝
+██████╔╝██║     ██║   ██║██║  ███╗██║██╔██╗ ██║███████╗
+██╔═══╝ ██║     ██║   ██║██║   ██║██║██║╚██╗██║╚════██║
+██║     ███████╗╚██████╔╝╚██████╔╝██║██║ ╚████║███████║
+╚═╝     ╚══════╝ ╚═════╝  ╚═════╝ ╚═╝╚═╝  ╚═══╝╚══════╝
+
+┌   plugins 
+◇  Source: https://github.com/vercel/vercel-plugin
+│
+●  Repository cloned
+│
+│
+◇  Found 1 plugin(s)
+│
+│  vercel-plugin  25 skills, 6 cmds, 3 agents, hooks, mcp  Comprehensive Vercel ecosystem plugin — relational knowledg…
+│
+│  Targets:  Cursor
+│  Scope:    user
+│
+◆  Install? [Y/n] y
+◇  Preparing plugins for Cursor...
+│
+◇  Registering marketplace
+●  Marketplace registered
+│
+◇  Installing vercel-plugin@vercel-vercel-plugin...
+●  Installed vercel-plugin@vercel-vercel-plugin
+│
+●  Done.  Restart your agent tools to load the plugins.
+└
+192:KursNaLDEK miuoshk$ 
+ *  History restored 
+
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+192:KursNaLDEK miuoshk$ git clone https://github.com/miuoshk/KursNaLDEK
+Cloning into 'KursNaLDEK'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+192:KursNaLDEK miuoshk$ cd KursNaLDEKnpm install @supabase/ssr @supabase/supabase-js stripe zustand framer-motion recharts ts-fsrs date-fns clsx tailwind-merge zod lucide-react
+bash: cd: KursNaLDEKnpm: No such file or directory
+192:KursNaLDEK miuoshk$ npm install @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-tabs @radix-ui/react-toggle-group @radix-ui/react-tooltip @radix-ui/react-switch @radix-ui/react-progress @radix-ui/react-scroll-area @radix-ui/react-accordion
+
+added 58 packages in 9s
+192:KursNaLDEK miuoshk$ cd ~/Documents/Cursor
+192:Cursor miuoshk$ rm -rf "Kurs na LDEK"
+192:Cursor miuoshk$ git clone https://github.com/miuoshk/KursNaLDEK.git
+Cloning into 'KursNaLDEK'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+192:Cursor miuoshk$ cd KursNaLDEKnpx create-next-app@latest . --typescript --tailwind --eslint --app --use-npm
+bash: cd: KursNaLDEKnpx: No such file or directory
+192:Cursor miuoshk$ npx create-next-app@latest . --typescript --tailwind --eslint --app --use-npm
+\
+Could not create a project called "Cursor" because of npm naming restrictions:
+    * name can no longer contain capital letters
+192:Cursor miuoshk$ \
+> npx create-next-app@latest . --typescript --tailwind --eslint --app --use-npm
+Could not create a project called "Cursor" because of npm naming restrictions:
+    * name can no longer contain capital letters
+192:Cursor miuoshk$ npx create-next-app@latest . --typescript --tailwind --eslint --app --use-npm
+Could not create a project called "Cursor" because of npm naming restrictions:
+    * name can no longer contain capital letters
+192:Cursor miuoshk$ cd ~/Documents/Cursor
+192:Cursor miuoshk$ rm -rf KursNaLDEK
+192:Cursor miuoshk$ git clone https://github.com/miuoshk/KursNaLDEK.git kursnaldek
+Cloning into 'kursnaldek'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+192:Cursor miuoshk$ cd kursnaldek
+192:kursnaldek miuoshk$ npx create-next-app@latest . --typescript --tailwind --eslint --app --use-npm
+The directory kursnaldek contains files that could conflict:
+
+  README.md
+
+Either try using a new directory name, or remove the files listed above.
+
+192:kursnaldek miuoshk$ npx create-next-app@latest temp-app --typescript --tailwind --eslint --app --use-npm
+
+Using defaults for unprovided options:
+
+  --ts                    TypeScript (use --js for JavaScript)
+  --no-react-compiler     No React Compiler (use --react-compiler for React Compiler)
+  --no-src-dir            No src/ directory (use --src-dir for src/ directory)
+  --agents-md             AGENTS.md (use --no-agents-md for No AGENTS.md)
+  --import-alias          "@/*"
+
+Creating a new Next.js app in /Users/miuoshk/Documents/Cursor/kursnaldek/temp-app.
+
+Using npm.
+
+Initializing project with template: app-tw 
+
+
+Installing dependencies:
+- next
+- react
+- react-dom
+
+Installing devDependencies:
+- @tailwindcss/postcss
+- @types/node
+- @types/react
+- @types/react-dom
+- eslint
+- eslint-config-next
+- tailwindcss
+- typescript
+
+
+added 359 packages, and audited 360 packages in 19s
+
+143 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Generating route types...
+✓ Types generated successfully
+
+Success! Created temp-app at /Users/miuoshk/Documents/Cursor/kursnaldek/temp-app
+
+192:kursnaldek miuoshk$ 

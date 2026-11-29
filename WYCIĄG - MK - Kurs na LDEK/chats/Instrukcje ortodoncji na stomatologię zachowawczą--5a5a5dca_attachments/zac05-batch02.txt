@@ -1,0 +1,977 @@
+ID: ZAC05B2-001
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż stężenie fluoru w wodzie pitnej, od którego pojawiają się wizualne zmiany w wyglądzie i właściwościach szkliwa:
+
+A. ok. 2 ppm
+B. ok. 0,15 ppm
+C. ok. 10 ppm
+D. ok. 25 ppm
+E. ok. 0,5 ppm
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Stężenia fluoru w wodzie pitnej wynoszące **ok. 2 ppm (mg/l) i więcej** powodują wizualne zmiany w wyglądzie i właściwościach szkliwa. Pozostałe wartości nawiązują do innych liczb z opisu fluorozy, ale dotyczą zupełnie innych parametrów: 0,1–0,15% to zawartość fluoru w paście do zębów dla dorosłych, a 10–25% to udział porów w objętości szkliwa w ciężkich postaciach szkliwa plamkowego. Rozróżnienie ma znaczenie praktyczne, bo fluoroza może wystąpić także przy niższych stężeniach — przy spożywaniu dużych ilości wody lub błędnym łączeniu dwóch endogennych metod profilaktyki fluorkowej.
+
+PROJEKT:
+encja: progowe stężenie fluoru w wodzie pitnej wywołujące zmiany w szkliwie
+dowód: [5.4.2] "wynoszące ok. 2 ppm (mg/l) i więcej powodują wizualne zmiany"
+A: KLUCZ
+B: mutacja=parametr | kotwica=nawiązuje do realnej wartości 0,1–0,15% F w paście do zębów | granica=to zawartość fluoru w paście dla dorosłych, nie stężenie w wodzie pitnej
+C: mutacja=wartość | kotwica=liczba z realnego zakresu 10–25% dotyczącego porowatości szkliwa | granica=10–25% opisuje udział porów w objętości szkliwa, nie stężenie w wodzie
+D: mutacja=wartość | kotwica=górna granica realnego zakresu porowatości szkliwa | granica=25% dotyczy objętości porów w ciężkiej fluorozie, nie stężenia fluoru w wodzie
+E: mutacja=wartość | kotwica=wartość bliska optymalnemu kariostatycznemu stężeniu fluoru w wodzie | granica=zmiany wizualne pojawiają się dopiero od ok. 2 ppm
+
+---
+
+ID: ZAC05B2-002
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Które określenie odnosi się do zębów o obrazie radiologicznym przypominającym „widma", z bardzo cienkimi warstwami szkliwa i zębiny nieróżniącymi się kontrastem?
+
+A. zęby śnieżne
+B. zęby Turnera
+C. zęby taurodontyczne
+D. zęby Pflügera
+E. zęby objęte odontodysplazją, czyli rzadką anomalią o nieznanej etiologii polegającą na zlokalizowanym zatrzymaniu rozwoju zęba, występującą częściej w szczęce
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wygląd „widm" (**ghost-like teeth**) jest charakterystyczny dla **odontodysplazji** i wynika z cienkich warstw szkliwa i zębiny oraz dużych komór zębów. **Zęby śnieżne** to natomiast postać niecałkowitego rozwoju szkliwa (typ IIC/IID) z obszarami mętnego, białego szkliwa w rejonie przysiecznym i żującym. **Ząb Turnera** powstaje wskutek zapalenia tkanek okołowierzchołkowych zęba mlecznego uszkadzającego zawiązek zęba stałego, a zęby taurodontyczne i zęby Pflügera to zaburzenia kształtu, a nie struktury tkanek.
+
+PROJEKT:
+encja: przyporządkowanie obrazu radiologicznego „widm" do odontodysplazji
+dowód: [5.4.1] "zęby wyglądają jak „widma” (ghost-like teeth)"
+A: mutacja=jednostka | kotwica=realna nazwa postaci zaburzenia szkliwa z tego samego rozdziału | granica=zęby śnieżne to postać niecałkowitego rozwoju szkliwa, nie odontodysplazja
+B: mutacja=jednostka | kotwica=realna nazwa zmiany rozwojowej szkliwa | granica=ząb Turnera powstaje wskutek zapalenia okołowierzchołkowego zęba mlecznego
+C: mutacja=jednostka | kotwica=realna nazwa zaburzenia z tego samego rozdziału | granica=taurodontyzm jest zaburzeniem kształtu, nie struktury wszystkich tkanek
+D: mutacja=jednostka | kotwica=realna nazwa zęba o nieprawidłowym kształcie | granica=ząb Pflügera dotyczy kształtu korony pierwszych trzonowców
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-003
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Powodem, dla którego fluoroza w uzębieniu mlecznym występuje w łagodniejszej formie niż w stałym, jest:
+
+A. wyłącznie krótszy okres rozwoju i dojrzewania zębów mlecznych
+B. grubsza warstwa szkliwa zębów mlecznych, lepiej chroniąca przed nadmiarem fluoru
+C. brak kontaktu zębów mlecznych z fluorem zawartym w wodzie pitnej w okresie ich mineralizacji
+D. szybsza wymiana uzębienia mlecznego, dzięki której zmiany nie zdążają się utrwalić w szkliwie
+E. łożyskowa bariera fluorkowa, krótszy okres rozwoju i dojrzewania oraz cieńsza warstwa szkliwa zębów mlecznych
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Na łagodniejszy przebieg fluorozy w uzębieniu mlecznym wpływają **trzy czynniki łącznie**: **łożyskowa bariera fluorkowa**, **krótszy okres rozwoju i dojrzewania** oraz to, że **warstwa szkliwa zębów mlecznych jest cieńsza**. Wskazanie wyłącznie krótszego okresu rozwoju pomija dwa pozostałe mechanizmy. Grubość szkliwa działa przy tym w kierunku odwrotnym niż sugeruje opcja B — szkliwo mleczne jest **cieńsze**, nie grubsze. Zęby mleczne mają też kontakt z fluorem, w tym przez barierę łożyskową w okresie prenatalnym.
+
+PROJEKT:
+encja: mechanizmy łagodniejszego przebiegu fluorozy w uzębieniu mlecznym
+dowód: [5.4.2] "łożyskowa bariera fluorkowa, krótszy okres rozwoju i dojrzewania"
+A: mutacja=kompletność | kotwica=krótszy okres rozwoju jest realnym, wymienionym czynnikiem | granica=to tylko jeden z trzech mechanizmów, obok bariery łożyskowej i cieńszego szkliwa
+B: mutacja=kierunek | kotwica=grubość szkliwa realnie wpływa na obraz fluorozy | granica=szkliwo zębów mlecznych jest cieńsze, nie grubsze
+C: mutacja=mechanizm | kotwica=bariera łożyskowa faktycznie ogranicza przenikanie fluoru | granica=ogranicza je, ale nie znosi całkowicie kontaktu zębów mlecznych z fluorem
+D: mutacja=mechanizm | kotwica=wymiana uzębienia jest realnym zjawiskiem fizjologicznym | granica=fluoroza jest zaburzeniem rozwojowym powstającym przed wyrznięciem, nie po nim
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-004
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłowy opis fluorozy bardzo łagodnej według klasyfikacji Deana:
+
+A. niewielka zmiana transparencji szkliwa w postaci kilku białych plamek
+B. nieprzezierne plamy obejmujące powyżej 50% powierzchni zęba
+C. brązowawe przebarwienia w postaci pstrych cętkowań
+D. małe, nieprzezierne, papierowobiałe pola rozmieszczone nieregularnie na mniej niż 25% powierzchni wargowej
+E. znaczna hipoplazja i zmieniony kształt zęba, dający wygląd zęba „skorodowanego"
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Fluoroza **bardzo łagodna** (stopień 2) to **małe, nieprzezierne, papierowobiałe pola rozmieszczone nieregularnie na mniej niż 25% powierzchni wargowej**. Pozostałe opisy odpowiadają sąsiednim stopniom tej samej skali: niewielka zmiana transparencji z kilkoma białymi plamkami to fluoroza **wątpliwa** (stopień 1), zmętnienia powyżej 50% powierzchni — fluoroza **łagodna** (stopień 3), brązowawe pstre cętkowania — **umiarkowana** (stopień 4), a wygląd zęba „skorodowanego" — **ciężka** (stopień 5).
+
+PROJEKT:
+encja: rozróżnienie stopni fluorozy w klasyfikacji Deana
+dowód: [5.4.2] "2 – Fluoroza bardzo łagodna | Małe, nieprzezierne, papierowobiałe pola rozmieszczone nieregularnie na mniej niż 25% powierzchni wargowej"
+A: mutacja=stopień | kotwica=realny opis z sąsiedniego, niższego stopnia tej samej skali | granica=opisuje fluorozę wątpliwą (stopień 1)
+B: mutacja=stopień | kotwica=realny opis z sąsiedniego, wyższego stopnia tej samej skali | granica=opisuje fluorozę łagodną (stopień 3)
+C: mutacja=stopień | kotwica=realny opis z tej samej skali | granica=opisuje fluorozę umiarkowaną (stopień 4)
+D: KLUCZ
+E: mutacja=stopień | kotwica=realny opis skrajnego stopnia tej samej skali | granica=opisuje fluorozę ciężką (stopień 5)
+
+---
+
+ID: ZAC05B2-005
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących odontodysplazji:
+
+1) Nieprawidłowościami objęte są szkliwo, zębina i miazga.
+2) Korony mają nieregularny kształt, barwę od żółtej do brązowej i nierówną, miękką powierzchnię.
+3) Występuje opóźnione wyrzynanie zębów oraz wczesna eksfoliacja.
+4) Zdjęcie RTG ujawnia powiększoną komorę z zębiniakami oraz krótkie korzenie z szerokim wierzchołkiem.
+5) Jeśli zęby mleczne są dotknięte zmianą, występuje ona również w odpowiadających im zębach stałych.
+
+A. 3 i 4
+B. wszystkie wymienione
+C. 1, 2, 3 i 4
+D. 2, 3 i 5
+E. 1, 2, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń trafnie opisuje odontodysplazję. Zmiana obejmuje **szkliwo, zębinę i miazgę**, dając korony o **nieregularnym kształcie, barwie od żółtej do brązowej i miękkiej powierzchni**. Klinicznie towarzyszy jej **opóźnione wyrzynanie i wczesna eksfoliacja**, a radiologicznie — **powiększona komora z zębiniakami oraz krótkie korzenie z szerokim wierzchołkiem**. Charakterystyczne jest też następstwo pokoleniowe zębów: zajęcie zębów mlecznych zapowiada zmiany w odpowiadających im zębach stałych.
+
+PROJEKT:
+encja: obraz kliniczny, radiologiczny i następstwa odontodysplazji
+prawda: 1, 2, 3, 4, 5
+dowód: [5.4.1] "bardzo cienkie warstwy szkliwa i zębiny nieróżniące się kontrastem, powiększoną komorę z zębiniakami oraz krótkie korzenie z szerokim wierzchołkiem"
+A: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=zawęża zestaw do dwóch cech klinicznych i radiologicznych | granica=pomija zakres zajętych tkanek, wygląd koron i następstwo pokoleniowe
+B: KLUCZ
+C: mutacja=usunięcie pozycji 5 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji | granica=pomija prawdziwe następstwo zmian w zębach stałych po zajęciu mlecznych
+D: mutacja=usunięcie pozycji 1, 4 | kotwica=zachowuje trzy z pięciu prawdziwych pozycji | granica=pomija zakres zajętych tkanek i obraz radiologiczny
+E: mutacja=usunięcie pozycji 3 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji | granica=pomija prawdziwe opóźnione wyrzynanie i wczesną eksfoliację
+
+---
+
+ID: ZAC05B2-006
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących nieprzezierności (zmętnienia) szkliwa:
+
+1) Jest to ilościowe uszkodzenie szkliwa polegające na zmniejszeniu jego grubości.
+2) Jest najłagodniejszą postacią niedorozwoju szkliwa.
+3) Występuje w postaci obszarów gładkiego szkliwa o prawidłowej powierzchni i grubości.
+4) Powierzchnia szkliwa nad zmianą jest miękka i łatwo ulega starciu.
+5) Cechuje się obecnością porowatego szkliwa pod dobrze zmineralizowaną powierzchnią.
+
+A. 2, 3 i 4
+B. 1, 3 i 5
+C. żadne z wymienionych
+D. tylko 2
+E. 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Nieprzezierność szkliwa jest **najłagodniejszą postacią niedorozwoju**, występującą w postaci **obszarów gładkiego szkliwa o prawidłowej powierzchni i grubości**, z **porowatym szkliwem pod dobrze zmineralizowaną powierzchnią**. Jest to uszkodzenie **jakościowe**, oceniane wizualnie jako nieprawidłowość przezierności — uszkodzeniem ilościowym, polegającym na zmniejszeniu grubości, jest natomiast **hipoplazja**. Powierzchnia szkliwa nad zmianą jest dobrze zmineralizowana, a nie miękka; dopiero jej załamanie tworzy makroskopowy defekt określany jako hipoplazja.
+
+PROJEKT:
+encja: charakter jakościowy nieprzezierności szkliwa wobec ilościowej hipoplazji
+prawda: 2, 3, 5
+fałsz: 1 — [5.4.1] "Hipoplazja jest ilościowym uszkodzeniem szkliwa polegającym na"; 4 — [5.4.1] "Cechuje się obecnością porowatego szkliwa pod dobrze zmineralizowaną powierzchnią"
+dowód: [5.4.1] "Najłagodniejszą postacią niedorozwoju szkliwa jest jego nieprzezroczystość"
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o powierzchni | granica=powierzchnia nad zmianą jest dobrze zmineralizowana, nie miękka
+B: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o charakterze zmiany | granica=uszkodzenie ilościowe to hipoplazja, nie nieprzezierność
+C: mutacja=usunięcie wszystkich | kotwica=„żadne z wymienionych" kusi przy rozbudowanym zestawie | granica=trzy z pięciu stwierdzeń trafnie opisują nieprzezierność szkliwa
+D: mutacja=usunięcie pozycji 3, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija opis obszarów szkliwa i podpowierzchniowej porowatości
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-007
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Postać niecałkowitego rozwoju szkliwa, w której szkliwo w ogóle nie powstaje, a zęby mają kształt i barwę zębiny, to:
+
+A. typ IA
+B. typ IE
+C. typ IG
+D. typ IIIA
+E. typ IVA
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Brak powstawania szkliwa odpowiada postaci **typu IG**, dziedziczonej autosomalnie recesywnie — zęby mają wówczas kształt i barwę zębiny i nie kontaktują się stycznie. **Typ IA** to postać uogólniona z dołkami rozrzuconymi na całej powierzchni zęba, **typ IE** — postać rozlana gładka dziedziczona dominująco w sprzężeniu z chromosomem X, **typ IIIA** — postać hipokalcyfikacyjna z miękkim szkliwem, a **typ IVA** — postać mieszana hipomaturacyjno-hipoplastyczna z zębami taurodontycznymi.
+
+PROJEKT:
+encja: przyporządkowanie podtypów amelogenesis imperfecta do obrazu klinicznego
+dowód: [5.4.2] "IG | Brak szkliwa | Autosomalny recesywny"
+A: mutacja=podtyp | kotwica=realny podtyp z tej samej klasyfikacji, w obrębie typu hipoplastycznego | granica=typ IA cechują uogólnione dołki, nie brak szkliwa
+B: mutacja=podtyp | kotwica=realny podtyp z tej samej klasyfikacji, w obrębie typu hipoplastycznego | granica=typ IE to postać rozlana gładka związana z chromosomem X
+C: KLUCZ
+D: mutacja=podtyp | kotwica=realny podtyp z tej samej klasyfikacji | granica=typ IIIA to postać hipokalcyfikacyjna z miękkim, ścierającym się szkliwem
+E: mutacja=podtyp | kotwica=realny podtyp z tej samej klasyfikacji | granica=typ IVA to postać mieszana z zębami taurodontycznymi
+
+---
+
+ID: ZAC05B2-008
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Zaburzenie polegające na tym, że prawidłowo odłożona matryca szkliwa nie zostaje w pełni zmineralizowana, odpowiada:
+
+A. typowi I — hipoplastycznemu
+B. typowi III — hipokalcyfikacyjnemu
+C. typowi II — hipomaturacyjnemu
+D. typowi IV — mieszanemu
+E. hipomineralizacji trzonowcowo-siekaczowej, uznawanej za oddzielną jednostkę chorobową spowodowaną chronologiczną hipomineralizacją pochodzenia systemowego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Sytuacja, w której **matryca jest odłożona prawidłowo, ale nie zostaje w pełni zmineralizowana**, definiuje **typ III (hipokalcyfikacyjny)**. Zęby po wyrznięciu mają prawidłowy kształt, ale szkliwo jest miękkie i łatwo ulega starciu. W **typie I (hipoplastycznym)** zaburzone jest natomiast samo **odkładanie matrycy**, a nie jej mineralizacja. Hipomineralizacja trzonowcowo-siekaczowa ma podłoże **systemowe i chronologiczne**, a nie genetyczne, i jest odrębną jednostką od niecałkowitego rozwoju szkliwa.
+
+PROJEKT:
+encja: mechanizm patogenetyczny typu hipokalcyfikacyjnego wobec pozostałych typów AI
+dowód: [5.4.2] "prawidłowo odłożona matryca nie zostaje w pełni zmineralizowana"
+A: mutacja=typ | kotwica=realny typ z tej samej klasyfikacji | granica=w typie I zaburzone jest odkładanie matrycy, nie jej mineralizacja
+B: KLUCZ
+C: mutacja=typ | kotwica=realny typ z tej samej klasyfikacji, nazwą sugerujący zaburzenie dojrzewania | granica=typ II dotyczy niedojrzałości szkliwa, nie braku pełnej mineralizacji prawidłowej matrycy
+D: mutacja=typ | kotwica=realny typ z tej samej klasyfikacji, łączący cechy pozostałych | granica=typ IV to postać mieszana, w której dominuje niedojrzałość albo hipoplazja
+E: mutacja=jednostka | kotwica=realna jednostka chorobowa dotycząca hipomineralizacji szkliwa | granica=ma podłoże systemowe i chronologiczne, nie genetyczne
+
+---
+
+ID: ZAC05B2-009
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących typu I (hipoplastycznego) niecałkowitego rozwoju szkliwa:
+
+1) Występuje w nim wadliwe odkładanie matrycy szkliwa.
+2) W postaci uogólnionej (typ IA) dołki układają się wyłącznie w pionowe kolumny na powierzchni podniebiennej.
+3) Szkliwo między dołkami ma prawidłową grubość, twardość i barwę.
+4) Najbardziej dotknięte zmianami są powierzchnie policzkowe.
+5) Przy braku powstawania szkliwa (typ IG) zęby zachowują prawidłowe punkty styczne.
+
+A. tylko 1
+B. 1, 3 i 4
+C. 1 i 4
+D. 1, 2 i 3
+E. 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W typie I występuje **wadliwe odkładanie matrycy szkliwa**, przy czym **szkliwo między dołkami ma prawidłową grubość, twardość i barwę**, a **najbardziej dotknięte zmianami są powierzchnie policzkowe**. W postaci uogólnionej dołki są **rozrzucone na całej powierzchni zęba** i mogą układać się w rzędy **lub** kolumny — nie wyłącznie w pionowe kolumny na powierzchni podniebiennej. Przy braku powstawania szkliwa (typ IG) zęby **nie kontaktują się stycznie**, więc twierdzenie o zachowanych punktach stycznych jest fałszywe.
+
+PROJEKT:
+encja: obraz kliniczny typu hipoplastycznego niecałkowitego rozwoju szkliwa
+prawda: 1, 3, 4
+fałsz: 2 — [5.4.2] "W postaci uogólnionej (typ IA) występują różnej wielkości dołki rozrzucone na całej powierzchni zęba"; 5 — [5.4.2] "zęby mają kształt i barwę zębiny i nie kontaktują się stycznie"
+dowód: [5.4.2] "Szkliwo między dołkami ma prawidłową grubość, twardość i barwę."
+A: mutacja=usunięcie pozycji 3, 4 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o mechanizmie | granica=pomija prawdziwy opis szkliwa między dołkami i lokalizacji zmian
+B: KLUCZ
+C: mutacja=usunięcie pozycji 3 | kotwica=zachowuje dwie z trzech prawdziwych pozycji | granica=pomija prawdziwy fakt o prawidłowym szkliwie między dołkami
+D: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o układzie dołków | granica=dołki są rozrzucone na całej powierzchni, nie wyłącznie w pionowych kolumnach
+E: mutacja=podmiana pozycji 1, 4 na 2, 5 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=układ dołków i obecność punktów stycznych są opisane odwrotnie
+
+---
+
+ID: ZAC05B2-010
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między czasem mineralizacji zęba a nasileniem zmian w przebiegu fluorozy:
+
+A. najbardziej dotknięte są zęby mineralizowane najwcześniej, w tym pierwszy stały ząb trzonowy i stałe zęby sieczne dolne
+B. nasilenie zmian nie zależy od czasu mineralizacji, ponieważ fluoroza obejmuje całe uzębienie w jednakowym stopniu
+C. zęby homologiczne wykazują różny stopień zaawansowania zmian, a niehomologiczne jednakowy
+D. najbardziej dotknięte są zęby ulegające później mineralizacji, a zęby mineralizowane wcześniej mogą nie wykazywać zmian
+E. nasilenie zmian zależy wyłącznie od stężenia fluoru w wodzie pitnej i jest identyczne we wszystkich grupach zębów niezależnie od momentu, w którym doszło do ekspozycji na nadmiar fluoru
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zwykle **najbardziej dotknięte są zęby ulegające później mineralizacji**, podczas gdy zęby mineralizowane wcześniej — stały pierwszy ząb trzonowy i stałe zęby sieczne dolne — **nie wykazują zmian**. Kierunek zależności w opcji A jest więc odwrócony. Wyjątkiem są ciężkie postacie fluorozy, w których całe uzębienie cechuje podobne zaawansowanie zmian. Zmiany występują przy tym **symetrycznie**, ale w zębach **niehomologicznych** obserwuje się różny stopień zaawansowania — opcja C odwraca to rozróżnienie.
+
+PROJEKT:
+encja: zależność między czasem mineralizacji zęba a nasileniem zmian fluorotycznych
+dowód: [5.4.2] "najbardziej dotknięte są zęby ulegające później mineralizacji"
+A: mutacja=kierunek | kotwica=wymienia realne zęby mineralizowane wcześnie | granica=to właśnie te zęby zwykle nie wykazują zmian fluorotycznych
+B: mutacja=zależność | kotwica=w ciężkich postaciach fluorozy zaawansowanie zmian rzeczywiście się wyrównuje | granica=to wyjątek, a nie reguła — zwykle nasilenie zależy od czasu mineralizacji
+C: mutacja=kierunek | kotwica=zróżnicowanie zaawansowania zmian jest realną cechą fluorozy | granica=to zęby niehomologiczne wykazują różny stopień zmian, przy symetrii zmian ogółem
+D: KLUCZ
+E: mutacja=zależność | kotwica=stężenie fluoru jest realnym, kluczowym czynnikiem powstania fluorozy | granica=obraz kliniczny zależy też od czasu ekspozycji i wieku osobniczego
+
+---
+
+ID: ZAC05B2-011
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który etap nie należy do procedury mikroabrazji nieprzeziernego szkliwa?
+
+A. aplikacja pasty z pumeksu z 18% kwasem chlorowodorowym przez 5 sekund
+B. aplikacja rotacyjna na wolnych obrotach przy użyciu kielicha gumowego
+C. powtarzanie aplikacji maksymalnie 10-krotnie
+D. wytrawienie powierzchni 37% kwasem ortofosforowym przed pierwszą aplikacją pasty abrazyjnej, w celu odsłonięcia porowatej warstwy podpowierzchniowej
+E. zastosowanie preparatu fluorkowego i polerowanie pastą przy użyciu krążka Soflex
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Procedura mikroabrazji obejmuje **aplikację pasty z pumeksu z 18% kwasem chlorowodorowym przez 5 sekund**, rotacyjnie i na wolnych obrotach, **kielichem gumowym**, powtarzaną **maksymalnie 10-krotnie**, a następnie **preparat fluorkowy i polerowanie pastą krążkiem Soflex**. Wytrawianie kwasem ortofosforowym nie należy do tej procedury — kwas chlorowodorowy w paście pełni tu funkcję czynnika trawiąco-ściernego. Zabieg usuwa szkliwo na głębokość ok. 0,2 mm, co wystarcza do usunięcia zmiany.
+
+PROJEKT:
+encja: etapy procedury mikroabrazji nieprzeziernego szkliwa
+dowód: [5.4.1] "pumeksu z 18% kwasem chlorowodorowym"
+A: mutacja=etap | kotwica=realny, wprost opisany etap procedury | granica=aplikacja pasty przez 5 sekund należy do procedury
+B: mutacja=etap | kotwica=realny, wprost opisany sposób aplikacji | granica=aplikacja rotacyjna kielichem gumowym należy do procedury
+C: mutacja=etap | kotwica=realna, wprost podana liczba powtórzeń | granica=powtarzanie maksymalnie 10-krotnie należy do procedury
+D: KLUCZ
+E: mutacja=etap | kotwica=realny, wprost opisany etap kończący procedurę | granica=preparat fluorkowy i polerowanie krążkiem Soflex należą do procedury
+
+---
+
+ID: ZAC05B2-012
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zabieg mikroabrazji usuwa szkliwo na głębokość:
+
+A. ok. 0,2 mm
+B. ok. 2 mm
+C. ok. 0,5 mm
+D. ok. 1 mm
+E. ok. 0,05 mm
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Mikroabrazja usuwa szkliwo na głębokość **ok. 0,2 mm**, co wystarcza do usunięcia zmiany nieprzeziernej. Wartość ta jest istotna klinicznie, bo pozwala ocenić, kiedy zmiana jest zbyt głęboka, by leczyć ją samą mikroabrazją, i wymaga odbudowy kompozytem, licówki lub korony. Pozostałe wartości są o rząd wielkości zawyżone lub zaniżone względem rzeczywistej głębokości zabiegu.
+
+PROJEKT:
+encja: głębokość usuwanego szkliwa podczas mikroabrazji
+dowód: [5.4.1] "usuwa się szkliwo na głębokość ok. 0,2 mm"
+A: KLUCZ
+B: mutacja=wartość | kotwica=liczba dziesięciokrotnie większa, w tej samej jednostce | granica=2 mm oznaczałoby usunięcie całej grubości szkliwa
+C: mutacja=wartość | kotwica=wartość leżąca w tym samym rzędzie wielkości | granica=procedura usuwa ok. 0,2 mm, nie 0,5 mm
+D: mutacja=wartość | kotwica=wartość pięciokrotnie większa, wciąż brzmiąca wiarygodnie | granica=procedura usuwa ok. 0,2 mm szkliwa
+E: mutacja=wartość | kotwica=wartość czterokrotnie mniejsza, sugerująca minimalną inwazyjność | granica=procedura usuwa ok. 0,2 mm, nie 0,05 mm
+
+---
+
+ID: ZAC05B2-013
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Uraz zęba mlecznego przebyty przed 4. rokiem życia powoduje w zębie stałym najczęściej:
+
+A. hipoplazję
+B. hipomineralizację
+C. taurodontyzm
+D. odontodysplazję
+E. przebarwienie tetracyklinowe
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Następstwo urazu zależy od wieku dziecka, co wiąże się ze stadium rozwojowym zęba stałego: przebycie urazu **do 4. roku życia powoduje hipoplazję**, a **po 4. roku — hipomineralizację**. Wynika to z etapu amelogenezy — wcześniejszy uraz zaburza samo odkładanie matrycy (defekt ilościowy), późniejszy zaś jej mineralizację (defekt jakościowy). Podobne zmiany może wywołać uraz związany z ekstrakcją zęba mlecznego. Taurodontyzm, odontodysplazja i przebarwienia tetracyklinowe mają zupełnie inną etiologię.
+
+PROJEKT:
+encja: zależność między wiekiem w chwili urazu a rodzajem defektu szkliwa zęba stałego
+dowód: [5.4.2] "przebycie urazu do 4. roku życia powoduje hipoplazję, a po 4. roku – hipomineralizację"
+A: KLUCZ
+B: mutacja=granica wieku | kotwica=realne następstwo urazu, ale w innym przedziale wiekowym | granica=hipomineralizacja powstaje po urazie przebytym po 4. roku życia
+C: mutacja=jednostka | kotwica=realne zaburzenie rozwojowe opisane w tym samym rozdziale | granica=taurodontyzm jest zaburzeniem kształtu, niezwiązanym z urazem zęba mlecznego
+D: mutacja=jednostka | kotwica=realne zaburzenie struktury tkanek z tego samego rozdziału | granica=odontodysplazja ma nieznaną etiologię i obejmuje wszystkie tkanki zęba
+E: mutacja=jednostka | kotwica=realne zaburzenie rozwojowe o znanej przyczynie zewnętrznej | granica=przebarwienie tetracyklinowe wynika z przyjmowania leku, nie z urazu
+
+---
+
+ID: ZAC05B2-014
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Ząb Turnera powstaje w następstwie:
+
+A. nadmiernego przyjmowania fluoru w okresie mineralizacji zębów stałych
+B. zaburzenia genetycznego dziedziczonego autosomalnie dominująco
+C. napromieniowania okolicy szczękowo-twarzowej w dzieciństwie
+D. przyjmowania tetracyklin w okresie odontogenezy
+E. zapalenia tkanek okołowierzchołkowych zęba mlecznego uszkadzającego zawiązek zęba stałego
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Ząb Turnera** powstaje wskutek **zapalenia tkanek okołowierzchołkowych zęba mlecznego**, które uszkadza zawiązek zęba stałego. Klinicznie manifestuje się niedorozwojem lub białożółtobrązowym przebarwieniem wargowej powierzchni szkliwa. Zapalenie to bywa spowodowane urazem lub jest następstwem próchnicy zęba mlecznego. Nadmiar fluoru prowadzi natomiast do fluorozy, tetracykliny — do przebarwień tetracyklinowych, a napromieniowanie jest odrębnym czynnikiem miejscowym; żaden z nich nie odpowiada za powstanie zęba Turnera.
+
+PROJEKT:
+encja: etiologia zęba Turnera
+dowód: [5.4.2] "określane jako ząb Turnera (dens Turner)"
+A: mutacja=etiologia | kotwica=nadmiar fluoru jest realną przyczyną zaburzeń rozwojowych szkliwa | granica=prowadzi do fluorozy, nie do zęba Turnera
+B: mutacja=etiologia | kotwica=dziedziczenie autosomalne dominujące dotyczy realnych zaburzeń szkliwa | granica=ząb Turnera ma etiologię miejscową i zapalną, nie genetyczną
+C: mutacja=etiologia | kotwica=napromieniowanie jest realnym miejscowym czynnikiem uszkadzającym | granica=ząb Turnera powstaje wskutek zapalenia okołowierzchołkowego zęba mlecznego
+D: mutacja=etiologia | kotwica=tetracykliny są realną przyczyną zmian w rozwijających się zębach | granica=powodują przebarwienia, nie niedorozwój typu zęba Turnera
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-015
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących hipomineralizacji trzonowcowo-siekaczowej:
+
+1) Jest uważana za oddzielną jednostkę chorobową o podłożu systemowym.
+2) Do jej przyczyn zalicza się mutację genu odpowiedzialnego za syntezę ameloginy.
+3) Zmiany obejmują wyłącznie zęby sieczne, nigdy zębów trzonowych.
+4) Zmiany obejmują przynajmniej jeden stały ząb pierwszy trzonowy.
+5) Zęby objęte zmianami są łamliwe i stają się nadwrażliwe.
+
+A. 3, 4 i 5
+B. 2 i 3
+C. 1, 2 i 5
+D. 1, 4 i 5
+E. 1, 2, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Hipomineralizacja trzonowcowo-siekaczowa jest **oddzielną jednostką chorobową o podłożu systemowym**, obejmuje **przynajmniej jeden stały ząb pierwszy trzonowy**, a zęby nią objęte są **łamliwe i nadwrażliwe** — wkrótce po wyrznięciu następuje odłamanie hipozmineralizowanego szkliwa. Przyczyny są **systemowe** (hipoksja, hipokalcemia, wcześniactwo, dioksyny w mleku matki, choroby i leki), a nie genetyczne. Zmiany dotyczą zarówno pierwszych trzonowców, jak i 1/3 przysiecznej zębów siecznych, więc ograniczenie ich wyłącznie do siekaczy jest fałszywe.
+
+PROJEKT:
+encja: definicja, etiologia i obraz kliniczny hipomineralizacji trzonowcowo-siekaczowej
+prawda: 1, 4, 5
+fałsz: 2 — [5.4.2] "hipoksję, hipokalcemię, wcześniactwo, dioksyny zawarte w mleku matki"; 3 — [5.4.2] "Obejmują przynajmniej jeden stały ząb pierwszy trzonowy"
+dowód: [5.4.2] "Jest uważana za oddzielną jednostkę chorobową spowodowaną chronologiczną hipomineralizacją pochodzenia systemowego"
+A: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o lokalizacji | granica=zmiany obejmują przynajmniej jeden pierwszy stały trzonowiec
+B: mutacja=podmiana pozycji 1, 4, 5 na 2, 3 | kotwica=zestawia dwa fałszywe stwierdzenia o etiologii i lokalizacji | granica=etiologia jest systemowa, a zmiany obejmują też zęby trzonowe
+C: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o etiologii | granica=przyczyny są systemowe, nie genetyczne
+D: KLUCZ
+E: mutacja=dodanie pozycji 2 | kotwica=łączy prawdziwy zestaw z fałszywym stwierdzeniem o mutacji genu | granica=etiologia hipomineralizacji trzonowcowo-siekaczowej jest systemowa
+
+---
+
+ID: ZAC05B2-016
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wpływu fluoru na proces amelogenezy:
+
+1) Fluor zwiększa wytwarzanie matrycy szkliwa w fazie wydzielniczej ameloblastów.
+2) Fluor zwiększa utratę białka i wody w fazie dojrzewania.
+3) Fluor wpływa na nukleację i wzrost kryształów we wszystkich stadiach powstawania szkliwa.
+4) Fluor wpływa na homeostazę wapnia, czego pośrednim wynikiem jest fluoroza.
+5) Fluor powoduje zmiany w mechanizmie transportu jonów w fazie wydzielniczej.
+
+A. 1 i 4
+B. 1, 2, 3 i 5
+C. 3, 4 i 5
+D. 1 i 5
+E. 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 3, 4 i 5: fluor wpływa na **nukleację i wzrost kryształów we wszystkich stadiach** powstawania szkliwa, na **homeostazę wapnia** (czego pośrednim wynikiem jest fluoroza) oraz powoduje **zmiany w mechanizmie transportu jonów** w fazie wydzielniczej. Kierunek dwóch pozostałych oddziaływań jest odwrócony: w fazie wydzielniczej fluor **zmniejsza**, a nie zwiększa wytwarzanie matrycy, a w fazie dojrzewania **zmniejsza** utratę białka i wody — i właśnie to zatrzymanie białek w szkliwie leży u podstaw jego porowatości.
+
+PROJEKT:
+encja: mechanizmy oddziaływania fluoru na amelogenezę
+prawda: 3, 4, 5
+fałsz: 1 — [5.4.2] "zmniejszenie wytwarzania matrycy, zmiana"; 2 — [5.4.2] "faza dojrzewania – zmniejszenie utraty białka i wody"
+dowód: [5.4.2] "wpływ na homeostazę wapnia"
+A: mutacja=podmiana pozycji 3, 5 na 1 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o wytwarzaniu matrycy | granica=fluor zmniejsza, a nie zwiększa wytwarzanie matrycy
+B: mutacja=podmiana pozycji 4 na 1, 2 | kotwica=zachowuje dwie prawdziwe pozycje przy dwóch fałszywych o kierunku działania | granica=fluor zmniejsza wytwarzanie matrycy oraz utratę białka i wody
+C: KLUCZ
+D: mutacja=podmiana pozycji 3, 4 na 1 | kotwica=zachowuje jedną prawdziwą pozycję o transporcie jonów | granica=fluor zmniejsza wytwarzanie matrycy w fazie wydzielniczej
+E: mutacja=duplikat klucza | kotwica=powiela prawidłowy zestaw jako osobną opcję | granica=zestaw identyczny z kluczem, wskazuje ten sam zbiór pozycji
+
+---
+
+ID: ZAC05B2-017
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Do przyczyn hipomineralizacji trzonowcowo-siekaczowej nie należy:
+
+A. hipoksja
+B. hipokalcemia
+C. wcześniactwo
+D. dioksyny zawarte w mleku matki
+E. nadmierna podaż fluoru w okresie mineralizacji zębów stałych
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Do przyczyn hipomineralizacji trzonowcowo-siekaczowej zalicza się **hipoksję, hipokalcemię, wcześniactwo, dioksyny zawarte w mleku matki, choroby systemowe i leki** przyjmowane w okresie mineralizacji zębów, głównie do 1. roku życia. **Nadmierna podaż fluoru** prowadzi natomiast do **fluorozy** — odrębnej jednostki, w której zmiany występują symetrycznie i obejmują zęby ulegające późniejszej mineralizacji, a nie swoiście pierwsze trzonowce i siekacze.
+
+PROJEKT:
+encja: przyczyny hipomineralizacji trzonowcowo-siekaczowej wobec etiologii fluorozy
+dowód: [5.4.2] "hipoksję, hipokalcemię, wcześniactwo, dioksyny zawarte w mleku matki"
+A: mutacja=czynnik | kotwica=realna, wprost wymieniona przyczyna tego zaburzenia | granica=hipoksja należy do przyczyn hipomineralizacji trzonowcowo-siekaczowej
+B: mutacja=czynnik | kotwica=realna, wprost wymieniona przyczyna tego zaburzenia | granica=hipokalcemia należy do przyczyn tego zaburzenia
+C: mutacja=czynnik | kotwica=realna, wprost wymieniona przyczyna tego zaburzenia | granica=wcześniactwo należy do przyczyn tego zaburzenia
+D: mutacja=czynnik | kotwica=realna, wprost wymieniona przyczyna tego zaburzenia | granica=dioksyny w mleku matki należą do przyczyn tego zaburzenia
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-018
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących hipoplazji szkliwa:
+
+1) Jest jakościowym uszkodzeniem szkliwa ocenianym wizualnie jako zmiana przezierności.
+2) Szkliwo w obszarze hipoplazji jest miękkie i podatne na starcie.
+3) Może występować w formie dołków, bruzd oraz całkowitego lub częściowego braku szkliwa.
+4) Cieńsza warstwa szkliwa prowadzi do zmiany kształtu korony i braku punktu stycznego.
+5) W miejscach pozbawionych szkliwa odsłonięta zębina wysyca się barwnikami i przebarwia.
+
+A. 1, 3 i 5
+B. 1, 2, 3 i 4
+C. 3, 4 i 5
+D. tylko 4
+E. 1, 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Hipoplazja może występować w formie **dołków, bruzd oraz braku szkliwa** całkowitego lub częściowego, a jej cieńsza warstwa prowadzi do **zmiany kształtu korony i braku punktu stycznego**; w miejscach pozbawionych szkliwa **odsłonięta zębina wysyca się barwnikami** i przebarwia na ciemny kolor. Hipoplazja jest jednak uszkodzeniem **ilościowym**, polegającym na zmniejszeniu grubości — uszkodzeniem jakościowym jest nieprzezierność szkliwa. Szkliwo w obszarze hipoplazji pozostaje przy tym **twarde**, co odróżnia ją od postaci hipokalcyfikacyjnej niecałkowitego rozwoju szkliwa.
+
+PROJEKT:
+encja: ilościowy charakter hipoplazji szkliwa i jej następstwa kliniczne
+prawda: 3, 4, 5
+fałsz: 1 — [5.4.1] "Hipoplazja jest ilościowym uszkodzeniem szkliwa polegającym na"; 2 — [5.4.1] "Szkliwo jest twarde"
+dowód: [5.4.1] "Hipoplazja jest ilościowym uszkodzeniem szkliwa polegającym na"
+A: mutacja=podmiana pozycji 4 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o charakterze zmiany | granica=hipoplazja jest uszkodzeniem ilościowym, nie jakościowym
+B: mutacja=podmiana pozycji 5 na 1, 2 | kotwica=zachowuje dwie prawdziwe pozycje przy dwóch fałszywych | granica=hipoplazja jest ilościowa, a szkliwo w jej obszarze pozostaje twarde
+C: KLUCZ
+D: mutacja=usunięcie pozycji 3, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija formy hipoplazji i przebarwienie odsłoniętej zębiny
+E: mutacja=podmiana pozycji 5 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=hipoplazja jest uszkodzeniem ilościowym szkliwa
+
+---
+
+ID: ZAC05B2-019
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących typu III (hipokalcyfikacyjnego) niecałkowitego rozwoju szkliwa:
+
+1) Zęby po wyrznięciu mają zmieniony, stożkowy kształt korony.
+2) Szkliwo w rejonie przyszyjkowym jest lepiej zmineralizowane niż na pozostałej powierzchni.
+3) Wadliwe jest odkładanie matrycy szkliwa.
+4) Z czasem zęby przebarwiają się na kolor brązowy lub czarny i szybko zostają pokryte kamieniem.
+
+A. 2, 3 i 5
+B. 1, 2, 3 i 4
+C. 1 i 2
+D. 3 i 4
+E. 2 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W typie hipokalcyfikacyjnym **szkliwo w rejonie przyszyjkowym jest lepiej zmineralizowane** niż na pozostałej powierzchni, a z czasem zęby **przebarwiają się na brązowo lub czarno i szybko pokrywają kamieniem**. Zęby po wyrznięciu mają jednak **prawidłowy kształt** — dopiero szkliwo jest miękkie i łatwo ulega starciu, więc twierdzenie o stożkowej koronie jest fałszywe. Wadliwe odkładanie matrycy charakteryzuje natomiast **typ I (hipoplastyczny)**; w typie III matryca jest odłożona prawidłowo, ale nie zostaje w pełni zmineralizowana.
+
+PROJEKT:
+encja: obraz kliniczny i mechanizm typu hipokalcyfikacyjnego
+prawda: 2, 4
+fałsz: 1 — [5.4.2] "zęby koloru żółtobrązowego lub pomarańczowego po wyrznięciu mają prawidłowy kształt"; 3 — [5.4.2] "W typie I (hipoplastycznym) (ryc. 5.19) występuje wadliwe odkładanie matrycy szkliwa"
+dowód: [5.4.2] "szkliwo jest miękkie i łatwo ulega starciu, z wyjątkiem lepiej zmineralizowanego szkliwa w rejonie przyszyjkowym"
+A: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o mechanizmie | granica=wadliwe odkładanie matrycy charakteryzuje typ I, nie III
+B: mutacja=dodanie pozycji 1, 3 | kotwica=łączy prawdziwy zestaw z dwoma fałszywymi o kształcie i mechanizmie | granica=kształt koron pozostaje prawidłowy, a matryca jest odłożona prawidłowo
+C: mutacja=podmiana pozycji 4 na 1 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o kształcie | granica=zęby po wyrznięciu mają prawidłowy kształt korony
+D: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o mechanizmie | granica=w typie III matryca jest odłożona prawidłowo, lecz niedostatecznie zmineralizowana
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-020
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wskaźnika DDE Modified Index:
+
+1) Ocenia się go na powierzchniach policzkowych dziesięciu zębów.
+2) Kod 3 oznacza hipoplazję w postaci dołków, bruzd lub braku szkliwa.
+3) Kod 8 oznacza wszystkie trzy rodzaje zmian.
+4) Kod 0 oznacza rozlane zmętnienie szkliwa.
+5) Ocenie podlegają wyłącznie zęby sieczne szczęki i żuchwy.
+
+A. 1, 2 i 4
+B. 1, 2 i 3
+C. 1, 3 i 4
+D. tylko 3
+E. 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wskaźnik DDE Modified Index ocenia się na **powierzchniach policzkowych dziesięciu zębów** (14, 13, 12, 11, 21, 22, 23, 24, 36 i 46). **Kod 3** oznacza **hipoplazję** w postaci dołków, bruzd lub częściowego bądź całkowitego braku szkliwa, a **kod 8** — **wszystkie trzy rodzaje zmian**. Kod 0 oznacza natomiast **brak zmian**, nie rozlane zmętnienie (to kod 2). Ocenie podlegają nie tylko siekacze, ale też kły, przedtrzonowce i pierwsze trzonowce żuchwy.
+
+PROJEKT:
+encja: konstrukcja i kodowanie wskaźnika DDE Modified Index
+prawda: 1, 2, 3
+fałsz: 4 — [5.4.2] "0 | Brak zmian"; 5 — [5.4.2] "ocenia na powierzchniach policzkowych dziesięciu zębów: 14, 13, 12, 11, 21, 22, 23, 24, 36 i 46"
+dowód: [5.4.2] "8 | Wszystkie trzy rodzaje zmian"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o kodzie 0 | granica=kod 0 oznacza brak zmian, nie rozlane zmętnienie
+B: KLUCZ
+C: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=kod 0 oznacza brak zmian w szkliwie
+D: mutacja=usunięcie pozycji 1, 2 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija sposób oceny wskaźnika i znaczenie kodu 3
+E: mutacja=podmiana pozycji 1, 2 na 5 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o zakresie oceny | granica=ocenie podlega dziesięć zębów, w tym kły, przedtrzonowce i trzonowce
+
+---
+
+ID: ZAC05B2-021
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wyników ogólnopolskich badań rozwojowych zaburzeń szkliwa z początku lat 90. XX wieku:
+
+1) W rejonach o niskiej zawartości fluoru w wodzie częstość zaburzeń wynosiła 7,9%.
+2) W rejonach z wodą fluorkowaną częstość zaburzeń wynosiła 50,6%.
+3) W rejonach o ponadoptymalnej zawartości fluoru częstość zaburzeń wynosiła 47,0%.
+4) Badania przeprowadzono w trzech grupach wiekowych.
+5) Zaburzenia oceniano zgodnie z kryteriami wskaźnika DDE Index.
+
+A. 1, 3 i 5
+B. 1, 2, 3 i 4
+C. 3, 4 i 5
+D. tylko 4
+E. 2, 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 2, 4 i 5: w rejonach z **wodą fluorkowaną** częstość zaburzeń wynosiła **50,6%**, badania przeprowadzono w **trzech grupach wiekowych**, a zaburzenia oceniano zgodnie z kryteriami **wskaźnika DDE Index**. Wartości w stwierdzeniach 1 i 3 są zamienione miejscami: w rejonach o **niskiej** zawartości fluoru częstość wynosiła **47,0%**, a w rejonach o **ponadoptymalnej** zawartości — **7,9%**.
+
+PROJEKT:
+encja: wyniki ogólnopolskich badań częstości rozwojowych zaburzeń szkliwa
+prawda: 2, 4, 5
+fałsz: 1 — [5.4.2] "w rejonach o niskiej zawartości fluoru w wodzie wynosiła 47,0%"; 3 — [5.4.2] "w rejonach o ponadoptymalnej zawartości fluoru w wodzie – 7,9%"
+dowód: [5.4.2] "w rejonach, w których woda była fluorkowana – 50,6%"
+A: mutacja=podmiana pozycji 2, 4 na 1, 3 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch z zamienionymi wartościami | granica=wartości 47,0% i 7,9% są przypisane odwrotnie do rejonów
+B: mutacja=podmiana pozycji 5 na 1, 3 | kotwica=zachowuje dwie prawdziwe pozycje przy dwóch fałszywych | granica=częstości w rejonach o niskiej i ponadoptymalnej zawartości fluoru są zamienione
+C: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej z zamienioną wartością | granica=w rejonach o ponadoptymalnej zawartości fluoru częstość wynosiła 7,9%
+D: mutacja=usunięcie pozycji 2, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji metodologicznej | granica=pomija wynik dla wody fluorkowanej i zastosowany wskaźnik
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-022
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U 12-letniego pacjenta stwierdzono odgraniczone, nieprzezierne zmiany barwy beżowej na powierzchni okluzyjnej pierwszych stałych zębów trzonowych oraz w 1/3 przysiecznej siekaczy, przy czym szkliwo jednego trzonowca odłamało się wkrótce po wyrznięciu, a ząb jest nadwrażliwy. Najbardziej prawdopodobnym rozpoznaniem jest:
+
+A. hipomineralizacja trzonowcowo-siekaczowa
+B. fluoroza umiarkowana według Deana
+C. niecałkowity rozwój szkliwa typu III (hipokalcyfikacyjny)
+D. odontodysplazja regionalna
+E. ząb Turnera
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Obraz odpowiada **hipomineralizacji trzonowcowo-siekaczowej**: odgraniczone nieprzezierne zmiany barwy od białej lub beżowej do ciemnożółtej, obejmujące **przynajmniej jeden stały pierwszy ząb trzonowy** i/lub **1/3 przysieczną siekaczy**, z **łamliwością szkliwa wkrótce po wyrznięciu** i **nadwrażliwością**. Fluoroza dawałaby zmiany symetryczne obejmujące zęby później mineralizowane, typ hipokalcyfikacyjny — uogólnione zajęcie całego uzębienia o podłożu dziedzicznym, odontodysplazja — zajęcie wszystkich tkanek z obrazem „widm", a ząb Turnera dotyczy pojedynczego zęba po zapaleniu okołowierzchołkowym poprzednika mlecznego.
+
+PROJEKT:
+encja: rozpoznanie różnicowe hipomineralizacji trzonowcowo-siekaczowej
+dowód: [5.4.2] "Obejmują przynajmniej jeden stały ząb pierwszy trzonowy"
+A: KLUCZ
+B: mutacja=jednostka | kotwica=fluoroza również daje przebarwienia i defekty szkliwa | granica=zmiany fluorotyczne są symetryczne i dotyczą zębów później mineralizowanych
+C: mutacja=jednostka | kotwica=typ hipokalcyfikacyjny również cechuje miękkie, ścierające się szkliwo | granica=ma podłoże dziedziczne i obejmuje całe uzębienie, nie wybiórczo trzonowce i siekacze
+D: mutacja=jednostka | kotwica=odontodysplazja również powoduje defekty szkliwa i wczesne uszkodzenia zębów | granica=obejmuje wszystkie tkanki zęba i daje radiologiczny obraz „widm"
+E: mutacja=jednostka | kotwica=ząb Turnera również manifestuje się niedorozwojem i przebarwieniem szkliwa | granica=dotyczy pojedynczego zęba po zapaleniu okołowierzchołkowym poprzednika mlecznego
+
+---
+
+ID: ZAC05B2-023
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących trzech stadiów rozwoju szkliwa:
+
+1) Pierwszym stadium jest tworzenie matrycy, czyli odkładanie białek szkliwa.
+2) Drugim stadium jest mineralizacja, obejmująca odkładanie soli mineralnych i usuwanie większości białek.
+3) Trzecim stadium jest dojrzewanie, obejmujące końcową mineralizację oraz dalsze usuwanie białek i wody.
+4) We wczesnym stadium mineralizacji szkliwo jest twarde i przezroczyste.
+5) Podczas końcowego etapu dojrzewania szkliwo staje się matowe, białe i miękkie.
+
+A. 1, 2 i 4
+B. 1, 2 i 3
+C. 1, 3 i 4
+D. tylko 3
+E. 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Trzy stadia rozwoju szkliwa następują po sobie w kolejności: **tworzenie matrycy** (odkładanie białek), **mineralizacja** (odkładanie soli mineralnych i usuwanie większości białek) oraz **dojrzewanie** (końcowa mineralizacja i dalsze usuwanie białek i wody). Opisy w stwierdzeniach 4 i 5 są natomiast zamienione miejscami: we **wczesnym stadium mineralizacji** szkliwo jest matowe, białe i miękkie, a dopiero podczas **końcowego etapu dojrzewania** staje się twarde i przezroczyste.
+
+PROJEKT:
+encja: kolejność i charakterystyka trzech stadiów rozwoju szkliwa
+prawda: 1, 2, 3
+fałsz: 4 — [5.4.1] "We wczesnym stadium mineralizacji szkliwo jest matowe, białe i miękkie."; 5 — [5.4.1] "Podczas końcowego etapu dojrzewania staje się twarde i przezroczyste (przezierne)."
+dowód: [5.4.1] "tworzenie matrycy (odkładanie białek szkliwa)"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej z zamienionym opisem | granica=we wczesnej mineralizacji szkliwo jest miękkie i matowe, nie twarde
+B: KLUCZ
+C: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=opis twardego, przezroczystego szkliwa dotyczy końcowego dojrzewania
+D: mutacja=usunięcie pozycji 1, 2 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji | granica=pomija dwa pierwsze stadia rozwoju szkliwa
+E: mutacja=podmiana pozycji 1, 2 na 5 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej z zamienionym opisem | granica=w końcowym dojrzewaniu szkliwo staje się twarde, nie matowe i miękkie
+
+---
+
+ID: ZAC05B2-024
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który sposób dziedziczenia odpowiada postaci IE niecałkowitego rozwoju szkliwa (rozlanej gładkiej)?
+
+A. autosomalny dominujący
+B. autosomalny recesywny
+C. związany z chromosomem X recesywny
+D. związany z chromosomem X dominujący
+E. wieloczynnikowy, z udziałem czynników środowiskowych modyfikujących ekspresję genu
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Postać **IE (rozlana gładka)** dziedziczy się jako cecha **związana z chromosomem X, dominująca** — stąd obraz kliniczny zależy od płci: u kobiet występują pionowe pasma prawidłowego szkliwa poprzedzielane pasmami zmienionego, a u mężczyzn szkliwo jest cienkie, gładkie i błyszczące. Postać **ID**, również rozlana gładka, dziedziczy się natomiast **autosomalnie dominująco** — to najbliższa pułapka. Dziedziczenie recesywne związane z chromosomem X dotyczy postaci IIB, a autosomalne recesywne — m.in. postaci IG i IIA.
+
+PROJEKT:
+encja: sposób dziedziczenia postaci IE niecałkowitego rozwoju szkliwa
+dowód: [5.4.2] "IE | Rozlany gładki | Związany z chromosomem X dominujący"
+A: mutacja=sposób dziedziczenia | kotwica=dotyczy postaci ID o identycznym opisie klinicznym (rozlany gładki) | granica=autosomalnie dominująco dziedziczy się postać ID, nie IE
+B: mutacja=sposób dziedziczenia | kotwica=realny sposób dziedziczenia w tej samej klasyfikacji | granica=autosomalnie recesywnie dziedziczą się m.in. postacie IC, IG i IIA
+C: mutacja=sposób dziedziczenia | kotwica=również dotyczy chromosomu X, różni się tylko dominacją | granica=recesywnie związana z chromosomem X jest postać IIB
+D: KLUCZ
+E: mutacja=model dziedziczenia | kotwica=dziedziczenie wieloczynnikowe jest realnym modelem genetycznym | granica=klasyfikacja przypisuje tej postaci dziedziczenie dominujące związane z chromosomem X
+
+---
+
+ID: ZAC05B2-025
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłowe zestawienie różnic między nieprzeziernością a hipoplazją szkliwa:
+
+A. nieprzezierność jest uszkodzeniem jakościowym o prawidłowej grubości szkliwa, hipoplazja — ilościowym ze zmniejszeniem grubości
+B. nieprzezierność jest uszkodzeniem ilościowym ze zmniejszeniem grubości szkliwa, hipoplazja — jakościowym o prawidłowej grubości
+C. obie zmiany są uszkodzeniami jakościowymi, różniącymi się wyłącznie barwą
+D. obie zmiany są uszkodzeniami ilościowymi, różniącymi się wyłącznie zasięgiem
+E. nieprzezierność dotyczy wyłącznie zębów mlecznych, a hipoplazja wyłącznie stałych, przy czym obie zmiany powstają na tym samym etapie amelogenezy i mają identyczny obraz histologiczny
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Nieprzezierność** jest **jakościowym** uszkodzeniem szkliwa, ocenianym wizualnie jako nieprawidłowość przezierności, występującym w obszarach o **prawidłowej powierzchni i grubości**. **Hipoplazja** to natomiast uszkodzenie **ilościowe**, polegające na **zmniejszeniu grubości** szkliwa. Te dwie zmiany są przy tym powiązane mechanistycznie: gdy warstwa powierzchniowa nad porowatym szkliwem załamie się, powstaje makroskopowy defekt określany właśnie jako hipoplazja. Żadna z nich nie jest ograniczona do jednego rodzaju uzębienia.
+
+PROJEKT:
+encja: rozróżnienie jakościowego i ilościowego charakteru zaburzeń szkliwa
+dowód: [5.4.1] "Hipoplazja jest ilościowym uszkodzeniem szkliwa polegającym na"
+A: KLUCZ
+B: mutacja=zamiana | kotwica=zawiera oba realne pojęcia, w odwróconym przypisaniu | granica=nieprzezierność jest jakościowa, a hipoplazja ilościowa, nie odwrotnie
+C: mutacja=kategoria | kotwica=obie zmiany rzeczywiście różnią się wyglądem i barwą | granica=hipoplazja jest uszkodzeniem ilościowym, nie jakościowym
+D: mutacja=kategoria | kotwica=obie zmiany mogą mieć różny zasięg na powierzchni zęba | granica=nieprzezierność jest uszkodzeniem jakościowym, nie ilościowym
+E: mutacja=zakres | kotwica=oba zaburzenia realnie występują w uzębieniu rozwojowym | granica=żadna ze zmian nie jest ograniczona do jednego rodzaju uzębienia
+
+---
+
+ID: ZAC05B2-026
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Do zespołów chorobowych, w których defektom szkliwa towarzyszą zmiany budowy zęba, nie należy:
+
+A. zespół włosowo-zębowo-kostny
+B. rzekoma niedoczynność gruczołów przytarczycznych
+C. stwardnienie guzkowe, przebiegające z hipoplazją w postaci linijnej lub dołków oraz przerostami włóknistymi na błonie śluzowej
+D. krzywica zależna od witaminy D
+E. żaden z wymienionych zespołów nie przebiega ze zmianami budowy zęba
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Stwardnienie guzkowe** należy do zespołów, w których występują **wyłącznie defekty szkliwa** (hipoplazja linijna lub dołkowa) wraz ze zmianami błony śluzowej — bez towarzyszących zmian budowy zęba. Do grupy, w której defektom szkliwa towarzyszą **zmiany budowy zęba**, zalicza się natomiast **zespół włosowo-zębowo-kostny** (taurodontyzm), **rzekomą niedoczynność przytarczyc** (opóźnione zamykanie wierzchołków korzeni) i **krzywicę zależną od witaminy D** (duża komora z wysokimi rogami). Rozróżnienie tych dwóch grup jest istotne, bo determinuje zakres koniecznej diagnostyki radiologicznej.
+
+PROJEKT:
+encja: rozróżnienie zespołów z izolowanymi defektami szkliwa od zespołów ze zmianami budowy zęba
+dowód: [5.4.2] "3) stwardnienie guzkowe (tuberous sclerosis) (hipoplazja w postaci"
+A: mutacja=grupa | kotwica=realny zespół z listy zaburzeń szkliwa | granica=towarzyszy mu taurodontyzm, czyli zmiana budowy zęba
+B: mutacja=grupa | kotwica=realny zespół z listy zaburzeń szkliwa | granica=towarzyszy mu opóźnione zamykanie wierzchołków korzeni
+C: KLUCZ
+D: mutacja=grupa | kotwica=realny zespół z listy zaburzeń szkliwa | granica=towarzyszy mu duża komora z wysokimi rogami, czyli zmiana budowy zęba
+E: mutacja=zakres | kotwica=sugeruje, że żaden z wymienionych zespołów nie spełnia kryterium | granica=trzy z wymienionych zespołów przebiegają ze zmianami budowy zęba
+
+---
+
+ID: ZAC05B2-027
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjentki z rozpoznaną fluorozą w stopniu łagodnym, zgłaszającej się z powodu niezadowalającej estetyki, postępowanie powinno rozpocząć się od:
+
+A. wykonania licówek ceramicznych na zębach przednich
+B. odbudowy zębów koronami protetycznymi
+C. mikroabrazji z użyciem pasty z pumeksu i 18% kwasu chlorowodorowego
+D. ekstrakcji najbardziej zmienionych zębów i uzupełnienia protetycznego
+E. miejscowego stosowania preparatów fluorkowych w celu remineralizacji powierzchni zęba
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Ponieważ fluoroza jest **rodzajem hipomineralizacji**, zmiany powinny być w pierwszej kolejności traktowane **miejscowo preparatami fluorkowymi w celu remineralizacji** powierzchni zęba. Dopiero w dalszej kolejności, zależnie od zaawansowania zmian, stosuje się wybielanie, licowanie kompozytem, licówki ceramiczne lub korony protetyczne. Rozpoczynanie od licówek czy koron przy zmianie łagodnej byłoby postępowaniem nieproporcjonalnie inwazyjnym, a ekstrakcja nie jest w fluorozie postępowaniem z wyboru.
+
+PROJEKT:
+encja: kolejność postępowania leczniczego we fluorozie zębów
+dowód: [5.4.2] "zmiany powinny być traktowane miejscowo preparatami fluorkowymi w celu remineralizacji powierzchni zęba"
+A: mutacja=etap postępowania | kotwica=licówki ceramiczne są realną metodą poprawy estetyki we fluorozie | granica=stosuje się je w dalszej kolejności, zależnie od zaawansowania zmian
+B: mutacja=etap postępowania | kotwica=korony protetyczne są realną metodą leczenia zaawansowanej fluorozy | granica=to postępowanie zarezerwowane dla zmian znacznie zaawansowanych
+C: mutacja=metoda | kotwica=mikroabrazja jest realną metodą usuwania nieprzeziernego szkliwa | granica=opisana jest jako postępowanie przy nieprzezierności, a leczenie fluorozy zaczyna się od remineralizacji
+D: mutacja=metoda | kotwica=ekstrakcja bywa postępowaniem ostatecznym w zaawansowanych defektach szkliwa | granica=we fluorozie nie jest postępowaniem z wyboru
+E: KLUCZ
+
+---
+
+ID: ZAC05B2-028
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U dziecka urodzonego o czasie, które przebyło ciężką infekcję w okresie noworodkowym, defekty szkliwa będą zlokalizowane przede wszystkim:
+
+A. na przysiecznych częściach koron zębów mlecznych
+B. na powierzchniach żujących wszystkich zębów stałych
+C. w rejonie linii neonatalnej zębów mlecznych i pierwszych stałych trzonowych
+D. wyłącznie w zębach trzecich trzonowych
+E. w 1/3 przyszyjkowej części koron zębów siecznych stałych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zaburzenia występujące w **okresie noworodkowym** u dzieci urodzonych o czasie powodują defekty w **zębach mlecznych i pierwszych stałych trzonowych**, znajdujące się w **rejonie linii neonatalnej (porodowej)** — czyli dokładnie tam, gdzie amelogeneza przebiegała w momencie zadziałania czynnika. Zmiany na **przysiecznych częściach koron zębów mlecznych** powstają natomiast przy zaburzeniach działających **prenatalnie**, in utero. To właśnie chronologiczny charakter tych uszkodzeń pozwala z lokalizacji zmiany wnioskować o czasie zadziałania czynnika.
+
+PROJEKT:
+encja: chronologiczna lokalizacja defektów szkliwa w zależności od okresu zadziałania czynnika
+dowód: [5.4.2] "Zaburzenia występujące w okresie noworodkowym u dzieci urodzonych o czasie powodują defekty w zębach mlecznych i pierwszych stałych trzonowych, które znajdują się w rejonie linii neonatalnej (porodowej)."
+A: mutacja=okres | kotwica=realna lokalizacja defektów opisana w tym samym akapicie | granica=dotyczy zaburzeń działających prenatalnie, in utero
+B: mutacja=lokalizacja | kotwica=powierzchnie żujące są realnym miejscem defektów szkliwa | granica=zmiany chronologiczne układają się na wysokości odpowiadającej czasowi zadziałania czynnika
+C: KLUCZ
+D: mutacja=lokalizacja | kotwica=trzecie trzonowce realnie rozwijają się najpóźniej | granica=czynnik działający w okresie noworodkowym nie zaburza rozwoju zębów mineralizowanych znacznie później
+E: mutacja=lokalizacja | kotwica=zęby sieczne stałe są realnie podatne na defekty chronologiczne | granica=zmiany po zadziałaniu czynnika w okresie noworodkowym leżą w rejonie linii neonatalnej
+
+---
+
+ID: ZAC05B2-029
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który odsetek dzieci wrocławskich w wieku 12 lat wykazywał w badaniach z 2000 roku zaburzenia rozwojowe szkliwa oceniane według wskaźnika DDE Index?
+
+A. 70,1%
+B. 78,4%
+C. 93,3%
+D. 67,1%
+E. 50,6%
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Badania dzieci wrocławskich z 2000 roku wykazały zaburzenia u **78,4%** według wskaźnika **DDE Index**. Wartość 70,1% dotyczy tej samej grupy, ale oceny według **DDE Modified Index** — to najbliższa pułapka, różniąca się wyłącznie wersją wskaźnika. Odsetek 93,3% opisuje udział zmętnień wśród stwierdzonych zaburzeń, 67,1% — udział zmętnień odgraniczonych, a 50,6% pochodzi z wcześniejszych badań ogólnopolskich i dotyczy rejonów z wodą fluorkowaną.
+
+PROJEKT:
+encja: częstość zaburzeń rozwojowych szkliwa u dzieci wrocławskich według dwóch wersji wskaźnika DDE
+dowód: [5.4.2] "u 78,4% występują zaburzenia oceniane według wskaźnika DDE Index"
+A: mutacja=wersja wskaźnika | kotwica=realna wartość z tego samego zdania, dotycząca tej samej grupy dzieci | granica=70,1% odnosi się do wskaźnika DDE Modified Index
+B: KLUCZ
+C: mutacja=parametr | kotwica=realna wartość z tego samego badania | granica=93,3% opisuje udział zmętnień wśród stwierdzonych zaburzeń
+D: mutacja=parametr | kotwica=realna wartość z tego samego badania | granica=67,1% opisuje udział zmętnień odgraniczonych
+E: mutacja=badanie | kotwica=realna wartość z badań nad rozwojowymi zaburzeniami szkliwa | granica=50,6% pochodzi z badań ogólnopolskich i dotyczy rejonów z wodą fluorkowaną
+
+---
+
+ID: ZAC05B2-030
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U 8-letniego pacjenta z rozpoznaną hipomineralizacją trzonowcowo-siekaczową, u którego dominującym problemem jest nadwrażliwość zębów trzonowych bez rozległych ubytków szkliwa, postępowaniem pierwszego rzutu jest:
+
+A. odbudowa zębów koronami stalowymi
+B. eliminacja nadwrażliwości oraz stosowanie lakieru fluorkowego i preparatów CPP-ACP
+C. ekstrakcja pierwszych stałych zębów trzonowych z następczym leczeniem ortodontycznym
+D. odbudowa wszystkich zmienionych zębów koronami ceramicznymi
+E. kwasowa abrazja powierzchni okluzyjnej zębów trzonowych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Postępowanie jest **uzależnione od ciężkości zmiany**, a przy dominującej nadwrażliwości bez rozległych ubytków rozpoczyna się od **eliminacji nadwrażliwości**, **lakieru fluorkowego** i preparatów zawierających **fosfopeptyd kazeiny z amorficznym fosforanem wapnia (CPP-ACP)**. Korony stalowe, wypełnienia kompozytowe czy ekstrakcja są zarezerwowane dla zmian bardziej zaawansowanych, a korony ceramiczne stosuje się dopiero u dorosłych. Kwasowa abrazja dotyczy natomiast nieprzezierności na zębach **siecznych**, nie powierzchni okluzyjnej trzonowców.
+
+PROJEKT:
+encja: postępowanie pierwszego rzutu w hipomineralizacji trzonowcowo-siekaczowej z dominującą nadwrażliwością
+dowód: [5.4.2] "fosfopeptyd kazeiny i amorficzny fosforan wapnia (CPP- ACP)"
+A: mutacja=etap postępowania | kotwica=korony stalowe są realną metodą leczenia tego zaburzenia | granica=stosuje się je przy zmianach bardziej zaawansowanych, nie jako postępowanie pierwszego rzutu
+B: KLUCZ
+C: mutacja=etap postępowania | kotwica=ekstrakcja jest realną, wymienioną opcją leczenia | granica=to postępowanie ostateczne przy zmianach zaawansowanych
+D: mutacja=etap postępowania | kotwica=korony ceramiczne są realną metodą odbudowy | granica=stosuje się je u dorosłych, nie u 8-letniego pacjenta
+E: mutacja=lokalizacja | kotwica=kwasowa abrazja jest realną metodą leczenia w tym zaburzeniu | granica=dotyczy nieprzezierności na zębach siecznych, nie powierzchni okluzyjnej trzonowców
+
+---

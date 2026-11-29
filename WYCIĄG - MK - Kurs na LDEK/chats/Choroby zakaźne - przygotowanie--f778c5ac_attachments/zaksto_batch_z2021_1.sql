@@ -1,0 +1,127 @@
+-- ============================================================
+-- BATCH: z2021-1  ·  stoma-zakazne
+-- Źródło: Egzamin SUM 2021 (ZAKSTO z2021-1), 13 pytań
+-- Wgrane: 13 (0 skip; 0 override; 1 dup NR11 zostawiony)
+-- ============================================================
+
+-- Wszystkie 23 topici (idempotentnie)
+INSERT INTO public.topics (id, subject_id, name, display_order, question_count)
+VALUES
+  ('ZAKAZ-01', 'stoma-zakazne', 'Zjawiska immunologiczne w chorobach zakaźnych i pasożytniczych', 1, 0),
+  ('ZAKAZ-02', 'stoma-zakazne', 'Związki między gospodarzem a patogenem', 2, 0),
+  ('ZAKAZ-03', 'stoma-zakazne', 'Ogólna etiopatogeneza chorób zakaźnych', 3, 0),
+  ('ZAKAZ-04', 'stoma-zakazne', 'Leczenie etiotropowe - antybiotyki i chemioterapeutyki', 4, 0),
+  ('ZAKAZ-05', 'stoma-zakazne', 'Posocznica - wstrząs septyczny', 5, 0),
+  ('ZAKAZ-06', 'stoma-zakazne', 'Zakażenia szpitalne', 6, 0),
+  ('ZAKAZ-07', 'stoma-zakazne', 'Gorączka', 7, 0),
+  ('ZAKAZ-08', 'stoma-zakazne', 'Zakażenia wywołane przez bakterie Gram-dodatnie', 8, 0),
+  ('ZAKAZ-09', 'stoma-zakazne', 'Zakażenia wywołane przez bakterie Gram-ujemne', 9, 0),
+  ('ZAKAZ-10', 'stoma-zakazne', 'Inne choroby bakteryjne', 10, 0),
+  ('ZAKAZ-11', 'stoma-zakazne', 'Zakażenia wywołane przez DNA-wirusy', 11, 0),
+  ('ZAKAZ-12', 'stoma-zakazne', 'Zakażenia wywołane przez RNA-wirusy', 12, 0),
+  ('ZAKAZ-13', 'stoma-zakazne', 'Zakażenia wirusami hepatotropowymi', 13, 0),
+  ('ZAKAZ-14', 'stoma-zakazne', 'Grzybice głębokie', 14, 0),
+  ('ZAKAZ-15', 'stoma-zakazne', 'Inwazje pierwotniaków-pasożytów przewodu pokarmowego', 15, 0),
+  ('ZAKAZ-16', 'stoma-zakazne', 'Inwazje pierwotniaków-pasożytów pozajelitowych', 16, 0),
+  ('ZAKAZ-17', 'stoma-zakazne', 'Inwazje "egzotycznych" pierwotniaków', 17, 0),
+  ('ZAKAZ-18', 'stoma-zakazne', 'Inwazje nicieni przewodu pokarmowego', 18, 0),
+  ('ZAKAZ-19', 'stoma-zakazne', 'Inwazje tasiemców przewodu pokarmowego', 19, 0),
+  ('ZAKAZ-20', 'stoma-zakazne', 'Robaczyce tkankowe', 20, 0),
+  ('ZAKAZ-21', 'stoma-zakazne', 'Robaczyce "egzotyczne"', 21, 0),
+  ('ZAKAZ-22', 'stoma-zakazne', 'Wyodrębnione zespoły kliniczne', 22, 0),
+  ('ZAKAZ-23', 'stoma-zakazne', 'Inne zagadnienia', 23, 0)
+ON CONFLICT (id) DO NOTHING;
+
+INSERT INTO public.questions
+  (id, topic_id, text, options, correct_option_id, explanation,
+   subtheme_label, batch_label, source_exam)
+VALUES
+  ('zaksto-z2021-1-107', 'ZAKAZ-11',
+   'Zakażenie HSV (wirus opryszczki zwykłej) może przebiegać w postaci m.in.',
+   '[{"id": "a", "text": "opryszczkowego zapalenia mózgu"}, {"id": "b", "text": "opryszczkowego zapalenia dziąseł i jamy ustnej"}, {"id": "c", "text": "zanokcicy opryszczkowej"}, {"id": "d", "text": "wszystkich powyższych"}, {"id": "e", "text": "wyłącznie bezobjawowego nosicielstwa"}]'::jsonb,
+   'd',
+   $E$**HSV** daje szerokie spektrum klinicznych postaci. **HSV-1** typowo wywołuje **opryszczkowe zapalenie dziąseł i jamy ustnej** (gingivostomatitis, najczęstsza pierwotna manifestacja u dzieci) oraz najgroźniejsze **opryszczkowe zapalenie mózgu** (sporadyczne, z predylekcją do płatów skroniowych, leczone acyklowirem). **Zanokcica opryszczkowa** (herpetic whitlow) to zakażenie palców, częste u personelu medycznego i dentystycznego. Wszystkie wymienione są prawidłowe, stąd odpowiedź D.$E$,
+   'Zakażenia HSV - postacie kliniczne', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-108', 'ZAKAZ-22',
+   'Najczęściej występujące zmiany w jamie ustnej w przebiegu infekcji HIV:',
+   '[{"id": "a", "text": "kandydoza jamy ustnej, leukoplakia włochata, mięsak Kaposiego"}, {"id": "b", "text": "kandydoza jamy ustnej, nawracające choroby wirusowe, choroba Behceta"}, {"id": "c", "text": "afty nawracające, choroby bakteryjne, choroba Behceta"}, {"id": "d", "text": "afty nawracające, choroby wirusowe, mięsak Kaposiego"}, {"id": "e", "text": "liszaj płaski, leukoplakia"}]'::jsonb,
+   'a',
+   $E$Triada najbardziej charakterystycznych zmian jamy ustnej w **HIV**: **kandydoza jamy ustnej** (najczęstsze zakażenie oportunistyczne, marker progresji), **leukoplakia włochata** (hairy leukoplakia - białe nieusuwalne zmiany na bocznych brzegach języka, wywołana **EBV**, niemal patognomoniczna dla immunosupresji) oraz **mięsak Kaposiego** (HHV-8, czerwono-fioletowe zmiany podniebienia/dziąseł). **Choroba Behceta** nie wiąże się z HIV - eliminuje B i C.$E$,
+   'Zmiany w jamie ustnej w zakażeniu HIV', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-109', 'ZAKAZ-13',
+   'U noworodka matki zakażonej HBV należy zastosować:',
+   '[{"id": "a", "text": "zydowudynę w dawce 2 mg/kg/dawkę przez 4 tygodnie oraz szczepienia p/wzw B w schemacie 0-1-2-12"}, {"id": "b", "text": "lamiwudynę w dawce 2 mg/kg/dawkę przez 6 tygodni oraz szczepienia p/wzw B w schemacie 0-1-2-12"}, {"id": "c", "text": "szczepionkę p/wzw B i HBIG (swoista immunoglobulina anty-HBs) w 1. dobie życia, kontynuację szczepienia w schemacie 0-1-6 oraz ocenę odporności poszczepiennej w 9. mies. życia"}, {"id": "d", "text": "szczepienia p/wzw B w schemacie 0-1-2-12 oraz zakaz karmienia piersią"}, {"id": "e", "text": "lamiwudynę w dawce 2 mg/kg/dawkę przez 6 tygodni oraz szczepienia p/wzw B w schemacie 0-1-2-12 oraz ocenę odporności poszczepiennej w 9. mies. życia"}]'::jsonb,
+   'c',
+   $E$Profilaktyka zakażenia wertykalnego **HBV** to **uodpornienie bierno-czynne**: jednoczasowo **szczepionka** + **HBIG** podane do 12 h po porodzie (oba w różne miejsca). Następnie kontynuacja szczepienia w schemacie **0-1-6** mies. i kontrola anty-HBs oraz HBsAg w 9.-12. miesiącu. Zakażenie HBV **nie jest przeciwwskazaniem do karmienia piersią** (po uodpornieniu) - eliminuje D. Leki przeciwwirusowe stosuje się u matki, nie rutynowo u noworodka.$E$,
+   'Profilaktyka wertykalna HBV u noworodka', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-110', 'ZAKAZ-01',
+   'Przeciwwskazaniem do szczepienia szczepionką żywą nie jest:',
+   '[{"id": "a", "text": "aktualna chemioterapia z powodu chłoniaka"}, {"id": "b", "text": "ciąża"}, {"id": "c", "text": "szczepienie szczepionką nieżywą tydzień wcześniej"}, {"id": "d", "text": "stosowanie prednizonu w dawce 40 mg/d przez miesiąc"}, {"id": "e", "text": "radioterapia w przebiegu raka jelita grubego"}]'::jsonb,
+   'c',
+   $E$Szczepionki **żywe atenuowane** są przeciwwskazane w stanach **immunosupresji** (chemioterapia, wysokie dawki steroidów - prednizon >=20 mg/d >=2 tyg., radioterapia) oraz w **ciąży** (ryzyko teoretyczne dla płodu). Natomiast podanie **szczepionki nieżywej (inaktywowanej)** nie wpływa na późniejsze podanie szczepionki żywej - nie ma wymaganego odstępu. Zachowuje się odstęp >=4 tyg. tylko między dwoma różnymi szczepionkami żywymi. Stąd C nie jest przeciwwskazaniem.$E$,
+   'Przeciwwskazania do szczepień żywych', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-111', 'ZAKAZ-11',
+   'Do najczęstszych chorób wirusowych układu nerwowego u zakażonych HIV należą:',
+   '[{"id": "a", "text": "zapalenie mózgu wywołane przez wirus VZV"}, {"id": "b", "text": "encefalopatia związana z zakażeniem HPV"}, {"id": "c", "text": "cytomegalowirusowe zapalenie mózgu"}, {"id": "d", "text": "zapalenie mózgu wywołane przez EBV"}, {"id": "e", "text": "enterowirusowe zapalenie mózgu"}]'::jsonb,
+   'c',
+   $E$U chorych z zaawansowanym **AIDS** (CD4 <50/ul) **cytomegalowirus (CMV)** jest częstą przyczyną zajęcia OUN - daje zapalenie mózgu, zapalenie korzeni nerwowych (poliradikulopatia) oraz zapalenie siatkówki. CMV należy do **DNA-wirusów** z rodziny Herpesviridae. **HPV** nie wywołuje encefalopatii (związany z PML jest wirus JC - poliomawirus, nie HPV) - błąd w opcji B. EBV wiąże się z chłoniakiem pierwotnym OUN, a nie z typowym zapaleniem mózgu.$E$,
+   'Neuroinfekcje wirusowe w przebiegu HIV', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-112', 'ZAKAZ-12',
+   'Do zakażenia człowieka wirusem kleszczowego zapalenia mózgu (KZM) dochodzi:',
+   '[{"id": "a", "text": "w wyniku pokłucia przez zakażonego kleszcza"}, {"id": "b", "text": "przez bezpośrednie zakażenie od chorego człowieka"}, {"id": "c", "text": "w wyniku pokłucia przez komary"}, {"id": "d", "text": "drogą pokarmową poprzez wypicie niepasteryzowanego mleka koziego lub krowiego"}, {"id": "e", "text": "prawdziwe są odpowiedzi A i D"}]'::jsonb,
+   'e',
+   $E$Wirus **KZM** (TBEV, flawiwirus - RNA) przenosi się głównie przez **ukłucie zakażonego kleszcza** Ixodes ricinus. Druga, rzadsza droga to **alimentarna** - spożycie **niepasteryzowanego mleka** zakażonych kóz, owiec lub krów (tzw. ogniska pokarmowe). Nie przenosi się bezpośrednio między ludźmi ani przez komary. Obie prawidłowe drogi (A i D) ujmuje odpowiedź E.$E$,
+   'Drogi zakażenia KZM', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-113', 'ZAKAZ-13',
+   'Najpoważniejszym następstwem zakażenia wirusem zapalenia wątroby typu A może być:',
+   '[{"id": "a", "text": "marskość pozapalna wątroby"}, {"id": "b", "text": "przewlekłe wirusowe zapalenie wątroby"}, {"id": "c", "text": "pierwotny rak wątroby (HCC)"}, {"id": "d", "text": "nadostre (piorunujące) zapalenie wątroby"}, {"id": "e", "text": "pochorobowe nosicielstwo wirusa"}]'::jsonb,
+   'd',
+   $E$**WZW typu A** ma przebieg **wyłącznie ostry** - nigdy nie przechodzi w postać przewlekłą, nie prowadzi do nosicielstwa, marskości ani HCC (eliminuje A, B, C, E). Jedynym groźnym, choć rzadkim (<1%) następstwem jest **nadostre (piorunujące) zapalenie wątroby** z ostrą niewydolnością i encefalopatią - ryzyko rośnie z wiekiem i przy współistniejącej chorobie wątroby. To czyni D jedyną prawidłową odpowiedzią.$E$,
+   'Powikłania WZW typu A', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-114', 'ZAKAZ-23',
+   'Nakłucie lędźwiowe jest wykonywane między:',
+   '[{"id": "a", "text": "kręgami lędźwiowymi L1-L2"}, {"id": "b", "text": "kręgami lędźwiowymi L3-L4"}, {"id": "c", "text": "kręgami lędźwiowymi L2-L3"}, {"id": "d", "text": "kręgami lędźwiowym L1 i krzyżowym S1"}, {"id": "e", "text": "kręgami lędźwiowymi L5 i krzyżowym S1"}]'::jsonb,
+   'b',
+   $E$Nakłucie lędźwiowe wykonuje się poniżej zakończenia rdzenia kręgowego (stożek rdzeniowy kończy się na poziomie **L1-L2** u dorosłych), bezpiecznie w przestrzeniach **L3-L4** lub L4-L5. Punktem orientacyjnym jest **linia Tuffiera** (Jacoby'ego) łącząca grzebienie biodrowe, przecinająca kręgosłup na wysokości wyrostka kolczystego L4. Wybór L3-L4 minimalizuje ryzyko uszkodzenia rdzenia. Odpowiedzi z udziałem L1-L2 (A) byłyby niebezpieczne.$E$,
+   'Technika nakłucia lędźwiowego', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-115', 'ZAKAZ-10',
+   'Czynnikiem etiologicznym promienicy jest:',
+   '[{"id": "a", "text": "Actinomyces israelii"}, {"id": "b", "text": "Candida albicans"}, {"id": "c", "text": "Escherichia coli"}, {"id": "d", "text": "Nocardia asteroides"}, {"id": "e", "text": "Yersinia pseudotuberculosis"}]'::jsonb,
+   'a',
+   $E$Promienica (actinomycosis) jest wywoływana przez **Actinomyces israelii** - beztlenową, Gram-dodatnią bakterię (nie grzyb, mimo nazwy) wchodzącą w skład flory jamy ustnej. Postać szyjno-twarzowa (najczęstsza) daje przewlekłe nacieki z przetokami wydzielającymi **żółte ziarna siarkowe** (druzy). **Nocardia asteroides** wywołuje nokardiozę (głównie płucną/mózgową), klinicznie i mikrobiologicznie odrębną - to klasyczny dystraktor.$E$,
+   'Etiologia promienicy', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-116', 'ZAKAZ-12',
+   'Herpangina Zahorskiego występuje w postaci zmian w jamie ustnej najczęściej:',
+   '[{"id": "a", "text": "u ciężarnych"}, {"id": "b", "text": "u ciężarnych zakażonych HIV"}, {"id": "c", "text": "u starszych osób ze sztucznym uzębieniem"}, {"id": "d", "text": "u dzieci w wieku 3-10 lat"}, {"id": "e", "text": "u palących papierosy"}]'::jsonb,
+   'd',
+   $E$Herpangina (choroba Zahorskiego) jest wywoływana przez **wirusy Coxsackie A** (enterowirusy - RNA), nie przez HSV mimo mylącej nazwy. Występuje głównie u **dzieci** (szczyt 3-10 lat), sezonowo latem i jesienią. Objawia się nagłą gorączką oraz drobnymi **pęcherzykami i nadżerkami na podniebieniu miękkim, łukach i migdałkach** (tylna część jamy ustnej). Przebieg jest samoograniczający. Pozostałe grupy nie są typowe dla tej jednostki.$E$,
+   'Herpangina - epidemiologia', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-117', 'ZAKAZ-04',
+   'Antybiotykiem o najwyższym ryzyku wywołania zapalenia jelit związanego z zakażeniem C. difficile jest:',
+   '[{"id": "a", "text": "wankomycyna"}, {"id": "b", "text": "amoksycylina"}, {"id": "c", "text": "klindamycyna"}, {"id": "d", "text": "doksycyklina"}, {"id": "e", "text": "penicylina"}]'::jsonb,
+   'c',
+   $E$**Klindamycyna** klasycznie wiąże się z najwyższym ryzykiem rzekomobłoniastego zapalenia jelit wywołanego **Clostridioides difficile** - silnie zaburza florę beztlenową jelita. Wysokie ryzyko niosą też cefalosporyny i fluorochinolony. **Wankomycyna** (doustnie) i metronidazol są przeciwnie - **lekami leczącymi** CDI, nie wywołującymi. Tetracykliny (doksycyklina) mają niskie ryzyko. Mnemonik wskazuje "4C": **C**lindamycyna, **C**efalosporyny, **C**iprofloksacyna (fluorochinolony), **C**o-amoksiklaw.$E$,
+   'Antybiotykoterapia a zakażenie C. difficile', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-118', 'ZAKAZ-10',
+   'Który z poniższych objawów klinicznych nie należy do typowych cech zatrucia jadem kiełbasianym:',
+   '[{"id": "a", "text": "nudności lub wymioty"}, {"id": "b", "text": "uczucie suchości w jamie ustnej"}, {"id": "c", "text": "zaburzenia widzenia"}, {"id": "d", "text": "zaburzenia połykania"}, {"id": "e", "text": "zwężone źrenice"}]'::jsonb,
+   'e',
+   $E$Botulizm (toksyna **Clostridium botulinum**) blokuje uwalnianie acetylocholiny, dając **porażenie wiotkie** i objawy cholinolityczne: **suchość w jamie ustnej**, **rozszerzone źrenice (mydriaza)** z zaburzeniami akomodacji, podwójne widzenie, dysfagię, dyzartrię, opadanie powiek - porażenie zstępujące, symetryczne. **Zwężone źrenice (mioza)** są więc nietypowe - przeciwnie, charakterystyczna jest mydriaza. Stąd E jest odpowiedzią. Mogą wystąpić wczesne objawy żołądkowo-jelitowe (nudności).$E$,
+   'Obraz kliniczny botulizmu', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)'),
+  ('zaksto-z2021-1-119', 'ZAKAZ-22',
+   'Chorobami wskazującymi na AIDS są: 1. kandydoza jamy ustnej, 2. kandydoza przełyku, 3. encefalopatia związana z zakażeniem HIV, 4. inwazyjny rak szyjki macicy, 5. przetrwałe powiększenie węzłów chłonnych',
+   '[{"id": "a", "text": "1,2,3"}, {"id": "b", "text": "1,3,4"}, {"id": "c", "text": "2,3,4"}, {"id": "d", "text": "2,4,5"}, {"id": "e", "text": "1,2,3,4"}]'::jsonb,
+   'c',
+   $E$Choroby **wskaźnikowe AIDS** (kategoria C wg CDC): **kandydoza przełyku** (ale nie samej jamy ustnej - ta jest objawem kategorii B), **encefalopatia HIV** oraz **inwazyjny rak szyjki macicy**. Stąd zestaw 2,3,4 (odpowiedź C). **Kandydoza jamy ustnej** (1) i **przetrwała uogólniona limfadenopatia** (5) nie są chorobami definiującymi AIDS - eliminują pozostałe warianty. Kluczowe rozróżnienie: przełyk = AIDS, jama ustna = nie.$E$,
+   'Choroby wskaźnikowe AIDS', 'z2021-1', 'Egzamin SUM 2021 (ZAKSTO z2021-1)')
+ON CONFLICT (id) DO UPDATE SET
+  topic_id=EXCLUDED.topic_id, text=EXCLUDED.text, options=EXCLUDED.options,
+  correct_option_id=EXCLUDED.correct_option_id, explanation=EXCLUDED.explanation,
+  subtheme_label=EXCLUDED.subtheme_label, batch_label=EXCLUDED.batch_label,
+  source_exam=EXCLUDED.source_exam;
+
+UPDATE public.topics t
+   SET question_count=sub.cnt
+  FROM (SELECT topic_id, COUNT(*) AS cnt FROM public.questions
+         WHERE topic_id IN ('ZAKAZ-01', 'ZAKAZ-04', 'ZAKAZ-10', 'ZAKAZ-11', 'ZAKAZ-12', 'ZAKAZ-13', 'ZAKAZ-22', 'ZAKAZ-23') AND is_active=true GROUP BY topic_id) sub
+ WHERE t.id=sub.topic_id;

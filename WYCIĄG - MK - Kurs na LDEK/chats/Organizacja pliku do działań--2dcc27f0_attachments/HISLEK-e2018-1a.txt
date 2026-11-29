@@ -1,0 +1,184 @@
+-- ============================================================
+-- HISLEK-e2018-1a | Q718–Q735 | 18 pytań | Part A/3
+-- source: 'LDEK 2018 sesja 1'
+-- ============================================================
+-- ⚠ PRZED URUCHOMIENIEM:
+-- ============================================================
+
+-- Q718 → HIST-16-032 (T6=Skóra → HIST-16)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-032','HIST-16',
+'Co wydziela apokrynowo?',
+'[{"id":"a","text":"Gruczoły mlekowe"},{"id":"b","text":"Brodawki sutkowe"},{"id":"c","text":"Gruczoły Ebnera"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,
+'a',
+$E$**Wydzielanie apokrynowe** polega na odrywaniu apikalnego fragmentu cytoplazmy razem z produktem wydzielniczym — komórka traci część szczytową, ale przeżywa i regeneruje błonę. Klasycznym przykładem są **gruczoły mlekowe podczas laktacji** — wydzielają lipidy mleka apokrynowo (kropelki tłuszczu otoczone płatem cytoplazmy), natomiast białka mleka merokrynowo (egzocytoza). Drugą grupą są **gruczoły potowe apokrynowe** (pachowe, okołoodbytowe, brodawki sutkowej, gruczoły Molla powiek, woskowinowe Zeissa) — uchodzą do mieszka włosowego, aktywują się od dojrzewania, produkują gęsty lepki sekret. Brodawki sutkowe same w sobie nie są gruczołem — to wyniosłość skóry z ujściami przewodów mlecznych; obecne tam **gruczoły Montgomery'ego** to gruczoły łojowe (holokrynowe) z domieszką struktur typu mlekowego. **Gruczoły Ebnera** to surowicze gruczoły języka u podstawy brodawek okolonych i liściastych — wydzielanie merokrynowe, lipazę językową i białko van Ebnera. Klucz autora wskazuje A — gruczoły mlekowe są klasycznym przykładem apokrynowym. Typy wydzielania: **merokrynowe** (egzocytoza), **apokrynowe** (utrata apikalnej cytoplazmy), **holokrynowe** (cała komórka ginie — łojowe).$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-718','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-001','HIST-02',
+'Z jakiego łuku skrzelowego wywodzi się trąbka słuchowa?',
+'[{"id":"a","text":"I"},{"id":"b","text":"II"},{"id":"c","text":"III"},{"id":"d","text":"IV"},{"id":"e","text":"A i B"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] Klucz autora wskazuje A (łuk I), jednak merytorycznie poprawniej trąbka słuchowa rozwija się z **pierwszej kieszonki gardłowej** (entodermalnej), a nie z łuku skrzelowego jako takiego. Łuki skrzelowe to mezenchymalne struktury, a trąbka Eustachiusza powstaje z proksymalnej części I kieszonki gardłowej, której dystalna część daje **jamę bębenkową** i część bębenkową kanału słuchowego. Z łuku I (żuchwowego) wywodzą się: mięśnie żucia, mięsień napinacz błony bębenkowej, kostki słuchowe — **młoteczek i kowadełko** (część grzbietowa), nerw V (V3), żuchwa, część szczęki. Z łuku II (gnykowego): strzemiączko, wyrostek rylcowaty, mięśnie mimiczne, nerw VII. Pytanie często mylone — autor LDEK traktuje „łuk I" jako synonim okolicy I łuku/kieszonki. Formalnie trąbka słuchowa to derywat I kieszonki gardłowej, nie łuku — klucz A przyjęty egzaminacyjnie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-719','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q720 → HIST-19-085 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-085','HIST-19',
+'Wskaż prawidłowe stwierdzenie dotyczące jądra.',
+'[{"id":"a","text":"Ma osłonkę pochwową z nabłonka jednowarstwowego płaskiego"},{"id":"b","text":"Barierę krew-jądro stanowią m.in. połączenia/wypustki komórek Sertolego"},{"id":"c","text":"Gruczoł śródmiąższowy wypełnia przestrzenie między kanalikami prostymi i siecią jądra"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,
+'d',
+$E$[FLAGA MERYTORYCZNA] Klucz autora wskazuje D (A+B). Analiza opcji: **A — osłonka pochwowa jądra (tunica vaginalis)** to derywat otrzewnej, ma blaszkę trzewną i ścienną — obie wyścielone **mezotelium** (nabłonek jednowarstwowy płaski). Twierdzenie poprawne. **B — bariera krew-jądro** tworzona jest przez **ścisłe połączenia (tight junctions) między sąsiadującymi komórkami Sertolego** w dolnej części nabłonka plemnikotwórczego — dzielą światło kanalika na przedział podstawny (spermatogonia) i przylegający do światła (spermatocyty I rzędu, spermatydy). To zabezpiecza dojrzewające komórki haploidalne przed atakiem autoimmunologicznym. Twierdzenie poprawne. **C — komórki śródmiąższowe Leydiga** wypełniają przestrzenie **między kanalikami plemnikotwórczymi krętymi**, a nie między kanalikami prostymi i siecią jądra (rete testis) — C formalnie nieprecyzyjne. Klucz D logiczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-720','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q721 → HIST-19-086 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-086','HIST-19',
+'Komórki Sertolego nie biorą udziału w:',
+'[{"id":"a","text":"Odżywianiu komórek szeregu plemnikotwórczego"},{"id":"b","text":"Wydzielaniu inhibiny M"},{"id":"c","text":"Wytwarzaniu komórek szeregu plemnikotwórczego"},{"id":"d","text":"A i B"},{"id":"e","text":"B i C"}]'::jsonb,
+'c',
+$E$[FLAGA MERYTORYCZNA] **Komórki Sertolego** to wysokie komórki podporowe nabłonka plemnikotwórczego — ich funkcje: **podporowa i odżywcza** dla komórek szeregu spermatogenetycznego (transport metabolitów, mleczanu, transferyny do komórek za barierą krew-jądro), **tworzenie bariery krew-jądro** (tight junctions), **fagocytoza** ciałek resztkowych po spermiogenezie i komórek apoptotycznych, **wydzielanie inhibiny** (hamuje FSH) i aktywiny, **ABP** (androgen-binding protein — utrzymuje wysokie stężenie testosteronu lokalnie), **AMH** w życiu płodowym (regresja przewodów Müllera), wydzielanie płynu do światła kanalika. **Nie wytwarzają komórek plemnikotwórczych** — te powstają z **spermatogonii** (pochodne pierwotnej linii płciowej, kolonizujące gonadę z worka żółtkowego w embriogenezie). Klucz autora C — poprawnie. Termin „inhibina M" jest nieklasyczny (u mężczyzn dominuje inhibina B) — stąd flaga, ale logika pytania zachowana.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-721','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-002','HIST-02',
+'W rozwoju embrionalnym nerki i pęcherz moczowy rozwijają się z zawiązków:',
+'[{"id":"a","text":"Mezodermalnych"},{"id":"b","text":"Endodermalnych"},{"id":"c","text":"Nerki z mezodermalnego, a pęcherz z endodermalnego"},{"id":"d","text":"Nerki z endodermalnego, a pęcherz z endodermalnego"},{"id":"e","text":"Żadna odpowiedź nie jest prawidłowa"}]'::jsonb,
+'c',
+$E$**Nerki** pochodzą z **mezodermy pośredniej** (mesoderma intermedia) — kolejno: **przednercze (pronephros)** zanika, **śródnercze (mesonephros)** funkcjonuje przejściowo (przewody Wolffa), **nerka ostateczna (metanephros)** powstaje z **zawiązka metanefrycznego** (daje nefrony) i **pączka moczowodowego** (uchyłek przewodu Wolffa — daje moczowód, miedniczkę, kielichy, cewki zbiorcze). **Pęcherz moczowy** rozwija się z **zatoki moczowo-płciowej** (sinus urogenitalis) — części **steku (cloaca)** podzielonego przez przegrodę odbytniczo-moczową; zatoka jest pochodzenia **entodermalnego**. Stąd klucz C — nerki z mezodermy, pęcherz z entodermy. Trójkąt pęcherza (trigonum) pierwotnie pochodzi z mezodermalnych ujść przewodów Wolffa, ale wtórnie pokrywa go nabłonek entodermalny. Zatoka moczowo-płciowa daje też cewkę moczową. Klucz C jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-722','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q723 → HIST-14-084 (T14=Pokarmowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-14-084','HIST-14',
+'Komórki M w jelicie cienkim:',
+'[{"id":"a","text":"Produkują immunoglobulinę A"},{"id":"b","text":"Pochłaniają toksyny bakteryjne"},{"id":"c","text":"Dezaktywują kompleksy immunologiczne"},{"id":"d","text":"A i B"},{"id":"e","text":"Żadna odpowiedź nie jest prawidłowa"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] **Komórki M (microfold cells)** to wyspecjalizowane enterocyty pokrywające **kępki Peyera** (folliculi lymphoidei aggregati), głównie w jelicie krętym. Mają spłaszczoną powierzchnię szczytową z mikrofałdami zamiast mikrokosmków, pozbawione glikokaliksu. Główna funkcja: **transcytoza antygenów ze światła jelita do leżącej pod nimi tkanki limfoidalnej** — antygeny endocytowane, transportowane przez komórkę i prezentowane komórkom dendrytycznym i limfocytom w kieszonce podstawnej. Komórki M **nie produkują IgA** — IgA wytwarzana przez **plazmocyty blaszki właściwej**, a jej transcytoza przez enterocyty wymaga receptora pIgR. Komórki M **nie neutralizują toksyn** — przenoszą je do układu odpornościowego (są „bramą" dla niektórych patogenów: Yersinia, Shigella, prion). Nie **dezaktywują kompleksów immunologicznych**. Klucz autora E — żadna prawidłowa spośród A–C. „Pochłaniają" semantycznie bliskie (endocytują materiał ze światła), stąd flaga, ale klucz E rygorystycznie właściwy.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-723','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q724 → HIST-09-038 (T9=Nerwowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-038','HIST-09',
+'Wskaż zdanie nieprawdziwe o tkance nerwowej.',
+'[{"id":"a","text":"Włókna nagie są otoczone tylko neurolemmą i występują w nerwie węchowym"},{"id":"b","text":"Włókna jednoosłonkowe rdzenne budują istotę białą OUN"},{"id":"c","text":"Włókna A to włókna czuciowe"},{"id":"d","text":"Włókna dwuosłonkowe przewodzą impuls najszybciej"},{"id":"e","text":"Lemocyty tworzą osłonkę mielinową"}]'::jsonb,
+'b',
+$E$[FLAGA MERYTORYCZNA] Klucz autora B — zdanie nieprawdziwe. **Istota biała OUN** zbudowana jest z włókien **mielinowych (rdzennych)**, gdzie mielinę tworzą **oligodendrocyty** (NIE lemocyty/komórki Schwanna); włókna te nie mają zewnętrznej osłonki Schwanna (neurolemmy). Termin „włókna jednoosłonkowe rdzenne" sugeruje PNS z neurolemmą Schwanna — w OUN tej osłonki brak. Stąd B nieprawdziwe. Pozostałe: **A** — włókna nagie w nerwie węchowym (aksony neuronów węchowych słabo osłonięte) — ogólnie prawdziwe (z zastrzeżeniami); **C** — włókna A (Erlanger-Gasser) są somatyczne czuciowe i ruchowe, uproszczenie „czuciowe" jest niepełne, ale częstym skrótem; **D** — włókna dwuosłonkowe (rdzeń+neurolemmma) przewodzą skokowo, najszybciej; **E** — lemocyty Schwanna tworzą mielinę w PNS — prawda. Klucz B zachowany.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-724','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q725 → HIST-04-003 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-003','HIST-04',
+'Połączenia punktowe są między:',
+'[{"id":"a","text":"Filamentami pośrednimi i włóknami kolagenu IV"},{"id":"b","text":"Filamentami pośrednimi i fibronektyną"},{"id":"c","text":"Fibroblastami i fibronektyną"},{"id":"d","text":"Filamentami aktynowymi i kolagenem VII"},{"id":"e","text":"Filamentami aktynowymi, lamininą i fibronektyną"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] Klucz autora E. Termin „**połączenia punktowe**" (spot/point junctions) w polskiej terminologii obejmuje **desmosomy i hemidesmosomy** (kotwiczące). **Hemidesmosom** łączy filamenty pośrednie (cytokeratyna) z błoną podstawną — transbłonowe integryny α6β4 kontaktują się z **lamininą-332** i kolatwiczącymi włóknami kolagenu VII. **Desmosom** łączy filamenty pośrednie sąsiadujących komórek przez desmoglein/desmocollin. **Kontakty ogniskowe (focal adhesions)** łączą filamenty **aktynowe** z ECM przez **integryny** wiążące **fibronektynę, lamininę** — odpowiada opcji E. Klucz E pasuje do kontaktu ogniskowego (aktyna + laminina + fibronektyna), choć terminy „punktowe" i „focal adhesion" nie są synonimami w polskiej nomenklaturze — stąd flaga merytoryczna. Klucz autora E zachowany.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-725','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q726 → HIST-21-010 (T21=Wątroba)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-21-010','HIST-21',
+'HDL powstaje w:',
+'[{"id":"a","text":"Lipocytach"},{"id":"b","text":"Komórkach śródbłonka"},{"id":"c","text":"Enterocytach"},{"id":"d","text":"Hepatocytach"},{"id":"e","text":"C i D"}]'::jsonb,
+'e',
+$E$**HDL (high-density lipoprotein)** transportuje cholesterol z tkanek obwodowych do wątroby (**transport zwrotny cholesterolu**). Powstaje w postaci **nascent HDL** (pre-β HDL) głównie w dwóch miejscach: **hepatocytach** (główne źródło) i **enterocytach** jelita cienkiego (przy wchłanianiu lipidów). Nascent HDL to dyskoidalne cząstki z **apolipoproteiną A-I (apoA-I)** — wydzielaną przez hepatocyty i enterocyty. Następnie HDL pobiera cholesterol z tkanek przez transporter **ABCA1**, estryfikuje go enzymem **LCAT** (aktywowanym przez apoA-I), staje się dojrzałym, kulistym HDL. **Lipocyty** (adipocyty) nie produkują HDL — magazynują TAG. **Komórki śródbłonka** uczestniczą w metabolizmie lipoprotein przez **lipazę lipoproteinową (LPL)** — hydrolizuje TAG w VLDL/chylomikronach, ale nie produkuje HDL. Klucz E (C+D) poprawnie. Klinika: niski HDL — czynnik ryzyka sercowo-naczyniowego.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-726','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q727 → HIST-03-024 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-024','HIST-03',
+'Skrót PPARs oznacza:',
+'[{"id":"a","text":"Receptor insulinowy"},{"id":"b","text":"Receptor glukuronowy"},{"id":"c","text":"Receptor aktywowany przez proliferatory peroksysomów"},{"id":"d","text":"Czynnik transkrypcyjny"},{"id":"e","text":"Żadna odpowiedź nie jest prawidłowa"}]'::jsonb,
+'c',
+$E$**PPARs (Peroxisome Proliferator-Activated Receptors)** — receptory aktywowane przez proliferatory peroksysomów, jądrowe receptory działające jako **czynniki transkrypcyjne** zależne od ligandu. Nadrodzina receptorów jądrowych (jak receptory hormonów steroidowych, tarczycowych, witaminy D). Trzy izoformy: **PPAR-α** (wątroba, mięśnie, serce — reguluje β-oksydację kwasów tłuszczowych; aktywowany przez **fibraty**), **PPAR-γ** (tkanka tłuszczowa, makrofagi — różnicowanie adipocytów, wrażliwość na insulinę; aktywowany przez **tiazolidynediony/glitazony**), **PPAR-β/δ** (powszechny — utlenianie kwasów tłuszczowych w mięśniach). Mechanizm: ligand → heterodimer z **RXR** → wiązanie do **PPRE** w DNA → regulacja transkrypcji genów metabolizmu lipidów. Opcja D (czynnik transkrypcyjny) też prawdziwa semantycznie, ale C najpełniej rozszyfrowuje skrót. Klucz C poprawnie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-727','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q728 → HIST-11-034 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-034','HIST-11',
+'Pobudzenie receptorów beta-adrenergicznych przez katecholaminy powoduje:',
+'[{"id":"a","text":"Zwężenie tętnic"},{"id":"b","text":"Rozluźnienie oskrzela"},{"id":"c","text":"Spadek glukozy we krwi"},{"id":"d","text":"Spadek poziomu kwasów tłuszczowych we krwi"},{"id":"e","text":"Zmniejszenie przewodnictwa serca"}]'::jsonb,
+'b',
+$E$**Receptory β-adrenergiczne** to receptory metabotropowe sprzężone z białkiem **Gs** → cyklaza adenylanowa → wzrost **cAMP** → PKA. Trzy podtypy: **β1** (serce, nerki — JGA) — przyspiesza częstość, kurczliwość, przewodnictwo, automatyzm; wydzielanie reniny → RAA → wzrost RR. **β2** (mięśniówka gładka oskrzeli, naczyń mięśni szkieletowych, macicy; wątroba) — **rozkurcz oskrzeli (bronchodilatacja)**, rozkurcz naczyń mięśni szkieletowych, rozkurcz macicy, glikogenoliza wątrobowa (wzrost glukozy), lipoliza (wzrost FFA). **β3** (adipocyty brunatne) — lipoliza, termogeneza. Klucz B — rozluźnienie oskrzela przez β2 — poprawnie. Pozostałe: A (zwężenie tętnic — α1, nie β); C (β2 podnosi glukozę przez glikogenolizę); D (β3/β2 zwiększają FFA); E (β1 przyspiesza, nie zwalnia przewodnictwa). Klinika: **β2-mimetyki** (salbutamol) w astmie; **β-blokery** (metoprolol) w HA.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-728','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q729 → HIST-11-035 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-035','HIST-11',
+'Jakich komórek brak we wsierdziu?',
+'[{"id":"a","text":"Mięśniowych gładkich"},{"id":"b","text":"Adipocytów"},{"id":"c","text":"Purkinjego"},{"id":"d","text":"Fibroblastów"},{"id":"e","text":"Tucznych"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] **Wsierdzie (endocardium)** — wewnętrzna warstwa ściany serca. Trzy warstwy: **endotelium** (nabłonek jednowarstwowy płaski); **warstwa podśródbłonkowa** (tkanka łączna z fibroblastami, włóknami kolagenowymi/sprężystymi); **warstwa mięśniowo-sprężysta** (komórki **mięśniowe gładkie**, włókna sprężyste); **warstwa podwsierdziowa** (subendocardium — naczynia, nerwy, **komórki Purkinjego** układu przewodzącego). Adipocyty mogą występować w warstwie podwsierdziowej (luźna tkanka łączna). **Komórki tuczne (mastocyty)** są typowym elementem tkanki łącznej (skóra, błony śluzowe, okołonaczyniowo) — ich brak w wsierdziu jest dyskusyjny. Klucz autora E. Flaga: „wsierdzie" sensu stricto vs szerokim (z subendocardium) zmienia interpretację A i B. Klucz E zachowany.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-729','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q730 → HIST-11-036 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-036','HIST-11',
+'Co nie należy do wsierdzia?',
+'[{"id":"a","text":"Adipocyty"},{"id":"b","text":"Komórki Purkinjego"},{"id":"c","text":"Komórki endokrynne"},{"id":"d","text":"Fibroblasty"},{"id":"e","text":"Komórki mięśniowe gładkie"}]'::jsonb,
+'c',
+$E$[FLAGA MERYTORYCZNA] Pytanie uzupełniające Q729 (HIST-11-035). Klucz autora C — **komórki endokrynne** nie należą do wsierdzia. W sercu wydzielające **ANP** i **BNP** to **kardiomiocyty przedsionkowe** należące do **mięśniówki (myocardium)**, NIE wsierdzia. Warstwy wsierdzia: endotelium → podśródbłonkowa (fibroblasty) → mięśniowo-sprężysta (komórki mięśniowe gładkie) → podwsierdziowa (komórki Purkinjego, adipocyty). Żaden z tych elementów nie jest typowo endokrynny. **A/B** — adipocyty i komórki Purkinjego są w warstwie podwsierdziowej — ich przynależność do „wsierdzia" zależy od szerokości definicji (stąd flaga). C jest jednoznaczne: brak typowych komórek endokrynnych w którymkolwiek znaczeniu wsierdzia. Klucz C poprawnie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-730','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q731 → HIST-19-087 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-087','HIST-19',
+'Jakie gruczoły występują w napletku?',
+'[{"id":"a","text":"Cewkowe"},{"id":"b","text":"Jednokomórkowe wewnątrznabłonkowe"},{"id":"c","text":"Bowmana"},{"id":"d","text":"Brak prawidłowej odpowiedzi"},{"id":"e","text":"Łojowe Tysona"}]'::jsonb,
+'d',
+$E$[FLAGA MERYTORYCZNA] Klucz autora D — brak prawidłowej odpowiedzi spośród A–C (opcja E zrekonstruowana jako gruczoły Tysona, które faktycznie w napletku/żołędzi występują — co podważa klucz D). **Napletek (preputium)** to fałd skórny pokrywający żołądź prącia. Zewnętrzna powierzchnia — skóra z gruczołami łojowymi i potowymi; wewnętrzna powierzchnia — błona śluzowa. **Gruczoły Tysona (glandulae preputiales)** — małe gruczoły łojowe na wewnętrznej blaszce napletka i żołędzi, produkują smegmę (razem ze złuszczonym nabłonkiem). Brak: cewkowych (ekrynowych potowych), jednokomórkowych wewnątrznabłonkowych (kubkowe jelitowe), Bowmana (surowicze nosa). Klucz D dyskusyjny — opcja E (Tysona, rekonstruowana) byłaby prawidłową odpowiedzią; klucz autora zachowany zgodnie z zasadami projektu.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-731','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q732 → HIST-08-015 (T8=Kości)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-08-015','HIST-08',
+'Czego nie ma w kanale Haversa?',
+'[{"id":"a","text":"Tkanki łącznej wiotkiej"},{"id":"b","text":"Naczyń"},{"id":"c","text":"Nerwów"},{"id":"d","text":"Wypustek osteocytów"},{"id":"e","text":"Wszystkie odpowiedzi są prawidłowe"}]'::jsonb,
+'d',
+$E$**Kanał Haversa (canalis centralis osteoni)** to centralny kanał osteonu (jednostki strukturalnej kości zbitej), otoczony **koncentrycznymi blaszkami kostnymi** z osteocytami w lakunach. Zawartość: **naczynie krwionośne** (tętniczka i żyłka), **nerwy** (wegetatywne, czuciowe), **tkanka łączna wiotka** wypełniająca przestrzeń wokół naczyń, osteoblasty/osteoklasty przy przebudowie. **Wypustki osteocytów** biegną w **kanalikach kostnych (canaliculi)** w blaszce kostnej, łącząc lakuny ze sobą i z kanałem Haversa przez **nexusy (gap junctions)** — ale same wypustki nie wchodzą do światła kanału Haversa, tylko do jego ściany od strony przylegających lakun. Kanały Haversa łączą się z **kanałami Volkmanna** (poprzecznymi). Klucz D — wypustek osteocytów brak w świetle kanału. Klinika: przebudowa osteonów w leczeniu ortodontycznym i złamaniach.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-732','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q733 → HIST-13-049 (T13=Limf./odpornościowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-13-049','HIST-13',
+'Wskaż prawdziwe informacje dotyczące ciałek Hassalla.',
+'[{"id":"a","text":"Występują dopiero w grasicy inwolucyjnej"},{"id":"b","text":"Mogą być naciekane przez limfocyty i eozynofile"},{"id":"c","text":"Są zbudowane z tkanki nabłonkowej i wydzielają związki wpływające na różnicowanie limfocytów"},{"id":"d","text":"A i B"},{"id":"e","text":"B i C"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] **Ciałka Hassalla (corpuscula thymica)** to charakterystyczna struktura **rdzenia grasicy** — histologiczny marker narządu. Zbudowane z **koncentrycznie ułożonych mTEC (medullary thymic epithelial cells)** ulegających keratynizacji, czasem ze zwapnieniami i jamkami zwyrodnieniowymi. **Obecne w grasicy aktywnej** u dzieci (A: „dopiero w inwolucyjnej" — FAŁSZ); narastają i powiększają się z wiekiem podczas inwolucji. Funkcja: **wydzielają TSLP (thymic stromal lymphopoietin)** — aktywuje dendrytyczne komórki mieloidalne → różnicowanie limfocytów T regulatorowych (Treg) — udział w **negatywnej selekcji** i tolerancji centralnej. Mogą być naciekane **limfocytami, eozynofilami, makrofagami** (B prawdziwe). Klucz autora E (B+C poprawne) — zgodnie z aktualnymi danymi. Klinika: ciałka Hassalla różnicują grasicę od chłoniaka grasicy w preparatach histologicznych.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-733','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q734 → HIST-03-025 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-025','HIST-03',
+'Co bierze udział w β-oksydacji?',
+'[{"id":"a","text":"Peroksysomy"},{"id":"b","text":"Błona mitochondrium"},{"id":"c","text":"Aparat Golgiego"},{"id":"d","text":"A i B"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'d',
+$E$[FLAGA MERYTORYCZNA] **β-oksydacja kwasów tłuszczowych** — cykliczny proces skracania łańcucha acylo-CoA o 2 węgle na cykl, dający acetylo-CoA, NADH, FADH2. Zachodzi w dwóch organellach: **MITOCHONDRIA** — w macierzy (matrix); długie kwasy (>14C) transportowane przez **czółenko karnitynowe** (CPT-1 na zewnętrznej błonie mitochondrialnej, CPT-2 na wewnętrznej) — stąd udział **błony mitochondrialnej** w transporcie; **PEROKSYSOMY** — β-oksydacja kwasów **bardzo długołańcuchowych (VLCFA, >22C)** i rozgałęzionych; produkty (średnio-długie acylo-CoA) przenoszone do mitochondrium. Klucz autora D (A+B) — peroksysomy + błona mitochondrium. Flaga: „błona mitochondrium" nieprecyzyjne (β-oksydacja w MATRIX, błona uczestniczy w transporcie CPT). Klinika: **choroba Zellwegera** — defekt peroksysomów, akumulacja VLCFA. Aparat Golgiego — modyfikacje potranslacyjne i sortowanie białek, NIE β-oksydacja.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-734','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q735 → HIST-03-026 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-026','HIST-03',
+'Cytochrom P450 jest związany przede wszystkim z:',
+'[{"id":"a","text":"Siateczką śródplazmatyczną gładką"},{"id":"b","text":"Matrix mitochondrium"},{"id":"c","text":"Błoną wewnętrzną mitochondrium"},{"id":"d","text":"Błoną zewnętrzną mitochondrium"},{"id":"e","text":"Peroksysomami"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] **Cytochrom P450 (CYP)** — nadrodzina enzymów hemowych katalizujących **monooksygenacje** (wprowadzanie O do substratu). Nazwa od absorpcji 450 nm po związaniu CO. Zlokalizowane głównie w **błonie siateczki śródplazmatycznej gładkiej (SER)** — szczególnie obficie w **hepatocytach** (detoksykacja, faza I metabolizmu ksenobiotyków i leków), w **korze nadnerczy** i **gonadach** (steroidogeneza — CYP11, CYP17, CYP19-aromataza), **enterocytach** (CYP3A4). Część CYPów w **wewnętrznej błonie mitochondrium**: CYP11A1 (desmolaza scc — cholesterol → pregnenolon), CYP11B1/B2 (kortyzol, aldosteron), CYP24/CYP27 (witamina D) — stąd flaga, ale „przede wszystkim" → SER. Klucz A poprawnie. Klinika: induktory CYP3A4 (ryfampicyna, ziele dziurawca) — przyspieszają metabolizm leków; inhibitory (sok grejpfrutowy) — zwalniają i zwiększają toksyczność.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-735','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;

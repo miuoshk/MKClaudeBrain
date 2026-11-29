@@ -1,0 +1,210 @@
+<!doctype html>
+<!--
+  Szablon startowy strony ZENIT (zenit.stomatologia, kierunek A „Zieleń”). Wytyczne: ../STRONY-WWW.md.
+  Ścieżki są względne do folderu Materialy marki/. W projekcie skopiuj tokens.css, font, logo i ryciny
+  do public/ i popraw ścieżki. Treść w [nawiasach] podmień na prawdziwą; liczb nie zmyślaj.
+  Inna marka: podmień logo (sekcja 1 wytycznych), formę zwracania się i role, reszta zostaje.
+-->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zenit.stomatologia · [gabinety stomatologiczne w …]</title>
+<meta name="description" content="[150–160 znaków: co, gdzie, dla kogo, z liczbą lub konkretem]">
+<meta name="theme-color" content="#173A2A">
+<link rel="icon" href="../../zenit/ikony/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../zenit/ikony/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="../../zenit/ikony/apple-touch-icon.png">
+<link rel="stylesheet" href="../../tokeny/tokens.css">
+<style>
+/* Font marki z plików lokalnych. W produkcji przekonwertuj na woff2 i dodaj <link rel="preload">. */
+@font-face{font-family:"Hanken Grotesk";src:url("../../font/HankenGrotesk-VariableFont_wght.ttf") format("truetype");font-weight:400 800;font-display:swap}
+
+/* Wartości wyłącznie z tokens.css. Lokalne zmienne niżej to tylko skróty do tokenów albo stałe układu z wytycznych. */
+:root{--wrap:1240px;--ease:cubic-bezier(.22,.61,.36,1);--sec-y:clamp(96px,12vw,168px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--zenit-butelka);color:var(--text-primary);font-family:var(--font-sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;font-synthesis:none}
+main{background:var(--surface-app)} /* tło main osobno od body: Safari barwi pasek kolorem body */
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--space-32)}
+@media (max-width:600px){.wrap{padding:0 20px}}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--zenit-kosc);color:var(--zenit-butelka);padding:10px 16px;border-radius:var(--radius-pelne);z-index:100}
+.skip:focus{left:16px}
+
+/* Typografia strony (STRONY-WWW.md, sekcja 4) */
+.label{margin:0 0 14px;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted)}
+.h-display{margin:0;font-size:clamp(44px,6.4vw,88px);line-height:.98;font-weight:800;letter-spacing:-.05em;text-wrap:balance}
+.h-sec{margin:0;font-size:clamp(34px,4.4vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.045em;text-wrap:balance}
+.h-3{margin:0;font-size:22px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
+.lead{font-size:clamp(18px,1.6vw,20px);line-height:1.5;color:var(--text-secondary);max-width:38em;text-wrap:pretty}
+.caption{font-size:13px;line-height:1.45;color:var(--text-muted)}
+
+/* Przyciski: pigułka 48 px, jeden pełny na ekran */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 var(--space-24);border-radius:var(--radius-pelne);border:1px solid transparent;font:700 16px/1 var(--font-sans);text-decoration:none;cursor:pointer;transition:background-color .18s var(--ease),color .18s var(--ease)}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--zenit-zielen);color:var(--zenit-krem)}
+.btn-primary:hover{background:var(--zenit-butelka)}
+.btn-krem{background:var(--zenit-krem);color:var(--zenit-butelka)}
+.btn-link{min-height:44px;padding:0 4px;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+
+/* Nawigacja: przyklejona, 72 px; nad ciemnym hero przezroczysta, nad jasnym kość 0,96 */
+.nav{position:sticky;top:0;z-index:50;height:72px;display:flex;align-items:center;background:var(--zenit-butelka);color:var(--zenit-krem)}
+.nav .wrap{display:flex;align-items:center;gap:var(--space-32);width:100%;max-width:1400px}
+.nav-logo img{height:32px;width:auto}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0 auto 0 var(--space-24);padding:0}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:var(--radius-pelne);text-decoration:none;font-weight:600;font-size:15px;opacity:.86}
+.nav ul a:hover{opacity:1}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px;margin-left:auto}
+@media (max-width:900px){.nav ul{display:none}}
+
+/* Hero, kierunek A: butelka, układ łukowy w kremie, numery gabinetów, półłuk zza krawędzi */
+.hero{position:relative;overflow:hidden;background:var(--zenit-butelka);color:var(--zenit-krem);padding:clamp(72px,10vw,128px) 0 clamp(88px,12vw,152px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:var(--space-48);align-items:center}
+.hero .lead{color:var(--zenit-porost);margin-top:var(--space-24)}
+.hero-cta{display:flex;gap:var(--space-16);align-items:center;flex-wrap:wrap;margin-top:var(--space-32)}
+.hero-mark{width:min(260px,60vw);justify-self:center}
+.hero-places{display:flex;gap:var(--space-24);margin-top:var(--space-48)}
+.hero-places img{height:56px;width:auto}
+.polluk{position:absolute;right:-6%;bottom:-38%;width:min(560px,60vw);opacity:.5;pointer-events:none}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-mark{display:none}}
+
+/* Sekcje */
+.sec{padding:var(--sec-y) 0;background:var(--surface-app)}
+.sec-alt{background:var(--surface-sunken)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--space-48);align-items:end;margin-bottom:var(--space-64)}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr;gap:20px}}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-16)}
+@media (max-width:860px){.tiles{grid-template-columns:1fr}}
+.tile{background:var(--surface-card);border:1px solid var(--border);border-radius:var(--radius-karta);padding:22px var(--space-24);display:flex;flex-direction:column;gap:10px}
+.tile p{font-size:15px;color:var(--text-secondary)}
+.tile-num{background:var(--zenit-bez)}
+.tile-num .val{font-size:32px;line-height:36px;font-weight:800}
+
+/* Rycina: kształt z pliku, kolor z tokenu (mech na jasnym, krem na ciemnym), bez widocznej krawędzi */
+.ryc{background:var(--zenit-mech);-webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat}
+.with-ryc{position:relative;overflow:hidden}
+.with-ryc .ryc{position:absolute;right:-60px;top:40px;width:340px;height:440px;opacity:.9;-webkit-mask-image:var(--src),radial-gradient(closest-side,#000 55%,transparent);mask-image:var(--src)}
+@media (max-width:860px){.with-ryc .ryc{display:none}}
+
+/* FAQ i stopka */
+.faq{max-width:860px}
+.faq details{border-top:1px solid var(--border);padding:var(--space-24) 0}
+.faq details:last-child{border-bottom:1px solid var(--border)}
+.faq summary{cursor:pointer;font-size:19px;font-weight:700;list-style:none;min-height:44px;display:flex;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin-top:var(--space-12);color:var(--text-secondary);max-width:62ch}
+.end{background:var(--zenit-butelka);color:var(--zenit-krem);padding:clamp(110px,14vw,180px) 0 72px}
+.end .lead{color:var(--zenit-porost);margin-top:var(--space-24)}
+.foot{margin-top:120px;padding-top:28px;border-top:1px solid #2A4A3A;display:flex;justify-content:space-between;gap:var(--space-24);flex-wrap:wrap;font-size:14px;color:var(--zenit-porost)}
+.foot a{color:var(--zenit-krem)}
+
+/* Wejście przy przewijaniu: raz, zanik + 12 px; bez ruchu przy prefers-reduced-motion */
+.reveal{opacity:0;translate:0 12px;transition:opacity .2s var(--ease),translate .2s var(--ease)}
+.reveal.in{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;translate:none;transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="nav-logo" href="/" aria-label="zenit.stomatologia, strona główna"><img src="../../zenit/logo/poziomy/zenit-poziomy-krem.svg" alt="zenit.stomatologia"></a>
+    <nav aria-label="Główna"><ul>
+      <li><a href="#gabinety">Gabinety</a></li>
+      <li><a href="#leczenie">Leczenie</a></li>
+      <li><a href="#pytania">Pytania</a></li>
+    </ul></nav>
+    <a class="btn btn-krem" href="#rezerwacja">Umów wizytę</a>
+  </div>
+</header>
+
+<main id="tresc">
+  <section class="hero" aria-labelledby="h1">
+    <img class="polluk" src="../../zenit/motyw-polluk/polluk-prawy-las.svg" alt="" aria-hidden="true">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label" style="color:var(--zenit-porost)">[Miasto] · dwa gabinety</p>
+        <h1 class="h-display" id="h1">[Jedno zdanie z konkretem o tym, co dostaje pacjent]</h1>
+        <p class="lead">[1–2 zdania: dla kogo, gdzie, czym się różnicie. Liczby, które da się sprawdzić.]</p>
+        <div class="hero-cta">
+          <a class="btn btn-krem" href="#rezerwacja">Umów wizytę
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="btn-link" href="#gabinety">Zobacz gabinety</a>
+        </div>
+        <div class="hero-places">
+          <img src="../../zenit/numery-gabinetow/gabinet-01-nowodworska-tlo-ciemne.svg" alt="01 Nowodworska">
+          <img src="../../zenit/numery-gabinetow/gabinet-02-bialowieska-tlo-ciemne.svg" alt="02 Białowieska">
+        </div>
+      </div>
+      <img class="hero-mark" src="../../zenit/logo/lukowy/zenit-lukowy-krem.svg" alt="" aria-hidden="true">
+    </div>
+  </section>
+
+  <section class="sec with-ryc" id="gabinety" aria-labelledby="h-gab">
+    <div class="ryc" style="--src:url(../../ryciny-kohler/svg/szalwia.svg)" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><p class="label">Gabinety</p><h2 class="h-sec" id="h-gab">[Tytuł z konkretem, np. liczba foteli lub godziny]</h2></div>
+        <p class="lead">[Lead: 1–2 zdania. Na stronie zwracamy się na Ty.]</p>
+      </div>
+      <div class="tiles reveal">
+        <article class="tile"><h3 class="h-3">01 Nowodworska</h3><p>[adres, godziny w formacie 8:00–20:00, telefon]</p></article>
+        <article class="tile"><h3 class="h-3">02 Białowieska</h3><p>[adres, godziny, telefon]</p></article>
+        <article class="tile tile-num"><p class="label" style="margin:0">[Etykieta liczby]</p><p class="val num">[0]</p><p>[jedna linia kontekstu]</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="leczenie" aria-labelledby="h-lecz">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><p class="label">Leczenie</p><h2 class="h-sec" id="h-lecz">[Tytuł sekcji]</h2></div>
+        <p class="lead">[Lead. Słownik: gabinet, lekarz dentysta, higienizacja, leczenie kanałowe, plan leczenia, wizyta, pacjent.]</p>
+      </div>
+      <div class="tiles reveal">
+        <article class="tile"><h3 class="h-3">Przegląd i plan leczenia</h3><p>[opis, cena wprost: 1 234,50 zł]</p></article>
+        <article class="tile"><h3 class="h-3">Higienizacja</h3><p>[opis, cena]</p></article>
+        <article class="tile"><h3 class="h-3">Leczenie kanałowe</h3><p>[opis, cena]</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pytania" aria-labelledby="h-faq">
+    <div class="wrap">
+      <p class="label">Pytania</p>
+      <h2 class="h-sec" id="h-faq" style="margin-bottom:40px">Najczęstsze pytania</h2>
+      <div class="faq">
+        <details><summary>[Pytanie pacjenta]</summary><p>[Odpowiedź w 1–3 zdaniach, konkretna.]</p></details>
+        <details><summary>[Pytanie pacjenta]</summary><p>[Odpowiedź.]</p></details>
+        <details><summary>[Pytanie pacjenta]</summary><p>[Odpowiedź.]</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="end" id="rezerwacja" aria-labelledby="h-end">
+    <div class="wrap">
+      <h2 class="h-display" id="h-end" style="font-size:clamp(42px,5.6vw,80px)">[Zdanie zapraszające do wizyty]</h2>
+      <p class="lead">[Rezerwacja w najwyżej 4 krokach; cena i czas wizyty widoczne przed potwierdzeniem.]</p>
+      <div class="hero-cta"><a class="btn btn-krem" href="/rezerwacja">Umów wizytę</a></div>
+      <footer class="foot">
+        <img src="../../zenit/logo/poziomy/zenit-poziomy-krem.svg" alt="zenit.stomatologia" style="height:28px;width:auto">
+        <span>[Firma, NIP]</span>
+        <span><a href="/regulamin">Regulamin</a> · <a href="/polityka-prywatnosci">Polityka prywatności</a></span>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<script>
+// Wejście sekcji przy przewijaniu: raz, bez biblioteki.
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>

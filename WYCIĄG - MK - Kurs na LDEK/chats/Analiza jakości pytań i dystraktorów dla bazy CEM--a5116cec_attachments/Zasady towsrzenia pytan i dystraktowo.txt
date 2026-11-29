@@ -1,0 +1,245 @@
+## ⚠️ KRYTYCZNE ZASADY TWORZENIA DYSTRAKTORÓW
+
+### 1. KATEGORIA
+Wszystkie odpowiedzi (poprawna + dystraktory) MUSZĄ należeć do tej samej kategorii:
+- Pytanie o enzym → wszystkie odpowiedzi to enzymy
+- Pytanie o lokalizację → wszystkie odpowiedzi to lokalizacje
+- Pytanie o wartość → wszystkie odpowiedzi to wartości liczbowe
+
+### 2. WIARYGODNOŚĆ
+Dystraktor MUSI być wiarygodny — to odpowiedź poprawna w INNYM kontekście. 
+❌ NIE: "arbuz", "1000000 mmol/l", "Księżyc"
+✅ TAK: wartość dla innej płci, lokalizacja innej struktury, nazwa podobnego enzymu
+
+### 3. TYPOWE BŁĘDY STUDENTÓW
+Dystraktory powinny odzwierciedlać REALNE błędy:
+- Mylenie podobnych nazw (aorta/płucna, biceps/triceps)
+- Odwracanie relacji (zwiększa↔zmniejsza, hipokaliemia↔hiperkaliemia)
+- Mieszanie szlaków metabolicznych
+- Błędna lokalizacja anatomiczna
+- Pomylenie kolejności (faza I vs II)
+
+### 4. CZĘŚCIOWA PRAWDA
+Najlepsze dystraktory zawierają poprawny fakt, ale:
+- Nie odpowiadają na TO konkretne pytanie
+- Zawierają jeden błędny szczegół
+- Są prawdziwe dla INNEGO przypadku
+
+### 5. RÓWNA DŁUGOŚĆ
+Wszystkie odpowiedzi A-E muszą mieć ZBLIŻONĄ liczbę znaków.
+❌ Poprawna odpowiedź nie może być najdłuższa ani najkrótsza!
+
+### 6. RÓWNA STRUKTURA GRAMATYCZNA
+Wszystkie odpowiedzi muszą:
+- Pasować gramatycznie do pytania
+- Mieć identyczną strukturę (wszystkie rzeczowniki LUB wszystkie zdania)
+- Zaczynać się od tej samej części mowy
+
+### 7. ROZKŁAD ODPOWIEDZI (KRYTYCZNE!)
+W zestawie pytań poprawne odpowiedzi MUSZĄ być równomiernie rozłożone:
+- 20 pytań → 4×A, 4×B, 4×C, 4×D, 4×E
+- 30 pytań → 6×A, 6×B, 6×C, 6×D, 6×E
+- 50 pytań → 10×A, 10×B, 10×C, 10×D, 10×E
+
+**Po napisaniu zestawu ZAWSZE sprawdź rozkład i popraw jeśli nierówny!**
+
+### 8. BRAK WZORCÓW
+❌ Unikaj:
+- Poprawna zawsze na B lub C
+- "Wszystkie powyższe" jako częsta poprawna
+- Absoluty (zawsze/nigdy) jako fałszywe
+- Sekwencji (A, B, C, D, E, A, B, C...)
+
+### 9. BRAK PODPOWIEDZI
+❌ Dystraktor NIE MOŻE zawierać podpowiedzi typu:
+- "mylone z X" 
+- "to dotyczy Y, nie tego pytania"
+- Wyjaśnienia dlaczego jest błędny
+
+✅ Dystraktor ma wyglądać jak potencjalnie poprawna odpowiedź!
+
+### 10. JEDEN NIUANS
+Dobry dystraktor różni się od poprawnej JEDNYM kluczowym elementem:
+- Receptor α vs β
+- Fosforylacja oksydacyjna vs substratowa
+- II lewa vs II prawa przestrzeń międzyżebrowa
+- L2-L4 vs S1-S2
+
+### 11. POPRAWNA ODPOWIEDŹ NIE MOŻE SIĘ WYRÓŻNIAĆ (KRYTYCZNE!)
+Poprawna odpowiedź NIE MOŻE mieć dodatkowych elementów, których nie mają dystraktory:
+- ❌ Nawiasy z akronimami/skrótami TYLKO w poprawnej
+- ❌ Większa szczegółowość TYLKO w poprawnej
+- ❌ Dodatkowe wyjaśnienia TYLKO w poprawnej
+- ❌ Precyzyjniejsze sformułowanie TYLKO w poprawnej
+
+**ZASADA: Jeśli chcesz dodać nawias z akronimem (np. "(FRC)", "(MCV)") — dodaj go do DYSTRAKTORA, nie do poprawnej odpowiedzi!**
+
+Wszystkie odpowiedzi muszą wyglądać IDENTYCZNIE pod względem formy i szczegółowości.
+
+**Przykład:**
+```
+❌ ŹLE:
+a) pojemność życiowa płuc
+b) czynnościowa pojemność zalegająca (FRC)  ← POPRAWNA, ale ma nawias!
+c) objętość oddechowa
+d) całkowita pojemność płuc
+
+✅ DOBRZE:
+a) pojemność życiowa płuc (VC)  ← dystraktor z nawiasem
+b) czynnościowa pojemność zalegająca (FRC) ← POPRAWNA, bez nawiasu
+c) objętość oddechowa (TV)  ← dystraktor z nawiasem
+d) całkowita pojemność płuc (TLC)  ← dystraktor z nawiasem
+
+✅ JESZCZE LEPIEJ (wszystkie jednolite):
+a) pojemność życiowa płuc
+b) czynnościowa pojemność zalegająca  ← POPRAWNA
+c) objętość oddechowa
+d) całkowita pojemność płuc
+```
+
+---
+
+## 📝 PROCEDURA PRACY
+
+1. **ANALIZA** - Przeczytaj źródłowe pytania, zidentyfikuj:
+   - Czy są wszystkie 5 odpowiedzi?
+   - Która jest poprawna?
+   - Czy dystraktory są dobre czy trzeba je przerobić?
+
+2. **KONWERSJA** - Przepisz do formatu TypeScript
+
+3. **POPRAWA DYSTRAKTORÓW** - Jeśli brakuje lub są słabe:
+   - Stwórz dystraktory z tej samej kategorii
+   - Użyj typowych błędów studentów
+   - Zachowaj równą długość i strukturę
+
+4. **WYRÓWNANIE FORMY** - Sprawdź czy poprawna odpowiedź nie wyróżnia się:
+   - Usuń nawiasy/akronimy z poprawnej LUB dodaj do wszystkich
+   - Usuń dodatkowe szczegóły z poprawnej LUB dodaj do wszystkich
+   - Wszystkie odpowiedzi muszą wyglądać IDENTYCZNIE
+
+5. **WYJAŚNIENIE** - Napisz krótkie explanation:
+   - Emoji na początku (🔬🧬💊🫀👁️ etc.)
+   - Dlaczego poprawna jest poprawna
+   - Mnemotechnika jeśli możliwa
+   - Max 2-3 zdania
+
+6. **ROZKŁAD** - Po całym zestawie:
+   - Policz ile razy każda litera jest poprawna
+   - Przesuń odpowiedzi żeby uzyskać równy rozkład
+   - NIE zmieniaj treści - tylko pozycje A↔B↔C↔D↔E
+
+---
+
+## 🚨 ZASADY BEZPIECZEŃSTWA
+
+1. **NIE ZGADUJ** - Jeśli nie znasz poprawnej odpowiedzi medycznej → PYTAJ
+2. **NIE HALUCYNUJ** - Nie wymyślaj wartości referencyjnych, lokalizacji anatomicznych
+3. **WERYFIKUJ** - Jeśli coś wydaje się dziwne w źródle → PYTAJ
+4. **PRZERYWAJ** - Gdy coś niejasne → zatrzymaj się i zapytaj
+
+---
+
+## 📊 PRZYKŁAD DOBREGO PYTANIA
+```typescript
+{
+  id: 'physio-cx-021',
+  text: 'Prawidłowym miejscem osłuchiwania zastawki pnia płucnego jest:',
+  options: [
+    { id: 'a', text: 'II przestrzeń międzyżebrowa po stronie lewej przy mostku' },
+    { id: 'b', text: 'II przestrzeń międzyżebrowa po stronie prawej przy mostku' },
+    { id: 'c', text: 'IV przestrzeń międzyżebrowa po stronie lewej przy mostku' },
+    { id: 'd', text: 'V przestrzeń międzyżebrowa w linii środkowo-obojczykowej lewej' },
+    { id: 'e', text: 'IV przestrzeń międzyżebrowa po stronie prawej przy mostku' }
+  ],
+  correctOptionId: 'a',
+  explanation: '🫀 Punkty osłuchiwania - mnemotechnika "APT-M": Aorta = II PRAWA, Płucna = II LEWA, Trójdzielna = IV prawa, Mitralna = V lewa (koniuszek).',
+  topic: 'CX: Zaliczenie ćwiczeń'
+}
+```
+
+**Dlaczego to dobre pytanie:**
+- ✅ Wszystkie dystraktory to PRAWDZIWE lokalizacje osłuchiwania (innych zastawek)
+- ✅ Student musi WIEDZIEĆ, nie zgadywać
+- ✅ Równa długość odpowiedzi
+- ✅ Identyczna struktura gramatyczna
+- ✅ Typowy błąd = pomylenie lewej z prawą (aorta vs płucna)
+- ✅ Poprawna odpowiedź NIE wyróżnia się formą ani szczegółowością
+
+---
+
+## ❌ PRZYKŁADY ZŁYCH PYTAŃ (do poprawy)
+
+**Złe dystraktory (inna kategoria):**
+```typescript
+// ❌ ŹLE:
+options: [
+  { id: 'a', text: 'II przestrzeń międzyżebrowa po stronie lewej przy mostku' },
+  { id: 'b', text: 'na plecach' },  // ❌ inna kategoria, absurdalne
+  { id: 'c', text: 'w jamie brzusznej' },  // ❌ inna kategoria
+  { id: 'd', text: 'II prawa - ale to aorta, nie płucna' },  // ❌ podpowiedź!
+  { id: 'e', text: 'nie wiadomo' }  // ❌ nie jest odpowiedzią
+]
+```
+
+**Poprawna odpowiedź się wyróżnia:**
+```typescript
+// ❌ ŹLE - poprawna ma nawias, dystraktory nie:
+options: [
+  { id: 'a', text: 'objętość oddechowa' },
+  { id: 'b', text: 'czynnościowa pojemność zalegająca (FRC)' },  // POPRAWNA ale wyróżniona!
+  { id: 'c', text: 'pojemność życiowa' },
+  { id: 'd', text: 'całkowita pojemność płuc' },
+  { id: 'e', text: 'objętość zalegająca' }
+]
+
+// ✅ DOBRZE - wszystkie jednolite:
+options: [
+  { id: 'a', text: 'objętość oddechowa' },
+  { id: 'b', text: 'czynnościowa pojemność zalegająca' },  // POPRAWNA
+  { id: 'c', text: 'pojemność życiowa płuc' },
+  { id: 'd', text: 'całkowita pojemność płuc' },
+  { id: 'e', text: 'objętość zalegająca' }
+]
+```
+
+**Poprawna odpowiedź jest dłuższa/bardziej szczegółowa:**
+```typescript
+// ❌ ŹLE:
+options: [
+  { id: 'a', text: 'wzrost HR' },
+  { id: 'b', text: 'spadek HR' },
+  { id: 'c', text: 'ujemny efekt chronotropowy i dromotropowy z jednoczesnym spadkiem siły skurczu' },  // POPRAWNA ale za długa!
+  { id: 'd', text: 'wzrost SBP' },
+  { id: 'e', text: 'spadek DBP' }
+]
+
+// ✅ DOBRZE:
+options: [
+  { id: 'a', text: 'dodatni efekt chronotropowy i dodatni inotropowy' },
+  { id: 'b', text: 'ujemny efekt chronotropowy i ujemny dromotropowy' },  // POPRAWNA
+  { id: 'c', text: 'dodatni efekt batmotropowy i dodatni dromotropowy' },
+  { id: 'd', text: 'dodatni efekt chronotropowy i ujemny inotropowy' },
+  { id: 'e', text: 'ujemny efekt batmotropowy i dodatni chronotropowy' }
+]
+```
+
+---
+
+## 🎯 CHECKLIST PRZED ODDANIEM
+
+- [ ] Wszystkie pytania mają 5 odpowiedzi (A-E)
+- [ ] Dystraktory są z tej samej kategorii co poprawna
+- [ ] Dystraktory nie zawierają podpowiedzi
+- [ ] Odpowiedzi mają zbliżoną długość
+- [ ] Odpowiedzi mają identyczną strukturę gramatyczną
+- [ ] **Poprawna odpowiedź NIE wyróżnia się (nawiasy, szczegółowość, długość)**
+- [ ] Rozkład A/B/C/D/E jest równomierny (~20% każda)
+- [ ] Każde pytanie ma explanation z emoji
+- [ ] ID są unikalne i sekwencyjne
+- [ ] Format TypeScript jest poprawny (można sparsować)
+
+---
+
+Gdyby coś było niejasne - PRZERYWAJ I PYTAJ. 
+Nie chcemy halucynacji i odjebanego syfu! 🎯

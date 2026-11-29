@@ -1,0 +1,157 @@
+Nie mam dostępu do Twojego projektu Supabase (brak połączenia z Twoją bazą), więc punktów 1 i 2 nie wykonam za Ciebie — wyniki SELECT musisz uruchomić w SQL Editorze u siebie. Poniżej jest diagnoza z kodu i schematu w repozytorium.
+
+1. SELECT count(*) FROM questions WHERE id LIKE 'osce-q-%';
+Nie mogę tego uruchomić. Po uruchomieniu u Ciebie:
+
+0 → albo INSERT faktycznie nie zapisał wierszy (błąd transakcji / inna baza / inny projekt), albo ID nie pasują do wzorca osce-q-%.
+> 0 → wiersze są w tabeli; wtedy szukaj problemu w powiązaniach (topic_id, is_active) albo w RLS / sesji.
+2. Schemat questions (z repozytorium)
+Z supabase-schema.sql i migracji OSCE:
+
+Kolumna	Uwagi
+id
+TEXT PK
+topic_id
+TEXT, FK → topics(id), NOT NULL w sensie biznesowym dla treści
+text
+NOT NULL
+options
+JSONB NOT NULL
+correct_option_id
+NOT NULL
+explanation
+NOT NULL
+difficulty
+domyślnie 'srednie'
+is_active
+BOOLEAN, domyślnie true
+question_type
+NOT NULL, domyślnie 'single_choice'
+timer_seconds, correct_order, learning_outcome, hotspots, drill_questions, identify_mode
+opcjonalne (OSCE)
+created_at
+domyślnie NOW()
+Nie ma kolumny subject_id na questions — przedmiot jest po topics.subject_id.
+
+Wymagane pola w INSERT muszą spełniać NOT NULL; brak któregoś z nich powinien dać błąd przy INSERT (chyba że używasz innego schematu niż ten plik).
+
+Pełna definicja w repozytorium:
+
+
+supabase-schema.sql
+Lines 83-103
+CREATE TABLE questions (
+  id TEXT PRIMARY KEY,
+  topic_id TEXT REFERENCES topics(id) ON DELETE CASCADE,
+  text TEXT NOT NULL,
+  options JSONB NOT NULL,
+  correct_option_id TEXT NOT NULL,
+  explanation TEXT NOT NULL,
+  difficulty TEXT DEFAULT 'srednie',
+  source_exam TEXT,
+  source_code TEXT,
+  image_url TEXT,
+  is_active BOOLEAN DEFAULT true,
+  question_type TEXT NOT NULL DEFAULT 'single_choice',
+  timer_seconds INTEGER,
+  correct_order JSONB,
+  learning_outcome TEXT,
+  hotspots JSONB,
+  drill_questions JSONB,
+  identify_mode TEXT,
+  created_at TIMESTAMPTZ DEFAULT NOW()
+);
+Twoje zapytanie do information_schema nadal warto uruchomić — jeśli w produkcji doszły kolumny spoza tego pliku, zobaczysz różnicę.
+
+3. Renderowanie: stacja /osce/[stationId]
+Pobieranie tematów i „liczby pytań”
+
+loadOsceStation robi dwa zapytania równolegle:
+subjects: id, filtr id = stationId oraz product = 'osce'.
+topics: id, subject_id, name, display_order, question_count z subject_id = stationId.
+
+loadOsceStation.ts
+Lines 12-25
+    const [subjectResult, topicsResult] = await Promise.all([
+      supabase
+        .from("subjects")
+        .select(
+          "id, name, short_name, display_order, exam_day, exam_tasks, product",
+        )
+        .eq("id", stationId)
+        .eq("product", "osce")
+        .maybeSingle(),
+      supabase
+        .from("topics")
+        .select("id, subject_id, name, display_order, question_count")
+        .eq("subject_id", stationId)
+        .order("display_order", { ascending: true }),
+    ]);
+Liczba pytań na karcie tematu to topics.question_count (kolumna w tabeli topics), nie COUNT(*) z questions. Nowe INSERT-y do questions nie aktualizują tej kolumny automatycznie — jest skrypt scripts/sync-topic-question-counts.sql, który ją synchronizuje z faktyczną liczbą aktywnych pytań.
+
+
+loadOsceStation.ts
+Lines 66-72
+    const topics: OsceTopic[] = (topicRows ?? []).map((row) => ({
+      id: row.id as string,
+      subject_id: row.subject_id as string,
+      name: row.name as string,
+      display_order: row.display_order ?? 0,
+      question_count: row.question_count ?? 0,
+    }));
+Filtry na liście tematów: brak filtra po question_type / roku / produkcie — tylko subject_id stacji i kolejność.
+
+3c. Strona tematu — skąd pytania i kiedy „Brak aktywnych pytań”
+loadTopicSessionData + warunek w page.tsx:
+
+
+loadTopicSessionData.ts
+Lines 45-49
+      supabase
+        .from("questions")
+        .select(OSCE_QUESTIONS_COLUMNS)
+        .eq("topic_id", topicId)
+        .eq("is_active", true),
+Filtry w kodzie: tylko topic_id dokładnie jak w URL oraz is_active = true. Brak filtra po question_type, produkcie, roku.
+
+Jeśli questions.length === 0, użytkownik widzi komunikat „Brak aktywnych pytań w tym temacie” i nie montuje się TopicSession (sesja tworzona jest tylko gdy są pytania):
+
+
+page.tsx
+Lines 64-66
+  let sessionId: string | null = null;
+  if (sessionData.questions.length > 0) {
+    const created = await createOsceTopicSession({
+4. Dokładne „query”, które wykonuje strona OSCE dla pytań w topiku
+To jest PostgREST (Supabase JS), nie surowy SQL. Równoważna idea:
+
+Tabela: questions
+Kolumny: stała OSCE_QUESTIONS_COLUMNS:
+
+osceQuestionsSelect.ts
+Lines 1-3
+/** Wspólna lista kolumn `questions` dla OSCE (bez kolumny `extra`). */
+export const OSCE_QUESTIONS_COLUMNS =
+  "id, text, options, correct_option_id, explanation, difficulty, image_url, is_active, question_type, timer_seconds, correct_order, learning_outcome, hotspots, drill_questions, identify_mode";
+Predykaty: topic_id = :topicId oraz is_active = true.
+Odpowiednik SQL:
+
+SELECT
+  id, text, options, correct_option_id, explanation, difficulty, image_url, is_active,
+  question_type, timer_seconds, correct_order, learning_outcome, hotspots, drill_questions, identify_mode
+FROM questions
+WHERE topic_id = '<topicId z URL>'
+  AND is_active IS TRUE;
+(Uwaga: jeśli w bazie jest kolumna extra lub inne pola wymagane przez mapper — select ich nie pobiera, ale to nie usuwa wierszy, tylko może wpływać na mapowanie.)
+
+Dodatkowe hipotezy (poza INSERT-em)
+topic_id w INSERT musi być identyczny z topics.id dla danej stacji (subject_id w topics = stationId z URL). Literówka w ID tematu → 0 wierszy w zapytaniu aplikacji.
+is_active — jeśli false lub problem z wartością, .eq("is_active", true) wytnie wiersz.
+RLS w supabase-schema.sql: polityka SELECT na questions jest dla roli authenticated. Jeśli klient serwerowy nie ma zalogowanego użytkownika, SELECT może zwracać 0 wierszy mimo że w SQL Editorze (jako superuser) widzisz dane.
+
+supabase-schema.sql
+Lines 297-298
+CREATE POLICY "Authenticated can read questions"
+  ON questions FOR SELECT TO authenticated USING (true);
+Liczba na liście stacji (topics.question_count) może być 0 mimo realnych pytań, dopóki nie zsynchronizujesz kolumny (skrypt sync-topic-question-counts.sql).
+Podsumowanie: Z kodu wynika, że „nie widać pytań” przy istniejących wierszach w questions najczęściej oznacza: zły topic_id, is_active ≠ true, RLS bez sesji authenticated, albo patrzysz na stary question_count na liście tematów. Wyniki Twoich dwóch zapytań z punktów 1–2 w Supabase pozwolą to jednoznacznie rozstrzygnąć; ja ich wykonać nie mogę.

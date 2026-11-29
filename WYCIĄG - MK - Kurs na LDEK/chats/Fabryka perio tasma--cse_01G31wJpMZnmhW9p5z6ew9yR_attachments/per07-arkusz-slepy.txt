@@ -1,0 +1,365 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER07-001
+
+Oceń poprawność stwierdzeń dotyczących poziomów profilaktyki chorób przyzębia:
+
+1) Grupę docelową profilaktyki pierwszorzędowej stanowią osoby z wczesnymi objawami choroby przyzębia.
+2) Celem profilaktyki trzeciorzędowej jest utrzymanie wyników leczenia i zapobieganie nawrotom.
+3) Każdy kolejny poziom profilaktyki pomija działania realizowane na poziomie niższym.
+4) W fazie aktywnego leczenia opiekę nad pacjentem przez większość czasu sprawuje higienistka stomatologiczna.
+5) W profilaktyce pierwszorzędowej i trzeciorzędowej przeważająca rola przypada higienistom stomatologicznym.
+
+A. 1 i 5
+B. 2 i 5
+C. 2, 3, 4 i 5
+D. tylko 1
+E. 4 i 5
+
+### PER07-002
+
+Które działanie odpowiada istocie profilaktyki drugorzędowej chorób przyzębia?
+
+A. okresowe badania stanu przyzębia w populacji osób zdrowych, aby nie dopuścić do wystąpienia choroby
+B. działania profilaktyczne prowadzone w ramach fazy podtrzymującej leczenia zapalenia przyzębia
+C. minimalizowanie ujemnych skutków choroby u osób leczonych z powodu zapalenia przyzębia
+D. promocja zdrowia adresowana do populacji niedotkniętej jeszcze chorobą przyzębia
+E. jak najwcześniejsze wykrycie choroby u osób z wczesnymi objawami i hamowanie jej postępu
+
+### PER07-003
+
+Oceń poprawność stwierdzeń dotyczących motywowania pacjenta i wybarwiania płytki nazębnej:
+
+1) Wybarwienie złogów pozwala zindywidualizować instruktaż higieny do miejsc zalegania płytki.
+2) Osobom dopiero opanowującym zabiegi higienizacyjne zaleca się wybarwianie płytki dwa razy w tygodniu.
+3) Dobór metod motywowania powinien pozostawać niezależny od wieku i zdolności poznawczych pacjenta.
+4) Do zadań lekarza w zakresie motywacji należy zachęcanie do zerwania z nałogiem tytoniowym.
+5) O profesjonalnym wybarwieniu złogów w gabinecie decyduje pacjent samodzielnie.
+
+A. 1, 2 i 4
+B. tylko 2
+C. 2, 4 i 5
+D. 1, 2, 3 i 5
+E. 1, 4 i 5
+
+### PER07-004
+
+Pacjentka 58-letnia z mostem w odcinku bocznym, szyną unieruchamiającą zęby przednie i ograniczoną sprawnością manualną zgłasza się na wizytę higienizacyjną. Ostateczny zindywidualizowany instruktaż higieny powinien zostać przeprowadzony:
+
+A. już na etapie wstępnej rozmowy, jeszcze przed oceną warunków w jamie ustnej
+B. po wykonaniu skalingu i wypolerowaniu powierzchni stycznych zębów
+C. dopiero na wizycie kontrolnej, jako tak zwany reinstruktaż higieny
+D. równolegle z zabiegiem profesjonalnego usuwania złogów nazębnych
+E. po dokładnym zbadaniu warunków w jamie ustnej i ocenie higieny
+
+### PER07-005
+
+Wskaż prawidłowe zestawienie rodzaju szczotki do zębów ze średnicą jej włosia:
+
+A. szczotka miękka o średnicy włosia 0,07–0,15 mm
+B. szczotka ultramiękka o średnicy włosia 0,15–0,18 mm
+C. szczotka miękka o średnicy włosia 0,18–0,23 mm
+D. szczotka średnio-twarda o średnicy włosia 0,23–0,28 mm
+E. szczotka twarda o średnicy włosia 0,23–0,28 mm
+
+### PER07-006
+
+Który rodzaj szczotki do zębów należy zalecić pacjentowi bezpośrednio po zabiegu implantologicznym?
+
+A. szczotkę średnio-twardą, przeznaczoną do codziennej higieny
+B. szczotkę ultramiękką o średnicy włosia 0,07–0,15 mm
+C. szczotkę miękką, wymaganą przy technice szczotkowania Bassa
+D. szczotkę twardą o średnicy włosia 0,23–0,28 mm
+E. szczotkę soniczną o częstotliwości 60 000 ruchów na minutę
+
+### PER07-007
+
+Rozmiar główki szczoteczki dobiera się tak, aby zapewnić dotarcie do powierzchni trudno dostępnych, w tym w miejscach załamania łuku zębowego; przyjmowana dla pacjenta dorosłego wartość graniczna długości główki oraz odpowiadający jej zakres obejmowanych zębów to:
+
+A. 1,5 cm i nie więcej niż jeden ząb
+B. 2,5 cm i nie więcej niż 2–3 zęby
+C. 3,0 cm i nie więcej niż 3–4 zęby
+D. 3,5 cm i nie więcej niż 4–5 zębów
+E. 4,0 cm i nie więcej niż 5–6 zębów
+
+### PER07-008
+
+Pacjent 34-letni z zapaleniem dziąseł, użytkujący stały aparat ortodontyczny, pyta, jak długo i jak często powinien szczotkować zęby. Prawidłowa odpowiedź to:
+
+A. co najmniej 1 minutę, dwa razy dziennie, a przy aparacie stałym rzadziej
+B. co najmniej 1 minutę, dwa razy dziennie, a przy aparacie stałym częściej
+C. co najmniej 2 minuty, dwa razy dziennie, a przy aparacie stałym częściej
+D. co najmniej 2 minuty, raz dziennie, a przy aparacie stałym dwa razy dziennie
+E. co najmniej 3 minuty, trzy razy dziennie, niezależnie od obecności aparatu
+
+### PER07-009
+
+Oceń poprawność stwierdzeń dotyczących elektrycznych szczotek do zębów:
+
+1) Szczotki emitujące dźwięk w zakresie pozasłyszalnym określa się mianem sonicznych.
+2) Szczotki elektryczne powstały w latach 60. XX wieku jako pomoc dla osób o ograniczonej sprawności manualnej.
+3) Szczotki oscylacyjno-rotacyjno-wibracyjne redukują krwawienie dziąseł skuteczniej niż ręczne i soniczne.
+4) Podstawą działania szczotki sonicznej pozostaje mechaniczny wpływ włosków na płytkę nazębną.
+5) Powstawanie fali płynów i mikropęcherzyków decyduje o skuteczności usuwania płytki nazębnej.
+
+A. 2 i 4
+B. 1, 3 i 4
+C. 3 i 4
+D. 2 i 3
+E. 2, 3, 4 i 5
+
+### PER07-010
+
+Oceń poprawność stwierdzeń dotyczących metody szczotkowania Bassa:
+
+1) Wymaga użycia miękkiej, wielopęczkowej szczotki o równej długości włókien.
+2) Włosie ustawia się pod kątem 90° na granicy dziąsła i zęba.
+3) Włosie kieruje się w stronę powierzchni żującej oczyszczanego zęba.
+4) Metodę zaleca się przede wszystkim dzieciom i osobom niepełnosprawnym.
+5) Cykl drobnych ruchów wibrujących powtarza się w każdym miejscu 4–5 razy.
+
+A. 1 i 5
+B. 1 i 2
+C. 3 i 5
+D. 1, 3 i 4
+E. 1, 2, 3 i 5
+
+### PER07-011
+
+Oceń poprawność stwierdzeń dotyczących nici dentystycznych i higieny przestrzeni międzyzębowych:
+
+1) Prawidłowo wykonywane szczotkowanie zapewnia wystarczające oczyszczenie powierzchni międzyzębowych.
+2) Nić czarna nie pozwala rozpoznać krwawienia z dziąseł, uwidacznia natomiast usuniętą płytkę.
+3) Nici pęczniejące pod wpływem wilgoci zwiększają swoją powierzchnię działania.
+4) Do nitkowania odcina się kawałek nici o długości 40–50 cm.
+5) Nici specjalne mają sztywny fragment na obu końcach odcinka roboczego.
+
+A. 2, 3, 4 i 5
+B. tylko 2
+C. 2, 3 i 4
+D. 1, 2 i 4
+E. 1, 4 i 5
+
+### PER07-012
+
+Podczas nitkowania, po wprowadzeniu nici pomiędzy zęby aż do szczeliny dziąsłowej, kolejne czynności wykonuje się w porządku:
+
+A. zagięcie nici w kształcie litery C, zmiana zużytego odcinka nici, wyprowadzenie nici z przestrzeni
+B. wyprowadzenie nici z przestrzeni, zagięcie nici w kształcie litery C, zmiana zużytego odcinka nici
+C. zagięcie nici w kształcie litery C, wyprowadzenie nici z przestrzeni, zmiana zużytego odcinka nici
+D. zmiana zużytego odcinka nici, zagięcie nici w kształcie litery C, wyprowadzenie nici z przestrzeni
+E. wyprowadzenie nici z przestrzeni, zmiana zużytego odcinka nici, zagięcie nici w kształcie litery C
+
+### PER07-013
+
+Oceń poprawność stwierdzeń dotyczących chlorheksydyny stosowanej w jamie ustnej:
+
+1) Jej działanie przeciwbakteryjne utrzymuje się przez 7–8 godzin po zastosowaniu.
+2) Działa silniej na bakterie Gram-ujemne niż na Gram-dodatnie.
+3) Skuteczne stężenie w roztworze do płukania wynosi 0,12–0,2%.
+4) Jej stosowanie prowadzi do powstawania opornych szczepów bakteryjnych.
+5) Płukanki w stężeniu terapeutycznym zaleca się stosować przewlekle, przez kilka miesięcy.
+
+A. 1 i 4
+B. 1, 3, 4 i 5
+C. 1, 4 i 5
+D. 2 i 3
+E. 1 i 3
+
+### PER07-014
+
+Wskaż stwierdzenie, które nie jest prawdziwe w odniesieniu do szczoteczki międzyzębowej:
+
+A. wprowadza się ją swobodnie, bez kontaktu z powierzchnią zęba
+B. produkowana jest w kształtach cylindrycznych oraz stożkowatych i w różnych rozmiarach
+C. ruch szczoteczki prowadzi się w kierunku przedsionek–jama ustna lub odwrotnie
+D. można ją dodatkowo zanurzyć w żelu zawierającym chlorheksydynę
+E. jest najskuteczniejsza przy odsłonięciu korzeni w okolicy furkacji zębów
+
+### PER07-015
+
+Pacjentka 41-letnia z cienkim biotypem dziąsła i mnogimi recesjami, bez kieszonek przyzębnych, wymaga zmiany dotychczasowej techniki szczotkowania. Najwłaściwsza będzie metoda:
+
+A. Fonesa, polegająca na ruchach okrężnych przy lekko rozwartych łukach
+B. Bassa, z włosiem wnikającym do szczeliny dziąsłowej pod wpływem niewielkiego nacisku
+C. poziomego szorowania, poprzedzona wybarwieniem złogów nazębnych
+D. Stillmana, ze szczotką ustawioną na dziąśle i delikatnymi ruchami wibrującymi
+E. solo, wykonywana szczotką jednopęczkową wzdłuż girlandy dziąsłowej
+
+### PER07-016
+
+Oceń poprawność stwierdzeń dotyczących składników past do zębów:
+
+1) Substancje czynne stanowią jedynie niewielki odsetek składników pasty.
+2) Chlorheksydyna wchodzi w skład past do stosowania codziennego w stężeniu terapeutycznym.
+3) Polifosforany działają jedynie mechanicznie, bez wpływu na mineralizację płytki nazębnej.
+4) Chlorek potasu znosi nadwrażliwość zębiny przez blokowanie przewodnictwa zakończeń nerwowych.
+5) Za referencyjną dla past do codziennego stosowania uznaje się wartość RDA poniżej 250.
+
+A. 2, 4 i 5
+B. 1, 2, 3 i 5
+C. 1, 3 i 4
+D. 1, 4 i 5
+E. 1 i 4
+
+### PER07-017
+
+Oceń poprawność stwierdzeń dotyczących profesjonalnego usuwania złogów nazębnych:
+
+1) Szybkość obrotów kątnicy wolnoobrotowej może dochodzić do 30 000 obrotów na minutę.
+2) Do polerowania wskazane jest stosowanie około 1500 obrotów na minutę.
+3) Gumkami o kształcie kielicha wykonuje się ruchy półkoliste wzdłuż girlandy dziąsłowej.
+4) W przestrzeniach międzyzębowych szczotki prowadzi się od brodawki dziąsłowej ku brzegom siecznym.
+5) Procedura PMPR jest tożsama z zabiegiem skalingu.
+
+A. 1, 2, 4 i 5
+B. 2, 3, 4 i 5
+C. 1, 3, 4 i 5
+D. 3 i 5
+E. tylko 2
+
+### PER07-018
+
+Wskaż prawidłowe przyporządkowanie środka do generacji antyseptyków stosowanych w jamie ustnej:
+
+A. chlorheksydyna: antyseptyk pierwszej generacji o działaniu ograniczonym do czasu stosowania
+B. chlorek cetylpirydyny: antyseptyk pierwszej generacji o krótkim działaniu
+C. delmopinol: antyseptyk drugiej generacji o powolnym uwalnianiu
+D. związki fluoru: antyseptyki trzeciej generacji zapobiegające odkładaniu płytki
+E. nadtlenek wodoru: antyseptyk drugiej generacji o przedłużonym działaniu
+
+### PER07-019
+
+Na wizycie profilaktycznej u pacjenta z kamieniem nazębnym i odsłoniętymi szyjkami zębów zabiegi wykonuje się w kolejności:
+
+A. aplikacja preparatu fluorkowego, skaling, polerowanie powierzchni zębów
+B. polerowanie powierzchni zębów, skaling, aplikacja preparatu fluorkowego
+C. skaling, aplikacja preparatu fluorkowego, polerowanie powierzchni zębów
+D. skaling, polerowanie powierzchni zębów, aplikacja preparatu fluorkowego
+E. aplikacja preparatu fluorkowego, polerowanie powierzchni zębów, skaling
+
+### PER07-020
+
+Wskaż prawidłowe zestawienie stężenia nadtlenku wodoru z jego zastosowaniem w jamie ustnej:
+
+A. 0,2–0,5% do przepłukiwania kieszonek dziąsłowych bezpośrednio po zabiegu skalingu
+B. 0,2–0,5% do krótkotrwałego płukania jamy ustnej w zapaleniu martwiczo-wrzodziejącym
+C. 1,5% do codziennego, długotrwałego płukania jamy ustnej w zapaleniu dziąseł
+D. 3% do codziennego, długotrwałego płukania jamy ustnej w zapaleniu dziąseł
+E. 3% do stałego stosowania w płukankach zapobiegających halitosis
+
+### PER07-021
+
+Bezpośrednio po spożyciu słodkich lub kwaśnych pokarmów i napojów nie zaleca się szczotkowania zębów, ponieważ:
+
+A. ślina nie zdążyła jeszcze wypłukać resztek cukrów z przestrzeni międzyzębowych
+B. wzrost pH śliny osłabia przyleganie osłonki nabytej do powierzchni szkliwa
+C. niskie pH obniża odporność twardych tkanek zęba na działanie szczotki
+D. cukry proste zwiększają lepkość płytki i utrudniają jej mechaniczne zdjęcie
+E. detergenty pasty tracą aktywność w kwaśnym środowisku jamy ustnej
+
+### PER07-022
+
+W instruktażu higieny pacjenta użytkującego ruchomą protezę zębową nie należy zalecać:
+
+A. oczyszczania protezy oddzielną szczotką, najlepiej szczotką do protez
+B. przechowywania protezy w czasie przerwy w użytkowaniu w pojemniku z otworami
+C. oczyszczania języka zgodnie ze strategią całościowego odkażania jamy ustnej
+D. przechowywania protezy w czasie przerwy w użytkowaniu zanurzonej w wodzie
+E. używania szczotki jednopęczkowej do zębów sąsiadujących z brakami
+
+### PER07-023
+
+Wskaż prawidłowy opis ustawienia szczotki oraz kierunku ruchu w metodzie roll:
+
+A. włosie pod kątem 45° do wierzchołka korzenia, ruch obrotowo-wymiatający z dziąsła na koronę
+B. włosie pod kątem 45° do wierzchołka korzenia, ruch wymiatający z korony na dziąsło
+C. włosie pod kątem 45° do powierzchni żującej, ruch obrotowy z dziąsła na koronę zęba
+D. włosie pod kątem 90° do osi zęba, ruch okrężny przy lekko rozwartych łukach
+E. włosie ustawione na dziąśle, delikatny ruch wibrujący poprzedzający wymiatanie
+
+### PER07-024
+
+Zabiegiem usuwającym zewnątrzpochodne przebarwienia nikotynowe z powierzchni zębów jest:
+
+A. piaskowanie wodno-powietrzne proszkiem dobranym do rodzaju osadu
+B. skaling ultradźwiękowy z chłodziwem zawierającym roztwór antyseptyku
+C. polerowanie okolic przyszyjkowych pilnikami wolframowymi na kątnicę
+D. irygacja kieszonek dziąsłowych 3% roztworem nadtlenku wodoru
+E. aplikacja lakieru fluorkowego na oczyszczoną powierzchnię szkliwa
+
+### PER07-025
+
+Pacjent 27-letni ze stałym aparatem ortodontycznym i retencją stałą, u którego resztki pokarmowe zalegają pod łukiem aparatu, pyta o zakup irygatora. Prawidłowa informacja brzmi:
+
+A. irygator zastępuje nitkowanie powierzchni stycznych, o ile stosuje się go codziennie
+B. strumień płynu należy kierować bezpośrednio do dna kieszonki przyzębnej
+C. irygatora nie stosuje się u osób z aparatem stałym z powodu ryzyka uszkodzenia zamków
+D. irygator napełnia się wodą, ponieważ antyseptyki uszkadzają jego dyszę
+E. irygator wspomaga usuwanie resztek pokarmowych, ale nie zastępuje szczotek i nici
+
+### PER07-026
+
+Oceń poprawność stwierdzeń dotyczących piaskowania, polerowania i zabezpieczania opracowanej powierzchni zęba:
+
+1) Przy piaskowaniu naddziąsłowym strumień piasku kieruje się od dziąsła ku brzegowi siecznemu.
+2) Strumień piasku ustawia się pod kątem 60–80° do powierzchni zęba.
+3) Po aplikacji preparatu fluorkowego zaleca się powstrzymanie od posiłków przez około 2 godziny.
+4) Powierzchnie styczne poleruje się paskami o jednolitym nasypie na całej długości.
+5) Powierzchnię implantu opracowuje się tipami i narzędziami ręcznymi ze stali nierdzewnej.
+
+A. 1, 2, 3 i 4
+B. 2, 3 i 4
+C. 1, 2 i 5
+D. 1, 2 i 3
+E. tylko 4
+
+### PER07-027
+
+Cechą, która odróżnia antyseptyki trzeciej generacji od dwóch pozostałych grup, jest:
+
+A. powolne uwalnianie substancji czynnej, zapewniające działanie przez kilka godzin
+B. redukcja płytki już odłożonej na powierzchni zębów i uzupełnień protetycznych
+C. zapobieganie odkładaniu płytki przez hamowanie przylegania bakterii do tkanek
+D. zmniejszanie tolerancji kwasowej bakterii Gram-dodatnich i hamowanie wzrostu płytki
+E. uwalnianie wolnego tlenu denaturującego białka drobnoustrojów i tworzącego pianę
+
+### PER07-028
+
+Który składnik pasty do zębów znosi nadwrażliwość zębiny przez zamknięcie otwartych kanalików zębinowych?
+
+A. hydroksyapatyt
+B. chlorek potasu
+C. laurylosiarczan sodu
+D. benzoesan sodu
+E. polifosforany

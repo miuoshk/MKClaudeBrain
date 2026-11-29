@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurs na LDEK — Od pierwszego roku do egzaminu</title>
+<meta name="description" content="Adaptacyjna platforma do nauki dla studentów medycyny i stomatologii. 444 użytkowników, 99.2% zdawalność. Zdaj sesję za pierwszym razem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════
+   CSS VARIABLES & RESET
+   ═══════════════════════════════════════ */
+:root {
+  --forest: #1B5E3B;
+  --forest-light: #2A7A50;
+  --forest-dark: #0F3D25;
+  --forest-muted: #1B5E3B33;
+  --gold: #C9A84C;
+  --gold-light: #E0C56E;
+  --gold-dim: #C9A84C99;
+  --bg-primary: #0A0F0D;
+  --bg-card: #111A15;
+  --bg-card-hover: #162019;
+  --bg-surface: #0D1410;
+  --text-primary: #E8EDE9;
+  --text-secondary: #8FA697;
+  --text-muted: #5A7365;
+  --border: #1E2E25;
+  --border-light: #2A3D32;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-sm: 8px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'DM Sans', -apple-system, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══════════════════════════════════════
+   NOISE TEXTURE OVERLAY
+   ═══════════════════════════════════════ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ═══════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════ */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(10, 15, 13, 0.8);
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.nav-logo-icon {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--forest), var(--forest-light));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.nav-logo-text {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.nav-logo-text span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: color var(--transition);
+}
+
+.nav-links a:hover {
+  color: var(--text-primary);
+}
+
+.nav-cta {
+  padding: 0.6rem 1.5rem;
+  background: var(--forest);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 100px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.nav-cta:hover {
+  background: var(--forest-light);
+  transform: translateY(-1px);
+}
+
+/* ═══════════════════════════════════════
+   HERO SECTION
+   ═══════════════════════════════════════ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+  opacity: 0.2;
+  filter: saturate(0.4) brightness(0.6);
+}
+
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 15, 13, 0.95) 0%,
+    rgba(10, 15, 13, 0.85) 40%,
+    rgba(27, 94, 59, 0.15) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8rem 2rem 4rem;
+  width: 100%;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem 0.4rem 0.5rem;
+  background: var(--forest-muted);
+  border: 1px solid var(--border-light);
+  border-radius: 100px;
+  font-size: 0.8rem;
+  color: var(--gold-light);
+  font-weight: 500;
+  margin-bottom: 2rem;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.hero-badge-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.8s ease-out 0.1s both;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.hero-sub {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--text-secondary);
+  max-width: 540px;
+  margin-bottom: 2.5rem;
+  line-height: 1.7;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 4rem;
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+.btn-primary {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, var(--forest), var(--forest-light));
+  color: var(--text-primary);
+  border: none;
+  border-radius: 100px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(27, 94, 59, 0.3);
+}
+
+.btn-secondary {
+  padding: 1rem 2rem;
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 100px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.btn-secondary:hover {
+  border-color: var(--text-muted);
+  background: rgba(255,255,255,0.03);
+}
+
+/* Hero metrics */
+.hero-metrics {
+  display: flex;
+  gap: 3rem;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-value {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  color: var(--gold);
+  letter-spacing: -0.02em;
+}
+
+.metric-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 0.2rem;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ═══════════════════════════════════════
+   SECTION COMMON
+   ═══════════════════════════════════════ */
+.section {
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--forest-light);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  max-width: 560px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ═══════════════════════════════════════
+   PATH SELECTOR (Stomatologia / Lekarski)
+   ═══════════════════════════════════════ */
+#kierunki {
+  scroll-margin-top: 5rem;
+}
+
+.path-selector {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.path-tab {
+  flex: 1;
+  max-width: 320px;
+  padding: 1.5rem 2rem;
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: left;
+}
+
+.path-tab:hover {
+  border-color: var(--border-light);
+  background: var(--bg-card-hover);
+}
+
+.path-tab.active {
+  border-color: var(--forest);
+  background: var(--bg-card-hover);
+  box-shadow: 0 0 40px rgba(27, 94, 59, 0.1);
+}
+
+.path-tab-icon {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.path-tab-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.35rem;
+  margin-bottom: 0.3rem;
+}
+
+.path-tab-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ═══════════════════════════════════════
+   COURSE GRID
+   ═══════════════════════════════════════ */
+.courses-grid {
+  display: none;
+}
+
+.courses-grid.active {
+  display: block;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.courses-group-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  margin-top: 2.5rem;
+}
+
+.courses-group-label:first-child {
+  margin-top: 0;
+}
+
+.courses-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.course-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--forest), var(--forest-light));
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.course-card:hover {
+  border-color: var(--border-light);
+  background: var(--bg-card-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+}
+
+.course-card:hover::before {
+  opacity: 1;
+}
+
+.course-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.course-card h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.4rem;
+  letter-spacing: -0.01em;
+}
+
+.course-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.badge-available {
+  background: rgba(27, 94, 59, 0.2);
+  color: var(--forest-light);
+  border: 1px solid rgba(27, 94, 59, 0.3);
+}
+
+.badge-soon {
+  background: rgba(201, 168, 76, 0.15);
+  color: var(--gold);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+}
+
+.badge-flagship {
+  background: rgba(201, 168, 76, 0.2);
+  color: var(--gold-light);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+.course-subjects {
+  list-style: none;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.course-subjects li {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  padding: 0.3rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.course-subjects li::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--forest-light);
+  flex-shrink: 0;
+}
+
+.course-subjects li.coming-soon {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.course-subjects li.coming-soon::before {
+  background: var(--text-muted);
+}
+
+.course-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.course-price {
+  display: flex;
+  flex-direction: column;
+}
+
+.course-price-value {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.course-price-period {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.course-buy {
+  padding: 0.6rem 1.25rem;
+  background: var(--forest);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 100px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.course-buy:hover {
+  background: var(--forest-light);
+  transform: translateY(-1px);
+}
+
+.course-buy.disabled {
+  background: var(--border);
+  color: var(--text-muted);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════════
+   FEATURES
+   ═══════════════════════════════════════ */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  padding: 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.feature-card:hover {
+  border-color: var(--border-light);
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--forest-muted);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.feature-card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ═══════════════════════════════════════
+   SOCIAL PROOF / METRICS SECTION
+   ═══════════════════════════════════════ */
+.proof-section {
+  padding: 5rem 2rem;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.proof-section::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  right: -200px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(27, 94, 59, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.proof-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.proof-item {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.proof-value {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+
+.proof-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* ═══════════════════════════════════════
+   PRODUCT SHOWCASE (with image)
+   ═══════════════════════════════════════ */
+.showcase {
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.showcase-image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  position: relative;
+}
+
+.showcase-image img {
+  width: 100%;
+  display: block;
+  filter: brightness(0.9);
+}
+
+.showcase-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 60%, var(--bg-primary) 100%);
+}
+
+.showcase-content h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+
+.showcase-content p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.showcase-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.showcase-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.showcase-list-icon {
+  width: 24px;
+  height: 24px;
+  background: var(--forest-muted);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  color: var(--forest-light);
+}
+
+/* ═══════════════════════════════════════
+   FAQ
+   ═══════════════════════════════════════ */
+.faq-list {
+  max-width: 720px;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 1.5rem 0;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: color var(--transition);
+}
+
+.faq-question:hover {
+  color: var(--gold);
+}
+
+.faq-icon {
+  font-size: 1.5rem;
+  color: var(--text-muted);
+  transition: transform var(--transition);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.faq-answer-inner {
+  padding-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 300px;
+}
+
+/* ═══════════════════════════════════════
+   FINAL CTA
+   ═══════════════════════════════════════ */
+.cta-final {
+  text-align: center;
+  padding: 6rem 2rem;
+  position: relative;
+}
+
+.cta-final::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 400px;
+  background: radial-gradient(ellipse, rgba(27, 94, 59, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.cta-final h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.cta-final p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.cta-final .btn-primary {
+  position: relative;
+  font-size: 1.1rem;
+  padding: 1.1rem 2.5rem;
+}
+
+/* ═══════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════ */
+.footer {
+  padding: 3rem 2rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-brand {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.footer-brand span {
+  color: var(--gold-dim);
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color var(--transition);
+}
+
+.footer-links a:hover {
+  color: var(--text-secondary);
+}
+
+.footer-copy {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .showcase-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  
+  .hero-content {
+    padding: 7rem 1.25rem 3rem;
+  }
+  
+  .hero-metrics {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  
+  .metric-value {
+    font-size: 1.5rem;
+  }
+  
+  .path-selector {
+    flex-direction: column;
+  }
+  
+  .path-tab {
+    max-width: 100%;
+  }
+  
+  .proof-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .section {
+    padding: 4rem 1.25rem;
+  }
+  
+  .footer-inner {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .courses-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+  
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+  
+  .proof-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .proof-item {
+    padding: 1rem 0.5rem;
+  }
+  
+  .course-card {
+    padding: 1.25rem;
+  }
+}
+
+/* ═══════════════════════════════════════
+   SCROLL ANIMATIONS (IntersectionObserver)
+   ═══════════════════════════════════════ */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile menu toggle */
+.nav-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .nav-menu-btn {
+    display: block;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ NAVIGATION ═══════════════ -->
+<nav class="nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">🦷</div>
+    <div class="nav-logo-text">Kurs na <span>LDEK</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#kierunki">Kursy</a></li>
+    <li><a href="#jak-dziala">Jak to działa</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#kierunki" class="nav-cta">Zacznij teraz</a>
+  <button class="nav-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')" aria-label="Menu">☰</button>
+</nav>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="dental-chair.jpeg" alt="" loading="eager">
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Sesja czerwcowa 2026
+    </div>
+    <h1>Zdaj sesję.<br><em>Za pierwszym razem.</em></h1>
+    <p class="hero-sub">Adaptacyjna platforma do nauki dla studentów medycyny i stomatologii. Pytania egzaminacyjne, wyjaśnienia AI, gamifikacja — wszystko w jednym miejscu.</p>
+    <div class="hero-actions">
+      <a href="#kierunki" class="btn-primary">Wybierz swój kierunek →</a>
+      <a href="#jak-dziala" class="btn-secondary">Jak to działa?</a>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric">
+        <span class="metric-value">444+</span>
+        <span class="metric-label">Aktywnych użytkowników</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value">99.2%</span>
+        <span class="metric-label">Zdawalność biochemii</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value">790k+</span>
+        <span class="metric-label">Rozwiązanych pytań</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SOCIAL PROOF STRIP ═══════════════ -->
+<div class="proof-section">
+  <div class="proof-inner">
+    <div class="proof-grid">
+      <div class="proof-item reveal">
+        <div class="proof-value">97–99%</div>
+        <div class="proof-label">Penetracja kohorty na SUM Zabrze</div>
+      </div>
+      <div class="proof-item reveal">
+        <div class="proof-value">61% → 99%</div>
+        <div class="proof-label">Poprawa zdawalności biochemii</div>
+      </div>
+      <div class="proof-item reveal">
+        <div class="proof-value">3 100 zł</div>
+        <div class="proof-label">Koszt uruchomienia platformy</div>
+      </div>
+      <div class="proof-item reveal">
+        <div class="proof-value">0 zł</div>
+        <div class="proof-label">Wydane na marketing</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ COURSES ═══════════════ -->
+<section class="section" id="kierunki">
+  <div class="section-label reveal">Wybierz kierunek</div>
+  <h2 class="section-title reveal">Od pierwszego roku do egzaminu.</h2>
+  <p class="section-desc reveal">Wybierz swój kierunek studiów i rok — a platforma dopasuje pytania do Twojego poziomu i postępów.</p>
+
+  <!-- Path tabs -->
+  <div class="path-selector reveal">
+    <div class="path-tab active" onclick="switchPath('stoma')">
+      <div class="path-tab-icon">🦷</div>
+      <div class="path-tab-name">Stomatologia</div>
+      <div class="path-tab-desc">Rok 1–3 · OSCE · LDEK</div>
+    </div>
+    <div class="path-tab" onclick="switchPath('lek')">
+      <div class="path-tab-icon">🩺</div>
+      <div class="path-tab-name">Lekarski</div>
+      <div class="path-tab-desc">Rok 1–3 · LEK</div>
+    </div>
+  </div>
+
+  <!-- STOMATOLOGIA courses -->
+  <div class="courses-grid active" id="grid-stoma">
+    <div class="courses-group-label">Kurs na PNM — Podstawowe Nauki Medyczne</div>
+    <div class="courses-row">
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Rok 1</h3>
+          <span class="course-badge badge-available">✓ Czerwiec 2026</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Biologia</li>
+          <li>Biofizyka</li>
+          <li>Chemia</li>
+          <li class="coming-soon">Anatomia — wkrótce</li>
+          <li class="coming-soon">Histologia — wkrótce</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">49 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy">Kup dostęp</a>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Rok 2</h3>
+          <span class="course-badge badge-available">✓ Czerwiec 2026</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Biochemia</li>
+          <li>Fizjologia</li>
+          <li>Mikrobiologia</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">49 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy">Kup dostęp</a>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Rok 3</h3>
+          <span class="course-badge badge-available">✓ Czerwiec 2026</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Farmakologia</li>
+          <li>Patomorfologia</li>
+          <li>Chirurgia</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">49 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy">Kup dostęp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="courses-group-label">Kursy egzaminacyjne</div>
+    <div class="courses-row">
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Kurs na OSCE</h3>
+          <span class="course-badge badge-soon">Wkrótce</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Stacje kliniczne</li>
+          <li>Symulacje procedur</li>
+          <li>Komunikacja z pacjentem</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">99 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy disabled">Powiadom mnie</a>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Kurs na LDEK</h3>
+          <span class="course-badge badge-flagship">★ Wrzesień 2026</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Pełny zakres LDEK</li>
+          <li>Baza pytań egzaminacyjnych</li>
+          <li>Adaptacyjny tryb nauki</li>
+          <li>Symulator egzaminu</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">249 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy disabled">Powiadom mnie</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEKARSKI courses -->
+  <div class="courses-grid" id="grid-lek">
+    <div class="courses-group-label">Kurs na PNM — Podstawowe Nauki Medyczne</div>
+    <div class="courses-row">
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Rok 1</h3>
+          <span class="course-badge badge-available">✓ Czerwiec 2026</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Biologia</li>
+          <li class="coming-soon">Anatomia — wkrótce</li>
+          <li class="coming-soon">Histologia — wkrótce</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">49 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy">Kup dostęp</a>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Rok 2</h3>
+          <span class="course-badge badge-soon">Wkrótce</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Biochemia</li>
+          <li>Fizjologia</li>
+          <li>Mikrobiologia</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">49 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy disabled">Powiadom mnie</a>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Rok 3</h3>
+          <span class="course-badge badge-soon">Wkrótce</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Farmakologia</li>
+          <li>Patomorfologia</li>
+          <li>Patofizjologia</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">49 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy disabled">Powiadom mnie</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="courses-group-label">Kursy egzaminacyjne</div>
+    <div class="courses-row">
+      <div class="course-card">
+        <div class="course-card-header">
+          <h3>Kurs na LEK</h3>
+          <span class="course-badge badge-flagship">★ 2027</span>
+        </div>
+        <ul class="course-subjects">
+          <li>Pełny zakres LEK</li>
+          <li>Baza pytań egzaminacyjnych</li>
+          <li>Adaptacyjny tryb nauki</li>
+          <li>Symulator egzaminu</li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">
+            <span class="course-price-value">249 zł</span>
+            <span class="course-price-period">/ miesiąc</span>
+          </div>
+          <a href="#" class="course-buy disabled">Powiadom mnie</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ FEATURES ═══════════════ -->
+<section class="section" id="jak-dziala">
+  <div class="section-label reveal">Jak to działa</div>
+  <h2 class="section-title reveal">Nauka, która się dostosowuje.</h2>
+  <p class="section-desc reveal">Silnik ANTARES AI analizuje Twoje odpowiedzi i automatycznie dobiera kolejne pytania — skupia się na tym, czego jeszcze nie umiesz.</p>
+
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-icon">🎯</div>
+      <h3>Adaptacyjne pytania</h3>
+      <p>Algorytm uczy się Twoich słabych stron i serwuje pytania tam, gdzie masz największe luki. Zero marnowanego czasu na rzeczy, które już umiesz.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🧠</div>
+      <h3>Wyjaśnienia AI</h3>
+      <p>Każde pytanie ma rozbudowane wyjaśnienie wygenerowane przez ANTARES — mechanizm, schemat, skojarzenie. Jak tłumaczenie od korepetytora, nie z podręcznika.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🏆</div>
+      <h3>Gamifikacja i ranking</h3>
+      <p>XP, poziomy, streak, ranking — rywalizujesz ze znajomymi z roku. Bo nauka idzie lepiej, gdy ktoś depcze Ci po piętach.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">📊</div>
+      <h3>Śledzenie postępów</h3>
+      <p>Radar chart Twoich kompetencji, progress bar na każdy przedmiot, historia wyników. Widzisz dokładnie gdzie jesteś i ile Ci zostało.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">📱</div>
+      <h3>Ucz się gdziekolwiek</h3>
+      <p>Pełna responsywność — telefon, tablet, laptop. W tramwaju, w przerwie między zajęciami, w łóżku o 2 w nocy przed egzaminem.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">⚡</div>
+      <h3>Baza pytań egzaminacyjnych</h3>
+      <p>Pytania pisane pod realne egzaminy na Twoim kierunku. Nie losowe quizy z internetu — pytania, które naprawdę pojawiają się na sesji.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ SHOWCASE WITH IMAGE ═══════════════ -->
+<div class="showcase">
+  <div class="showcase-grid">
+    <div class="showcase-image reveal">
+      <img src="scrubs.jpeg" alt="Przygotowanie do zawodu lekarza dentysty">
+    </div>
+    <div class="showcase-content">
+      <div class="section-label reveal">Dlaczego my</div>
+      <h2 class="reveal">Zbudowane przez studenta.<br>Dla studentów.</h2>
+      <p class="reveal">Kurs na LDEK to nie produkt korporacji — to platforma stworzona przez studenta stomatologii, który sam przeszedł przez sesje, wie co boli i co działa.</p>
+      <ul class="showcase-list reveal">
+        <li><span class="showcase-list-icon">✓</span> Uruchomione za 3 100 zł, bez inwestorów</li>
+        <li><span class="showcase-list-icon">✓</span> Break-even w pierwszym miesiącu</li>
+        <li><span class="showcase-list-icon">✓</span> 97–99% studentów na roczniku korzysta</li>
+        <li><span class="showcase-list-icon">✓</span> Zdawalność biochemii: z 61% do 99.2%</li>
+      </ul>
+      <a href="#kierunki" class="btn-primary reveal">Zobacz kursy →</a>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section class="section" id="faq">
+  <div class="section-label reveal">FAQ</div>
+  <h2 class="section-title reveal">Często zadawane pytania</h2>
+  <p class="section-desc reveal">Jeśli nie znajdziesz odpowiedzi — napisz do nas.</p>
+
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Jak długo mam dostęp po zakupie?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Dostęp jest aktywny tak długo, jak trwa Twoja subskrypcja. Możesz anulować w dowolnym momencie — dostęp zostanie utrzymany do końca opłaconego okresu.</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Czy pytania są dopasowane do mojej uczelni?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Aktualnie baza pytań jest zbudowana pod egzaminy na Śląskim Uniwersytecie Medycznym w Zabrzu. Pracujemy nad rozszerzeniem na kolejne uczelnie — pytania pokrywają się tematycznie z programem większości uczelni medycznych w Polsce.</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Co to jest ANTARES AI?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">ANTARES to nasz silnik sztucznej inteligencji, który generuje rozbudowane wyjaśnienia do każdego pytania. Zamiast suchej odpowiedzi dostajesz mechanizm, skojarzenie, schemat — wyjaśnione tak, żeby zapamiętać, a nie wykuć.</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Czy mogę korzystać na telefonie?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Tak — platforma jest w pełni responsywna. Działa na telefonie, tablecie i komputerze, w przeglądarce. Nie potrzebujesz instalować żadnej aplikacji.</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Jaka jest metoda płatności?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Płatności obsługuje Stripe — akceptujemy karty płatnicze (Visa, Mastercard), BLIK i Apple Pay. Cała transakcja jest bezpieczna i szyfrowana.</div>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Czy mogę przetestować za darmo?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Tak — Rok 2 stomatologii (biochemia, fizjologia, mikrobiologia) jest dostępny w wersji darmowej. Możesz przetestować platformę bez zobowiązań i zdecydować, czy chcesz kupić dostęp do pozostałych kursów.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FINAL CTA ═══════════════ -->
+<section class="cta-final">
+  <h2 class="reveal">Sesja nie czeka.<br><em style="color: var(--gold); font-family: 'DM Serif Display', serif;">Ty też nie powinieneś.</em></h2>
+  <p class="reveal">Dołącz do 444+ studentów, którzy zdają za pierwszym razem.</p>
+  <a href="#kierunki" class="btn-primary reveal">Zacznij teraz →</a>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Kurs na <span>LDEK</span> · by Zenit Labs</div>
+    <ul class="footer-links">
+      <li><a href="mailto:kontakt@kursnaldek.pl">Kontakt</a></li>
+      <li><a href="#">Regulamin</a></li>
+      <li><a href="#">Polityka prywatności</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Zenit Labs Sp. z o.o.</div>
+  </div>
+</footer>
+
+<!-- ═══════════════ SCRIPTS ═══════════════ -->
+<script>
+// Path switcher (Stomatologia / Lekarski)
+function switchPath(path) {
+  document.querySelectorAll('.path-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.courses-grid').forEach(g => g.classList.remove('active'));
+  
+  if (path === 'stoma') {
+    document.querySelectorAll('.path-tab')[0].classList.add('active');
+    document.getElementById('grid-stoma').classList.add('active');
+  } else {
+    document.querySelectorAll('.path-tab')[1].classList.add('active');
+    document.getElementById('grid-lek').classList.add('active');
+  }
+}
+
+// FAQ toggle
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const wasOpen = item.classList.contains('open');
+  
+  // Close all
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  
+  // Open clicked if it was closed
+  if (!wasOpen) {
+    item.classList.add('open');
+  }
+}
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Navbar scroll effect
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('.nav');
+  const currentScroll = window.pageYOffset;
+  
+  if (currentScroll > 100) {
+    nav.style.background = 'rgba(10, 15, 13, 0.95)';
+  } else {
+    nav.style.background = 'rgba(10, 15, 13, 0.8)';
+  }
+  
+  lastScroll = currentScroll;
+});
+</script>
+</body>
+</html>

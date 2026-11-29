@@ -1,0 +1,41 @@
+przedmiot;nr;typ;klucz_claude;pewnosc;konkurent;flaga;trzon
+chirurgia;1;T-UZUP;B;S;C;—;Stan naglący w nadciśnieniu tętniczym stwierdza się u pacjenta, gdy ciśnienie:
+chirurgia;2;T-BEZP;D;S;C;—;Na które stadium wstrząsu anafilaktycznego wskazują objawy t. j. spadek ciśnienia tętnicze
+chirurgia;3;T-UZUP;A;S;B;—;Do ropni zębopochodnych, w których wskazane jest wykonanie punkcji diagnostycznej przed na
+chirurgia;4;T-BEZP;A;S;D;—;Objawami jakiej choroby jest: odczyn okostnowy, trumienka, rozchwianie zębów?
+chirurgia;5;T-BEZP;B;W;A;—;Którą z chorób uznawano za alergię gruźliczą?
+chirurgia;6;T-UZUP;D;N;E;"KONWENCJA_LOKALNA: klasyfikacja ""wg Dorskiego"" nieweryfikowalna";Wskaż prawdziwe stwierdzenie dotyczące zrostów kostnych wg Dorskiego:
+chirurgia;7;T-ZEST;C;W;B;—;"Co przyczynia się do powstawania kserostomii? 1) leki przeciwhistaminowe; 2) promieniowani"
+chirurgia;8;T-ZEST;A;S;C;—;"Wskaż objawy zespołu Sjögrena: 1) obrzęk ślinianek przyusznych; 2) obrzęk ślinianek jako o"
+chirurgia;9;T-ZEST;A;S;C;—;Wskaż prawdziwe stwierdzenia dotyczące leczenia zespołu Łucji Frey: 1) przecięcie nerwu bę
+chirurgia;10;T-ZEST;D;S;E;—;"Wzdłuż okostnej szerzy się rak płaskonabłonkowy: 1) dna jamy ustnej; 2) dziąsła dolnego; 3"
+chirurgia;11;T-UZUP;C;S;B;—;Minimalna wielkość węzła chłonnego, zmienionego nowotworowo, wyczuwalnego w badaniu palpac
+chirurgia;12;T-UZUP;C;S;D;—;Wskazaniem do osteodystrakcji jest:
+chirurgia;13;T-BEZP;A;W;B;—;Jak inaczej nazywa się porażenie Bella?
+chirurgia;14;T-UZUP;D;S;B;—;U kobiet w ciąży ibuprofen zaliczany jest do leków kategorii:
+chirurgia;16;T-ZEST;B;W;A;—;"Do chorób pęcherzowych zalicza się: 1) pemfigoid; 2) opryszczkę; 3) pęcherzycę zwykłą; 4) "
+chirurgia;17;T-UZUP;A;N;C;WADLIWE: cztery opcje to materiały alloplastyczne, kryterium rozdziału nieostre;Sztuczną kością nazywa się:
+chirurgia;18;T-ZEST;A;W;B;—;Przed zabiegiem stomatologicznym pacjent chorujący na marskość wątroby powinien wykonać ba
+chirurgia;20;T-NEG;D;S;E;—;Wskaż fałszywe stwierdzenie dotyczące śluzowiaka zatoki szczękowej:
+chirurgia;21;T-ZEST;B;N;A;WADLIWE: kryterium roznicowania niejednoznaczne (barwa vs lokalizacja);"Torbiel erupcyjną należy różnicować z: 1) grudkami Bohna; 2) czerniakiem błony śluzowej; 3"
+chirurgia;22;T-KLIN;C;S;E;"UWAGA: klucz jest najdluzsza opcja i jedyna ""wypolerowana"" — Z1+Z2";Wskaż prawidłowe postępowanie w przypadku 14-letniego pacjenta, który zgłosił się z zatrzy
+chirurgia;23;T-ZEST;A;N;C;—;"Obraz matowego szkła występuje w: 1) dysplazji włóknistej; 2) cherubizmie; 3) wapniejącej "
+chirurgia;24;T-UZUP;E;S;B;—;Wskaż typ morfologiczny szkliwiaka wielokomorowego:
+chirurgia;25;T-ZEST;A;S;D;—;"Wskaż zmiany o typie hamartoma: 1) zębiak; 2) pseudogruczołowy guz zębopochodny (AOT); 3) "
+chirurgia;26;T-UZUP;C;S;D;—;Płyn Carnoya stosowany do chemicznej radykalizacji obwodowej w leczeniu torbieli powoduje 
+chirurgia;27;T-NEG;E;W;B;—;Wskaż fałszywe stwierdzenie dotyczące „żabki”:
+chirurgia;28;T-UZUP;B;N;A;WADLIWE: zadna opcja nie oddaje definicji arefleksji;Wskaż prawdziwe stwierdzenie opisujące areflexie:
+chirurgia;29;T-KOLEJ;C;W;A;—;Wskaż lek, który należy podać w pierwszej kolejności, zgodnie z drabiną analgetyczną:
+chirurgia;30;T-ZEST;D;S;E;—;"Wskaż ogólne przyczyny krwawienia poekstrakcyjnego: 1) atonia naczyniowa; 2) anemia; 3) na"
+chirurgia;31;T-ZEST;A;N;C;SPORNE: twierdzenie 4 (stloczenia od osemek) kwestionowane w nowszej literaturze;Wskaż fałszywe stwierdzenia dotyczące powikłań związanych z zatrzymanymi dolnymi trzecimi 
+chirurgia;32;T-NEG;D;N;C;SPORNE: agenezja siekacza bocznego jest uznana przyczyna (teoria prowadzenia);Wskaż fałszywe stwierdzenia dotyczące przyczyny zatrzymania górnego kła:
+chirurgia;33;T-NEG;C;S;D;—;Wskaż fałszywe stwierdzenie dotyczące ropnia przestrzeni bródkowej:
+chirurgia;34;T-ZEST;B;W;A;—;Wskaż prawdziwe stwierdzenia dotyczące ropnia przestrzeni skrzydłowo- żuchwowej: 1) do obj
+chirurgia;35;T-ZEST;B;S;C;—;Wskaż fałszywe stwierdzenia dotyczące cięcia nadrowkowego: 1) wskazaniem do jego zastosowa
+chirurgia;36;T-ZEST;E;W;B;—;Wskaż prawdziwe stwierdzenia dotyczące badań z zakresu diagnostyki obrazowej chorób gruczo
+chirurgia;37;T-ZEST;C;W;A;—;Wskaż prawdziwe stwierdzenia dotyczące ubytku Stafnego: 1) wykazuje wybitną predylekcję do
+chirurgia;38;T-ZEST;A;S;C;—;Wskaż prawdziwe stwierdzenia dotyczące torbieli tętniakowatej: 1) występuje najczęściej u 
+chirurgia;39;T-ZEST;E;W;D;—;Wskaż fałszywe stwierdzenia dotyczące ortokeratotycznej torbieli zębopochodnej: 1) może st
+chirurgia;40;T-ZEST;E;S;B;—;Wskaż prawdziwe stwierdzenia dotyczące torbieli zatok szczękowych: 1) obraz kliniczny i ra
+chirurgia;41;T-ZEST;B;N;A;WADLIWE: co najmniej cztery twierdzenia weryfikowalnie prawdziwe, brak pasujacej opcji;Wskaż prawdziwe stwierdzenia dotyczące torbieli gruczołów ślinowych: 1) zdecydowana większ
+chirurgia;42;T-UZUP;D;W;A;—;Wskaż lokalizację torbieli rozwijającej się w podłożu II. łuku skrzelowego odpowiadającej 

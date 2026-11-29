@@ -1,0 +1,153 @@
+ID: ORTO-001
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Z pierwszego łuku skrzelowego wywodzą się:
+
+A. strzemiączko i wyrostek rylcowaty
+B. mięśnie mimiczne twarzy
+C. kość gnykowa wraz z mięśniami
+D. młoteczek i kowadełko
+E. więzadło rylcowo-gnykowe
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Z górnej części **pierwszego łuku skrzelowego** wykształca się wyrostek szczękowy, a z dolnej wyrostek żuchwowy, mięsień żwacz, główna część języka oraz dwie pierwsze kosteczki słuchowe — **młoteczek i kowadełko**. Pozostałe wymienione struktury należą do pochodnych **drugiego łuku**, z którego powstają kość gnykowa z mięśniami, wyrostek rylcowaty, więzadło rylcowo-gnykowe, strzemiączko i mięśnie mimiczne. Najsilniejszą pułapką są kosteczki słuchowe: granica przebiega w obrębie jednego łańcucha, bo strzemiączko wywodzi się już z drugiego łuku → rozdzielenie następuje między kowadełkiem a strzemiączkiem. Warto powiązać to z unerwieniem — pochodne pierwszego łuku zaopatruje nerw trójdzielny, drugiego nerw twarzowy.
+
+PROJEKT:
+encja: pochodne łuków skrzelowych w rozwoju twarzoczaszki
+dowód: [s.5] "Z górnej części pierwszego łuku skrzelowego wykształca się wyrostek szczękowy, z dolnej - wyrostek żuchwowy, mięsień żwacz, główna część języka, młoteczek i kowadełko"
+A: mutacja=łuk pochodzenia | kotwica=kosteczki słuchowe tworzą jeden łańcuch | granica=strzemiączko i wyrostek rylcowaty to drugi łuk
+B: mutacja=łuk pochodzenia | kotwica=mięśnie twarzy kojarzą się z mięśniem żwaczem | granica=mimiczne to drugi łuk, nerw twarzowy
+C: mutacja=łuk pochodzenia | kotwica=kość gnykowa leży w obrębie dna jamy ustnej | granica=drugi łuk, obok wyrostka rylcowatego
+D: KLUCZ
+E: mutacja=łuk pochodzenia | kotwica=więzadło łączy struktury sąsiadujące z pierwszym łukiem | granica=powstaje z drugiego łuku razem z wyrostkiem rylcowatym
+
+---
+
+ID: ORTO-002
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Mimo znacznego przyrostu długości żuchwy w okresie wzrostu utrzymuje się jej dotylne ustawienie względem szczęki, ponieważ:
+
+A. wzrost środkowego dołu czaszki zachodzi przed wyrostkiem kłykciowym
+B. żuchwa przyrasta na długość wolniej niż szczęka
+C. wzrost wyrostka kłykciowego kończy się wcześniej niż wzrost szwów szczękowych
+D. bródka pozostaje obszarem czynnego wzrostu doprzedniego
+E. rosnąca podstawa czaszki nie oddziałuje na żuchwę
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Powiększanie się **środkowego dołu czaszki** przemieszcza do przodu zarówno szczękę, jak i żuchwę, ale odbywa się głównie **przed wyrostkiem kłykciowym** → doprzednie przemieszczenie żuchwy jest mniejsze niż szczęki. Dlatego mimo realnego przyrostu długości trzonu relacja dotylna pozostaje zachowana, a płaszczyzna zgryzowa przemieszcza się w dół. Wariant mówiący o wolniejszym przyroście długości kusi, bo wynik jest ten sam, ale mechanizm jest inny — żuchwa rośnie i to najdłużej ze wszystkich kości twarzoczaszki. Wariant przypisujący bródce czynny wzrost jest błędny: bródka przesuwa się w dół i do przodu **biernie**, a rzeczywisty wzrost zachodzi na wyrostku kłykciowym i wzdłuż tylnej powierzchni gałęzi.
+
+PROJEKT:
+encja: przestrzenna relacja żuchwy i szczęki w okresie wzrostu
+dowód: [s.16] "wzrost środkowego dołu czaszki odbywa się głównie przed wyrostkiem kłykciowym, doprzednie przemieszczenie żuchwy jest mniejsze niż szczęki"
+A: KLUCZ
+B: mutacja=mechanizm | kotwica=ten sam skutek kliniczny, intuicja wolniejszego wzrostu | granica=źródło mówi wprost o przyroście długości mimo relacji dotylnej
+C: mutacja=czas zakończenia wzrostu | kotwica=kłykieć jest ośrodkiem wzrostu, więc kojarzy się z limitem | granica=żuchwa rośnie najdłużej, także po zakończeniu wzrostu szczęk
+D: mutacja=lokalizacja wzrostu | kotwica=bródka faktycznie przesuwa się w dół i do przodu | granica=obszar prawie nieaktywny, przemieszczenie jest bierne
+E: mutacja=zakres oddziaływania | kotwica=podstawa czaszki rzeczywiście pcha szczękę do przodu | granica=środkowy dół przemieszcza do przodu obie kości
+
+---
+
+ID: ORTO-003
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących pełnego uzębienia mlecznego u dziecka trzyletniego:
+
+1) łuki zębowe mają kształt półkolisty
+2) w jamie ustnej obecnych jest 20 zębów
+3) wzdłuż całego łuku zębowego występuje kontakt punktów stycznych
+4) płaszczyzna zgryzu przebiega płasko
+5) pierwsze zęby trzonowe ustawione są w I klasie według Angle'a
+
+A. 1, 2 i 3
+B. 1, 2 i 4
+C. 1, 2 i 5
+D. 2, 3 i 4
+E. 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Uzębienie mleczne trzylatka cechują **łuki półkoliste**, komplet **20 zębów** oraz **płaska płaszczyzna zgryzu** bez krzywej Spee. Stwierdzenie o kontakcie punktów stycznych opisuje uzębienie stałe — w mlecznym występują **szpary** między zębami siecznymi, przygotowujące miejsce dla większych zębów stałych → ich brak jest sygnałem przyszłych stłoczeń. Stwierdzenie o I klasie Angle'a również dotyczy uzębienia stałego; w mlecznym punktem odniesienia jest **linia za drugimi zębami trzonowymi**, która u trzylatka przebiega prosto. Obie fałszywe pozycje pochodzą z listy cech uzębienia stałego, dlatego kuszą studentów uczących się obu zestawów cech równolegle.
+
+PROJEKT:
+encja: cechy pełnego uzębienia mlecznego (3 lata)
+dowód: [s.19] "łuki zębowe mają kształt półkolisty; obecne 20 zębów; pomiędzy mlecznymi zębami siecznymi istnieją szpary; przebieg płaszczyzny zgryzu jest płaski"
+A: mutacja=podmiana stwierdzenia 4 na 3 | kotwica=kontakt styczny brzmi jak norma | granica=w mlecznym są szpary, nie punkty styczne
+B: KLUCZ
+C: mutacja=podmiana stwierdzenia 4 na 5 | kotwica=I klasa Angle'a to podstawowa norma zgryzowa | granica=klasyfikacja Angle'a dotyczy stałych trzonowców
+D: mutacja=podmiana stwierdzenia 1 na 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=kontakt styczny to cecha uzębienia stałego
+E: mutacja=odwrócenie zestawu | kotwica=zawiera prawdziwą pozycję o płaskiej płaszczyźnie | granica=dwie pozostałe pozycje opisują uzębienie stałe
+
+---
+
+ID: ORTO-004
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między kierunkiem wzrostu wyrostka kłykciowego a rotacją żuchwy:
+
+A. przy posteriorotacji wyrostek kłykciowy rośnie do góry i do przodu
+B. kierunek wzrostu wyrostka kłykciowego nie wpływa na rotację żuchwy
+C. przy anteriorotacji wyrostek kłykciowy rośnie do góry i do tyłu
+D. rotacja żuchwy jest następstwem tempa wzrostu trzonu na długość
+E. przy posteriorotacji wyrostek kłykciowy rośnie do góry i do tyłu
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Kierunek wzrostu wyrostka kłykciowego zależy od indywidualnego wzorca wzrostu i to on wyznacza rotację żuchwy. Przy **posteriorotacji**, czyli wzroście przeciwnym do kierunku ruchu wskazówek zegara, wyrostek kieruje się **do góry i do tyłu**; przy **anteriorotacji** rozwija się do góry i do przodu. Dwa warianty odwracające ten kierunek są najtrudniejsze do odrzucenia, bo zapamiętanie samych nazw bez powiązania ich z torem wzrostu nie wystarcza. Wariant negujący jakąkolwiek zależność pomija fakt, że na głowie żuchwy znajduje się **ośrodek wzrostu całej kości**, a wariant wiążący rotację z przyrostem trzonu myli wymiar długościowy z torem obrotu.
+
+PROJEKT:
+encja: kierunek wzrostu wyrostka kłykciowego a rotacja żuchwy
+dowód: [s.16] "Przy posteriorotacji (wzrost przeciwny do kierunku ruchu wskazówek zegara) wyrostek kłykciowy rośnie w kierunku do góry i do tyłu"
+A: mutacja=kierunek | kotwica=lustrzana wersja klucza, para wyczerpująca | granica=do przodu dotyczy anteriorotacji
+B: mutacja=istnienie zależności | kotwica=rotacja bywa opisywana jako cecha całej kości | granica=ośrodek wzrostu leży na głowie żuchwy i wyznacza tor
+C: mutacja=kierunek | kotwica=poprawna nazwa rotacji zestawiona z odwróconym torem | granica=anteriorotacja to wzrost do góry i do przodu
+D: mutacja=struktura decydująca | kotwica=trzon rzeczywiście rośnie głównie na długość | granica=przyrost długości nie wyznacza toru obrotu
+E: KLUCZ
+
+---
+
+ID: ORTO-005
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Dziewczynka 10 lat, II klasa szkieletowa z retrogenią. Na bocznym telerentgenogramie stwierdzono stadium dojrzałości kręgów szyjnych CVMS I. Postępowaniem z wyboru jest:
+
+A. natychmiastowe rozpoczęcie leczenia czynnościowego
+B. protrakcja szczęki maską twarzową
+C. odroczenie leczenia czynnościowego o około rok
+D. rozszerzenie szczęki aparatem RPE na szynach akrylowych z procą bródkową
+E. skierowanie na leczenie chirurgiczno-ortopedyczne
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Stadium **CVMS I** oznacza, że szczyt wzrostu żuchwy nastąpi nie wcześniej niż za rok, a największy przyrost jej długości obserwuje się w roku następującym po **CVMS II** — to właśnie CVMS II jest idealnym momentem na rozpoczęcie leczenia czynnościowego. Rozpoczęcie terapii natychmiast kusi, bo wada rzeczywiście wymaga leczenia, ale marnuje potencjał wzrostowy i wydłuża fazę aktywną bez zysku. Protrakcja szczęki adresuje **III klasę** szkieletową, a nie retrogenię. Leczenie chirurgiczno-ortopedyczne planuje się dopiero **po zakończeniu wzrostu** szczęk, gdy wada w pełni się ujawni i nie odpowiada na leczenie czynnościowe.
+
+PROJEKT:
+encja: wybór momentu leczenia czynnościowego przy II klasie szkieletowej
+dowód: [s.30] "Stadium CVMS II to idealne stadium, aby rozpocząć leczenie czynnościowe (...) Jeśli stwierdzone zostanie stadium CVMS I, można przynajmniej o rok przesunąć rozpoczęcie leczenia czynnościowego"
+A: mutacja=czas rozpoczęcia | kotwica=wada rzeczywiście wymaga leczenia czynnościowego | granica=przy CVMS I szczyt wzrostu jest dopiero za rok
+B: mutacja=rodzaj wady | kotwica=aparat ortopedyczny w okresie przedpokwitaniowym | granica=protrakcja dotyczy III klasy szkieletowej
+C: KLUCZ
+D: mutacja=płaszczyzna problemu | kotwica=RPE z procą to realna metoda opisana w materiale | granica=dotyczy zwiększonego wymiaru pionowego i zwężenia szczęki
+E: mutacja=faza leczenia | kotwica=leczenie chirurgiczne bywa właściwe w wadach szkieletowych | granica=planowane po zakończeniu wzrostu szczęk

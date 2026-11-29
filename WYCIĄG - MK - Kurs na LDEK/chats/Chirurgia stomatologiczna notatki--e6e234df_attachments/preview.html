@@ -1,0 +1,53 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Kurs na LDEK</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ink); font-family:var(--font-sans, "DM Sans", system-ui, sans-serif); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .deep { fill:var(--ink); }
+  .gold { fill:var(--zenit-gold); }
+  .sage { fill:var(--zenit-sage); }
+  .plate { fill:var(--plate); }
+  .lg { rx:var(--radius-lg); }
+  .md { rx:var(--radius-md); }
+  .dot { fill:var(--zenit-gold); }
+  .words { position:absolute; left:var(--space-8); bottom:var(--space-8); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display, "DM Serif Display", Georgia, serif); font-weight:400; font-size:104px; line-height:.95; color:var(--ink); }
+  .tag { margin:var(--space-3) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      ink 160×272 slab bled off the top (inverts: cream on green, green on cream) · zenit-gold 144×168 · zenit-sage 112×96 · plate 112×104 (the white illustration board) — ≈35% of 960×288
+  arrangement one tall slab with satellites, bottoms on one line space-6 above the edge, space-4 gutters
+  pattern     dot grid, from the brand's "important" marker — a ~10px zenit-gold dot — and the constant dot of the ZENIT mark: 3 rows × 8 dots over the ground above the gold block, thinning to the right
+  scales      sides in space-4 multiples; gutters space-4; dot pitch space-4, dot ⌀ 10px; corners radius-lg (slab, gold), radius-md (sage, plate)
+-->
+<rect class="deep lg" x="16" y="-16" width="160" height="280" rx="14"/>
+<rect class="gold lg" x="192" y="96" width="144" height="168" rx="14"/>
+<rect class="sage md" x="352" y="32" width="112" height="96" rx="10"/>
+<rect class="plate md" x="352" y="160" width="112" height="104" rx="10"/>
+<g>
+<circle class="dot" cx="200" cy="24" r="5"/><circle class="dot" cx="216" cy="24" r="5"/><circle class="dot" cx="232" cy="24" r="5"/><circle class="dot" cx="248" cy="24" r="5"/><circle class="dot" cx="264" cy="24" r="5"/><circle class="dot" cx="280" cy="24" r="5"/><circle class="dot" cx="296" cy="24" r="5"/><circle class="dot" cx="312" cy="24" r="5"/>
+<circle class="dot" cx="200" cy="48" r="5"/><circle class="dot" cx="216" cy="48" r="5"/><circle class="dot" cx="232" cy="48" r="5"/><circle class="dot" cx="248" cy="48" r="5"/><circle class="dot" cx="264" cy="48" r="5"/><circle class="dot" cx="280" cy="48" r="5"/>
+<circle class="dot" cx="200" cy="72" r="5"/><circle class="dot" cx="216" cy="72" r="5"/><circle class="dot" cx="232" cy="72" r="5"/><circle class="dot" cx="248" cy="72" r="5"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Kurs na<br>LDEK</h1>
+<p class="tag">Nauka zaczyna się od dobrego pytania.</p>
+</div>
+</div>
+</body>
+</html>

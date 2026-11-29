@@ -1,0 +1,422 @@
+-- ============================================================
+-- HISTOLOGIA — Batch HISLEK-e2023-1
+-- Źródło: LDEK 2023 sesja 1
+-- Liczba pytań: 60  (globalne ID 240–299)
+-- Numeracja topic-level kontynuowana od batchy 1–4
+-- NOWOŚĆ: pierwsze pytania do HIST-01 i HIST-21
+-- FLAGA (ID 279): duplikat opcji B=D w źródle, klucz A poprawny
+-- ============================================================
+
+INSERT INTO questions (
+  id, topic_id, text, options, correct_option_id,
+  explanation, source_exam, source_code, question_type, is_active
+)
+VALUES
+
+-- Q240 | HIST-14-041 | Układ pokarmowy | Nabłonek kosmków dwunastnicy
+('HIST-14-041', 'HIST-14',
+ 'Nabłonek pokrywający kosmki dwunastnicy to nabłonek:',
+ '[{"id":"a","text":"Jednowarstwowy walcowaty"},{"id":"b","text":"Jednowarstwowy sześcienny"},{"id":"c","text":"Jednowarstwowy płaski"},{"id":"d","text":"Dwuwarstwowy walcowaty"},{"id":"e","text":"Wielowarstwowy płaski nierogowaciejący"}]'::jsonb,
+ 'a',
+ $E$**Nabłonek jelitowy** (od dwunastnicy po odbytnicę) jest **jednowarstwowy walcowaty** z **rąbkiem szczoteczkowym** (mikrokosmkami) — buduje go głównie **enterocyt** (komórka resorpcyjna) oraz **komórki kubkowe** wydzielające śluz, a w głębi krypt — **komórki Panetha** (lizozym, defensyny) i **komórki enteroendokrynne (DNES)**. **Mikrokosmki + kosmki + fałdy okrężne (Kerckringa)** zwiększają powierzchnię chłonną jelita ~600-krotnie. Klinicznie: w **celiakii** dochodzi do **zaniku kosmków** i przerostu krypt → zespół złego wchłaniania (diagnostyka histopatologiczna: klasyfikacja Marsha).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-240', 'single_choice', true),
+
+-- Q241 | HIST-19-030 | Układ rozrodczy | Nabłonek jajowodu — typy komórek
+('HIST-19-030', 'HIST-19',
+ 'Komórki budujące nabłonek jajowodu to:',
+ '[{"id":"a","text":"Komórki urzęsione"},{"id":"b","text":"Komórki wydzielnicze"},{"id":"c","text":"Komórki Kulczyckiego"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'd',
+ $E$**Nabłonek jajowodu** jest **jednowarstwowy walcowaty** i zawiera dwa główne typy: **komórki urzęsione (rzęskowe)** — najliczniejsze w **bańce**, gdzie ruch rzęsek transportuje oocyt/zygotę w stronę macicy, oraz **komórki wydzielnicze (peg cells)** — produkują płyn jajowodowy odżywiający gamety i wspomagający kapacytację plemników. **Komórki Kulczyckiego (DNES)** występują w przewodzie pokarmowym i oddechowym, **nie w jajowodzie** — stąd C błędne. Wysokość nabłonka zmienia się cyklicznie (max w fazie folikularnej pod wpływem estrogenów). Klinicznie: uszkodzenie rzęsek (np. **PID**, chlamydia) → ryzyko **ciąży ektopowej jajowodowej**.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-241', 'single_choice', true),
+
+-- Q242 | HIST-13-013 | Układ odpornościowy | Zrąb śledziony — tkanka siateczkowa
+('HIST-13-013', 'HIST-13',
+ 'Zrąb śledziony tworzy tkanka:',
+ '[{"id":"a","text":"Łączna zbita"},{"id":"b","text":"Łączna luźna"},{"id":"c","text":"Łączna siateczkowa"},{"id":"d","text":"Mięśniowa gładka"},{"id":"e","text":"B, D"}]'::jsonb,
+ 'c',
+ $E$**Zrąb (stroma) narządów limfatycznych obwodowych** — śledziony, węzłów chłonnych, szpiku — buduje **tkanka łączna siateczkowa**: **komórki siateczkowe (retikularne)** + **włókna retikulinowe (kolagen III)** tworzą trójwymiarową sieć, w której rezydują limfocyty, makrofagi i komórki dendrytyczne. **Wyjątkiem jest grasica** — jej zrąb tworzą **komórki nabłonkowo-siateczkowe** pochodzenia endodermalnego (z III kieszonki gardłowej), bo to narząd limfatyczny **centralny**. Torebka i beleczki śledziony zawierają też **miocyty gładkie** (kurczliwość, regulacja objętości krwi rezerwowej). Klinicznie: w **mielofibrozie** zrąb szpiku przerasta tkanką włóknistą → niewydolność hematopoezy.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-242', 'single_choice', true),
+
+-- Q243 | HIST-19-031 | Układ rozrodczy | Nabłonek powierzchni jajnika
+('HIST-19-031', 'HIST-19',
+ 'Nabłonek pokrywający powierzchnię jajnika to nabłonek:',
+ '[{"id":"a","text":"Wielowarstwowy płaski rogowaciejący"},{"id":"b","text":"Jednowarstwowy sześcienny"},{"id":"c","text":"Dwuwarstwowy walcowaty"},{"id":"d","text":"Dwuwarstwowy sześcienny"},{"id":"e","text":"Wielowarstwowy płaski nierogowaciejący"}]'::jsonb,
+ 'b',
+ $E$**Powierzchnię jajnika** pokrywa **nabłonek powierzchniowy (germinalny Waldeyera)** — **jednowarstwowy sześcienny**, leżący bezpośrednio na **białawej** (tunica albuginea, tkanka łączna zbita). Nazwa "germinalny" jest **historyczna i myląca** — nabłonek ten **nie daje początku oocytom** (te pochodzą z gonocytów pierwotnych z pęcherzyka żółtkowego); jest zmodyfikowanym mezotelium otrzewnej. Każda owulacja "rani" tę powierzchnię → regeneracja zachodzi przez proliferację nabłonka. Klinicznie: **~90% raków jajnika** wywodzi się właśnie z **nabłonka powierzchniowego** (raki surowicze, śluzowe, endometrioidalne) — powtarzające się mikrourazy pootopowulacyjne sprzyjają transformacji nowotworowej; ciąże/antykoncepcja hormonalna zmniejszają ryzyko.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-243', 'single_choice', true),
+
+-- Q244 | HIST-16-012 | Skóra | Gruczoły potowe — funkcja i unerwienie
+('HIST-16-012', 'HIST-16',
+ 'Wydzielanie potu:',
+ '[{"id":"a","text":"Służy głównie chłodzeniu poprzez zjawisko parowania"},{"id":"b","text":"Służy wydalaniu produktów przemiany materii - ale w mniejszym stopniu"},{"id":"c","text":"Zachodzi pod kontrolą autonomicznego układu nerwowego"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Gruczoły potowe ekrynowe** wytwarzają **pot izotoniczny** w części wydzielniczej, a w przewodzie wyprowadzającym **resorbują Na⁺** (przy udziale **aldosteronu**) — pot finalny jest hipotoniczny. **Główna funkcja: termoregulacja** przez parowanie (~580 kcal/L odparowanej wody). Wtórnie: wydalanie mocznika, soli, leków. Unerwienie jest **wyjątkowe** — **sympatyczne włókna cholinergiczne** (acetylocholina, nie noradrenalina), jedyny taki przypadek w układzie współczulnym. Klinicznie: w **mukowiscydozie** mutacja **CFTR** upośledza resorpcję Cl⁻ w przewodzie → wysokie **stężenie Cl⁻ w pocie** (>60 mmol/L) jest testem diagnostycznym.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-244', 'single_choice', true),
+
+-- Q245 | HIST-15-021 | Układ oddechowy | Surfaktant — pneumocyty II [powtórka]
+('HIST-15-021', 'HIST-15',
+ 'Surfaktant płucny produkowany jest przez:',
+ '[{"id":"a","text":"Gruczoły śluzowo-surowicze błony podśluzowej tchawicy"},{"id":"b","text":"Pneumocyty typu I"},{"id":"c","text":"Pneumocyty typu II"},{"id":"d","text":"Pneumocyty typu III"},{"id":"e","text":"Komórki szczoteczkowe nabłonka dróg oddechowych"}]'::jsonb,
+ 'c',
+ $E$**Surfaktant** produkują **pneumocyty II rzędu** (komórki ziarniste, ~5% powierzchni pęcherzyka, ale ~60% liczebnie) — magazynują go w **ciałkach blaszkowatych (lamellar bodies)**. Główny składnik to **dipalmitoilo-fosfatydylocholina (DPPC)** + białka **SP-A, SP-B, SP-C, SP-D**; obniża napięcie powierzchniowe → zapobiega zapadaniu się pęcherzyków podczas wydechu. **Pneumocyty II są też komórkami macierzystymi** nabłonka pęcherzykowego — regenerują pneumocyty I po uszkodzeniu. **Pneumocyty III nie istnieją** (dystraktor). Klinicznie: niedobór surfaktantu u wcześniaków → **RDS (zespół błon szklistych)**; leczenie — surfaktant egzogenny dotchawiczo, prenatalnie betametazon matce dla przyspieszenia dojrzewania.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-245', 'single_choice', true),
+
+-- Q246 | HIST-15-022 | Układ oddechowy | Płytki chrzęstne oskrzeli — chrząstka szklista
+('HIST-15-022', 'HIST-15',
+ 'Płytki chrzęstne obecne w oskrzelach buduje:',
+ '[{"id":"a","text":"Chrząstka sprężysta"},{"id":"b","text":"Chrząstka szklista"},{"id":"c","text":"Chrząstka włóknista"},{"id":"d","text":"Tkanka mięśniowa gładka"},{"id":"e","text":"B, D"}]'::jsonb,
+ 'b',
+ $E$**Szkielet chrzęstny dróg oddechowych** (tchawica, oskrzela główne, płatowe, segmentowe) tworzy **chrząstka szklista** — w tchawicy w postaci **podkowiastych pierścieni** (otwartych z tyłu, gdzie biegnie mięsień tchawiczy i przełyk), w oskrzelach **wewnątrzpłucnych** stopniowo redukowanych do **płytek** o nieregularnym kształcie. W **oskrzelikach** chrząstki już nie ma — drożność zapewnia napięcie sprężystych włókien miąższu. Wraz z zanikiem chrząstki narasta warstwa **mięśniówki gładkiej** (max w oskrzelikach). Klinicznie: skurcz tej mięśniówki to istota napadu **astmy** (β₂-agoniści rozkurczają); w **chondromalacji tchawicy** chrząstki tracą sztywność → kolaps wydechowy.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-246', 'single_choice', true),
+
+-- Q247 | HIST-14-042 | Układ pokarmowy | Komórki Browicza-Kupffera — makrofagi wątroby
+('HIST-14-042', 'HIST-14',
+ 'Komórki Browicza-Kupffera obecne są w:',
+ '[{"id":"a","text":"Wątrobie"},{"id":"b","text":"Trzustce"},{"id":"c","text":"Śliniance podjęzykowej"},{"id":"d","text":"Śliniance podżuchwowej"},{"id":"e","text":"Błonie śluzowej macicy"}]'::jsonb,
+ 'a',
+ $E$**Komórki Browicza-Kupffera** to **makrofagi tkankowo-rezydentne wątroby** wywodzące się z **monocytów** (a w okresie płodowym z pęcherzyka żółtkowego). Leżą w świetle **sinusoid wątrobowych**, przylegając do **komórek śródbłonka okienkowego**, i należą do **układu fagocytów jednojądrzastych (MPS)**. Funkcje: **fagocytoza** zestarzałych erytrocytów, bakterii z krwi wrotnej, kompleksów immunologicznych; **prezentacja antygenu**; udział w **metabolizmie żelaza i bilirubiny**. Należy odróżnić od **komórek Ito (gwiaździstych, HSC)** — magazyn witaminy A, aktywują się do miofibroblastów w marskości. Klinicznie: w **WZW** Kupffera aktywowane → uwalniają cytokiny (TNF-α, IL-6) nasilające stan zapalny i włóknienie.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-247', 'single_choice', true),
+
+-- Q248 | HIST-14-043 | Układ pokarmowy | Czynnik wewnętrzny Castle'a — komórki okładzinowe
+('HIST-14-043', 'HIST-14',
+ 'Czynnik Castle'a jest produkowany przez:',
+ '[{"id":"a","text":"Komórki okładzinowe żołądka"},{"id":"b","text":"Komórki okładzinowe trzustki"},{"id":"c","text":"Gruczoły jelitowe"},{"id":"d","text":"Gruczoły kubkowe"},{"id":"e","text":"A, B"}]'::jsonb,
+ 'a',
+ $E$**Czynnik wewnętrzny Castle'a (IF)** to glikoproteina produkowana **wyłącznie przez komórki okładzinowe (parietal cells)** dna i trzonu żołądka — te same, które przez **pompę H⁺/K⁺-ATPazę** wydzielają HCl. IF wiąże **witaminę B₁₂** w żołądku/dwunastnicy, chroni ją przed proteolizą i umożliwia wchłanianie w **jelicie krętym** (przez receptor **kubilina-amnionles**). Komórki okładzinowe **w trzustce nie istnieją** (B to dystraktor). Klinicznie: **niedokrwistość Addisona-Biermera** (megaloblastyczna) to autoimmunologiczne zniszczenie komórek okładzinowych → brak IF → niedobór B₁₂ → zaburzenia hematologiczne i neurologiczne (zwyrodnienie sznurów tylno-bocznych). Diagnostyka: przeciwciała przeciw komórkom okładzinowym i przeciw IF; leczenie: B₁₂ parenteralnie.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-248', 'single_choice', true),
+
+-- Q249 | HIST-14-044 | Układ pokarmowy | Funkcje żołądka — bariera, trawienie, mechanika
+('HIST-14-044', 'HIST-14',
+ 'Podstawowe funkcje żołądka obejmują:',
+ '[{"id":"a","text":"Wytworzenie kwaśnego środowiska czyli bariery przeciwbakteryjnej"},{"id":"b","text":"Kontynuowanie procesu trawienia białek"},{"id":"c","text":"Udział w mechanicznym rozdrabnianiu treści pokarmowej"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Żołądek** pełni trzy podstawowe funkcje jednocześnie. **Bariera kwasowa**: HCl z **komórek okładzinowych** (pH ~1–2) zabija większość bakterii połykanych z pokarmem. **Trawienie białek**: **komórki główne (zymogenne)** wydzielają **pepsynogen**, aktywowany do **pepsyny** w kwaśnym pH; rozpoczyna proteolizę (kontynuacja względem trawienia w jamie ustnej, gdzie były tylko węglowodany dzięki amylazie ślinowej). **Mechaniczne rozdrabnianie i mieszanie**: trójwarstwowa **mięśniówka gładka** (skośna wewnętrzna, okrężna, podłużna) produkuje **chymus** i porcjuje go przez **odźwiernik** do dwunastnicy. Klinicznie: **achlorhydria** (np. po wagotomii, w atroficznym zapaleniu) → wzrost ryzyka infekcji jelitowych i SIBO; **IPP** hamują pompę H⁺/K⁺-ATPazę — ryzyko polipów żołądka i niedoboru B₁₂.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-249', 'single_choice', true),
+
+-- Q250 | HIST-09-016 | Tkanka nerwowa | Splot naczyniówkowy — produkcja PMR
+('HIST-09-016', 'HIST-09',
+ 'Splot naczyniówkowy:',
+ '[{"id":"a","text":"Jest silnie pofałdowany"},{"id":"b","text":"Jest unaczyniony"},{"id":"c","text":"Zagłębia się do wnętrza komór mózgu"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Splot naczyniówkowy (plexus choroideus)** to wpuklenie **opony miękkiej (pia mater)** wraz z licznymi naczyniami włosowatymi do światła **komór mózgu** (bocznych, III i IV), pokryte **wyściółką zmodyfikowaną — nabłonkiem sześciennym** o silnie **pofałdowanej powierzchni** (mikrokosmki + liczne mitochondria → wysoki transport jonów). Produkuje **PMR** (~500 ml/dobę, objętość przestrzeni ~150 ml → wymiana ~3–4 razy/d). Bariera **krew-PMR** to **ścisłe połączenia (zonulae occludentes) między komórkami nabłonka splotu** (śródbłonek kapilar jest tu okienkowy, bariera po stronie nabłonkowej — odwrotnie niż w BBB). Klinicznie: brodawczak splotu (papilloma) → nadmiar PMR → **wodogłowie**; w **bakteryjnym zapaleniu opon** wzrasta liczba leukocytów w PMR (norma ~5/µl).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-250', 'single_choice', true),
+
+-- Q251 | HIST-07-007 | Chrząstka | Małżowina uszna — chrząstka sprężysta
+('HIST-07-007', 'HIST-07',
+ 'Małżowinę uszną buduje:',
+ '[{"id":"a","text":"Chrząstka sprężysta"},{"id":"b","text":"Chrząstka szklista"},{"id":"c","text":"Chrząstka włóknista"},{"id":"d","text":"Tkanka kostna grubowłóknista"},{"id":"e","text":"Tkanka łączna luźna"}]'::jsonb,
+ 'a',
+ $E$**Chrząstka sprężysta** występuje w miejscach wymagających **elastyczności i pamięci kształtu**: **małżowina uszna, przewód słuchowy zewnętrzny, trąbka słuchowa Eustachiusza, nagłośnia, chrząstki rożkowate i klinowate krtani**. W macierzy oprócz **kolagenu II** zawiera obfite **włókna sprężyste (elastyna + fibryliny)** widoczne po barwieniu **orceiną** lub **rezorcyną-fuksyną**. Ochrzęstna obecna, **bez zwapnień**. Klinicznie: zapalenie chrząstki małżowiny (**perichondritis**, np. po piercingu) → ryzyko deformacji ("kalafiorowate ucho"); w **polichromatyzującym zapaleniu chrząstek (relapsing polychondritis)** atakowane są wszystkie chrząstki sprężyste i szkliste — autoimmunologia anty-kolagen II.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-251', 'single_choice', true),
+
+-- Q252 | HIST-18-030 | Gruczoły wewnątrzwydzielnicze | Aldosteron — mineralokortykoid [powtórka]
+('HIST-18-030', 'HIST-18',
+ 'Przedstawicielem mineralokortykoidów jest:',
+ '[{"id":"a","text":"Aldosteron"},{"id":"b","text":"Kortyzol"},{"id":"c","text":"ACTH"},{"id":"d","text":"Wazopresyna"},{"id":"e","text":"Oksytocyna"}]'::jsonb,
+ 'a',
+ $E$**Aldosteron** to główny **mineralokortykoid** produkowany przez **komórki warstwy kłębuszkowatej (zona glomerulosa)** kory nadnerczy. Działa na **kanaliki kręte dalsze i zbiorcze nerek**: ↑ ekspresja **ENaC** i **Na⁺/K⁺-ATPazy** → resorpcja Na⁺ (i wody), wydalanie K⁺ i H⁺. Wydzielanie regulowane głównie przez **układ RAA** (renina-angiotensyna II-aldosteron) i hiperkaliemia. **Kortyzol** to glikokortykoid (warstwa pasmowata), **wazopresyna i oksytocyna** to hormony tylnego płata przysadki. Mnemoniczka kory nadnerczy: **"GFR — Salt, Sugar, Sex"** (Glomerulosa=Salt/aldosteron; Fasciculata=Sugar/kortyzol; Reticularis=Sex/androgeny). Klinicznie: **gruczolak Conna** → pierwotny hiperaldosteronizm (HTN, hipokaliemia, alkaloza); **choroba Addisona** → hiponatremia, hiperkaliemia, hipotensja.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-252', 'single_choice', true),
+
+-- Q253 | HIST-07-008 | Chrząstka | Nagłośnia — chrząstka sprężysta
+('HIST-07-008', 'HIST-07',
+ 'Nagłośnię buduje:',
+ '[{"id":"a","text":"Chrząstka sprężysta"},{"id":"b","text":"Chrząstka szklista"},{"id":"c","text":"Chrząstka włóknista"},{"id":"d","text":"Tkanka kostna grubowłóknista"},{"id":"e","text":"Tkanka łączna luźna"}]'::jsonb,
+ 'a',
+ $E$**Nagłośnia (epiglottis)** to listek chrząstki **sprężystej** pokryty od strony językowej **nabłonkiem wielowarstwowym płaskim nierogowaciejącym** (kontakt z pokarmem), a od strony krtaniowej **nabłonkiem wielorzędowym walcowatym urzęsionym** (droga oddechowa). Elastyczność chrząstki sprężystej (obfite **włókna elastyczne** w macierzy) pozwala nagłośni odginać się ku dołowi przy połykaniu, zamykając wejście do krtani. Pozostałe chrząstki krtani: **tarczowata, pierścieniowata, większość nalewkowatej** — szkliste; **rożkowate i klinowate** — sprężyste. Klinicznie: **ostre nagłośniowe zapalenie (epiglottitis)** — najczęściej **Haemophilus influenzae typu b** u dzieci — może błyskawicznie zamknąć drogi oddechowe; szczepienie Hib drastycznie zmniejszyło zachorowalność.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-253', 'single_choice', true),
+
+-- Q254 | HIST-18-031 | Gruczoły wewnątrzwydzielnicze | Kortyzol — warstwa pasmowata [powtórka]
+('HIST-18-031', 'HIST-18',
+ 'Kortyzol produkowany jest przez komórki:',
+ '[{"id":"a","text":"Rdzenia nadnerczy"},{"id":"b","text":"Warstwy pasmowatej kory nadnerczy"},{"id":"c","text":"Warstwy kłębuszkowatej kory nadnerczy"},{"id":"d","text":"Podwzgórzowe"},{"id":"e","text":"Część dalsza przysadki mózgowej"}]'::jsonb,
+ 'b',
+ $E$**Kortyzol** to główny **glikokortykoid** człowieka, produkowany przez **komórki warstwy pasmowatej (zona fasciculata)** — najgrubszej, ułożonej w pionowe **pasma** komórek bogatych w lipidy (**spongiocyty**). Stymulacja przez **ACTH** z **części dalszej (przedniej) przysadki**, ta z kolei przez **CRH** z podwzgórza — oś **HPA** z **dobową rytmiką** (szczyt rano). Funkcje: glukoneogeneza, lipoliza, proteoliza, immunosupresja, wzrost wrażliwości naczyń na katecholaminy. **Rdzeń nadnerczy** produkuje **katecholaminy** (chromafinocyty, ~80% adrenaliny, ~20% noradrenaliny). Klinicznie: **zespół Cushinga** (nadmiar) — twarz księżycowata, bawoli kark, rozstępy, osteoporoza, hiperglikemia; **choroba Addisona** (niedobór) — hipotensja, hiperpigmentacja (↑ACTH stymuluje też MSH).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-254', 'single_choice', true),
+
+-- Q255 | HIST-13-014 | Układ odpornościowy | Grasica — zrąb nabłonkowo-siateczkowy [powtórka]
+('HIST-13-014', 'HIST-13',
+ 'Cechą grasicy jest:',
+ '[{"id":"a","text":"Zrąb zbudowany z tkanki nabłonkowej"},{"id":"b","text":"Zrąb zbudowany z tkanki łącznej siateczkowej"},{"id":"c","text":"Obecność licznych komórek kwasochłonnych"},{"id":"d","text":"A, B"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'a',
+ $E$**Grasica** jest **wyjątkiem** wśród narządów limfatycznych — jej zrąb tworzy **tkanka nabłonkowo-siateczkowa** (komórki nabłonkowe gwiaździste połączone desmosomami, NIE klasyczna tkanka siateczkowa z włóknami retikulinowymi). Pochodzi z **endodermy III kieszonki gardłowej**. W korze: **TEC korowe** (selekcja pozytywna na MHC własnym). W rdzeniu: **TEC rdzeniowe** + **ciałka Hassalla** (warstwowo ułożone, kwasochłonne, koncentryczne). **mTEC eksprymują AIRE** — prezentują autoantygeny w selekcji negatywnej (klucz dla tolerancji centralnej). Klinicznie: **myasthenia gravis** często towarzyszy hiperplazji/grasiczakowi grasicy → tymektomia jako leczenie; **zespół DiGeorge'a** (delecja 22q11) — aplazja grasicy → ciężki niedobór odporności komórkowej.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-255', 'single_choice', true),
+
+-- Q256 | HIST-07-009 | Chrząstka | Regulacja wzrostu chrząstki — somatotropina
+('HIST-07-009', 'HIST-07',
+ 'Głównym regulatorem wzrostu chrząstki szklistej jest:',
+ '[{"id":"a","text":"Somatotropina"},{"id":"b","text":"ACTH"},{"id":"c","text":"TSH"},{"id":"d","text":"FSH"},{"id":"e","text":"Insulina"}]'::jsonb,
+ 'a',
+ $E$**Somatotropina (GH, hormon wzrostu)** z **komórek somatotropowych** części dalszej przysadki jest **głównym regulatorem wzrostu chrząstki szklistej** — działa głównie **pośrednio**, indukując w wątrobie i lokalnie w chrząstce produkcję **IGF-1 (somatomedyny C)**, która stymuluje **chondrocyty płytek wzrostowych** do proliferacji i syntezy macierzy. **Płytka wzrostowa (epifizealna)** to **chrząstka szklista** w strefach: rezerwowej, proliferacyjnej, przerostowej, zwapnienia i ossyfikacji. Klinicznie: nadmiar GH przed zarastaniem płytek wzrostowych → **gigantyzm**; po zarastaniu → **akromegalia**; niedobór → **karłowatość przysadkowa**. Achondroplazja — mutacja **FGFR3** (konstytutywna aktywacja → hamowanie proliferacji chondrocytów → karłowatość z krótkimi kończynami).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-256', 'single_choice', true),
+
+-- Q257 | HIST-13-015 | Układ odpornościowy | Węzły chłonne — kora, rdzeń, zatoki [powtórka]
+('HIST-13-015', 'HIST-13',
+ 'Cechą węzłów chłonnych jest:',
+ '[{"id":"a","text":"Obecność części rdzennej i korowej"},{"id":"b","text":"Obecność zatok brzeżnych i promienistych"},{"id":"c","text":"Zrąb zbudowany z tkanki łącznej siateczkowej"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Węzeł chłonny** ma trzyczęściową architekturę: **kora** (z **grudkami chłonnymi pierwotnymi/wtórnymi** = strefa B-zależna), **przykora (parakora)** = strefa T-zależna (z **HEV** — żyłki o wysokim śródbłonku, miejsce wnikania limfocytów z krwi), **rdzeń** ze **sznurami rdzennymi** i **zatokami rdzennymi**. **Chłonka** wchodzi przez **naczynia doprowadzające** → **zatoka brzeżna (podtorebkowa)** → **zatoki promieniste** → **zatoki rdzenne** → **naczynia odprowadzające z wnęki**. Zrąb to **tkanka łączna siateczkowa** (włókna retikulinowe + komórki retikularne). Klinicznie: powiększenie węzłów (**limfadenopatia**) — odczynowa (infekcje), nowotworowa (chłoniaki Hodgkina, NHL, przerzuty); **Hodgkin** — patognomoniczne **komórki Reed-Sternberga** ("sowie oczy").$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-257', 'single_choice', true),
+
+-- Q258 | HIST-18-032 | Gruczoły wewnątrzwydzielnicze | Przytarczyce — komórki główne, oksyfilne i adipocyty
+('HIST-18-032', 'HIST-18',
+ 'Komórki główne, kwasochłonne i adipocyty to cecha budowy histologicznej:',
+ '[{"id":"a","text":"Tarczycy"},{"id":"b","text":"Przytarczyc"},{"id":"c","text":"Trzustki"},{"id":"d","text":"Ślinianki podjęzykowej"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'b',
+ $E$**Przytarczyce** zawierają dwa typy komórek miąższowych: **komórki główne (chief cells)** — drobne, jasne, **produkują parathormon (PTH)** — najliczniejsze; oraz **komórki oksyfilne (kwasochłonne)** — większe, z obfitym cytoplazmem bogatym w **mitochondria**, pojawiają się po pokwitaniu; funkcja niejasna (prawdopodobnie nieczynne formy komórek głównych). W zrębie z wiekiem narasta liczba **adipocytów** (po 30. r.ż. nawet do 50% objętości narządu). PTH → ↑Ca²⁺ w surowicy (resorpcja kostna przez osteoklasty, resorpcja Ca w nerkach, aktywacja witaminy D w nerkach → ↑wchłanianie jelitowe). Klinicznie: **pierwotna nadczynność przytarczyc** (gruczolak) → hiperkalcemia, kamica, osteoporoza; **niedoczynność** po tyreoidektomii → tężyczka hipokalcemiczna (objaw Chvostka, Trousseau).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-258', 'single_choice', true),
+
+-- Q259 | HIST-15-023 | Układ oddechowy | Nabłonek oskrzeli płatowych
+('HIST-15-023', 'HIST-15',
+ 'W oskrzelach płatowych występuje nabłonek:',
+ '[{"id":"a","text":"Jednowarstwowy płaski"},{"id":"b","text":"Wielowarstwowy płaski"},{"id":"c","text":"Wielorzędowy walcowaty urzęsiony"},{"id":"d","text":"Jednowarstwowy sześcienny"},{"id":"e","text":"Przejściowy"}]'::jsonb,
+ 'c',
+ $E$**Drogi oddechowe** wykazują **stopniowe upraszczanie nabłonka** od góry ku dołowi. Od jam nosowych przez tchawicę i **oskrzela główne, płatowe, segmentowe** dominuje **nabłonek wielorzędowy walcowaty urzęsiony z komórkami kubkowymi** (komórki rzęskowe, kubkowe, podstawne, szczoteczkowe, DNES = komórki Kulczyckiego). W **oskrzelikach** przechodzi w **jednowarstwowy walcowaty/sześcienny urzęsiony**, w **oskrzelikach końcowych i oddechowych** bez komórek kubkowych, z **komórkami Clary/klubkowatymi**. W **pęcherzykach** — pneumocyty I i II. Klinicznie: palenie niszczy rzęski + zwiększa liczbę komórek kubkowych → przewlekłe zapalenie oskrzeli; **zespół Kartagenera** (dyskineza rzęsek, mutacja **DNAI/DNAH**) → przewlekłe infekcje, rozstrzenie oskrzeli, niepłodność, situs inversus.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-259', 'single_choice', true),
+
+-- Q260 | HIST-19-032 | Układ rozrodczy | Endometrium — warstwa czynnościowa i podstawna
+('HIST-19-032', 'HIST-19',
+ 'Warstwa czynnościowa i podstawna to składowe histologiczne:',
+ '[{"id":"a","text":"Błony mięśniowej macicy"},{"id":"b","text":"Błony surowiczej macicy"},{"id":"c","text":"Błony śluzowej macicy"},{"id":"d","text":"Nabłonka jajowodu"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'c',
+ $E$**Endometrium (błona śluzowa macicy)** dzieli się na dwie warstwy: **warstwę czynnościową (stratum functionale)** — powierzchowną, **złuszczaną cyklicznie podczas miesiączki**, oraz **warstwę podstawną (stratum basale)** — głęboką, przylegającą do mięśniówki, **nie złuszczaną** — to z niej **regeneruje się funkcjonalna** w fazie proliferacyjnej. Unaczynienie kluczowe: **tętnice spiralne** zaopatrują warstwę czynnościową, **tętnice proste** — warstwę podstawną. Spadek progesteronu pod koniec cyklu → skurcz tętnic spiralnych → niedokrwienie i złuszczanie czynnościowej = miesiączka. Klinicznie: **endometrioza** — ektopowe ogniska endometrium → ból miednicy, niepłodność; **rak endometrium** — głównie postmenopauzalny, czynnik ryzyka: nadmiar estrogenów bez progesteronu.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-260', 'single_choice', true),
+
+-- Q261 | HIST-04-004 | Tkanka nabłonkowa | Nabłonek jednowarstwowy walcowaty — lokalizacje
+('HIST-04-004', 'HIST-04',
+ 'Nabłonek jednowarstwowy walcowaty:',
+ '[{"id":"a","text":"Pokrywa błonę śluzową jajowodu"},{"id":"b","text":"Wyściela jamę macicy"},{"id":"c","text":"Jest charakterystyczny dla tchawicy"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'd',
+ $E$**Nabłonek jednowarstwowy walcowaty** występuje w **jajowodzie** (urzęsiony + wydzielniczy peg cells), **macicy** (endometrium — walcowaty z gruczołami w blaszce właściwej), **żołądku** (powierzchnia + dołeczki, komórki śluzowe), **jelicie cienkim i grubym** (enterocyty + komórki kubkowe), **pęcherzyku żółciowym**, **kanałach Heringa wątroby**. **Tchawica natomiast ma nabłonek wielorzędowy walcowaty urzęsiony** (NIE jednowarstwowy — choć wszystkie komórki dotykają błony podstawnej, jądra są na różnej wysokości → wygląda na "wielowarstwowy") — stąd C błędne. Klinicznie: w **metaplazji jelitowej żołądka** (np. po przewlekłym H. pylori) nabłonek walcowaty żołądkowy zmienia się na jelitowy z komórkami kubkowymi → stan przedrakowy raka gruczołowego żołądka.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-261', 'single_choice', true),
+
+-- Q262 | HIST-12-016 | Krew i hemopoeza | Eozynofile — tasiemiec uzbrojony
+('HIST-12-016', 'HIST-12',
+ 'U pacjenta wykryto obecność tasiemca uzbrojonego. W jego krwi wzrasta ilość:',
+ '[{"id":"a","text":"Retikulocytów"},{"id":"b","text":"Komórek NK"},{"id":"c","text":"Limfocytów T"},{"id":"d","text":"Granulocytów kwasochłonnych"},{"id":"e","text":"Megakarioblastów"}]'::jsonb,
+ 'd',
+ $E$**Granulocyty kwasochłonne (eozynofile)** to leukocyty 2–4% leukocytów krwi, z **dwupłatowym jądrem** i **dużymi kwasochłonnymi ziarnistościami** zawierającymi: **główne białko zasadowe (MBP)**, **białko kationowe (ECP)**, **neurotoksynę (EDN)**, **peroksydazę eozynofilową (EPO)**. Główne role: **obrona przeciwpasożytnicza** (zwłaszcza **helminty** — tasiemce, glista, włośnica, schistosoma) oraz **regulacja reakcji alergicznych**. Mnemoniczka przyczyn eozynofilii: **"NAACP"** — Neoplasia, Allergy/Asthma, Addison, Connective tissue disease, Parasites. Klinicznie: w **inwazji Taenia solium (tasiemiec uzbrojony)** możliwa też **wągrzyca (cysticerkoza)** OUN — niebezpieczna; leczenie albendazol/prazykwantel.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-262', 'single_choice', true),
+
+-- Q263 | HIST-09-017 | Tkanka nerwowa | Kora mózgu — warstwa drobinowa (I)
+('HIST-09-017', 'HIST-09',
+ 'Warstwa drobinowa to cecha budowy histologicznej:',
+ '[{"id":"a","text":"Kory mózgu"},{"id":"b","text":"Przytarczyc"},{"id":"c","text":"Ependymy"},{"id":"d","text":"Tarczycy"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'a',
+ $E$**Kora mózgu (neocortex)** składa się klasycznie z **6 warstw** (od powierzchni): **I — drobinowa (molecularis)** — uboga w komórki, bogata we włókna styczne i dendryty; **II — ziarnista zewnętrzna** (drobne neurony piramidowe i ziarniste); **III — piramidowa zewnętrzna** (główne źródło włókien spoidłowych i kojarzeniowych); **IV — ziarnista wewnętrzna** (główne wejście korowe ze wzgórza — szczególnie rozwinięta w korze czuciowej); **V — piramidowa wewnętrzna** (komórki Betza w polu ruchowym — największe neurony w korze, włókna piramidowe); **VI — wielokształtna** (głównie do wzgórza). Mnemoniczka: **"Molly Eats Peanut Butter In Mountains"**. Klinicznie: zwyrodnienia korowe (Alzheimer — głównie warstwy II i III, neurofibrylarne sploty + blaszki β-amyloidowe); stwardnienie korowe (w stwardnieniu guzowatym).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-263', 'single_choice', true),
+
+-- Q264 | HIST-17-010 | Układ moczowy | Moczowód — nabłonek przejściowy
+('HIST-17-010', 'HIST-17',
+ 'Błonę śluzową moczowodu pokrywa nabłonek:',
+ '[{"id":"a","text":"Jednowarstwowy płaski"},{"id":"b","text":"Wielowarstwowy płaski"},{"id":"c","text":"Wielorzędowy walcowaty urzęsiony"},{"id":"d","text":"Jednowarstwowy sześcienny"},{"id":"e","text":"Przejściowy"}]'::jsonb,
+ 'e',
+ $E$**Nabłonek przejściowy (urotelium)** wyściela **drogi moczowe**: kielichy nerkowe, miedniczkę, moczowody, pęcherz moczowy, początkowy odcinek cewki. **Wielowarstwowy**, z charakterystycznymi **komórkami parasolowatymi (umbrella cells)** w warstwie powierzchniowej — często **dwujądrzaste, poliploidalne**, ze sztywnymi **płytkami błonowymi (uroplakiny)** w błonie szczytowej, połączone **zonulae occludentes**. Nabłonek **rozciąga się** (gdy pęcherz wypełniony — komórki "spłaszczają się"; gdy pusty — wygląda na 6+ warstw, komórki kopułkowate). Pod nabłonkiem **blaszka właściwa** + **dwie warstwy mięśniówki gładkiej**. Klinicznie: **rak urotelialny (przejściowokomórkowy)** — najczęstszy nowotwór dróg moczowych; czynniki ryzyka: palenie, aminy aromatyczne.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-264', 'single_choice', true),
+
+-- Q265 | HIST-15-024 | Układ oddechowy | Makrofagi pęcherzykowe — funkcje
+('HIST-15-024', 'HIST-15',
+ 'Makrofagi płucne uczestniczą w:',
+ '[{"id":"a","text":"Produkowaniu surfaktantu"},{"id":"b","text":"Pochłanianiu nadmiaru surfaktantu"},{"id":"c","text":"Indukcji odpowiedzi immunologicznej typu komórkowego w płucach"},{"id":"d","text":"Fagocytozie ciał obcych"},{"id":"e","text":"B, C, D"}]'::jsonb,
+ 'e',
+ $E$**Makrofagi pęcherzykowe (alveolar macrophages, "dust cells")** to **tkankowo-rezydentne makrofagi płuc**; leżą **wolno w świetle pęcherzyków** lub w **przegrodach międzypęcherzykowych**. Funkcje: **fagocytoza** kurzu, bakterii, wirusów, komórek apoptotycznych; **pochłanianie nadmiaru surfaktantu** (recykling komponentów lipidowo-białkowych); **prezentacja antygenu** limfocytom T (indukcja odpowiedzi komórkowej); produkcja cytokin (IL-1, IL-6, TNF-α). **Surfaktantu NIE produkują** — to rola **pneumocytów II**, stąd A błędne. Klinicznie: makrofagi obciążone hemosyderyną ("**heart failure cells**") w obrzęku/krwawieniach do pęcherzyków; **proteinoza pęcherzykowa płuc (PAP)** — defekt receptora GM-CSF → upośledzony katabolizm surfaktantu; **pylice** — fagocytoza krzemionki → destrukcja makrofagów → włóknienie.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-265', 'single_choice', true),
+
+-- Q266 | HIST-18-033 | Gruczoły wewnątrzwydzielnicze | Szyszynka — pinealocyty
+('HIST-18-033', 'HIST-18',
+ 'Pinealocyty obecne są w:',
+ '[{"id":"a","text":"Szyszynce"},{"id":"b","text":"Części dalszej przysadki"},{"id":"c","text":"Części nerwowej przysadki"},{"id":"d","text":"Trzustce"},{"id":"e","text":"Wyspie Langerhansa"}]'::jsonb,
+ 'a',
+ $E$**Szyszynka (epifiza, glandula pinealis)** to mały nieparzysty narząd międzymózgowia (~150 mg), zawierający dwa typy komórek: **pinealocyty** (jasne komórki neuroendokrynne z licznymi wypustkami, produkują **melatoninę** z serotoniny przez **NAT** i **HIOMT**) oraz **astrocyty śródmiąższowe**. Charakterystyczne **piasek mózgowy (corpora arenacea)** — złogi hydroksyapatytu, narastają z wiekiem (radiologiczny marker linii środkowej). Synteza melatoniny regulowana **cyklem światło-ciemność** przez: siatkówka → jądro nadskrzyżowaniowe podwzgórza → pień mózgu → zwoje współczulne → noradrenergiczne unerwienie szyszynki (max w nocy). Klinicznie: **pinealoma** — guz okolicy szyszynki → **zespół Parinauda** (porażenie wzroku ku górze) i **przedwczesne dojrzewanie płciowe** (jeśli niszczy szyszynkę).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-266', 'single_choice', true),
+
+-- Q267 | HIST-12-017 | Krew i hemopoeza | Płytki krwi — ziarnistości alfa i delta [powtórka]
+('HIST-12-017', 'HIST-12',
+ 'Ziarnistości delta i alfa są cechą charakterystyczną:',
+ '[{"id":"a","text":"Retikulocytów"},{"id":"b","text":"Komórek NK"},{"id":"c","text":"Limfocytów T"},{"id":"d","text":"Granulocytów kwasochłonnych"},{"id":"e","text":"Płytek krwi"}]'::jsonb,
+ 'e',
+ $E$**Płytki krwi (trombocyty)** to bezjądrzaste **fragmenty cytoplazmy megakariocytów** (2–4 µm, 150–400 ×10³/µL). Mają trzy typy ziarnistości: **α-ziarnistości** (najliczniejsze) — białka adhezyjne (**fibrynogen, vWF, fibronektyna**), czynniki krzepnięcia V, VIII, XIII, czynniki wzrostu (**PDGF, TGF-β**), P-selektyna; **δ-ziarnistości (gęste, dense bodies)** — drobnocząsteczkowe mediatory: **ADP, ATP, serotonina, jony Ca²⁺, polifosforany**; **λ-ziarnistości** (lizosomalne, enzymy hydrolityczne). Klinicznie: **trombastenia Glanzmanna** — defekt GPIIb/IIIa (brak agregacji); **zespół Bernarda-Souliera** — defekt GPIb (brak adhezji do vWF); **HIT** → przeciwciała anty-PF4-heparyna → aktywacja płytek → paradoksalne zakrzepy.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-267', 'single_choice', true),
+
+-- Q268 | HIST-21-001 | Rozwój zęba | Zębina — kolagen I, nie II (FAŁSZYWE)
+('HIST-21-001', 'HIST-21',
+ 'Wskaż zdanie fałszywe dotyczące zębiny:',
+ '[{"id":"a","text":"Zębina stanowi uwapnioną tkankę składającą się z 70% z hydroksyapatytu"},{"id":"b","text":"Macierz organiczna zębiny zawiera kolagen typu II"},{"id":"c","text":"Macierz organiczna zębiny zawiera proteoglikany"},{"id":"d","text":"A, B"},{"id":"e","text":"A, C"}]'::jsonb,
+ 'b',
+ $E$**Zębina (dentyna)** to zmineralizowana tkanka twarda zęba, produkowana przez **odontoblasty** (z brodawki zębowej, pochodzenia ektomezenchymalnego z grzebienia nerwowego). Skład: **~70% nieorganiczne (hydroksyapatyt)**, **~20% organiczne**, **~10% woda**. Macierz organiczna to **głównie kolagen typu I** (NIE typu II — typ II jest w chrząstce!), **fosfoforyny (DPP)**, **sialoproteiny zębinowe (DSP)**, **proteoglikany** (dekoryna, biglikan), **GAG** (siarczan dermatanu i chondroityny). Charakterystyczne **kanaliki zębinowe** z **wypustkami Tomesa** (procesy cytoplazmatyczne odontoblastów) — perły zębinotwórcze pozostają na granicy z miazgą całe życie. Klinicznie: **dentinogenesis imperfecta** — mutacja DSPP, zęby opalizujące, kruche; **nadwrażliwość zębów** — odsłonięte kanaliki zębinowe, teoria hydrodynamiczna Brännströma.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-268', 'single_choice', true),
+
+-- Q269 | HIST-12-018 | Krew i hemopoeza | Neutrofile — pierwsza linia, chemotaksja
+('HIST-12-018', 'HIST-12',
+ 'Leukocytami, które jako pierwsze docierają do miejsc zakażenia, gdzie aktywnie podążają za bakteriami są:',
+ '[{"id":"a","text":"Granulocyty obojętnochłonne"},{"id":"b","text":"Eozynofile"},{"id":"c","text":"Bazofile"},{"id":"d","text":"Limfocyty T"},{"id":"e","text":"Limfocyty B"}]'::jsonb,
+ 'a',
+ $E$**Granulocyty obojętnochłonne (neutrofile)** to najliczniejsze leukocyty krwi (50–70%) i **pierwsza linia obrony przeciwbakteryjnej**. Jądro **wielopłatowe (2–5 płatów)**, ziarnistości: **pierwotne (azurochłonne)** — mieloperoksydaza, defensyny, lizozym; **wtórne (specyficzne)** — laktoferyna, kolagenaza, lizozym; **trzeciorzędowe** — żelatynaza. Mechanizm: w miejscu zakażenia uwalniane są **chemokiny (IL-8/CXCL8), C5a, LTB4, fMLP** → neutrofile **toczą się (selektyny) → adhezja silna (integryny LFA-1/Mac-1 — ICAM)** → **diapedeza** → **chemotaksja** → **fagocytoza** (z wybuchem tlenowym, NADPH-oksydaza, **NET-osis**). Klinicznie: **przewlekła choroba ziarniniakowa (CGD)** — defekt NADPH-oksydazy → nawracające infekcje katalazo-dodatnimi; **niedobór adhezji leukocytów (LAD-1)** — defekt CD18/integryn → opóźnione odpadanie kikuta pępowiny.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-269', 'single_choice', true),
+
+-- Q270 | HIST-17-011 | Układ moczowy | Bariera filtracyjna kłębuszka — ładunek ujemny, nie dodatni
+('HIST-17-011', 'HIST-17',
+ 'Wskaż zdanie fałszywe dotyczące bariery filtracyjnej kłębuszka nerkowego:',
+ '[{"id":"a","text":"Pomiędzy splatającymi się wypustkami stopowatymi podocytów znajdują się pory szczeliny filtracyjnej o szerokości 25-30 nm"},{"id":"b","text":"Przepony filtracyjne to szczeliny utworzone przez sąsiadujące wypustki stopowate podocytów i pomostujące szczeliny filtracyjne"},{"id":"c","text":"Wychodząc z błon komórkowych po obu stronach szczeliny filtracyjnej glikoproteiny i proteoglikany oddziałują ze sobą tworząc otwory w szczelinie filtracyjnej, której powierzchnia ma ładunek dodatni"},{"id":"d","text":"A, B"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'c',
+ $E$**Bariera filtracyjna kłębuszka**: **(1) śródbłonek okienkowy** (fenestracje 70–100 nm, bez przepony), **(2) błona podstawna kłębuszka (GBM)** — zawiera **kolagen IV, lamininę, perlecan, agrin** bogate w **polianionowe heparynosiarczanowe GAG** → **ujemny** ładunek; **(3) podocyty z wypustkami stopowatymi** połączonymi **przeponą filtracyjną (slit diaphragm)** z **nefryny i podocyny**. Kluczowe: ładunek bariery jest **ujemny**, **nie dodatni** (stąd C fałszywe) — odpycha **aniony organiczne** (głównie albuminę). Klinicznie: **zespół nerczycowy minimalnych zmian (MCD)** — utrata anionów na barierze → masywna albuminuria, fuzja wypustek stopowatych w MET; **zespół Alporta** — mutacja kolagenu IV α3/α4/α5 → progresywne uszkodzenie GBM + głuchota.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-270', 'single_choice', true),
+
+-- Q271 | HIST-17-012 | Układ moczowy | Cewka męska — nabłonek wielowarstwowy płaski w odcinku terminalnym
+('HIST-17-012', 'HIST-17',
+ 'Część gąbczasta cewki moczowej w końcowym fragmencie wysłana jest nabłonkiem:',
+ '[{"id":"a","text":"Jednowarstwowym płaskim"},{"id":"b","text":"Wielowarstwowym płaskim"},{"id":"c","text":"Wielorzędowym walcowatym urzęsionym"},{"id":"d","text":"Jednowarstwowym sześciennym"},{"id":"e","text":"Przejściowym"}]'::jsonb,
+ 'b',
+ $E$**Cewka moczowa męska** zmienia nabłonek wzdłuż swojego przebiegu (~20 cm): **część sterczowa** — początkowo **przejściowy (urotelium)**, dalej **wielorzędowy walcowaty**; **część błoniasta** (przez przeponę moczowo-płciową) — **wielorzędowy walcowaty**; **część gąbczasta (w prąciu)** — głównie **wielorzędowy/wielowarstwowy walcowaty**, ale **końcowy fragment (w obrębie żołędzi/ujścia zewnętrznego)** zmienia się w **wielowarstwowy płaski nierogowaciejący** (kontynuacja z nabłonkiem żołędzi i napletka — ochrona przed urazami mechanicznymi i kontaktem ze środowiskiem). Klinicznie: **rak cewki moczowej** — w odcinku dystalnym (płaski) → płaskonabłonkowy; w proksymalnym (przejściowy) → urotelialny. Krótkość cewki kobiecej → częstsze UTI u kobiet.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-271', 'single_choice', true),
+
+-- Q272 | HIST-12-019 | Krew i hemopoeza | Eryptoza — śledziona, wątroba, szpik
+('HIST-12-019', 'HIST-12',
+ 'Starzejące się lub uszkodzone erytrocyty są rozpoznawane i usuwane z krążenia głównie przez makrofagi:',
+ '[{"id":"a","text":"Śledziony"},{"id":"b","text":"Wątroby"},{"id":"c","text":"Szpiku kostnego"},{"id":"d","text":"A, C"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Erytrocyty żyją ~120 dni** w krążeniu, po czym są usuwane przez **makrofagi układu jednojądrzastych fagocytów (MPS)** w trzech głównych miejscach: **śledziona** (główne miejsce, **pulpa czerwona** — sznury Billrotha i zatoki), **wątroba** (komórki **Browicza-Kupffera** w sinusoidach), **szpik kostny** (makrofagi szpikowe). Mechanizm: starzejące się RBC eksponują **fosfatydyloserynę** (PS) na zewnątrz, tracą **CD47** ("don't eat me"). Recykling: **hem** → bilirubina (do wątroby, sprzęganie, wydalanie z żółcią); **żelazo** → ferrytyna/hemosyderyna (recykling do erytropoezy via transferyna); **globina** → aminokwasy. Klinicznie: w **niedokrwistościach hemolitycznych** (sferocytoza, talasemia, sierpowata) — przedwczesna destrukcja → splenomegalia, żółtaczka pośrednia, ↑LDH, ↓haptoglobina.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-272', 'single_choice', true),
+
+-- Q273 | HIST-12-020 | Krew i hemopoeza | Białko prążka 3 (band 3, AE1)
+('HIST-12-020', 'HIST-12',
+ 'Białko prążka 3 jest charakterystyczne dla:',
+ '[{"id":"a","text":"Erytrocytów"},{"id":"b","text":"Osteoklastów"},{"id":"c","text":"Limfocytów T"},{"id":"d","text":"Granulocytów kwasochłonnych"},{"id":"e","text":"Płytek krwi"}]'::jsonb,
+ 'a',
+ $E$**Białko prążka 3 (band 3, AE1, SLC4A1)** to **wymiennik anionowy Cl⁻/HCO₃⁻** w błonie erytrocyta, jedno z najliczniejszych białek błonowych RBC (~1 mln cząsteczek/komórkę). Funkcje: **wymiana CO₂ za HCO₃⁻** kluczowa dla transportu CO₂ z tkanek do płuc (**efekt Hamburgera/przesunięcie chlorkowe**); **strukturalna** — kotwica łącząca błonę z **cytoszkieletem spektrynowym** przez **ankirynę** → utrzymanie dwuwklęsłego kształtu i elastyczności. Inne kluczowe białka błony RBC: **glikoforyny A, B, C** (sialoglikoproteiny), **akwaporyna 1** (transport wody), **Rh, Kell, Duffy** (antygeny grup krwi). Klinicznie: **sferocytoza wrodzona** — mutacje **band 3 / ankiryny / spektryny / białka 4.2** → utrata fragmentów błony → sferyczne krwinki → hemoliza w śledzionie; **owalocytoza południowoazjatycka** — deleсja 27 aa w band 3, chroni przed malarią.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-273', 'single_choice', true),
+
+-- Q274 | HIST-19-033 | Układ rozrodczy | Komórki Sertolego — bariera krew-jądro
+('HIST-19-033', 'HIST-19',
+ 'Odżywiają komórki szeregu spermatogenezy oraz dzielą kanaliki plemnikotwórcze na dwa przedziały:',
+ '[{"id":"a","text":"Komórki Leydiga"},{"id":"b","text":"Komórki Sertolego"},{"id":"c","text":"Komórki ziarniste"},{"id":"d","text":"Komórki Kulczyckiego"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'b',
+ $E$**Komórki Sertolego (sustentakularne, podporowe)** to wysokie kolumnowe komórki **kanalika plemnikotwórczego** — łączą się **zonulae occludentes** → tworzą **barierę krew-jądro (BTB)** dzielącą kanalik na: **przedział podstawny** (spermatogonie, podziały mitotyczne, kontakt z krwią) i **przedział światła (adluminalny)** — spermatocyty, spermatydy, plemniki (uprzywilejowany immunologicznie). Funkcje: **odżywianie** szeregu spermatogenezy; **fagocytoza ciałek resztkowych** spermatyd; **wydzielanie**: **ABP** (androgen-binding protein, stymulowane FSH), **hormon antymullerowski (AMH)** (regresja przewodów Müllera u ♂), **inhibina B** (sprzężenie z FSH). **Komórki Leydiga** (w tkance śródmiąższowej) — produkują **testosteron** pod kontrolą LH. Klinicznie: **zespół przetrwałych przewodów Müllera (PMDS)** — defekt AMH lub jego receptora.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-274', 'single_choice', true),
+
+-- Q275 | HIST-20-020 | Oko i ucho | Kubki smakowe — brak w brodawkach nitkowatych (FAŁSZYWE)
+('HIST-20-020', 'HIST-20',
+ 'Wskaż zdanie fałszywe dotyczące kubków smakowych:',
+ '[{"id":"a","text":"Na bocznej powierzchni każdej brodawki okolonej występuje około 250 kubków smakowych"},{"id":"b","text":"Liczne kubki smakowe występują w brodawkach nitkowatych"},{"id":"c","text":"Liczne kubki smakowe występują na brodawkach grzybowatych i liściastych"},{"id":"d","text":"A, B"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'b',
+ $E$**Brodawki języka** są czterech typów: **(1) nitkowate (filiformes)** — najliczniejsze, na całej powierzchni grzbietowej, **NIE zawierają kubków smakowych** (tylko czucie dotyku i temperatury) — stąd B fałszywe; **(2) grzybowate (fungiformes)** — przód języka, zawierają kubki; **(3) liściaste (foliatae)** — boczne tylne brzegi, kubki obecne; **(4) okolone (vallatae)** — 6–12 na granicy V (sulcus terminalis), otoczone rowkiem z **gruczołami Ebnera**; **~250 kubków** na bocznych ścianach każdej. **Kubek smakowy** zawiera **komórki smakowe (chemoreceptywne)**, **komórki podporowe**, **komórki podstawne (macierzyste)** — receptory dla **5 podstawowych smaków**: słodki, słony, kwaśny, gorzki, **umami**. Klinicznie: **ageusia** (utrata smaku) po COVID-19, neuropatii cukrzycowej, niedoborach Zn; chemioterapia uszkadza szybkodzielące się komórki kubków → zaburzenia smaku.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-275', 'single_choice', true),
+
+-- Q276 | HIST-12-021 | Krew i hemopoeza | Glikoforyna A — marker erytrocytów
+('HIST-12-021', 'HIST-12',
+ 'Glikoforyna A jest charakterystyczna dla:',
+ '[{"id":"a","text":"Erytrocytów"},{"id":"b","text":"Osteoklastów"},{"id":"c","text":"Limfocytów T"},{"id":"d","text":"Granulocytów kwasochłonnych"},{"id":"e","text":"Płytek krwi"}]'::jsonb,
+ 'a',
+ $E$**Glikoforyna A (GPA, CD235a)** to **sialoglikoproteina I typu** błony erytrocyta — przezbłonowa, z dużą domeną zewnątrzkomórkową silnie glikozylowaną **resztami kwasu sjalowego** (główne źródło ujemnego ładunku powierzchni krwinki). Funkcje: **antygeny grup krwi MN** (warianty GPA), **antygeny SsU** (GPB); **bariera elektrostatyczna** (ujemny ładunek zapobiega agregacji RBC); **receptor dla Plasmodium falciparum** (inwazja erytrocyta przez merozoity). Tylko erytrocyty (i ich prekursory erytroidalne) eksprymują GPA → **marker linii erytroidalnej** w cytometrii przepływowej i immunohistochemii (np. ocena szpiku). Klinicznie: białaczki erytroidalne (M6 wg FAB) — GPA dodatnie; brak GPA (fenotyp En(a−)) — rzadki, łagodny.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-276', 'single_choice', true),
+
+-- Q277 | HIST-17-013 | Układ moczowy | Filtracja kłębuszkowa — ładunek GAG (FAŁSZYWE)
+('HIST-17-013', 'HIST-17',
+ 'Wskaż zdanie fałszywe dotyczące procesu filtracji nerkowej:',
+ '[{"id":"a","text":"W warunkach fizjologicznych ok. 20% osocza krwi wnikającej do kłębuszka ulega przesączeniu do przestrzeni moczowej"},{"id":"b","text":"Skład chemiczny pierwotnego filtratu kłębuszkowego jest podobny do osocza lecz zawiera mniejszą ilość białka"},{"id":"c","text":"Hormony polipeptydowe przechodzą do filtratu przez filtr kłębuszkowy"},{"id":"d","text":"Liczne polianionowe glikozoaminoglikany w błonie podstawnej włośniczek kłębuszka oraz ich dodatni ładunek przyczyniają się do ograniczenia filtracji anionów organicznych"},{"id":"e","text":"A, C"}]'::jsonb,
+ 'd',
+ $E$**Filtracja kłębuszkowa** — pytanie sprawdza ładunek bariery: **GAG (heparynosiarczan) błony podstawnej kłębuszka są POLIANIONOWE** → mają **ujemny** ładunek (NIE dodatni) → odpychają **aniony organiczne** (głównie albuminę), filtrują kationy łatwiej. Stąd D fałszywe. **A prawda**: **frakcja filtracji (FF)** ≈ GFR/RPF ≈ 125/600 ≈ **20%** osocza nerkowego. **B prawda**: filtrat pierwotny to **przesącz osocza bez białek** (próg ~70 kDa). **C prawda**: drobne **hormony polipeptydowe** (np. insulina 5,8 kDa, glukagon 3,5 kDa, ADH 1,1 kDa) **przechodzą przez filtr**, są resorbowane w PCT lub degradowane. Klinicznie: **albuminuria** = wczesny marker nefropatii; **GFR** mierzony klirensem kreatyniny/cystatyny C; eGFR z MDRD/CKD-EPI standardem.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-277', 'single_choice', true),
+
+-- Q278 | HIST-09-018 | Tkanka nerwowa | Bariera krew-mózg (BBB) — funkcje
+('HIST-09-018', 'HIST-09',
+ 'Bariera krew-mózg:',
+ '[{"id":"a","text":"Zabezpiecza neurony i komórki glejowe przed toksynami bakteryjnymi"},{"id":"b","text":"Pomaga w utrzymaniu stabilnego składu i równowagi jonowej płynu pozakomórkowego"},{"id":"c","text":"Zabezpiecza neurony i komórki glejowe przed czynnikami zakaźnymi oraz innymi substancjami egzogennymi"},{"id":"d","text":"A, C"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Bariera krew-mózg (BBB)** to wysoce selektywna bariera między krwią a płynem międzykomórkowym OUN. Tworzą ją: **(1) ścisłe połączenia (zonulae occludentes) między komórkami śródbłonka kapilar mózgowych** — kluczowy element (białka **klaudyny, okludyny, ZO-1**), brak fenestracji, niewiele pinocytozy; **(2) ciągła błona podstawna**; **(3) wypustki stopowate astrocytów** (perycyty + astrocytarne "end-feet" pokrywają ~99% kapilar). Funkcje: **ochrona neuronów** przed toksynami, patogenami, fluktuacjami metabolicznymi; **utrzymanie homeostazy jonowej i metabolicznej** mózgu (transportery selektywne — GLUT1 dla glukozy, LAT1 dla aminokwasów); **selektywny przepływ leków** — lipofilne łatwo. **Brak BBB** w **narządach okołokomorowych** (szyszynka, neurohypofiza, area postrema, OVLT). Klinicznie: **SM** — przerwanie BBB → wniknięcie limfocytów T → demielinizacja; **zapalenia opon** — pasaż antybiotyków przez BBB klucz dla terapii; **nowotwory mózgu** — często niszczą BBB (kontrastujące zmiany w MR).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-278', 'single_choice', true),
+
+-- Q279 | HIST-10-008 | Tkanka mięśniowa | Omięsna (perimysium) — otacza pęczki włókien
+-- FLAGA: w źródle opcja D = "Namięsna" (duplikat opcji B) — błąd autora źródła; klucz A (Omięsna) merytorycznie poprawny
+('HIST-10-008', 'HIST-10',
+ 'Cienka warstwa tkanki łącznej bezpośrednio otaczająca każdy pęczek włókien mięśniowych to:',
+ '[{"id":"a","text":"Omięsna"},{"id":"b","text":"Namięsna"},{"id":"c","text":"Śródmięsna"},{"id":"d","text":"Namięsna"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'a',
+ $E$**Mięsień szkieletowy** ma trójpoziomową organizację tkanki łącznej: **(1) namięsna (epimysium)** — gruba **tkanka łączna zbita** otaczająca **cały mięsień**; **(2) omięsna (perimysium)** — **tkanka łączna luźna** otaczająca **każdy pęczek (fascikuł) włókien** — tędy przebiegają większe naczynia i nerwy; **(3) śródmięsna (endomysium)** — **delikatna siateczka włókien retikulinowych** otaczająca **pojedyncze włókno mięśniowe** — z kapilarami wymiennymi i zakończeniami nerwowymi (płytkami motorycznymi). Wszystkie trzy warstwy przechodzą w **ścięgno** (tkanka łączna zbita uformowana, kolagen I). **Uwaga:** w źródle opcja D powtarza opcję B ("Namięsna") — błąd autora; zachowano 1:1 z oryginału. Klinicznie: **dystrofie mięśniowe** (Duchenne'a — mutacja dystrofiny) → degeneracja włókien, narastające włóknienie endomysium → **pseudohipertrofia łydek**.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-279', 'single_choice', true),
+
+-- Q280 | HIST-10-009 | Tkanka mięśniowa | Miastenia — autoimmunizacja anty-AChR
+('HIST-10-009', 'HIST-10',
+ 'Miastenia:',
+ '[{"id":"a","text":"Jest chorobą autoimmunologiczną"},{"id":"b","text":"W jej przebiegu we krwi krążą przeciwciała przeciw receptorom acetylocholiny"},{"id":"c","text":"Zazwyczaj pierwszymi mięśniami dotkniętymi chorobą są mięśnie zewnętrzne gałki ocznej"},{"id":"d","text":"A, B"},{"id":"e","text":"A, B, C"}]'::jsonb,
+ 'e',
+ $E$**Miastenia (myasthenia gravis, MG)** to choroba **autoimmunologiczna płytki nerwowo-mięśniowej**: krążą **autoprzeciwciała IgG przeciw receptorom nikotynowym acetylocholiny (nAChR)** na błonie postsynaptycznej (~85% pacjentów; w ~10% przeciw **MuSK**). Mechanizm: przeciwciała blokują receptor, indukują internalizację, aktywują dopełniacz → **uszkodzenie fałdów postsynaptycznych** → zmęczliwość i osłabienie mięśni narastające w trakcie wysiłku. **Pierwsze objawy w >50% przypadków to mięśnie zewnętrzne gałki ocznej**: **ptoza, podwójne widzenie**. Klasyczny **odczyn dziennej zmienności** — gorzej wieczorem. Diagnostyka: **test tensylonowy** (edrofonium), **EMG** (dekrement amplitudy), **przeciwciała anty-AChR/MuSK**, **CT klatki** (wykluczyć **grasiczak** — w ~15%). Leczenie: **piridostygmina** (inhibitor AChE), **prednizon, azatiopryna**, **tymektomia**, plazmafereza/IVIG w przełomie miastenicznym.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-280', 'single_choice', true),
+
+-- Q281 | HIST-16-013 | Skóra | Czerwień wargowa — brak gruczołów
+('HIST-16-013', 'HIST-16',
+ 'Brak małych gruczołów ślinowych oraz gruczołów potowych to cecha:',
+ '[{"id":"a","text":"Wewnętrznej powierzchni błony śluzowej warg"},{"id":"b","text":"Czerwieni wargowej"},{"id":"c","text":"Powierzchni zewnętrznej warg"},{"id":"d","text":"A, B"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'b',
+ $E$**Czerwień wargowa (vermilion border)** to strefa przejściowa między **skórą warg** (od zewnątrz) a **błoną śluzową jamy ustnej** (od wewnątrz). Cechy unikalne: pokryta **nabłonkiem wielowarstwowym płaskim nierogowaciejącym (lub słabo rogowaciejącym)** — cienki, przezierny; **głębokie brodawki łącznotkankowe** bogato unaczynione → przeświecająca czerwona barwa; **brak włosów, brak gruczołów łojowych, brak gruczołów potowych, brak małych gruczołów ślinowych** — stąd suche, łatwo pękające. Wewnętrzna powierzchnia warg (błona śluzowa) — **ma** liczne **małe gruczoły ślinowe** (wargowe — śluzowe i mieszane). Klinicznie: czerwień wargowa narażona na **fotouszkodzenia UV** → **cheilitis actinica** → **rak płaskonabłonkowy wargi** (głównie dolnej, częstszy u palaczy fajki, rolników); **ziarniaki Fordyce'a** — ektopowe gruczoły łojowe, wariant normy.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-281', 'single_choice', true),
+
+-- Q282 | HIST-01-001 | Metody badawcze | Nowotwory łagodne — uciskają, nie naciekają
+('HIST-01-001', 'HIST-01',
+ 'Nowotwory łagodne — wskaż prawidłowe stwierdzenie:',
+ '[{"id":"a","text":"Mogą niszczyć otaczające tkanki poprzez ucisk"},{"id":"b","text":"Naciekają otaczające tkanki"},{"id":"c","text":"Są źródłem przerzutów"},{"id":"d","text":"A, C"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'a',
+ $E$**Nowotwory łagodne (benign)** vs **złośliwe (malignant)** — kluczowe różnice histopatologiczne. **Łagodne**: **dobrze odgraniczone** (często otorebkowane), **wzrost rozprężliwy (ekspansywny)** — uciskają i przemieszczają otaczające tkanki, ale **nie naciekają**; **wysoko zróżnicowane** (mała atypia jądrowa); **niski indeks mitotyczny**; **nie dają przerzutów**. Mogą jednak **niszczyć ucisk**: gruczolak przysadki → ucisk skrzyżowania wzrokowego → ślepota dwuskroniowa; oponiak → ucisk mózgu. **Złośliwe**: nieostre granice, **wzrost naciekający**, słabe zróżnicowanie, nieprawidłowe mitozy, wysoki Ki-67, **przerzuty**. Nazewnictwo: łagodne — sufiks **-oma** (adenoma, fibroma); złośliwe nabłonkowe — **rak (carcinoma)**, mezenchymalne — **mięsak (sarcoma)**. Klinicznie: niektóre "łagodne" zachowują się klinicznie agresywnie ze względu na lokalizację (oponiak okolicy zatoki jamistej).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-282', 'single_choice', true),
+
+-- Q283 | HIST-01-002 | Metody badawcze | Hallmarks of cancer — samowystarczalność i inwazja
+('HIST-01-002', 'HIST-01',
+ 'Wybierz prawidłową kombinację procesów obserwowanych w komórce nowotworowej: [1] Aktywacja procesu apoptozy [2] Przyspieszone starzenie się komórki [3] Samowystarczalność w zakresie sygnałów wzrostowych [4] Unikanie angiogenezy [5] Zdolność do inwazji',
+ '[{"id":"a","text":"1, 4"},{"id":"b","text":"1, 2, 3"},{"id":"c","text":"2, 3, 5"},{"id":"d","text":"2, 5"},{"id":"e","text":"3, 5"}]'::jsonb,
+ 'e',
+ $E$**Hallmarks of Cancer** (Hanahan & Weinberg) — 10 cech transformacji nowotworowej: **(1) samowystarczalność w sygnałach wzrostowych** (mutacje aktywujące **RAS, BRAF, HER2, MYC**); **(2) niewrażliwość na sygnały antyproliferacyjne** (utrata **RB, TP53, APC**); **(3) ucieczka od apoptozy** (NIE jej aktywacja! — nadekspresja **BCL2**, utrata **TP53**); **(4) nieograniczony potencjał replikacyjny** (aktywacja **telomerazy** → unikanie senescencji, NIE przyspieszone starzenie!); **(5) indukowanie angiogenezy** (NIE unikanie! — **VEGF**); **(6) inwazja i przerzutowanie** (utrata **E-kadheryny**, EMT, MMP). Z listy w pytaniu poprawne są tylko **3 (samowystarczalność) i 5 (inwazja)**; 1, 2, 4 są **przeciwieństwami** prawdziwych hallmarks. Klinicznie: terapie celowane — **inhibitory VEGF** (bevacizumab), **inhibitory checkpoint** (PD-1/PD-L1), **BH3-mimetyki** (venetoklaks w ucieczce od apoptozy).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-283', 'single_choice', true),
+
+-- Q284 | HIST-01-003 | Metody badawcze | AB-PAS — metaplazja jelitowa, przełyk Barretta
+('HIST-01-003', 'HIST-01',
+ 'Barwienie AB-PAS jest pomocne w diagnostyce:',
+ '[{"id":"a","text":"Metaplazji jelitowej"},{"id":"b","text":"Przełyku Barretta"},{"id":"c","text":"Metaplazji płaskonabłonkowej"},{"id":"d","text":"A, B"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'd',
+ $E$**AB-PAS** to barwienie histochemiczne kombinujące **Alcian Blue (AB, pH 2,5)** — barwi **kwaśne mucyny** (sialomucyny, sulfomucyny) na **niebiesko**, oraz **PAS (Periodic Acid-Schiff)** — barwi **obojętne mucyny** i **glikoproteiny** na **różowo/purpurowo**. Pozwala rozróżnić typy mucyn: kwaśne (jelitowe, kolońskie) vs obojętne (żołądkowe powierzchniowe). Zastosowanie diagnostyczne: **metaplazja jelitowa** żołądka — obecność **komórek kubkowych z kwaśnymi mucynami (AB+)** w nabłonku żołądkowym → stan przedrakowy raka gruczołowego; **przełyk Barretta** — metaplazja jelitowa nabłonka przełyku (walcowaty z komórkami kubkowymi AB+) → stan przedrakowy **gruczolakoraka przełyku** (powiązany z **GERD**). **Metaplazja płaskonabłonkowa** → AB-PAS mało użyteczne (lepiej HE, p63, CK5/6). Klinicznie: nadzór endoskopowy z biopsjami z barwieniem AB-PAS standardem w monitorowaniu przełyku Barretta.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-284', 'single_choice', true),
+
+-- Q285 | HIST-16-014 | Skóra | Gruczoły potowe ekrynowe — komórki jasne mają mikrokosmki (FAŁSZYWE)
+('HIST-16-014', 'HIST-16',
+ 'Wskaż zdanie fałszywe:',
+ '[{"id":"a","text":"Gruczoły potowe klasyfikuje się jako gruczoły cewkowe, pojedyncze ze skłębionym odcinkiem wydzielniczym"},{"id":"b","text":"Największa liczba gruczołów potowych występuje w skórze dłoni i stóp, dołach pachowych i czole"},{"id":"c","text":"Komórki ciemne odcinków wydzielniczych posiadają liczne mikrokosmki"},{"id":"d","text":"A, B"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'c',
+ $E$**Gruczoły potowe ekrynowe** to **gruczoły cewkowe pojedyncze proste o skłębionym odcinku wydzielniczym**. Odcinek wydzielniczy zawiera trzy typy komórek: **(1) komórki jasne (clear cells)** — produkują **wodno-elektrolitową** frakcję potu; leżą na błonie podstawnej, mają **głębokie kanaliki międzykomórkowe** otwierające się do światła i **liczne mikrokosmki** — duża powierzchnia transportowa; bogate w mitochondria; **(2) komórki ciemne (dark cells, mucoidalne)** — produkują **glikoproteiny i mukoidy**; mają **liczne ziarnistości wydzielnicze**, **mniej mikrokosmków** — stąd C fałszywe; **(3) komórki mioepitelialne** — kurczliwe, wokół podstawy, wyciskają pot. Najwięcej gruczołów: **dłonie, stopy, czoło, doły pachowe** (do ~600/cm²). Klinicznie: **hyperhydroza** — leczenie toksyna botulinowa; **mukowiscydoza** — defekt CFTR → ↑Cl⁻ w pocie (test diagnostyczny >60 mmol/L).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-285', 'single_choice', true),
+
+-- Q286 | HIST-18-034 | Gruczoły wewnątrzwydzielnicze | Tarczyca — kierunki wydzielania, pendryna (FAŁSZYWE)
+('HIST-18-034', 'HIST-18',
+ 'Wskaż zdanie fałszywe:',
+ '[{"id":"a","text":"Synteza hormonów tarczycy obejmuje fazę endokrynną oraz egzokrynną"},{"id":"b","text":"Kalcytonina hamuje aktywność osteoklastów"},{"id":"c","text":"Wydzielanie T3 oraz T4 w podstawno-bocznych domenach tyreocytów następuje w drodze egzokrynnej"},{"id":"d","text":"Pendryna pompuje jony jodkowe z tyreocytów do koloidu"},{"id":"e","text":"A, D"}]'::jsonb,
+ 'c',
+ $E$**Synteza i sekrecja hormonów tarczycy** to unikalny dwukierunkowy proces. **Faza egzokrynna (do koloidu)**: jod wchłaniany na biegunie podstawnym przez **symporter Na⁺/I⁻ (NIS)**, transportowany na biegun szczytowy, pompowany do koloidu przez **pendrynę (SLC26A4, Cl⁻/I⁻)**, utleniany przez **TPO** i organifikowany na **resztach tyrozyny tyreoglobuliny** → MIT, DIT → T3, T4 gromadzone w koloidzie. **Faza endokrynna (z koloidu do krwi)**: pinocytoza koloidu → proteoliza Tg → T3 i T4 **wydzielane przez biegun PODSTAWNO-BOCZNY do KRWI** = wydzielanie **endokrynne** (NIE egzokrynne!) — stąd C fałszywe. **Kalcytonina** z **komórek C** — hamuje osteoklasty. Klinicznie: **zespół Pendreda** — mutacja **pendryny** → wole + głuchota odbiorcza; **choroba Hashimoto** — anty-TPO, anty-Tg → niedoczynność; **Graves-Basedow** — anty-TSHR stymulujące → nadczynność.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-286', 'single_choice', true),
+
+-- Q287 | HIST-18-035 | Gruczoły wewnątrzwydzielnicze | Rdzeń nadnerczy — komórki chromochłonne jako neurony zazwojowe
+('HIST-18-035', 'HIST-18',
+ 'Komórki chromochłonne:',
+ '[{"id":"a","text":"Inaczej nazywane są komórkami miąższowymi kory nadnerczy"},{"id":"b","text":"Można je uważać za zmodyfikowane zazwojowe neurony współczulne"},{"id":"c","text":"Można je uważać za zmodyfikowane przedzwojowe neurony przywspółczulne"},{"id":"d","text":"A, B"},{"id":"e","text":"A, C"}]'::jsonb,
+ 'b',
+ $E$**Komórki chromochłonne (chromafinocyty)** to komórki **rdzenia nadnerczy** — wywodzą się z **grzebienia nerwowego** i funkcjonalnie odpowiadają **zazwojowym neuronom współczulnym** (pozbawione aksonów, "zmodyfikowane neurony endokrynowe"). Otrzymują **bezpośrednie unerwienie z neuronów przedzwojowych współczulnych** (włókna cholinergiczne z rogów bocznych Th5–L2) — rdzeń nadnerczy to **specjalny zwój sympatyczny** wydzielający do krwi. Produkują **katecholaminy**: **~80% adrenaliny, ~20% noradrenaliny** (różne podtypy chromafinocytów z różną ekspresją **PNMT** — enzymu konwertującego noradrenalinę na adrenalinę, indukowanego kortyzolem). Klinicznie: **pheochromocytoma** → napadowe nadciśnienie, kołatania, poty (triada "5P"); diagnostyka: **metoksykatecholaminy** w moczu i osoczu; **MEN2A/2B** — pheo + rak rdzeniasty tarczycy.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-287', 'single_choice', true),
+
+-- Q288 | HIST-19-034 | Układ rozrodczy | Szyjka macicy — brak tętnic spiralnych (NIE)
+('HIST-19-034', 'HIST-19',
+ 'Cechą szyjki macicy nie jest:',
+ '[{"id":"a","text":"Obecność licznych tętnic spiralnych"},{"id":"b","text":"Obecność w blaszce właściwej błony śluzowej licznych gruczołów szyjkowych"},{"id":"c","text":"Brak złuszczania się nabłonka podczas miesiączki"},{"id":"d","text":"A, B"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'a',
+ $E$**Szyjka macicy (cervix uteri)** różni się znacznie od trzonu. **Endocervix**: pokryty **nabłonkiem jednowarstwowym walcowatym śluzowym** z licznymi **gruczołami szyjkowymi** w blaszce właściwej — produkują śluz zmieniający właściwości (w owulacji: przejrzysty, śliski, sprzyja penetracji plemników; po owulacji: gęsty). **Ectocervix**: nabłonek **wielowarstwowy płaski nierogowaciejący**. **Strefa transformacji** — przejście endocervix/ectocervix — kluczowa lokalizacja przemian dysplastycznych. Szyjka **NIE ma tętnic spiralnych** (te są tylko w trzonie endometrium) i **NIE złuszcza się podczas miesiączki** (stąd A = cecha **nieobecna** w szyjce → poprawna odpowiedź na "co NIE jest cechą szyjki"). Klinicznie: **rak szyjki macicy** — głównie **płaskonabłonkowy** ze strefy transformacji, prawie zawsze HPV-zależny (typy 16, 18); szczepionka HPV; cytologia (PAP test).$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-288', 'single_choice', true),
+
+-- Q289 | HIST-19-035 | Układ rozrodczy | Homologie embriologiczne — wargi sromowe większe = moszna
+('HIST-19-035', 'HIST-19',
+ 'Homologiczne do skóry moszny są/jest:',
+ '[{"id":"a","text":"Wargi sromowe większe"},{"id":"b","text":"Wargi sromowe mniejsze"},{"id":"c","text":"Przedsionek pochwy"},{"id":"d","text":"A, C"},{"id":"e","text":"B, C"}]'::jsonb,
+ 'a',
+ $E$**Homologie zewnętrznych narządów płciowych** — powstają z tych samych zawiązków embriologicznych w **rozwoju indyferentnym**, różnicują się pod wpływem testosteronu (♂) lub jego braku (♀). **Kluczowe homologie**: **guzek płciowy** → łechtaczka (♀) / żołądź prącia (♂); **fałdy płciowe** → wargi sromowe mniejsze (♀) / ciało gąbczaste z cewką (♂); **wyniosłości moszny (labioscrotal swellings)** → **wargi sromowe większe (♀) / MOSZNA (♂)**; **zatoka moczowo-płciowa** → cewka i przedsionek pochwy (♀) / cewka prostatyczna i błoniasta (♂). **Przewody Wolffa** → degeneracja u ♀ / nadjądrze, nasieniowód, pęcherzyk nasienny (♂); **przewody Müllera** → jajowody, macica, górna 1/3 pochwy (♀) / degeneracja pod wpływem AMH (♂). Klinicznie: **CAH (21-hydroksylaza)** → nadmiar androgenów u płodu ♀ → masculinizacja warg; **AIS** — XY z mutacją receptora androgenowego → fenotyp ♀ pomimo jąder.$E$,
+ 'LDEK 2023 sesja 1', 'HISLEK-e2023-1-289', 'single_choice', true),
+
+-- Q290 | HIST-17-014 | Układ moczowy | Przewody Belliniego — uchodzą do kielichów mniejszych
+('HIST-17-014', 'HIST-17',
+ 'Przewód brodawkowy (Belliniego) dostarcza bezpośrednio mocz do:',
+ '[{"id":"a","text":"Kielichów mniejszych"},{"id":"b","text":"Kielichów większych"},{"id":"c","text":"Moczowodów"},{"id":"d","text":"Cewki moczowej"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+ 'a',
+ $E$**Drogi wyprowadzające mocz w nerce**: terminalne **przewody brodawkowe Belliniego (ducts of Bellini)** otwierają się na szczycie **brodawki nerkowej (papilla renalis)** poprzez **pole sitowe (area cribrosa)** → mocz spływa do **kielicha mniejszego** (calyx minor) obejmującego brodawkę. Hierarchia: kielichy mniejsze

@@ -1,0 +1,2211 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### ZAC17-001
+
+Podczas amputacji częściowej miazgi róg miazgi komorowej odcina się standardowo na głębokości:
+
+A. 1–2 mm
+B. 3–4 mm
+C. 4–5 mm
+D. 2–3 mm
+E. 5–6 mm
+
+### ZAC17-002
+
+Oceń poprawność stwierdzeń dotyczących pośredniego przykrycia miazgi:
+
+1) Do przykrycia pośredniego kwalifikuje się ubytek, w którym warstwa odwapnionej zębiny na dnie przekracza powierzchnię 5 mm².
+2) Odwapniona zębina kwalifikująca się do tej metody może być przebarwiona, ale nie powinna być rozmiękła.
+3) Gdy ubytek oddziela od miazgi cienka warstwa zdrowej zębiny, leczenie prowadzi się jednoseansowo.
+4) Leczenie dwuseansowe stosuje się, gdy na dnie ubytku pozostaje zębina odwapniona, wymagająca remineralizacji.
+5) Do pokrycia pośredniego stosuje się między innymi preparaty na bazie krzemianu wapnia.
+
+A. 2, 3, 4 i 5
+B. 1, 2, 3 i 5
+C. 1, 2, 3 i 4
+D. 1, 3 i 4
+E. 4 i 5
+
+### ZAC17-003
+
+Do głównych metod biologicznego leczenia chorób miazgi, obok przykrycia pośredniego i przykrycia bezpośredniego, zalicza się:
+
+A. leczenie antyseptyczne metodą jednoseansową
+B. amputację przyżyciową miazgi
+C. wyłuszczenie miazgi po dewitalizacji
+D. ekstyrpację mortalną miazgi korzeniowej
+E. dewitalizację miazgi środkiem zawierającym parafolmaldehyd
+
+### ZAC17-004
+
+Oceń poprawność stwierdzeń dotyczących bezpośredniego przykrycia miazgi:
+
+1) Metodę tę stosuje się przy urazowym odsłonięciu miazgi lub przypadkowym jej obnażeniu podczas opracowywania ubytku.
+2) Dopuszcza się jej zastosowanie w przypadku objawowej pulpopatii odwracalnej, gdy dolegliwości ustępują po usunięciu zębiny próchnicowej.
+3) Przed założeniem preparatu należy zatamować krwawienie z miazgi, a obecny skrzep usunąć.
+4) Preparat zakłada się w miejscu obnażenia bez wywierania nacisku, mimo że kontakt z miazgą jest konieczny.
+5) Jest postępowaniem z wyboru przy próchnicowym obnażeniu miazgi na dużej powierzchni.
+
+A. 3, 4 i 5
+B. 2, 3, 4 i 5
+C. 1, 2, 3 i 4
+D. 1 i 2
+E. 1, 3, 4 i 5
+
+### ZAC17-005
+
+Oceń poprawność stwierdzeń dotyczących amputacji częściowej miazgi:
+
+1) Zabieg wykonuje się bez znieczulenia, ponieważ dotyczy tkanki już nieodwracalnie uszkodzonej.
+2) Podczas odcinania miazgi obowiązuje chłodzenie jałowym roztworem NaCl podawanym ze strzykawki.
+3) Zastosowanie wiertła diamentowego w kształcie kulki daje gładszą powierzchnię rany niż narzędzia pozostawiające ranę szarpaną.
+4) Metodę tę uznaje się za mniej skuteczną od przykrycia bezpośredniego we wszystkich przypadkach obnażenia miazgi.
+5) Powstały podczas zabiegu skrzep należy pozostawić, aby przyspieszyć hemostazę przed założeniem preparatu.
+
+A. 1, 4 i 5
+B. 2 i 3
+C. tylko 3
+D. 2 i 4
+E. 1 i 2
+
+### ZAC17-006
+
+Cechą, która nie odróżnia ekstyrpacji przyżyciowej (pulpektomii) od metody mortalnej, jest to, że ekstyrpacja przyżyciowa:
+
+A. zachowuje żywą tkankę w odgałęzieniach bocznych kanału głównego, również w obrębie delty wierzchołkowej
+B. nie grozi chemicznym uszkodzeniem tkanek przyzębia wierzchołkowego środkami stosowanymi do dewitalizacji
+C. jest metodą z wyboru zarówno w zębach jedno-, jak i wielokorzeniowych z żywą miazgą nieodwracalnie zmienioną chorobowo
+D. skraca łączny czas leczenia, ponieważ eliminuje konieczność wykonania znieczulenia przed zabiegiem
+E. gwarantuje wysoki, sięgający 90–95%, odsetek pozytywnych wyników leczenia
+
+### ZAC17-007
+
+Różnica między amputacją częściową a amputacją całkowitą miazgi pod względem zakresu zabiegu polega na tym, że:
+
+A. amputacja częściowa obejmuje odcięcie miazgi na wysokości ujść kanałowych z użyciem wiertła diamentowego, natomiast amputacja całkowita ogranicza się jedynie do usunięcia rogu miazgi na głębokości 2–3 mm
+B. amputacja częściowa usuwa fragment miazgi komorowej na niewielkiej głębokości, natomiast amputacja całkowita usuwa całą miazgę koronową aż do ujść kanałowych
+C. obie metody polegają na usunięciu całej miazgi koronowej, a różni je jedynie rodzaj użytego wiertła
+D. amputacja częściowa dotyczy głównie zębów mlecznych, natomiast całkowita – zębów stałych
+E. amputacja całkowita, w przeciwieństwie do częściowej, nie wymaga znieczulenia ani zachowania warunków jałowych
+
+### ZAC17-008
+
+Oceń poprawność stwierdzeń dotyczących metody wyłuszczenia miazgi w znieczuleniu (ekstyrpacji przyżyciowej):
+
+1) Przed wkroczeniem do jamy zęba wykonuje się zdjęcie rentgenowskie oceniające m.in. liczbę i stopień zakrzywienia kanałów.
+2) Zabieg wykonuje się najczęściej podczas jednej wizyty.
+3) Jest metodą z wyboru wyłącznie w leczeniu zębów jednokorzeniowych.
+4) W porównaniu z metodą mortalną wiąże się z większym ryzykiem chemicznego uszkodzenia tkanek przyzębia wierzchołkowego.
+5) Gwarantuje 90–95% pozytywnych wyników leczenia.
+
+A. 1 i 5
+B. 1, 2 i 5
+C. 1, 2 i 4
+D. 1, 3 i 5
+E. tylko 2
+
+### ZAC17-009
+
+Pacjentka, lat 24, podczas opracowywania rozległego ubytku próchnicowego w zębie trzonowym doznała przypadkowego, punktowego obnażenia miazgi na niewielkiej powierzchni. Krwawienie ustąpiło samoistnie po kilkudziesięciu sekundach, a pacjentka nie zgłaszała wcześniej samoistnego, nocnego bólu zęba. Właściwym postępowaniem jest:
+
+A. amputacja częściowa miazgi, ponieważ każde obnażenie miazgi podczas opracowania ubytku wymaga usunięcia fragmentu tkanki
+B. wyłuszczenie miazgi w znieczuleniu, ponieważ obnażenie miazgi podczas preparacji ubytku jest równoznaczne z jej nieodwracalnym uszkodzeniem
+C. metoda dwuseansowa pośredniego przykrycia miazgi, polegająca na czasowym pokryciu dna ubytku preparatem wodorotlenkowo-wapniowym i powtórnym opracowaniu po co najmniej 3 miesiącach w celu remineralizacji zębiny
+D. bezpośrednie przykrycie miazgi preparatem wodorotlenkowo-wapniowym twardniejącym lub materiałem na bazie MTA
+E. amputacja całkowita miazgi z pozostawieniem odpowiednio zaopatrzonej miazgi korzeniowej w kanale
+
+### ZAC17-010
+
+Oceń poprawność stwierdzeń dotyczących kierunków rozwoju współczesnej terapii endodontycznej:
+
+1) Jednym z kierunków rozwoju jest odstąpienie od leczenia metodami mortalnymi na rzecz metod przyżyciowych, w tym wyłuszczenia miazgi w znieczuleniu.
+2) Rezygnacja z powszechnego stosowania koferdamu na rzecz izolacji watkami jest jednym z kierunków tego rozwoju.
+3) Indywidualna ocena długości kanału za pomocą urządzeń elektronicznych umożliwiła opracowanie kanałów do przyszczytowego przewężenia.
+4) Zwrócono uwagę na mechaniczne opracowanie kanału z użyciem maszynowych narzędzi niklowo-tytanowych oraz obfite płukanie kanałów.
+5) Zwiększenie udziału metody ekstyrpacji mortalnej kosztem metod przyżyciowych stanowi jeden z kierunków tego rozwoju.
+
+A. 1 i 3
+B. 1, 3 i 4
+C. 1, 4 i 5
+D. tylko 4
+E. 1, 2 i 5
+
+### ZAC17-011
+
+Warunkiem kwalifikującym ubytek do pośredniego przykrycia miazgi metodą jednoseansową jest oddzielenie miazgi od dna ubytku:
+
+A. grubą warstwą zębiny próchnicowej, rozmiękłej
+B. cienką warstwą zębiny odwapnionej, ale nierozmiękłej, o powierzchni większej niż 2 mm²
+C. cienką warstwą zębiny odwapnionej, którą pozostawia się w celu remineralizacji i powtórnej oceny podczas kolejnej wizyty po co najmniej 3 miesiącach
+D. cienką warstwą zębiny zdrowej, bez cech odwapnienia
+E. warstwą zębiny wtórnej reparacyjnej, powstałej po wcześniejszym leczeniu biologicznym tego samego zęba
+
+### ZAC17-012
+
+Nieprawidłowym elementem postępowania po założeniu preparatu na bazie MTA w jednoseansowej metodzie pośredniego przykrycia miazgi jest:
+
+A. umieszczenie w ubytku wilgotnego wacika przed czasowym zamknięciem ubytku
+B. odroczenie ostatecznego wypełnienia do momentu związania preparatu, trwającego co najmniej kilka godzin
+C. usunięcie wypełnienia czasowego dopiero podczas kolejnej wizyty
+D. wypełnienie ubytku ostatecznie tuż po założeniu preparatu, bez oczekiwania
+E. pokrycie preparatem większej powierzchni dna ubytku niż w przypadku preparatów wodorotlenkowo-wapniowych
+
+### ZAC17-013
+
+Prawdziwą zależnością między preparatami wodorotlenkowo-wapniowymi nietwardniejącymi a twardniejącymi, stosowanymi do przykrycia bezpośredniego miazgi, jest to, że:
+
+A. oba rodzaje preparatów wydzielają jony hydroksylowe w porównywalnym tempie i w tym samym stopniu chronią miazgę przed drażniącym działaniem materiałów wypełniających, niezależnie od obecności akceleratorów przyspieszających wiązanie
+B. preparaty nietwardniejące, w odróżnieniu od twardniejących, dłużej wydzielają jony hydroksylowe i nie zawierają akceleratorów potencjalnie szkodliwych dla miazgi
+C. preparaty twardniejące, tak jak nietwardniejące, nie zawierają w swoim składzie akceleratorów przyspieszających wiązanie
+D. oba rodzaje preparatów są rekomendowane w jednakowym stopniu do przykrycia bezpośredniego, bez różnicy w preferencjach klinicznych
+E. preparaty twardniejące są preferowane względem nietwardniejących ze względu na wygodę aplikacji klinicznej
+
+### ZAC17-014
+
+Po zdjęciu sklepienia komory, amputacji miazgi komorowej i opracowaniu światła komory kolejnym etapem leczenia metodą wyłuszczenia miazgi w znieczuleniu jest:
+
+A. wyłuszczenie miazgi z kanałów bez wcześniejszej oceny drożności ich ujść
+B. sprawdzenie drożności kanału/ów i dokładna ocena długości roboczej
+C. odszukanie ujść kanałowych, ocena drożności ich początkowego odcinka i opracowanie ujść oraz koronowej części kanałów
+D. opracowanie pozostałych odcinków kanału i wypełnienie ich materiałem tymczasowym
+E. sprawdzenie drożności kanału/ów, dokładna ocena długości roboczej, a następnie opracowanie pozostałych odcinków kanału i osuszenie przed wypełnieniem
+
+### ZAC17-015
+
+Który z poniższych opisów prawidłowo oddaje zależność między skutecznością ekstyrpacji przyżyciowej a skutecznością amputacji całkowitej miazgi w zębach stałych?
+
+A. Amputacja całkowita daje wyższy odsetek powodzeń niż ekstyrpacja przyżyciowa, ale rzadziej się ją stosuje ze względu na wyższy koszt zabiegu
+B. Obie metody dają porównywalny, wysoki odsetek powodzeń przekraczający 90%, a wybór zależy wyłącznie od preferencji operatora
+C. Ekstyrpacja przyżyciowa jest skuteczniejsza wyłącznie w zębach jednokorzeniowych, natomiast w wielokorzeniowych ustępuje skutecznością amputacji całkowitej
+D. Ekstyrpacja przyżyciowa daje wyraźnie wyższy odsetek powodzeń niż amputacja całkowita, dlatego pozostaje metodą z wyboru
+E. Amputacja całkowita i ekstyrpacja przyżyciowa różnią się głównie liczbą wizyt potrzebnych do zakończenia leczenia, a nie odsetkiem powodzeń
+
+### ZAC17-016
+
+Pacjent, lat 32, zgłasza się z powodu kilkudniowego bólu samoistnego, nasilającego się w nocy, w zębie trzonowym dolnym z głębokim ubytkiem próchnicowym. Po usunięciu zębiny próchnicowej miazga jest żywa i krwawi, a ból utrzymuje się mimo opracowania ubytku. W obrazie radiologicznym nie stwierdza się zmian okołowierzchołkowych. Właściwym postępowaniem jest:
+
+A. przykrycie bezpośrednie miazgi preparatem na bazie wodorotlenku wapnia
+B. amputacja całkowita miazgi z pozostawieniem w kanałach odpowiednio zaopatrzonej miazgi korzeniowej
+C. wyłuszczenie miazgi w znieczuleniu (ekstyrpacja przyżyciowa)
+D. leczenie antyseptyczne kanałowe po dewitalizacji miazgi
+E. metoda dwuseansowa pośredniego przykrycia miazgi, z odroczeniem opracowania dna ubytku o co najmniej 3 miesiące
+
+### ZAC17-017
+
+Oceń poprawność stwierdzeń dotyczących leczenia biologicznego miazgi i jego następstw:
+
+1) Zęby leczone metodami biologicznymi nie wymagają okresowej kontroli, ponieważ ryzyko powikłań jest znikome.
+2) Najczęstszym powikłaniem po leczeniu biologicznym jest obumarcie miazgi.
+3) W przypadku stosowania preparatów wodorotlenkowo-wapniowych do przykrycia bezpośredniego preferuje się preparaty twardniejące ze względu na brak akceleratorów w ich składzie.
+4) Preparaty wodorotlenkowo-wapniowe nietwardniejące wydzielają jony hydroksylowe dłużej niż preparaty twardniejące.
+5) Miazga zębów kwalifikowanych do leczenia biologicznego powinna być klinicznie zdrowa.
+
+A. 1, 4 i 5
+B. 1, 2 i 5
+C. tylko 4
+D. wszystkie wymienione
+E. 2, 4 i 5
+
+### ZAC17-018
+
+U pacjenta, lat 19, w zębie przedtrzonowym po opracowaniu rozległego ubytku próchnicowego na dnie pozostaje przebarwiona, lecz nierozmiękła zębina, oddzielająca miazgę cienką warstwą o powierzchni około 1,5 mm². Miazga nie została obnażona, a ząb nie sprawia dolegliwości bólowych. Właściwym postępowaniem jest:
+
+A. pośrednie przykrycie miazgi metodą jednoseansową, ponieważ powierzchnia odwapnionej zębiny nie przekracza 2 mm²
+B. pośrednie przykrycie miazgi metodą dwuseansową, z założeniem preparatu wodorotlenkowo-wapniowego i ponownym opracowaniem dna ubytku po co najmniej 3 miesiącach
+C. bezpośrednie przykrycie miazgi preparatem na bazie MTA, ponieważ zębina na dnie ubytku jest przebarwiona
+D. amputacja częściowa miazgi komorowej z odcięciem rogu miazgi na głębokości 2–3 mm przy użyciu wiertła diamentowego w kształcie kulki, pod obfitym chłodzeniem jałowym roztworem NaCl
+E. całkowite opracowanie ubytku do zdrowych tkanek podczas jednej wizyty, ponieważ przy zębinie nierozmiękłej ryzyko obnażenia miazgi jest znikome
+
+### ZAC17-019
+
+Odległość otworu fizjologicznego (przewężenia przyszczytowego) od otworu anatomicznego kanału korzeniowego wynosi przeciętnie:
+
+A. 0,2–0,3 mm
+B. 1–2 mm
+C. ponad 3 mm
+D. do 3,0 mm
+E. 0,5–0,7 mm
+
+### ZAC17-020
+
+Oceń poprawność stwierdzeń dotyczących metody ekstyrpacji mortalnej i środków stosowanych do dewitalizacji miazgi:
+
+1) Metodę ekstyrpacji mortalnej stosuje się między innymi u pacjentów uczulonych na środki znieczulenia miejscowego oraz u chorych na hemofilię.
+2) Podczas stosowania środków dewitalizujących może dojść do uszkodzenia tkanek przyzębia wierzchołkowego.
+3) W odgałęzieniach bocznych kanału głównego może pozostać martwa miazga, stanowiąca potencjalne źródło zakażenia.
+4) Odsetek powodzenia ekstyrpacji mortalnej jest nieco niższy niż w przypadku wyłuszczenia miazgi w znieczuleniu.
+5) Do dewitalizacji miazgi stosuje się obecnie preparaty zawierające paraformaldehyd.
+
+A. 1, 2, 3 i 4
+B. tylko 4
+C. 1, 2, 3 i 5
+D. wszystkie wymienione
+E. 2, 4 i 5
+
+### ZAC17-021
+
+Oceń poprawność stwierdzeń dotyczących postępowania podczas zakładania preparatu dewitalizującego:
+
+1) Preparat dewitalizujący zakłada się na niekrwawiącą miazgę, a jeśli krwawi, należy odczekać, aż krwawienie ustąpi.
+2) Trepanacja komory podczas zakładania preparatu dewitalizującego przebiega bezboleśnie, dlatego nie wymaga wcześniejszego poinformowania pacjenta.
+3) Pierwszą, gęstszą porcję materiału umieszcza się na waciku pokrywającym ranę, a drugą, rzadszą wypełnia się ubytek.
+4) Preparat dewitalizujący zakłada się bezpośrednio po trepanacji komory, zanim ubytek zostanie przemyty i osuszony.
+5) Nieszczelne czasowe zamknięcie ubytku umożliwia wydostawanie się preparatu dewitalizującego i może doprowadzić do martwicy tkanek przyzębia brzeżnego.
+
+A. 1 i 5
+B. 2 i 3
+C. 1 i 4
+D. 1, 2, 4 i 5
+E. 1, 4 i 5
+
+### ZAC17-022
+
+Pacjent zgłasza się z ostrym zapaleniem tkanek okołowierzchołkowych. Po opracowaniu kanału i kilkuminutowym drenażu z jego światła nadal wydostaje się wysięk, co uniemożliwia założenie wkładki dezynfekującej. Najwłaściwszym postępowaniem jest:
+
+A. założenie wkładki dezynfekującej na okres 1–3 tygodni mimo utrzymującego się wysięku
+B. wstępne opracowanie kanału i pozostawienie go otwartym na 24 godziny
+C. ostateczne wypełnienie kanału w tej samej wizycie, ponieważ wysięk został już opanowany
+D. poszerzenie otworu wierzchołkowego cienkim narzędziem nr 20–25, wprowadzonym 1–2 mm poza wierzchołek
+E. zastosowanie antybiotykoterapii pierwszego rzutu bez wcześniejszego opracowania i drenażu kanału
+
+### ZAC17-023
+
+Oceń poprawność stwierdzeń dotyczących wyboru między jedno- i dwuwizytowym leczeniem antyseptycznym:
+
+1) Zwolenników leczenia dwuwizytowego jest więcej niż zwolenników leczenia jednowizytowego.
+2) Podchloryn sodu w metodach ekstyrpacyjnych stosuje się do płukania kanału przede wszystkim ze względu na jego właściwości bakteriobójcze.
+3) W leczeniu jednowizytowym kanał opracowuje się i płucze silnie dezynfekującymi roztworami, po czym od razu wypełnia ostatecznie.
+4) Zwolennicy leczenia jednowizytowego wskazują, że rozłożenie leczenia na dwie wizyty skraca całkowity czas leczenia kanałowego.
+5) Argumentem zwolenników leczenia dwuwizytowego jest utrzymywanie się drobnoustrojów w odgałęzieniach kanału i kanalikach zębinowych mimo opracowania i płukania.
+
+A. 1 i 5
+B. 3, 4 i 5
+C. 1, 3 i 5
+D. tylko 1
+E. 1, 2 i 3
+
+### ZAC17-024
+
+Którą z wymienionych kolejności faz technicznych leczenia endodontycznego uznaje się za prawidłową?
+
+A. usunięcie zawartości kanału i opracowanie jego światła, przygotowanie pola zabiegowego, ostateczne wypełnienie kanału
+B. sprawdzenie drożności kanału i ocena długości roboczej, przygotowanie pola zabiegowego, ostateczne wypełnienie kanału
+C. przygotowanie pola zabiegowego, usunięcie zawartości kanału i opracowanie jego światła, ostateczne wypełnienie kanału
+D. ostateczne wypełnienie kanału, przygotowanie pola zabiegowego, usunięcie zawartości kanału i opracowanie jego światła
+E. usunięcie zawartości kanału i opracowanie jego światła, ostateczne wypełnienie kanału, przygotowanie pola zabiegowego
+
+### ZAC17-025
+
+Antybiotykoterapię w ostrym lub zaostrzonym zapaleniu tkanek okołowierzchołkowych stosuje się przede wszystkim, gdy:
+
+A. stwierdza się uformowany ropień wyrostka zębodołowego, któremu nie towarzyszą objawy ogólne
+B. z kanału mimo kilkuminutowego drenażu nadal wydostaje się wysięk
+C. opracowanie kanału pozwoliło opanować wysięk już podczas pierwszej wizyty
+D. obrzęk ma charakter miejscowy i towarzyszy wyłącznie dolegliwościom bólowym przy nagryzaniu, bez podwyższonej temperatury, dreszczy i złego samopoczucia
+E. występują objawy bakteriemii, takie jak podwyższona temperatura, dreszcze i złe samopoczucie
+
+### ZAC17-026
+
+Którą z poniższych ocen zależności między stanem zakażenia kanału a potrzebą zastosowania wkładki dezynfekującej między wizytami należy uznać za prawidłową?
+
+A. wkładkę zaleca się wyłącznie w kanałach niezainfekowanych, ponieważ w zainfekowanych i tak nie działa
+B. potrzeba wkładki nie zależy od stanu zakażenia kanału, lecz wyłącznie od liczby wizyt zaplanowanych z góry
+C. wkładkę stosuje się zawsze, niezależnie od tego, czy kanał był zainfekowany
+D. wkładkę zaleca się w kanałach zainfekowanych, natomiast w kanałach niezainfekowanych dezynfekcja nie jest konieczna
+E. dostęp do jamy zęba tworzy się inaczej w zębach z żywą i martwą miazgą, dlatego wkładka jest konieczna tylko w zębach z martwą miazgą
+
+### ZAC17-027
+
+Oceń poprawność stwierdzeń dotyczących leczenia zębów z pulpopatiami nieodwracalnymi z żywą miazgą i dolegliwościami bólowymi:
+
+1) Zęby z pulpopatiami nieodwracalnymi z żywą miazgą leczy się zawsze w dwóch wizytach, niezależnie od dostępnego czasu.
+2) Gdy jednoseansowe zakończenie leczenia nie jest możliwe, w komorze umieszcza się preparat zawierający antybiotyk i kortykosteroid, a ubytek zamyka się czasowo.
+3) Preparat zawierający antybiotyk i kortykosteroid umieszcza się bezpośrednio w kanale korzeniowym, po jego całkowitym opracowaniu.
+4) Ustąpienie dolegliwości bólowych można uzyskać także przez trepanację komory i założenie na zranioną miazgę środka dewitalizującego.
+5) Zastosowanie środków dewitalizujących w tej sytuacji jest pozbawione wad w porównaniu z ekstyrpacją przyżyciową.
+
+A. żadne z wymienionych
+B. 1 i 2
+C. 2, 4 i 5
+D. 3 i 4
+E. 2 i 4
+
+### ZAC17-028
+
+Którą z poniższych ocen zależności między leczeniem antyseptycznym a metodami ekstyrpacyjnymi (wyłuszczeniem miazgi) należy uznać za prawidłową?
+
+A. oba określenia opisują tę samą procedurę, różniącą się jedynie nazwą przyjętą w piśmiennictwie
+B. leczenie antyseptyczne, w odróżnieniu od metod ekstyrpacyjnych, z zasady zakłada stosowanie środków dezynfekujących
+C. metody ekstyrpacyjne, tak jak leczenie antyseptyczne, wymagają zastosowania wkładki dezynfekującej między wizytami
+D. podchloryn sodu pełni identyczną funkcję w obu podejściach, ponieważ w metodach ekstyrpacyjnych działa bakteriobójczo tak samo jak w leczeniu antyseptycznym kanałów zainfekowanych
+E. wybór między metodą jedno- i dwuwizytową dotyczy wyłącznie metod ekstyrpacyjnych, a nie leczenia antyseptycznego
+
+### ZAC17-029
+
+Oceń poprawność stwierdzeń dotyczących leczenia ostrego lub zaostrzonego zapalenia tkanek okołowierzchołkowych:
+
+1) W ostrym lub zaostrzonym zapaleniu tkanek okołowierzchołkowych w kanale zwykle stwierdza się wysięk.
+2) Zwolenników leczenia jednowizytowego ostrego lub zaostrzonego zapalenia tkanek okołowierzchołkowych jest więcej niż zwolenników leczenia dwuwizytowego.
+3) Jeżeli po opracowaniu kanałów nie stwierdza się wysięku z okolicy wierzchołkowej mimo wąskiego otworu wierzchołkowego, odstępuje się od dalszego poszerzania kanału.
+4) W przypadku uformowania ropnia należy go opróżnić poprzez nacięcie.
+5) W ostrym lub zaostrzonym zapaleniu tkanek okołowierzchołkowych zawsze należy zapewnić drenaż dla wysięku.
+
+A. 2, 4 i 5
+B. 1 i 4
+C. 1, 4 i 5
+D. 1, 2, 4 i 5
+E. 1, 2 i 3
+
+### ZAC17-030
+
+Wskaż prawidłową ocenę zastosowania znieczulenia w leczeniu antyseptycznym metodą jednoseansową:
+
+A. znieczulenie wykonuje się rutynowo przed każdą wizytą, niezależnie od stanu miazgi
+B. znieczulenia nie wykonuje się nigdy, ponieważ metoda dotyczy wyłącznie zębów z martwą miazgą
+C. znieczulenie wykonuje się tylko wtedy, gdy jest to konieczne, ponieważ w większości przypadków miazga jest już martwa
+D. znieczulenie jest konieczne wyłącznie podczas usuwania resztek żywej, zapalnie zmienionej miazgi z komory, natomiast przy jej całkowitej martwicy nie stosuje się go w żadnym etapie zabiegu
+E. potrzebę znieczulenia ocenia się dopiero po założeniu koferdamu, a nie przed opracowaniem ubytku
+
+### ZAC17-031
+
+Pacjentka zgłasza się z silnym samoistnym bólem zęba z żywą miazgą, u którego rozpoznano pulpopatię nieodwracalną. Ze względu na napięty grafik nie ma możliwości dokończenia leczenia kanałowego w tej samej wizycie, ale pacjentka może zgłosić się ponownie już następnego dnia. Najwłaściwszym postępowaniem doraźnym jest:
+
+A. założenie w komorze preparatu dewitalizującego na bazie paraformaldehydu i umówienie pacjentki po upływie 1–2 tygodni potrzebnych do obumarcia miazgi
+B. dokończenie opracowania i ostateczne wypełnienie kanału już podczas tej samej wizyty
+C. całkowite opracowanie systemu kanałowego i umieszczenie w jego świetle wkładki dezynfekującej na okres 1–3 tygodni, tak jak w leczeniu antyseptycznym metodą dwuseansową stosowanym w zębach z martwą miazgą
+D. wstępne opracowanie kanału i pozostawienie go otwartym na 24 godziny w celu zapewnienia odpływu wysiękowi
+E. wykonanie pierwszych czterech procedur stosowanych w wyłuszczeniu miazgi w znieczuleniu i umieszczenie w komorze preparatu z antybiotykiem i kortykosteroidem pod czasowym wypełnieniem
+
+### ZAC17-032
+
+Cechą otworu fizjologicznego (przewężenia przyszczytowego) kanału korzeniowego nie jest:
+
+A. mniejsza średnica niż otworu anatomicznego
+B. położenie w obrębie kanału, a nie na jego zewnętrznej powierzchni
+C. oddalanie się od wierzchołka wraz z wiekiem, w związku z odkładaniem się cementu korzeniowego
+D. przeciętna odległość 0,5–0,7 mm od otworu anatomicznego
+E. obecność w korzeniach wszystkich zębów, niezależnie od wieku pacjenta
+
+### ZAC17-033
+
+U pacjenta z ostrym zapaleniem tkanek okołowierzchołkowych po usunięciu zawartości kanału i jego wstępnym opracowaniu nie stwierdza się wysięku z okolicy wierzchołkowej, a otwór wierzchołkowy jest wąski. Postępowaniem umożliwiającym odpływ wysiękowi jest:
+
+A. poszerzenie kanału cienkim narzędziem nr 20–25 na głębokość 1–2 mm poza wierzchołek
+B. pozostawienie kanału otwartym bez wkładki i czasowego zamknięcia ubytku na okres 24 godzin
+C. założenie wkładki zawierającej antybiotyk i kortykosteroid bez dalszego opracowania kanału
+D. nacięcie i opróżnienie ropnia wyrostka zębodołowego
+E. zastosowanie antybiotykoterapii pierwszego rzutu bez interwencji miejscowej
+
+### ZAC17-034
+
+Wskaż prawidłową ocenę zależności między pseudokanałem a kanałem bocznym:
+
+A. oba terminy są synonimami opisującymi to samo odgałęzienie kanału głównego
+B. pseudokanał to kanał dodatkowy mający swój początek w obrębie komory zęba, w odróżnieniu od kanału bocznego
+C. kanał boczny jest zawsze kanałem miazgowo-ozębnowym, ponieważ oba terminy odnoszą się do odgałęzień powstających w obrębie bi- lub trifurkacji korzeni zębów wielokorzeniowych, najczęściej trzonowych
+D. delta wierzchołkowa to inna nazwa anastomozy pomiędzy dwoma kanałami w obrębie jednego korzenia
+E. pseudokanał jest odmianą kanału bocznego kończącą się ślepo w zębinie lub ponownie łączącą się z kanałem głównym
+
+### ZAC17-035
+
+Oceń poprawność stwierdzeń dotyczących morfologii komory i systemu kanałów korzeniowych:
+
+1) W zębach wielokorzeniowych światło komory łagodnie przechodzi na wysokości ujścia w światło kanału korzeniowego, tak jak w zębach jednokanałowych.
+2) Komora zęba ma ściany nazywane tak samo jak powierzchnie korony oraz sklepienie ograniczające ją od strony powierzchni żucia.
+3) Kanał dodatkowy w korzeniu policzkowym bliższym czterokanałowego zęba trzonowego szczęki bywa wielkością zbliżony do kanału głównego.
+4) Otwór anatomiczny kanału korzeniowego bywa okrągły, owalny lub „biszkoptowaty”, a niekiedy nieregularny.
+5) Kanały dodatkowe mają zazwyczaj większą średnicę niż kanał główny, z którym łączą się w obrębie komory.
+
+A. 1, 2 i 4
+B. 2, 3 i 4
+C. 1, 2 i 5
+D. 3 i 4
+E. wszystkie wymienione
+
+### ZAC17-036
+
+Wskaż prawidłową kolejność etapów leczenia antyseptycznego metodą jednoseansową:
+
+A. zdjęcie sklepienia komory, odszukanie ujść kanałowych, sprawdzenie drożności kanału i ocena długości roboczej, ostateczne wypełnienie kanału
+B. odszukanie ujść kanałowych, zdjęcie sklepienia komory, sprawdzenie drożności kanału i ocena długości roboczej, ostateczne wypełnienie kanału
+C. sprawdzenie drożności kanału i ocena długości roboczej, zdjęcie sklepienia komory, odszukanie ujść kanałowych, ostateczne wypełnienie kanału
+D. zdjęcie sklepienia komory, ostateczne wypełnienie kanału, odszukanie ujść kanałowych, sprawdzenie drożności kanału i ocena długości roboczej
+E. ostateczne wypełnienie kanału, zdjęcie sklepienia komory, odszukanie ujść kanałowych, sprawdzenie drożności kanału i ocena długości roboczej
+
+### ZAC17-037
+
+Oceń poprawność stwierdzeń dotyczących leczenia antyseptycznego metodą dwuseansową:
+
+1) Wkładkę dezynfekującą w leczeniu antyseptycznym metodą dwuseansową usuwa się przy użyciu wyłącznie płukania roztworem podchlorynu sodu, bez użycia narzędzi mechanicznych.
+2) Po usunięciu wkładki dezynfekującej ubytek zawsze pozostawia się otwarty do czasu wykonania zdjęcia kontrolnego.
+3) Procedury 1–9 stosowane w metodzie jednoseansowej wykonuje się także na pierwszej wizycie leczenia dwuseansowego.
+4) Kolejną wizytę w leczeniu dwuseansowym planuje się najczęściej po 1–3 tygodniach.
+5) Leczenie antyseptyczne metodą dwuseansową jest jedynym akceptowanym sposobem postępowania w kanałach zainfekowanych.
+
+A. 2, 3, 4 i 5
+B. 3 i 5
+C. 2 i 4
+D. 1, 2 i 4
+E. 3 i 4
+
+### ZAC17-038
+
+Cechą leczenia otwartego stosowanego w ostrym lub zaostrzonym zapaleniu tkanek okołowierzchołkowych nie jest:
+
+A. zastosowanie w sytuacji, w której mimo kilkuminutowego drenażu z kanału nadal wydostaje się wysięk
+B. wstępne opracowanie kanału i pozostawienie go otwartym, bez wkładki dezynfekującej i czasowego zamknięcia ubytku
+C. zapewnienie odpływu wysiękowi przez niezamknięty kanał
+D. kontynuowanie leczenia dopiero po całkowitym ustąpieniu dolegliwości bólowych, bez ustalonych ram czasowych
+E. stosunkowo rzadkie występowanie sytuacji klinicznej wymagającej takiego postępowania
+
+### ZAC17-039
+
+Oceń poprawność stwierdzeń dotyczących morfologii systemu kanałowego zębów szczęki:
+
+1) Górny ząb sieczny przyśrodkowy ma zazwyczaj dwa kanały korzeniowe o przekroju owalnym.
+2) Punkt trepanacyjny w górnym kle znajduje się na środku powierzchni wargowej.
+3) Górny pierwszy ząb trzonowy ma zawsze dokładnie trzy kanały korzeniowe.
+4) Kanał dodatkowy w korzeniu policzkowym bliższym górnego pierwszego zęba trzonowego występuje rzadko, w mniej niż 10% przypadków.
+5) Średnia długość górnego siekacza bocznego wynosi 23 mm, czyli tyle samo co siekacza przyśrodkowego.
+
+A. żadne z wymienionych
+B. 2, 3, 4 i 5
+C. 1 i 4
+D. tylko 1
+E. tylko 5
+
+### ZAC17-040
+
+Oceń poprawność stwierdzeń dotyczących morfologii systemu kanałowego zębów żuchwy:
+
+1) Kanał bliższy w dolnych zębach trzonowych jest zazwyczaj szerszy niż kanał dalszy, który bywa wąski i zakrzywiony.
+2) Dolne siekacze mogą mieć jeden kanał lub, rzadziej, dwa kanały: wargowy i językowy.
+3) W dolnych zębach przedtrzonowych odmiana dwukanałowa występuje częściej w pierwszym zębie przedtrzonowym niż w drugim.
+4) Dolny kieł ma zwykle dwa kanały, wargowy i językowy, a odmiana jednokanałowa zdarza się rzadko.
+5) Kanał dalszy w dolnych zębach trzonowych ma zazwyczaj ujście w kształcie nerki lub biszkoptu.
+
+A. 2, 4 i 5
+B. 2, 3 i 5
+C. 3, 4 i 5
+D. 2, 3, 4 i 5
+E. 1 i 4
+
+### ZAC17-041
+
+Kanał dodatkowy w korzeniu policzkowym bliższym górnego pierwszego zęba trzonowego charakteryzuje się:
+
+A. częstością występowania poniżej 10% przypadków, położeniem nieco mezjalnie od linii łączącej ujścia kanału policzkowego bliższego i podniebiennego oraz częstym zakrzywieniem w części koronowej
+B. częstością występowania powyżej 50% przypadków, położeniem nieco mezjalnie od linii łączącej ujścia kanału policzkowego bliższego i podniebiennego oraz częstym zakrzywieniem w części koronowej
+C. częstością występowania powyżej 50% przypadków, położeniem nieco dystalnie od linii łączącej ujścia kanału policzkowego dalszego i podniebiennego oraz częstym zakrzywieniem w części koronowej
+D. częstością występowania powyżej 50% przypadków, położeniem nieco mezjalnie od linii łączącej ujścia kanału policzkowego bliższego i podniebiennego oraz zwykle prostym przebiegiem bez tendencji do zakrzywienia
+E. częstością występowania w dokładnie połowie przypadków, położeniem nieco mezjalnie od linii łączącej ujścia kanału policzkowego bliższego i podniebiennego oraz częstym zakrzywieniem w części koronowej
+
+### ZAC17-042
+
+Oceń poprawność stwierdzeń dotyczących stwarzania dostępu pierwotnego do jamy zęba:
+
+1) Do usunięcia tkanek w obrębie korony najczęściej wykorzystuje się wiertło diamentowe w kształcie kulki napędzane wiertarką turbinową.
+2) Trepanację komory i zdjęcie jej sklepienia najlepiej wykonać przy użyciu mikrosilnika.
+3) Narzędzie należy prowadzić płytko, aby nie nawiercić dna komory.
+4) Przed wkroczeniem do jamy zęba konieczne jest wykonanie zdjęcia rentgenowskiego ze względów diagnostycznych i sądowo-lekarskich.
+5) Ujść kanałów poszukuje się, zgłębnikując dno komory poszukiwaczem kanałów lub rozpychaczem w rozmiarze 15 lub 20.
+
+A. 1, 2, 4 i 5
+B. 1, 3, 4 i 5
+C. tylko 5
+D. 1, 2, 3 i 4
+E. wszystkie wymienione
+
+### ZAC17-043
+
+Która zależność dotycząca średniej długości zębów szczęki jest prawidłowa?
+
+A. kieł jest krótszy od siekacza przyśrodkowego, ponieważ ma węższy wierzchołek korzenia
+B. kieł jest dłuższy od siekacza bocznego o co najmniej 3 mm, co czyni go najdłuższym zębem szczęki
+C. siekacz przyśrodkowy jest dłuższy od kła o około 3 mm
+D. pierwszy ząb przedtrzonowy jest dłuższy od kła, ponieważ ma głębszą komorę oddzieloną większą odległością między sklepieniem a dnem, co wydłuża całkowity wymiar korzeniowo-koronowy zęba
+E. siekacz boczny jest dłuższy od siekacza przyśrodkowego o 2 mm
+
+### ZAC17-044
+
+Typowa budowa systemu kanałowego dolnego zęba trzonowego obejmuje:
+
+A. zazwyczaj cztery kanały, z wąskimi i zakrzywionymi w części koronowej kanałami bliższymi oraz szerokim kanałem dalszym o ujściu w kształcie nerki lub biszkoptu
+B. zazwyczaj trzy kanały, z wąskimi i zakrzywionymi w części koronowej kanałami bliższymi oraz szerokim kanałem dalszym o ujściu w kształcie nerki lub biszkoptu
+C. zazwyczaj trzy kanały, z szerokimi i prostymi kanałami bliższymi oraz wąskim kanałem dalszym o ujściu w kształcie nerki lub biszkoptu
+D. zazwyczaj trzy kanały, z wąskimi i zakrzywionymi w części koronowej kanałami bliższymi oraz wąskim, szpiczasto zakończonym kanałem dalszym
+E. zazwyczaj trzy kanały, z wąskimi i zakrzywionymi w części koronowej kanałami bliższymi oraz szerokim kanałem dalszym o ujściu położonym dystalnie od kanału dodatkowego
+
+### ZAC17-045
+
+Prawidłowa kolejność czynności podczas stwarzania dostępu pierwotnego do jamy zęba to:
+
+A. zdjęcie sklepienia komory → usunięcie miazgi komorowej → odszukanie ujść kanałów → usunięcie nawisów sklepienia
+B. odszukanie ujść kanałów, ponieważ znajomość ich lokalizacji ułatwia zaplanowanie zakresu zdjęcia sklepienia → zdjęcie sklepienia komory → usunięcie miazgi komorowej → usunięcie nawisów sklepienia
+C. zdjęcie sklepienia komory → usunięcie miazgi komorowej → usunięcie nawisów sklepienia → odszukanie ujść kanałów
+D. usunięcie miazgi komorowej → zdjęcie sklepienia komory → odszukanie ujść kanałów → usunięcie nawisów sklepienia
+E. zdjęcie sklepienia komory → usunięcie nawisów sklepienia → usunięcie miazgi komorowej → odszukanie ujść kanałów
+
+### ZAC17-046
+
+Wskaż prawidłową zależność między rozmiarem dostępu pierwotnego a jego skutkami klinicznymi:
+
+A. zbyt mały dostęp powoduje niepotrzebną utratę tkanek korony zęba, natomiast zbyt duży nie wpływa na widoczność pola operacyjnego
+B. zbyt mały dostęp utrudnia wprowadzanie narzędzi do komory i pogarsza widoczność, a zbyt duży prowadzi do niepotrzebnej utraty tkanek korony
+C. rozmiar dostępu pierwotnego nigdy nie ma znaczenia klinicznego, o ile ujścia kanałów zostały prawidłowo zlokalizowane
+D. zbyt duży dostęp utrudnia wprowadzanie narzędzi, natomiast zbyt mały zawsze poprawia widoczność pola operacyjnego
+E. zarówno zbyt mały, jak i zbyt duży dostęp jednakowo zwiększają ryzyko perforacji dna komory, ponieważ w obu przypadkach ograniczona widoczność zmusza do głębszego prowadzenia wiertła w kierunku dna, niezależnie od zastosowanej techniki i rodzaju wiertła
+
+### ZAC17-047
+
+U pacjentki podczas leczenia endodontycznego górnego siekacza bocznego stwierdzono kanał spłaszczony w kierunku mezjalno-dystalnym, którego wierzchołkowy odcinek zakrzywia się w kierunku podniebiennym. Ta krzywizna kanału wiąże się przede wszystkim z ryzykiem:
+
+A. perforacji w okolicy przyszyjkowej, ponieważ krzywizna kanału w tym zębie występuje najczęściej właśnie w tej okolicy
+B. nadmiernie szerokiego światła kanału utrudniającego szczelne wypełnienie, tak jak w sąsiednim siekaczu przyśrodkowym o kanale szerokim i prostym
+C. zbyt małej długości roboczej zęba, ponieważ siekacz boczny jest krótszy od pozostałych zębów przednich szczęki
+D. perforacji ściany kanału podczas opracowywania jego odcinka wierzchołkowego, zwłaszcza przy nadmiernym poszerzeniu w tej okolicy
+E. zaklinowania narzędzia w miejscu podziału kanału na dwa odloty w części środkowej
+
+### ZAC17-048
+
+Oceń poprawność stwierdzeń dotyczących dostępu wtórnego do kanału korzeniowego:
+
+1) Dostęp wtórny umożliwia bezkolizyjne, prostolinijne wprowadzenie narzędzia na pełną roboczą długość kanału.
+2) Wiertła Gatesa-Gliddena, podobnie jak wiertło różyczkowe, nawiercają tkanki zęba podczas opracowania ujścia.
+3) Do poszerzania ujść szerokich kanałów najczęściej wykorzystuje się wiertła Gatesa-Gliddena.
+4) Praca wiertłami Gatesa-Gliddena powinna odbywać się przy prędkości nieprzekraczającej 800 obrotów na minutę.
+5) Do usuwania miazgi z kanału należy przystąpić przed opracowaniem jego ujścia, aby ułatwić dalsze poszerzanie.
+
+A. 2, 3 i 4
+B. tylko 2
+C. 1, 3 i 5
+D. 1, 3 i 4
+E. wszystkie wymienione
+
+### ZAC17-049
+
+U pacjenta podczas stwarzania dostępu do jamy zęba w dolnym pierwszym zębie przedtrzonowym stwierdzono rozwidlenie szerokiego kanału na dwa kanały — policzkowy i językowy — odchodzące pod dużym kątem. Ta odmiana budowy:
+
+A. występuje rzadziej niż w dolnym drugim zębie przedtrzonowym, co wynika z mniejszej objętości komory pierwszego zęba przedtrzonowego
+B. dotyczy zwykle kanałów o niewielkiej rozbieżności kątowej, co ułatwia jednoczasowe opracowanie obu kanałów jednym narzędziem
+C. jest charakterystyczna dla górnego, a nie dolnego pierwszego zęba przedtrzonowego
+D. eliminuje konieczność uwzględnienia dojęzykowego pochylenia korony podczas stwarzania dostępu
+E. występuje częściej niż w dolnym drugim zębie przedtrzonowym, w około 25% wobec 5% przypadków
+
+### ZAC17-050
+
+Podczas usuwania językowej wypukłości komory i trójkąta wargowego w zębach przednich nacisk wiertłem różyczkowym należy wywierać:
+
+A. podczas wprowadzania wiertła do komory, a nie podczas jego wyprowadzania
+B. podczas wyprowadzania wiertła w kierunku powierzchni wargowej, a nie językowej
+C. dopiero po zakończeniu opracowania ujścia wiertłami Gatesa-Gliddena w sekwencji 2, 3 i 4, aby uniknąć zaklinowania wiertła różyczkowego
+D. podczas wyprowadzania wiertła z komory w kierunku powierzchni językowej
+E. jednocześnie z opracowaniem ujścia kanału tym samym wiertłem, bez zmiany narzędzia
+
+### ZAC17-051
+
+Zależność między liczbą kanałów a kształtem zarysu dostępu w dolnym zębie trzonowym przedstawia się następująco:
+
+A. przy trzech kanałach zarys ma kształt trapezu, a przy czterech kanałach — trójkąta
+B. trójkąt z podstawą mezjalną przy trzech kanałach, trapez z szerszym bokiem mezjalnym przy czterech
+C. kształt zarysu dostępu nigdy nie ma znaczenia klinicznego, o ile ujścia kanałów zostały prawidłowo zlokalizowane
+D. przy czterech kanałach zarys ma kształt trapezu o szerszym boku skierowanym dystalnie
+E. kształt zarysu zależy wyłącznie od tego, czy kanał dalszy ma ujście w kształcie nerki czy biszkoptu
+
+### ZAC17-052
+
+Oceń poprawność stwierdzeń dotyczących morfologii zębów siecznych i kła szczęki:
+
+1) Górny kieł ma zazwyczaj dwa kanały korzeniowe, wargowy i podniebienny.
+2) Punkt trepanacyjny w górnym siekaczu przyśrodkowym znajduje się na środku powierzchni wargowej.
+3) Zarys dostępu w górnym siekaczu bocznym ma kształt owalu przesuniętego dowargowo, tak jak w kle.
+4) Górny kieł nie powinien być opracowywany przyszczytowo zbyt szeroko ze względu na wąski wierzchołek korzenia.
+5) Górny siekacz przyśrodkowy ma kanał silnie spłaszczony w kierunku mezjalno-dystalnym, podobny do kanału siekacza bocznego.
+
+A. 3, 4 i 5
+B. tylko 2
+C. tylko 3
+D. 1 i 3
+E. tylko 4
+
+### ZAC17-053
+
+Oceń poprawność stwierdzeń dotyczących morfologii zębów siecznych i kła żuchwy:
+
+1) Jeśli dolny ząb sieczny ma dwa kanały (wargowy i językowy), zazwyczaj mają one wspólne ujście na wierzchołku.
+2) Ściany korzeniowe dolnych zębów siecznych są grube, co zmniejsza ryzyko perforacji podczas opracowania kanału.
+3) Dolny ząb sieczny boczny jest zazwyczaj o 1 mm dłuższy od siekacza przyśrodkowego.
+4) Punkt trepanacyjny w dolnych siekaczach znajduje się na środku powierzchni wargowej.
+5) Dolny kieł nigdy nie ma więcej niż jednego kanału korzeniowego.
+
+A. 1 i 5
+B. żadne z wymienionych
+C. 1 i 3
+D. 1, 4 i 5
+E. 2 i 3
+
+### ZAC17-054
+
+Podczas leczenia endodontycznego górnego pierwszego zęba trzonowego zlokalizowano ujście kanału policzkowego bliższego, silnie zakrzywionego w części koronowej. Zanim narzędzie zostanie wprowadzone na odcinek środkowy i wierzchołkowy tego kanału, należy najpierw:
+
+A. pominąć opracowanie ujścia kanału i wprowadzić pilnik ręczny bezpośrednio na pełną długość roboczą
+B. poszukać kanału dodatkowego w korzeniu podniebiennym, który występuje w ponad połowie przypadków
+C. poszerzyć ujście wyłącznie pilnikami H, pomijając wiertła Gatesa-Gliddena, ze względu na krzywiznę kanału
+D. opracować odpowiednio dostęp wtórny w obrębie ujścia i koronowego odcinka kanału
+E. poszerzyć pierwotny otwór trepanacyjny wiertłem różyczkowym zamiast opracowywać ujście kanału
+
+### ZAC17-055
+
+Zalecane ograniczenie prędkości obrotowej podczas pracy wiertłami Gatesa-Gliddena to prędkość:
+
+A. nieprzekraczająca 500 obrotów na minutę
+B. nieprzekraczająca 800 obrotów na minutę
+C. nieprzekraczająca 1000 obrotów na minutę
+D. nieprzekraczająca 1200 obrotów na minutę
+E. nieprzekraczająca 600 obrotów na minutę
+
+### ZAC17-056
+
+Podczas poszukiwania ujść kanałowych w oczyszczonej komorze zęba nieprawidłowym postępowaniem jest:
+
+A. przepłukanie komory podchlorynem sodu i związkami chelatującymi
+B. osuszenie dna komory wacikiem
+C. zgłębnikowanie dna poszukiwaczem kanałów w rozmiarze 15 lub 20
+D. zastosowanie barwnika, na przykład błękitu metylowego, w celu uwidocznienia ujść
+E. osuszenie dna komory strumieniem powietrza z dmuchawki zamiast wacikiem
+
+### ZAC17-057
+
+Które z poniższych stwierdzeń dotyczących doboru narzędzi do stwarzania dostępu pierwotnego jest nieprawidłowe?
+
+A. w zębach z rozległą komorą, na przykład trzonowych, do zdjęcia sklepienia można użyć bezpiecznych wierteł z nasypem diamentowym
+B. otwór trepanacyjny w zębach z małą komorą poszerza się najczęściej za pomocą wiertła różyczkowego
+C. do wstępnego usunięcia tkanek w obrębie korony najczęściej używa się wiertła diamentowego w kształcie kulki napędzanego wiertarką turbinową
+D. w zębach z małą komorą, np. siecznych, sklepienie zdejmuje się głównie bezpiecznymi wiertłami o gładkim, nietnącym wierzchołku
+E. sklepienie komory można zdjąć w całości za pomocą wiertła szczelinowego
+
+### ZAC17-058
+
+Oceń poprawność stwierdzeń dotyczących dostępu do jamy zęba jako etapu leczenia endodontycznego:
+
+1) Dostęp do jamy zęba jest pierwszym etapem leczenia endodontycznego i obejmuje kolejno dostęp pierwotny oraz dostęp wtórny.
+2) Do stwarzania dostępu przystępuje się przed usunięciem zmienionych próchnicowo tkanek, aby zachować maksymalnie dużo zdrowej struktury zęba.
+3) Jeśli ubytek próchnicowy znajduje się na powierzchni policzkowej korony, nie trzeba go opracowywać ani wypełniać przed rozpoczęciem leczenia endodontycznego.
+4) W przypadku znacznie zniszczonego zęba założenie koferdamu nie jest konieczne, jeśli planuje się jednoseansowe leczenie kanałowe.
+5) Usunięcie tkanek podczas stwarzania dostępu do systemu kanałowego uwidacznia ujścia kanałów w obrębie dna komory i umożliwia bezkolizyjne wprowadzanie narzędzi.
+
+A. 3 i 5
+B. 1 i 2
+C. 1 i 5
+D. 1, 2, 3 i 5
+E. 3, 4 i 5
+
+### ZAC17-059
+
+Oceń poprawność stwierdzeń dotyczących usuwania zawartości kanału korzeniowego:
+
+1) miazgociąg wprowadza się do kanału pośrodku jego światła, aby zapobiec zepchnięciu miazgi w kierunku wierzchołka
+2) miazgociągi są dostępne w pięciu rozmiarach, co pozwala dobrać narzędzie do wielkości kanału
+3) w kanałach zbyt wąskich dla najcieńszego dostępnego miazgociągu miazgę usuwa się w trakcie mechanicznego opracowania kanału
+4) miazgę można usunąć poszerzaczem typu K, odcinając ją na wysokości przyszczytowego przewężenia, niezależnie od stopnia zakrzywienia kanału
+5) rozpadłe masy zgorzelinowe w bardzo szerokich kanałach zawsze wymagają oddzielnego wypłukania sączkami papierowymi, niezależnie od opracowania mechanicznego
+
+A. 1, 2 i 3
+B. 2 i 5
+C. tylko 3
+D. tylko 1
+E. tylko 4
+
+### ZAC17-060
+
+Który opis poprawnie oddaje zależność między rzeczywistą długością zęba wyznaczoną metodą radiologiczną a długością roboczą kanału ustalaną na jej podstawie?
+
+A. długość robocza odpowiada rzeczywistej długości zęba powiększonej o wartość odjętą pierwotnie przy wprowadzaniu narzędzia do zdjęcia pomiarowego, czyli o 2–3 mm
+B. obie wartości są sobie równe, ponieważ korekta stosowana jest wyłącznie przy obliczaniu długości rzeczywistej, a nie długości roboczej
+C. rzeczywista długość zęba jest mniejsza od długości roboczej, ponieważ wierzchołek narzędzia ma znajdować się poza otworem wierzchołkowym
+D. długość roboczą oblicza się, dodając do długości narzędzia wprowadzonego do kanału odległość między obrazem wierzchołka korzenia a obrazem szczytu narzędzia na zdjęciu pomiarowym
+E. długość roboczą uzyskuje się, odejmując od rzeczywistej długości zęba wartość 1 mm, co pozwala zatrzymać wierzchołek narzędzia tuż przed szczytem korzenia
+
+### ZAC17-061
+
+Który z wymienionych skutków nie jest następstwem ustalenia zbyt krótkiej długości roboczej kanału?
+
+A. w kanale pozostają resztki żywej lub martwej miazgi
+B. kanał nie zostaje opracowany na pełnej długości
+C. materiał wypełniający zostaje przepchnięty poza otwór wierzchołkowy do tkanek przyzębia okołowierzchołkowego
+D. w nieopracowanym odcinku kanału mogą pozostawać czynniki zakażające związane z resztkami tkanki miazgi, co sprzyja niepowodzeniu leczenia
+E. kanał nie zostaje wypełniony na pełnej długości
+
+### ZAC17-062
+
+Który opis poprawnie oddaje sposób postępowania przy ocenie drożności wąskiego, zakrzywionego kanału korzeniowego po odnalezieniu jego ujścia?
+
+A. narzędzie wprowadza się od razu na pełną głębokość, wykonując pełne obroty o 360°, co pozwala szybciej pokonać krzywiznę kanału
+B. narzędzie łączy się z endometrem już w momencie odnalezienia ujścia kanału, zanim zostanie wprowadzone na znaczną głębokość
+C. narzędzie wprowadza się delikatnie, ruchem naprzemiennym w prawo i w lewo do 90°, dopasowując jego krzywiznę do krzywizny kanału
+D. do wstępnego opracowania ujścia stosuje się wyłącznie wiertła Gatesa-Gliddena, tak samo jak w kanale szerokim, niezależnie od stopnia zakrzywienia kanału i ryzyka perforacji ściany bocznej
+E. narzędzie wprowadza się w suchym kanale, bez użycia środków smarnych, ponieważ ich obecność zafałszowuje ocenę drożności
+
+### ZAC17-063
+
+Oceń poprawność stwierdzeń dotyczących endometrów stosowanych do pomiaru długości kanału:
+
+1) elektroda bierna to najczęściej klips mocowany do narzędzia kanałowego wprowadzanego do kanału
+2) pierwsze endometry, nazywane oporowymi lub impedancyjnymi, sygnalizowały osiągnięcie otworu wierzchołkowego, gdy opór prądu elektrycznego spadał do wartości 6,5 kΩ
+3) endometry oporowe ostatecznie zniknęły z rynku, ponieważ nie zapewniały dokładnego pomiaru w wilgotnych kanałach
+4) endometry częstotliwościowe dokonują pomiaru wyłącznie poprzez porównanie oporu prądu elektrycznego płynącego między elektrodą bierną a czynną
+5) endometry 6. generacji określają wilgotność kanału i adaptują pomiar do kanału suchego lub wilgotnego
+
+A. 2, 3 i 5
+B. 1, 2 i 5
+C. tylko 3
+D. wszystkie wymienione
+E. 1, 3 i 5
+
+### ZAC17-064
+
+Prawidłowa kolejność czynności przy ustalaniu długości roboczej kanału metodą radiologiczną (metodą dodawania) to:
+
+A. wprowadzenie narzędzia na radiologiczną długość zęba pomniejszoną o 2–3 mm, zmierzenie na zdjęciu sytuacyjnym radiologicznej długości zęba, wykonanie zdjęcia pomiarowego, obliczenie rzeczywistej długości zęba, obliczenie długości roboczej
+B. zmierzenie na zdjęciu sytuacyjnym radiologicznej długości zęba, obliczenie rzeczywistej długości zęba, wprowadzenie narzędzia na tę długość pomniejszoną o 2–3 mm, wykonanie zdjęcia pomiarowego, obliczenie długości roboczej
+C. wprowadzenie narzędzia na radiologiczną długość zęba pomniejszoną o 2–3 mm, wykonanie zdjęcia pomiarowego, zmierzenie na zdjęciu sytuacyjnym radiologicznej długości zęba, obliczenie rzeczywistej długości zęba, obliczenie długości roboczej
+D. zmierzenie na zdjęciu sytuacyjnym radiologicznej długości zęba, wprowadzenie narzędzia na tę długość pomniejszoną o 2–3 mm, wykonanie zdjęcia pomiarowego, obliczenie rzeczywistej długości zęba, obliczenie długości roboczej
+E. zmierzenie na zdjęciu sytuacyjnym radiologicznej długości zęba, wprowadzenie narzędzia na radiologiczną długość zęba pomniejszoną o 2–3 mm, obliczenie długości roboczej, wykonanie zdjęcia pomiarowego, obliczenie rzeczywistej długości zęba
+
+### ZAC17-065
+
+Pacjentka zgłasza się z zębem po resekcji wierzchołka korzenia wykonanej rok wcześniej, z poszerzonym w wyniku zabiegu otworem wierzchołkowym. Podczas pomiaru endometrycznego długości kanału tego zęba należy się liczyć z tym, że:
+
+A. wskazanie aparatu zasygnalizuje osiągnięcie apexu, zanim narzędzie faktycznie dotrze do rzeczywistego końca kanału
+B. pomiar będzie niemożliwy do wykonania, ponieważ otwór wierzchołkowy uległ całkowitej obliteracji
+C. dokładność pomiaru będzie wyższa niż w zębie nieoperowanym, ponieważ szeroki otwór wierzchołkowy ułatwia przewodzenie prądu
+D. konieczne będzie zastąpienie metody endometrycznej metodą radiologiczną, ponieważ zabieg resekcji uniemożliwia założenie elektrody biernej na wargę pacjentki
+E. wynik pomiaru będzie zawyżony w stosunku do rzeczywistej długości kanału, ponieważ poszerzony otwór wierzchołkowy zwiększa opór prądu między elektrodami
+
+### ZAC17-066
+
+Oceń poprawność stwierdzeń dotyczących pomiaru długości kanału korzeniowego:
+
+1) współcześnie za miejsce, do którego należy opracować i wypełnić kanał korzeniowy, uważa się przyszczytowe przewężenie
+2) zakończenie opracowania i wypełnienia kanału w otworze anatomicznym nie jest uznawane za błąd instrumentacji ani wypełnienia
+3) średnie długości poszczególnych zębów mają wyłącznie wartość orientacyjną, dlatego długość roboczą należy ustalać indywidualnie dla każdego kanału
+4) typowe zdjęcie zewnątrzustne, nawet wykonane w najkorzystniejszej projekcji, nie odzwierciedla rzeczywistej długości zęba
+5) podczas opracowania kanału dopuszczalne jest nieznaczne przekroczenie otworu anatomicznego, jeśli zapewnia to lepsze oczyszczenie okolicy wierzchołkowej
+
+A. 1, 2, 4 i 5
+B. 1, 3, 4 i 5
+C. 2 i 3
+D. 1, 2, 3 i 4
+E. 1, 4 i 5
+
+### ZAC17-067
+
+W trakcie opracowywania silnie zakrzywionego, wąskiego kanału korzeniowego w zębie trzonowym, po odnalezieniu jego ujścia, prawidłowym kolejnym postępowaniem jest:
+
+A. wstępne, ostrożne opracowanie ujścia wiertłami Gatesa-Gliddena, tak jak w kanale szerokim, niezależnie od stopnia zakrzywienia i szerokości tego konkretnego kanału
+B. natychmiastowe podłączenie narzędzia do endometru już na etapie odnajdywania ujścia, jeszcze przed jego wstępnym opracowaniem
+C. wstępne opracowanie ujścia pilnikiem H lub poszukiwaczem kanału, a następnie delikatne wprowadzanie zagiętego narzędzia ruchem naprzemiennym do 90°
+D. wprowadzenie prostego, niezagiętego narzędzia na pełną głębokość kanału jednym ruchem, bez wcześniejszego dopasowania do jego krzywizny
+E. zastosowanie wyłącznie miazgociągu w celu jednoczesnego usunięcia zawartości kanału i potwierdzenia jego drożności
+
+### ZAC17-068
+
+Oceń poprawność stwierdzeń dotyczących pomiaru endometrycznego długości kanału:
+
+1) pomiaru endometrycznego dokonuje się wyłącznie w suchym kanale, aby uzyskać wiarygodny odczyt
+2) jeżeli kanał jest suchy, zaleca się przepłukanie go roztworem przewodzącym prąd elektryczny, np. podchlorynem sodu, chlorheksydyną lub 0,9% roztworem NaCl
+3) zaleca się wykonanie jednego pomiaru endometrycznego, ponieważ powtarzanie badania obniża jego wiarygodność
+4) w trakcie pomiaru narzędzie nie powinno się kontaktować z metalowymi rekonstrukcjami, np. amalgamatem lub metalową koroną
+5) obecność wilgotnej zawartości w komorze zęba, np. krwi lub śliny, zwiększa dokładność pomiaru endometrycznego
+
+A. 1 i 4
+B. 1, 3 i 5
+C. 4 i 5
+D. 2 i 4
+E. 1, 2, 4 i 5
+
+### ZAC17-069
+
+Wskaż prawidłowy zestaw parametrów miazgociągu oznaczonego kolorem czerwonym (nr 3):
+
+A. oznaczenie xf, średnica wierzchołka 0,18 mm, odpowiednik numeru ISO 30
+B. oznaczenie xf, średnica wierzchołka 0,21 mm, odpowiednik numeru ISO 35
+C. oznaczenie f, średnica wierzchołka 0,18 mm, odpowiednik numeru ISO 35
+D. oznaczenie xxf, średnica wierzchołka 0,18 mm, odpowiednik numeru ISO 35
+E. oznaczenie xf, średnica wierzchołka 0,18 mm, odpowiednik numeru ISO 35
+
+### ZAC17-070
+
+Wskaż prawidłową ocenę zależności między informacją, jaką uzyskuje się metodą radiologiczną, a informacją uzyskiwaną metodą endometryczną przy ustalaniu długości kanału korzeniowego:
+
+A. obie metody lokalizują dokładnie ten sam punkt anatomiczny, różniąc się jedynie techniką pomiaru
+B. metoda radiologiczna jest bardziej obiektywna, ponieważ pozwala bezpośrednio zlokalizować otwór fizjologiczny kanału
+C. metoda endometryczna lokalizuje wyłącznie wierzchołek korzenia, podczas gdy metoda radiologiczna wskazuje bezpośrednio na otwór fizjologiczny kanału korzeniowego
+D. metoda radiologiczna lokalizuje co najwyżej wierzchołek korzenia, metoda endometryczna lokalizuje koniec kanału i jest badaniem bardziej obiektywnym
+E. obiektywność obu metod zależy wyłącznie od jakości użytego sprzętu rentgenowskiego, niezależnie od modelu zastosowanego endometru i generacji urządzenia
+
+### ZAC17-071
+
+Oceń poprawność stwierdzeń dotyczących budowy i możliwości endometrów:
+
+1) endometry składają się m.in. z elektrody czynnej, elektrody biernej oraz jednostki sterującej wyposażonej zwykle w system audiowizualny
+2) elektrodę bierną stanowi najczęściej haczyk zakładany na wargę dolną pacjenta
+3) endometry częstotliwościowe umożliwiają pomiar w kanałach zawierających środki płuczące, krew lub wysięk
+4) endometr Tri Auto ZX służy wyłącznie do badania elektropobudliwości miazgi i nie jest łączony z żadną końcówką zabiegową
+5) endometry sygnalizują wynik pomiaru zwykle za pomocą ekranu ciekłokrystalicznego lub kilku kolorowych diod z emiterem sygnału akustycznego
+
+A. 2, 3, 4 i 5
+B. 1, 2, 3 i 5
+C. tylko 1
+D. 1 i 2
+E. 1, 2, 3 i 4
+
+### ZAC17-072
+
+Elementem, który nie wchodzi w skład typowego zestawu endometru (electronic apex locator), jest:
+
+A. klips mocujący narzędzie kanałowe wprowadzane do kanału podczas pomiaru
+B. dodatkowa, trzecia elektroda referencyjna mocowana do policzka pacjenta
+C. haczyk zakładany na wargę dolną pacjenta
+D. jednostka sterująca wyposażona w system audiowizualny sygnalizujący wynik pomiaru
+E. ekran ciekłokrystaliczny lub zestaw kolorowych diod sygnalizujących wynik pomiaru
+
+### ZAC17-073
+
+Bezpośrednio po podłączeniu haczyka na wargę oraz klipsa do przewodów endometru kolejną czynnością przy pomiarze endometrycznym długości kanału jest:
+
+A. zawieszenie haczyka na wardze, włączenie endometru i wprowadzenie narzędzia
+B. przesunięcie ogranicznika na narzędziu do poziomu koronowego punktu referencyjnego
+C. wycofanie narzędzia z kanału do momentu zasygnalizowania osiągnięcia okolicy otworu fizjologicznego
+D. wyjęcie narzędzia z kanału i zmierzenie linijką endodontyczną uzyskanej długości
+E. wykonanie 2–3 pomiarów porównawczych, zanim narzędzie zostanie wprowadzone do kanału
+
+### ZAC17-074
+
+Zależność między zakresem mechanicznego opracowania ścian kanału a rolą płukania podczas leczenia endodontycznego polega na tym, że:
+
+A. narzędzia ręczne i maszynowe opracowują całą powierzchnię ścian kanału, a płukanie służy jedynie do usuwania opiłków zębinowych
+B. płukanie zastępuje potrzebę mechanicznego opracowania kanałów bocznych i anastomoz, ponieważ rozpuszcza ich zawartość
+C. płukanie pełni funkcję wyłącznie nawilżającą narzędzia, a skuteczne oczyszczenie kanału zapewnia sama preparacja mechaniczna
+D. zasięg nieopracowanej powierzchni zależy wyłącznie od rozmiaru głównego pilnika roboczego, a płukanie ma znaczenie tylko w wąskich kanałach
+E. mechaniczne opracowanie zawsze pozostawia nieopracowaną część powierzchni kanału, dlatego wymaga uzupełnienia płukaniem
+
+### ZAC17-075
+
+Podczas opracowania wąskiego, zakrzywionego kanału korzeniowego lekarz najpierw ustala rozmiar początkowego pilnika roboczego, a następnie poszerza odcinek przywierzchołkowy trzema kolejnymi rozmiarami narzędzi wprowadzanymi na pełną długość roboczą, wprowadzając każde kolejne narzędzie o 1,0 mm płycej niż poprzednie i wykonując między nimi rekapitulację cieńszym pilnikiem. Pozostałą, koronową część kanału poszerza następnie wiertłami Gatesa-Gliddena. Opisane postępowanie odpowiada metodzie:
+
+A. tradycyjnej, w której wszystkie narzędzia — od pierwszego klinującego się do ostatniego — wprowadza się na tę samą pełną długość roboczą, co daje w efekcie kanał bardziej cylindryczny niż stożkowaty i mało satysfakcjonujące poszerzenie części koronowej
+B. crown down, w której opracowanie zaczyna się od odcinka koronowego i środkowego, a dopiero potem przechodzi do części przywierzchołkowej
+C. step back, w której po ustaleniu PPR poszerza się odcinek przywierzchołkowy trzema kolejnymi rozmiarami wprowadzanymi na pełną długość roboczą
+D. apical box, w której odcinkowi przywierzchołkowemu nadaje się kształt cylindryczny na długości 2–5 mm
+E. hybrydowej, w której odcinek koronowy i środkowy poszerza się jako pierwszy, a dopiero po ustaleniu długości roboczej opracowuje się część przywierzchołkową
+
+### ZAC17-076
+
+Wskaż prawidłowy opis rozpoczęcia opracowania odcinka koronowego i środkowego wąskiego kanału metodą crown down:
+
+A. poszerzanie pilnikami H rozpoczyna się w ujściu kanału od rozmiaru 60–50, a kończy na rozmiarze 45–35
+B. poszerzanie pilnikami H rozpoczyna się w ujściu kanału od rozmiaru 45–35, a kończy na rozmiarze 60–50
+C. poszerzanie wiertłami Gatesa-Gliddena rozpoczyna się w ujściu kanału od numeru 3, a kończy w głębi na numerze 1
+D. poszerzanie pilnikami H rozpoczyna się w ujściu kanału od rozmiaru 70–60, a kończy na rozmiarze 50–40
+E. poszerzanie pilnikami H rozpoczyna się w ujściu kanału od rozmiaru 60–50, a kończy na rozmiarze 35–25
+
+### ZAC17-077
+
+Które z poniższych stwierdzeń dotyczących metody apical box jest prawdziwe?
+
+A. apical box stanowi połączenie metody crown down i metody step back, dzięki czemu skraca czas opracowania kanału
+B. apical box polega na nadaniu odcinkowi przywierzchołkowemu kształtu bardziej stożkowatego niż cylindrycznego, na długości 2–5 mm
+C. apical box jest odmianą metody crown down, w której opracowanie zawsze rozpoczyna się od odcinka koronowego i środkowego za pomocą wierteł Gatesa-Gliddena lub pilników H, a dopiero po ustaleniu długości roboczej przechodzi się do części przywierzchołkowej
+D. apical box wymaga zastosowania wyłącznie narzędzi niklowo-tytanowych, ponieważ narzędzia stalowe nie utrzymują cylindrycznego kształtu opracowania
+E. apical box łączy metodę tradycyjną z metodą step back, nadając odcinkowi przywierzchołkowemu (2–5 mm) kształt cylindryczny zamiast stożkowatego, co poprawia oczyszczenie tego odcinka
+
+### ZAC17-078
+
+Wskaż konwencjonalne narzędzie ręczne, które usuwa zębinę podczas ruchu piłowania wykonywanego przy wyprowadzaniu z kanału, ma przekrój przypominający spadającą kroplę i jest wytwarzane wyłącznie przez frezowanie okrągłego drutu:
+
+A. pilnik typu H, który piłuje zębinę przy wyprowadzaniu z kanału, ma przekrój w kształcie kropli, produkowany przez frezowanie drutu
+B. poszerzacz typu K, który usuwa zębinę podczas ruchu obrotowego, a jego przekrój bywa trójkątny lub kwadratowy, zależnie od rozmiaru
+C. pilnik typu K, który usuwa zębinę głównie podczas ruchu piłowania, ale ma przekrój trójkątny lub kwadratowy, nigdy w kształcie kropli
+D. poszukiwacz kanałów typu S-finder, który dzięki sztywnej budowie służy do sondowania i negocjacji ujść wąskich kanałów, nie do ich poszerzania
+E. pilnik typu H, który usuwa zębinę podczas ruchu obrotowego wykorzystywanego do wygładzania ścian kanału
+
+### ZAC17-079
+
+Wskaż prawidłową ocenę różnicy między metodą tradycyjną a metodą step back w zakresie poszerzenia części wierzchołkowej kanału:
+
+A. obie metody prowadzą do identycznego, umiarkowanego poszerzenia wierzchołka, różniąc się jedynie kolejnością wprowadzania narzędzi
+B. metoda step back powoduje nadmierne poszerzenie wierzchołka, podczas gdy metoda tradycyjna ogranicza to poszerzenie dzięki stopniowo płytszemu wprowadzaniu narzędzi
+C. metoda tradycyjna w ogóle nie poszerza części wierzchołkowej kanału, ponieważ wszystkie narzędzia zatrzymują się przed przyszczytowym przewężeniem
+D. metoda tradycyjna skutkuje nadmiernym poszerzeniem wierzchołka, a step back — dzięki płytszemu wprowadzaniu kolejnych narzędzi — ogranicza to poszerzenie
+E. obie metody skutkują nadmiernym poszerzeniem wierzchołka niezależnie od kolejności, ponieważ każde narzędzie zastosowane podczas preparacji — zarówno w metodzie tradycyjnej, jak i w metodzie step back — jest ostatecznie wprowadzane na pełną długość roboczą kanału
+
+### ZAC17-080
+
+Oceń poprawność stwierdzeń dotyczących zasad mechanicznego opracowania kanału korzeniowego:
+
+1) Oczyszczenie (clearing) kanału obejmuje usunięcie żywej lub zdewitalizowanej miazgi, zainfekowanych mas zgorzelinowych oraz przeszkód, takich jak zwapnienia czy złamane narzędzia.
+2) Narzędzia stosowane podczas mechanicznego kształtowania docierają do całej powierzchni ścian kanału, dlatego płukanie chemiczne pełni rolę wyłącznie pomocniczą.
+3) Rozmiar początkowego pilnika roboczego (PPR) odpowiada w przybliżeniu średnicy kanału w okolicy otworu wierzchołkowego.
+4) Narzędzie final file (FF) jest zawsze wprowadzane na pełną długość roboczą i ma taki sam rozmiar jak główny pilnik roboczy (GPR).
+5) Preparację kanału należy kończyć na wysokości przyszczytowego przewężenia, którego nie należy poszerzać ani przemieszczać.
+
+A. 1, 3 i 4
+B. 1, 3 i 5
+C. 2, 3 i 5
+D. 1 i 4
+E. tylko 3
+
+### ZAC17-081
+
+Prawidłowa kolejność etapów opracowania kanału metodą crown down obejmuje:
+
+A. określenie długości roboczej → opracowanie odcinka koronowego i środkowego → opracowanie odcinka przywierzchołkowego narzędziem coraz mniejszego rozmiaru
+B. opracowanie odcinka przywierzchołkowego narzędziem coraz większego rozmiaru → określenie długości roboczej → opracowanie odcinka koronowego i środkowego
+C. opracowanie odcinka koronowego i środkowego → opracowanie odcinka przywierzchołkowego narzędziem coraz mniejszego rozmiaru → określenie długości roboczej
+D. opracowanie odcinka przywierzchołkowego narzędziem coraz mniejszego rozmiaru → opracowanie odcinka koronowego i środkowego → określenie długości roboczej
+E. opracowanie odcinka koronowego i środkowego → określenie długości roboczej → opracowanie odcinka przywierzchołkowego narzędziem coraz mniejszego rozmiaru
+
+### ZAC17-082
+
+W trakcie opracowania kanału korzeniowego lekarz nadaje odcinkowi przywierzchołkowemu, na długości około 3 mm, kształt bardziej cylindryczny niż stożkowaty, uzasadniając to chęcią uzyskania większego poszerzenia tego odcinka i lepszego jego oczyszczenia, mimo że reszta kanału pozostaje opracowana stożkowato. Opisane postępowanie odpowiada metodzie:
+
+A. tradycyjnej, w której cały kanał — nie tylko odcinek przywierzchołkowy — przyjmuje kształt cylindryczny
+B. step back, w której odcinek przywierzchołkowy poszerza się trzema kolejnymi rozmiarami narzędzi, uzyskując kształt stożkowaty, a nie cylindryczny
+C. crown down, w której opracowanie zaczyna się od odcinka koronowego, a kształt kanału zależy od kolejności wprowadzanych wierteł i pilników
+D. hybrydowej, łączącej step back i crown down, w której odcinek przywierzchołkowy opracowuje się metodą step back, uzyskując kształt stożkowaty
+E. apical box, łączącej metodę tradycyjną i step back i nadającej kształt cylindryczny wyłącznie odcinkowi przywierzchołkowemu na długości 2–5 mm
+
+### ZAC17-083
+
+Która z poniższych ocen zależności między numerem wiertła Gatesa-Gliddena a głębokością jego zastosowania w metodzie crown down (kanały szerokie) jest prawidłowa?
+
+A. numer wiertła maleje wraz z głębokością — przy ujściu stosuje się wiertło nr 3, a w głębi kanału wiertło nr 1
+B. numer wiertła rośnie wraz z głębokością — przy ujściu stosuje się wiertło nr 1, a w głębi kanału wiertło nr 3
+C. numer wiertła nie ma związku z głębokością jego zastosowania, ponieważ o kolejności decyduje wyłącznie stopień zakrzywienia kanału
+D. numer wiertła maleje wraz z głębokością tylko w kanałach zakrzywionych, ponieważ w kanałach prostych różnica anatomiczna między ujściem a odcinkiem środkowym bywa na tyle niewielka, że dopuszcza zastosowanie jednego, stałego rozmiaru wiertła na całej długości opracowania
+E. numer wiertła jest zawsze taki sam na całej długości opracowania odcinka koronowego i środkowego, niezależnie od głębokości
+
+### ZAC17-084
+
+Oceń poprawność stwierdzeń dotyczących konwencjonalnych narzędzi ręcznych stosowanych do opracowania kanału:
+
+1) Poszerzacz typu K usuwa zębinę podczas ruchu obrotowego i jest szczególnie przydatny w prostych kanałach korzeniowych.
+2) Pilnik typu K usuwa zębinę głównie podczas ruchu piłowania, choć podczas wyciągania z kanału można nim wykonywać dodatkowo ćwierćobroty.
+3) Pilnik typu H można bezpiecznie stosować z ruchem obrotowym, ponieważ jego przekrój poprzeczny został zaprojektowany specjalnie do pracy rotacyjnej.
+4) Pilnik typu H cechuje się dużą efektywnością skrawania i jest szczególnie przydatny do poszerzania kanałów owalnych.
+5) Poszerzacz typu K charakteryzuje się większą liczbą krawędzi tnących niż pilnik typu K, co przekłada się na jego wyższą efektywność skrawania.
+
+A. 1, 3 i 4
+B. wszystkie wymienione
+C. 1, 2 i 4
+D. żadne z wymienionych
+E. 2, 4 i 5
+
+### ZAC17-085
+
+Cechą, która nie charakteryzuje pilnika typu H, jest:
+
+A. duża efektywność skrawania, wynikająca z gęsto rozmieszczonych krawędzi tnących
+B. przekrój poprzeczny przypominający kształtem spadającą kroplę
+C. szczególna przydatność do poszerzania kanałów owalnych techniką opracowania kanału na całym jego obwodzie, określaną jako circumferential filling, co wynika z gęstego rozmieszczenia ostrych krawędzi tnących na całej długości części roboczej narzędzia
+D. usuwanie zębiny podczas ruchu piłowania, z naciskiem wywieranym w momencie wyprowadzania narzędzia z kanału
+E. możliwość bezpiecznego wykonywania nim ruchów obrotowych podczas opracowania kanału, podobnie jak poszerzaczem typu K
+
+### ZAC17-086
+
+Lekarz opracowujący kanał korzeniowy najpierw poszerza odcinek koronowy i środkowy wiertłami Gatesa-Gliddena, dbając, aby żadne z użytych narzędzi nie klinowało się w świetle kanału. Po ustaleniu długości roboczej ustala rozmiar początkowego pilnika roboczego i poszerza odcinek przywierzchołkowy trzema kolejnymi rozmiarami narzędzi wprowadzanymi na pełną długość roboczą, a następnie nadaje temu odcinkowi kształt stożkowaty, wprowadzając kolejne narzędzia na coraz mniejszą głębokość. Opisane postępowanie odpowiada metodzie:
+
+A. crown down, w której cały kanał opracowuje się narzędziami wprowadzanymi wyłącznie na pełną długość roboczą, bez różnicowania głębokości ich wprowadzania
+B. step back, w której cały kanał, łącznie z odcinkiem koronowym, poszerza się wyłącznie pilnikami wprowadzanymi na coraz mniejszą głębokość
+C. hybrydowej — odcinek koronowy i środkowy poszerza się jako pierwszy, bez klinowania narzędzi, a odcinek przywierzchołkowy opracowuje się następnie metodą step back
+D. apical box, w której odcinkowi przywierzchołkowemu nadaje się kształt cylindryczny, a nie stożkowaty, na długości 2–5 mm
+E. tradycyjnej, w której wszystkie narzędzia — od pierwszego klinującego się na długości roboczej do ostatniego — wprowadza się na tę samą, pełną długość roboczą, uzyskując kanał bardziej cylindryczny niż stożkowaty
+
+### ZAC17-087
+
+Po poszerzeniu części wierzchołkowej kanału metodą step back trzema kolejnymi rozmiarami pilników, pozostałą część kanału poszerza się wiertłami Gatesa-Gliddena, rozpoczynając od wiertła nr:
+
+A. 2, a kończąc na wiertle nr 3 lub 4
+B. 1, a kończąc na wiertle nr 2 lub 3
+C. 3, a kończąc na wiertle nr 4 lub 5
+D. 2, a kończąc na wiertle nr 5 lub 6
+E. 4, a kończąc na wiertle nr 2 lub 3
+
+### ZAC17-088
+
+Oceń poprawność stwierdzeń dotyczących poszukiwaczy kanałów (C-file, C+file, S-finder):
+
+1) Poszukiwacze kanałów to narzędzia maszynowe przeznaczone do wstępnego poszerzania szerokich, prostych kanałów.
+2) Narzędzie S-finder produkowane jest w czterech rozmiarach: 6, 8, 10 i 15, podobnie jak C-file.
+3) Poszukiwacze kanałów są narzędziami stosunkowo elastycznymi, dzięki czemu łatwo ulegają zgięciu wierzchołka podczas sondowania ujść kanałów.
+4) Poszukiwacze kanałów wykorzystuje się wyłącznie po zakończeniu opracowania kanału, w celu kontroli jego drożności na pełnej długości roboczej.
+5) Kolory uchwytów narzędzi typu C-file są przypisywane dowolnie przez producenta i nie mają związku z żadnym standardem.
+
+A. tylko 1
+B. 1, 3 i 5
+C. tylko 4
+D. żadne z wymienionych
+E. tylko 2
+
+### ZAC17-089
+
+Oceń poprawność stwierdzeń dotyczących standaryzacji długości narzędzi kanałowych:
+
+1) Narzędzia do opracowania kanałów są dostępne wyłącznie w jednej, uniwersalnej długości całkowitej wynoszącej 25 mm.
+2) Długość części roboczej narzędzia (L1) zmienia się proporcjonalnie do jego całkowitej długości (L2) i przy narzędziu 31 mm wynosi około 20 mm.
+3) Punkt D0 określa średnicę wierzchołka narzędzia, natomiast punkt D16 oznacza średnicę narzędzia w miejscu oddalonym o 16 mm od wierzchołka.
+4) Zgodnie z nową nomenklaturą ISO oznaczenie D16 zastąpiło dawny punkt D1, a D0 zastąpiło dawny punkt D2.
+5) Rzeczywista długość całkowita narzędzia (L2) bywa różna, mimo że długość jego części roboczej pozostaje zazwyczaj taka sama.
+
+A. 1, 3 i 5
+B. 3 i 4
+C. żadne z wymienionych
+D. 3 i 5
+E. 2 i 3
+
+### ZAC17-090
+
+Nieprawidłowo przypisanym kolorem uchwytu do rozmiaru narzędzia kanałowego jest:
+
+A. rozmiar 35 – kolor niebieski
+B. rozmiar 25 – kolor czerwony
+C. rozmiar 40 – kolor czarny
+D. rozmiar 60, należący do grubszych narzędzi stosowanych przy opracowaniu szerszych odcinków kanału, – kolor niebieski
+E. rozmiar 90 – kolor biały
+
+### ZAC17-091
+
+Oceń poprawność stwierdzeń dotyczących metod mechanicznego opracowania kanału korzeniowego:
+
+1) Metoda step back zapewnia uzyskanie stożkowatego kształtu kanału, opracowując go w kierunku od wierzchołka do korony.
+2) Metoda crown down zmniejsza prawdopodobieństwo przepchnięcia zainfekowanych tkanek poza otwór wierzchołkowy, ponieważ najpierw opracowuje odcinek koronowy i środkowy.
+3) Metoda apical box stanowi połączenie metody tradycyjnej i metody step back.
+4) Metoda hybrydowa łączy metodę tradycyjną z metodą crown down, opracowując wszystkie odcinki kanału wyłącznie narzędziami wprowadzanymi na pełną długość roboczą.
+5) Metodą tradycyjną obecnie nie zaleca się opracowywać kanałów, ponieważ skutkuje nadmiernym poszerzeniem części wierzchołkowej przy niezadowalającym poszerzeniu części koronowej.
+
+A. 1, 2, 3 i 5
+B. 2, 3, 4 i 5
+C. 1, 2 i 5
+D. 1, 3, 4 i 5
+E. tylko 4
+
+### ZAC17-092
+
+Oceń poprawność stwierdzeń dotyczących standaryzacji rozmiaru narzędzi kanałowych:
+
+1) Rozmiar narzędzia wyznacza średnica mierzona w punkcie D16, czyli w miejscu przejścia części roboczej w trzonek.
+2) Przy typowej stożkowatości 2% różnica między średnicą mierzoną w punkcie D16 a D0 wynosi 0,32 mm, co odpowiada wzrostowi średnicy o 0,02 mm na każdym milimetrze części roboczej.
+3) Narzędzie oznaczone liczbą 10, z fioletowym uchwytem i symbolem trójkąta, to pilnik typu H o rozmiarze 10.
+4) Najmniejsze narzędzia mają rozmiar 06, 08 i 10, co odpowiada średnicy wierzchołka 0,06 mm, 0,08 mm i 0,1 mm.
+5) Oprócz typowej stożkowatości 2% produkowane są narzędzia o większych stożkowatościach, np. 0,04 lub 0,08, a niektóre mają stożkowatość wzrastającą wzdłuż części roboczej.
+
+A. 3, 4 i 5
+B. tylko 3
+C. 1, 4 i 5
+D. 2, 3, 4 i 5
+E. 2, 4 i 5
+
+### ZAC17-093
+
+Oceń poprawność stwierdzeń dotyczących mikrosilników endodontycznych i kątnic zwalniających:
+
+1) Mikrosilnik endodontyczny jest samodzielnym, wolno stojącym urządzeniem wprawiającym narzędzie najczęściej w ruch rotacyjny.
+2) W kątnicach zwalniających moment obrotowy oraz prędkość obrotowa są fabrycznie zaprogramowane i nie wymagają ręcznej regulacji.
+3) W nowszych mikrosilnikach endodontycznych osiągnięcie ustawionego momentu obrotowego powoduje automatyczne włączenie ruchu wstecznego, czyli funkcję autorewersu.
+4) Zaklinowanie narzędzia w kątnicy zwalniającej usuwa się poprzez zwiększenie prędkości obrotowej, bez konieczności wypinania narzędzia z kątnicy.
+5) Niektóre modele mikrosilników endodontycznych są sprzężone z endometrem.
+
+A. 3, 4 i 5
+B. 1, 3 i 5
+C. 1 i 5
+D. 1, 3, 4 i 5
+E. 2, 3 i 4
+
+### ZAC17-094
+
+Kanał policzkowy zęba trzonowego szczęki, po opracowaniu narzędziami rotacyjnymi, poszerzono przyszczytowo do rozmiaru 0,06/30. Do skutecznego, głębokiego wypłukania tego kanału należy zastosować:
+
+A. igłę iniekcyjną o średnicy 0,4 mm, jako najcieńszą dostępną igłę do iniekcji, wprowadzoną na pełną długość roboczą, ponieważ kanał został już poszerzony przyszczytowo do rozmiaru 30
+B. strzykawkę o pojemności 5 ml zaopatrzoną w standardową igłę iniekcyjną, co pozwala ograniczyć liczbę wymian roztworu podczas zabiegu
+C. igłę endodontyczną wprowadzaną możliwie głęboko, aż do wyczucia oporu ściany kanału, w celu maksymalnego zbliżenia jej otworu do wierzchołka
+D. aktywację roztworu za pomocą pilnika ultradźwiękowego, z pominięciem wcześniejszego wprowadzenia roztworu płuczącego strzykawką
+E. igłę endodontyczną, cieńszą niż standardowa igła iniekcyjna, wprowadzoną na głębokość mniejszą o 1–2 mm od długości roboczej
+
+### ZAC17-095
+
+Zasadą niezgodną z prawidłowym postępowaniem podczas pracy rotacyjnymi narzędziami niklowo-tytanowymi jest:
+
+A. przed rozpoczęciem opracowania kanału należy wstępnie poszerzyć go narzędziami ręcznymi na pełnej długości do rozmiaru 15
+B. czas pracy jednym narzędziem w kanale nie powinien przekraczać 5–10 sekund
+C. podczas pracy narzędzie należy poruszać ruchem góra–dół, a nie utrzymywać w jednym miejscu kanału
+D. w momencie odczucia lekkiego oporu narzędzie należy wycofać z kanału
+E. przy ręcznym ustawianiu mikrosilnika endodontycznego zaleca się prędkość obrotową 600–800 obrotów na minutę
+
+### ZAC17-096
+
+Kanał korzeniowy zęba przedtrzonowego ma w odcinku środkowym i koronowym przekrój owalny, a w odcinku wierzchołkowym przekrój okrągły. Po opracowaniu pełnej długości kanału rotacyjnym systemem niklowo-tytanowym, w celu prawidłowego doopracowania owalnych odcinków środkowego i koronowego należy dodatkowo zastosować:
+
+A. kontynuację opracowania tym samym systemem rotacyjnym do maksymalnego dostępnego rozmiaru, ponieważ po zastosowaniu narzędzi rotacyjnych kanał przyjmuje ich kształt niezależnie od pierwotnego przekroju poprzecznego
+B. wiertła Gatesa-Gliddena lub ręczne pilniki H bądź S, stosowane techniką circumferential filing
+C. aktywację roztworu podchlorynu sodu narzędziem ultradźwiękowym w technice PUI, z pominięciem dalszego mechanicznego opracowania tych odcinków
+D. zwiększenie prędkości obrotowej mikrosilnika podczas pracy tym samym narzędziem rotacyjnym, aby skuteczniej dotarło do owalnych ścian kanału
+E. system Light Speed zastosowany techniką step back na całej długości kanału
+
+### ZAC17-097
+
+Cechą, która nie jest prawdziwa w odniesieniu do narzędzi rotacyjnych wykonanych ze stopu niklowo-tytanowego, jest to, że narzędzia te:
+
+A. nie wykazują widocznych oznak zużycia w postaci odkształcenia przed złamaniem, co jest równoznaczne z brakiem ryzyka nagłego złamania narzędzia
+B. są niezwykle giętkie, dzięki czemu umożliwiają wykonywanie pełnych ruchów obrotowych w zakrzywionych kanałach bez łamania narzędzia
+C. po wprowadzeniu do zakrzywionego kanału doginają się do jego krzywizny
+D. po wyjęciu z kanału wracają do pierwotnego kształtu
+E. zrewolucjonizowały opracowywanie kanałów, ponieważ pozwalają szybko i bez nadmiernego zmęczenia lekarza opracować nawet stosunkowo wąskie i zakrzywione kanały, w mniejszym stopniu deformując naturalny przebieg kanału niż narzędzia stalowe
+
+### ZAC17-098
+
+Który z poniższych opisów poprawnie przypisuje technikę opracowania kanału zastosowanemu systemowi narzędzi rotacyjnych niklowo-tytanowych?
+
+A. Metodą step back opracowuje się kanał najczęściej systemem Mtwo, wprowadzając narzędzia na pełną długość roboczą
+B. Systemy ProFile i ProTaper wykorzystuje się głównie do opracowania kanału metodą step back
+C. Większość rotacyjnych systemów niklowo-tytanowych, w tym K3 i FlexMaster, stosuje się do opracowania kanału metodą step back, natomiast system Light Speed zarezerwowany jest wyłącznie dla metody crown down, wprowadzanej narzędziami na 2/3 długości kanału
+D. System Mtwo, podobnie jak większość systemów rotacyjnych, wykorzystuje metodę crown down, wprowadzając narzędzia na 2/3 długości kanału
+E. Unikatowy system Light Speed, którego narzędzia mają krótką część roboczą przypominającą wiertło Gatesa-Gliddena, sporadycznie służy do opracowania kanału metodą step back
+
+### ZAC17-099
+
+Którą wartość stożkowatości mają konwencjonalne (ręczne) narzędzia endodontyczne, w odróżnieniu od zmiennej stożkowatości narzędzi rotacyjnych, sięgającej 2–12%?
+
+A. 4% (0,04)
+B. 2% (0,02)
+C. 6% (0,06)
+D. 8% (0,08)
+E. 10% (0,10)
+
+### ZAC17-100
+
+Oceń poprawność stwierdzeń dotyczących celu i zasad płukania kanałów korzeniowych:
+
+1) Płukanie kanału zapewnia usunięcie resztek miazgi i opiłków zębinowych generowanych podczas jego mechanicznego opracowania.
+2) Płukanie kanału umożliwia dezynfekcję kanału oraz inaktywację endotoksyn.
+3) Mechaniczne opracowanie kanału pozwala opracować także kanały boczne, anastomozy i wąskie zachyłki kanału, bez konieczności ich chemicznego opracowania.
+4) Poszerzanie kanału na wilgotno jest bezpieczniejsze, ponieważ narzędzia nie zakleszczają się w jego świetle.
+5) Płukanie kanału zapewnia usunięcie warstwy mazistej.
+
+A. wszystkie wymienione
+B. 1, 2, 3 i 4
+C. tylko 5
+D. 1, 3, 4 i 5
+E. 1, 2, 4 i 5
+
+### ZAC17-101
+
+W technice pasywnego płukania ultradźwiękowego (PUI), przy naprzemiennym stosowaniu wstrzyknięcia podchlorynu sodu i aktywacji pilnikiem ultradźwiękowym, pojedynczy cykl aktywacji roztworu trwa zwykle:
+
+A. 5 sekund
+B. 10 sekund
+C. 20 sekund
+D. 40 sekund
+E. 60 sekund
+
+### ZAC17-102
+
+Wskazaniem do zastosowania pasywnego płukania ultradźwiękowego (PUI) jako uzupełnienia standardowego płukania strzykawką z igłą jest:
+
+A. obecność bocznych odgałęzień lub anastomoz utrudniających skuteczne wypłukanie zanieczyszczeń samą strzykawką z igłą
+B. prosty, szeroki kanał o nieskomplikowanej budowie, w którym płukanie strzykawką z igłą jest już wystarczająco skuteczne
+C. konieczność ograniczenia liczby wymian roztworu płuczącego podczas jednej wizyty
+D. kanał poszerzony przyszczytowo do rozmiaru poniżej 30, uniemożliwiający wprowadzenie igły do płukania
+E. potrzeba zastąpienia mechanicznego opracowania kanału metodą chemiczną
+
+### ZAC17-103
+
+Oceń poprawność stwierdzeń dotyczących płukania kanału za pomocą strzykawki z igłą:
+
+1) Zalecana objętość jednorazowej strzykawki stosowanej do płukania kanału wynosi 2 ml.
+2) Strzykawki o większej objętości niż 2 ml są bezpieczniejsze, ponieważ wytwarzają w swoim cylindrze niższe ciśnienie.
+3) Igły iniekcyjne stosowane do płukania kanałów mają średnicę 0,6 lub 0,8 mm.
+4) Skuteczne płukanie kanału strzykawką z igłą wymaga wprowadzenia igły na głębokość mniejszą o 1–2 mm od długości roboczej.
+5) Igły endodontyczne, w przeciwieństwie do igieł iniekcyjnych, zwiększają ryzyko przepchnięcia roztworu płuczącego do tkanek przyzębia wierzchołkowego.
+
+A. 1, 2, 3 i 4
+B. 1 i 2
+C. 1 i 4
+D. 2 i 4
+E. 1, 3 i 5
+
+### ZAC17-104
+
+Ponieważ zbyt szybka aplikacja roztworu płuczącego grozi przepchnięciem go poza otwór wierzchołkowy, zalecane, powolne tempo wprowadzania roztworu do kanału strzykawką wynosi:
+
+A. 1 ml na 2 minuty
+B. 5 ml na 1 minutę
+C. 2 ml na 30 sekund
+D. 2 ml na 1 minutę
+E. 10 ml na 1 minutę
+
+### ZAC17-105
+
+Prawidłową zależnością między stopniem poszerzenia przyszczytowego kanału a możliwością zastosowania igły iniekcyjnej do jego płukania jest to, że:
+
+A. im mniejsze poszerzenie przyszczytowe kanału, tym łatwiej wprowadzić do niego igłę iniekcyjną na odpowiednią głębokość
+B. szerokość poszerzenia przyszczytowego nie ma wpływu na możliwość zastosowania igły iniekcyjnej, ponieważ o doborze igły decyduje wyłącznie długość robocza kanału
+C. im większe poszerzenie przyszczytowe kanału, tym łatwiej wprowadzić do niego stosunkowo grubą igłę iniekcyjną na odpowiednią głębokość
+D. im większe poszerzenie przyszczytowe kanału, tym trudniej wprowadzić do niego igłę iniekcyjną, ponieważ grubsza igła wymaga węższego światła kanału
+E. poszerzenie przyszczytowe wpływa wyłącznie na dobór roztworu płuczącego, a nie na dobór rodzaju igły do płukania
+
+### ZAC17-106
+
+Oceń poprawność stwierdzeń dotyczących pasywnego płukania ultradźwiękowego (PUI):
+
+1) W metodzie PUI do kanału wprowadza się cienkie, gładkie narzędzie o rozmiarze 15 lub 20, które drgając przekazuje energię roztworowi dezynfekującemu wypełniającemu kanał.
+2) Aktywację roztworu podchlorynu sodu pilnikiem ultradźwiękowym prowadzi się zwykle przez około 20 sekund.
+3) Skuteczność płukania ultradźwiękowego wynika przede wszystkim z mechanicznego skrawania ścian kanału przez wibrujące narzędzie.
+4) Podczas drgania narzędzia ultradźwiękowego w kanale należy unikać jego kontaktu ze ścianą kanału.
+5) Procedurę naprzemiennego wstrzykiwania podchlorynu sodu i aktywacji ultradźwiękowej zaleca się wykonać jednokrotnie w trakcie zabiegu.
+
+A. 1, 3 i 4
+B. 2, 3 i 4
+C. 1 i 5
+D. 1, 2 i 4
+E. 1, 2, 4 i 5
+
+### ZAC17-107
+
+Oceń poprawność stwierdzeń dotyczących narzędzi rotacyjnych wykonanych ze stopu niklowo-tytanowego:
+
+1) Narzędzia rotacyjne wykonane ze stopu niklowo-tytanowego przed złamaniem wykazują widoczne odkształcenie w postaci rozkręcenia spirali, ostrzegające przed uszkodzeniem.
+2) Stożkowatość konwencjonalnych narzędzi endodontycznych wynosi 2% (0,02), podczas gdy stożkowatość narzędzi rotacyjnych mieści się w zakresie 2–12%.
+3) Zmienna stożkowatość narzędzi rotacyjnych ma na celu zredukowanie do minimum powierzchni kontaktu między narzędziem a ścianą kanału.
+4) Narzędzia ze stopu niklowo-tytanowego po wyjęciu z zakrzywionego kanału trwale zachowują nadany im podczas pracy zakrzywiony kształt.
+5) Giętkość stopu niklowo-tytanowego umożliwia wykonywanie pełnych ruchów obrotowych w zakrzywionych kanałach bez łamania narzędzi.
+
+A. 2, 3 i 5
+B. 1, 2 i 4
+C. 3, 4 i 5
+D. wszystkie wymienione
+E. tylko 5
+
+### ZAC17-108
+
+Prawidłową zależnością między grubością igły endodontycznej a jej przydatnością w kanałach zakrzywionych jest to, że:
+
+A. grubsze igły iniekcyjne cechują się większą giętkością niż igły endodontyczne, dlatego lepiej nadają się do kanałów zakrzywionych
+B. giętkość igły do płukania nie zależy od jej grubości, lecz wyłącznie od materiału, z jakiego została wykonana
+C. cieńsze igły endodontyczne charakteryzują się większą giętkością, co umożliwia ich wprowadzenie do kanałów o zakrzywionym przebiegu
+D. im grubsza igła endodontyczna, tym łatwiej dopasowuje się do krzywizny kanału, ponieważ zapewnia większą sztywność prowadzenia
+E. giętkość igły endodontycznej ma znaczenie wyłącznie przy płukaniu kanałów prostych, a nie zakrzywionych
+
+### ZAC17-109
+
+Zalecana kolejność płukania kanału zakażonego, przy podejrzeniu zakażenia Candida albicans lub Enterococcus faecalis, polega na kolejnym zastosowaniu:
+
+A. chlorheksydyny przez cały czas opracowania kanału, następnie podchlorynu sodu bezpośrednio po jego zakończeniu i na końcu roztworu EDTA lub kwasu cytrynowego
+B. roztworu EDTA lub kwasu cytrynowego przez cały czas opracowania kanału, następnie podchlorynu sodu bezpośrednio po jego zakończeniu i na końcu chlorheksydyny
+C. podchlorynu sodu przez cały czas opracowania kanału, następnie roztworu EDTA lub kwasu cytrynowego bezpośrednio po jego zakończeniu i na końcu chlorheksydyny
+D. podchlorynu sodu przez cały czas opracowania kanału, następnie chlorheksydyny bezpośrednio po jego zakończeniu i na końcu roztworu EDTA lub kwasu cytrynowego
+E. chlorheksydyny przez cały czas opracowania kanału, następnie roztworu EDTA lub kwasu cytrynowego bezpośrednio po jego zakończeniu i na końcu podchlorynu sodu
+
+### ZAC17-110
+
+Oceń poprawność stwierdzeń dotyczących podchlorynu sodu stosowanego do płukania kanałów:
+
+1) Roztwór podchlorynu sodu stosowany do płukania kanałów ma zasadowe pH mieszczące się w przedziale 10–12.
+2) Podchloryn sodu ma słabe działanie bakteriobójcze i nie wykazuje działania litycznego wobec tkanek zęba.
+3) Podchloryn sodu inaktywuje endotoksyny obecne w kanale korzeniowym.
+4) Roztwór podchlorynu sodu należy stosować w dość dużej objętości i często zmieniać, ponieważ szybko ulega inaktywacji w kanale.
+5) Podgrzanie roztworu podchlorynu sodu bezpośrednio przed aplikacją zwiększa jego właściwości lityczne i bakteriobójcze.
+
+A. 1, 2, 4 i 5
+B. 1, 4 i 5
+C. tylko 1
+D. 1, 3, 4 i 5
+E. 2, 3, 4 i 5
+
+### ZAC17-111
+
+Ząb trzonowy leczony powtórnie, z otwartą jamą zęba i niegojącą się zmianą zapalną w tkankach przyzębia wierzchołkowego, wymaga płukania kanału z podejrzeniem zakażenia Candida albicans lub Enterococcus faecalis. Jako ostatni roztwór płuczący, zastosowany po usunięciu warstwy mazistej, należy użyć:
+
+A. 15–17% roztworu EDTA
+B. 3% roztworu wody utlenionej, stosowanego naprzemiennie z podchlorynem sodu w celu wzmocnienia oczyszczania
+C. 1–6% roztworu podchlorynu sodu
+D. 10–40% roztworu kwasu cytrynowego
+E. 2% roztworu dwuglukonianu chlorheksydyny
+
+### ZAC17-112
+
+Naprzemienne stosowanie podchlorynu sodu i wody utlenionej podczas płukania kanału korzeniowego:
+
+A. jest zalecane, ponieważ pienienie powstające przy mieszaniu obu roztworów skutecznie oczyszcza kanał z opiłków zębiny i resztek miazgi
+B. zwiększa skuteczność bakteriobójczą obu roztworów dzięki ich synergicznemu działaniu
+C. nie wpływa na właściwości żadnego z roztworów, gdyż działają one od siebie niezależnie
+D. wzmacnia działanie lityczne wody utlenionej wobec żywych i martwych tkanek zęba
+E. jest niewskazane, ponieważ woda utleniona inaktywuje podchloryn sodu i obniża skuteczność płukania
+
+### ZAC17-113
+
+Oceń poprawność stwierdzeń dotyczących chlorheksydyny stosowanej do płukania kanałów:
+
+1) Chlorheksydyna stosowana do płukania kanałów ma postać 2% wodnego roztworu dwuglukonianu chlorheksydyny.
+2) Chlorheksydyna wykazuje działanie bakteriobójcze zbliżone do podchlorynu sodu i również inaktywuje endotoksyny.
+3) Odwracalnie wiążąc się z tkankami zęba, chlorheksydyna wykazuje długotrwałe działanie bakteriobójcze utrzymujące się nawet po kilku godzinach od przepłukania kanału.
+4) Chlorheksydyna ma silne działanie lityczne wobec żywych i martwych tkanek zęba, dzięki czemu może całkowicie zastąpić podchloryn sodu.
+5) Chlorheksydyna przepchnięta poza otwór wierzchołkowy powoduje silniejsze uszkodzenie tkanek okołowierzchołkowych niż podchloryn sodu.
+
+A. 3, 4 i 5
+B. 1, 2 i 3
+C. 1 i 3
+D. tylko 2
+E. 2, 3 i 5
+
+### ZAC17-114
+
+Który z wymienionych środków stosowanych do odkażania kanału korzeniowego działa przede wszystkim dzięki silnie zasadowemu odczynowi roztworu?
+
+A. jodoform
+B. metronidazol
+C. wodorotlenek wapnia
+D. chlorheksydyna
+E. gotowa pasta zawierająca antybiotyk i glikokortykosteroid, stosowana głównie ze względu na zawartość hormonów kory nadnerczy o silnym działaniu przeciwzapalnym
+
+### ZAC17-115
+
+Nieprawidłowo podanym zakresem stężeń roztworu stosowanego do płukania lub odkażania kanału korzeniowego jest:
+
+A. 10–17% roztwór podchlorynu sodu
+B. 1–6% roztwór podchlorynu sodu
+C. 2% roztwór dwuglukonianu chlorheksydyny
+D. 15–17% roztwór EDTA, stosowany również jako składnik lubrykantów
+E. 10–40% roztwór kwasu cytrynowego
+
+### ZAC17-116
+
+Prawidłowa kolejność osuszania opracowanego kanału korzeniowego polega na kolejnym:
+
+A. osuszeniu komory kulką bawełnianą, następnie części wierzchołkowej ćwiekiem dobranym do rozmiaru ostatniego narzędzia, a na końcu części koronowej i środkowej grubymi sączkami papierowymi
+B. osuszeniu komory kulką bawełnianą, następnie części koronowej i środkowej grubymi sączkami papierowymi, a na końcu części wierzchołkowej ćwiekiem dobranym do rozmiaru ostatniego narzędzia
+C. osuszeniu części koronowej i środkowej grubymi sączkami papierowymi, następnie komory kulką bawełnianą, a na końcu części wierzchołkowej ćwiekiem dobranym do rozmiaru ostatniego narzędzia, przy zachowaniu długości roboczej, aby ostrym końcem sączka nie zranić ozębnej
+D. osuszeniu części wierzchołkowej ćwiekiem dobranym do rozmiaru ostatniego narzędzia, następnie komory kulką bawełnianą, a na końcu części koronowej i środkowej grubymi sączkami papierowymi
+E. osuszeniu części wierzchołkowej ćwiekiem dobranym do rozmiaru ostatniego narzędzia, następnie części koronowej i środkowej grubymi sączkami papierowymi, a na końcu komory kulką bawełnianą
+
+### ZAC17-117
+
+Wskaż nieprawdziwe stwierdzenie dotyczące różnic między podchlorynem sodu a chlorheksydyną stosowanymi do płukania kanału korzeniowego:
+
+A. Chlorheksydyna ma silniejsze działanie lityczne niż podchloryn sodu, dzięki czemu skuteczniej rozpuszcza tkankę martwej miazgi.
+B. Podchloryn sodu ma silne działanie lityczne wobec żywych i martwych tkanek zęba, natomiast chlorheksydyna takiego działania nie wykazuje.
+C. Chlorheksydyna, w przeciwieństwie do podchlorynu sodu, odwracalnie wiąże się z tkankami zęba i wykazuje długotrwałe działanie bakteriobójcze utrzymujące się nawet po kilku godzinach od przepłukania kanału.
+D. Oba roztwory inaktywują endotoksyny obecne w kanale korzeniowym.
+E. Podchloryn sodu przepchnięty poza otwór wierzchołkowy może wywołać silną reakcję toksyczno-alergiczną, podczas gdy chlorheksydyna w tej sytuacji nie uszkadza tkanek.
+
+### ZAC17-118
+
+Które zestawienie poprawnie opisuje spektrum działania wkładek dokanałowych z chlorheksydyny i metronidazolu?
+
+A. Chlorheksydyna skutecznie niszczy Enterococcus faecalis i Candida albicans, natomiast metronidazol działa silnie na bakterie beztlenowe.
+B. Metronidazol skutecznie niszczy Enterococcus faecalis i Candida albicans, natomiast chlorheksydyna działa silnie na bakterie beztlenowe.
+C. Zarówno chlorheksydyna, jak i metronidazol działają wyłącznie na bakterie beztlenowe.
+D. Chlorheksydyna i metronidazol mają identyczne spektrum działania i mogą być stosowane zamiennie jako wkładka dokanałowa.
+E. Metronidazol skutecznie niszczy zarówno Enterococcus faecalis, jak i bakterie beztlenowe, a chlorheksydyna nie działa na żaden z tych drobnoustrojów.
+
+### ZAC17-119
+
+Oceń poprawność stwierdzeń dotyczących warstwy mazistej w kanale korzeniowym:
+
+1) Warstwa mazista składa się wyłącznie z części nieorganicznej, bez udziału drobnoustrojów ani resztek tkanki miazgi.
+2) Warstwa mazista głęboka wnika w obręb kanalików zębinowych w postaci czopów na głębokość do 4 µm.
+3) Warstwa mazista utrudnia penetrację środków dezynfekujących w obręb kanalików zębinowych.
+4) Warstwę mazistą usuwa się przez zastosowanie związków chelatujących oraz roztworu podchlorynu sodu.
+5) Aktywacja roztworów ultradźwiękami zwiększa skuteczność usunięcia warstwy mazistej za pomocą środków chemicznych.
+
+A. 1, 3, 4 i 5
+B. 3, 4 i 5
+C. 2, 3 i 4
+D. 1, 4 i 5
+E. tylko 2
+
+### ZAC17-120
+
+Zalecany czas pozostawienia w kanale wkładki z pasty wodorotlenkowo-wapniowej między wizytami wynosi:
+
+A. 2–3 dni, tyle ile pozostawia się w kanale pastę zawierającą metronidazol
+B. 3–4 dni, tyle ile pozostawia się w kanale gotową pastę z antybiotykiem i glikokortykosteroidem
+C. 1 minutę, czyli czas kontaktu roztworu EDTA lub kwasu cytrynowego ze ścianą kanału
+D. 2 minuty, czyli czas pozostawienia w kanale ostatniego roztworu chlorheksydyny przed osuszeniem
+E. 1–2 tygodnie, standardowy czas ekspozycji wkładki z pasty wodorotlenkowo-wapniowej między wizytami
+
+### ZAC17-121
+
+Zmniejszona skuteczność środków przeciwbakteryjnych wobec drobnoustrojów tworzących biofilm w kanale korzeniowym, w porównaniu z formą planktoniczną, wynika przede wszystkim z:
+
+A. wytwarzania przez drobnoustroje biofilmu enzymów rozkładających cząsteczki antybiotyków
+B. szybszego tempa namnażania się drobnoustrojów w strukturze biofilmu niż w formie planktonicznej
+C. umiejscowienia biofilmu wyłącznie na zewnętrznej powierzchni korzenia zęba, poza zasięgiem roztworów płuczących
+D. wolniejszego metabolizmu drobnoustrojów oraz barierowego działania macierzy biofilmu
+E. przewagi liczebnej bakterii Gram-ujemnych nad Gram-dodatnimi w strukturze biofilmu
+
+### ZAC17-122
+
+Oceń poprawność stwierdzeń dotyczących past i roztworów antybiotykowych stosowanych jako wkładka dokanałowa:
+
+1) Antybiotykowe pasty dokanałowe wprowadza się na okres 1–2 tygodni, tak jak preparaty wodorotlenku wapnia.
+2) Gotowe pasty zawierające antybiotyki są pozbawione dodatku glikokortykosteroidów, ponieważ ich obecność osłabiałaby działanie przeciwbakteryjne.
+3) Lotne roztwory dezynfekujące na bazie fenoli i kamfory nakłada się bezpośrednio do światła kanału za pomocą igły Lentulo.
+4) Pasty zawierające antybiotyki i glikokortykosteroidy są zalecane jako wkładka między innymi w ostrym lub zaostrzonym zapaleniu tkanek okołowierzchołkowych, w celu zwalczenia ostrych objawów.
+5) Preparaty takie jak Cresophene czy Dikamfen są obecnie najczęściej stosowanymi wkładkami dokanałowymi w rutynowej praktyce.
+
+A. 1, 2 i 4
+B. tylko 5
+C. tylko 4
+D. tylko 2
+E. wszystkie wymienione
+
+### ZAC17-123
+
+Poza działaniem bakteriobójczym, wodorotlenek wapnia zastosowany jako wkładka dokanałowa dodatkowo:
+
+A. działa wysuszająco na tkanki i nie podrażnia tkanek okołowierzchołkowych
+B. niszczy selektywnie Enterococcus faecalis i Candida albicans
+C. rozpuszcza resztki tkanki miazgi i stymuluje odbudowę tkanek okołowierzchołkowych
+D. wykazuje silne działanie przeciwzapalne dzięki zawartości hormonów kory nadnerczy
+E. działa wybielająco i odwaniająco na tkanki zęba
+
+### ZAC17-124
+
+Ząb po mechaniczno-chemicznym opracowaniu kanału, z ostrym zaostrzeniem zapalenia tkanek okołowierzchołkowych i nasilonymi ostrymi objawami bólowymi, kwalifikuje się do zastosowania jako wkładka dokanałowa:
+
+A. gotowej pasty zawierającej antybiotyk i glikokortykosteroid, stosowanej ze względu na silne działanie przeciwzapalne
+B. pasty z wodorotlenku wapnia, którą standardowo pozostawia się w kanale na 1–2 tygodnie
+C. pasty jodoformowej o działaniu wysuszającym i niedrażniącym tkanki okołowierzchołkowe
+D. pasty zawierającej metronidazol, stosowanej ze względu na silne działanie wobec bakterii beztlenowych
+E. leczenia jednowizytowego bez wkładki dokanałowej, ponieważ mechaniczno-chemiczne opracowanie kanału niszczy drobnoustroje podczas jednej wizyty tak jak w przypadku zębów z nieodwracalnie uszkodzoną żywą miazgą
+
+### ZAC17-125
+
+Ząb z martwą miazgą, u którego drobnoustroje infekują nie tylko światło kanału głównego, lecz również kanały boczne i kanaliki zębinowe na znacznej głębokości, wymaga:
+
+A. amputacji przyżyciowej miazgi z zachowaniem żywotności tkanki korzeniowej
+B. jednorazowego przepłukania kanału alkoholem izopropylowym zamiast zastosowania wkładki dezynfekującej
+C. leczenia dwuwizytowego z zastosowaniem wkładki dezynfekującej między wizytami
+D. leczenia jednowizytowego bez wkładki dokanałowej, ponieważ drobnoustroje niszczone są już podczas mechaniczno-chemicznego opracowania kanału
+E. natychmiastowego, ostatecznego wypełnienia kanału bez wcześniejszej wkładki, zgodnie ze stanowiskiem nielicznej grupy zwolenników leczenia jednowizytowego zakażonych kanałów
+
+### ZAC17-126
+
+Oceń poprawność stwierdzeń dotyczących osuszania kanału korzeniowego:
+
+1) Do osuszania kanału zaleca się stosowanie dmuchawki powietrznej, ponieważ szybko i skutecznie usuwa wilgoć z jego światła.
+2) Sączki papierowe różnią się rozmiarami od narzędzi kanałowych i ćwieków gutaperkowych, ponieważ nie są objęte normą ISO.
+3) Wielkość sączka używanego do osuszenia części wierzchołkowej powinna być o jeden rozmiar większa niż ostatnie narzędzie wprowadzone na pełną długość roboczą.
+4) Kanał uznaje się za wystarczająco osuszony, gdy sączek pozostawiony w nim na kilkanaście sekund nadal jest suchy.
+5) Po zgrubnym osuszeniu kanału można przestrzyknąć jego światło alkoholem izopropylowym, a następnie osuszyć go w konwencjonalny sposób sączkami papierowymi.
+
+A. tylko 1
+B. 1 i 4
+C. 4 i 5
+D. 3 i 4
+E. 2, 4 i 5
+
+### ZAC17-127
+
+Oceń poprawność stwierdzeń dotyczących odkażania kanału korzeniowego między wizytami:
+
+1) Zęby z nieodwracalnie uszkodzoną żywą miazgą można leczyć podczas jednej wizyty, bez konieczności zakładania wkładki dezynfekującej między wizytami.
+2) W przypadku zębów z martwą miazgą drobnoustroje są liczne i infekują nie tylko światło kanału głównego, ale i kanały boczne oraz kanaliki zębinowe, często na znaczną głębokość.
+3) Zwolennicy leczenia jednowizytowego zębów z zakażonymi kanałami stanowią liczniejszą grupę niż zwolennicy leczenia dwuwizytowego.
+4) Środek stosowany do czasowego odkażania kanału między wizytami powinien silnie drażnić tkanki okołowierzchołkowe, aby wzmocnić efekt dezynfekcji.
+5) Wkładka dezynfekująca pozostawiona w kanale przez pewien czas redukuje w znacznym stopniu liczbę drobnoustrojów znajdujących się również w kanalikach zębinowych.
+
+A. tylko 2
+B. 1, 3 i 5
+C. 2, 4 i 5
+D. 2 i 5
+E. 1, 2 i 5
+
+### ZAC17-128
+
+Oceń poprawność stwierdzeń dotyczących kryteriów gotowości kanału korzeniowego do wypełnienia oraz materiałów stosowanych do jego zamknięcia:
+
+1) Wprowadzenie materiału wypełniającego poza otwór wierzchołkowy jest dopuszczalne, jeśli tkanki okołowierzchołkowe są zdrowe.
+2) Podstawową funkcję rdzenia wypełnienia kanału korzeniowego pełni uszczelniacz, a gutaperka jedynie wypełnia szczeliny między nim a ścianą kanału.
+3) Do zamknięcia kanału stosuje się łącznie dwa materiały – jeden pełniący funkcję rdzenia, zwykle o konsystencji stałej lub półstałej, i drugi, półpłynny, pełniący funkcję uszczelniacza.
+4) Bez względu na zastosowaną technikę wypełniania do ostatecznego zamknięcia kanału można przystąpić, nawet jeśli w opiłkach zębiny z kanału widoczna jest krew.
+5) Za prawidłowe można uznać także wypełnienie kończące się 2 mm przed wierzchołkiem radiologicznym, jeśli na zdjęciu nie jest widoczny niewypełniony odcinek kanału.
+
+A. 2 i 3
+B. 3 i 5
+C. 2, 3, 4 i 5
+D. 1 i 5
+E. 2, 3 i 5
+
+### ZAC17-129
+
+Ręczne i maszynowe spirale stosowane do wprowadzania uszczelniacza do kanału korzeniowego są produkowane w rozmiarach:
+
+A. 25, 30, 35 i 40
+B. 20, 25, 30 i 35
+C. 30, 35, 40 i 45
+D. 15, 20, 25 i 30
+E. 35, 40, 45 i 50
+
+### ZAC17-130
+
+Oceń poprawność stwierdzeń dotyczących doboru ćwieka gutaperkowego w metodzie pojedynczego ćwieka:
+
+1) Prawidłowo dobrany ćwiek gutaperkowy powinien dać się wprowadzić do kanału na pełną długość roboczą bez oporu, klinując się lekko w odcinku wierzchołkowym.
+2) Dopasowanie ćwieka do kanału powinno odbywać się na sucho, ponieważ wilgoć zniekształca jego powierzchnię.
+3) Jeśli kanał opracowano metodą tradycyjną, grubość dobranego ćwieka powinna być o co najmniej dwa rozmiary większa niż ostatnie narzędzie wprowadzone na długość roboczą.
+4) Po dopasowaniu ćwieka wykonuje się na nim wcięcie pęsetą na wysokości punktu referencyjnego, po czym ćwiek pozostawia się w kanale aż do wprowadzenia uszczelniacza.
+5) Prawidłowość doboru ćwieka gutaperkowego można ocenić, wykonując zdjęcie rentgenowskie.
+
+A. 1, 2, 3 i 4
+B. żadne z wymienionych
+C. 1 i 5
+D. 4 i 5
+E. 2 i 5
+
+### ZAC17-131
+
+Ćwiek gutaperkowy w metodzie pojedynczego ćwieka wprowadza się do kanału powoli, ponieważ zbyt szybkie wprowadzenie:
+
+A. może doprowadzić do złamania ćwieka w odcinku środkowym kanału
+B. może spowodować przedwczesne związanie uszczelniacza w świetle kanału
+C. może uniemożliwić zaklinowanie się ćwieka w odcinku wierzchołkowym
+D. zadziała jak tłok i przepchnie uszczelniacz poza otwór wierzchołkowy
+E. może wypchnąć ćwiek z powrotem w kierunku ujścia kanału
+
+### ZAC17-132
+
+Oceń poprawność stwierdzeń dotyczących wad metody pojedynczego ćwieka:
+
+1) Metoda pojedynczego ćwieka stwarza istotne zagrożenie pęknięcia korzenia zęba, dlatego jest rzadko stosowana w praktyce klinicznej.
+2) Uszczelniacz w metodzie pojedynczego ćwieka stanowi stosunkowo dużą część wypełnienia, głównie w obrębie części środkowej i koronowej kanału, i z czasem ulega resorpcji, co prowadzi do powstania nieszczelności.
+3) Duża zawartość uszczelniacza w wypełnieniu kanału nie ma znaczenia klinicznego, ponieważ nowoczesne uszczelniacze nie działają drażniąco na tkanki przyzębia.
+4) Liczne przypadki przepchnięcia materiału poza otwór wierzchołkowy w tej metodzie świadczą o braku kontroli nad ilością wprowadzanego materiału oraz o niejednorodności uszczelniacza związanej z użyciem spirali.
+5) Zastosowanie narzędzi o większej stożkowatości oraz dopasowanych do nich ćwieków nie wpływa na stopień wypełnienia światła kanału przez gutaperkę.
+
+A. 4 i 5
+B. 2 i 4
+C. tylko 2
+D. 1 i 4
+E. 1, 3, 4 i 5
+
+### ZAC17-133
+
+Oceń poprawność stwierdzeń dotyczących doboru głównego ćwieka gutaperkowego (master point) w metodzie kondensacji bocznej:
+
+1) Wielkość głównego ćwieka gutaperkowego powinna odpowiadać rozmiarowi ostatniego narzędzia wprowadzonego na długość roboczą kanału korzeniowego.
+2) Prawidłowo dopasowany ćwiek główny powinien ulec zaklinowaniu na głębokości 0,5–1 mm mniejszej niż długość robocza, tak aby przy próbie jego wyciągnięcia z kanału był wyczuwalny wyraźny opór.
+3) Ćwiek główny powinien szczelnie przylegać do ścian kanału korzeniowego właściwie tylko w jego wierzchołkowej części.
+4) Wierzchołek dopasowanego ćwieka głównego odcina się nożyczkami, ponieważ zapewniają one równą powierzchnię cięcia ułatwiającą wprowadzenie ćwieka do kanału.
+5) Zaklinowanie się ćwieka głównego w środkowej lub koronowej, zamiast wierzchołkowej, części kanału jest zwykle skutkiem nieprawidłowego opracowania kanału korzeniowego.
+
+A. 3 i 5
+B. 1, 2, 4 i 5
+C. 1, 2, 3 i 4
+D. 1, 2, 3 i 5
+E. tylko 4
+
+### ZAC17-134
+
+Podczas kontroli radiologicznej po wprowadzeniu głównego ćwieka gutaperkowego metodą kondensacji bocznej stwierdzono, że ćwiek osiągnął właściwą głębokość, jednak zaklinował się w środkowym odcinku kanału, a rozpychacz nie daje się wprowadzić głębiej niż do połowy długości roboczej. Najwłaściwszym postępowaniem jest:
+
+A. zastosowanie rozpychacza o uchwycie dłoniowym, aby siłą wymusić jego głębsze wprowadzenie do wnętrza kanału
+B. zmiana ćwieka głównego na ćwiek o jeden rozmiar mniejszy, przy zachowaniu dotychczasowego opracowania kanału
+C. kontynuowanie kondensacji cieńszym rozpychaczem, dogiętym uprzednio do przebiegu kanału, bez zmiany jego opracowania
+D. zaprzestanie kondensacji bocznej i przejście na metodę pojedynczego ćwieka, ponieważ zaklinowanie się ćwieka głównego w środkowym odcinku kanału uniemożliwia uzyskanie szczelnego wypełnienia jakąkolwiek techniką wymagającą wprowadzenia rozpychacza na odpowiednią głębokość
+E. powtórne opracowanie tego kanału korzeniowego, tak aby uzyskać jego bardziej stożkowaty kształt
+
+### ZAC17-135
+
+Zależność między wielkością głównego narzędzia opracowującego kanał (MAF) a rozmiarem rozpychacza używanego w odcinku wierzchołkowym podczas kondensacji bocznej polega na tym, że:
+
+A. rozmiar rozpychacza stosowanego w odcinku wierzchołkowym jest zawsze większy od wielkości głównego narzędzia opracowującego kanał
+B. rozmiar rozpychacza stosowanego w odcinku wierzchołkowym jest zawsze dokładnie równy wielkości głównego narzędzia opracowującego kanał
+C. rozmiar rozpychacza w odcinku wierzchołkowym nie zależy od wielkości MAF i pozostaje stały niezależnie od stopnia poszerzenia kanału
+D. rozmiar rozpychacza jest mniejszy od wielkości MAF tylko przy niewielkim poszerzeniu kanału, natomiast przy MAF 45 i większym rozpychacz osiąga taki sam rozmiar jak główne narzędzie opracowujące kanał
+E. rozmiar rozpychacza stosowanego w odcinku wierzchołkowym jest zawsze mniejszy od wielkości głównego narzędzia opracowującego kanał
+
+### ZAC17-136
+
+Do zalet metody pojedynczego ćwieka w wypełnianiu kanału korzeniowego nie należy:
+
+A. niski koszt wykonania w porównaniu z technikami wymagającymi kondensacji
+B. zapewnienie pełnej kontroli ilości materiału, ograniczającej ryzyko przepchnięcia
+C. prostota wykonania niewymagająca użycia rozpychaczy ani narzędzi kondensujących
+D. niewielka czasochłonność całego zabiegu wypełniania kanału korzeniowego
+E. brak zagrożenia pęknięciem korzenia zęba podczas wprowadzania i odcinania ćwieka
+
+### ZAC17-137
+
+Wskaż prawidłową charakterystykę rozpychaczy palcowych i dłoniowych (finger and hand spreaders) stosowanych do kondensacji bocznej gutaperki:
+
+A. występują w wersji standaryzowanej wg normy ISO (rozmiary 15–40, stożkowatość 0,02) oraz niestandaryzowanej, oznaczanej literami A, B, C i D
+B. rozpychacze standaryzowane są produkowane wyłącznie w rozmiarach 25, 30, 35 i 40, tak jak spirale służące do wprowadzania uszczelniacza
+C. rozpychacze niestandaryzowane oznacza się numerami zgodnymi z normą ISO, a standaryzowane literami A, B, C i D
+D. rozpychacz i ćwiek dodatkowy to dwa określenia tego samego elementu wprowadzanego do kanału podczas kondensacji bocznej
+E. rozpychacze standaryzowane mają stożkowatość 0,04, identyczną jak najczęściej stosowane obecnie narzędzia maszynowe do opracowania kanału, co pozwala na pełną zamienność rozpychacza z pilnikiem podczas kondensacji bocznej gutaperki
+
+### ZAC17-138
+
+Zależność między kolejnymi wprowadzeniami rozpychacza do kanału podczas umieszczania ćwieków dodatkowych w metodzie kondensacji bocznej a głębokością, na jaką udaje się go umieścić, polega na tym, że:
+
+A. rozpychacz po każdym kolejnym wprowadzeniu osiąga głębokość równą pełnej długości roboczej kanału
+B. za każdym kolejnym wprowadzeniem rozpychacz daje się umieścić głębiej, ponieważ gutaperka stopniowo ustępuje pod jego naciskiem
+C. głębokość wprowadzenia rozpychacza jest taka sama przy każdym jego kolejnym wprowadzeniu do kanału
+D. za każdym kolejnym wprowadzeniem rozpychacz daje się umieścić płycej, ze względu na częściowe wypełnienie kanału gutaperką
+E. głębokość wprowadzenia rozpychacza zależy wyłącznie od wielkości głównego ćwieka gutaperkowego i nie zmienia się wraz z liczbą wprowadzonych ćwieków dodatkowych
+
+### ZAC17-139
+
+Oceń poprawność stwierdzeń dotyczących przyczyn wyciągnięcia ćwieka głównego z kanału podczas usuwania rozpychacza w metodzie kondensacji bocznej oraz sposobów zapobiegania temu zjawisku:
+
+1) Podczas usuwania rozpychacza z kanału może dojść do nieznacznego wyciągnięcia ćwieka głównego, najczęściej wskutek nieprawidłowego oczyszczenia lub osuszenia kanału korzeniowego.
+2) Niewłaściwie dobrany, zbyt cienki ćwiek główny oraz zbyt duża ilość uszczelniacza wprowadzonego np. igłą Lentulo sprzyjają wyciągnięciu ćwieka wraz z rozpychaczem.
+3) Ćwiek główny i ćwieki dodatkowe mogą zostać usunięte z kanału razem z rozpychaczem, jeśli narzędzie kondensujące jest pozaginane lub pokryte uszczelniaczem.
+4) Aby zapobiec wyciągnięciu ćwieków wraz z rozpychaczem, bezpośrednio przed jego usunięciem z kanału należy wykonać kilka ćwierć- lub półobrotów z lekkim ruchem wstecznym.
+5) Rozpychacz przed każdorazowym wprowadzeniem do kanału należy oczyścić z resztek uszczelniacza wyłącznie przez płukanie roztworem podchlorynu sodu, ponieważ przetarcie gazikiem nie usuwa uszczelniacza z jego powierzchni.
+
+A. 1, 2, 3 i 4
+B. 1 i 4
+C. 1, 2, 4 i 5
+D. tylko 1
+E. 2, 3, 4 i 5
+
+### ZAC17-140
+
+Rozpychacz wprowadzony do kanału korzeniowego podczas kondensacji ćwieka głównego metodą kondensacji bocznej powinien osiągnąć głębokość mniejszą od długości roboczej o:
+
+A. 0,5–1 mm
+B. 2 mm
+C. 1 mm
+D. 1–2 mm
+E. 5 mm
+
+### ZAC17-141
+
+Spirala EZ Fill różni się od tradycyjnej spirali stosowanej do wprowadzania uszczelniacza tym, że:
+
+A. jej zwoje mają zmienny kierunek, dzięki czemu obie części spirali wtłaczają materiał w stronę wierzchołka kanału, co wyraźnie zwiększa ryzyko przepchnięcia uszczelniacza poza otwór wierzchołkowy
+B. jej zwoje mają zmienny kierunek: część bliżej uchwytu wtłacza materiał do kanału, a część bliżej wierzchołka przemieszcza go dokomorowo, dzięki czemu kumuluje się w miejscu zmiany kierunku i mocniej wnika w ściany kanału
+C. jej zwoje mają na całej długości części roboczej stałą stożkowatość, dzięki czemu równomiernie wtłaczają materiał do kanału, od jego wierzchołka aż po ujście
+D. jest wykonana z elastycznego tworzywa NiTi zamiast tradycyjnej stali nierdzewnej, dzięki czemu znacznie lepiej dopasowuje się do krzywizny kanału podczas wprowadzania uszczelniacza
+E. posiada zwoje o zmiennym kierunku, przy czym część bliżej wierzchołka wtłacza materiał do kanału, a część bliżej uchwytu przemieszcza go w kierunku dokomorowym, co dodatkowo zwiększa liczbę koniecznych obrotów spirali z 800–1000 do ponad 1500 na minutę w celu skutecznego wypełnienia kanału
+
+### ZAC17-142
+
+Bezpośrednio po skondensowaniu głównego ćwieka gutaperkowego rozpychaczem w metodzie kondensacji bocznej kolejnym etapem jest:
+
+A. pokrycie ćwieka głównego uszczelniaczem i wprowadzenie go do kanału do oporu lekkimi ruchami pompującymi
+B. wykonanie pęsetą wcięcia na ćwieku głównym umieszczonym w kanale, na wysokości punktu referencyjnego
+C. usunięcie rozpychacza z kanału i wprowadzenie w powstałą po nim przestrzeń ćwieka dodatkowego
+D. odcięcie ćwieków gutaperkowych w ujściu kanału za pomocą rozgrzanego upychadła kulkowego
+E. dobranie głównego ćwieka gutaperkowego (master point) o wielkości odpowiadającej rozmiarowi ostatniego narzędzia wprowadzonego na długość roboczą, a następnie ograniczenie jego długości wykonaniem pęsetą wcięcia na wysokości punktu referencyjnego
+
+### ZAC17-143
+
+Oceń poprawność stwierdzeń dotyczących materiałów stosowanych do wypełniania kanału korzeniowego:
+
+1) Materiałem, który zazwyczaj stanowi główną masę wypełnienia kanału korzeniowego, jest gutaperka, przy czym w idealnej sytuacji powinna ona stanowić 99% materiału wypełniającego, choć wystarcza już 90%.
+2) Zastosowanie sztucznego materiału Resilon do wypełnienia kanału wymaga użycia specjalnego uszczelniacza o nazwie Epiphany, aby uzyskać optymalną szczelność.
+3) Ćwieki gutaperkowe pokryte żywicą (coated cones) tworzą wiązanie chemiczne z sealerem glass-jonomerowym, dzięki czemu ogranicza się przeciek na granicy ćwiek–uszczelniacz.
+4) Zarówno gutaperka, jak i Resilon wymagają zastosowania uszczelniacza, ponieważ samodzielnie nie zapewniają szczelności zamknięcia kanału.
+5) Materiał pełniący funkcję uszczelniacza ma konsystencję stałą lub półstałą, natomiast materiał rdzeniowy ma konsystencję półpłynną.
+
+A. 1, 2 i 4
+B. tylko 3
+C. 1, 2 i 5
+D. 1, 2, 3 i 4
+E. 2, 4 i 5
+
+### ZAC17-144
+
+Wskaż prawidłową zależność między miejscem szczelnego przylegania głównego ćwieka gutaperkowego do ścian kanału a możliwością wprowadzenia rozpychacza na odpowiednią głębokość podczas kondensacji bocznej:
+
+A. szczelne przyleganie ćwieka w środkowej lub koronowej części kanału uniemożliwia właściwe, głębokie wprowadzenie rozpychacza, natomiast przyleganie ograniczone do części wierzchołkowej na to pozwala
+B. brak przylegania ćwieka do ścian kanału w jakimkolwiek jego odcinku uniemożliwia wprowadzenie rozpychacza na jakąkolwiek głębokość
+C. szczelne przyleganie ćwieka w środkowej lub koronowej części kanału ułatwia głębokie wprowadzenie rozpychacza, ponieważ stabilizuje ćwiek podczas kondensacji
+D. miejsce przylegania głównego ćwieka do ścian kanału nie ma żadnego wpływu na głębokość, na jaką można wprowadzić rozpychacz podczas kondensacji
+E. szczelne przyleganie ćwieka wyłącznie w części wierzchołkowej kanału jest zjawiskiem niepożądanym, ponieważ ogranicza kontakt gutaperki ze ścianami kanału w jego pozostałych odcinkach, dzięki czemu rozpychacz można wprowadzić głębiej, lecz kosztem jakości uszczelnienia części środkowej i koronowej kanału
+
+### ZAC17-145
+
+Oceń poprawność stwierdzeń dotyczących metody kondensacji bocznej:
+
+1) Metoda kondensacji bocznej jest techniką wypełniania kanału z użyciem termoplastycznie uplastycznionej gutaperki, wprowadzanej do kanału metodą iniekcyjną.
+2) Metoda kondensacji bocznej jest konwencjonalnym sposobem wypełniania kanałów korzeniowych gutaperką, nauczanym w uczelniach stomatologicznych od ponad 60 lat, a w badaniach naukowych stanowi „złoty standard” porównywany z innymi technikami.
+3) Uszczelniacz zastosowany w metodzie kondensacji bocznej ma za zadanie wypełnić szczelinę między gutaperką a ścianą kanału oraz ewentualne przestrzenie między poszczególnymi ćwiekami.
+4) Technika kondensacji bocznej zapewnia idealną kontrolę ilości materiału wprowadzanego do kanału, dzięki czemu jego przepchnięcie do tkanek przyzębia czy niedopełnienie kanału jest mało prawdopodobne.
+5) Metoda kondensacji bocznej może powodować pionowe pęknięcia korzenia zęba.
+
+A. tylko 2
+B. 4 i 5
+C. 1, 2, 4 i 5
+D. 1, 2, 3 i 5
+E. 2, 3, 4 i 5
+
+### ZAC17-146
+
+Które z poniższych stwierdzeń dotyczących technik wypełniania kanału korzeniowego gutaperką nie jest prawdziwe:
+
+A. metoda pojedynczego ćwieka oraz metoda kondensacji bocznej należą do technik wypełniania kanału na zimno
+B. technika continuous wave oraz metody z użyciem nośników są zaliczane do technik na ciepło, zwanych również termoplastycznymi
+C. rozpychacze standaryzowane stosowane w kondensacji bocznej są zgodne z normą ISO i mają stożkowatość 0,02
+D. metoda kondensacji bocznej, podobnie jak technika continuous wave, jest zaliczana do technik wypełniania kanału na ciepło
+E. pokryte ćwieki gutaperkowe (coated cones) występują w dwóch rodzajach – z powierzchnią pokrytą żywicą oraz z powierzchnią pokrytą glass-jonomerem
+
+### ZAC17-147
+
+Główny ćwiek gutaperkowy dobierany metodą kondensacji bocznej ulega zaklinowaniu w wierzchołkowej części kanału dopiero wtedy, gdy osiąga pełną długość roboczą, mimo że kanał został prawidłowo opracowany. Najwłaściwszym postępowaniem jest:
+
+A. powtórne opracowanie kanału korzeniowego, tak aby uzyskać bardziej stożkowaty jego kształt
+B. zmiana ćwieka na o jeden rozmiar większy albo skrócenie dotychczasowego ćwieka o 0,5–1 mm
+C. zastosowanie ćwieka o jeden rozmiar mniejszy, aby ułatwić jego wprowadzenie na pełną długość roboczą kanału
+D. pozostawienie ćwieka bez zmian i rozpoczęcie kondensacji bocznej mimo zaklinowania się dopiero na pełnej długości roboczej
+E. wykonanie dodatkowego poszerzenia kanału narzędziem o większej stożkowatości niż użyte podczas opracowania, a następnie dobranie ćwieka odpowiadającego nowej stożkowatości kanału, tak aby zaklinowanie nastąpiło wcześniej
+
+### ZAC17-148
+
+Kanał korzeniowy zęba opracowano narzędziem maszynowym o stożkowatości 0,06 na pełną długość roboczą. Podczas doboru ćwieka metodą pojedynczego ćwieka okazało się, że ćwiek dobrany na podstawie rozmiaru ostatniego narzędzia klinuje się już w środkowym odcinku kanału i nie daje się wprowadzić na pełną głębokość. Najwłaściwszym postępowaniem jest:
+
+A. dobranie ćwieka gutaperkowego o stożkowatości odpowiadającej stożkowatości narzędzia maszynowego, którym opracowano dany kanał korzeniowy
+B. dobranie ćwieka o grubości odpowiadającej ostatniemu lub przedostatniemu narzędziu, tak jak w przypadku kanału opracowanego metodą tradycyjną
+C. dopasowanie ćwieka na sucho, bez zwilżania go podchlorynem sodu, aby dokładniej ocenić opór w odcinku wierzchołkowym
+D. wykonanie na ćwieku wcięcia pęsetą na wysokości punktu referencyjnego i pozostawienie go w kanale bez dalszej korekty rozmiaru
+E. zamoczenie ćwieka w podchlorynie sodu i ponowne wprowadzenie go z większą siłą, aby przezwyciężyć opór w środkowym odcinku kanału
+
+### ZAC17-149
+
+Parametrem podanym nieprawidłowo w opisie przebiegu fazy down pack techniki continuous wave jest:
+
+A. czas wprowadzania rozgrzanego upychacza do momentu zaprzestania jego aktywacji, wynoszący 1,5–2 sekundy
+B. odległość, na jaką rozgrzany upychacz wprowadza się przed punktem granicznym, wynosząca 3–4 mm
+C. czas ponownej, krótkiej aktywacji upychacza po fazie podtrzymania nacisku, wynoszący 1 sekundę
+D. zakres temperatur roboczych końcówki upychacza po aktywacji, mieszczący się między 100 a 600°C, przy niższej temperaturze ok. 200°C stosowanej do odcięcia ćwieka
+E. czas podtrzymania nacisku w kierunku wierzchołka po zaprzestaniu aktywacji upychacza, wynoszący 5 sekund
+
+### ZAC17-150
+
+Wskaż prawidłową ocenę zależności między punktem granicznym a wierzchołkowym punktem referencyjnym w technice continuous wave:
+
+A. punkt graniczny i wierzchołkowy punkt referencyjny to dwie nazwy tego samego miejsca w kanale, stosowane zamiennie w zależności od producenta urządzenia
+B. punkt graniczny leży głębiej w kanale niż wierzchołkowy punkt referencyjny, czyli bliżej otworu wierzchołkowego
+C. punkt graniczny wyznacza się jako miejsce oddalone o 5–7 mm od wierzchołkowego punktu referencyjnego, w kierunku korony
+D. wierzchołkowy punkt referencyjny ustala się dopiero po tym, jak rozgrzany upychacz osiągnie punkt graniczny podczas fazy down pack
+E. odległość między punktem granicznym a wierzchołkowym punktem referencyjnym zmienia się w zależności od tego, czy prowadzona jest faza down pack, czy back fill
+
+### ZAC17-151
+
+Oceń poprawność stwierdzeń dotyczących wypełniania kanału metodą gutaperki na nośniku:
+
+1) Uszczelniacz wprowadza się do kanału dopiero po osadzeniu rozgrzanego nośnika, wtłaczając go wzdłuż powierzchni obturatora.
+2) Metoda ta rzadko prowadzi do przepchnięcia uszczelniacza poza otwór wierzchołkowy.
+3) Wprowadzenie nośnika do kanału wymaga wykonywania ruchu obrotowego, ułatwiającego rozprowadzenie gutaperki wzdłuż ścian.
+4) Nośnik odcina się na wysokości ujścia kanału za pomocą wiertła różyczkowego osadzonego w kątnicy wiertarki turbinowej, bez chłodzenia.
+5) Zestaw obturatorów zawiera weryfikatory, czyli nośniki pozbawione gutaperki, służące do oceny prawidłowości opracowania kanału.
+
+A. 2 i 4
+B. 4 i 5
+C. 2, 3, 4 i 5
+D. 1 i 4
+E. 1, 3 i 5
+
+### ZAC17-152
+
+Oceń poprawność stwierdzeń dotyczących kontroli wypełnienia kanałowego:
+
+1) Ocenę stopnia wypełnienia kanału przeprowadza się na podstawie zdjęcia rentgenowskiego wykonanego bezpośrednio po zakończeniu leczenia.
+2) Wypełnienie uznaje się za prawidłowe, gdy na zdjęciu nie stwierdza się materiału przepchniętego do tkanek przyzębia wierzchołkowego.
+3) Niedopełnienie kanału korzeniowego, w odróżnieniu od przepchnięcia materiału poza otwór wierzchołkowy, nie wymaga ponownego leczenia endodontycznego.
+4) Prawidłowe wypełnienie przylega bezszczelinowo do ścian kanału i jest pozbawione pęcherzyków oraz linijnych niejednorodności.
+5) Kontrolne zdjęcie rentgenowskie po zakończeniu leczenia wykonuje się wyłącznie ze względów sądowo-lekarskich, bez znaczenia dla oceny jakości wypełnienia.
+
+A. tylko 5
+B. 1, 2 i 5
+C. 1, 2 i 3
+D. 1, 2 i 4
+E. 2 i 4
+
+### ZAC17-153
+
+Po zakończeniu wypełniania kanału korzeniowego, a przed ostateczną odbudową korony, ubytek zabezpiecza się wypełnieniem czasowym, którego podstawowym zadaniem jest:
+
+A. odbudowanie pełnej funkcji żucia na czas nieokreślony, do momentu zgłoszenia się pacjenta na kolejną wizytę
+B. zapewnienie estetyki porównywalnej z wypełnieniem ostatecznym, niezależnie od zastosowanego materiału
+C. wzmocnienie osłabionych ścian ubytku w stopniu wystarczającym do rezygnacji z korony protetycznej
+D. utrzymanie stałej wilgotności w obrębie kanału korzeniowego, sprzyjającej regeneracji tkanek okołowierzchołkowych
+E. szczelne odizolowanie opracowanego i wypełnionego systemu kanałowego od środowiska jamy ustnej
+
+### ZAC17-154
+
+Po wypełnieniu kanału korzeniowego, a przed odbudową ostateczną korony, wypełnienie czasowe zaleca się utrzymywać nie dłużej niż:
+
+A. 3–4 tygodnie, niezależnie od rodzaju zastosowanego materiału
+B. 6–24 miesiące, tak jak odstęp przyjęty dla kontrolnego zdjęcia rentgenowskiego wykonywanego po wypełnieniu kanału
+C. czas nieograniczony, o ile ząb nie wykazuje dolegliwości bólowych ani nadwrażliwości na bodźce termiczne
+D. kilka tygodni, najlepiej nie dłużej niż 1–2 tygodnie
+E. do zakończenia pełnego cyklu leczenia, obejmującego zaplanowane wizyty kontrolne pacjenta, niezależnie od stanu zastosowanego materiału
+
+### ZAC17-155
+
+Wskaż prawidłową ocenę zależności między zawartością eugenolu w preparacie zastosowanym do czasowego wypełnienia ubytku a planowaniem odbudowy adhezyjnej:
+
+A. eugenol może zaburzać polimeryzację materiałów złożonych, dlatego preparaty go zawierające są niezalecane przy planowanej odbudowie adhezyjnej
+B. obniżona szczelność brzeżna materiałów eugenolowych, a nie sam eugenol, jest przyczyną niepowodzeń odbudowy adhezyjnej, dlatego przy odpowiednio grubej warstwie wypełnienia ryzyko zaburzenia wiązania kompozytu praktycznie nie występuje
+C. eugenol wzmacnia wiązanie materiału złożonego z zębiną, dlatego jest zalecany przed planowaną odbudową adhezyjną
+D. zawartość eugenolu nie ma znaczenia dla powodzenia odbudowy adhezyjnej, ponieważ ulega całkowitemu usunięciu wraz z wypełnieniem czasowym
+E. eugenol jest przeciwwskazany wyłącznie w niewzmocnionych preparatach na bazie tlenku cynku, natomiast preparaty wzmocnione metakrylanem polimetylu, takie jak IRM, nie zaburzają wiązania kompozytu
+
+### ZAC17-156
+
+Oceń poprawność stwierdzeń dotyczących materiałów stosowanych do czasowego zamknięcia ubytku:
+
+1) Gotowe preparaty na bazie tlenku cynku bez eugenolu podczas wiązania tracą objętość, co zwiększa ryzyko powstania szczeliny brzeżnej.
+2) Preparaty na bazie tlenku cynku i eugenolu wzmocnione metakrylanem polimetylu charakteryzują się dość dobrą szczelnością.
+3) Dentyna wodna zapewnia długotrwałą szczelność brzeżną, porównywalną z cementami glass-jonomerowymi.
+4) Preparaty na bazie światłoutwardzalnych materiałów złożonych są łatwe do usunięcia w całości, choć stosunkowo szybko tracą szczelność.
+5) Cementy glass-jonomerowe, karboksylowe i fosforanowe wykazują względnie dobrą odporność na siły żucia i mogą być zakładane na dłuższy czas.
+
+A. 2, 4 i 5
+B. 1, 2 i 5
+C. tylko 4
+D. 1, 2 i 4
+E. 1, 2, 3 i 5
+
+### ZAC17-157
+
+Pacjentowi bezpośrednio po zakończeniu wypełnienia kanału korzeniowego zaplanowano odbudowę adhezyjną kompozytem za dwa tygodnie. Ubytek ma cienkie, osłabione ściany brzeżne. Najodpowiedniejszym materiałem do czasowego zamknięcia ubytku w tym przypadku jest:
+
+A. gotowy preparat na bazie tlenku cynku bez eugenolu, który podczas wiązania chłonie wodę i zwiększa objętość, co przy cienkich ścianach ubytku grozi pęknięciem korony
+B. cement glass-jonomerowy, dość szczelny i względnie wytrzymały na siły żucia, niezawierający eugenolu i możliwy do stosowania przez dłuższy czas
+C. preparat na bazie tlenku cynku i eugenolu wzmocniony metakrylanem polimetylu, który może zaburzać polimeryzację planowanego wypełnienia kompozytowego
+D. dentyna wodna, która szybko traci szczelność i słabo znosi obciążenia żucia, niewystarczająco na dwutygodniowy okres oczekiwania
+E. preparat na bazie światłoutwardzalnego materiału złożonego, który mimo dobrej estetyki stosunkowo szybko traci szczelność, co jest niekorzystne przy dwutygodniowym okresie oczekiwania
+
+### ZAC17-158
+
+Które z poniższych zestawień poprawnie opisuje różnicę w postępowaniu między niedopełnieniem kanału korzeniowego a przepchnięciem materiału wypełniającego poza otwór wierzchołkowy?
+
+A. niedopełnienie wymaga interwencji chirurgicznej, natomiast przepchnięcie materiału leczy się zachowawczo lekami przeciwbólowymi
+B. przepchnięcie materiału poza otwór wierzchołkowy wymaga usunięcia materiału z kanału i jego ponownego wypełnienia, natomiast niedopełnienie ustępuje samoistnie bez interwencji
+C. niedopełnienie wymaga usunięcia materiału z kanału i jego ponownego wypełnienia, natomiast przy przepchnięciu materiału, jeśli kanał był prawidłowo opracowany, dolegliwości bólowe zwykle ustępują mimo obecności materiału poza otworem
+D. oba stany wymagają identycznego postępowania — usunięcia materiału z kanału i jego ponownego wypełnienia, niezależnie od objawów
+E. niedopełnienie kanału jest stanem klinicznie nieistotnym, jeśli pacjent nie zgłasza dolegliwości bólowych, natomiast przepchnięcie materiału do zatoki szczękowej lub kanału żuchwy bywa na tyle poważnym problemem, że może wymagać interwencji chirurgicznej, szczególnie w obrębie zębów przedtrzonowych i trzonowych
+
+### ZAC17-159
+
+Oceń poprawność stwierdzeń dotyczących techniki continuous wave:
+
+1) Stanowi ona modyfikację praktycznie już niestosowanej w pierwotnej postaci kondensacji pionowej.
+2) Jest mniej skuteczna niż kondensacja boczna w zapewnianiu wniknięcia gutaperki w boczne odgałęzienia kanału głównego.
+3) Do jej wad należy możliwość przepchnięcia materiału poza otwór wierzchołkowy.
+4) Specjalne ćwieki gutaperkowe stosowane w tej technice mają mniejszą stożkowatość niż ćwieki wykonane zgodnie z normą ISO.
+5) W zębach z bardzo cienkimi korzeniami zastosowanie tej techniki nie niesie ryzyka termicznego uszkodzenia tkanek otaczających ząb.
+
+A. 1 i 3
+B. 1, 2, 3 i 5
+C. 2 i 4
+D. 3 i 4
+E. tylko 1
+
+### ZAC17-160
+
+Oceń poprawność stwierdzeń dotyczących metody wypełniania kanału gutaperką na nośniku Thermafil:
+
+1) Najbardziej znanym produktem wykorzystującym gutaperkę na nośniku jest Thermafil Plus.
+2) Po wprowadzeniu nośnika na długość roboczą odcina się go natychmiast na wysokości ujścia, bez odczekania na stwardnienie gutaperki.
+3) Przed wprowadzeniem do kanału nośnik należy rozgrzać w specjalnie do tego przeznaczonej cieplarce.
+4) Niektórzy zalecają wprowadzenie nośnika o 0,5 mm płycej niż długość robocza, aby zapobiec przepchnięciu materiału poza otwór wierzchołkowy.
+5) Jeśli zajdzie potrzeba powtórnego leczenia, usunięcie nośnika z kanału może stanowić trudność.
+
+A. 1, 3 i 5
+B. 1, 2, 4 i 5
+C. 1, 3, 4 i 5
+D. 2, 3, 4 i 5
+E. 1 i 2
+
+### ZAC17-161
+
+Ząb po opracowaniu i wypełnieniu części wierzchołkowej kanału metodą continuous wave (faza down pack) wymaga odbudowy korony z osadzeniem w kanale ćwieka retencyjnego. Prawidłowym postępowaniem na tym etapie jest:
+
+A. przejście do fazy back fill z użyciem drugiego ćwieka gutaperkowego w rozmiarze ćwieka głównego
+B. zastosowanie metody iniekcyjnej do wypełnienia odcinka środkowego i koronowego przed osadzeniem ćwieka retencyjnego
+C. skondensowanie gutaperki w odcinku koronowym za pomocą zimnego upychacza, a następnie osadzenie ćwieka retencyjnego
+D. zakończenie wypełniania kanału na etapie fazy down pack, bez przechodzenia do fazy back fill
+E. powtórne rozgrzanie upychacza i wprowadzenie go 3–4 mm przed punktem granicznym w celu domknięcia wypełnienia koronowego
+
+### ZAC17-162
+
+Która z poniższych zależności między grubością warstwy wypełnienia czasowego a jego szczelnością jest prawidłowa?
+
+A. im cieńsza warstwa wypełnienia, tym większa jego szczelność, ponieważ grubsze warstwy sprzyjają powstawaniu mikroszczelin podczas wiązania materiału
+B. grubość warstwy wypełnienia nie wpływa na jego szczelność, o której decyduje wyłącznie rodzaj zastosowanego materiału
+C. zależność między grubością a szczelnością dotyczy wyłącznie cementów glass-jonomerowych i nie ma zastosowania do preparatów na bazie tlenku cynku
+D. grubość warstwy wpływa na szczelność głównie pośrednio, poprzez zmianę odporności materiału na siły żucia, natomiast rzeczywistą szczelność wypełnienia czasowego wyznacza raczej dokładność adaptacji brzeżnej do ścian ubytku, niezależnie od zastosowanej grubości warstwy
+E. im grubsza warstwa wypełnienia, tym większa jego szczelność, dlatego dla preparatów na bazie tlenku cynku zaleca się grubość nie mniejszą niż 3,5–4 mm
+
+### ZAC17-163
+
+Oceń poprawność stwierdzeń dotyczących rutynowych metod znieczulenia (nasiękowego i przewodowego) w leczeniu endodontycznym:
+
+1) W zabiegach endodontycznych dotyczących zębów szczęki metodą z wyboru jest znieczulenie nasiękowe, wykonywane przez wkłucie od strony przedsionka jamy ustnej.
+2) Podokostne zdeponowanie środka znieczulającego zapewnia natychmiastowe i pełne znieczulenie przy mniejszej jego ilości niż podanie śródśluzówkowe.
+3) W żuchwie znieczulenie nasiękowe bywa skuteczne jedynie w odcinku przednim, natomiast przy kłach oraz zębach przedtrzonowych i trzonowych wykonuje się znieczulenie przewodowe.
+4) Podanie środka znieczulającego śródśluzówkowo daje pełne znieczulenie szybciej niż jego podokostne zdeponowanie.
+5) Skuteczne znieczulenie zębów trzonowych żuchwy uzyskuje się zwykle przez podanie środka znieczulającego do otworu bródkowego.
+
+A. 1, 2 i 3
+B. 2, 3 i 5
+C. 1, 3 i 4
+D. 1, 2, 4 i 5
+E. 2 i 3
+
+### ZAC17-164
+
+Wskaż czas, przez jaki utrzymuje się natychmiastowy efekt znieczulenia dokostnego w ściśle ograniczonym obszarze:
+
+A. 10 minut
+B. 30 minut
+C. 15 minut
+D. 45 minut
+E. 60 minut
+
+### ZAC17-165
+
+U pacjenta, u którego mimo prawidłowo wykonanego znieczulenia przewodowego, nasiękowego i śródwięzadłowego nie udało się znieść bólu, miazga jest już widoczna w otwartej komorze zęba i pozostaje tkliwa na dotyk pilnikiem podczas ekstyrpacji. Najwłaściwszym kolejnym postępowaniem jest zastosowanie znieczulenia:
+
+A. przewodowego, powtórzonego przy zwiększonej dawce środka znieczulającego
+B. śródwięzadłowego, powtórzonego w tym samym miejscu wkłucia
+C. nasiękowego, dodatkowo od strony podniebienia
+D. domiazgowego, poprzez wprowadzenie środka znieczulającego bezpośrednio do obnażonej tkanki miazgi
+E. dokostnego, poprzez nawiercenie blaszki zbitej kości i podanie środka znieczulającego do kości gąbczastej
+
+### ZAC17-166
+
+Nieprawdziwym stwierdzeniem dotyczącym zastosowania znieczulenia śródwięzadłowego jest to, że:
+
+A. objęcie zębów sąsiednich środkiem znieczulającym potwierdza wiarygodność tej metody jako testu różnicującego ząb zmieniony chorobowo
+B. technikę wykonuje się strzykawką ciśnieniową, wprowadzając igłę do kieszonki dziąsłowej pod kątem 30° do osi długiej zęba
+C. skuteczność tej metody w uzyskaniu bezbolesnego przebiegu leczenia endodontycznego ocenia się na 80–90%
+D. rozprzestrzenienie się środka znieczulającego na zęby sąsiednie obniża wiarygodność tej metody jako testu różnicującego ząb zmieniony chorobowo
+E. metoda ta jest szczególnie przydatna do ekstyrpacji i amputacji przyżyciowej miazgi oraz bywa wykorzystywana w diagnostyce pulpopatii, choć zazwyczaj uzupełnia niepełne znieczulenie wykonane sposobem rutynowym
+
+### ZAC17-167
+
+Wskaż prawdziwe stwierdzenie dotyczące chlorowodorku lidokainy stosowanego w znieczuleniu podczas leczenia endodontycznego:
+
+A. jest dostępny wyłącznie w postaci 4-procentowego roztworu z dodatkiem adrenaliny w stężeniu 1:100 000
+B. jest obecnie najczęściej stosowanym środkiem znieczulającym w endodoncji spośród dostępnych preparatów amidowych
+C. dzięki minimalnym właściwościom zwężającym naczynia krwionośne nie wymaga dodatku środka obkurczającego
+D. bywa określany mianem złotego standardu i rzadko wywołuje reakcje alergiczne
+E. jest stosowany w stomatologii, rzadko wywołuje reakcje alergiczne i jest dostępny w postaci 2- lub 3-procentowego roztworu z dodatkiem adrenaliny w stężeniu 1:200 000
+
+### ZAC17-168
+
+Prawdziwą zależnością dotyczącą dodatku środka obkurczającego naczynia do chlorowodorku mepiwakainy, na tle pozostałych środków znieczulających stosowanych w endodoncji, jest to, że:
+
+A. artykaina i lidokaina wymagają dodatku adrenaliny lub noradrenaliny, ponieważ same nie wykazują właściwości zwężających naczynia krwionośne, a mepiwakaina jest pod tym względem taka sama jak one
+B. mepiwakaina, podobnie jak artykaina, jest dostępna w postaci 4-procentowego roztworu, co wymusza obowiązkowy dodatek adrenaliny
+C. mepiwakaina, w przeciwieństwie do artykainy i lidokainy, dzięki własnym właściwościom zwężającym naczynia krwionośne nie musi zawierać dodatku środka obkurczającego, choć dostępne są też preparaty z takim dodatkiem
+D. mepiwakaina wymaga wyższego stężenia dodatku środka obkurczającego niż lidokaina, ponieważ jej własne działanie zwężające naczynia krwionośne jest od niego słabsze
+E. mepiwakaina jest środkiem znieczulającym dostępnym najczęściej w postaci 2- lub 3-procentowego roztworu, stosowanym w endodoncji podobnie jak lidokaina i artykaina, przy czym w odróżnieniu od nich wymaga rutynowego łączenia z wyższym stężeniem adrenaliny w celu skutecznego obkurczenia naczyń krwionośnych w miejscu wkłucia
+
+### ZAC17-169
+
+Oceń poprawność stwierdzeń dotyczących środków znieczulających stosowanych w leczeniu endodontycznym:
+
+1) Chlorowodorek artykainy jest obecnie najczęściej stosowanym środkiem znieczulającym w endodoncji.
+2) Chlorowodorek lidokainy bywa określany mianem złotego standardu i rzadko wywołuje reakcje alergiczne.
+3) Chlorowodorek mepiwakainy dzięki minimalnym właściwościom zwężającym naczynia krwionośne nie wymaga dodatku środka obkurczającego.
+4) Preparaty artykainy stosowane w endodoncji zawierają adrenalinę w stężeniu 1:100 000 lub 1:200 000.
+5) Preparaty lidokainy stosuje się zwykle w postaci 2- lub 3-procentowego roztworu z dodatkiem adrenaliny lub noradrenaliny.
+
+A. 1, 4 i 5
+B. 1, 2, 3 i 5
+C. wszystkie wymienione
+D. 3 i 4
+E. 1, 2, 3 i 4
+
+### ZAC17-170
+
+Oceń poprawność stwierdzeń dotyczących znieczulenia domiazgowego:
+
+1) Znieczulenie domiazgowe wykonuje się w ostateczności, gdy inne metody znieczulenia nie przynoszą efektu.
+2) Znieczulenie domiazgowe jest metodą pierwszego wyboru w leczeniu endodontycznym ze względu na najniższy odsetek powikłań bólowych.
+3) Zabieg ten jest zwykle bezbolesny, dlatego nie ma potrzeby wcześniejszego informowania pacjenta o możliwych doznaniach.
+4) Do powierzchownego znieczulenia obnażonej miazgi stosuje się kulkę waty nasączoną środkiem znieczulającym.
+5) Skuteczne usunięcie miazgi tą metodą nie wymaga podawania środka znieczulającego pod ciśnieniem.
+
+A. 2 i 4
+B. 1 i 4
+C. 1, 2, 3 i 4
+D. 1, 2 i 3
+E. 4 i 5
+
+### ZAC17-171
+
+Prawidłowa kolejność czynności podczas wykonywania znieczulenia śródwięzadłowego, od wprowadzenia igły do zdeponowania środka znieczulającego, to:
+
+A. wprowadzenie igły pod kątem 30° do osi zęba, uzyskanie wyczuwalnego oporu, obrót igły o 180° i zdeponowanie środka znieczulającego
+B. wprowadzenie igły pod kątem 30° do osi zęba, obrót igły o 180°, uzyskanie wyczuwalnego oporu i zdeponowanie środka znieczulającego
+C. uzyskanie wyczuwalnego oporu, wprowadzenie igły pod kątem 30° do osi zęba, obrót igły o 180° i zdeponowanie środka znieczulającego
+D. wprowadzenie igły pod kątem 30° do osi zęba, uzyskanie wyczuwalnego oporu, zdeponowanie środka znieczulającego i obrót igły o 180°
+E. obrót igły o 180°, wprowadzenie igły pod kątem 30° do osi zęba, uzyskanie wyczuwalnego oporu i zdeponowanie środka znieczulającego
+
+### ZAC17-172
+
+Pacjent zgłasza się na ekstyrpację miazgi pierwszego zęba trzonowego szczęki; zabieg wymaga natychmiastowego i pełnego zniesienia czucia bólu przy możliwie najmniejszej objętości podanego leku. Najwłaściwszym sposobem podania znieczulenia miejscowego w tym przypadku jest wstrzyknięcie środka:
+
+A. śródśluzówkowo w okolicę wierzchołka korzenia
+B. podokostnie w okolicę wierzchołka korzenia
+C. dodatkowo od strony podniebienia, po znieczuleniu przedsionkowym
+D. przewodowo do otworu bródkowego
+E. przewodowo do otworu żuchwy
+
+### ZAC17-173
+
+Pacjentka zgłasza się z bólem samoistnym zęba trzonowego i rozpoznanym ostrym zapaleniem tkanek okołowierzchołkowych. Zamiast tradycyjnego, rozciągniętego w czasie schematu wielowizytowego, lekarz planuje zakończyć leczenie kanałowe w jednej lub dwóch wizytach. Takie podejście odzwierciedla kierunek zmian we współczesnej endodoncji polegający na:
+
+A. odejściu od metod mortalnych na rzecz metod przyżyciowych, w tym wyłuszczenia miazgi w znieczuleniu
+B. indywidualnej, elektronicznej ocenie długości kanału oraz uznaniu celowości opracowania i wypełniania kanałów do przyszczytowego przewężenia
+C. odstąpieniu od wielowizytowego leczenia zębów z zapaleniem tkanek okołowierzchołkowych na rzecz leczenia jedno- lub dwuwizytowego
+D. zwróceniu uwagi na mechaniczne opracowanie kanału narzędziami niklowo-tytanowymi połączone z obfitym płukaniem i szczelnym wypełnieniem kanału gutaperką, często po jej cieplnym uplastycznieniu
+E. spopularyzowaniu koferdamu oraz wprowadzeniu do endodoncji powiększenia w postaci lup i mikroskopu zabiegowego
+
+### ZAC17-174
+
+Wskaż prawidłową ocenę różnicy między pilnikiem typu K a poszerzaczem typu K:
+
+A. pilnik K usuwa zębinę głównie ruchem piłowania i ma większą liczbę krawędzi tnących niż poszerzacz, którego głównym ruchem roboczym jest ruch obrotowy
+B. oba narzędzia usuwają zębinę wyłącznie ruchem obrotowym i różnią się jedynie materiałem, z którego są wykonane
+C. poszerzacz usuwa zębinę ruchem piłowania, a pilnik K ruchem obrotowym, przy czym pilnik K ma mniejszą liczbę krawędzi tnących
+D. poszerzacz typu K charakteryzuje się mniejszymi odległościami między krawędziami tnącymi niż pilnik typu K, co miałoby czynić go lepszym wyborem przy kanałach silnie zakrzywionych w odcinku wierzchołkowym
+E. oba narzędzia są produkowane wyłącznie ze stali, ponieważ stop niklowo-tytanowy stosuje się jedynie w narzędziach maszynowych
+
+### ZAC17-175
+
+Poszukiwacz kanałów typu C-file jest produkowany w kolejno rosnących rozmiarach:
+
+A. 6, 10, 15 i 20
+B. 6, 8, 10 i 15
+C. 8, 10, 15 i 20
+D. 6, 8, 15 i 20
+E. 10, 15, 20 i 25
+
+### ZAC17-176
+
+Wskaż prawidłową ocenę zależności między kątnicą zwalniającą a mikrosilnikiem endodontycznym w kontekście ryzyka zaklinowania narzędzia w kanale:
+
+A. oba rozwiązania mają identyczne ryzyko zaklinowania narzędzia, ponieważ prędkość i moment obrotowy ustawia się w nich w ten sam sposób
+B. mikrosilniki endodontyczne, w przeciwieństwie do kątnic zwalniających, nie mają możliwości fabrycznego zaprogramowania prędkości i momentu obrotowego
+C. kątnica zwalniająca eliminuje ryzyko zaklinowania narzędzia dzięki wbudowanej funkcji autorewersu, identycznej jak w nowszych mikrosilnikach
+D. zaklinowane narzędzie w kątnicy zwalniającej zawsze wymaga jego złamania i pozostawienia w kanale, ponieważ nie da się go wykręcić ręcznie
+E. w kątnicy zwalniającej z ręcznym ustawianiem parametrów narzędzia częściej się zaklinowują niż w mikrosilnikach z automatycznym wyłączeniem lub autorewersem
+
+### ZAC17-177
+
+Zależność między dwuwersenianem sodu (EDTA) a kwasem cytrynowym stosowanymi do usuwania warstwy mazistej polega na tym, że:
+
+A. oba środki mają silne działanie bakteriobójcze i dlatego stosuje się je jako ostateczną dezynfekcję kanału bezpośrednio przed jego wypełnieniem
+B. EDTA i kwas cytrynowy to dwie nazwy tego samego związku chemicznego, różniące się jedynie nazwą handlową preparatu
+C. kwas cytrynowy, w przeciwieństwie do EDTA, nie wchodzi w skład lubrykantów stosowanych podczas mechanicznego opracowania kanału, ponieważ jego cząsteczka jest zbyt duża, by przenikać przez warstwę mazistą podczas opracowania narzędziami maszynowymi
+D. EDTA usuwa warstwę mazistą wyłącznie z kanałów wąskich, a kwas cytrynowy wyłącznie z kanałów szerokich
+E. oba środki mają słabe działanie bakteriobójcze i są wprowadzane do kanału na minutę po jego opracowaniu, ale w różnych zakresach stężeń — EDTA zwykle 15–17%, kwas cytrynowy 10–40%
+
+### ZAC17-178
+
+Oceń poprawność stwierdzeń dotyczących wybranych narzędzi i urządzeń stosowanych do mechanicznego opracowania kanału korzeniowego:
+
+1) poszukiwacze kanałów, takie jak C-file, służą do odszukania ujść wąskich, zobliterowanych kanałów i ich wstępnej negocjacji
+2) pilnik typu H, w przeciwieństwie do pilnika typu K, usuwa zębinę wyłącznie ruchem obrotowym
+3) poszukiwacze kanałów są dość sztywne, dzięki czemu nie ulegają łatwo zniszczeniu podczas sondowania ujść kanałowych
+4) kątnica zwalniająca umożliwia fabryczne zaprogramowanie prędkości i momentu obrotowego dla poszczególnych systemów narzędzi
+5) poszukiwacze kanałów są idealne do wstępnego opracowania zobliterowanych kanałów
+
+A. 1, 3 i 5
+B. 1, 2 i 3
+C. 2, 3 i 5
+D. tylko 2
+E. wszystkie wymienione
+
+### ZAC17-179
+
+U pacjenta z martwą miazgą i wysiękiem zapalnym w kanale lekarz planuje założenie na jedną wizytę czasowej wkładki dezynfekującej z gotowej pasty na bazie jodoformu. Zgodnie z opisanym mechanizmem działania, taka wkładka:
+
+A. działa wysuszająco i silnie antyseptycznie, nie drażni tkanek okołowierzchołkowych, ale jako alergen może przebarwić koronę, jeśli nie zostanie dokładnie usunięta
+B. nie ma żadnego działania antyseptycznego i pełni wyłącznie funkcję mechanicznego wypełnienia przestrzeni kanału do czasu kolejnej wizyty
+C. działa drażniąco na tkanki okołowierzchołkowe, dlatego jest przeciwwskazana w leczeniu zębów z martwą miazgą i wysiękiem zapalnym
+D. wymaga rozpuszczenia w podchlorynie sodu bezpośrednio przed wprowadzeniem do kanału, ponieważ w postaci gotowej pasty nie nadaje się do aplikacji igłą Lentulo
+E. jest pozbawiona właściwości alergizujących, dzięki czemu można ją bezpiecznie pozostawić w komorze zęba na stałe, bez konieczności usuwania przed ostatecznym wypełnieniem
+
+### ZAC17-180
+
+Oceń poprawność stwierdzeń dotyczących biologicznych metod leczenia miazgi metodą dwuseansową (stepwise excavation) oraz przebiegu leczenia metodą bezpośredniego przykrycia miazgi:
+
+1) w metodzie dwuseansowej podczas pierwszej wizyty postępowanie jest identyczne jak w metodzie jednoseansowej
+2) po co najmniej 3 miesiącach od pierwszej wizyty usuwa się całkowicie zastosowany materiał i doczyszcza dno ubytku z odwapnionej zębiny
+3) metoda dwuseansowa jest obecnie preferowana nad całkowitym usunięciem rozmiękłej zębiny z bezpośrednim przykryciem miazgi
+4) w przebiegu bezpośredniego przykrycia miazgi preparat zakłada się w miejscu obnażenia z silnym uciskiem, aby zapewnić jak najściślejszy kontakt z miazgą
+5) przy stosowaniu preparatu Biodentine do bezpośredniego przykrycia miazgi materiał należy pozostawić związany przez co najmniej 3 miesiące, dopiero potem można wykonać ostateczne wypełnienie
+
+A. 2 i 3
+B. 1 i 5
+C. 1 i 2
+D. 1, 2, 4 i 5
+E. 2, 3 i 5
+
+### ZAC17-181
+
+Nieprawidłowo podanym czasem utrzymywania wkładki jodoformowej w kanale korzeniowym przed jej ostatecznym usunięciem jest:
+
+A. 3–4 tygodnie
+B. 1 tydzień
+C. 10 dni
+D. 12 dni
+E. 2 tygodnie, górna granica przedziału
+
+### ZAC17-182
+
+Oceń poprawność stwierdzeń dotyczących wkładek dezynfekujących stosowanych w kanale korzeniowym:
+
+1) jodoform może być mieszany z nośnikiem, np. maścią alantoinową, i wprowadzany do kanału za pomocą igły Lentulo
+2) metronidazol stosowany jako wkładka do kanału ma silne działanie w stosunku do bakterii beztlenowych
+3) gotowa 10% pasta metronidazolu powinna szczelnie wypełniać kanał na okres 2–3 dni
+4) na rynku dostępne są gotowe pasty stanowiące połączenie jodoformu i wodorotlenku wapnia
+5) wkładka jodoformowa nigdy nie może zostać połączona z żadnym innym preparatem endodontycznym, ponieważ traci wówczas swoje właściwości antyseptyczne
+
+A. tylko 5
+B. 1, 2, 3 i 5
+C. 1, 3, 4 i 5
+D. 1, 2, 3 i 4
+E. 1 i 2

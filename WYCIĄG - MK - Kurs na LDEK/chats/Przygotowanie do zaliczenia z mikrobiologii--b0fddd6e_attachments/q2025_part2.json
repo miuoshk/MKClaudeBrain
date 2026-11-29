@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-164",
+      "text": "Zdolność wytwarzania lewanu z sacharozy posiada:",
+      "options": [
+        "Streptococcus salivarius",
+        "Streptococcus sanguinis",
+        "Streptococcus oralis",
+        "Streptococcus mitis",
+        "Streptococcus gordonii"
+      ],
+      "correct": "a",
+      "explanation": "Powtórka z 2019 (Q123) i 2023 (Q34) — ***S. salivarius*** produkuje **lewan** (polimer fruktozy) dzięki **fruktozylotransferazie (FTF)**. Mechanizm: sacharoza → glukoza (uwolniona) + fruktoza polimeryzowana do lewanu = matryca śluzowatych kolonii. Nisza: **grzbiet języka** (*saliva-rius*). Pułapki — wszystkie pozostałe to **grupa mitis** (Q153): **(B) S. sanguinis** — pionier zdrowej płytki, antagonista *S. mutans*. **(C) S. oralis** — komensal, kwasochwiejny. **(D) S. mitis** — bardzo podobny do *oralis*, niesklasyfikowany Lancefield (Q155). **(E) S. gordonii** — koagreguje z *Actinomyces*, ”pomost” pierwszych kolonizatorów. **Żaden z grupy mitis NIE produkuje lewanu** — to specyficzność *S. salivarius* (grupa salivarius — wraz z *S. vestibularis*). Klucz dydaktyczny: enzymy/polimery wg gatunku — **S. mutans → glukany (GTF) → próchnica**; **S. salivarius → lewan (FTF) → język**; **mitis-group → bez polimerów EPS**."
+    },
+    {
+      "id": "mju-zal-165",
+      "text": "Skrót EPS oznacza:",
+      "options": [
+        "zewnątrzkomórkowe substancje polimeryczne, które odpowiadają za stabilizację biofilmu",
+        "typ endotoksyny charakterystycznej dla pałeczek Gram-ujemnych bytujących w jamie ustnej",
+        "typ endotoksyny charakterystycznej dla ziarniaków Gram-ujemnych bytujących w jamie ustnej",
+        "egzotoksynę produkowaną przez Porphyromonas gingivalis",
+        "rodzaj adhezyn występujących u grzybów z rodzaju Candida"
+      ],
+      "correct": "a",
+      "explanation": "**EPS** = ***Extracellular Polymeric Substances*** — zewnątrzkomórkowe substancje polimeryczne stanowiące **matrycę biofilmu** (Q101/2019). Skład: **(1)** polisacharydy (glukany, lewany, alginiany — najliczniejsze), **(2)** białka (adhezyny, enzymy), **(3)** eDNA (zewnątrzkomórkowe DNA z lizowanych komórek), **(4)** lipidy, **(5)** woda (do 97% objętości). Funkcje: ”cement” strukturalny, ochrona przed antybiotykami i fagocytozą, retencja substratów, gradient chemiczny. Pułapki: **(B, C) endotoksyna** — to **LPS/LOS** (Q159), nie EPS; pomylenie skrótów. **(D) egzotoksyna P. gingivalis** — to **gingipainy** (Q119/2019). **(E) adhezyny Candida** — to **Hwp1, Als (Agglutinin-like sequence)**, nie EPS. Klucz mnemoniczny: **EPS = matryca biofilmu** = polisacharydy + białka + eDNA."
+    },
+    {
+      "id": "mju-zal-166",
+      "text": "Kwas sialowy powierzchni komórek nabłonka może być usunięty przez:",
+      "options": [
+        "neuraminidazę",
+        "mutazę",
+        "amylazę",
+        "trypsynę",
+        "proteazę"
+      ],
+      "correct": "a",
+      "explanation": "**Neuraminidaza** (sialidaza, NAM) = enzym hydrolizujący wiązanie α-glikozydowe **kwasu sialowego** (kwas N-acetyloneuraminowy, NeuAc) z glikoprotein/glikolipidów powierzchni komórek. Klinicznie znaczenie: **(1)** wirus grypy ma **neuraminidazę (N)** w otoczce — uwalnia nowe wiriony od komórki (cel oseltamiwiru/Tamiflu). **(2)** ***S. pneumoniae*** wydziela NAM → ekspozycja receptorów dla adhezji. **(3)** ***S. oralis*** i ***S. mitis*** wytwarzają NAM (Q24/2025-Q174) → odsłaniają **galaktozę** rozpoznawaną przez *Actinomyces*, *Eikenella*, *Prevotella*. Pułapki: **(B) mutaza** — enzym izomeryzujący (np. fosfoglukomutaza); nic wspólnego z sialowem. **(C) amylaza** — hydroliza skrobi (α-1,4-glikozydowe); inny substrat. **(D) trypsyna** — proteaza serynowa rozkładająca wiązania peptydowe (białka); nie cukry. **(E) proteaza** — ogólnie rozkłada białka, nie sjalowe. Klucz: neuraminidaza ↔ kwas sialowy; jeden enzym, jedna funkcja."
+    },
+    {
+      "id": "mju-zal-167",
+      "text": "Na wzrost kolonii i aktywności Porphyromonas gingivalis ma wpływ:",
+      "options": [
+        "wzrost pH",
+        "wzrost temperatury",
+        "spadek pH",
+        "spadek temperatury",
+        "dostępność CO2"
+      ],
+      "correct": "a",
+      "explanation": "***P. gingivalis*** jest **asacharolityczna** — energetycznie zależna od proteolizy białek do peptydów + amoniaku → **podnosi pH środowiska do alkalicznego** (7,5-8). Stąd preferuje **wzrost pH** (Q119/2019, Q23/2023). Klinicznie: w kieszonkach okołozębowych pH wzrasta z 7,2 (zdrowie) do ~7,9 (zaawansowane periodontitis) — dokładnie środowisko *P. gingivalis*. Mechanizm: **gingipainy Rgp/Kgp** (proteazy cysteinowe) rozkładają białka GCF, kolagen, hemoglobinę → uwolnione peptydy + Fe (z heminy) + alkaliczne produkty fermentacji aminokwasów (kadawerina, putrescyna, amoniak). Pułapki: **(C) spadek pH** — to środowisko próchnicowe (*S. mutans*, *Lactobacillus* — pH 4,5-5,5); *P. gingivalis* tam nie rośnie. **(B, D) temperatura** — *P. gingivalis* jest mezofilna jak większość ludzkich patogenów (37°C). **(E) CO2** — *P. gingivalis* to **bezwzględny beztlenowiec**, nie kapnofil; CO2 nie pomaga (i nawet nie tlen)."
+    },
+    {
+      "id": "mju-zal-168",
+      "text": "Drobnoustroje zdolne do rozkładu kwasu mlekowego do słabszych kwasów w płytce nazębnej to:",
+      "options": [
+        "Streptococcus sanguinis",
+        "Streptococcus mitis",
+        "Veillonella spp.",
+        "Neisseria spp.",
+        "Enterococcus spp."
+      ],
+      "correct": "c",
+      "explanation": "Powtórka z 2019 (Q138), 2022 (Q66) i 2023 (Q19) — ***Veillonella spp.*** to **”uliczny śmieciarz”** jamy ustnej, fermentuje **kwas mlekowy** (z *S. mutans*, *Lactobacillus*) do **słabszych kwasów: octowego i propionowego** + CO2 + H2. Mechanizm: szlak metylomalonyl-CoA / sukcynian. Klinicznie: **funkcja potencjalnie ANTYKARIOGENNA** — redukuje silny demineralizator (mlekowy, pKa 3,86) do słabszych (octowy 4,76, propionowy 4,87). Stąd *Veillonella* w zdrowej płytce w obfitości to dobry znak. Pułapki: **(A, B) S. sanguinis, S. mitis** — paciorkowce zieleniące, **produkują** kwasy (homolaktyczna fermentacja), nie rozkładają. **(D) Neisseria spp.** — komensale (Q114/2019), nie rozkładają mlekowego. **(E) Enterococcus spp.** — komensale jelitowe (Q105/2019), w jamie ustnej minimalna rola, nie rozkładają mlekowego. Klucz: *Veillonella = lactate → acetate + propionate*, jedyna w jamie ustnej z tą funkcją."
+    },
+    {
+      "id": "mju-zal-169",
+      "text": "Podwyższone ryzyko rozwoju zapalenia przyzębia wiąże się bezpośrednio ze zwiększoną ilością izolowanych z płytki nazębnej:",
+      "options": [
+        "Bacteroides i Porphyromonas",
+        "Porphyromonas i Prevotella",
+        "Bacteroides, Porphyromonas i Prevotella",
+        "Porphyromonas i Fusobacterium",
+        "Bacteroides, Porphyromonas i Fusobacterium"
+      ],
+      "correct": "b",
+      "explanation": "**Najsilniejsza korelacja z periodontitis**: ***Porphyromonas gingivalis*** (Q19/2019, czerwony kompleks — Q163) + ***Prevotella intermedia*** (Q18/2019, pomarańczowy kompleks). Stąd **B**. **Klasyczny duet diagnostyczny** w mikrobiologii zaawansowanego periodontitis. **Bacteroides** (różne gatunki) — historycznie kompletny rodzaj obejmował *Porphyromonas* i *Prevotella*, ale **w 1988 r. taksonomicznie wyodrębniono**: ***Bacteroides*** jelitowe (jelito grube), ***Porphyromonas*** (jama ustna, pigmentowane), ***Prevotella*** (jama ustna, niepigmentowane). Stąd w pytaniu *Bacteroides* (A, C, E) to **stara nazwa** — niepoprawne dla periodontologii. **(D) Fusobacterium** — *bridge organism* (kompleks pomarańczowy/zielony), wspomaga ale nie jest centralnym czynnikiem ryzyka jak *P. gingivalis* + *P. intermedia*. Klucz: zaawansowane periodontitis = *Porphyromonas* + *Prevotella*."
+    },
+    {
+      "id": "mju-zal-170",
+      "text": "Pojęcie kryptotypu odnosi się do:",
+      "options": [
+        "epitopu na komórce, który ujawnia się po usunięciu komórki",
+        "epitopu dostępnego w strukturze antygenu, ujawniającego się dopiero po zmianie jego konformacji",
+        "przeciwciała skierowanego przeciw własnym tkankom",
+        "epitopu ulegającego wiązaniu przez komórki nowotworowe",
+        "wszystkie odpowiedzi są prawidłowe"
+      ],
+      "correct": "b",
+      "explanation": "**Kryptotyp** (*cryptotope*, kryptotop) = **”ukryty epitop”** — fragment antygenu **niedostępny** dla przeciwciała w natywnej konformacji białka, **odsłonięty po denaturacji, proteolizie lub zmianie konformacji** (np. po związaniu ligandu, kwasie, ogrzewaniu). Klinicznie ważne: niektóre choroby autoimmunologiczne wynikają z odsłonięcia kryptotypów — np. **toczeń (SLE)**: martwica → uwolnienie wewnątrzkomórkowych antygenów (DNA, nukleoproteiny) → autoprzeciwciała przeciw ”nowym” epitopom. Pułapki: **(A) epitop po usunięciu komórki** — to nieprecyzyjna definicja, ale brzmi podobnie (mała różnica niuansowa). **(C) przeciwciała przeciw własnym tkankom** — to **autoprzeciwciała**, nie kryptotyp (kryptotyp to *epitop*, nie przeciwciało). **(D) epitop nowotworowy (TAA)** — to *Tumor-Associated Antigen*, też inne pojęcie. **(E) wszystkie** — pułapka *„wszystkie powyższe"* (Q11/2019 - regular trap)."
+    },
+    {
+      "id": "mju-zal-171",
+      "text": "W ciążowym zaawansowanym zapaleniu przyzębia znaczącą rolę pełnią:",
+      "options": [
+        "Porphyromonas gingivalis w III trymestrze ciąży",
+        "Porphyromonas gingivalis w II trymestrze ciąży",
+        "Prevotella intermedia w III trymestrze ciąży",
+        "Prevotella intermedia w II trymestrze ciąży",
+        "Candida w III trymestrze ciąży"
+      ],
+      "correct": "d",
+      "explanation": "**Ciążowe zapalenie przyzębia** = ***Prevotella intermedia*** + **II trymestr** (Q22/2023, Q58/2022, Q118/2019). Mechanizm: skok **estradiolu i progesteronu** w **II trymestrze** (najwyższe stężenia ~14-20 tydzień) → *P. intermedia* wykorzystuje hormony jako *„zamiennik menadionu"* (witaminy K) w metabolizmie → wybuchowy wzrost (10-55x baseline) → **gingivitis gravidarum** / **epulis ciążowy**. Pułapki — kombinacje patogen × trymestr: **(A, B) P. gingivalis** — przewlekłe periodontitis dorosłych, **niezhormonozależne**; nie zmienia się znacząco w ciąży. **(C) P. intermedia III trymestr** — niuans! Pik jest w II, w III stabilizacja lub spadek; częsta pułapka. **(E) Candida III trymestr** — kandydoza pochwy (II, III trymestr) jest powszechna, ale nie periodontitis. Klucz mnemoniczny: **P. intermedia + II trymestr + menadion-mimicry = ciążowy gingivitis**."
+    },
+    {
+      "id": "mju-zal-172",
+      "text": "Korreceptor HIV to:",
+      "options": [
+        "CCR8",
+        "CCR5",
+        "CXCR8",
+        "CXCR2",
+        "CXCR1"
+      ],
+      "correct": "b",
+      "explanation": "**HIV (Human Immunodeficiency Virus)** wchodzi do limfocytów T CD4+ i makrofagów przez **dwustopniowy proces**: **(1) wiązanie podstawowe** do **CD4** (główny receptor) → konformacja gp120, **(2) wiązanie z korreceptorem** = ***CCR5*** (na makrofagach, monocytach, limfocytach T pamięci) lub ***CXCR4*** (na limfocytach T naiwnych). Stąd HIV dzieli się na: **R5-tropowe** (wczesna infekcja, CCR5) i **X4-tropowe** (faza późna, CXCR4). Klinicznie: ***mutacja CCR5-Δ32*** (delecja 32pz, frekwencja ~10% u białych Europejczyków) → homozygoty są **odporne na HIV-1**! Stąd kierunek terapeutyczny: **maraviroc** (antagonista CCR5) i CCR5 KO transplantacja (Berlin Patient, London Patient — wyleczone z HIV przez przeszczep CCR5-Δ32 szpiku). Pułapki: **(A) CCR8** — ekspresja w Th2, eozynofile; niezwiązany z HIV. **(C, D, E) CXCR8/2/1** — inne receptory chemokin (IL-8 receptor, etc.). Klucz: HIV = CD4 + CCR5/CXCR4."
+    },
+    {
+      "id": "mju-zal-173",
+      "text": "Które z poniższych komórek wykazują jednoetapową adsorpcję wirusową?",
+      "options": [
+        "neutrofile",
+        "makrofagi",
+        "erytrocyty",
+        "limfocyty T",
+        "komórki nabłonka"
+      ],
+      "correct": "c",
+      "explanation": "**Adsorpcja jednoetapowa** = wirus wiąże się od razu z **jednym receptorem** bez aktywnego sygnału z komórki gospodarza. Klasyczny model: **erytrocyty** + wirus grypy (*Influenza A*). Mechanizm: **HA (hemaglutynina)** wirusa wiąże się z **kwasem sialowym** powierzchni erytrocytu → aglutynacja widoczna gołym okiem (test HA — diagnostyka). Erytrocyt nie ma jądra → nie wspiera replikacji → wirion ”utknie” na powierzchni jako klasyczny model in vitro. Pułapki: **(A, B, D, E) komórki jądrowe** — adsorpcja **dwuetapowa lub wieloetapowa**: receptor podstawowy + korreceptor → sygnalizacja → fuzja błon → internalizacja. Przykłady: **HIV** (Q172) — CD4 + CCR5/CXCR4 (limfocyty, makrofagi). **Adenowirusy** — receptor CAR + integryny αvβ3/5. **Rinowirusy** — ICAM-1. Wszystkie wymagają **sygnalizacji od komórki**. Klucz dydaktyczny: erytrocyty = ”martwa” adsorpcja jednostopniowa = model HA testowania."
+    },
+    {
+      "id": "mju-zal-174",
+      "text": "Neuraminidaza wytwarzana przez Streptococcus oralis i Streptococcus mitis typu 1 uwalnia ligand galaktozylowy rozpoznawany przez:",
+      "options": [
+        "Actinomyces spp.",
+        "Eikenella corrodens",
+        "Prevotella intermedia",
+        "wszystkie odpowiedzi są prawidłowe",
+        "wszystkie odpowiedzi są nieprawidłowe"
+      ],
+      "correct": "d",
+      "explanation": "**Sukcesja mikrobiologiczna w biofilmie**: pierwsi kolonizatorzy (Q37/2025-Q187 — paciorkowce grupy mitis) wytwarzają **neuraminidazy (sialidazy)** → odcinają kwas sialowy z osłonki nabytej → **odsłaniają receptory galaktozylowe** (β-Gal). Te receptory są rozpoznawane przez **późniejsze kolonizatory** posiadające specyficzne adhezyny galaktozowe: **(A) Actinomyces spp.** — fimbrie typu 2 wiążące β-Gal (adhezja do nabłonka i odsłoniętej osłonki). **(B) Eikenella corrodens** — lektyna galaktozospecyficzna. **(C) Prevotella intermedia** — adhezyny do galaktozy + niska wymaganość hormonalna (Q171). Wszystkie trzy korzystają z ”przygotowania terenu” przez paciorkowce → **D = wszystkie prawidłowe**. Klucz dydaktyczny: **sukcesja biofilmu jest enzymatycznie kierowana** — neuraminidaza usuwa sialowe → galaktoza odsłonięta → późni kolonizatorzy mają receptor. Mechanizm ekologicznej sukcesji."
+    },
+    {
+      "id": "mju-zal-175",
+      "text": "Ksylitol w diecie redukuje próchnicogenny potencjał płytki nazębnej, ponieważ:",
+      "options": [
+        "jest aktywnie metabolizowany przez S. mutans do kwasów słabych",
+        "nie jest metabolizowany przez bakterie płytki nazębnej",
+        "hamuje wydzielanie śliny u pacjenta",
+        "system fruktozylotransferazy transportuje ksylitol do wnętrza komórki Streptococcus sobrinus, gdzie podlega fosforylacji, defosforylacji i wydaleniu",
+        "odpowiedzi B i D są prawidłowe"
+      ],
+      "correct": "e",
+      "explanation": "**Ksylitol** = poliol pięciowęglowy (C5H12O5) — substancja słodząca o aktywnym **mechanizmie antykariogennym** (Q80/2022), nie tylko pasywnym jak sorbitol. **Dwa mechanizmy w jednym** (stąd E): **(B) NIEFERMENTOWALNY** przez *S. mutans* i *Lactobacillus* — brak produkcji kwasów. **(D) *Futile cycle* w *S. sobrinus***: bakteria transportuje ksylitol systemem PEP-PTS fruktozylotransferazy → fosforyluje do ksylitol-5-fosforanu → ten związek **toksyczny dla bakterii** (interferuje z glikolizą) → bakteria musi go defosforylować i wydalić → **strata ATP** → osłabienie populacji. Stąd ksylitol nie tylko ”nie karmi" próchnicy (jak sorbitol), ale **aktywnie ją osłabia**. Pułapki: **(A)** *aktywnie metabolizowany* — odwrócenie; ksylitol NIE jest metabolizowany. **(C)** *hamuje ślinę* — odwrócenie; ksylitol pobudza wydzielanie śliny (efekt mechaniczny + smakowy). Klucz: ksylitol = ”pasożytuje na patogenie” + niefermentowalny — kombinacja idealna."
+    }
+  ]
+}

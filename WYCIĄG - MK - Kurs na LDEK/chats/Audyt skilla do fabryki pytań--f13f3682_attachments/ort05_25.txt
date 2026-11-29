@@ -1,0 +1,806 @@
+ID: ORT05-001
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zgryzu krzyżowego całkowitego:
+
+1) charakteryzuje go zachodzenie połowy łuku zębowego dolnego na górny
+2) rozpoznanie przyjmuje się także przy różnicy jednego zęba siecznego
+3) w rysach twarzy widać uwypuklenie wargi dolnej po stronie wady
+4) droga interokluzyjna zwykle wykazuje boczne odchylenie
+5) wada powstaje na tle dysproporcji w szerokości łuków zębowych
+
+A. 1, 2, 3 i 4
+B. 1, 2, 4 i 5
+C. 2, 3, 4 i 5
+D. żadne z wymienionych
+E. wszystkie wymienione
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wszystkie wymienione cechy są prawdziwe. Zgryz krzyżowy całkowity to zachodzenie **połowy łuku dolnego** na górny, a rozpoznanie utrzymuje się także przy zmniejszeniu lub zwiększeniu liczby objętych zębów o **jeden ząb sieczny**. W rysach twarzy widać uwypuklenie wargi dolnej i zapadnięcie górnej **po stronie wady**, a droga interokluzyjna od szpary spoczynkowej do zwarcia centralnego wykazuje **boczne odchylenie**. Podłożem jest dysproporcja szerokości łuków — za wąski łuk górny, za szeroki dolny albo oba naraz. Częste żucie jednostronne z czasem pogłębia wadę i może doprowadzić do bocznego przesunięcia żuchwy.
+
+PROJEKT:
+encja: zgryz krzyżowy całkowity
+prawda: 1, 2, 3, 4, 5
+dowód: [6.1] Zgryz krzyżowy całkowity charakteryzuje zachodzenie połowy łuku zębowego
+A: mutacja=usunięcie pozycji 5 | kotwica=cztery prawdziwe cechy kliniczne | granica=pomija etiologię dysproporcji łuków
+B: mutacja=usunięcie pozycji 3 | kotwica=cztery prawdziwe cechy | granica=pomija zmianę w rysach twarzy
+C: mutacja=usunięcie pozycji 1 | kotwica=cztery prawdziwe cechy | granica=pomija definicję zwarciową wady
+D: mutacja=usunięcie wszystkich pozycji | kotwica=skrajność bywa kluczem | granica=wszystkie cechy są prawdziwe
+E: KLUCZ
+
+---
+
+ID: ORT05-002
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących bocznego czynnościowego przesunięcia żuchwy:
+
+1) test czynnościowy wypada dodatnio
+2) śródustnie występuje zgryz krzyżowy całkowity ze znacznym przesunięciem linii pośrodkowej
+3) przyczyną jest asymetryczny przerost trzonu i gałęzi żuchwy
+4) po ustawieniu żuchwy w linii pośrodkowej rysy twarzy ulegają pogorszeniu
+5) bródka jest przesunięta w stronę przeciwną do wady
+
+A. 1 i 2
+B. 1, 2, 4 i 5
+C. żadne z wymienionych
+D. 3 i 4
+E. 1 i 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W postaci **czynnościowej** test wypada **dodatnio**: podczas poleconego ruchu ustawienia żuchwy w linii pośrodkowej **poprawiają się** rysy twarzy i warunki zgryzowe, bo uzyskuje się prawidłową relację podstaw szczękowych. Śródustnie widoczny jest zgryz krzyżowy całkowity ze znacznym przesunięciem linii pośrodkowej, a bródka przesuwa się **w stronę wady**, nie przeciwną. Asymetryczny przerost trzonu i gałęzi cechuje natomiast **laterogenię**, czyli postać morfologiczną — tam test wypada ujemnie, ponieważ pacjent musi wysunąć żuchwę, co pogarsza zarówno rysy, jak i stosunki zgryzowe.
+
+PROJEKT:
+encja: boczne czynnościowe przesunięcie żuchwy
+prawda: 1, 2
+fałsz: 3 — asymetryczny przerost cechuje laterogenię, czyli postać morfologiczną; 4 — po ustawieniu w linii pośrodkowej rysy twarzy poprawiają się; 5 — bródka jest przesunięta w stronę wady
+dowód: [6.1] Dodatni test czynnościowy pomaga w różnicowaniu tej nieprawidłowości
+B: mutacja=dodanie pozycji 4, 5 | kotwica=zachowuje obie prawdziwe pozycje | granica=oba kierunki są odwrócone
+C: mutacja=usunięcie pozycji 1, 2 | kotwica=skrajność bywa kluczem | granica=dwie pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1, 2 na 3, 4 | kotwica=opisują postać morfologiczną | granica=pytanie dotyczy postaci czynnościowej
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje prawdziwy wynik testu | granica=przerost cechuje laterogenię
+
+---
+
+ID: ORT05-003
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zgryz przewieszony ogranicza doprzednie i doboczne ruchy podczas żucia, ponieważ:
+
+A. zęby boczne górne kontaktują stroną podniebienną ze ścianą przedsionkową zębów dolnych
+B. zęby dolne zachodzą stroną policzkową na zęby górne
+C. dochodzi do znacznego rozchylenia podstaw szczęk
+D. nagryz pionowy zębów siecznych jest zwiększony
+E. linia pośrodkowa zębów siecznych ulega przesunięciu
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W zgryzie przewieszonym zęby boczne **górne** kontaktują się stroną **podniebienną** ze ścianą przedsionkową zębów dolnych — ten zamek uniemożliwia swobodny ruch i dodatkowo **hamuje wzrost części zębodołowej żuchwy**. Wada powstaje na skutek poszerzenia górnego łuku, zwężenia dolnego albo obu tych zmian naraz. Wariant o zachodzeniu zębów dolnych na górne opisuje sytuację **odwrotną**, czyli zgryz krzyżowy. Rozchylenie podstaw szczęk cechuje zgryz otwarty całkowity, a zwiększony nagryz pionowy — zgryzy głębokie, w których ograniczone są ruchy **doprzednie**, ale nie doboczne.
+
+PROJEKT:
+encja: mechanizm ograniczenia ruchów w zgryzie przewieszonym
+dowód: [6.1] które stroną podniebienną kontaktują się ze ścianą przedsionkową zębów
+A: KLUCZ
+B: mutacja=kierunek zachodzenia | kotwica=lustrzany opis, ta sama płaszczyzna | granica=to definicja zgryzu krzyżowego
+C: mutacja=jednostka | kotwica=rozchylenie podstaw ogranicza kontakty | granica=cechuje zgryz otwarty całkowity
+D: mutacja=jednostka | kotwica=zwiększony nagryz też ogranicza ruchy | granica=cechuje zgryzy głębokie, ruchy doprzednie
+E: mutacja=objaw | kotwica=przesunięcie linii to realny objaw wad poprzecznych | granica=dotyczy zgryzów krzyżowych
+
+---
+
+ID: ORT05-004
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dziewczynka 11 lat: śródustnie zgryz krzyżowy całkowity ze znacznym przesunięciem linii pośrodkowej, w rysach twarzy przesunięcie bródki, wyraźne wydłużenie trzonu i rozwarcie kąta żuchwy po stronie przeciwnej do zgryzu krzyżowego, test czynnościowy ujemny. Rozpoznaniem jest:
+
+A. boczne czynnościowe przesunięcie żuchwy
+B. zgryz krzyżowy częściowy boczny obustronny
+C. laterogenia w postaci przerostowej
+D. zgryz przewieszony jednostronny
+E. zgryz krzyżowy całkowity powstały na tle dysproporcji szerokości łuków zębowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rozstrzyga zestawienie trzech elementów: **ujemny test czynnościowy**, **wydłużenie trzonu i rozwarcie kąta żuchwy po stronie przeciwnej** oraz nasilony zgryz krzyżowy całkowity. To obraz **laterogenii przerostowej**, czyli postaci morfologicznej — test wypada ujemnie, bo pacjent musi wysunąć żuchwę, co pogarsza i rysy, i stosunki zgryzowe. W postaci czynnościowej test byłby **dodatni**, a budowa żuchwy pozostawałaby bez zmian. Po stronie przeciwnej do zgryzu krzyżowego czasem występuje dodatkowo zgryz przewieszony. Zgryz krzyżowy częściowy boczny nie daje przesunięcia linii pośrodkowej ani zmian w rysach twarzy.
+
+PROJEKT:
+encja: laterogenia przerostowa
+dowód: [6.1] Test czynnościowy wypada ujemnie, ponieważ pacjent, aby ustawić żuchwę
+A: mutacja=postać wady | kotwica=ten sam obraz śródustny | granica=test czynnościowy byłby dodatni
+B: mutacja=postać wady | kotwica=również należy do wad poprzecznych | granica=nie przesuwa linii pośrodkowej
+C: KLUCZ
+D: mutacja=jednostka | kotwica=bywa powikłaniem laterogenii po stronie przeciwnej | granica=to objaw towarzyszący, nie rozpoznanie
+E: mutacja=poziom rozpoznania | kotwica=poprawnie opisuje obraz śródustny | granica=pomija asymetrię budowy żuchwy
+
+---
+
+ID: ORT05-005
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który odsetek odpowiada udziałowi wad dotylnych wśród wszystkich wad zgryzu?
+
+A. około 9%
+B. około 12–14%
+C. około 25%
+D. około 45%
+E. około 70%
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wady dotylne należą do **najczęstszych** i stanowią około **45%** wszystkich wad zgryzu. Wartość 12–14% odpowiada grupie zgryzów **krzyżowych**, a około 9% — wadom **doprzednim**; oba warianty przenoszą prawdziwe odsetki na inne grupy, co czyni je najsilniejszymi pułapkami. Przedział 50–70% opisuje natomiast **częstość występowania wad zgryzu w całej populacji**, a nie udział jednej grupy — po uwzględnieniu nieprawidłowości zębowych wymagających leczenia liczba ta może wzrosnąć do 80%.
+
+PROJEKT:
+encja: udział wad dotylnych wśród wad zgryzu
+dowód: [6.2] Wady dotylne należą do najczęściej występujących – stanowią około 45%
+A: mutacja=grupa wad | kotwica=prawdziwy odsetek, ale wad doprzednich | granica=9% dotyczy przodozgryzów
+B: mutacja=grupa wad | kotwica=prawdziwy odsetek, ale zgryzów krzyżowych | granica=12–14% dotyczy wad poprzecznych
+C: mutacja=wartość | kotwica=sąsiad numeryczny poniżej klucza | granica=źródło podaje około 45%
+D: KLUCZ
+E: mutacja=poziom odniesienia | kotwica=prawdziwy zakres, ale częstości w populacji | granica=50–70% dotyczy wszystkich wad łącznie
+
+---
+
+ID: ORT05-006
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących tyłozgryzu częściowego:
+
+1) zęby trzonowe ustawione są w II klasie Angle'a
+2) trójki ustawione są w I klasie kłowej
+3) odległość między pierwszymi trzonowcami dolnymi a zębami siecznymi jest zwiększona
+4) nagryz poziomy zmniejsza się przy wychyleniu zębów siecznych górnych
+5) w rysach twarzy obserwuje się wygładzenie bruzdy wargowo-bródkowej
+
+A. tylko 1
+B. 2, 3 i 4
+C. żadne z wymienionych
+D. 4 i 5
+E. tylko 2
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wszystkie pozycje są fałszywe. W tyłozgryzie **częściowym** zęby trzonowe ustawione są w **I klasie** Angle'a, a trójki w **II klasie kłowej** — dokładnie odwrotnie, niż podano. Odległość między pierwszymi trzonowcami dolnymi a zębami siecznymi jest **zmniejszona** wskutek zahamowania doprzedniego wzrostu części zębodołowej żuchwy. Nagryz poziomy **zwiększa się** przy wychyleniu zębów siecznych górnych, a zmniejsza przy ich przechyleniu. W rysach twarzy bruzda wargowo-bródkowa ulega **pogłębieniu**, a nie wygładzeniu — wygładzenie cechuje wady doprzednie.
+
+PROJEKT:
+encja: tyłozgryz częściowy
+prawda: żadne
+fałsz: 1 — trzonowce są w I klasie Angle'a; 2 — trójki są w II klasie kłowej; 3 — odległość jest zmniejszona; 4 — nagryz poziomy zwiększa się przy wychyleniu; 5 — bruzda wargowo-bródkowa ulega pogłębieniu
+dowód: [6.2] Zęby trzonowe ustawione są w I klasie Angle'a, a trójki w II klasie
+A: mutacja=dodanie pozycji 1 | kotwica=II klasa kojarzy się z wadami dotylnymi | granica=w postaci częściowej to I klasa
+B: mutacja=dodanie pozycji 2, 3, 4 | kotwica=komplet cech brzmi wiarygodnie | granica=wszystkie trzy są odwrócone
+D: mutacja=dodanie pozycji 4, 5 | kotwica=oba opisy dotyczą realnych cech | granica=oba kierunki są odwrócone
+E: mutacja=dodanie pozycji 2 | kotwica=I klasa kłowa brzmi jak norma | granica=trójki są w II klasie kłowej
+
+---
+
+ID: ORT05-007
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena tyłozgryzu rzekomego jest prawidłowa?
+
+A. powstaje na tle zahamowania doprzedniego wzrostu żuchwy
+B. powstaje na tle zwiększonego doprzedniego wzrostu szczęki, o czym świadczy zwiększenie kąta SNA
+C. cechuje go zmniejszenie kąta SNA na teleradiogramie
+D. występuje w nim zawsze III klasa Angle'a
+E. w rysach twarzy obserwuje się zapadnięcie wargi górnej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Tyłozgryz rzekomy wiąże się ze **zwiększonym doprzednim wzrostem szczęki** w stosunku do mózgowej części czaszki, czego wyrazem jest **zwiększenie kąta SNA** (kąta twarzowego F według Schwarza). Dolny łuk jest więc tylko **rzekomo** cofnięty — w relacji do wysuniętej szczęki. Występuje I lub II klasa Angle'a, a trójki ustawione są w II klasie kłowej. W rysach twarzy widać **wysuniętą** wargę górną i jej okolicę. Zmniejszenie kąta SNA oraz zapadnięcie wargi górnej cechują natomiast **przodozgryz rzekomy**, czyli lustrzane odbicie tej wady.
+
+PROJEKT:
+encja: tyłozgryz rzekomy
+dowód: [6.2] ze zwiększonym doprzednim wzrostem szczęki w stosunku do mózgowej
+A: mutacja=struktura | kotwica=zahamowanie wzrostu żuchwy daje wadę dotylną | granica=to mechanizm retrogenii
+B: KLUCZ
+C: mutacja=kierunek zmiany kąta | kotwica=zachowuje właściwy parametr | granica=zmniejszenie SNA cechuje przodozgryz rzekomy
+D: mutacja=klasa | kotwica=klasa Angle'a jest kryterium rozpoznania | granica=występuje I lub II klasa
+E: mutacja=rysy twarzy | kotwica=prawdziwy objaw, ale przodozgryzu rzekomego | granica=tu warga górna jest wysunięta
+
+---
+
+ID: ORT05-008
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących retrogenii:
+
+1) trzon żuchwy jest skrócony i przegięty ku dołowi
+2) guzowatość bródkowa nie jest wykształcona
+3) test czynnościowy wypada ujemnie
+4) w rysach twarzy obserwuje się skrócenie dolnego odcinka twarzy
+5) kąt żuchwy jest powiększony
+
+A. 1, 3 i 4
+B. 2 i 4
+C. 1 i 3
+D. 1, 2, 4 i 5
+E. 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Retrogenia, czyli tyłożuchwie **morfologiczne**, cechuje się skróconym trzonem żuchwy **przegiętym ku dołowi**, wyraźnym zagłębieniem w dolnym brzegu tuż przed **powiększonym kątem**, skróconą gałęzią i **niewykształconą guzowatością bródkową**. Test czynnościowy wypada **ujemnie**, bo podczas ruchu wysuwania zgryz znacznie się otwiera i pogarszają się zarówno rysy twarzy, jak i warunki wewnątrzustne. W rysach twarzy dolny odcinek ulega **wydłużeniu**, a nie skróceniu — skrócenie odcinka szczękowego cechuje zgryzy głębokie. Wada nasila się po przebytej krzywicy, a drugim tłem przyczynowym są artropatie stawów skroniowo-żuchwowych.
+
+PROJEKT:
+encja: retrogenia
+prawda: 1, 3
+fałsz: 2 — guzowatość bródkowa nie jest wykształcona, więc pozycja jest prawdziwa w treści, lecz zestaw jej nie obejmuje; 4 — dolny odcinek twarzy ulega wydłużeniu; 5 — kąt żuchwy jest powiększony, co również jest prawdą poza zestawem
+dowód: [6.2] Skrócony trzon żuchwy jest przegięty ku dołowi. Wyczuwa się wyraźne
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje prawdziwą pozycję o trzonie | granica=dolny odcinek twarzy się wydłuża
+B: mutacja=podmiana pozycji 1, 3 na 2, 4 | kotwica=guzowatość opisana zgodnie ze źródłem | granica=zestaw pomija trzon i test czynnościowy
+C: KLUCZ
+D: mutacja=podmiana pozycji 3 na 2, 4, 5 | kotwica=zachowuje prawdziwą pozycję o trzonie | granica=pomija wynik testu czynnościowego
+E: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje prawdziwy wynik testu | granica=dolny odcinek twarzy się wydłuża
+
+---
+
+ID: ORT05-009
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących przodozgryzu częściowego:
+
+1) powstaje na tle zwiększenia doprzedniego wzrostu przedniej części zębodołowej żuchwy
+2) występuje ujemny nagryz poziomy
+3) zęby trzonowe ustawione są w I klasie Angle'a
+4) zęby trzecie ustawione są w II klasie kłowej
+5) odległość między pierwszymi trzonowcami dolnymi a zębami siecznymi jest zwiększona
+
+A. 1, 2, 4 i 5
+B. tylko 2
+C. 1, 3 i 5
+D. 1, 2, 3 i 4
+E. 1, 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Przodozgryz częściowy powstaje na tle **zwiększonego doprzedniego wzrostu** przedniej części zębodołowej żuchwy, przez co dolne zęby przednie ustawiają się przed górnymi i pojawia się **ujemny nagryz poziomy**. Zęby trzonowe pozostają w **I klasie** Angle'a — to właśnie odróżnia postać częściową od całkowitej — a odległość między pierwszymi trzonowcami dolnymi a siecznymi jest **zwiększona**, czyli odwrotnie niż w tyłozgryzie częściowym. Fałszywe jest ustawienie trójek: w przodozgryzie częściowym są one w **III klasie kłowej**, a nie w II, która cechuje wady dotylne.
+
+PROJEKT:
+encja: przodozgryz częściowy
+prawda: 1, 2, 3, 5
+fałsz: 4 — trójki ustawione są w III klasie kłowej, II klasa cechuje wady dotylne
+dowód: [6.3] Zęby trzonowe ustawione są w I klasie Angle'a, a zęby trzecie w III
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=trójki są w III klasie kłowej
+B: mutacja=usunięcie pozycji 1, 3, 5 | kotwica=ujemny nagryz to cecha rozpoznawcza | granica=pomija trzy prawdziwe pozycje
+C: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija ujemny nagryz poziomy
+D: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=trójki są w III klasie kłowej
+E: KLUCZ
+
+---
+
+ID: ORT05-010
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Szpara pozioma między zębami siecznymi, przy której upośledzeniu funkcji żucia towarzyszy seplenienie, przekracza:
+
+A. 3 mm
+B. 5 mm
+C. 9 mm
+D. 7 mm
+E. 12 mm, co odpowiada granicy kwalifikacji do leczenia chirurgiczno-ortopedycznego
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W przypadkach dużej, ponad **7-milimetrowej** szpary poziomej między zębami siecznymi upośledzeniu funkcji żucia towarzyszy **seplenienie**. Wartość ta ma znaczenie praktyczne, bo wyznacza próg, powyżej którego wada przestaje być wyłącznie problemem morfologicznym i zaczyna zaburzać dwie funkcje naraz. W całej grupie wad dotylnych obserwuje się ponadto przewagę **mięśni cofających** nad wysuwającymi oraz hipotonię mięśni warg przy wychyleniu górnych siecznych. Rozbudowany wariant dokłada do liczby kryterium kwalifikacyjne, którego źródło nie podaje.
+
+PROJEKT:
+encja: próg szpary poziomej wywołującej seplenienie
+dowód: [6.2] W przypadkach dużej, ponad 7-milimetrowej szpary poziomej między zębami
+A: mutacja=wartość | kotwica=próg mieszczący się w normie wad dotylnych | granica=źródło podaje ponad 7 mm
+B: mutacja=wartość | kotwica=sąsiad numeryczny poniżej klucza | granica=źródło podaje ponad 7 mm
+C: mutacja=wartość | kotwica=sąsiad numeryczny powyżej klucza | granica=źródło podaje ponad 7 mm
+D: KLUCZ
+E: mutacja=wartość i kryterium | kotwica=wartość skrajna z dopisanym wskazaniem | granica=źródło nie podaje progu chirurgicznego
+
+---
+
+ID: ORT05-011
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących progenii:
+
+1) jest wadą nabytą, powstałą po przebytej krzywicy
+2) obserwuje się wydłużenie trzonu i powiększenie kąta żuchwy
+3) test cofania żuchwy wypada dodatnio
+4) w rysach twarzy widoczne jest zapadnięcie wargi górnej
+5) często występuje zwiększenie rozmiarów języka
+
+A. tylko 2
+B. tylko 5
+C. 1, 3, 4 i 5
+D. 1, 4 i 5
+E. tylko 1
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Prawdziwa jest wyłącznie pozycja o **zwiększeniu rozmiarów języka**, któremu prawie zawsze towarzyszą zaburzenia mowy. Progenia jest wadą **wrodzoną**, powstałą na tle nadmiernego doprzedniego wzrostu żuchwy, a nie nabytą po krzywicy. Wydłużenie trzonu i powiększenie kąta rzeczywiście występują, ale w podanym zestawieniu pozycja ta nie wchodzi do zestawu prawdziwego. Test cofania żuchwy wypada **ujemnie** — pacjent nie może wykonać poleconego ruchu, co odróżnia progenię od przodożuchwia czynnościowego. W rysach twarzy widoczne jest **wysunięcie bródki i wargi dolnej**, a zapadnięcie wargi górnej cechuje przodozgryz rzekomy.
+
+PROJEKT:
+encja: progenia
+prawda: 5
+fałsz: 1 — progenia jest wadą wrodzoną, nie nabytą po krzywicy; 2 — wydłużenie trzonu występuje, lecz pozycja nie należy do zestawu prawdziwego; 3 — test cofania wypada ujemnie; 4 — zapadnięcie wargi górnej cechuje przodozgryz rzekomy
+dowód: [6.3] Progenia jest to przodożuchwie morfologiczne, wada wrodzona powstała
+A: mutacja=podmiana pozycji 5 na 2 | kotwica=opis budowy żuchwy zgodny ze źródłem | granica=zestaw obejmuje wyłącznie język
+C: mutacja=podmiana pozycji brzmi | kotwica=zachowuje prawdziwą pozycję o języku | granica=trzy dodane pozycje są fałszywe
+D: mutacja=dodanie pozycji 1, 4 | kotwica=zachowuje prawdziwą pozycję o języku | granica=wada jest wrodzona, warga dolna wysunięta
+E: mutacja=podmiana pozycji 5 na 1 | kotwica=krzywica nasila objawy wad | granica=progenia jest wadą wrodzoną
+
+---
+
+ID: ORT05-012
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących testu cofania żuchwy:
+
+1) uznaje się go za dodatni, gdy pacjent ustawi zęby sieczne w kontakcie brzegów
+2) w progenii wypada dodatnio
+3) w przodożuchwiu czynnościowym wypada ujemnie
+4) dodatni wynik oznacza wyraźną poprawę rysów twarzy
+5) stosuje się go w różnicowaniu wad doprzednich
+
+A. tylko 1
+B. 2, 3 i 4
+C. 1 i 5
+D. 4 i 5
+E. 2 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Test cofania uznaje się za **dodatni**, gdy pacjent potrafi ustawić zęby sieczne w kontakcie brzegów siecznych górnych z dolnymi — służy to **różnicowaniu wad doprzednich**. W **przodożuchwiu czynnościowym** wypada **dodatnio**, a w **progenii ujemnie**, bo pacjent nie może wykonać poleconego ruchu; obie pozycje w podanym brzmieniu odwracają tę zależność. Istotne jest zastrzeżenie: przy dodatnim teście w przodożuchwiu czynnościowym **nie oczekuje się** wyraźnej poprawy ani rysów twarzy, ani warunków wewnątrzustnych — tym różni się on od testu czynnościowego w bocznym przesunięciu żuchwy.
+
+PROJEKT:
+encja: test cofania żuchwy
+prawda: 1, 5
+fałsz: 2 — w progenii test wypada ujemnie; 3 — w przodożuchwiu czynnościowym wypada dodatnio; 4 — nie oczekuje się wyraźnej poprawy rysów twarzy
+dowód: [6.3] Test cofania żuchwy uznaje się za dodatni, gdy pacjent potrafi ustawić
+A: mutacja=usunięcie pozycji 5 | kotwica=definicja testu jest prawdziwa | granica=pomija jego zastosowanie diagnostyczne
+B: mutacja=podmiana pozycji 1, 5 na 2, 3, 4 | kotwica=wszystkie dotyczą tego samego testu | granica=trzy pozycje odwracają zależności
+D: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje prawdziwą pozycję o zastosowaniu | granica=poprawy rysów się nie oczekuje
+E: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje prawdziwą pozycję o zastosowaniu | granica=w progenii test wypada ujemnie
+
+---
+
+ID: ORT05-013
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 9 lat: rozległa szpara niedogryzowa na szerokość i wysokość, w zwarciu stykają się jedynie ostatnie zęby trzonowe, wydłużenie odcinka szczękowego twarzy, wiotkie wargi, odgryzanie niemożliwe, wymowa zaburzona. W wywiadzie przebyta krzywica. Rozpoznaniem jest:
+
+A. zgryz otwarty całkowity
+B. zgryz otwarty częściowy przedni
+C. zgryz otwarty częściowy boczny obustronny
+D. protruzja dwuszczękowa
+E. retrogenia z towarzyszącym zgryzem otwartym
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zgryz otwarty **całkowity** to rozległa wada **gnatyczna** związana ze znacznym rozchyleniem podstaw szczęk i odgięciem trzonu żuchwy. Odpowiada mu cały opisany zestaw: szpara rozległa w obu wymiarach, kontakt wyłącznie ostatnich trzonowców w cięższych przypadkach, wydłużenie odcinka szczękowego, wiotkie wargi, **uniemożliwione odgryzanie** i zawsze zaburzona wymowa. Główną przyczyną jest **krzywica**, co domyka wywiad. W postaciach częściowych rysy twarzy pozostają **niezmienione**, a szpara ogranicza się do jednego odcinka łuku — to je wyklucza.
+
+PROJEKT:
+encja: zgryz otwarty całkowity
+dowód: [6.4] Zgryz otwarty całkowity jest rozległą wadą gnatyczną związaną ze
+A: KLUCZ
+B: mutacja=zasięg wady | kotwica=również daje szparę niedogryzową | granica=rysy twarzy pozostają niezmienione
+C: mutacja=zasięg wady | kotwica=również daje szparę w obu stronach łuku | granica=rysy twarzy pozostają niezmienione
+D: mutacja=jednostka | kotwica=wada z wychyleniem zębów przednich | granica=nagryz i relacje trzonowców są prawidłowe
+E: mutacja=jednostka | kotwica=retrogenii może towarzyszyć zgryz otwarty | granica=brak cofnięcia bródki i skróconego trzonu
+
+---
+
+ID: ORT05-014
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zgryzu głębokiego rzekomego:
+
+A. jest wadą wrodzoną o rokowaniu gorszym niż postać całkowita
+B. powstaje wskutek nadmiernego pionowego wzrostu przedniej części wyrostka zębodołowego
+C. cechuje go zmniejszenie kąta żuchwy i kąta podstaw szczęk
+D. jest wadą nabytą, powstałą przez obniżenie zwarcia, o dobrym rokowaniu
+E. cechuje go dwupoziomowa płaszczyzna zgryzu i szpara pionowa w odcinkach bocznych przy wysunięciu żuchwy
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zgryz głęboki **rzekomy** jest wadą **nabytą**: skrócenie odcinka szczękowego twarzy powstaje przez **obniżenie zwarcia** wskutek rozległej utraty uzębienia we wczesnym okresie rozwojowym albo zniszczenia powierzchni żucia zębów mlecznych próchnicą. Rokowanie jest **dobre** — właśnie tym różni się od postaci całkowitej i częściowej, które są wadami **wrodzonymi** i znacznie oporniejszymi w leczeniu. Nadmierny pionowy wzrost przedniej części wyrostka oraz dwupoziomowa płaszczyzna zgryzu ze szparą w odcinkach bocznych cechują **nadzgryz**, a zmniejszenie kąta żuchwy i kąta podstaw — zgryz głęboki **całkowity**.
+
+PROJEKT:
+encja: zgryz głęboki rzekomy
+dowód: [6.5] Jest to wada nabyta, z dobrym rokowaniem dotyczącym wyleczenia
+A: mutacja=charakter wady | kotwica=lustrzane odwrócenie klucza | granica=wada nabyta o dobrym rokowaniu
+B: mutacja=jednostka | kotwica=prawdziwy mechanizm, ale nadzgryzu | granica=dotyczy zgryzu głębokiego częściowego
+C: mutacja=jednostka | kotwica=prawdziwy opis, ale postaci całkowitej | granica=w rzekomym decyduje obniżenie zwarcia
+D: KLUCZ
+E: mutacja=jednostka | kotwica=rozbudowany, prawdziwy opis nadzgryzu | granica=dotyczy postaci częściowej
+
+---
+
+ID: ORT05-015
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zgryzu głębokiego całkowitego przebiegającego z przerostem mięśni unoszących żuchwę:
+
+A. szpara spoczynkowa jest znacznie powiększona, co maskuje skrócenie odcinka szczękowego
+B. kąt żuchwy i kąt podstaw szczęk są zwiększone
+C. w rysach twarzy dominuje wydłużenie dolnego odcinka twarzy
+D. szpara spoczynkowa jest znacznie zmniejszona, a twarz wygląda na kwadratową
+E. boczne wyrostki zębodołowe są nadmiernie wydłużone w wymiarze pionowym
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W przypadkach z **przerostem mięśni** unoszących żuchwę, zwłaszcza żwaczowych, szpara spoczynkowa jest znacznie **zmniejszona**, a skróceniu odcinka szczękowego towarzyszy poszerzenie w okolicy kątów żuchwy — twarz wygląda na **kwadratową**. Powiększona szpara spoczynkowa, maskująca skrócenie aż do rozpoczęcia żucia, cechuje przypadki **niezwiązane** z przerostem mięśni; to najsilniejsza pułapka, bo opisuje tę samą wadę w wariancie przeciwnym. Kąt żuchwy i kąt podstaw są **zmniejszone**, a boczne wyrostki zębodołowe **niskie i zahamowane** we wzroście na wysokość.
+
+PROJEKT:
+encja: zgryz głęboki całkowity z przerostem mięśni
+dowód: [6.5] szpara spoczynkowa jest znacznie zmniejszona, a skróceniu szczękowego
+A: mutacja=wariant wady | kotwica=prawdziwy opis, ale przypadków bez przerostu | granica=przy przeroście szpara jest zmniejszona
+B: mutacja=kierunek zmiany | kotwica=kąty faktycznie ulegają zmianie | granica=oba kąty są zmniejszone
+C: mutacja=kierunek zmiany | kotwica=wydłużenie twarzy to realna cecha wad | granica=tu odcinek szczękowy ulega skróceniu
+D: KLUCZ
+E: mutacja=kierunek zmiany | kotwica=wyrostki zębodołowe uczestniczą w wadzie | granica=są niskie i zahamowane we wzroście
+
+---
+
+ID: ORT05-016
+TEMAT: ORT-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących małożuchwia:
+
+1) bródka i warga dolna są wysunięte przed pole biometryczne
+2) trzon i gałęzie żuchwy są krótkie
+3) odległość między kątami żuchwy jest zmniejszona
+4) powstaje tak zwany ptasi profil
+5) śródustnie obserwuje się obraz tyłozgryzu ze zgryzem przewieszonym obustronnym
+
+A. 2, 3, 4 i 5
+B. 1, 3 i 4
+C. 1, 2, 4 i 5
+D. 2 i 3
+E. 1, 2, 3 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Małożuchwie to ograniczenie wzrostu żuchwy **we wszystkich wymiarach**: trzon i gałęzie są krótkie, odległość między kątami zmniejszona, a tak znaczne zmniejszenie rozmiarów daje charakterystyczny **ptasi profil**. Śródustnie widoczny jest obraz **tyłozgryzu** z bardzo powiększonym nagryzem poziomym i zgryzem **przewieszonym obustronnym**. Fałszywa jest wyłącznie pozycja o wysunięciu: bródka i warga dolna są **cofnięte poza** pole biometryczne — wysunięcie przed nie cechuje wielkożuchwie. Wada występuje w zespole Pierre'a Robina, zespole Franceschettiego oraz we wczesnych obustronnych ankylozach stawu skroniowo-żuchwowego.
+
+PROJEKT:
+encja: małożuchwie
+prawda: 2, 3, 4, 5
+fałsz: 1 — bródka i warga dolna są cofnięte poza pole biometryczne, wysunięcie cechuje wielkożuchwie
+dowód: [6.6] Bródka i warga dolna są cofnięte poza pole biometryczne, krótki trzon
+A: KLUCZ
+B: mutacja=podmiana pozycji 2, 5 na 1 | kotwica=zachowuje dwie prawdziwe pozycje | granica=bródka jest cofnięta, nie wysunięta
+C: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje trzy prawdziwe pozycje | granica=bródka jest cofnięta poza pole biometryczne
+D: mutacja=usunięcie pozycji 4, 5 | kotwica=obie pozycje są prawdziwe | granica=pomija profil i obraz śródustny
+E: mutacja=podmiana pozycji 4 na 1 | kotwica=zachowuje trzy prawdziwe pozycje | granica=bródka jest cofnięta poza pole biometryczne
+
+---
+
+ID: ORT05-017
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Obrazem śródustnym charakterystycznym dla małej szczęki jest:
+
+A. tyłozgryz ze zgryzem przewieszonym
+B. przodozgryz całkowity z III klasą trzonowcową
+C. przodozgryz rzekomy ze zgryzem krzyżowym obustronnym
+D. zgryz otwarty całkowity z rozchyleniem podstaw
+E. protruzja dwuszczękowa ze zmniejszonym kątem międzysiecznym
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Mała szczęka to zahamowanie wzrostu szczęki we wszystkich rozmiarach, dlatego śródustnie występuje **przodozgryz rzekomy** ze zgryzem **krzyżowym obustronnym** i zwykle powiększonym ujemnym nagryzem poziomym. W rysach twarzy widać zapadnięcie wargi górnej, pogłębione fałdy nosowo-wargowe i spłaszczony profil. Tyłozgryz ze zgryzem przewieszonym cechuje **wielką szczękę** oraz małożuchwie — to lustrzana pułapka. Warto zapamiętać także następstwo czynnościowe: gorsza pneumatyzacja zatok i wąskie przewody nosowe wymuszają **mieszany, ustno-nosowy** tor oddychania.
+
+PROJEKT:
+encja: obraz śródustny małej szczęki
+dowód: [6.6] Śródustnie występuje przodozgryz rzekomy ze zgryzem krzyżowym obustronnym
+A: mutacja=jednostka | kotwica=prawdziwy obraz, ale wielkiej szczęki | granica=przy małej szczęce dominuje przodozgryz
+B: mutacja=postać wady | kotwica=przodozgryz jest właściwym kierunkiem | granica=to postać rzekoma, nie całkowita
+C: KLUCZ
+D: mutacja=jednostka | kotwica=wada gnatyczna z rozchyleniem podstaw | granica=dotyczy zgryzu otwartego całkowitego
+E: mutacja=jednostka | kotwica=wada z wychyleniem zębów przednich | granica=relacje zwarciowe są tam prawidłowe
+
+---
+
+ID: ORT05-018
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena protruzji dwuszczękowej jest prawidłowa?
+
+A. wzajemne relacje zębów trzonowych i kłów pozostają prawidłowe
+B. kąt międzysieczny jest zwiększony
+C. czynność żucia jest znacznie upośledzona
+D. wychylone są wyłącznie zęby przednie górne
+E. towarzyszy jej zawsze ujemny nagryz poziomy
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W protruzji dwuszczękowej wychylone są zęby przednie **górne i dolne**, a kąt międzysieczny jest **zmniejszony**. Kluczowe dla rozpoznania jest to, że wzajemne relacje zębów trzonowych, kłów oraz nagryz zębów siecznych pozostają **prawidłowe** — podobnie jak czynność żucia. To odróżnia tę wadę od przodozgryzów, w których nagryz poziomy jest ujemny i funkcja bywa upośledzona. Spotyka się przy niej zwiększenie rozmiarów języka. Wada występuje często u ludów azjatyckich, a u osób rasy białej bywa leczona **ze względów estetycznych**.
+
+PROJEKT:
+encja: protruzja dwuszczękowa
+dowód: [6.7] Wzajemne relacje zębów trzonowych, kłów i nagryzu zębów siecznych są
+A: KLUCZ
+B: mutacja=kierunek zmiany | kotwica=kąt międzysieczny faktycznie się zmienia | granica=jest zmniejszony przy wychyleniu obu łuków
+C: mutacja=funkcja | kotwica=wychylenie zębów kojarzy się z zaburzeniem żucia | granica=czynność żucia jest prawidłowa
+D: mutacja=zakres | kotwica=wychylenie górnych siecznych jest widoczne | granica=wychylone są zęby obu łuków
+E: mutacja=objaw | kotwica=wychylenie kojarzy się z zaburzeniem nagryzu | granica=nagryz zębów siecznych jest prawidłowy
+
+---
+
+ID: ORT05-019
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent 19 lat, leczony ortodontycznie w wieku 12 lat z dobrym efektem, zgłasza się z powodu stłoczenia dolnych zębów siecznych, które pojawiło się w ostatnim roku. Zawiązki trzecich zębów trzonowych nie występują. Prawidłowym rozpoznaniem jest stłoczenie:
+
+A. wtórne, spowodowane wczesną utratą trzonowców mlecznych
+B. pierwotne, z dysproporcji między wielkością zębów a podstawami kostnymi
+C. trzeciorzędowe, związane z przedłużonym wzrostem trzonu żuchwy
+D. jatrogenne, będące następstwem nieprawidłowej retencji
+E. wtórne, spowodowane doprzednim przemieszczeniem pierwszych trzonowców stałych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Późne stłoczenie w wieku **17–20 lat** to stłoczenie **trzeciorzędowe**. Żuchwa jest kością rosnącą **najdłużej** ze wszystkich kości czaszki; powiększający się trzon wysuwa dolne zęby przednie, które napotykając opór zębów siecznych górnych, ulegają stłoczeniu. Brak zawiązków ósemek **nie wyklucza** rozpoznania — dawniej zjawisko wiązano wyłącznie z ich wyrzynaniem, ale obecnie wiadomo, że występuje także u osób bez tych zawiązków, choć słabiej zaakcentowane. Stłoczenie wtórne wiąże się z wczesną utratą mlecznych trzonowców i doprzednim przemieszczeniem szóstek, czyli mechanizmem z okresu wymiany uzębienia.
+
+PROJEKT:
+encja: stłoczenie trzeciorzędowe
+dowód: [6.8.1] najczęściej w wieku 17–20 lat. Żuchwa jest kością rosnącą najdłużej
+A: mutacja=postać stłoczenia | kotwica=prawdziwy mechanizm, ale stłoczenia wtórnego | granica=dotyczy okresu wymiany uzębienia
+B: mutacja=postać stłoczenia | kotwica=dysproporcja wielkości jest realną przyczyną | granica=ujawnia się w okresie wyrzynania, nie po 17. roku
+C: KLUCZ
+D: mutacja=kategoria | kotwica=nawrót po leczeniu sugeruje błąd retencji | granica=źródło nie wyróżnia takiej postaci
+E: mutacja=postać stłoczenia | kotwica=poprawnie opisuje mechanizm wtórny | granica=przemieszczenie szóstek zachodzi wcześniej
+
+---
+
+ID: ORT05-020
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 8 lat: szpara między górnymi zębami siecznymi przyśrodkowymi, korony zębów nachylone do siebie, korzenie rozsunięte. Właściwym rozpoznaniem i wnioskiem leczniczym jest:
+
+A. diastema rozbieżna, podatna na leczenie aparatami ruchomymi
+B. diastema zbieżna, wymagająca leczenia aparatami stałymi
+C. diastema fizjologiczna, niewymagająca leczenia
+D. diastema rzekoma spowodowana brakiem zębów siecznych bocznych
+E. diastema prawdziwa spowodowana przerostem wędzidełka wargi górnej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Podział według ustawienia zębów siecznych przyśrodkowych rozstrzyga sposób leczenia. **Diastema zbieżna** to korony nachylone **do siebie** przy rozsuniętych korzeniach — wymaga leczenia **aparatami stałymi**, ponieważ konieczna jest kontrola ruchu korzeni. **Diastema rozbieżna** ma układ odwrotny: korony rozchylone, korzenie zbliżone, i jest podatna na leczenie aparatami ruchomymi — to najsilniejsza pułapka, bo różnica sprowadza się do kierunku nachylenia. Diastema **fizjologiczna** dotyczy okresu przed wyrznięciem siecznych bocznych, a prawdziwa i rzekoma to podział według **przyczyny**, nie ustawienia zębów.
+
+PROJEKT:
+encja: diastema zbieżna
+dowód: [6.8.2] diastemę zbieżną – korony nachylone do siebie, korzenie rozsunięte
+A: mutacja=kierunek nachylenia | kotwica=lustrzany układ w tym samym podziale | granica=korony nachylone do siebie to postać zbieżna
+B: KLUCZ
+C: mutacja=kategoria podziału | kotwica=wiek pacjenta bliski okresowi fizjologicznemu | granica=sieczne boczne już się wyrznęły
+D: mutacja=kategoria podziału | kotwica=podział według przyczyny również istnieje | granica=opis dotyczy ustawienia, nie przyczyny
+E: mutacja=kategoria podziału | kotwica=przerost wędzidełka to częsta przyczyna | granica=opis dotyczy ustawienia, nie przyczyny
+
+---
+
+ID: ORT05-021
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do nieprawidłowości dotyczących budowy zębów nie należy:
+
+A. wielkozębie
+B. zęby zlane
+C. transpozycja
+D. zęby wgłobione
+E. zagięcie korzenia
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Transpozycja** to przemieszczenie zębów ze **zmianą kolejności** ich ustawienia — należy więc do nieprawidłowości **położenia**, a nie budowy; najczęściej dotyczy kłów górnych wyrzynających się między przedtrzonowcami albo między siecznym bocznym a przyśrodkowym. Nieprawidłowości budowy obejmują zmiany wielkości i kształtu: **wielkozębie** i małozębie, **zęby zlane** powstające przez połączenie dwóch zawiązków, zęby zrośnięte łączone nadmiarem cementu, **zęby wgłobione** oraz **zagięcie korzenia** na tle mechanicznego uszkodzenia zawiązka. Warto pamiętać, że zagięcie korzenia powstaje najczęściej po urazie w wieku 2–5 lat.
+
+PROJEKT:
+encja: podział nieprawidłowości zębowych
+dowód: [6.9.3] Transpozycja – przemieszczenie zębów ze zmianą kolejności ich
+A: mutacja=przynależność | kotwica=zaburzenie wielkości, nie kształtu | granica=wymienione wprost wśród nieprawidłowości budowy
+B: mutacja=przynależność | kotwica=powstaje z połączenia zawiązków | granica=zaliczone do nieprawidłowości budowy
+C: KLUCZ
+D: mutacja=przynależność | kotwica=wpuklenie narządu szkliwnego | granica=zaliczone do nieprawidłowości budowy
+E: mutacja=przynależność | kotwica=powstaje po urazie, nie genetycznie | granica=zaliczone do nieprawidłowości budowy
+
+---
+
+ID: ORT05-022
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który ząb najczęściej ulega brakowi zawiązka?
+
+A. drugi ząb przedtrzonowy dolny
+B. ząb sieczny boczny górny
+C. drugi ząb przedtrzonowy górny
+D. ząb sieczny przyśrodkowy dolny
+E. trzeci ząb trzonowy
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Najczęściej obserwuje się brak zawiązków **trzecich zębów trzonowych** — u **6–10%** populacji. Dalsza kolejność to drugie zęby przedtrzonowe **dolne**, zęby sieczne boczne górne (**1–4%** populacji), drugie przedtrzonowe górne i wreszcie sieczne przyśrodkowe dolne. Wszystkie pozostałe warianty są więc prawdziwymi pozycjami tego szeregu, tylko na dalszych miejscach. Warto pamiętać o definicji **oligodoncji**: w międzynarodowej klasyfikacji chorób rzadkich to brak zawiązków sześciu lub więcej zębów **z wyłączeniem** trzecich trzonowców.
+
+PROJEKT:
+encja: częstość braku zawiązków zębowych
+dowód: [6.9.2] Najczęściej obserwuje się brak zawiązków trzecich zębów trzonowych
+A: mutacja=pozycja w szeregu | kotwica=drugi w kolejności częstości | granica=najczęstsze są trzecie trzonowce
+B: mutacja=pozycja w szeregu | kotwica=trzeci w kolejności, 1–4% populacji | granica=najczęstsze są trzecie trzonowce
+C: mutacja=pozycja w szeregu | kotwica=czwarty w kolejności częstości | granica=najczęstsze są trzecie trzonowce
+D: mutacja=pozycja w szeregu | kotwica=ostatni w wymienionej kolejności | granica=najczęstsze są trzecie trzonowce
+E: KLUCZ
+
+---
+
+ID: ORT05-023
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który punkt stanowi odniesienie do oznaczenia kierunku rotacji zębów przedtrzonowych?
+
+A. kąt przyśrodkowy
+B. kąt odsiebny
+C. guzek policzkowy
+D. guzek podniebienny
+E. brzeg sieczny
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Punktem odniesienia dla kierunku rotacji jest w zębach przedtrzonowych **guzek policzkowy**, a w zębach siecznych i kłach — **kąt przyśrodkowy**. Rozróżnia się obrót **dośrodkowy** (*mesiorotatio*) i **odśrodkowy** (*distorotatio*), przy czym rotacja to zmiana ustawienia zęba wokół jego **długiej osi**. Kąt przyśrodkowy kusi, bo jest prawidłowym punktem odniesienia, ale dla innej grupy zębów. Rotację należy odróżnić od **przesunięcia**, które oznacza osiowe zmiany pozycji bez nachylenia — w praktyce oba zjawiska często występują łącznie.
+
+PROJEKT:
+encja: punkt odniesienia dla rotacji zębów
+dowód: [6.9.3] siecznych i kłów – kąt przyśrodkowy, dla zębów przedtrzonowych – guzek
+A: mutacja=grupa zębowa | kotwica=prawidłowy punkt, ale dla siecznych i kłów | granica=dla przedtrzonowców to guzek policzkowy
+B: mutacja=punkt | kotwica=nazwa z tej samej pary kątów | granica=odniesieniem jest kąt przyśrodkowy
+C: KLUCZ
+D: mutacja=guzek | kotwica=guzek istnieje w zębach przedtrzonowych | granica=odniesieniem jest guzek policzkowy
+E: mutacja=struktura | kotwica=brzeg sieczny to punkt odniesienia w siekaczach | granica=nie występuje w zębach przedtrzonowych
+
+---
+
+ID: ORT05-024
+TEMAT: ORT-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Którą różnicę w czasie wyrzynania się zębów stałych uznaje się na ogół za nieprawidłowość?
+
+A. przekraczającą trzy miesiące
+B. przekraczającą sześć miesięcy
+C. przekraczającą dwa lata
+D. przekraczającą rok
+E. przekraczającą trzy lata
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Kilkumiesięczne odchylenia w czasie wyrzynania się zębów stałych uważa się za **fizjologiczne**, a za nieprawidłowość uznaje się na ogół różnice większe niż **rok** w stosunku do norm ustalonych dla danej populacji. W odniesieniu do zębów **mlecznych** tolerancja różnic jest **znacznie mniejsza** — to istotne rozróżnienie, bo ta sama liczba miesięcy oznacza co innego w obu uzębieniach. Warianty trzy- i sześciomiesięczne mieszczą się w zakresie uznanym za fizjologiczny, a dwu- i trzyletnie znacznie przekraczają próg opisany w źródle.
+
+PROJEKT:
+encja: próg nieprawidłowości czasu wyrzynania zębów stałych
+dowód: [6.9.4] Za nieprawidłowość uznaje się na ogół większe niż rok różnice
+A: mutacja=wartość | kotwica=mieści się w zakresie fizjologicznym | granica=kilkumiesięczne odchylenia są prawidłowe
+B: mutacja=wartość | kotwica=sąsiad numeryczny poniżej klucza | granica=próg wynosi rok
+C: mutacja=wartość | kotwica=sąsiad numeryczny powyżej klucza | granica=próg wynosi rok
+D: KLUCZ
+E: mutacja=wartość | kotwica=wartość skrajna sugeruje ciężką patologię | granica=próg wynosi rok
+
+---
+
+ID: ORT05-025
+TEMAT: ORT-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę różnicowania zęba zatrzymanego z zanurzonym w przebiegu reinkluzji:
+
+A. ząb zanurzony nie ma połączenia ze światłem jamy ustnej
+B. ząb zanurzony jest połączony ze światłem jamy ustnej kanałem wyścielonym nabłonkiem
+C. oba stany różnicuje się wyłącznie radiologicznie, bez znaczenia klinicznego
+D. reinkluzja dotyczy najczęściej zębów siecznych stałych
+E. ząb zanurzony należy pozostawić do czasu całkowitego zanurzenia, ponieważ samoistnie ulega wyrznięciu wraz ze wzrostem wyrostka zębodołowego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Różnicowanie opiera się na jednym kryterium: ząb **zanurzony** jest połączony ze światłem jamy ustnej **kanałem wyścielonym nabłonkiem**, a zatrzymany nie. Ma to bezpośrednią konsekwencję kliniczną — zęby zanurzone ulegają stopniowo zniszczeniu przez próchnicę i mogą stać się przyczyną rozległych ropni, dlatego **przed całkowitym zanurzeniem powinny być usunięte**, a nie pozostawione. Reinkluzja to powolne odsuwanie się zęba od płaszczyzny zgryzu, dotyczące zębów **trzonowych mlecznych**, rzadziej pierwszych trzonowców stałych. Najczęściej uważa się, że uraz prowadzi do **ankylozy** zęba i lokalnego zahamowania wzrostu kości.
+
+PROJEKT:
+encja: różnicowanie zęba zatrzymanego z zanurzonym
+dowód: [6.9.3] połączony ze światłem jamy ustnej kanałem wyścielonym nabłonkiem
+A: mutacja=kierunek kryterium | kotwica=lustrzane odwrócenie klucza | granica=to ząb zatrzymany nie ma połączenia
+B: KLUCZ
+C: mutacja=znaczenie kliniczne | kotwica=radiologia faktycznie służy diagnostyce | granica=różnica decyduje o ryzyku próchnicy i ropni
+D: mutacja=grupa zębowa | kotwica=reinkluzja dotyczy zębów wyrzniętych | granica=dotyczy trzonowców mlecznych
+E: mutacja=postępowanie | kotwica=obserwacja bywa właściwa przy zatrzymaniu | granica=zęby zanurzone należy usunąć wcześniej

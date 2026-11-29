@@ -1,0 +1,195 @@
+ID: ZAC14-191
+TEMAT: ZAC-14
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym momentu wykończenia wypełnień jest:
+
+A. wypełnienia z konwencjonalnych, chemoutwardzalnych cementów glass-jonomerowych opracowuje się bezpośrednio po założeniu materiału, tak samo jak wypełnienia kompozytowe
+B. wypełnienia kompozytowe opracowuje się bezpośrednio po spolimeryzowaniu materiału
+C. wypełnienia amalgamatowe poleruje się dopiero po upływie 24 godzin od założenia
+D. wypełnienia z cementu glass-jonomerowego modyfikowanego żywicą opracowuje się bezpośrednio po polimeryzacji materiału
+E. wypełnienia kompomerowe i giomerowe opracowuje się bezpośrednio po polimeryzacji materiału, podobnie jak kompozytowe
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Moment wykończenia wypełnienia zależy od rodzaju materiału. Wypełnienia **kompozytowe, kompomerowe, giomerowe** i z cementu glass-jonomerowego **modyfikowanego żywicą** opracowuje się bezpośrednio po spolimeryzowaniu — twardnienie następuje od razu pod wpływem światła, więc nic nie stoi na przeszkodzie natychmiastowej korekcie zwarcia i polerowaniu. Wypełnienia **amalgamatowe** wymagają odczekania **24 godzin**, bo materiał wciąż wiąże i zbyt wczesna obróbka mechaniczna osłabiłaby jego strukturę. Konwencjonalny, **chemoutwardzalny cement glass-jonomerowy** twardnieje najwolniej i jest najbardziej wrażliwy na wilgoć we wczesnej fazie wiązania — dlatego opracowuje się go dopiero **na kolejnej wizycie**, inaczej niż jego odmianę modyfikowaną żywicą. Fałszywe zrównanie obu rodzajów cementu glass-jonomerowego pod względem czasu opracowania miesza dwa różne mechanizmy wiązania.
+
+PROJEKT:
+encja: moment wykończenia wypełnień z różnych materiałów (pytanie negatywne)
+dowód: [14.4.18] "Wypełnienia z konwencjonalnych estetycznych cementów glass-jonomerowych Opracowuje się je podobnie jak cementy modyfikowane żywicą, ale na następnej wizycie."
+A: KLUCZ
+B: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowna zasada dla kompozytu | granica=nie dotyczy — stwierdzenie prawdziwe
+C: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowna zasada dla amalgamatu | granica=nie dotyczy — stwierdzenie prawdziwe
+D: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowna zasada dla RMGIC | granica=nie dotyczy — stwierdzenie prawdziwe
+E: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowna zasada dla kompomeru/giomeru | granica=nie dotyczy — stwierdzenie prawdziwe
+
+---
+
+ID: ZAC14-192
+TEMAT: ZAC-14
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Ostateczne polerowanie wypełnienia amalgamatowego przeprowadza się:
+
+A. bezpośrednio po jego założeniu, przed opracowaniem zwarcia
+B. po upływie 6–8 godzin od założenia wypełnienia
+C. po upływie 48–72 godzin od założenia wypełnienia
+D. po upływie 24 godzin od założenia wypełnienia
+E. dopiero na kolejnej wizycie kontrolnej, nie wcześniej niż po tygodniu, z uwzględnieniem oceny stanu miazgi oraz szczelności brzeżnej wypełnienia
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Amalgamat bezpośrednio po założeniu jest jedynie wstępnie wygładzany (a i to tylko przy stosowaniu odmian bez fazy gamma) — pełne wiązanie materiału trwa dłużej, więc natychmiastowe polerowanie osłabiłoby jego strukturę krystaliczną. Właściwe polerowanie wykonuje się dopiero **po upływie 24 godzin**, gdy materiał osiągnął wystarczającą twardość. Odstępy krótsze (6–8 godzin) nie dają czasu na pełne związanie, a odstępy znacznie dłuższe (48–72 godziny, tydzień) są nieuzasadnionym wydłużeniem — opóźniają korektę ewentualnych nieprawidłowości zwarciowych bez żadnej dodatkowej korzyści klinicznej.
+
+PROJEKT:
+encja: czas polerowania wypełnienia amalgamatowego
+dowód: [14.4.18] "Po 24 godzinach przeprowadza się polerowanie amalgamatu."
+A: mutacja=czas (zero) | kotwica=wstępne wygładzenie faktycznie następuje od razu | granica=to tylko wygładzenie, nie ostateczne polerowanie
+B: mutacja=czas (sąsiad, za krótko) | kotwica=liczba godzin, nie dni, brzmi precyzyjnie | granica=materiał nie zdążył się związać w tym czasie
+C: mutacja=czas (sąsiad, za długo) | kotwica=bezpieczne, ostrożne brzmi wiarygodnie | granica=niepotrzebnie wydłuża czas bez korzyści
+D: KLUCZ
+E: mutacja=czas (długa pułapka, znacznie za długo) | kotwica=szczegółowe uzasadnienie brzmi profesjonalnie | granica=tydzień to nieuzasadnione opóźnienie, nieoparte na mechanizmie wiązania
+
+---
+
+ID: ZAC14-193
+TEMAT: ZAC-14
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wykończenia wypełnień z różnych materiałów:
+
+1) wypełnienia amalgamatowe poleruje się po upływie 24 godzin od założenia
+2) wypełnienia kompozytowe opracowuje się bezpośrednio po spolimeryzowaniu materiału
+3) wypełnienia z konwencjonalnych estetycznych cementów glass-jonomerowych opracowuje się bezpośrednio po założeniu, tak samo jak cementy modyfikowane żywicą
+4) wypełnienia kompomerowe i giomerowe opracowuje się bezpośrednio po polimeryzacji materiału
+5) rebonding polega na wytrawianiu brzegu wypełnienia i szkliwa przez 5–10 sekund z następczą aplikacją i polimeryzacją systemu adhezyjnego
+
+A. tylko 2
+B. 4 i 5
+C. 1, 3, 4 i 5
+D. 2, 3, 4 i 5
+E. 1, 2, 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Cztery z pięciu stwierdzeń są prawdziwe: amalgamat wymaga **24 godzin** przed polerowaniem, materiały światłoutwardzalne (**kompozyt, kompomer, giomer**) opracowuje się od razu po spolimeryzowaniu, a **rebonding** — wytrawienie brzegu przez 5–10 sekund z aplikacją systemu adhezyjnego — uszczelnia szparę powstałą wskutek skurczu polimeryzacyjnego. Fałszem jest zrównanie konwencjonalnego cementu glass-jonomerowego z jego odmianą modyfikowaną żywicą pod względem czasu opracowania: ten pierwszy, jako chemoutwardzalny i wolniej wiążący, opracowuje się dopiero **na następnej wizycie**, nie od razu.
+
+PROJEKT:
+encja: czas i sposób wykończenia wypełnień z różnych materiałów
+prawda: 1, 2, 4, 5
+fałsz: 3 — [14.4.18] "Wypełnienia z konwencjonalnych estetycznych cementów glass-jonomerowych Opracowuje się je podobnie jak cementy modyfikowane żywicą, ale na następnej wizycie."
+dowód: [14.4.18] "Po usunięciu koferdamu kontroluje się wysokość zwarcia. Ewentualne małe nadmiary w rejonie stycznym usuwa się paskami abrazyjnymi. Podobnie opracowuje się wypełnienia ubytków należących do pozostałych klas. Po zakończeniu polerowania można wykonać tzw. rebonding. Polega on na wytrawianiu przez 5–10 sekund brzegu wypełnienia i szkliwa, a potem aplikacji i polimeryzacji systemu adhezyjnego z ewentualnym następczym położeniem płynnego kompozytu."
+A: mutacja=usunięcie pozycji 1, 4, 5 | kotwica=pozycja 2 sama w sobie jest prawdziwa | granica=pomija trzy dalsze prawdziwe stwierdzenia
+B: mutacja=usunięcie pozycji 1, 2 | kotwica=dwie pozostawione pozycje są prawdziwe | granica=pomija dwa dalsze prawdziwe stwierdzenia
+C: mutacja=podmiana pozycji 2 na 3 | kotwica=cztery pozycje sprawiają wrażenie kompletnego zestawu | granica=pozycja 3 jest fałszywa, pozycja 2 prawdziwa
+D: mutacja=podmiana pozycji 1 na 3 | kotwica=cztery pozycje sprawiają wrażenie kompletnego zestawu | granica=pozycja 3 jest fałszywa, pozycja 1 prawdziwa
+E: KLUCZ
+
+---
+
+ID: ZAC14-194
+TEMAT: ZAC-14
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjenta stwierdzono pojedyncze, wątpliwe ognisko w obrębie bruzdy zęba trzonowego — nie było pewności, czy obecny jest ubytek. Po ocenie przez preparację małym wiertłem stwierdzono, że zmiana próchnicowa jest ograniczona do niewielkiego obszaru bruzdy i obejmuje już zębinę. Postępowaniem z wyboru jest:
+
+A. poszerzone lakowanie bruzd bez opracowania zębiny w miejscu wątpliwej zmiany
+B. preparacja małego ubytku w miejscu zmiany i zapobiegawcze zalakowanie pozostałych bruzd
+C. zalakowanie wszystkich bruzd bez preparacji, niezależnie od wyniku oceny wstępnej
+D. rutynowe opracowanie całego ubytku klasy I z szerokim, zapobiegawczym poszerzeniem zarysu poza granice zmiany
+E. wyłącznie obserwacja kliniczna zmiany z kontrolą radiologiczną po 6 miesiącach, bez preparacji i bez lakowania
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Skoro ocena wstępna wykazała, że zmiana **sięga już zębiny**, poszerzone lakowanie (samo poszerzenie bruzdy bez opracowania zębiny) jest niewystarczające — to procedura dla zmian ograniczonych do szkliwa. Właściwym postępowaniem jest **wypełnienie zapobiegawcze**: minimalna preparacja małym wiertłem w miejscu zmiany, wypełnienie ubytku kompozytem, a pozostałe, niezmienione bruzdy zabezpiecza się zapobiegawczym lakowaniem — łączy to leczenie już istniejącego ogniska z profilaktyką reszty powierzchni. Rutynowe opracowanie całego ubytku metodą klasyczną niepotrzebnie poświęca zdrową tkankę, a sama obserwacja lub samo lakowanie bez preparacji pozostawiłyby aktywną zmianę w zębinie bez leczenia.
+
+PROJEKT:
+encja: postępowanie z wątpliwą zmianą bruzdową sięgającą zębiny
+dowód: [14.25] "Jeśli próchnica szerzy się do zębiny, usuwa się minimalną ilość szkliwa w celu uzyskania dostępu do próchnicy. Małym wiertłem usuwa się zmienioną zębinę przy połączeniu szkliwno-zębinowym. […] Pozostałe bruzdy pokrywa się lakiem szczelinowym."
+A: mutacja=zakres interwencji | kotwica=lakowanie jest właściwym elementem postępowania | granica=zmiana sięga zębiny, samo poszerzone lakowanie nie usuwa zakażonej tkanki
+B: KLUCZ
+C: mutacja=zakres interwencji | kotwica=lakowanie pozostałych bruzd jest rzeczywiście wskazane | granica=zmiana w zębinie wymaga wcześniej preparacji, nie tylko lakowania
+D: mutacja=inwazyjność | kotwica=opracowanie ubytku jest rzeczywiście potrzebne | granica=zasięg powinien wynikać z rozmiaru zmiany, nie z zapobiegawczego poszerzenia zarysu
+E: mutacja=inwazyjność (brak interwencji) | kotwica=obserwacja bywa właściwa dla zmian bez ubytku | granica=zmiana już objęła zębinę, więc sama obserwacja jest niewystarczająca
+
+---
+
+ID: ZAC14-195
+TEMAT: ZAC-14
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących poszerzonego lakowania (PRR-1) i wypełnienia zapobiegawczego (PRR-2):
+
+1) poszerzone lakowanie (PRR-1) polega na otwarciu i poszerzeniu bruzd wiertłem diamentowym o bardzo małym rozmiarze przed aplikacją laku
+2) wypełnienie zapobiegawcze (PRR-2) łączy minimalne opracowanie ubytku wypełnianego kompozytem z zapobiegawczym lakowaniem pozostałych bruzd
+3) koncepcję wypełnienia zapobiegawczego (PRR-2) zaproponował Simonsen w 1976 roku
+4) poszerzone lakowanie (PRR-1) jest zabiegiem nieinwazyjnym, ponieważ nie wymaga użycia wiertła
+5) w wypełnieniu zapobiegawczym najgłębszą część opracowanej zębiny pokrywa się twardniejącym preparatem wodorotlenkowo-wapniowym
+
+A. 1, 2, 3 i 5
+B. 2, 3, 4 i 5
+C. 1 i 2
+D. 1, 2 i 5
+E. 1, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cztery stwierdzenia są prawdziwe: **PRR-1** to otwarcie i poszerzenie bruzdy małym wiertłem diamentowym przed lakowaniem, **PRR-2** łączy minimalną preparację ubytku wypełnianego kompozytem z zapobiegawczym lakowaniem, koncepcję tę zaproponował **Simonsen w 1976 roku**, a w głębokiej preparacji najgłębszą część zębiny pokrywa się preparatem **wodorotlenkowo-wapniowym**. Fałszem jest określenie poszerzonego lakowania jako zabiegu nieinwazyjnego — źródło wprost zastrzega, że to już zabieg inwazyjny, właśnie dlatego, że wymaga użycia wiertła diamentowego do poszerzenia bruzdy, w przeciwieństwie do zwykłego lakowania bez preparacji.
+
+PROJEKT:
+encja: charakterystyka poszerzonego lakowania (PRR-1) i wypełnienia zapobiegawczego (PRR-2)
+prawda: 1, 2, 3, 5
+fałsz: 4 — [14.24] "Jest to już zabieg inwazyjny. Polega na otwarciu i poszerzeniu bruzd w obrębie ścian za pomocą wiertła diamentowego w kształcie płomyka o bardzo małym rozmiarze i drobnym nasypie."
+dowód: [14.25] "Wypełnienie zapobiegawcze zostało zaproponowane przez Simonsena w 1976 roku. Polega na minimalnym opracowaniu ubytku wypełnianego kompozytem, łącznie z zapobiegawczym lakowaniem bruzd."
+A: KLUCZ
+B: mutacja=podmiana pozycji 1 na 4 | kotwica=cztery pozycje sprawiają wrażenie kompletnego zestawu | granica=pozycja 4 jest fałszywa, pozycja 1 prawdziwa
+C: mutacja=usunięcie pozycji 3, 5 | kotwica=dwie pozostawione pozycje są prawdziwe | granica=pomija dwa dalsze prawdziwe stwierdzenia
+D: mutacja=usunięcie pozycji 3 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija jedno dalsze prawdziwe stwierdzenie
+E: mutacja=podmiana pozycji 2 na 4 | kotwica=cztery pozycje sprawiają wrażenie kompletnego zestawu | granica=pozycja 4 jest fałszywa, pozycja 2 prawdziwa
+
+---
+
+ID: ZAC14-196
+TEMAT: ZAC-14
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Zależność między poszerzonym lakowaniem (PRR-1) a wypełnieniem zapobiegawczym (PRR-2) polega na tym, że:
+
+A. oba zabiegi są tożsame i różnią się wyłącznie nazwą stosowaną w piśmiennictwie anglojęzycznym
+B. PRR-2 jest zabiegiem mniej inwazyjnym niż PRR-1, ponieważ nie wymaga użycia wiertła
+C. PRR-1 ogranicza się do poszerzenia i zalakowania bruzd bez opracowania zębiny, podczas gdy PRR-2 obejmuje dodatkowo opracowanie i wypełnienie kompozytem ubytku sięgającego zębiny
+D. PRR-1 stosuje się wyłącznie w zębach przednich, a PRR-2 wyłącznie w zębach bocznych
+E. PRR-2 jest zabiegiem stosowanym wcześniej niż PRR-1 w naturalnym przebiegu rozwoju zmiany próchnicowej, ponieważ dotyczy zmian ograniczonych wyłącznie do powierzchni szkliwa, bez zajęcia głębszych warstw zębiny
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Oba zabiegi różnią się **głębokością zajęcia tkanek**, a nie tylko nazwą czy kolejnością zastosowania. **PRR-1** (poszerzone lakowanie) dotyczy zmian ograniczonych do szkliwa — poszerza się i lakuje bruzdę, bez opracowania zębiny. **PRR-2** (wypełnienie zapobiegawcze) stosuje się, gdy zmiana sięgnęła już zębiny: wymaga faktycznej preparacji i wypełnienia kompozytem ubytku, a dopiero pozostałe, niezmienione bruzdy zabezpiecza się lakiem. To PRR-2, a nie PRR-1, jest zabiegiem bardziej inwazyjnym — odwrócenie tej relacji (twierdzenie, że PRR-2 jest mniej inwazyjny albo że dotyczy wcześniejszego etapu zmiany) myli kierunek zależności między obiema procedurami.
+
+PROJEKT:
+encja: relacja między poszerzonym lakowaniem (PRR-1) a wypełnieniem zapobiegawczym (PRR-2)
+dowód: [14.25] "Wykonuje się je, gdy próchnica obejmuje część bruzdy. Wówczas usuwa się zmienione tkanki i ubytek wypełnia kompozytem, a na pozostałe bruzdy nakłada się lak szczelinowy."
+A: mutacja=relacja (fałszywa tożsamość) | kotwica=oba terminy dotyczą pokrewnych zabiegów profilaktyczno-leczniczych | granica=różnią się zakresem opracowania tkanek, nie tylko nazwą
+B: mutacja=relacja (odwrócona inwazyjność) | kotwica=PRR-2 rzeczywiście obejmuje lakowanie jako element postępowania | granica=PRR-2 dodatkowo wymaga wiertła i opracowania zębiny, więc jest bardziej, nie mniej inwazyjny
+C: KLUCZ
+D: mutacja=wskazanie (wymyślone zawężenie) | kotwica=brzmi jak precyzyjne wskazanie kliniczne | granica=źródło nie różnicuje obu zabiegów według grupy zębów
+E: mutacja=relacja (odwrócona kolejność, długa pułapka) | kotwica=szczegółowe uzasadnienie brzmi wiarygodnie | granica=to PRR-2, nie PRR-1, dotyczy zmiany głębszej (sięgającej zębiny), więc kolejność jest odwrócona
+
+---

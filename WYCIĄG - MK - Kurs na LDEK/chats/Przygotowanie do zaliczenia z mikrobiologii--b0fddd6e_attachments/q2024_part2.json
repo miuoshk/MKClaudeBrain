@@ -1,0 +1,147 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-213",
+      "text": "Serotypy Streptococcus mutans występujące u ludzi to:",
+      "options": [
+        "a, b, c (wszystkie podstawowe)",
+        "a, b, c, d (najliczniejsze ogólnie)",
+        "b, c, d (rzadko izolowane)",
+        "c, e, f (typowe dla ludzi)",
+        "a, b, c, d, e, f, g, h (wszystkie 8)"
+      ],
+      "correct": "d",
+      "explanation": "***Streptococcus mutans*** dzieli się na **8 serotypów** (a, b, c, d, e, f, g, h) wg węglowodanów ściany komórkowej (różne polisacharydy seryjne wiązane do peptydoglikanu). **U ludzi dominują serotypy c, e, f**, przy czym ***serotyp c stanowi 70-80%*** wszystkich izolatów ludzkich (najczęstszy), *serotyp e* ~15%, *f* ~5%. Stąd **D**. Klinicznie ważne: **transmisja matka-dziecko** (*window of infectivity* 19-31 m.ż. — Caufield 1993) — dziecko nabywa **ten sam serotyp co matka** (typowo c). Pułapki: **(A) a, b, c** — *„a"* i *„b"* nie są typowe dla ludzi; *S. mutans serotyp a* i *b* to głównie **gryzonie i szczury** (eksperymentalne modele próchnicy). **(B) a, b, c, d** — *„d"* to *S. sobrinus* (taksonomicznie inny gatunek, też kariogenny, towarzyszący *S. mutans c*). **(C) b, c, d** — częściowo prawda dla *„c"*, błędna dla *„b"* i *„d"*. **(E) wszystkie 8** — niektóre nie zostały izolowane z ludzi rutynowo. Klucz dydaktyczny: **u ludzi = c, e, f** (mnemonika: ***c***-domestic, ***e***-extra, ***f***-rare); **u zwierząt = a, b, d, g, h**."
+    },
+    {
+      "id": "mju-zal-214",
+      "text": "Stomatopatia protetyczna to:",
+      "options": [
+        "ostra kandydoza atroficzna (poantybiotykowa)",
+        "ostra kandydoza rzekomobłoniasta (thrush, muguet)",
+        "ostre wrzodziejące zapalenie dziąseł (NUG, choroba Vincenta)",
+        "przewlekła kandydoza rumieniowa (chronic erythematous candidiasis)",
+        "zapalenie kątów ust (cheilitis angularis, perlèche)"
+      ],
+      "correct": "d",
+      "explanation": "**Stomatopatia protetyczna** (*denture stomatitis*, *denture sore mouth*) = **przewlekła kandydoza rumieniowa** błony śluzowej **pod płytą protezy ruchomej** (zwłaszcza górnej). Wywoływana przez ***Candida albicans*** + komensale bakteryjne (paciorkowce mitis, gronkowce). **Klasyfikacja Newtona**: **typ I** — punktowy zapalenie (zlokalizowane czerwienie), **typ II** — rozlane (cała powierzchnia pod protezą), **typ III** — z hiperplazją brodawkową podniebienia (*papillary hyperplasia palatum*). Czynniki ryzyka: **noszenie protezy w nocy** (brak omywania śliną), zła higiena protezy (biofilm na akrylu), kserostomia, antybiotyki, cukrzyca. **Stąd D**. Pułapki — inne formy kandydozy/zapaleń: **(A) ostra atroficzna** — *„antibiotic sore mouth"* (Q203), grzbiet języka, NIE pod protezą. **(B) rzekomobłoniasta** — *thrush* z białym nalotem, noworodki/immunosupresja. **(C) NUG** — bakteryjne (krętki + *Fusobacterium*, Q113/2019), nie kandydoza. **(E) cheilitis angularis** — kąty ust, *„zajady"*, mieszane *Candida + S. aureus*; często z stomatopatią protetyczną razem (wspólna etiologia *Candida*). Klucz: stomatopatia = pod protezą + przewlekła + rumieniowa + *Candida*."
+    },
+    {
+      "id": "mju-zal-215",
+      "text": "Spośród poniższych drobnoustrojów Gram-DODATNI jest:",
+      "options": [
+        "Porphyromonas gingivalis",
+        "Aggregatibacter actinomycetemcomitans",
+        "Corynebacterium matruchotii",
+        "Fusobacterium nucleatum",
+        "Veillonella parvula"
+      ],
+      "correct": "c",
+      "explanation": "***Corynebacterium matruchotii*** = **Gram-DODATNIA pałeczka** o charakterystycznym kształcie ***„test tube brush"*** (krótkie, grube pałeczki z długimi włókienkami wystającymi na zewnątrz — Q124/2019, Q134/2019). Tworzy w biofilmie naddziąsłowym charakterystyczne agregaty z paciorkowcami (*„corn cob structures"* — Q162/2025). Stąd **C**. Pozostałe to **klasyczne Gram-UJEMNE periodontopatogeny lub komensale**: **(A) P. gingivalis** — Gram(-) pałeczka, czerwony kompleks (Q163/2025), pigmentowana czarno na agarze krwawym, asacharolityczna. **(B) AA** — Gram(-) **ziarniako-pałeczka** (coccobacillus), kapnofil, leukotoksyna (Q151/2025, Q191/2025). **(D) F. nucleatum** — Gram(-) **wrzecionowata pałeczka** beztlenowa, *bridge organism* (Q188/2025). **(E) V. parvula** — Gram(-) ziarniak beztlenowy, fermentuje lactate (Q138/2019, Q168/2025). Klucz mnemoniczny: **Gram(+) w jamie ustnej (SACL)**: ***S***treptococcus, ***A***ctinomyces, ***C***orynebacterium, ***L***actobacillus + *Rothia*, *Eubacterium*. **Gram(-)**: ***NEVAPFC*** — ***N***eisseria, ***E***ikenella, ***V***eillonella, ***A***ggregatibacter, ***P***orphyromonas/Prevotella, ***F***usobacterium, ***C***apnocytophaga, *Treponema* (krętki bez klasyfikacji)."
+    },
+    {
+      "id": "mju-zal-216",
+      "text": "Bakterie najczęściej występujące w próchnicy szkliwa i cementu korzeniowego to:",
+      "options": [
+        "Streptococcus mutans, Lactobacillus spp. i Actinomyces spp.",
+        "Streptococcus mutans, Streptococcus sanguinis i Neisseria spp.",
+        "Streptococcus mutans, Veillonella spp. i Capnocytophaga spp.",
+        "Actinomyces, Porphyromonas i Fusobacterium",
+        "Lactobacillus, Treponema i Tannerella"
+      ],
+      "correct": "a",
+      "explanation": "**Klasyczna triada próchnicowa**: ***S. mutans*** (inicjator demineralizacji — szkliwo, Q10/2023, Q128/2019), ***Lactobacillus*** (rozprzestrzeniacz, dominuje w głębokiej próchnicy zębiny — kwasooporny do pH <4, Q110/2019), ***Actinomyces*** (próchnica korzenia/cementu — *A. naeslundii*, *A. viscosus*, *Rothia dentocariosa* — Q116/2019, Q190/2025). Stąd **A** — ta sama grupa atakuje zarówno szkliwo (młodsi) jak i cement korzenia (seniorzy z recesją dziąseł). Klucz fizjopatologiczny: **fazy próchnicy**: (1) inicjacja na szkliwie → *S. mutans* + paciorkowce, (2) progresja w zębinę → +*Lactobacillus*, (3) korzeniowa po recesji → *Actinomyces*. Pułapki: **(B) S. sanguinis + Neisseria** — to **PIONIERZY ZDROWEJ płytki** (Q11/2023, Q187/2025), nie patogenne. **(C) Veillonella + Capnocytophaga** — *Veillonella* anty-kariogenne (rozkład lactate, Q138/2019), *Capnocytophaga* w periodontologii (Q195/2025), nie próchnica. **(D) Actinomyces + Porphyromonas + Fusobacterium** — mieszanka próchnica + periodontitis, niepoprawnie. **(E) Lactobacillus + Treponema + Tannerella** — *Treponema* + *Tannerella* to czerwony kompleks periodontitis (Q163/2025). Klucz: próchnica = **MLA** (mutans + lactobacillus + actinomyces)."
+    },
+    {
+      "id": "mju-zal-217",
+      "text": "Który z poniższych gatunków wytwarza leukotoksynę?",
+      "options": [
+        "Aggregatibacter actinomycetemcomitans",
+        "Porphyromonas gingivalis",
+        "Tannerella forsythia",
+        "Treponema denticola",
+        "Fusobacterium nucleatum"
+      ],
+      "correct": "a",
+      "explanation": "Powtórka z 2025 (Q191) — ***Aggregatibacter actinomycetemcomitans*** wytwarza **LEUKOTOKSYNĘ (LtxA)**, białko z rodziny **RTX (*repeats in toxin*)** podobne do α-hemolizyny *E. coli* i HlyA *Bordetella*. **Mechanizm**: tworzy **pory w błonach leukocytów** (zwłaszcza neutrofili i limfocytów ludzkich — selektywna dla LFA-1, integryny β2) → liza komórek odpornościowych → **lokalna immunosupresja** → bakteria omija odpowiedź wrodzoną. **Klinicznie**: kluczowy patogen ***Localized Aggressive Periodontitis*** (LAP, dawniej ”młodzieńczy/juwenilny periodontitis"; Q25/2023, Q112/2019) — charakterystyczne **szybkie niszczenie kości wokół pierwszych trzonowców i siekaczy** u młodzieży. ***Klon JP2*** (delecja 530pz w promotorze ltxA → super-ekspresja leukotoksyny) jest szczególnie patogenny, częsty u młodzieży afro-pochodzenia. Pułapki — *toksyny innych periodontopatogenów* (kategoria toksyn periodontologicznych): **(B) gingipainy** (Rgp/Kgp) — *P. gingivalis*, proteazy cysteinowe (Q119/2019). **(C) BspA + cysteine proteases** — *T. forsythia*. **(D) dentilizyna** — *T. denticola*, chymotryptyczna proteaza serynowa kolagenu. **(E) FadA, MORN repeat protein** — *F. nucleatum*, adhezyna do nabłonka i koagregacji. Klucz: AA = leukotoksyna = niszczy neutrofile."
+    },
+    {
+      "id": "mju-zal-218",
+      "text": "Najbardziej próchnicogennym cukrem jest:",
+      "options": [
+        "glukoza (monosacharyd, produkt trawienia skrobi)",
+        "fruktoza (monosacharyd, klasyczny ”cukier owoców")",
+        "laktoza (disacharyd, główny cukier mleka)",
+        "sacharoza (disacharyd glukoza + fruktoza)",
+        "maltoza (disacharyd, produkt rozkładu skrobi)"
+      ],
+      "correct": "d",
+      "explanation": "**Sacharoza** = **najbardziej kariogenny cukier** z 3 powodów: **(1) Substrat dla GTF** ***S. mutans*** — ***glukozylotransferaza*** rozkłada wiązanie α(1→β2) glukozy-fruktozy → uwolniona glukoza polimeryzowana do **NIEROZPUSZCZALNYCH glukanów** (mutany) = **matryca biofilmu** przylegającego do szkliwa (Q6/2023, Q33/2023). Bez sacharozy *S. mutans* nie tworzy ufortyfikowanej płytki. **(2) Substrat dla FTF** ***S. salivarius*** — fruktoza → lewan (Q34/2023, Q123/2019, Q164/2025) jako rezerwa energii w biofilmie. **(3) Bezpośredni fermentowalny** — *S. mutans*, *Lactobacillus* metabolizują → kwas mlekowy (Q149/2019) → demineralizacja. Stąd **D**. Pułapki — *inne cukry, mniejsza kariogenność*: **(A) glukoza** — fermentowalna, ale **brak substrate dla GTF** (potrzebny disacharyd). **(B) fruktoza** — fermentowalna, ale brak GTF substrate. **(C) laktoza** — fermentowalna głównie u dzieci karmionych mlekiem (próchnica butelkowa — Q126/2019); znacznie mniej kariogenna niż sacharoza, słabsza dla GTF. **(E) maltoza** — fermentowalna, ale słabszy substrat GTF (głównie dla GTF-S typu S. salivarius). Klucz mnemoniczny: ***„sacharoza = arch-villain"*** próchnicy — jedyny cukier z DWOMA mechanizmami (substrat GTF + fermentowalność). WHO rekomenduje **<10% energii dziennej z cukrów wolnych** (FAO/WHO 2003)."
+    },
+    {
+      "id": "mju-zal-219",
+      "text": "Liczba bakterii znajdujących się w 1 mikrolitrze (μl) śliny u zdrowego człowieka to około:",
+      "options": [
+        "10 bakterii (mniej niż w wodzie z kranu)",
+        "1 000 bakterii (jak w czystej wodzie pitnej)",
+        "100 000 bakterii (10⁵ CFU/μl, czyli 10⁸ CFU/ml)",
+        "10 000 000 bakterii (10⁷/μl = 10¹⁰/ml)",
+        "1 000 000 000 bakterii (10⁹/μl = 10¹²/ml)"
+      ],
+      "correct": "c",
+      "explanation": "**Liczba bakterii w ślinie zdrowego dorosłego**: **~10⁸ CFU/ml** (sto milionów w mililitrze) = **~10⁵ CFU/μl** (sto tysięcy w mikrolitrze). To bardzo bogata flora — ślina jest *„rozproszonym biofilmem"* zawierającym **>700 gatunków bakterii** (Human Oral Microbiome Database, HOMD). Skład planktonicznej śliny: **paciorkowce** (40-60%, *S. salivarius* dominuje), *Veillonella* (10-15%), *Neisseria* (5-10%), *Granulicatella*, *Gemella*, *Prevotella*, *Fusobacterium*. Stąd **C**. Pułapki — błędna skala wielkości: **(A) 10 bakterii** — to byłoby praktycznie sterylne (woda z kranu ma ~10²-10³/ml). **(B) 1000** — woda pitna oczyszczana (~10³-10⁴/ml maks. wg standardów). **(D) 10⁷/μl** = **10¹⁰/ml** — to **biofilm poddziąsłowy**, nie ślina (kieszonki dziąsłowe mają 10⁸-10¹⁰/ml). **(E) 10⁹/μl** = 10¹²/ml — niefizjologiczne, to byłaby gęsta zawiesina bakteryjna. Klucz dydaktyczny — **gradient gęstości w jamie ustnej**: **ślina ~10⁸/ml**; **płytka naddziąsłowa ~10⁹-10¹⁰/g**; **biofilm poddziąsłowy ~10¹⁰-10¹¹/g** (najgęstsze). Dla porównania: **kał ~10¹¹-10¹² CFU/g** (mikrobiota jelitowa — najgęstsza w organizmie)."
+    },
+    {
+      "id": "mju-zal-220",
+      "text": "Standardowe podłoże do testu filamentacji (germ tube test) Candida albicans to:",
+      "options": [
+        "0,9% roztwór NaCl (sól fizjologiczna)",
+        "surowica zwierzęca (królicza, bydlęca) lub ludzka",
+        "żółtko jaja kurzego (homogenat)",
+        "mleko UHT pełnotłuste",
+        "agar Sabouraud (płynny, bez agaru)"
+      ],
+      "correct": "b",
+      "explanation": "**Test filamentacji (*germ tube test*, GTT)** = klasyczna **szybka diagnostyka różnicowa *Candida albicans*** od innych gatunków *Candida* (rutynowy w 2-4h). **Procedura**: niewielki posiew drożdży + **0,5 ml surowicy** (klasycznie *królicza*, też ludzka, bydlęca) → inkubacja **37°C × 2-4 godz.** → mikroskopia (powiększenie ×400). ***C. albicans*** wytwarza **kiełkowe rurki** (*germ tubes*) — krótkie, niezwężone wypustki cytoplazmatyczne wyrastające bezpośrednio z komórki drożdży (nie z hyf!) → **transition yeast-to-hypha**, kluczowy czynnik wirulencji. **Stąd B**. **Mechanizm filamentacji**: w surowicy obecne są **białka indukujące** (głównie albumina, prawdopodobnie poprzez **wiązanie żelaza** + transferyna) → uruchamiają geny *HWP1*, *ALS3*, *ECE1* → przejście do formy hyfalnej. **Klinicznie ważne**: ***C. albicans GTT(+)*** — 95% szczepów; ***C. dubliniensis*** może dawać słaby GTT (+/-) — wymaga dodatkowych testów (wzrost w 42°C — *dubliniensis* (-), *albicans* (+); chrom-agar Candida); ***C. glabrata, C. krusei, C. parapsilosis*** = GTT (−). Pułapki — *niefunkcjonalne podłoża*: **(A) NaCl** — brak induktorów; drożdże nie tworzą filamentów. **(C) żółtko jaja** — używane w testach lipazy (*Egg yolk agar* dla *C. perfringens*). **(D) mleko** — brak induktorów. **(E) Sabouraud** — standardowy do hodowli, nie do GTT (Q44/2023, Q130/2019). Klucz: GTT = surowica + 37°C + 3h = albicans."
+    },
+    {
+      "id": "mju-zal-221",
+      "text": "Martwiczo-wrzodziejące zapalenie dziąseł (NUG, choroba Vincenta) jest wywoływane przez kompleks bakterii:",
+      "options": [
+        "Streptococcus pyogenes + Streptococcus mutans",
+        "Lactobacillus acidophilus + Candida albicans",
+        "Aggregatibacter actinomycetemcomitans + Capnocytophaga",
+        "Porphyromonas gingivalis + Tannerella forsythia + Treponema denticola",
+        "Fusobacterium nucleatum + Treponema vincentii (kompleks krętkowo-fuzobakteryjny)"
+      ],
+      "correct": "e",
+      "explanation": "**NUG (choroba Vincenta, angina Plauta-Vincenta)** — powtórka klasyka Q13/2019, Q15/2019, Q24/2023, Q55/2022. **Patognomoniczny duet w rozmazie**: ***Treponema vincentii*** + ***T. denticola*** (krętki) + ***Fusobacterium nucleatum*** (wrzecionowate pałeczki Gram-ujemne) — *kompleks krętkowo-fuzobakteryjny*. **Triada kliniczna**: **(1) ból** (różni od przewlekłego periodontitis, bezbolesnego); **(2) krwawienie** spontaniczne i przy dotyku; **(3) szara pseudobłona** martwicy brodawek międzyzębowych — *„cratered papillae"*. **Czynniki ryzyka**: **stres** (akronim *„STRESS"* dla NUG), **palenie** (~98% chorych pali!), **immunosupresja**, **niedożywienie** (witamina C, białko), **HIV** (NUG/NUP/Noma w późnym AIDS). **Leczenie**: drenaż + płukanie 1,5% H2O2 + **metronidazol** (skuteczny przeciw beztlenowcom — Q226 niżej) + higiena + zaprzestanie palenia. **Stąd E**. Pułapki: **(A) S. pyogenes + S. mutans** — paciorkowce, NIE klasyk NUG. **(B) Lacto + Candida** — próchnica + kandydoza. **(C) AA + Capnocytophaga** — kompleks zielony Socranskyego, młodzieńczy periodontitis. **(D) czerwony kompleks** — przewlekły periodontitis dorosłych (Q163/2025), NIE NUG. Klucz: NUG = krętki + Fusobacterium + stres."
+    },
+    {
+      "id": "mju-zal-222",
+      "text": "Bakteria jamy ustnej wytwarzająca charakterystyczny barwnik (pigment) to:",
+      "options": [
+        "Streptococcus salivarius",
+        "Veillonella parvula",
+        "Prevotella denticola",
+        "Neisseria mucosa",
+        "Actinomyces viscosus"
+      ],
+      "correct": "c",
+      "explanation": "***Prevotella denticola*** = **Gram(-) pałeczka beztlenowa pigmentowana**, kolonia czarna lub brązowa na agarze krwawym. Należy do **kompleksu pomarańczowego** Socranskyego — periodontopatogen towarzyszący *P. intermedia*, *P. nigrescens*, *P. melaninogenica*. **Mechanizm pigmentu**: wszystkie pigmentowane *Bacteroides*-like (P. gingivalis, Prevotella spp.) tworzą **czarne kolonie** dzięki **akumulacji żelaza z heminy** w błonie zewnętrznej — degradują hemoglobinę proteazami, gromadzą hem-Fe (stąd nazwa rodzaju ***Porphyromonas*** od *„porphyrin"* — pierścień porfirynowy hemu, Q119/2019). Stąd **C**. Klinicznie: pigmentowane *Prevotella* + *Porphyromonas* na agarze są łatwo identyfikowalne po 5-7 dniach inkubacji beztlenowej (kolonie zaczynają się od jasnoszarych → ciemnieją z czasem). Pułapki — *bakterie BEZ pigmentu*: **(A) S. salivarius** — γ-hemoliza, kolonie kremowe (Q86/2022, Q123/2019, Q164/2025). **(B) V. parvula** — Gram(-) ziarniak beztlenowy, kolonie szare/białe (Q138/2019). **(D) N. mucosa** — Gram(-) dwoinka tlenowa, kolonie szare/żółtawe (różowe na czekoladzie). **(E) A. viscosus** — Gram(+) pałeczka, kolonie kremowobiałe, gładkie ”viscous" śluzowate (stąd nazwa *„viscosus"*). Klucz mnemoniczny: **bakterie pigmentowane jamy ustnej = czarni Bacteroides-like** (*Porphyromonas*, *Prevotella spp.* pigmentowane); **bezbarwne** = wszystkie inne."
+    },
+    {
+      "id": "mju-zal-223",
+      "text": "Ciałka Negriego (Negri bodies) to charakterystyczne wtręty wewnątrzkomórkowe stwierdzane w:",
+      "options": [
+        "śluzówce policzkowej pacjentów z odrą (plamki Koplika)",
+        "neuronach mózgu (głównie róg Ammona) pacjentów z wścieklizną",
+        "keratynocytach skóry w opryszczce (ciałka Cowdry typ A)",
+        "hepatocytach wątroby w żółtej gorączce (ciałka Councilmana)",
+        "komórkach nabłonka dróg moczowych w cytomegalii (komórki ”owl-eye")"
+      ],
+      "correct": "b",
+      "explanation": "**Ciałka Negriego** (*Negri bodies*) — eozynofilne wtręty cytoplazmatyczne ~2-10 µm średnicy, **PATOGNOMONICZNE dla WŚCIEKLIZNY** (*Rabies*, *Lyssavirus*, *Rhabdoviridae*). Lokalizacja: głównie ***neurony rogu Ammona (hippocampus)*** i komórek Purkinjego móżdżku — wykrywane post-mortem (sekcja mózgu). **Histologicznie**: barwienie hematoksyliną-eozyną (HE) lub Sellera (fuksyna karbolowa + błękit metylenowy) → ciałka **różowe/czerwone** na fioletowym tle cytoplazmy. **Skład molekularny**: skupiska wirusowych nukleokapsydów (RNA + N-protein), miejsca replikacji *Lyssavirus*. Stąd **B**. **Klinicznie**: wścieklizna ma **prawie 100% śmiertelność** po wystąpieniu objawów (jedna z najwyższych w medycynie!); diagnostyka **przyżyciowa** trudna — biopsja skóry karku (wybarwianie immunofluorescencyjne RABV), ślina (RT-PCR); **post-mortem** — ciałka Negriego klasyczne, ale czulsze: **DFA z mózgu** (test referencyjny WHO). Pułapki — *inne charakterystyczne wtręty wirusowe*: **(A) plamki Koplika** — **wewnątrzśluzówkowe**, NIE wewnątrzkomórkowe; patognomoniczne dla **odry** (Q6/2025, Q156/2025). **(C) ciałka Cowdry A** — wewnątrzjądrowe, **HSV-1/2** (opryszczka, *intranuclear inclusions*). **(D) ciałka Councilmana** — apoptotyczne hepatocyty w **żółtej gorączce, HCV**. **(E) ”owl-eye"** — wewnątrzjądrowe wtręty **CMV** (cytomegalia kongenitalna). Klucz mnemoniczny: ***„Negri = nerve = neuron"*** = wścieklizna."
+    }
+  ]
+}

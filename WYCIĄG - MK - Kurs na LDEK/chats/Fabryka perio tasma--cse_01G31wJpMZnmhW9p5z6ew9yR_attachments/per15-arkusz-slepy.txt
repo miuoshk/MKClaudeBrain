@@ -1,0 +1,175 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER15-001
+
+Zalecany okres obserwacji tkanek przyzębia po zakończeniu leczenia periodontologicznego, poprzedzający założenie aparatu ortodontycznego, wynosi:
+
+A. od 3 do 7 dni
+B. od 2 do 4 tygodni
+C. od 4 do 6 tygodni
+D. od 6 do 10 tygodni
+E. od 3 do 6 miesięcy
+
+### PER15-002
+
+Oceń poprawność stwierdzeń dotyczących migracji zębów u osób dorosłych:
+
+1) W przebiegu fizjologicznej migracji zębów zęby odcinków bocznych przemieszczają się dystalnie.
+2) Fizjologiczna migracja zębów prowadzi do powstawania wtórnych stłoczeń w odcinku przednim u osób w wieku średnim.
+3) Patologiczne migracje zębów w przebiegu zapalenia przyzębia obejmują przede wszystkim odcinki boczne szczęki i żuchwy.
+4) Głównym czynnikiem etiologicznym patologicznych migracji zębów jest fizjologiczna mezjalizacja zębów bocznych.
+5) Nasilenie patologicznych migracji zębów wiąże się z utratą kości wyrostka zębodołowego, zapaleniem dziąseł i brakami zębowymi.
+
+A. 2 i 5
+B. 1, 2 i 5
+C. 3 i 4
+D. 2 i 4
+E. 1, 2, 3 i 5
+
+### PER15-003
+
+Oceń poprawność stwierdzeń dotyczących aparatów ortodontycznych u pacjentów z zapaleniem przyzębia:
+
+1) Większość tych pacjentów leczy się aparatami stałymi, ponieważ pozwalają one precyzyjnie kontrolować rotacje i intruzje.
+2) Na zębach trzonowych zaleca się stosowanie rurek zamiast pierścieni ortodontycznych.
+3) Skuteczność nakładek ortodontycznych u pacjentów z zaawansowanym zapaleniem przyzębia została potwierdzona badaniami naukowymi.
+4) Przy zębach, które utraciły podparcie kostne, należy zmniejszyć wielkość siły nacisku.
+5) Preferuje się ligatury elastyczne, ponieważ ułatwiają one oczyszczanie okolicy zamków.
+
+A. 1, 2 i 3
+B. 3, 4 i 5
+C. tylko 1
+D. 1, 2, 3 i 4
+E. 1, 2 i 4
+
+### PER15-004
+
+U pacjenta z zapaleniem przyzębia samoistnej korekty patologicznych migracji zębów po samym leczeniu periodontologicznym można oczekiwać w przypadku:
+
+A. wychylenia dowargowego siekaczy górnych o 3 mm przy poziomej utracie kości sięgającej połowy długości korzenia
+B. rotacji siekacza bocznego o 30 stopni utrwalonej kontaktem z zębem przeciwstawnym
+C. przemieszczeń zębów nieprzekraczających 1 mm po wygojeniu tkanek przyzębia
+D. ekstruzji siekacza o 2 mm z rozchwianiem drugiego stopnia
+E. diastemy szerokości 4 mm przy zębach ze znaczną utratą podparcia kostnego
+
+### PER15-005
+
+Pacjentka lat 45, leczona aparatem stałym z powodu patologicznych migracji zębów, zgłasza się na wizytę kontrolną w ósmym miesiącu terapii; stwierdzono krwawienie z kieszonek, zaczerwienienie i obrzęk dziąseł oraz obfitą płytkę nazębną. Postępowaniem z wyboru jest:
+
+A. skrócenie odstępu między wizytami kontrolnymi do sześciu tygodni bez przerywania przesunięć
+B. wymiana ligatur stalowych na elastyczne, aby ułatwić pacjentce oczyszczanie zamków
+C. zdjęcie aparatu i trwałe odstąpienie od dalszego leczenia ortodontycznego
+D. przerwanie leczenia ortodontycznego do czasu uzyskania remisji choroby przyzębia
+E. zwiększenie sił ortodontycznych, aby skrócić czas noszenia aparatu
+
+### PER15-006
+
+Wskaż prawidłowy opis zależności między ortodontycznym przesuwaniem zębów a poziomem kości wyrostka zębodołowego u pacjenta z chorobą przyzębia:
+
+A. przesuwanie zębów nasila utratę kości niezależnie od stanu zapalnego, dlatego pozostaje w tej grupie przeciwwskazane
+B. przesuwanie zębów w przyzębiu zredukowanym bez cech zapalenia nasila utratę kości, a przy aktywnym zapaleniu pozostaje dla niej obojętne
+C. przesuwanie zębów w przyzębiu zredukowanym bez cech zapalenia nie nasila utraty kości, a przy aktywnym zapaleniu może ją pogłębiać
+D. o dalszej utracie kości decyduje wielkość zastosowanej siły, a nie obecność stanu zapalnego
+E. zredukowana wysokość wyrostka zębodołowego stanowi przeciwwskazanie do przesuwania zębów nawet po wygojeniu zapalenia, ustąpieniu krwawienia i spłyceniu kieszonek do wartości fizjologicznych
+
+### PER15-007
+
+Oceń poprawność stwierdzeń dotyczących retencji po leczeniu ortodontycznym u chorych periodontologicznych:
+
+1) Stabilność wyniku leczenia ortodontycznego u dorosłych jest bardziej przewidywalna niż u pacjentów w wieku rozwojowym.
+2) Uzyskanie dobrze zbalansowanej okluzji gwarantuje stabilność wyniku przy zębach ze znacznie obniżonym podparciem kostnym.
+3) Stałe retainery pełnią rolę szyny periodontologicznej, zachowując fizjologiczną ruchomość szynowanych zębów.
+4) Zredukowana wysokość wyrostka zębodołowego może nie zapewnić wystarczającego podparcia dla sił mięśni warg, policzków i języka.
+5) Aparatami retencyjnymi z wyboru są w tej grupie aparaty zdejmowane, a retainery stałe stosuje się wyjątkowo.
+
+A. 3 i 4
+B. tylko 3
+C. 1 i 4
+D. 2, 3, 4 i 5
+E. 1 i 2
+
+### PER15-008
+
+Wskaż prawidłowe zestawienie ograniczeń metod odtwarzania braków zębowych u pacjenta z zaawansowanym zapaleniem przyzębia:
+
+A. wszczepy zachowują się w tej grupie podobnie jak u osób ze zdrowym przyzębiem, a liczba powikłań w obserwacji długoterminowej jest w obu grupach zbliżona
+B. wszczepy dają w tej grupie więcej powikłań, a uzupełnienia oparte na zębach ze znaczną utratą podparcia kostnego mogą pogarszać ich rokowanie
+C. uzupełnienia oparte na zębach filarowych z utratą podparcia kostnego poprawiają rokowanie tych zębów, ponieważ rozkładają siły żucia
+D. gorsze zachowanie wszczepów w tej grupie ogranicza się do okresu gojenia i nie dotyczy obserwacji długoterminowej
+E. utrata podparcia kostnego zębów filarowych nie wpływa na długoterminowe rokowanie uzupełnienia protetycznego
+
+### PER15-009
+
+Do typowych elementów obrazu klinicznego patologicznych migracji zębów nie należy:
+
+A. diastema i szparowatość zębów w przednim odcinku szczęki i żuchwy
+B. wtórne stłoczenie siekaczy po mezjalizacji zębów bocznych
+C. wychylenie dowargowe górnych zębów siecznych
+D. rotacja zębów w obrębie łuku zębowego
+E. ekstruzja zęba, czyli jego przemieszczenie dokoronowe
+
+### PER15-010
+
+Wskaż prawidłowy wniosek z wieloletnich obserwacji poziomu kości wyrostka zębodołowego u chorych z zapaleniem przyzębia leczonych periodontologicznie albo zespołowo z ortodontą:
+
+A. dołączenie leczenia ortodontycznego przyspieszyło utratę kości, dlatego odstępuje się od niego u chorych periodontologicznych
+B. poziom kości poprawił się w grupie leczonej zespołowo, a pogorszył w grupie leczonej periodontologicznie
+C. różnice między grupami były istotne i przemawiały za ograniczeniem leczenia ortodontycznego do osób z nienaruszonym przyzębiem
+D. nie stwierdzono istotnych różnic między grupami, a leczenie ortodontyczne nie pogorszyło wyniku leczenia periodontologicznego
+E. leczenie zespołowe dało lepszy poziom kości niż samo leczenie periodontologiczne, a przewaga ta ujawniła się dopiero po dziesięciu latach obserwacji
+
+### PER15-011
+
+U pacjenta lat 52 po zakończonym leczeniu periodontologicznym planowana jest ortodontyczna korekta wychylonych siekaczy górnych; badanie poprzedzające założenie aparatu powinno obejmować:
+
+A. ocenę płytki i krwawienia oraz pomiar głębokości kieszonek przy czterech powierzchniach każdego zęba, uzupełnione zdjęciem zgryzowo-skrzydłowym odcinków bocznych
+B. ocenę płytki i krwawienia, pomiar kieszonek i utraty przyczepu przy sześciu powierzchniach każdego zęba oraz ocenę radiologiczną
+C. ocenę wskaźnika płytki i krwawienia, bez sondowania kieszonek, o ile zęby nie wykazują rozchwiania
+D. sondowanie kieszonek przy sześciu powierzchniach w odcinku przednim oraz zdjęcie pantomograficzne
+E. pomiar głębokości kieszonek i utraty przyczepu przy sześciu powierzchniach każdego zęba, bez oceny radiologicznej i bez rejestracji krwawienia
+
+### PER15-012
+
+Oceń poprawność stwierdzeń dotyczących organizacji i nadzoru nad leczeniem ortodontycznym u chorych z zapaleniem przyzębia:
+
+1) Pacjenci dobrze współpracujący w fazie podtrzymującej leczenia periodontologicznego rzadziej doświadczają nawrotów zapalenia i migracji zębów po leczeniu.
+2) Leczenie ortodontyczne chorego z zapaleniem przyzębia prowadzi ortodonta samodzielnie, bez udziału periodontologa.
+3) Konstrukcję aparatu ortodontycznego planuje się tak, aby nie zwiększała retencji płytki nazębnej.
+4) W trakcie leczenia ortodontycznego stan tkanek przyzębia należy regularnie monitorować.
+5) Przed rozpoczęciem leczenia pacjenta trzeba poinformować o konieczności kontynuacji leczenia retencyjnego.
+
+A. 1, 3, 4 i 5
+B. 1, 2, 4 i 5
+C. 2, 3, 4 i 5
+D. tylko 2
+E. 1 i 5

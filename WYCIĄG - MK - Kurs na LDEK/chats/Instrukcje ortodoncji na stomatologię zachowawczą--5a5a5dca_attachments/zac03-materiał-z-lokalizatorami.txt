@@ -1,0 +1,160 @@
+3. Komputer i internet – nowe elementy ergonomii stomatologicznej
+Krzysztof Woźniak
+
+3.1. Komputer
+
+Komputery stanowią dziś nieodłączny element wszystkich szybko
+rozwijających się dziedzin życia człowieka. Odgrywają również podstawową rolę w praktyce medycznej. Co więcej, stały się tak przyjazne dla użytkowników jak samochód, którego eksploatacja nie wymaga już znajomości budowy ani sposobu działania. Wystarczy wiedzieć, że komputer to uniwersalne urządzenie przeznaczone do przechowywania i szybkiego przetwarzania informacji. Pierwszoplanową i najważniejszą kwestią dla klinicysty stała się natomiast wiedza o możliwościach ich praktycznego wykorzystania (ryc. 3.1). Obecnie każdy mijający miesiąc przynosi zmiany w technologiach informatycznych. Poniżej przedstawiono główne kierunki zastosowania komputerów i internetu w praktyce stomatologicznej.
+
+3.2. Zastosowanie komputerów w gromadzeniu danych klinicznych i w administracji
+
+Najstarszym i wciąż podstawowym zastosowaniem komputerów w medycynie jest administracja. Z problematyką zarządzania praktyką stomatologiczną wcześniej czy później spotka się każdy klinicysta.
+Komputery upraszczają znacznie tę część działalności lekarza, oszczędzając
+jego czas i umożliwiając uzyskanie ogólnego obrazu wszystkich zasobów praktyki w dowolnym czasie. Również ręcznie wypełniana, tradycyjna historia choroby pacjenta zastępowana jest przez odpowiednio skonfigurowaną bazę danych, cechującą się licznymi zaletami, m.in.: czytelnością zapisu informacji, standaryzacją postępowania, eliminacją opuszczania pytań podczas przeprowadzania wywiadu i szybkim dostępem do zgromadzonych informacji. Programy do całościowej obsługi praktyki
+
+stomatologicznej najczęściej złożone są z następujących podstawowych modułów: Rejestr pacjentów – podstawowy moduł programu umożliwiający identyfikację pacjenta na podstawie minimalnej ilości danych. Rejestracja pacjentów – najprostszą formą jest terminarz przyjęć, skonstruowany w układzie tygodniowym lub dziennym. Program pozwala na ustalanie godzin przyjęć, planowanie wizyt, szybkie wyszukiwanie wolnych terminów. W formie zaawansowanej harmonogram pracy może być ustalany zgodnie z przewidywanym czasem trwania każdej wizyty dzięki tzw. analizatorowi wykorzystania czasu. Karta pacjenta – zawiera wszystkie podstawowe dane wymagane przez prawodawstwo polskie i wywiad lekarski. Karta leczenia – zawiera plan leczenia i czytelny diagram. Stworzenie opisów wykonywanych procedur umożliwia ich późniejsze wprowadzanie jednym kliknięciem myszy. Moduł ten umożliwia również drukowanie skierowań i zaświadczeń. Moduł zdjęciowy – obsługuje dowolne źródła obrazu cyfrowego, tj. radiografy cyfrowe, kamery wewnątrzustne, aparaty cyfrowe. Umożliwia również archiwizację zeskanowanych pantomogramów. Baza leków – zawiera obszerną informację o dostępnych na rynku lekach, oblicza dawki i drukuje recepty. Moduł finansowy – obejmuje rachunkowość (archiwizuje zobowiązania finansowe pacjentów i przygotowuje rachunki), tworzy listy płac pracowników i rozliczenia w systemie ubezpieczeń. Moduł statystyczny – umożliwia uzyskanie dowolnych zestawień, np. ile wykonano koron, ilu pacjentów nie przyszło na wizytę w danym miesiącu itd.
+
+3.3. Zastosowanie komputerów w analizie sygnału
+
+Wykładnikiem szybkiego postępu w technologii mikroprocesorów jest ich wykorzystanie w medycznej aparaturze diagnostycznej. Jednym z podstawowych zastosowań mikroprocesorów jest próbkowanie i przetwarzanie sygnałów analogowych do postaci cyfrowej w celu ich analizy na podstawie skomplikowanych algorytmów. Takie postępowanie otwiera przed diagnostyką stomatologiczną szerokie możliwości, umożliwiając jednocześnie wykorzystanie nowych zjawisk fizycznych.
+
+Ponadto ogromną zaletą cyfrowej analizy danych jest uzyskiwanie wymiernych i porównywalnych wyników niemierzalnych dotąd procesów biologicznych. Proste urządzenia tego typu stosowane w diagnostyce stomatologicznej nie mają możliwości przechowywania danych i pozbawione są typowego interfejsu komputera, czyli klawiatury i monitora. Inne natomiast realizują wymóg archiwizacji otrzymanych wyników badań przez połączenie z komputerem osobistym zgodnym z IBM PC (personal computer ). Przykłady zastosowań to: endometria (Raypex, Apit), aplikacja znieczuleń (Wand), diagnostyka próchnicy (Diagnodent), automatyczna rejestracja koloru zębów (VITA Easyshade), pomiar głębokości kieszonek dziąsłowych (Florida, Peri-Probe, Jeffcoat), dynamiczny pomiar ruchomości zębów (Periotest) lub objętości płynu dziąsłowego (Periotron), analiza warunków zgryzowych (T-scan).
+
+3.4. Zastosowanie komputerów w cyfrowym przetwarzaniu obrazu
+
+Rozwój nowoczesnych metod obrazowania w diagnostyce medycznej nierozłącznie wiąże się z zastosowaniem komputerów. Dotyczy to zarówno metod obrazowania stanowiących domenę radiologii (radiowizjografia, tomografia komputerowa, magnetyczny rezonans jądrowy, ultrasonografia), jak i tradycyjnych metod obrazowania optycznego, w których obraz generowany jest elektronicznie (endoskopy, kamery wewnątrzustne, aparaty cyfrowe). W rezultacie wszystkie obrazy mogą być przechowywane w postaci cyfrowej i analizowane przez komputer. Nowoczesne metody obrazowania stanowią tym samym najbardziej spektakularny przykład zastosowania komputerów w medycynie i stomatologii przełomu XX i XXI wieku, zasługując jednocześnie na szersze omówienie.
+3.4.1. Radiografia cyfrowa
+
+Od czasu wprowadzenia radiografii cyfrowej (opatentowana przez firmę Trophy Radiologie w 1987 roku pod nazwą radiowizjografii) tradycyjna błona rentgenowska stała się przeżytkiem minionej epoki. W ciągu zaledwie kilku lat radiografia cyfrowa oparta na technologii obrazu cyfrowego stała się metodą z wyboru w stomatologicznej diagnostyce rentgenowskiej. W metodzie tej alternatywę dla filmu rentgenowskiego
+
+stanowi detektor promieniowania RTG. W praktyce ukształtowały się dwa rozwiązania stanowiące odrębne systemy: W systemie bezpośrednim detektor stanowi kamera z czujnikiem CCD – promienie X przechodzące przez scyntylator zamieniane są na fotony, które generują impulsy elektryczne w czujniku CCD, dając obraz cyfrowy. Zaletą tego systemu jest nieograniczona żywotność czujnika, natomiast wadą duże ryzyko finansowe przy mechanicznym jego uszkodzeniu. Jest on umieszczany w jamie ustnej pacjenta (system RSV, Sens-A-Rey, Sidexis, Visualix). W systemie pośrednim detektor stanowi płytka z fosforem magazynującym – energia promieni X magazynowana jest w płytkach (każda gwarantuje wykonanie 5 tys. ekspozycji), a następnie przetwarzana przy użyciu skanera laserowego i fotodetektora na sygnał cyfrowy. Zaletą tego systemu jest mniejsze ryzyko finansowe w przypadku zniszczenia płytki przez pacjenta (Digora, DenOpitx, DigiDent) (ryc. 3.2).
+
+Radiografia cyfrowa oferuje następujące korzyści: natychmiastowy dynamiczny obraz na ekranie monitora, znacznie większe wymiary obrazu, obniżenie dawki promieniowania o ok. 90%, eliminacja tradycyjnego filmu RTG i związanej z nim obróbki chemicznej, możliwość wydruku zdjęcia w kilku kopiach na drukarce dowolnego typu, możliwość łatwego i szybkiego przesyłania obrazu w formie cyfrowej do różnych miejsc przez współczesne systemy łączności (teleradiologia), szerokie możliwości komputerowej analizy obrazu cyfrowego: wzmocnienie kontrastu, wzmocnienie brzeżne, pseudokolor, redukcja zakłóceń, zmniejszanie i powiększanie obrazu, pomiary długości i kątów, pomiary gęstości optycznej – radiodensytometria, możliwość archiwizacji w formie cyfrowej, kompresji danych i ich wielokrotnego odtwarzania (ryc. 3.3).
+
+3.4.2. Obrazowanie optyczne i rejestracja obrazu w praktyce
+
+Technologia obrazu cyfrowego w postaci nowej techniki rejestracji, zapisu, obróbki i wydruków przy użyciu aparatów cyfrowych, kamer wewnątrzustnych, komputerów i drukarek stworzyła nowe możliwości i ogromnie uprościła praktyczne wykorzystanie obrazu w stomatologii. Obraz cyfrowy jest nowym ergonomicznym narzędziem oferującym możliwości niesłychanie trudne do osiągnięcia w technikach tradycyjnych (fotografia tradycyjna, technologia zapisu wideo). Zalety obrazu cyfrowego:
+1) Natychmiastowy efekt – zaprezentowanie stanu zdrowia jamy ustnej pacjenta podczas leczenia na ekranie monitora.
+2) Niskie koszty – brak konieczności zakupu oraz wywoływania filmów i odbitek.
+
+3) Komputerowe symulacje obrazu – dające możliwość wprowadzenia na zdjęciu dowolnych modyfikacji (w tym zakresie technologia obrazu cyfrowego ma najwięcej do zaoferowania).
+
+Rejestracja obrazu w stomatologii, w szczególności zaś w stomatologii estetycznej, stała się tak niezbędna jak rentgenodiagnostyka w endodoncji. Istnieje wiele powodów, dla których rejestruje się obraz w praktyce stomatologicznej:
+1) Tworzenie dokumentacji fotograficznej – obejmuje rejestrację stanu początkowego, stanów podlegających obserwacji, poszczególnych etapów leczenia oraz osiągniętych wyników leczenia.
+2) Narzędzie komunikacji z pacjentem:
+a. edukacja pacjenta,
+b. motywacja pacjenta – możliwość sugestywnego wytłumaczenia konieczności przeprowadzenia proponowanego leczenia,
+c. demonstracja planu leczenia – dzięki wykorzystaniu odpowiedniego oprogramowania możemy stworzyć obraz przewidywanego wyniku leczenia oraz wyjaśnić sposób jego osiągnięcia,
+d. zdjęcie ułatwia podjęcie decyzji o leczeniu w przypadku, kiedy nie jest ona podejmowana samodzielnie, lecz np. przez współmałżonka lub rodziców leczonych dzieci (pacjent otrzymuje zdjęcie do domu).
+3) Narzędzie komunikacji z laboratorium stomatologicznym – dołączenie do korespondencji zdjęć znacznie upraszcza komunikację. Zdjęcia ułatwiają technikowi pracę poprzez rejestrację sytuacji w jamie ustnej pacjenta. Dają również możliwość prostszego przedstawienia stawianych zarówno przez lekarza, jak i pacjenta wymagań, ułatwiając tym samym osiągnięcie satysfakcjonującego efektu leczenia.
+4) Narzędzie komunikacji z NFZ i towarzystwami ubezpieczeniowymi – w nowoczesnych systemach ubezpieczeń zdjęcia stanowią nieocenioną pomoc w kontaktach z tymi podmiotami.
+5) Zdjęcia fotograficzne są niezwykle przydatne w przypadku sporów prawnych.
+6) Sprawowanie kontroli nad jakością świadczeń – wykonywanie i analiza zdjęć własnych przypadków pozwala na monitorowanie
+
+umiejętności i określanie jakości i osiąganych wyników pracy.
+7) Tworzenie dokumentacji dla potrzeb naukowych.
+8) Narzędzie marketingowe:
+a. demonstracja pacjentom zdjęć własnych przypadków „przed i po” leczeniu – …zrobiłem to i mogę zrobić to również dla pani/pana,
+b. tworzenie albumów zdjęciowych dla pacjentów, zawierających zdjęcia „przed i po” leczeniu – zadowolony pacjent pokazuje je w swoim otoczeniu, jednocześnie zachęcając innych do podjęcia leczenia,
+c. tworzenie własnych broszur umieszczanych w poczekalni praktyki stomatologicznej,
+d. wykorzystanie zdjęć „przed i po” leczeniu do tworzenia własnych stron internetowych.
+
+3.4.3. Aparaty cyfrowe
+
+Aparaty cyfrowe wyposażone są w fotoczuły czujnik CCD (charge coupled
+device), dzięki któremu rejestrowany obraz przetwarzany jest w elektryczne impulsy (tzw. obraz cyfrowy). Jakość zdjęć cyfrowych zależy od rozdzielczości czujnika CCD, co jednocześnie decyduje o ostrości i jakości otrzymywanych kolorów. Do zapisu obrazu cyfrowego wykorzystywana jest elektroniczna karta pamięci umieszczona w aparacie. Karta ta umożliwia przechowywanie zdjęć nawet po wyłączeniu aparatu. Zapisane na karcie zdjęcia można przenieść do komputera osobistego za pomocą bezpośredniego połączenia i natychmiast wyświetlić na monitorze. W komputerze zdjęcia można poddać różnym modyfikacjom i archiwizować je na dowolnym nośniku (dysk twardy, ZIP, CD). Aparaty cyfrowe stanowią najodpowiedniejsze narzędzie wszędzie tam, gdzie istnieje konieczność natychmiastowego obejrzenia zdjęcia lub potrzeba przetworzenia go w komputerze. Wyposażenie systemu komputerowego w kolorową drukarkę umożliwia drukowanie zdjęć o jakości nieodbiegającej od tradycyjnych odbitek. Wykonanie dobrej jakości zdjęć wewnątrzustnych za pomocą aparatu cyfrowego wymaga odpowiedniego wyposażenia dodatkowego: ekspandery – służą do odciągania ust,
+
+zestaw luster – do wykonywania zdjęć w odcinku bocznym oraz powierzchni żujących zębów, pierścieniowa lampa błyskowa – umożliwia równomierne oświetlenie łuków zębowych.
+
+3.4.4. Kamery wewnątrzustne
+
+Pierwsze kamery wewnątrzustne wyprodukowano w połowie lat 80. XX wieku na wzór endoskopów stosowanych w gastroenterologii. Podobnie jak aparaty cyfrowe większość współcześnie dostępnych na rynku kamer wykorzystuje do rejestracji obrazu czujnik CCD. Obraz z kamery można przesłać bezpośrednio do telewizora lub monitora komputerowego. Znacznie lepszym rozwiązaniem jest jednak połączenie kamery z komputerem. Taka konfiguracja sprzętowa pozwala na zapamiętywanie i obróbkę rejestrowanych obrazów, poszerzając równocześnie możliwości kamery. Współczesna kamera powinna oferować wysoką rozdzielczość obrazu, automatyczne ustawianie ostrości i parametrów oświetlenia bez potrzeby stosowania dodatkowych źródeł światła, szeroki kąt widzenia (kwadrant), zoom i stop-klatkę. Ze względów ergonomicznych wymaga się, by można było obsługiwać ją tylko jedną ręką. Nowoczesne kamery wyposażone są dodatkowo w funkcję wewnątrzustną, zewnątrzustną i makro, co ogranicza potrzebę dodatkowej regulacji ostrości. Opcjonalnie oferowana jest możliwość przesyłania obrazu drogą radiową, co znacznie zwiększa mobilność kamery wewnątrzustnej. Kamera wewnątrzustna jest niezwykle ergonomicznym narzędziem w komunikacji z pacjentem, stanowiąc swoiste medium wykorzystywane przede wszystkim w ich edukacji:
+1) Kamera wewnątrzustna po raz pierwszy umożliwiła pacjentom obserwację stanu jamy ustnej bezpośrednio na monitorze, wywołując spontaniczne zainteresowanie jej zdrowiem:
+a. wymownie ukazuje ona konieczność leczenia, co pozwala na lepszą motywację pacjenta do jego podjęcia (zdjęcia wykonane kamerą wewnątrzustną zastępują wątpliwej jakości obrazy ubytków w zębach bocznych otrzymywane np. za pomocą dwóch
+
+lusterek, gdzie pomimo wysiłków lekarza pacjent na ogół ani nie widział, ani nie rozumiał właściwie problemu),
+b. umożliwia czynne uczestnictwo w procesie planowania leczenia i lepszą jego akceptację, skutkując wprowadzaniem nowych technik leczenia do praktyki stomatologicznej,
+c. ułatwia wyjaśnienie etapów planowanego leczenia,
+d. pomaga uargumentować konieczność wprowadzenia zmian w planie leczenia podczas jego realizacji (takie sytuacje są z reguły trudno akceptowane przez pacjentów), podnosząc jednocześnie zaufanie do lekarza,
+e. po wykonanym zabiegu kamera umożliwia w łatwy i szybki sposób zademonstrowanie wyników leczenia i osiągniętych różnic w wyglądzie pacjenta, przez porównanie zdjęć „przed i po" leczeniu, ugruntowując wzajemne dobre relacje z pacjentem.
+2) Kamera dzięki funkcji stop-klatki umożliwia zatrzymanie na monitorze obrazu pola zabiegowego (np. rozmieszczenia ujść kanałów w dnie komory zębowej), tworząc tym samym swoisty przewodnik w dalszym procesie leczenia.
+3) Kamera wewnątrzustna umożliwia lekarzowi ciągłą pracę w pośrednim polu widzenia, ponieważ ma następujące zalety:
+a. łatwy podgląd miejsc trudno dostępnych,
+b. wyprostowaną i rozluźnioną pozycję podczas pracy,
+c. duży zakres powiększeń pola zabiegowego bez konieczności użycia lup powiększających.
+
+3.4.5. Komputerowe symulacje obrazu
+
+Przejście od leczenia objawowego do leczenia opartego na preferencjach pacjenta wymaga zarówno od lekarza, jak i całego personelu rozległej edukacji pacjenta. Wykorzystanie komputerów w obróbce obrazów cyfrowych umożliwia symulację wyników leczenia jeszcze przed jego rozpoczęciem. Otrzymane za pomocą aparatów cyfrowych lub kamer wewnątrzustnych cyfrowe obrazy anatomicznych struktur jamy ustnej można poddać przemodelowaniu na komputerze, np. zamknąć diastemę, rozjaśnić kolor zębów, zmniejszyć wysokość dziąseł, zmienić ustawienie zębów, zmniejszyć prognatyczne ustawienie szczęk, przemodelować bródkę
+
+itd. Zaprezentowanie pacjentowi zdjęć przedstawiających obecny stan i symulowany wynik leczenia wywiera szczególnie duże wrażenie, skutkując najczęściej pełną akceptacją proponowanego planu leczenia. Postępowanie to umożliwia również skonfrontowanie wyobrażeń i wymagań pacjenta z możliwościami dostępnych metod leczenia oraz pozwala na ewentualne przedstawienie bardziej realistycznego efektu
+leczenia. Komputerowe symulacje wyników leczenia stanowią nadzwyczaj
+udaną metodę edukacji pacjentów, wychodzącą naprzeciw ich wymaganiom i całkowicie rekompensując związane z nimi nakłady czasowe.
+
+3.4.6. CAD/CAM
+
+Symbolem drugiej połowy XX wieku stała się globalna automatyzacja i komputeryzacja przemysłu. Trendy te znalazły również swoje odzwierciedlenie w nowoczesnej technologii wytwarzania indywidualnych uzupełnień stomatologicznych określanej mianem CAD/CAM. Nadrzędnym celem wprowadzenia do stomatologii zarówno komputerowo wspomaganego projektowania (CAD – computer-assisted design), jak i komputerowo wspomaganej produkcji (CAM – computer-assisted manufacturing) jest uzyskanie zarówno wysokiej wytrzymałości, estetyki i dokładności wykonywanych uzupełnień, jak również skrócenie czasu wytwarzania (np. nawet o 13 godzin w stosunku do tradycyjnej metody wypalania ceramiki) i obniżenie kosztów produkcji (ryc. 3.4).
+
+Wykorzystujące technologię obróbki skrawaniem moduły komputerowego wspomagania produkcji (CAM) są niemal identyczne we wszystkich oferowanych systemach. Główną ich część stanowi komputerowo sterowana frezarka, wycinająca zaprojektowane uzupełnienia stomatologiczne w surówkach przygotowanych z niezwykle wytrzymałych materiałów (tytan, ceramika glinowa, ceramika na bazie tlenku cyrkonu). Różnice między poszczególnymi systemami ujawniają się dopiero w części
+
+komputerowo wspomaganego projektowania (CAD). Wyodrębniły się bowiem dwa sposoby odwzorowania pola zabiegowego, stanowiącego jednocześnie podstawę do dalszego komputerowego projektowania przyszłego uzupełnienia:
+1) Odwzorowanie optyczne za pomocą kamery CCD i trójwymiarowego skanowania przy użyciu laserowej triangulacji (Cerec, Sopha, Cicero).
+Sposób ten dzięki skróceniu czasu naświetlania umożliwia również wewnątrzustne skanowanie pola zabiegowego (Cerec).
+2) Odwzorowanie mechaniczne wykonywane stalowym próbnikiem, choć dokładniejsze od optycznego, możliwe jest tylko na modelach (DentiCAD i Digitalizing Computers System [DCS]).
+
+Zupełnie odmienne zastosowania technologii CAD/CAM reprezentuje
+system Syrinx. Ten wykorzystywany w ortodoncji system służy do wytwarzania elementów aparatów stałych w postaci indywidualnie dogiętych (w trzech płaszczyznach) łuków ortodontycznych.
+
+3.5. Komputerowe wspomaganie podejmowania decyzji
+
+Komputery wyposażone w specjalne oprogramowanie wykorzystywane są
+do wspomagania lekarza w procesie diagnostyki i do planowania leczenia. W praktyce oprogramowanie tego typu można podzielić na trzy grupy:
+1) Programy do analizy wyników badań dodatkowych – służą do przetwarzania i analizy wyników badań na podstawie określonych algorytmów. Programy te, dysponując pewnym zasobem wiedzy, zdolne są do porównywania wyników badań z określonymi wartościami prawidłowymi i formułowania rozpoznania.
+Rozbudowane programy tego typu określane są mianem programów ekspertowych. Ich przykładem mogą być programy do analizy zdjęć cefalometrycznych, które automatycznie przeprowadzają analizę w wybranej modyfikacji i na jej podstawie formułują rozpoznanie (IndiKeph, Kefalo, Ortodoncja, Quick Ceph). Innym przykładem może być program Logicon Caries Detector wykorzystujący zaawansowaną technologię Neutral Network. Służy on do analizy i interpretacji cyfrowych obrazów RTG, umożliwiając automatyczne wykrywanie ognisk próchnicy i graficzną prezentację obszarów
+
+zdemineralizowanych, zwiększając tym samym motywację pacjenta do podjęcia leczenia.
+2) Programy wspomagające projektowanie typu CAD (computer-assisted design) – służą do projektowania różnego rodzaju uzupełnień stomatologicznych. Zaletą komputerowego projektowania uzupełnień jest możliwość przeprowadzenia symulacji naprężeń występujących zarówno w odbudowywanym zębie, jak i w projektowanym wypełnieniu, z uwzględnieniem właściwości materiałów, z których zostanie wykonane. Tak zaawansowane analizy wykonywane są dzięki wykorzystaniu metody elementów skończonych (MES) (ryc. 3.5).
+3) Programy określane mianem „baz wiedzy” – zawierają znaczne zasoby wiedzy z określonych dziedzin. Ogromną zaletą tego typu programów jest szybka dostępność i łatwość w wyszukiwaniu interesujących lekarza zagadnień. Przykładem takich baz są słowniki medyczne (Stedman’s Medical Dictionary), kompendia leków lub specjalne multimedialne programy edukacyjne zawierające wiele zarówno praktycznych, jak i teoretycznych informacji (Visual Endodontics and Traumatology) (ryc. 3.6).
+
+3.6. Wykorzystanie komputerów we wspomaganiu edukacji
+
+Systemy komputerowe umożliwiają prowadzenie interaktywnego zindywidualizowanego procesu nauczania stomatologii. Ich przykładem jest komputerowy system optyczny PREPassistant (KaVo), służący do oceny zabiegów wykonywanych przez studentów. System umożliwia bardzo precyzyjną (dokładność do 20 μm) i indywidualną ocenę wykonanej przez każdego studenta preparacji ubytku próchnicowego. Możliwe jest również zarejestrowanie i przedstawienie trójwymiarowego wzorca ubytku opracowanego wcześniej przez prowadzącego zajęcia.
+
+3.7. Internet
+
+Internet, wynalazek zimnej wojny, wraz z wprowadzeniem w 1993 roku
+WWW (World Wide Web) stał się narzędziem dostępnym nie tylko dla informatyków, lecz także dla zwykłych użytkowników komputerów. Stworzony w celu poprawy komunikacji i przyspieszenia przekazywania informacji jest porównywany dziś z epokowymi wynalazkami, takimi jak
+maszyna parowa i czcionka drukarska. Internet zdaje się zmieniać
+pierwszoplanową alternatywę zachowań człowieka – „być albo mieć”, na rzecz „być albo mieć dostęp”. Tak wielkie zmiany były możliwe za sprawą dokonanej przez internet eteryzacji i dematerializacji świata. Posiadanie, nieodłącznie związane ze światem materialnym, przestało mieć pierwszorzędne znaczenie na rzecz „dostępu”. Jednocześnie szybki rozwój wszystkich dziedzin stomatologii wymógł konieczność sprawnej komunikacji i wymiany informacji, ugruntowując nierozerwalny związek tej dyscypliny z internetem. Dziś, tworząc gigantyczną sieć łączącą miliony komputerów na całym świecie, internet oferuje różne usługi, które znajdują zastosowanie w medycynie i stomatologii.
+
+3.7.1. Zastosowania internetu — wymiana informacji i WWW
+
+Zastosowanie internetu w stomatologii:
+
+1) Wymiana informacji z poszczególnymi użytkownikami sieci: e-mail (electronic mail) – poczta elektroniczna to sposób wysyłania i odbierania informacji za pośrednictwem komputerów. Z usługi tej korzysta najwięcej użytkowników sieci. Zalety poczty elektronicznej:
+a. najszybsza forma komunikacji niebezpośredniej (przesłanie informacji trwa kilka sekund),
+b. łatwość edytowania przesyłanych informacji za pomocą odpowiednich programów komputerowych,
+c. środek przekazu informacji multimedialnych: zdjęć, filmów, dźwięków, programów komputerowych.
+2) Wymiana informacji z grupą osób: grupy dyskusyjne (usenet news) – usługa podobna w wykorzystaniu do poczty elektronicznej z tą różnicą, że wysłana informacja trafia do wszystkich członków grupy zainteresowanych danym zagadnieniem. Uczestnictwo w każdej grupie dyskusyjnej wiąże się z wpisaniem na listę nadzorowaną przez moderatora grupy. Moderator określa również mandat każdego z członków grupy: bierny mandat ogranicza członka grupy jedynie do przysłuchiwania się dyskusji, czynny – umożliwia aktywne w niej uczestnictwo. Grupy dyskusyjne są swoistym forum wygłaszania opinii, dającym możliwość ciągłej kontroli postępu w danej dziedzinie stomatologii. Uczestnictwo w grupach dyskusyjnych stanowi więc wirtualną alternatywę dla czasochłonnych konferencji i spotkań.
+3) Pozyskiwanie informacji dzięki systemowi WWW – światowej pajęczynie informacyjnej, której celem powstania była globalna wymiana i udostępnienie informacji za pośrednictwem stron internetowych. Funkcja informacyjna z zastosowaniem różnych form przekazu stała się wspaniałym narzędziem edukacyjnym. Dla ułatwienia wyszukiwania informacji interesujących poszczególnych użytkowników sieci stworzono katalogi i zestawienia zasobów medycznych w internecie, np. Hipokrates, Medical Center, Health Finder itd. Zasoby edukacyjne internetu można podzielić na dwie grupy:
+a. programy bezpośrednio dostępne na stronach WWW:
+bazy danych – internet umożliwia dostęp do medycznych baz danych z zakresu farmakologii, toksykologii i czasopiśmiennictwa biomedycznego. Przykładem jest
+
+Medline – największa baza danych gromadząca prace ze wszystkich dziedzin związanych z medycyną (aktualizowana przez US National Library of Medicine w Stanach Zjednoczonych). Inne bazy danych to: AIDSLine, AIDS- Drugs, TOXLine, CancerLit, Core Biomedical Collection itd., czasopisma i biuletyny medyczne – internet jest miejscem ukazywania się wielu polskich i zagranicznych periodyków medycznych, organizacje i towarzystwa naukowe – posiadają w internecie swoje strony informacyjne, dzięki którym można nawiązać z nimi kontakt lub uzyskać członkostwo, atlasy medyczne, multimedialne poradniki, słowniki, katalogi, opisy interesujących przypadków i nowoczesnych technik diagnostycznych i terapeutycznych, wideokonferencje,
+b. programy medyczne zgromadzone w bazach oprogramowania na całym świecie, które dzięki usłudze ftp (file transfer protocol) można skopiować, a po zainstalowaniu użytkować na własnym komputerze.
+4) Stworzenie za pomocą stron WWW własnego serwisu internetowego o charakterze informacyjnym, edukacyjnym i komercyjnym umożliwia:
+a. prezentację praktyki stomatologicznej oraz zakresu oferowanych świadczeń medycznych,
+b. edukację pacjentów przez:
+przedstawianie nowych sposobów leczenia oferowanych przez nowoczesną stomatologię (prezentacja przypadków „przed i po” leczeniu), wyjaśnianie w prosty sposób trudnych zagadnień z zakresu implantologii, endodoncji, stomatologii estetycznej itd., zamieszczanie informacji dotyczących sposobów dbania o higienę jamy ustnej, okresowe wydawanie elektronicznej gazetki (electronic magazine), stanowiącej doskonałą metodę utrzymywania
+
+kontaktu z prenumerującymi ją pacjentami,
+c. oferowanie za pośrednictwem poczty elektronicznej bezpłatnych porad oraz możliwości ustalania terminów wizyt.
+3.7.2. Zakupy internetowe i konsultacje medyczne
+
+5) Zakupy internetowe – wiele renomowanych sklepów prowadzi swoje internetowe filie za pośrednictwem stron WWW, umożliwiając tym samym zakup potrzebnego sprzętu i materiałów stomatologicznych bez potrzeby wychodzenia z domu.
+6) Konsultacje medyczne – za pośrednictwem sieci możemy korzystać z telediagnostyki, czyli możliwości przesyłania internetem wyników badań diagnostycznych w celu ich konsultacji przez specjalistów.
+Przykładem są szybko rozwijające się usługi, tj. teleradiologia i telepatologia, umożliwiające przesyłanie i konsultowanie wyników badań radiologicznych i histopatologicznych w formie obrazów cyfrowych. Telediagnostyka jest szczególnie przydatna lekarzom pracującym z dala od ośrodków akademickich.
+
+3.7.3. Zalety internetu
+
+Zalety internetu: niskie koszty korzystania, multimedialność – internet oferuje różne formy przekazu informacji: od tekstu, zdjęć, ścieżek dźwiękowych do filmów i komputerowych symulacji przestrzennych, interaktywność – internet nie skazuje użytkowników na bierne zapoznawanie się z umieszczonymi tam informacjami, ale umożliwia czynne tworzenie jego zasobów, szybkość – internet umożliwia niemal natychmiastowe przesyłanie informacji, zasięg – praktycznie nieograniczony, obejmujący już dziś najdalsze zakątki świata, pojemność – internet dysponuje nieograniczoną pojemnością informacyjną.

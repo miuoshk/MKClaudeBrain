@@ -1,0 +1,24 @@
+<svg width="240" height="300" viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wariant 2: strzałka POWSTAJE z rozwidlenia korzeni (negative space), grot w koronie. Gold na teal. -->
+  <circle cx="120" cy="24" r="7.5" fill="#C9A84C"/>
+  <path d="M58 70
+           C58 50 80 44 94 52
+           C104 58 112 60 120 60
+           C128 60 136 58 146 52
+           C160 44 182 50 182 70
+           C188 104 178 132 170 162
+           C164 188 162 226 150 262
+           C145 276 131 276 127 261
+           C123 245 122 214 120 196
+           C118 214 117 245 113 261
+           C109 276 95 276 90 262
+           C78 226 76 188 70 162
+           C62 132 52 104 58 70 Z"
+        stroke="#C9A84C" stroke-width="10" stroke-linejoin="round" fill="none"/>
+  <!-- trzon strzałki = oś środkowa; grot u góry tworzy "korzeń rosnący w górę" -->
+  <path d="M120 196 L120 118" stroke="#C9A84C" stroke-width="11" stroke-linecap="butt"/>
+  <path d="M99 132 L120 100 L141 132 Z" fill="#C9A84C"/>
+  <!-- subtelne rozwidlenie u dołu trzonu sugerujące korzenie -->
+  <path d="M120 196 C116 184 108 176 100 170" stroke="#C9A84C" stroke-width="7" stroke-linecap="round"/>
+  <path d="M120 196 C124 184 132 176 140 170" stroke="#C9A84C" stroke-width="7" stroke-linecap="round"/>
+</svg>

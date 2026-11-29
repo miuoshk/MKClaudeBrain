@@ -1,0 +1,331 @@
+ID: ZAC09-066
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+W szkole podstawowej zlokalizowanej w rejonie o niskim stężeniu fluorków w
+wodzie pitnej, gdzie fluorkowe pasty nie są powszechnie stosowane przez
+uczniów, higienistka planuje wdrożenie nadzorowanego, grupowego
+szczotkowania zębów preparatem fluorkowym. Zgodnie z aktualną praktyką
+stosowaną obecnie w polskich szkołach podstawowych, zabieg ten powinien
+być powtarzany:
+
+A. 5–10 razy w roku w odstępach 2-tygodniowych, jak w klasycznej metodzie Berggrena i Wellandera
+B. codziennie podczas każdej przerwy międzylekcyjnej, niezależnie od nadzoru higienistki
+C. jednorazowo na początku roku szkolnego, z ewentualnym powtórzeniem po wystąpieniu ognisk próchnicy
+D. 2 razy w roku, analogicznie do częstotliwości aplikacji lakierów fluorkowych
+E. 6 razy w roku w odstępach 5-tygodniowych, mimo że historycznie, w latach 70. i 80. ubiegłego wieku, tę samą metodę stosowano znacznie częściej, bo 5–10 razy w roku, zanim częstotliwość zabiegu została zmodyfikowana w obecnie realizowanym programie szkolnym
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Obecnie w polskich szkołach podstawowych realizuje się nadzorowane przez
+higienistkę grupowe szczotkowanie zębów preparatem fluorkowym **6 razy w
+roku w odstępach 5-tygodniowych**. Wcześniej, w latach 70. i 80. ubiegłego
+wieku, tę samą metodę stosowano częściej — 5–10 razy w roku — ale ten
+schemat nie jest już aktualną praktyką. Ani codzienne szczotkowanie podczas
+przerw, ani jednorazowy zabieg na początku roku, ani częstotliwość
+właściwa lakierom fluorkowym nie odpowiadają rzeczywiście stosowanemu
+obecnie schematowi grupowego szczotkowania w szkołach.
+
+PROJEKT:
+encja: częstotliwość obecnie realizowanego grupowego szczotkowania fluorkowego w szkołach podstawowych
+dowód: [9.7] "Obecnie w szkołach podstawowych realizuje się nadzorowane przez higienistkę grupowe szczotkowanie zębów preparatem fluorkowym 6 razy w roku w odstępach 5-tygodniowych."
+A: mutacja=częstotliwość, podmiana na historyczny schemat metody Berggrena i Wellandera | kotwica=5–10 razy w roku co 2 tygodnie to realna, choć historyczna częstotliwość tej metody | granica=[9.7] "Szczotkowanie zębów 5–10 razy w ciągu roku roztworami lub żelami fluorkowymi było w latach 70. i 80. ubiegłego wieku najpowszechniej stosowaną metodą" — to nie obecna praktyka
+B: mutacja=częstotliwość, fałszywe codzienne stosowanie bez nadzoru | kotwica=przerwy międzylekcyjne to realny element organizacji szkoły | granica=[9.7] "nadzorowane przez higienistkę grupowe szczotkowanie zębów preparatem fluorkowym 6 razy w roku" — zabieg jest nadzorowany i rzadszy niż codzienny
+C: mutacja=częstotliwość, fałszywe jednorazowe stosowanie | kotwica=reagowanie na ogniska próchnicy brzmi jak rozsądna praktyka kliniczna | granica=[9.7] "6 razy w roku w odstępach 5-tygodniowych" — zabieg jest regularny, nie jednorazowy
+D: mutacja=częstotliwość, podmiana na częstotliwość lakierów fluorkowych | kotwica=2 razy w roku to realna częstotliwość aplikacji lakierów, innej metody | granica=[9.7] "lakierami fluorkowymi zaś przynajmniej 2 razy w roku" — to częstotliwość lakierów, nie szczotkowania szkolnego
+E: KLUCZ
+
+---
+
+ID: ZAC09-067
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wskazań ogólnych do profilaktyki
+fluorkowej:
+
+1) Pasty fluorkowe mogą być stosowane przez wszystkich bez ograniczeń ilościowych, nawet w nadmiernych dawkach, bez ryzyka działań niepożądanych.
+2) Szkolny program szczotkowania i płukania preparatami fluoru zaleca się głównie u dorosłych powyżej 40. roku życia.
+3) Profesjonalne kontaktowe fluorkowanie jest przeciwwskazane u dzieci z wysokim ryzykiem próchnicy.
+4) Profesjonalne kontaktowe fluorkowanie u dorosłych stosuje się wyłącznie profilaktycznie, niezależnie od wydzielania śliny.
+5) Profesjonalne kontaktowe fluorkowanie powinno być stosowane m.in. u młodzieży w wieku 12–18 lat.
+
+A. tylko 3
+B. 1, 2, 3 i 5
+C. tylko 5
+D. tylko 4
+E. 2 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Profesjonalne kontaktowe fluorkowanie powinno być stosowane m.in. u
+**młodzieży w wieku 12–18 lat**, a także u dzieci z wysokim ryzykiem
+próchnicy i u dorosłych ze znacznym zmniejszeniem wydzielania śliny. Pasty
+fluorkowe mogą być stosowane przez wszystkich kilka razy dziennie, ale z
+wyraźnym zastrzeżeniem unikania nadmiaru, a szkolny program szczotkowania
+i płukania fluorem dotyczy przede wszystkim dzieci i młodzieży, nie
+dorosłych. Profesjonalne fluorkowanie nie jest przeciwwskazane przy
+wysokim ryzyku próchnicy — wręcz przeciwnie, jest tam szczególnie wskazane
+— a u dorosłych stosuje się je właśnie ze względu na zmniejszone
+wydzielanie śliny, a nie niezależnie od tego czynnika.
+
+PROJEKT:
+encja: wskazania ogólne do profilaktyki fluorkowej — pasty, program szkolny, fluorkowanie profesjonalne
+dowód: [9.7] "Profesjonalne kontaktowe fluorkowanie powinno być stosowane u dzieci z objawami wysokiego ryzyka próchnicy, u młodzieży w wieku 12–18 lat oraz u dorosłych ze znacznym zmniejszeniem wydzielania śliny i kserostomią"
+prawda: 5
+fałsz: 1 — [9.7] "Pasty fluorkowe do zębów mogą być stosowane przez wszystkich nawet kilka razy dziennie, niezależnie od stężenia fluorków w wodzie (oprócz nadmiaru)."; 2 — [9.7] "Szkolny program szczotkowania zębów i płukania preparatami fluoru zaleca się głównie u dzieci i młodzieży do 12. roku życia"; 3 — [9.7] "Profesjonalne kontaktowe fluorkowanie powinno być stosowane u dzieci z objawami wysokiego ryzyka próchnicy"; 4 — [9.7] "u dorosłych ze znacznym zmniejszeniem wydzielania śliny i kserostomią"
+A: mutacja=podmiana pozycji 5 na 3 | kotwica=oba stwierdzenia dotyczą wskazań do fluorkowania profesjonalnego | granica=[9.7] "Profesjonalne kontaktowe fluorkowanie powinno być stosowane u dzieci z objawami wysokiego ryzyka próchnicy" — wysokie ryzyko jest wskazaniem, nie przeciwwskazaniem
+B: mutacja=dodanie pozycji 1, 2, 3 | kotwica=cztery z pięciu pozycji brzmią jak realne, bliskie prawdy szczegóły | granica=pozycje 1, 2 i 3 są fałszywe względem opisanych zasad
+C: KLUCZ
+D: mutacja=podmiana pozycji 5 na 4 | kotwica=obie pozycje dotyczą wskazań u dorosłych | granica=[9.7] "u dorosłych ze znacznym zmniejszeniem wydzielania śliny i kserostomią" — to warunek, nie stosowanie niezależnie od wydzielania śliny
+E: mutacja=dodanie pozycji 2 | kotwica=pozycja 5 jest prawdziwa | granica=[9.7] "Szkolny program szczotkowania zębów i płukania preparatami fluoru zaleca się głównie u dzieci i młodzieży do 12. roku życia" — nie u dorosłych powyżej 40. roku życia
+długości opcji: [1, 1, 1, 2, 4]
+
+---
+
+ID: ZAC09-068
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Fluorkowanie mleka jako metoda profilaktyki fluorkowej endogennej znajduje
+zastosowanie przede wszystkim:
+
+A. jako podstawowa metoda profilaktyki fluorkowej stosowana powszechnie w całej populacji dorosłych
+B. u pacjentów ze stałymi aparatami ortodontycznymi, jako uzupełnienie pędzlowania preparatami fluorkowymi
+C. w gabinecie stomatologicznym, jako profesjonalny zabieg wykonywany przez higienistkę
+D. w regionach o wysokim naturalnym stężeniu fluoru w wodzie pitnej, jako metoda ograniczająca nadmierną podaż fluoru
+E. u dzieci w szkołach, w ramach zorganizowanych działań profilaktycznych
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Fluorkowanie mleka jest metodą trudną i kosztowną, dlatego nie znajduje
+szerokiego zastosowania — takie mleko podaje się głównie **dzieciom w
+szkołach**, w ramach zorganizowanych działań profilaktycznych. Nie jest to
+więc podstawowa metoda dla całej populacji dorosłych, ani zabieg
+gabinetowy wykonywany przez higienistkę, ani metoda przeznaczona dla
+pacjentów z aparatami ortodontycznymi. Stosuje się ją tam, gdzie brakuje
+fluoru, a nie w regionach o jego wysokim naturalnym stężeniu, gdzie
+nadmiar fluoru byłby wręcz niepożądany.
+
+PROJEKT:
+encja: wskazania do fluorkowania mleka jako metody profilaktyki endogennej
+dowód: [9.6] "Takie mleko podawane jest głównie dzieciom w szkołach w ramach działań profilaktycznych."
+A: mutacja=zakres, podmiana grupy docelowej na dorosłych w całej populacji | kotwica=powszechność stosowania jest realną cechą innych metod fluorkowania endogennego (np. wody) | granica=[9.6] "Fluorkowanie mleka jest bardzo trudne i kosztowne, dlatego nie znajduje szerokiego zastosowania"
+B: mutacja=grupa docelowa, podmiana na pacjentów z aparatami ortodontycznymi | kotwica=aparaty ortodontyczne są realnym elementem opisanym w innym miejscu materiału | granica=[9.6] "Takie mleko podawane jest głównie dzieciom w szkołach"
+C: mutacja=miejsce wykonania, podmiana na gabinet stomatologiczny | kotwica=zabiegi gabinetowe wykonywane przez higienistkę są realną cechą innych metod (np. pędzlowania) | granica=[9.6] "Takie mleko podawane jest głównie dzieciom w szkołach w ramach działań profilaktycznych" — nie w gabinecie
+D: mutacja=kontekst, podmiana na regiony o wysokim naturalnym stężeniu fluoru | kotwica=regionalne różnice w zawartości fluoru w wodzie są realnym elementem materiału | granica=[9.6] "W okolicach o stężeniu fluorków w wodzie niższym od optymalnego lub śladowym dobrą metodą zapobiegania próchnicy jest stosowanie tabletek fluorkowych" — metody endogenne uzupełniające stosuje się przy niedoborze, nie nadmiarze fluoru
+E: KLUCZ
+
+---
+
+ID: ZAC09-069
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Najmłodsze dziecko w gabinecie, które nie potrafi jeszcze ssać tabletki
+fluorkowej, a jednocześnie wymaga systemowej suplementacji fluoru ze
+względu na śladowe stężenie fluorków w miejscowej wodzie pitnej, powinno
+otrzymać profilaktykę fluorkową endogenną w postaci:
+
+A. tabletki Fluodar o zawartości 1 mg NaF, podawanej do rozgryzienia
+B. tabletki Zymafluor o zawartości 2,20 mg NaF, przyjmowanej doustnie pod język
+C. kropli fluorkowych Zyma-fluor
+D. fluorkowanego mleka szkolnego podawanego w ilości 200 ml dziennie
+E. połowy mniejszej tabletki Zymafluor rozkruszonej i wymieszanej z niewielką ilością mleka bezpośrednio przed podaniem, co zapewnia identyczną biodostępność fluoru jak przy podaniu kropli, przy jednoczesnym ułatwieniu połknięcia u najmłodszych dzieci
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+U najmłodszych dzieci, które nie potrafią jeszcze ssać tabletki,
+najwygodniejsze są **krople fluorkowe Zyma-fluor**, a nie tabletki do
+rozgryzienia czy ssania podjęzykowego, przeznaczone dla starszych dzieci.
+Fluorkowane mleko szkolne nie jest metodą stosowaną u najmłodszych dzieci
+indywidualnie w gabinecie, lecz zorganizowaną akcją szkolną. Rozkruszenie
+tabletki i wymieszanie jej z mlekiem jest wręcz przeciwwskazane, ponieważ
+fluor łączy się łatwo z wapniem zawartym w mleku, tworząc nieaktywny
+fluorek wapnia, co obniża, a nie zachowuje biodostępność fluoru.
+
+PROJEKT:
+encja: dobór postaci suplementacji fluorkowej u najmłodszych dzieci niepotrafiących ssać tabletki
+dowód: [9.6] "U najmłodszych dzieci, które nie potrafią ssać tabletki, bardzo wygodne są krople fluorkowe Zyma-fluor."
+A: mutacja=postać, podmiana na tabletkę Fluodar do rozgryzienia | kotwica=tabletki Fluodar to realny, opisany preparat | granica=[9.6] "dzieciom starszym tabletkę doustnie... z zaleceniem powolnego ssania, bez rozgryzania" — rozgryzanie tabletek jest niewłaściwe niezależnie od wieku
+B: mutacja=postać, podmiana na większą tabletkę Zymafluor doustnie | kotwica=tabletki Zymafluor są realnym, opisanym preparatem | granica=[9.6] "U najmłodszych dzieci, które nie potrafią ssać tabletki, bardzo wygodne są krople fluorkowe" — dziecko z pytania nie potrafi ssać tabletki
+C: KLUCZ
+D: mutacja=postać, podmiana na fluorkowane mleko szkolne | kotwica=fluorkowane mleko to realna, opisana metoda endogenna | granica=[9.6] "Takie mleko podawane jest głównie dzieciom w szkołach w ramach działań profilaktycznych" — nie indywidualnie najmłodszym dzieciom w gabinecie
+E: mutacja=postać, fałszywe rozkruszenie tabletki z mlekiem jako zamiennik kropli | kotwica=równoważność mniejszej tabletki i 4 kropli jest realnym elementem materiału | granica=[9.6] "Nie należy rozpuszczać tabletek fluorkowych w mleku ani podawać go równocześnie z tabletką, gdyż fluor łączy się łatwo z wapniem zawartym w mleku, tworząc nieczynny w tym przypadku fluorek wapnia (CaF2)."
+
+---
+
+ID: ZAC09-070
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Przyczyną zalecenia, by nie podawać tabletek fluorkowych rozpuszczonych w
+mleku ani równocześnie z mlekiem, jest to, że:
+
+A. fluor łatwo łączy się z wapniem zawartym w mleku, tworząc nieczynny w tym przypadku fluorek wapnia (CaF2)
+B. fluor łatwo łączy się z laktozą zawartą w mleku, tworząc związek nierozpuszczalny w ślinie
+C. mleko zawiera enzymy trawienne, które rozkładają jony fluoru zanim dotrą one do szkliwa zębów
+D. temperatura mleka podawanego dzieciom obniża rozpuszczalność tabletek fluorkowych o ponad połowę
+E. mleko zmienia odczyn (pH) śliny na silnie zasadowy, co całkowicie blokuje wchłanianie fluoru przez szkliwo
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Tabletek fluorkowych nie należy podawać z mlekiem, ponieważ fluor **łatwo
+łączy się z wapniem** zawartym w mleku, tworząc nieaktywny w tym przypadku
+**fluorek wapnia (CaF2)**, który nie dostarcza już jonów fluoru do szkliwa
+w takim samym stopniu. Mechanizm ten dotyczy wapnia, a nie laktozy,
+enzymów trawiennych, temperatury mleka czy zmiany odczynu śliny na
+zasadowy — żaden z tych czynników nie jest opisywanym powodem interakcji.
+Pomylenie wapnia z innym, blisko powiązanym składnikiem mleka, jakim jest
+laktoza, jest częstym błędem przy zapamiętywaniu tego mechanizmu.
+
+PROJEKT:
+encja: mechanizm interakcji tabletek fluorkowych z mlekiem
+dowód: [9.6] "Nie należy rozpuszczać tabletek fluorkowych w mleku ani podawać go równocześnie z tabletką, gdyż fluor łączy się łatwo z wapniem zawartym w mleku, tworząc nieczynny w tym przypadku fluorek wapnia (CaF2)."
+A: KLUCZ
+B: mutacja=składnik mleka, podmiana wapnia na laktozę (bliski sąsiad składnikowy) | kotwica=laktoza to realny, choć inny składnik mleka | granica=[9.6] "fluor łączy się łatwo z wapniem zawartym w mleku" — nie z laktozą
+C: mutacja=mechanizm, fałszywe działanie enzymów trawiennych | kotwica=mleko rzeczywiście zawiera różne składniki biologicznie czynne | granica=[9.6] "fluor łączy się łatwo z wapniem zawartym w mleku, tworząc nieczynny w tym przypadku fluorek wapnia (CaF2)" — mechanizm jest chemiczny (wapń), nie enzymatyczny
+D: mutacja=mechanizm, fałszywe wyjaśnienie fizyczne (temperatura) | kotwica=warunki fizyczne podania tabletki są realnym elementem instrukcji klinicznej | granica=[9.6] "fluor łączy się łatwo z wapniem zawartym w mleku" — mechanizm jest chemiczny, nie termiczny
+E: mutacja=mechanizm, fałszywe wyjaśnienie przez zmianę pH śliny | kotwica=pH środowiska jamy ustnej jest realnym, ważnym czynnikiem opisanym w innych fragmentach materiału | granica=[9.6] "fluor łączy się łatwo z wapniem zawartym w mleku, tworząc nieczynny w tym przypadku fluorek wapnia (CaF2)" — mechanizm dotyczy wapnia, nie pH śliny
+
+---
+
+ID: ZAC09-071
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Związki fluoru dodawane do past fluorkowych stosowanych w warunkach
+domowych to przede wszystkim:
+
+A. 2% fluorek sodu, 4–10% fluorek cyny(II) oraz 2% zakwaszony fluorofosforan sodu
+B. Fluor Protector, Duraphat i Bifluorid, stosowane w postaci lakierów fluorkowych
+C. Fluoro-żel i Elmex Gelee, stosowane w postaci żeli o wysokim stężeniu fluoru
+D. fluorek sodu, monofluorofosforan sodu, aminofluorki i fluorek cyny(II)
+E. wyłącznie związki organiczne fluoru, takie jak preparaty Fluormex i Elmex Fluid, ponieważ związki nieorganiczne, mimo swojej skuteczności, są zarezerwowane wyłącznie do zabiegów wykonywanych profesjonalnie w gabinecie stomatologicznym przez lekarza lub higienistkę, a nigdy do stosowania w warunkach domowych przez pacjenta
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Do past fluorkowych stosowanych w domu dodaje się przede wszystkim
+**fluorek sodu, monofluorofosforan sodu, aminofluorki i fluorek
+cyny(II)**. Silniejsze preparaty, takie jak 2% fluorek sodu, 4–10%
+fluorek cyny(II) czy zakwaszony fluorofosforan sodu, a także lakiery
+(Fluor Protector, Duraphat, Bifluorid) i żele (Fluoro-żel, Elmex Gelee)
+należą natomiast do preparatów stosowanych profesjonalnie, w gabinecie.
+Podział na związki organiczne i nieorganiczne nie pokrywa się przy tym z
+podziałem na stosowanie domowe i profesjonalne — oba typy związków
+występują w obu kontekstach.
+
+PROJEKT:
+encja: związki fluoru dodawane do past do zębów stosowanych w domu
+dowód: [9.7] "Związkami fluoru dodawanymi do past są fluorek sodu, monofluorofosforan sodu, aminofluorki i fluorek cyny(II)."
+A: mutacja=zbiór, podmiana na związki stosowane przy pędzlowaniu profesjonalnym | kotwica=wszystkie trzy związki są realnymi preparatami wymienionymi w materiale | granica=[9.7] "Do tego zabiegu stosuje się silniejsze preparaty fluorkowe: nieorganiczne lub organiczne roztwory: 2% fluorek sodu, 4–10% fluorek cyny(II), 2% zakwaszony fluorofosforan sodu" — to preparaty do zabiegu profesjonalnego, nie domowego
+B: mutacja=zbiór, podmiana na nazwy handlowe lakierów fluorkowych | kotwica=wszystkie trzy nazwy są realnymi, opisanymi preparatami | granica=[9.7] "lakiery fluorkowe: Fluor Protector (0,1% F), Duraphat (2,26% F), Bifluorid (ok. 6% F)" — to preparaty do zabiegu profesjonalnego
+C: mutacja=zbiór, podmiana na nazwy handlowe żeli fluorkowych | kotwica=obie nazwy są realnymi, opisanymi preparatami | granica=[9.7] "żele fluorkowe: Fluoro-żel, Elmex Gelee (1–1,25%)" — to preparaty do zabiegu profesjonalnego
+D: KLUCZ
+E: mutacja=zbiór, fałszywe ograniczenie wyłącznie do związków organicznych | kotwica=Fluormex i Elmex Fluid to realne, opisane preparaty organiczne | granica=[9.7] "Związkami fluoru dodawanymi do past są fluorek sodu, monofluorofosforan sodu, aminofluorki i fluorek cyny(II)." — wśród nich fluorek sodu i cyny(II) to związki nieorganiczne
+
+---
+
+ID: ZAC09-072
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wysokie, ponad stukrotnie przewyższające wartość optymalną dla wody
+pitnej, stężenie jonów fluoru uzyskiwane podczas ssania tabletki
+fluorkowej wynika z tego, że:
+
+A. rozpuszczenie tabletki zawierającej 0,75 mg fluoru w zaledwie ok. 0,7 ml zgromadzonej śliny daje bardzo wysokie miejscowe stężenie jonów fluoru
+B. rozpuszczenie tabletki zawierającej 7,5 mg fluoru w ok. 7 ml zgromadzonej śliny daje stężenie zbliżone do optymalnego w wodzie pitnej
+C. ssanie tabletki fluorkowej zmniejsza wydzielanie śliny, dzięki czemu jony fluoru pozostają skoncentrowane w niewielkiej jej objętości
+D. tabletka fluorkowa uwalnia fluor bezpośrednio do krwiobiegu z pominięciem śliny, co pozwala ominąć rozcieńczenie tego pierwiastka
+E. rozpuszczenie tabletki zawierającej 0,75 mg fluoru w ok. 7 ml zgromadzonej śliny daje stężenie ponad 100 mg/litr, czyli ok. 100 razy wyższe niż optymalne stężenie fluoru w wodzie pitnej
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Rozpuszczenie tabletki zawierającej **0,75 mg** fluoru w ok. **7 ml**
+śliny, która gromadzi się w ustach podczas ssania — bo ssanie tabletek
+**wzmaga** wydzielanie śliny, a nie je zmniejsza — daje stężenie jonów
+fluoru **ponad 100 mg/litr**, czyli ok. 100 razy wyższe niż optymalne
+stężenie w wodzie pitnej. Podmiana ilości fluoru w tabletce (0,75 mg na
+7,5 mg) albo objętości zgromadzonej śliny (7 ml na 0,7 ml) prowadzi do
+błędnych wartości stężenia, mimo że sam mechanizm — rozpuszczenie
+niewielkiej ilości fluoru w małej objętości płynu — pozostaje trafnie
+skojarzony. Fluor nie omija przy tym śliny ani nie trafia bezpośrednio do
+krwiobiegu — to właśnie wysokie stężenie w ślinie jest źródłem
+krótkotrwałego, ale skutecznego miejscowego działania.
+
+PROJEKT:
+encja: mechanizm wysokiego miejscowego stężenia fluoru w ślinie podczas ssania tabletki
+dowód: [9.6] "Jeśli bowiem rozpuści się w ustach tabletki zawierające 0,75 mg fluoru, to w ślinie powstanie wysokie stężenie jonów fluoru."
+A: mutacja=wartość, zaniżenie objętości śliny (bliski sąsiad liczbowy) | kotwica=0,75 mg fluoru to realna wartość z tego samego opisu | granica=[9.6] "W ustach może się wtedy zebrać nawet 7 ml śliny" — nie 0,7 ml
+B: mutacja=wartość, zawyżenie ilości fluoru w tabletce | kotwica=7 ml śliny to realna wartość z tego samego opisu | granica=[9.6] "rozpuści się w ustach tabletki zawierające 0,75 mg fluoru" — nie 7,5 mg
+C: mutacja=mechanizm, fałszywe zmniejszenie wydzielania śliny | kotwica=zmiana wydzielania śliny podczas ssania tabletki jest realnym elementem mechanizmu | granica=[9.6] "ssanie tabletek powoduje wzmożenie wydzielania śliny" — zwiększenie, nie zmniejszenie
+D: mutacja=mechanizm, fałszywe ominięcie śliny na rzecz krwiobiegu | kotwica=krwiobieg jest realną drogą dystrybucji fluoru opisaną w innym fragmencie materiału | granica=[9.6] "w ślinie powstanie wysokie stężenie jonów fluoru" — mechanizm dotyczy śliny, nie bezpośrednio krwiobiegu
+E: KLUCZ
+
+---
+
+ID: ZAC09-073
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących tabletek fluorkowych Fluodar:
+
+1) W Polsce produkowane były dwa rodzaje tabletek Fluodar — o zawartości 0,5 mg NaF (ok. 0,25 mg F–) oraz o zawartości 1 mg NaF (ok. 0,5 mg F–).
+2) Tabletek fluorkowych nie wolno stosować, jeśli stężenie F w wodzie jest niższe niż 0,3 mg/litr.
+3) Tabletki fluorkowe stosuje się przez 200–250 dni w roku, z przerwą w okresie letnim.
+4) Nie należy rozpuszczać tabletek fluorkowych w mleku ani podawać go równocześnie z tabletką, gdyż fluor łączy się łatwo z wapniem zawartym w mleku.
+5) Jeśli tabletki fluorkowe są stosowane właściwie i systematycznie, redukują próchnicę o 40–50%.
+
+A. 1, 2, 3 i 5
+B. 1, 3, 4 i 5
+C. 1, 4 i 5
+D. 1, 2, 3 i 4
+E. żadne z wymienionych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W Polsce produkowane były dwa rodzaje tabletek **Fluodar** o różnej
+zawartości NaF, stosowane przez **200–250 dni w roku** z przerwą letnią.
+Tabletek nie należy rozpuszczać w mleku ani podawać z nim jednocześnie, ze
+względu na tworzenie nieaktywnego fluorku wapnia, a przy właściwym i
+systematycznym stosowaniu redukują próchnicę o **40–50%**. Nie wolno ich
+natomiast stosować, gdy stężenie fluoru w wodzie jest **wyższe niż
+0,7 mg**, a nie niższe niż 0,3 mg/litr — ten warunek dotyczy zbyt
+wysokiego, a nie zbyt niskiego stężenia fluoru w wodzie.
+
+PROJEKT:
+encja: tabletki fluorkowe Fluodar — dawki, schemat stosowania, przeciwwskazania
+dowód: [9.6] "W Polsce produkowane były dwa rodzaje tabletek Fluodar: o zawartości 0,5 mg NaF (ok. 0,25 mg F–) oraz o zawartości 1 mg NaF (ok. 0,5 mg F–)."
+prawda: 1, 3, 4, 5
+fałsz: 2 — [9.6] "Nie wolno stosować tabletek fluorkowych, jeśli stężenie F w wodzie jest wyższe niż 0,7 mg."
+A: mutacja=podmiana pozycji 4 na 2 | kotwica=pozycje 1, 3, 5 są prawdziwe | granica=[9.6] "Nie wolno stosować tabletek fluorkowych, jeśli stężenie F w wodzie jest wyższe niż 0,7 mg." — pozycja 2 fałszywa (odwrócony kierunek progu)
+B: KLUCZ
+C: mutacja=usunięcie pozycji 3 | kotwica=pozycje 1, 4, 5 są prawdziwe | granica=pomija dodatkową prawdziwą pozycję (3)
+D: mutacja=podmiana pozycji 5 na 2 | kotwica=pozycje 1, 3, 4 są prawdziwe | granica=[9.6] "Nie wolno stosować tabletek fluorkowych, jeśli stężenie F w wodzie jest wyższe niż 0,7 mg." — pozycja 2 fałszywa
+E: mutacja=usunięcie pozycji 1, 3, 4, 5 | kotwica=„żadne z wymienionych” bywa kuszącą odpowiedzią przy złożonych pytaniach | granica=pozycje 1, 3, 4 i 5 są prawdziwe, więc odpowiedź „żadne” jest błędna
+długości opcji: [0, 3, 4, 4, 4]

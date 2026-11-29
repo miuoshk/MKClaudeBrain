@@ -1,0 +1,185 @@
+ID: CEM-MRA2-002
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Stan przedomdleniowy daje zawroty głowy, nudności, poty i mroczki przed oczami; szczękościsk do tych objawów nie należy.
+WYJAŚNIENIE:
+Pytanie szuka objawu spoza obrazu **stanu przedomdleniowego**. Szczękościsk (trismus) to przykurcz mięśni żucia, typowy dla tężca, napadu drgawkowego lub stanu zapalnego okolicy zatrzonowcowej, a nie dla przejściowego niedokrwienia mózgu.
+
+Przedomdlenie wynika z nagłego spadku perfuzji mózgowej (zwykle odruch wazowagalny): pobudzenie autonomiczne daje nudności i pocenie się, a niedokrwienie mózgu i siatkówki daje zawroty głowy i mroczki przed oczami.
+PIVOT: b | nudności to objaw autonomiczny prodromu wazowagalnego, nie objaw neurologiczny
+DLACZEGO-NIE:
+a: Trafne: zawroty głowy są najczęstszym objawem prodromalnym wynikającym ze spadku przepływu mózgowego.
+b: Trafne: nudności należą do objawów pobudzenia nerwu błędnego poprzedzającego omdlenie.
+d: Trafne: pocenie się to typowy objaw autonomiczny w fazie przedomdleniowej.
+e: Trafne: mroczki przed oczami wynikają z niedokrwienia siatkówki i kory wzrokowej tuż przed utratą przytomności.
+PUŁAPKA: Szczękościsk kojarzy się z gabinetem stomatologicznym, ale jest objawem tężca, drgawek lub zakażenia, a nie prodromu omdlenia.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 pkt 5] „Pozycja boczna bezpieczna. Omdlenie. Ocena stanu przytomności. Zasady postępowania w przypadku nagłego zatrzymania podstawowych funkcji życiowych.”
+dowód-www: [https://cms.nowaera.pl/data/download/63/df/58eef40b69527ebdff8dc21a6cfe761e63df79abc89942fc194309dd61712c44.pdf/Wytyczne%20resuscytacji%202021%20(1).pdf] „Objawy omdlenia to: zawroty głowy, nudności, pocenie, mroczki przed oczami oraz uczucie utraty przytomności.”
+pewność: 3
+---
+ID: CEM-MRA2-003
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Osobę z obniżonym poziomem reakcji z przyczyny chorobowej lub urazu niefizycznego, bez wskazań do RKO, układa się w pozycji bocznej ustalonej.
+WYJAŚNIENIE:
+Poszkodowany nie wymaga oddechów ratowniczych ani uciśnięć klatki piersiowej, ale ma obniżony poziom świadomości z przyczyny innej niż uraz fizyczny. Wytyczne ERC dla takiej osoby zalecają **pozycję boczną ustaloną**.
+
+Ułożenie na boku utrzymuje drożność dróg oddechowych i pozwala na swobodny wypływ treści z jamy ustnej, co zmniejsza ryzyko zachłyśnięcia. Wytyczne nie przypisują tej pozycji konkretnej strony ciała. Wyłączenie urazu fizycznego wynika z ryzyka uszkodzenia kręgosłupa przy obracaniu poszkodowanego.
+PIVOT: b | wytyczne nie wskazują strony ciała; lewy bok jest zarezerwowany dla ciężarnej
+DLACZEGO-NIE:
+a: Pozycja zastana dotyczy głównie urazu z podejrzeniem uszkodzenia kręgosłupa, a tu uraz fizyczny wyłączono.
+b: Wytyczne nie wymagają ułożenia na lewym boku; lewostronne ułożenie ma znaczenie u ciężarnej.
+d: Bierne uniesienie kończyn dolnych stosuje się we wstrząsie, nie do ochrony dróg oddechowych nieprzytomnego.
+e: Pozycja Trendelenburga nie chroni dróg oddechowych i nie jest zalecana w pierwszej pomocy.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 pkt 13] „ułożenia poszkodowanych w pozycjach: bocznej ustalonej (i modyfikacje), resuscytacyjnej, przeciwwstrząsowej, półsiedzącej”
+dowód-www: [https://certifico.com/component/attachments/download/45824] „For adults and children with a decreased level of responsiveness due to medical illness or non-physical trauma”
+dowód-www: [https://cms.nowaera.pl/data/download/63/df/58eef40b69527ebdff8dc21a6cfe761e63df79abc89942fc194309dd61712c44.pdf/Wytyczne%20resuscytacji%202021%20(1).pdf] „wytyczne ERC 2021 nadal zalecają układać w pozycji leżącej na boku.”
+pewność: 3
+---
+ID: CEM-MRA2-004
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: d
+ZASADA: Wentylację ocenia się klinicznie, objętością oddechową, pulsoksymetrią i kapnometrią; USG Doppler służy do oceny przepływu w naczyniach.
+WYJAŚNIENIE:
+Pytanie szuka metody, która nie ocenia wentylacji. **USG Doppler** mierzy przepływ krwi w naczyniach i sercu, a nie wymianę gazową ani ruch powietrza w drogach oddechowych.
+
+Skuteczność wentylacji ocenia się wieloma metodami: wzrokowo (unoszenie klatki piersiowej, zabarwienie skóry, zachowanie chorego), pomiarem objętości oddechowej, pulsoksymetrią (utlenowanie) i kapnometrią (eliminacja CO2, potwierdzenie położenia rurki).
+PIVOT: a | ocena kliniczna wyglądu i zachowania chorego jest pełnoprawną metodą oceny wentylacji
+DLACZEGO-NIE:
+a: Trafne: unoszenie klatki piersiowej, kolor skóry i zachowanie chorego są podstawą klinicznej oceny wentylacji.
+b: Trafne: objętość oddechowa bezpośrednio określa ilość powietrza dostarczanego przy każdym oddechu.
+c: Trafne: pulsoksymetria ocenia utlenowanie krwi tętniczej, czyli skutek wentylacji.
+e: Trafne: kapnometria mierzy końcowowydechowe CO2 i jest najczulszym wskaźnikiem skuteczności wentylacji.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 wyposażenie zk] „z możliwością oceny unoszenia klatki piersiowej w czasie wdechu, oceny objętości oddechowej, oceny liczby oddechów poprawnych”
+wiedza-ogólna: USG Doppler jako metoda oceny przepływu naczyniowego
+pewność: 2
+---
+ID: CEM-MRA2-005
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: b
+ZASADA: W manewrze Sellicka uciska się chrząstkę pierścieniowatą, która jako jedyna tworzy pełny pierścień i zaciska przełyk o trzon kręgu.
+WYJAŚNIENIE:
+Fałszywe jest twierdzenie o ucisku na **chrząstkę tarczowatą**. Manewr Sellicka polega na ucisku **chrząstki pierścieniowatej**, jedynej chrząstki krtani tworzącej zamknięty pierścień, który dociska przełyk do trzonu kręgu C6 i ma ograniczać zarzucanie treści żołądkowej.
+
+Ucisk stosuje się od utraty przytomności do napełnienia mankietu rurki i potwierdzenia jej położenia; jego siłę porównuje się do nacisku na grzbiet nosa wywołującego dyskomfort. Chrząstka tarczowata ma kształt otwartej tarczy i jej ucisk nie zamyka przełyku.
+PIVOT: d | ucisk wywiera się dopiero po utracie przytomności, bo u przytomnego wywołuje wymioty
+DLACZEGO-NIE:
+a: Trafne: punktem ucisku jest chrząstka pierścieniowata, tworząca pełny pierścień.
+c: Trafne: siłę ucisku opisuje się jako równą naciskowi na grzbiet nosa wywołującemu dyskomfort.
+d: Trafne: chrząstkę uciska się po utracie przytomności, bo wcześniej ucisk prowokuje odruch wymiotny.
+e: Trafne: ucisk utrzymuje się do napełnienia mankietu rurki i potwierdzenia jej położenia.
+PUŁAPKA: Chrząstka tarczowata jest lepiej wyczuwalna (jabłko Adama), ale nie tworzy pełnego pierścienia i nie zamyka przełyku.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 wyposażenie zj] „ruchomy przekrój kręgosłupa w odcinku szyjnym, wejście do krtani i przełyku, nagłośnia”
+wiedza-ogólna: technika manewru Sellicka (punkt ucisku, siła, czas utrzymania)
+pewność: 2
+---
+ID: CEM-MRA2-006
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: e
+ZASADA: Wstrząs ma wysoką śmiertelność: ogólny wskaźnik zgonów chorych, u których się rozwinął, przekracza 20% we wszystkich grupach wiekowych.
+WYJAŚNIENIE:
+Wstrząs to stan ogólnoustrojowej niewydolności krążenia z niedotlenieniem tkanek. Ogólna śmiertelność chorych, u których się rozwinął, wynosi **powyżej 20%** we wszystkich kategoriach wiekowych.
+
+Wysoka śmiertelność wynika z kaskady: hipoperfuzja → metabolizm beztlenowy i kwasica → niewydolność wielonarządowa. Rokowanie zależy od przyczyny (najgorsze we wstrząsie septycznym i kardiogennym) i od czasu do wdrożenia leczenia przyczynowego.
+PIVOT: c | 10–15% to wartość zbyt niska dla wstrząsu jako całej grupy chorych
+DLACZEGO-NIE:
+a: Poniżej 2% to śmiertelność stanów łagodnych, nie ogólnoustrojowej niewydolności krążenia.
+b: Przedział 4–6% wielokrotnie zaniża śmiertelność chorych we wstrząsie.
+c: Przedział 10–15% zaniża śmiertelność; we wstrząsie septycznym i kardiogennym sięga ona kilkudziesięciu procent.
+d: Przedział 16–18% nadal mieści się poniżej rzeczywistego ogólnego wskaźnika przekraczającego 20%.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 pkt 8] „Zagrożenie wstrząsem. Przyczyny i objawy wstrząsu. Udzielanie kwalifikowanej pierwszej pomocy poszkodowanym we wstrząsie.”
+wiedza-ogólna: ogólna śmiertelność we wstrząsie powyżej 20% (podręczniki medycyny ratunkowej, np. Tintinalli)
+pewność: 1
+---
+ID: CEM-MRA2-007
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Hipotensja w anafilaksji opornej na adrenalinę domięśniową jest wskazaniem do dożylnej adrenaliny podanej przez doświadczony zespół.
+WYJAŚNIENIE:
+Hipotensja w ostrej anafilaksji to objaw zagrożenia życia (problem „C”). Lekiem pierwszego rzutu jest **adrenalina**; gdy spadek ciśnienia utrzymuje się mimo dawek domięśniowych, stosuje się ją dożylnie we wlewie pod monitorowaniem.
+
+Adrenalina przez receptory α1 obkurcza naczynia i podnosi ciśnienie, przez β1 zwiększa kurczliwość serca, a przez β2 rozkurcza oskrzela i hamuje uwalnianie mediatorów z komórek tucznych. Żaden inny lek z listy nie działa na wszystkie te elementy jednocześnie.
+PIVOT: d | hydrokortyzon działa po kilku godzinach i nie podnosi ciśnienia w ostrej fazie
+DLACZEGO-NIE:
+b: Dobutamina działa głównie inotropowo przez β1 i może nasilić rozszerzenie naczyń, więc nie koryguje hipotensji anafilaktycznej.
+c: Chlorek wapnia stosuje się w hiperkaliemii i zatruciu blokerami kanału wapniowego, nie w anafilaksji.
+d: Hydrokortyzon zaczyna działać po kilku godzinach i nie podnosi ciśnienia w ostrej fazie reakcji.
+e: Propranolol blokuje receptory β i może nasilić anafilaksję oraz osłabić działanie adrenaliny.
+PUŁAPKA: Kortykosteroid kojarzy się z leczeniem alergii, ale w ostrej hipotensji nie działa wystarczająco szybko.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 18] „Podawanie produktów leczniczych drogą dożylną, domięśniową, podskórną, doustną, podjęzykową, wziewną, dotchawiczą”
+wiedza-ogólna: dożylna adrenalina w hipotensji anafilaktycznej opornej na leczenie domięśniowe (ERC 2021, Special circumstances)
+pewność: 2
+---
+ID: CEM-MRA2-008
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Ustąpienie bólu w klatce piersiowej po nitroglicerynie nie jest wiarygodnym testem diagnostycznym choroby wieńcowej.
+WYJAŚNIENIE:
+Fałszywe jest twierdzenie, że ustąpienie bólu po **nitroglicerynie** jest dobrym testem diagnostycznym. Nitrogliceryna rozkurcza mięśniówkę gładką także przełyku i dróg żółciowych, więc łagodzi też ból pozasercowy, a ból w ostrym zespole wieńcowym bywa na nią oporny.
+
+Dlatego odpowiedź na nitroglicerynę nie odróżnia przyczyn sercowych od pozasercowych. Prawidłowe EKG przy pierwszym kontakcie nie wyklucza niestabilnej dławicy, a u osób starszych i chorych na cukrzycę ból często ma nietypowy przebieg.
+PIVOT: a | prawidłowe EKG nie wyklucza niestabilnej dławicy, więc to zdanie jest prawdziwe
+DLACZEGO-NIE:
+a: Trafne: prawidłowe EKG przy pierwszej wizycie nie wyklucza niestabilnej dławicy piersiowej i wymaga powtarzania badań.
+b: Trafne: u części chorych z niestabilną dławicą dominuje duszność, osłabienie lub ból nadbrzusza zamiast bólu w klatce.
+d: Trafne: u osób starszych i chorych na cukrzycę ból w klatce piersiowej wywołują głównie częste choroby, w tym choroba wieńcowa.
+e: Trafne: u osób starszych i chorych na cukrzycę ból wieńcowy często ma nietypowy obraz z powodu neuropatii.
+PUŁAPKA: Kurcz przełyku i kolka żółciowa także ustępują po nitroglicerynie, więc dobra reakcja nie dowodzi niedokrwienia.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 pkt 9] „Postępowanie ratownicze w przypadku podejrzenia zawału mięśnia sercowego. Postępowanie ratownicze w przypadku podejrzenia udaru mózgu.”
+wiedza-ogólna: brak wartości diagnostycznej odpowiedzi na nitroglicerynę w bólu w klatce piersiowej
+pewność: 2
+---
+ID: CEM-MRA2-009
+TEMAT: MRA-03
+TYP: T-OCEN
+KLUCZ: e
+ZASADA: Do naczyniowych przyczyn omdleń należą omdlenia odruchowe (wazowagalne, sytuacyjne, zatokowe, w neuralgii n. IX) i hipotonia z hipowolemii.
+WYJAŚNIENIE: Omdlenia dzieli się na sercowe i naczyniowe; do naczyniowych należą wszystkie mechanizmy odruchowe oraz spadek ciśnienia z powodu zmniejszonej objętości krwi krążącej.
+STWIERDZENIA:
+1 | P | Omdlenie pospolite | Omdlenie wazowagalne to najczęstsze omdlenie odruchowe: rozszerzenie naczyń i bradykardia obniżają przepływ mózgowy.
+2 | P | Hipowolemia | Zmniejszona objętość krwi krążącej powoduje hipotonię ortostatyczną i spadek perfuzji mózgu, co zalicza się do przyczyn naczyniowych.
+3 | P | Neuralgia nerwu językowo-gardłowego | Napad bólu w neuralgii nerwu IX wyzwala odruch wazowagalny z bradykardią i hipotonią, czyli omdlenie odruchowe.
+4 | P | Omdlenie sytuacyjne, np. przy kaszlu | Kaszel, mikcja lub defekacja wyzwalają odruch prowadzący do rozszerzenia naczyń i bradykardii.
+5 | P | Nadwrażliwość zatoki tętnicy szyjnej | Ucisk zatoki (ciasny kołnierz, obrót głowy) wywołuje odruchową bradykardię lub rozszerzenie naczyń.
+PIVOT: 3 | neuralgia nerwu IX jako wyzwalacz odruchu wazowagalnego, a nie przyczyna neurologiczna
+PUŁAPKA: Neuralgia nerwu językowo-gardłowego brzmi jak przyczyna neurologiczna, ale omdlenie wywołuje w niej odruch naczyniowy.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. 1 pkt 5] „Pozycja boczna bezpieczna. Omdlenie. Ocena stanu przytomności. Zasady postępowania w przypadku nagłego zatrzymania”
+wiedza-ogólna: podział omdleń na sercowe i naczyniowe (odruchowe, ortostatyczne)
+spór-klucza: [siła: niska] W klasyfikacji ESC hipowolemia należy do hipotonii ortostatycznej, a nie do omdleń odruchowych; w podziale na sercowe i naczyniowe obie grupy są naczyniowe.
+pewność: 2
+---
+ID: CEM-MRA2-010
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Najlepszym medium do transportu wybitego zęba jest zrównoważony roztwór soli Hanka, który najdłużej utrzymuje żywotność komórek ozębnej.
+WYJAŚNIENIE:
+Gdy replantacji nie wykonuje się na SOR, ząb trzeba przewieźć w medium chroniącym komórki więzadła ozębnej. Najlepszym medium jest **zrównoważony roztwór soli Hanka** (np. zestaw EMT Tooth Saver).
+
+Roztwór Hanka ma fizjologiczne pH i osmolalność oraz zawiera glukozę i jony potrzebne komórkom ozębnej, więc utrzymuje ich żywotność przez wiele godzin. Mleko i ślina są tylko rozwiązaniem zastępczym, a czas przechowywania w nich jest krótszy.
+PIVOT: c | mleko jest dobrym, ale zastępczym medium, gdy roztwór Hanka jest niedostępny
+DLACZEGO-NIE:
+b: Zębodół jest najlepszy przy natychmiastowej replantacji na miejscu, ale nie jako medium podczas transportu między ośrodkami.
+c: Mleko jest medium zastępczym; krócej niż roztwór Hanka utrzymuje żywotność komórek ozębnej.
+d: Sól fizjologiczna nie zawiera składników odżywczych i nadaje się tylko do krótkiego przechowywania.
+e: Ślina ma niefizjologiczną osmolalność i florę bakteryjną, więc jest medium ostatniego wyboru.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 27] „Przygotowanie pacjenta do transportu i opieka medyczna podczas transportu.”
+dowód-www: [https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/tables-and-figures/trauma/storage-media-options-for-an-avulsed-tooth] „First choice (highest rate of reimplantation success)”
+pewność: 2
+---

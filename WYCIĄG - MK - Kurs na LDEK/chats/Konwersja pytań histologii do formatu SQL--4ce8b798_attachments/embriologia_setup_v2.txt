@@ -1,0 +1,67 @@
+-- ============================================================
+-- HIST-22: EMBRIOLOGIA OGÓLNA I EMBRIOGENEZA NARZĄDÓW
+-- KROK 1: Utwórz temat HIST-22
+-- ============================================================
+
+INSERT INTO topics (id, subject_id, display_order, name, question_count)
+VALUES (
+  'HIST-22',
+  'histologia',
+  22,
+  'Embriologia ogólna i embriogeneza narządów',
+  0
+)
+ON CONFLICT (id) DO UPDATE SET
+  name          = EXCLUDED.name,
+  display_order = EXCLUDED.display_order;
+
+-- ============================================================
+-- KROK 2: Migracja istniejących pytań embriologicznych
+--         do topic_id = 'HIST-22'
+-- ============================================================
+
+-- Z HIST-09 (embriologia OUN)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-001';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-002';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-012';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-013';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-019';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-020';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-022';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-023';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-025';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-09-026';
+
+-- Z HIST-08 (embriologia kości czaszki)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-08-006';
+
+-- Z HIST-11 (embriologia serca i krążenia)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-11-003';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-11-007';
+
+-- Z HIST-14 (embriologia jelita i dróg oddechowych)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-14-032';
+
+-- Z HIST-15 (embriologia dróg oddechowych)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-15-005';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-15-011';
+
+-- Z HIST-19 (embriologia wczesna, gastrulacja, homologie narządów płciowych)
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-018';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-019';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-024';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-025';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-035';
+UPDATE questions SET topic_id = 'HIST-22' WHERE id = 'HIST-19-042';
+
+-- ============================================================
+-- KROK 3: Aktualizacja question_count
+-- ============================================================
+
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-08' AND is_active = true) WHERE id = 'HIST-08';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-09' AND is_active = true) WHERE id = 'HIST-09';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-11' AND is_active = true) WHERE id = 'HIST-11';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-14' AND is_active = true) WHERE id = 'HIST-14';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-15' AND is_active = true) WHERE id = 'HIST-15';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-19' AND is_active = true) WHERE id = 'HIST-19';
+UPDATE topics SET question_count = (SELECT COUNT(*) FROM questions WHERE topic_id = 'HIST-22' AND is_active = true) WHERE id = 'HIST-22';

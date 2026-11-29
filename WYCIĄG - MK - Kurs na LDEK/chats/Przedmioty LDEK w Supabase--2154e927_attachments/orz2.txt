@@ -1,0 +1,194 @@
+ID: CEM-ORZ1-027
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: c
+ZASADA: W ramach FUS wyodrębnia się cztery fundusze: emerytalny, rentowy, chorobowy i wypadkowy — funduszu bezrobocia nie ma.
+WYJAŚNIENIE:
+Art. 55 ustawy o systemie ubezpieczeń społecznych wyodrębnia w FUS fundusze **emerytalny, rentowy, chorobowy i wypadkowy**. Fundusz bezrobocia nie należy do tego katalogu.
+
+Podział odpowiada czterem rodzajom ubezpieczeń społecznych: każde ryzyko ma własny fundusz. Zasiłki dla bezrobotnych finansuje **Fundusz Pracy**, a nie FUS.
+PIVOT: d | fundusz wypadkowy to czwarty, wyodrębniony fundusz FUS
+DLACZEGO-NIE:
+a: Trafne: fundusz chorobowy finansuje zasiłki z ubezpieczenia chorobowego.
+b: Trafne: fundusz rentowy finansuje m.in. renty z tytułu niezdolności do pracy i renty szkoleniowe.
+d: Trafne: fundusz wypadkowy finansuje świadczenia z ubezpieczenia wypadkowego i prewencję wypadkową.
+e: Trafne: fundusz emerytalny finansuje wypłaty emerytur.
+PUŁAPKA: Ubezpieczenie od bezrobocia brzmi jak piąte ryzyko socjalne, ale w Polsce nie jest ubezpieczeniem społecznym i nie ma funduszu w FUS.
+PROJEKT:
+dowód: [sus__2023 art. 55 ust. 1] „W ramach FUS wyodrębnia się fundusze”
+dowód: [sus__2023 art. 55 ust. 1 pkt 3] „chorobowy, z którego finansowane są świadczenia określone w odrębnych przepisach”
+dowód: [sus__2023 art. 55 ust. 1 pkt 4] „wypadkowy, z którego finansowane są świadczenia określone w odrębnych przepisach, a także koszty prewencji”
+pewność: 3
+---
+ID: CEM-ORZ1-028
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Osoby na urlopie wychowawczym i pobierające zasiłek macierzyński podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym.
+WYJAŚNIENIE:
+Urlop wychowawczy i zasiłek macierzyński wymienia art. 6 ust. 1 pkt 19 ustawy o systemie ubezpieczeń społecznych. Przepis otwiera zdanie: obowiązkowo **ubezpieczeniom emerytalnemu i rentowym** podlegają wskazane osoby.
+
+Ustawodawca chroni w ten sposób ciągłość stażu emerytalno-rentowego rodzica. Składki za te osoby finansuje budżet państwa.
+PIVOT: a | obowiązek obejmuje oba ubezpieczenia, nie tylko emerytalne
+DLACZEGO-NIE:
+a: Obowiązek nie jest wyłącznie emerytalny — obejmuje również ubezpieczenie rentowe.
+b: Obowiązek nie jest wyłącznie rentowy — obejmuje również ubezpieczenie emerytalne.
+c: Ubezpieczenie rodzicielskie nie istnieje; system obejmuje ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe.
+e: Te osoby podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym z art. 6 ust. 1 pkt 19.
+PROJEKT:
+dowód: [sus__2023 art. 6 ust. 1] „Obowiązkowo ubezpieczeniom emerytalnemu i rentowym podlegają, z zastrzeżeniem art. 8 i 9, osoby fizyczne”
+dowód: [sus__2023 art. 6 ust. 1 pkt 19] „osobami przebywającymi na urlopach wychowawczych lub pobierającymi zasiłek macierzyński”
+pewność: 3
+uwaga: Pułapka pominięta — brak naturalnej pułapki poza dystraktorami.
+---
+ID: CEM-ORZ1-029
+TEMAT: ORZ-02
+TYP: T-OCEN
+KLUCZ: e
+ZASADA: Renta z tytułu niezdolności do pracy: niezdolność, wymagany staż i powstanie niezdolności w okresie ubezpieczenia lub do 18 miesięcy po nim.
+WYJAŚNIENIE: Art. 57 ust. 1 ustawy o emeryturach i rentach z FUS wymaga spełnienia tych warunków łącznie.
+STWIERDZENIA:
+1 | P | Niezdolność do pracy | Art. 57 ust. 1 pkt 1: renta przysługuje ubezpieczonemu, który jest niezdolny do pracy (orzeka lekarz orzecznik ZUS).
+2 | P | Wymagany okres składkowy i nieskładkowy | Art. 57 ust. 1 pkt 2; długość okresu zależy od wieku powstania niezdolności (art. 58).
+3 | P | Niezdolność w okresie ubezpieczenia lub do 18 miesięcy | Art. 57 ust. 1 pkt 3: niezdolność powstała w okresach ubezpieczenia albo nie później niż w ciągu 18 miesięcy od ich ustania.
+PIVOT: 3 | 18 miesięcy od ustania okresu ubezpieczenia
+PUŁAPKA: Warunek 18 miesięcy bywa mylony z 18-miesięcznym terminem przywrócenia renty (art. 61); oba terminy istnieją, ale dotyczą innych sytuacji.
+PROJEKT:
+dowód: [emerytury_renty__2023 art. 57 ust. 1] „Renta z tytułu niezdolności do pracy przysługuje ubezpieczonemu, który spełnił łącznie następujące warunki”
+dowód: [emerytury_renty__2023 art. 57 ust. 1 pkt 2] „ma wymagany okres składkowy i nieskładkowy”
+dowód: [emerytury_renty__2023 art. 57 ust. 1 pkt 3] „albo nie później niż w ciągu 18 miesięcy od ustania tych okresów”
+pewność: 3
+uwaga: Ust. 1 pkt 4 (brak prawa do emerytury) nie jest wymieniony w trzonie; nie zmienia klucza. Art. 57 ust. 2 zwalnia z warunku pkt 3 przy stażu 20/25 lat i całkowitej niezdolności.
+---
+ID: CEM-ORZ1-030
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: e
+ZASADA: Gdy niezdolność do pracy przypada w okresie ciąży, zasiłek chorobowy wynosi 100% podstawy, także za pobyt w szpitalu.
+WYJAŚNIENIE:
+Pobyt w szpitalu w trakcie ciąży to niezdolność do pracy **przypadająca w okresie ciąży**. Art. 11 ust. 2 pkt 1 ustawy zasiłkowej przyznaje wtedy **100% podstawy wymiaru**.
+
+Przesłanka ciąży jest szczególna i ma pierwszeństwo przed stawką ogólną (80%) i obniżoną stawką szpitalną. Ochrona wysokości świadczenia dotyczy całej ciąży, niezależnie od miejsca leczenia.
+PIVOT: b | stawka szpitalna nie dotyczy niezdolności przypadającej w ciąży
+DLACZEGO-NIE:
+a: 60% podstawy nie jest stawką zasiłku chorobowego; w ciąży przysługuje 100%.
+b: Obniżona stawka za pobyt w szpitalu nie ma zastosowania, gdy niezdolność przypada w okresie ciąży.
+c: 80% to stawka ogólna, wyłączona przez przepis szczególny o ciąży (100%).
+d: 90% nie występuje jako stawka zasiłku chorobowego; w ciąży przysługuje 100%.
+PUŁAPKA: Słowo „szpital” nasuwa obniżoną stawkę szpitalną, choć rozstrzyga ciąża.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 11 ust. 2] „Miesięczny zasiłek chorobowy wynosi 100% podstawy wymiaru zasiłku, jeżeli niezdolność do pracy”
+dowód: [zasilkowa__2014 art. 11 ust. 1a] „za okres pobytu w szpitalu wynosi 70% podstawy”
+pewność: 3
+---
+ID: CEM-ORZ1-031
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Kod B na zaświadczeniu lekarskim oznacza niezdolność do pracy przypadającą w okresie ciąży.
+WYJAŚNIENIE:
+Art. 57 ust. 1 ustawy zasiłkowej przypisuje niezdolności do pracy **w okresie ciąży** **kod B**. Kod informuje płatnika o prawie do zasiłku w wysokości 100%.
+
+Na pisemny wniosek ubezpieczonej kodu B nie umieszcza się na zaświadczeniu (art. 57 ust. 2), co chroni prywatność ciężarnej wobec pracodawcy.
+PIVOT: a | kod A to ponowna niezdolność po przerwie do 60 dni
+DLACZEGO-NIE:
+a: Kod A oznacza niezdolność po przerwie nieprzekraczającej 60 dni, spowodowaną tą samą chorobą.
+c: Kod C oznacza niezdolność spowodowaną nadużyciem alkoholu.
+d: Kod D oznacza niezdolność spowodowaną gruźlicą.
+e: Kod E oznacza chorobę z art. 7 pkt 2, czyli istniejącą przed objęciem ubezpieczeniem.
+KONTRAST:
+| Kod | Znaczenie | Skutek dla zasiłku |
+|---|---|---|
+| A | ta sama choroba po przerwie do 60 dni | jeden okres zasiłkowy |
+| B | ciąża | 100% podstawy |
+| C | nadużycie alkoholu | brak zasiłku przez 5 dni |
+| D | gruźlica | okres zasiłkowy do 270 dni |
+| E | choroba z art. 7 pkt 2 | brak zasiłku w okresie wyczekiwania |
+PROJEKT:
+dowód: [zasilkowa__2023 art. 57 ust. 1 pkt 2] „kod B – oznacza niezdolność do pracy przypadającą w okresie ciąży”
+dowód: [zasilkowa__2023 art. 57 ust. 2] „W zaświadczeniu lekarskim, na pisemny wniosek ubezpieczonego, nie umieszcza się kodu „B” i „D”.”
+pewność: 3
+uwaga: Pułapka pominięta — pytanie czysto pamięciowe, kontrast kodów w tabeli.
+---
+ID: CEM-ORZ1-032
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Przy niezdolności do pracy spowodowanej nadużyciem alkoholu zasiłek chorobowy nie przysługuje za pierwsze 5 dni.
+WYJAŚNIENIE:
+Art. 16 ustawy zasiłkowej odbiera zasiłek za **pierwsze 5 dni** wyłącznie wtedy, gdy niezdolność spowodowało **nadużycie alkoholu**. Na zaświadczeniu oznacza się to kodem C.
+
+To sankcja za zawinione spowodowanie choroby. Przestępstwo lub wykroczenie umyślne (art. 15) odbiera zasiłek za cały okres, a nie za 5 dni.
+PIVOT: c | przepis o 5 dniach wymienia tylko alkohol, nie środki psychotropowe
+DLACZEGO-NIE:
+a: Wypadek w drodze do pracy lub z pracy daje zasiłek od pierwszego dnia, w wysokości 100% podstawy.
+b: Choroba zakaźna nie ogranicza prawa do zasiłku; brak przepisu o karencji 5 dni.
+c: Art. 16 dotyczy wyłącznie nadużycia alkoholu; przedawkowanie środków psychotropowych nie jest w nim wymienione.
+e: Gruźlica wydłuża okres zasiłkowy do 270 dni i nie ogranicza zasiłku za pierwsze dni.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 16] „którego niezdolność do pracy spowodowana została nadużyciem alkoholu, zasiłek chorobowy nie przysługuje za okres pierwszych 5 dni”
+pewność: 3
+uwaga: Pułapka pominięta — rola dystraktora z substancjami psychotropowymi opisana w PIVOT i komentarzu.
+---
+ID: CEM-ORZ1-033
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Upoważnienie do wystawiania zaświadczeń lekarskich o czasowej niezdolności do pracy wydaje ZUS w formie decyzji.
+WYJAŚNIENIE:
+Art. 54 ust. 1 ustawy zasiłkowej stanowi, że **Zakład Ubezpieczeń Społecznych** upoważnia lekarza, lekarza dentystę, felczera lub starszego felczera do wystawiania zaświadczeń lekarskich. Upoważnienia udziela się **w formie decyzji** (art. 54 ust. 3).
+
+ZUS wypłaca lub kontroluje zasiłki i odpowiada za prawidłowość orzekania o czasowej niezdolności. Dlatego to on dopuszcza wystawiających do systemu i może cofnąć upoważnienie.
+PIVOT: c | NFZ finansuje świadczenia zdrowotne, nie świadczenia pieniężne
+DLACZEGO-NIE:
+a: KRUS ubezpiecza rolników, ale nie udziela upoważnień do wystawiania zaświadczeń lekarskich — robi to ZUS.
+b: MON nie udziela upoważnień do wystawiania zaświadczeń o czasowej niezdolności do pracy.
+c: NFZ finansuje świadczenia opieki zdrowotnej; zasiłki i zaświadczenia lekarskie należą do ZUS.
+e: MSWiA nie udziela upoważnień; ustawa zasiłkowa powierza to ZUS.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 54 ust. 1] „Zakład Ubezpieczeń Społecznych upoważnia do wystawiania zaświadczeń lekarskich o czasowej niezdol-ności do pracy”
+dowód: [zasilkowa__2023 art. 54 ust. 3] „Upoważnienia, o którym mowa w ust. 1, Zakład Ubezpieczeń Społecznych udziela w formie decyzji.”
+pewność: 3
+uwaga: Pułapka pominięta — brak wiarygodnej pułapki ponad NFZ (w PIVOT).
+---
+ID: CEM-ORZ1-034
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Praca zarobkowa lub wykorzystywanie zwolnienia niezgodnie z celem odbiera zasiłek chorobowy za cały okres zwolnienia.
+WYJAŚNIENIE:
+Art. 17 ust. 1 ustawy zasiłkowej: ubezpieczony wykonujący pracę zarobkową lub wykorzystujący zwolnienie **niezgodnie z celem** traci zasiłek **za cały okres tego zwolnienia**.
+
+Sankcja jest całościowa, bo nadużycie podważa cel świadczenia, czyli zastąpienie dochodu w czasie leczenia. Okoliczności ustala płatnik lub ZUS w trybie kontroli (art. 68).
+PIVOT: d | 5 dni dotyczy nadużycia alkoholu, nie nadużycia zwolnienia
+DLACZEGO-NIE:
+b: Brak przepisu o utracie zasiłku za pierwsze 2 dni; sankcja obejmuje cały okres zwolnienia.
+c: Utrata zasiłku nie jest ograniczona do 3 dni; dotyczy całego okresu zwolnienia.
+d: Utrata za pierwsze 5 dni dotyczy niezdolności spowodowanej nadużyciem alkoholu (art. 16), nie nadużycia zwolnienia.
+e: Brak przepisu o utracie zasiłku za 7 dni; sankcja obejmuje cały okres zwolnienia.
+PUŁAPKA: Liczby dni w dystraktorach przypominają sankcję alkoholową z art. 16; nadużycie zwolnienia karane jest surowiej.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 17 ust. 1] „traci prawo do zasiłku chorobowego za cały okres tego zwolnienia”
+pewność: 3
+---
+ID: CEM-ORZ1-035
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Zaświadczenie o czasowej niezdolności do pracy wystawia się wyłącznie po bezpośrednim badaniu ubezpieczonego lub chorego członka rodziny.
+WYJAŚNIENIE:
+Orzekanie o czasowej niezdolności do pracy, także o opiece nad chorym członkiem rodziny, następuje **po przeprowadzeniu bezpośredniego badania** stanu zdrowia ubezpieczonego lub chorego członka rodziny (art. 55 ust. 4 pkt 1 ustawy zasiłkowej).
+
+Dokument innego podmiotu nie zastępuje własnej oceny lekarza. Wystawienie zaświadczenia bez badania jest podstawą do cofnięcia upoważnienia przez ZUS (art. 60 ust. 1 pkt 1).
+PIVOT: e | karta informacyjna szpitala nie zastępuje badania
+DLACZEGO-NIE:
+a: Karta z sanatorium to dokument innego podmiotu; zaświadczenie wymaga własnego bezpośredniego badania.
+c: Zaświadczenie z pogotowia nie zastępuje bezpośredniego badania przez wystawiającego.
+d: Zaświadczenie od specjalisty nie zastępuje bezpośredniego badania przez wystawiającego.
+e: Karta informacyjna szpitala nie jest podstawą wystawienia; wymagane jest bezpośrednie badanie.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 55 ust. 4 pkt 1] „następuje po przeprowadzeniu bezpośredniego badania stanu zdrowia ubezpieczonego lub chorego członka rodziny”
+dowód: [orzekanie_czasowa_rozp__2015 § 6 ust. 1] „wystawia się wyłącznie po przeprowadzeniu bezpośredniego badania stanu zdrowia ubezpieczonego lub chorego członka rodziny”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory jednorodne.
+---

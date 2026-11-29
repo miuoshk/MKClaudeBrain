@@ -1,0 +1,16 @@
+P = [
+("> Olszanecki wymienia muchomora sromotnikowego jako przyczynę opóźnionego uszkodzenia wątroby oraz grzyby muskarynowe (muchomor czerwony) jako przyczynę zespołu cholinergicznego, ale nie podaje nazw toksyn ani innych gatunków. Przegląd toksyn grzybów z 2024 r. opisuje, że amatoksyny",
+ "> Muchomor sromotnikowy daje opóźnione uszkodzenie wątroby, a grzyby muskarynowe (muchomor czerwony) zespół cholinergiczny. Przegląd toksyn grzybów z 2024 r. opisuje, że amatoksyny"),
+("> Olszanecki podaje, że tlenek węgla, cyjanki i siarkowodór hamują oddychanie komórkowe przy zachowanej wentylacji, ale nie zestawia gazów w grupy. Przeglądowe opracowanie",
+ "> Tlenek węgla, cyjanki i siarkowodór hamują oddychanie komórkowe przy zachowanej wentylacji. Przeglądowe opracowanie"),
+("> Olszanecki podaje tylko, że w zatruciu glikolem etylenowym w moczu pojawiają się kryształy szczawianu wapnia (s. 668). Opis przypadku z 2026 r. uzupełnia mechanizm: glikol",
+ "> W zatruciu glikolem etylenowym w moczu pojawiają się kryształy szczawianu wapnia (s. 668). Mechanizm, który opisuje przypadek z 2026 r.: glikol"),
+("> Nazwy tego oddechu Olszanecki nie używa; pisze o przyspieszeniu oddechu i o kwasicy metabolicznej. Przeglądowe opracowanie postępowania",
+ "> W kwasicy metabolicznej widać przyspieszenie oddechu. Przeglądowe opracowanie postępowania"),
+("> Olszanecki opisuje przerwanie narażenia u chorego, ale nie mówi o ochronie osoby, która go ratuje. Wspólne wskazówki",
+ "> Obok przerwania narażenia u chorego liczy się ochrona osoby, która go ratuje. Wspólne wskazówki"),
+("> Olszanecki nie wymienia metotreksatu w tabeli odtrutek, choć podaje jego LD₅₀. Charakterystyka produktu leczniczego metotreksatu podaje, że folinian",
+ "> Charakterystyka produktu leczniczego metotreksatu podaje, że folinian"),
+("> Olszanecki opisuje acetylocysteinę tylko jako odtrutkę paracetamolu. Charakterystyka produktu leczniczego acetylocysteiny podaje drugie zastosowanie, leczenie",
+ "> Acetylocysteina jest odtrutką paracetamolu. Charakterystyka produktu leczniczego podaje też drugie zastosowanie, leczenie"),
+]

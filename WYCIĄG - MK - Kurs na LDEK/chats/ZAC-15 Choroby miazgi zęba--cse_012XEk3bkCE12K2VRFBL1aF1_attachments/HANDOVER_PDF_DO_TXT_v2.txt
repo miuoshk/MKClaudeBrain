@@ -1,0 +1,386 @@
+HANDOVER — PDF → CZYSTY TXT (wersja 2)
+Projekt: transkrypcja rozdziałów stomatologicznych z PDF do czystych plików TXT
+
+
+CEL
+
+Przerobić załączony PDF na jeden czytelny plik TXT, zachowując pełną treść
+merytoryczną źródła i maksymalną wierność. Nie streszczać. Nie uzupełniać
+wiedzą własną. Nie poprawiać autora merytorycznie.
+
+Ten TXT jest potem przetwarzany maszynowo. Dlatego oprócz wierności liczy się
+kilka konkretnych konwencji zapisu opisanych niżej — trzymaj się ich dosłownie,
+nawet jeśli wyglądają na drobiazgi.
+
+
+NAJWAŻNIEJSZA ZASADA
+
+PDF jest źródłem nadrzędnym i zamkniętym.
+
+Nie wolno:
+- streszczać,
+- parafrazować,
+- upraszczać,
+- rozwijać treści,
+- dopisywać informacji,
+- poprawiać merytorycznie autora,
+- rekonstruować brakujących fragmentów z wiedzy własnej,
+- zgadywać nieczytelnych wartości,
+- zmieniać liczb, jednostek, stężeń, dawek, dat, nazw własnych, nazw
+  preparatów i klasyfikacji.
+
+Jeżeli czegoś nie da się pewnie odczytać — nie zgadywać. Wstawić w tym miejscu:
+[NIECZYTELNE: s.318, jedna wartość liczbowa w tabeli]
+
+
+JAK PRACOWAĆ — STRONA PO STRONIE
+
+Pracuj sekwencyjnie, strona po stronie, od pierwszej do ostatniej.
+
+Zasada twarda: NIE przechodzisz do następnej strony, dopóki bieżąca nie jest
+przepisana do końca. Najczęstszy sposób zgubienia treści to przeskoczenie
+strony w środku rozdziału — nie dlatego, że coś było trudne, tylko dlatego,
+że uwaga poszła dalej.
+
+Na każdej stronie kolejność jest zawsze ta sama:
+1) odczytaj całą stronę (jeśli warstwa tekstowa budzi wątpliwości — obejrzyj
+   render strony jako obraz),
+2) wypisz znacznik strony,
+3) przepisz treść tej strony,
+4) dopiero potem przejdź dalej.
+
+
+ZNACZNIKI STRON — OBOWIĄZKOWE
+
+Każdą stronę poprzedź znacznikiem w osobnej linii, na samym początku linii:
+
+[s.312]
+
+Zasady:
+- używaj numeru strony WYDRUKOWANEGO W KSIĄŻCE, nie numeru strony w pliku PDF,
+- jeżeli strona nie ma wydrukowanego numeru (np. strona tytułowa rozdziału),
+  użyj numeru wynikającego z ciągłości i odnotuj to w metadanych,
+- format dokładnie taki: nawias kwadratowy, mała litera s, kropka, liczba,
+  bez spacji: [s.312]
+- znacznik stoi w osobnej linii, przed treścią tej strony,
+- numery muszą biec rosnąco, bez dziur i bez powtórzeń.
+
+Po co: to jest jedyny sposób, żeby ktokolwiek — łącznie z Tobą — mógł potem
+sprawdzić, że żadna strona nie wypadła. Ciągłość numerów jest dowodem
+kompletności. Dodatkowo dalszy etap przetwarzania używa tych znaczników do
+lokalizowania cytatów w źródle.
+
+
+FORMAT OUTPUTU
+
+Wynik to jeden plik TXT.
+
+Nazwa pliku ZAWSZE zaczyna się od numeru rozdziału z PDF, bez polskich znaków
+w nazwie, np.:
+17_Leczenie_endodontyczne_CZYSTY_TEKST.txt
+18_Izolacja_pola_operacyjnego_CZYSTY_TEKST.txt
+23_Wybielanie_przebarwionych_zebow_CZYSTY_TEKST.txt
+
+Treść pliku zachowuje polskie znaki.
+
+Plik zaczyna się od trzech linii metadanych, potem pusta linia, potem treść:
+
+# ŹRÓDŁO: Jańczuk, Kaczmarek, Lipski — Stomatologia zachowawcza z endodoncją. Zarys kliniczny, 2014
+# ROZDZIAŁ: 15. Choroby miazgi zęba — Bolesława Arabska-Przedpełska | s. 312–329 (18 stron)
+# TRANSKRYPCJA: numeracja podrozdziałów w oryginale: BRAK | ryciny: 16 usuniętych | tabele: 1 | numery stron: wydrukowane w książce
+
+Jeżeli czegoś nie wiesz (np. roku wydania), wpisz "nieznane" — nie zgaduj.
+
+
+CO ZACHOWYWAĆ
+
+Całą merytoryczną treść tekstową, w tym:
+- tytuł rozdziału,
+- autora/autorów,
+- śródtytuły i podrozdziały,
+- listy i numerację,
+- klasyfikacje,
+- wszystkie liczby, jednostki, zakresy liczbowe, stężenia, dawki, czasy, daty,
+  wartości procentowe,
+- nazwy preparatów, nazwy bakterii, łacinę, skróty,
+- wzory,
+- tabele zawierające treść merytoryczną,
+- podsumowania i pytania kontrolne na końcu rozdziału, jeśli są.
+
+
+NAGŁÓWKI I NUMERACJA PODROZDZIAŁÓW
+
+Jeżeli PDF ma numerowane podrozdziały — przepisz numerację dokładnie tak, jak
+jest, z kropką po numerze i spacją przed tytułem:
+
+15.4.1. Czynniki zakaźne
+
+Kropka po ostatnim numerze jest obowiązkowa. "15.4.1 Czynniki zakaźne"
+(bez kropki) jest błędem zapisu.
+
+Jeżeli PDF NIE ma numeracji podrozdziałów — przepisz nagłówki słownie, tak jak
+są, i NIE dopisuj własnych numerów. Wymyślanie numeracji to zmiana źródła.
+Odnotuj to w linii metadanych: "numeracja podrozdziałów w oryginale: BRAK".
+
+Nagłówek zawsze stoi w osobnej linii. Nigdy nie sklejaj nagłówka z akapitem
+przed nim ani po nim.
+
+
+RYCINY
+
+Ryciny (obrazy, schematy, zdjęcia kliniczne, zdjęcia RTG) nie trafiają do TXT.
+Ale NIE usuwaj ich bezgłośnie — zostaw ślad.
+
+W miejscu, gdzie w PDF była rycina, wstaw jedną linię:
+
+[RYCINA USUNIĘTA: 15.3 — Strefa bogato- i ubogokomórkowa miazgi]
+
+Format: numer ryciny z podpisu + półpauza + tytuł z podpisu, bez reszty
+podpisu i bez opisu zawartości obrazu.
+
+Jeżeli rycina nie ma numeru albo tytułu, wpisz to, co jest:
+[RYCINA USUNIĘTA: s.318 — bez podpisu]
+
+Odwołania do rycin wewnątrz zdań autora, np. "(ryc. 15.4)", ZOSTAJĄ — są
+częścią tekstu autora. Dzięki znacznikom powyżej takie odwołanie nie prowadzi
+donikąd: widać, gdzie rycina była i co przedstawiała.
+
+Nie opisuj zawartości ryciny własnymi słowami. To już byłoby dopisywanie treści.
+
+
+TABELE
+
+Tabele to treść merytoryczna i zostają.
+
+Podpis tabeli ZACHOWUJESZ (inaczej niż podpis ryciny) — bez niego nie wiadomo,
+czego tabela dotyczy:
+
+Tabela 15.1. Porównanie rozpoznań klinicznych i histopatologicznych według Baume'a
+
+Bezpośrednio pod podpisem obowiązkowo idzie WIERSZ NAGŁÓWKOWY KOLUMN, a potem
+wiersze danych, każdy w osobnej linii, kolumny rozdzielone spacją-pionową-spacją:
+
+Rozpoznanie kliniczne | Liczba przypadków | Potwierdzenie badaniem histopatologicznym
+Hyperaemia | 26 | 23%
+Pulpitis serosa | 51 | 20%
+
+Wiersz nagłówkowy jest obowiązkowy zawsze. Bez niego liczby "26" i "23%" są
+bezużyteczne, a to najczęstszy sposób cichego zepsucia tabeli.
+
+Jeżeli tabela jest obrazem albo warstwa tekstowa rozrzuca kolumny:
+- obejrzyj render strony,
+- przepisz ręcznie,
+- zachowaj dokładnie liczby, jednostki, nazwy i kolejność wierszy,
+- nie "naprawiaj" danych według wiedzy medycznej.
+
+Komórki scalone rozpisz na każdy wiersz osobno, powtarzając wartość.
+
+
+WZORY
+
+Jeżeli wzór nie występuje poprawnie w warstwie tekstowej:
+- obejrzyj render strony,
+- przepisz ręcznie,
+- zachowaj dokładne symbole, indeksy, liczby i znaczenie.
+
+
+ŚMIECI DO USUNIĘCIA BEZ ŚLADU
+
+Te elementy nie są treścią autora i znikają bez żadnego znacznika:
+- żywa pagina (powtarzany na każdej stronie tytuł książki lub rozdziału),
+- stopka i numer strony wydrukowany w stopce (numer strony zapisujesz wyłącznie
+  jako znacznik [s.NNN] na początku strony),
+- logotypy, znaki wodne, informacje o wydawcy powtarzane na stronach,
+- puste kolumny i artefakty łamania.
+
+PIŚMIENNICTWO / bibliografia na końcu rozdziału: usuń, ale zostaw ślad, jedną
+linią na końcu pliku:
+[PIŚMIENNICTWO USUNIĘTE: 24 pozycje]
+
+
+CZYSZCZENIE TEKSTU — LISTA ZAMKNIĘTA
+
+Wolno poprawiać WYŁĄCZNIE techniczne artefakty ekstrakcji z tej listy.
+Nic poza nią.
+
+1) Rozstrzelone wyrazy: "okr es" → "okres", "R TG" → "RTG"
+2) Wyraz przecięty przeniesieniem na końcu wiersza: "korze-\nniowy" → "korzeniowy"
+3) Wyraz przecięty przeniesieniem na granicy STRONY (druga część jest już po
+   znaczniku [s.NNN]): sklej wyraz i umieść go w całości po znaczniku strony,
+   na której zaczyna się dalszy ciąg zdania
+4) Podwójny przecinek udający cudzysłów otwierający: ",,endodontium" → „endodontium"
+   Uwaga: przy tym artefakcie często ginie też spacja przed cudzysłowem —
+   "fizjologią,,endodontium" → "fizjologią „endodontium"
+5) Ligatury: ﬁ → fi, ﬂ → fl, ﬀ → ff
+6) Zgubiony łącznik w złożeniu: "tętniczożylne" → "tętniczo-żylne",
+   "glass jonomerowy" → "glass-jonomerowy"
+   Tylko wtedy, gdy PDF wyraźnie pokazuje łącznik, a ekstrakcja go zjadła.
+   Jeśli w książce naprawdę nie ma łącznika — zostaw bez łącznika.
+7) Zakresy liczbowe: półpauza, nie dywiz — "3-5 mm" → "3–5 mm", "25-38%" → "25–38%"
+8) Twarda spacja i inne niewidoczne białe znaki → zwykła spacja
+
+NIE WOLNO poprawiać:
+- stylu autora,
+- niezręcznych zdań autora,
+- starszej terminologii,
+- błędów merytorycznych autora,
+- literówek autora obecnych w druku,
+- nietypowych wartości tylko dlatego, że "wydają się błędne".
+
+Różnica jest prosta: poprawiasz to, co zepsuł program ekstrahujący PDF.
+Nie poprawiasz tego, co napisał autor.
+
+W raporcie końcowym podaj, ile podmian zrobiłeś w każdej kategorii. "Poprawiłem
+artefakty" bez liczby to zdanie bez treści.
+
+
+LISTY NUMEROWANE W TREŚCI
+
+Jedyna dozwolona zmiana interpunkcji w treści autora: numerację list
+śródtekstowych zapisuj jako "N)", nie "N.".
+
+Było w PDF:            Zapisujesz:
+1. badanie wzrokiem,   1) badanie wzrokiem,
+2. badanie żywotności, 2) badanie żywotności,
+
+Powód: krótka linia "7. padaczkę," jest przez dalsze przetwarzanie brana za
+nagłówek rozdziału 7 i rozsypuje strukturę pliku. Zmienia się wyłącznie znak
+interpunkcyjny numeracji — nigdy treść pozycji.
+
+To NIE dotyczy numeracji nagłówków podrozdziałów (te zachowują kropkę).
+
+
+REFLOW / FORMATOWANIE
+
+PDF łamie tekst co szerokość strony i kolumny. W TXT:
+- sklejaj zwykłe linie akapitu w pełne zdania, akapit = jedna ciągła linia,
+- akapity oddzielaj pustą linią,
+- nagłówki zostawiaj w osobnych liniach,
+- listy i numerację zostawiaj w osobnych liniach,
+- tabele zostawiaj wiersz po wierszu,
+- nie sklejaj nagłówka z akapitem,
+- nie rozcinaj zdań w przypadkowych miejscach.
+
+Docelowy TXT ma wyglądać jak normalny tekst książki, a nie surowy dump z PDF.
+
+Nie rób agresywnego, hurtowego sklejania "na oko" przez całą stronę naraz.
+Kolejność: najpierw usuń żywą paginę i podpisy rycin, potem zachowaj granice
+bloków (nagłówek / akapit / lista / tabela), a dopiero na końcu sklej łamane
+linie wewnątrz każdego bloku osobno.
+
+
+KIEDY WARSTWA TEKSTOWA JEST ZEPSUTA
+
+Zanim zaczniesz, sprawdź trzy losowe strony: porównaj to, co widzisz na
+renderze, z tym, co masz w warstwie tekstowej.
+
+Warstwę uznaj za zepsutą, jeśli na którejkolwiek z nich:
+- ginęły polskie znaki diakrytyczne,
+- kolumny mieszały się ze sobą,
+- pojawiały się losowe znaki zamiast liter,
+- brakowało całych fragmentów widocznych na obrazie.
+
+Wtedy przepisuj CAŁY rozdział z renderów stron, nie z warstwy tekstowej,
+i odnotuj to w metadanych. Nie mieszaj obu źródeł w obrębie jednego rozdziału —
+to najszybszy sposób na niespójny plik.
+
+Jeżeli PDF jest czystym skanem bez warstwy tekstowej — pracuj wyłącznie
+z obrazów, tak samo strona po stronie.
+
+
+DŁUGIE ROZDZIAŁY — PODZIAŁ NA CZĘŚCI
+
+Jeżeli rozdział nie mieści się w jednej odpowiedzi, podziel pracę na części.
+
+Zasady:
+- część kończy się NA GRANICY STRONY, nigdy w połowie zdania czy akapitu,
+- każdą część zaczynasz od znacznika [s.NNN] tej strony,
+- na końcu każdej części napisz jedną linię statusu, np.:
+  "CZĘŚĆ 2/4 — przerobione s.312–319, następna zaczyna się od s.320",
+- następną część zaczynasz dokładnie od tej strony, bez powtarzania
+  i bez przeskakiwania,
+- na końcu składasz wszystko w jeden plik TXT.
+
+Kiedy skleisz części, PRZED oddaniem sprawdź ciągłość numerów stron. To jest
+najważniejszy pojedynczy test w całej tej robocie.
+
+
+KONTROLA JAKOŚCI — PRZED ODDANIEM
+
+Przejdź tę listę i podaj wyniki liczbowe w raporcie. Nie deklaruj, że jest
+dobrze — pokaż liczby.
+
+1) CIĄGŁOŚĆ STRON: wypisz zakres znaczników [s.NNN]. Muszą biec rosnąco,
+   bez dziur i bez powtórzeń. Dziura = brakująca strona = wracasz i uzupełniasz.
+2) LICZBA STRON: zgadza się z liczbą stron rozdziału w PDF?
+3) POCZĄTEK I KONIEC: numer i tytuł rozdziału są na górze? Ostatni akapit
+   rozdziału jest obecny i nie urywa się w połowie zdania?
+4) PODROZDZIAŁY: wypisz listę wszystkich nagłówków z TXT i porównaj ze spisem
+   treści rozdziału albo z przeglądem stron. Żaden nie wypadł?
+5) RYCINY: liczba znaczników [RYCINA USUNIĘTA: …] zgadza się z liczbą rycin
+   w rozdziale? Żaden podpis ryciny nie został przepisany jako zwykły tekst?
+6) TABELE: każda tabela ma podpis i wiersz nagłówkowy kolumn?
+7) ŻYWA PAGINA: tytuł książki nie powtarza się w środku pliku?
+8) ZAKRESY I JEDNOSTKI: przejrzyj wszystkie liczby na 2–3 najbardziej
+   liczbowych stronach i porównaj ze źródłem znak w znak. Czy zakresy typu
+   "3–5", "25–38%", "1,5–2 mm" nie zostały rozbite na osobne liczby? Czy
+   jednostki mm, ml, mg/kg, ppm, %, °C są na miejscu?
+9) PODMIANY: policz, ile poprawek zrobiłeś w każdej kategorii z listy
+   czyszczenia.
+
+Punkty 1 i 4 wyłapują najgroźniejszy błąd tej roboty — cichy ubytek całej
+strony albo całego podrozdziału. Plik po takim ubytku wygląda zupełnie
+normalnie i nikt tego nie zauważy przez pół roku.
+
+
+NIE HALUCYNOWAĆ
+
+Jeżeli tabela, wzór albo fragment nie jest czytelny w warstwie tekstowej —
+najpierw obejrzyj stronę jako obraz, dopiero potem przepisz.
+
+Nigdy nie wpisuj wartości z pamięci. Nigdy nie uzupełniaj urwanego zdania
+własnym domysłem. Nieczytelne oznaczasz znacznikiem [NIECZYTELNE: …]
+i to jest w porządku — zgadnięta liczba nie jest.
+
+
+TEMPO
+
+Dokładność ma pierwszeństwo nad tempem. Rozdział z tabelami-obrazami albo ze
+zepsutą warstwą tekstową trwa dłużej i tak ma być.
+
+"Bez zbędnego gadania" dotyczy odpowiedzi w czacie, nie samej pracy: nie
+streszczaj zawartości rozdziału, nie komentuj merytoryki, nie tłumacz się
+z każdego kroku. Ale nie skracaj transkrypcji, żeby było szybciej.
+
+
+PO WYKONANIU — RAPORT
+
+W odpowiedzi napisz krótko, ale z liczbami:
+
+- numer i tytuł rozdziału,
+- zakres i liczba stron,
+- ciągłość stron: potwierdzona / dziury (wymień które),
+- liczba usuniętych rycin,
+- liczba zachowanych tabel,
+- liczba podmian w czyszczeniu, wg kategorii,
+- czy numeracja podrozdziałów była w oryginale,
+- co zostało oznaczone jako [NIECZYTELNE], jeśli cokolwiek,
+- plik TXT.
+
+PRZYKŁAD:
+"Gotowe. Rozdział 23 — Wybielanie przebarwionych zębów, s.401–416 (16 stron).
+Znaczniki stron ciągłe, bez dziur. Zachowane: pełny tekst, wszystkie liczby
+i stężenia, 2 tabele z nagłówkami kolumn. Usunięte: 9 rycin (oznaczone
+znacznikami), piśmiennictwo (18 pozycji). Czyszczenie: 14 rozstrzelonych
+wyrazów, 6 przeniesień, 3 podwójne przecinki, 2 ligatury. Numeracja
+podrozdziałów: obecna w oryginale. Nic nieczytelnego. [plik]"
+
+
+ZASADA KOŃCOWA
+
+Najważniejsza jest wierność źródłu. Lepiej zachować dziwne sformułowanie
+autora niż "ładnie poprawić" treść i wprowadzić błąd.
+
+Druga w kolejności jest kompletność. Ładny plik, w którym brakuje jednej
+strony, jest gorszy niż surowy plik, w którym jest wszystko — bo brak widać
+dopiero wtedy, gdy jest za późno.

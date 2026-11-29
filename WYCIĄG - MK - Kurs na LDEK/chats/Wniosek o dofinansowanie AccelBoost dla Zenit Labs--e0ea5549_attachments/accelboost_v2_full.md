@@ -1,0 +1,421 @@
+# ZENIT LABS — AccelBoost 7th Batch Application
+## Technology Recipient Path — Aigorithmics Sp. z o.o.
+
+---
+
+### 15. Short pitch. Describe your company in 1 sentence.
+
+Zenit Labs is an AI-powered adaptive learning platform for Polish dental students that turned a 60% first-attempt exam pass rate into 97% at its pilot university — with zero marketing spend and break-even in month one.
+
+---
+
+### 16. Describe your project / company. What do you do, what product do you sell.
+
+Zenit Labs is an educational technology company building data-driven learning products for Polish healthcare students. We don't make flashcard apps. We build intelligent systems that analyze how students learn, identify where they're failing, and adapt the experience in real time to close knowledge gaps before they become exam failures. Our first market is dental education — a segment that every major Polish EdTech player treats as an afterthought, and where we've already proven we can dominate.
+
+**The product architecture**
+
+Our platform rests on four evidence-based learning methodologies, integrated into a single product experience:
+
+Active Recall forces students to retrieve and apply knowledge rather than passively re-read notes. Every interaction on the platform is a problem to solve. This is the methodological foundation — it builds the kind of genuine mechanistic understanding that no amount of highlighting textbook passages can replicate.
+
+Spaced Repetition schedules each review at the mathematically optimal moment before retention decays, based on Ebbinghaus forgetting curve algorithms. The platform handles the cognitive overhead of planning what to study and when, freeing the student to focus entirely on learning. For students facing compressed preparation timelines — which, as we'll explain in the problem section, is now the norm rather than the exception — this isn't a productivity feature. It's the difference between arriving at the exam prepared and arriving overwhelmed.
+
+Pareto 80/20 Prioritization front-loads material with the highest statistical frequency and clinical relevance on licensing exams. When a student has less time and less clinical scaffolding than any previous generation of graduates, the ability to identify and concentrate on what matters most becomes a decisive advantage.
+
+ADHD-friendly UX eliminates cognitive noise at the interface level. Clean visual hierarchy, minimal distraction, structured information delivery through schemas and cause-effect chains rather than dense text blocks. This isn't an aesthetic preference — it's a product architecture decision built around the actual cognitive state of our users: exhausted, overstimulated students in the middle of exam season, many of whom have attention regulation challenges that traditional learning tools completely ignore.
+
+**ANTARES — the engine underneath**
+
+At the core of everything sits ANTARES, our proprietary AI-powered explanation engine. When a student answers a question — correctly or incorrectly — ANTARES generates a structured, mechanism-based explanation of the underlying biological or clinical process. Not "the answer is B." Instead: here's the causal chain, here's why option B reflects the actual mechanism, here's why option A fails, and here's the clinical context where this distinction matters.
+
+Every explanation is built on a cause-and-effect reasoning schema that mirrors real clinical thinking. Every explanation is backed by medical literature references and reviewed by university faculty. The result is a content asset that teaches students to think like clinicians, not to recognize answer patterns — which is exactly what the evolving exam landscape now demands.
+
+ANTARES currently processes the platform's behavioral data — accuracy rates per question, per subject, per student; response times; retry patterns; session frequency; retention curves — to identify individual weak points and generate personalized study recommendations. This data layer is what transforms a static question bank into an adaptive system that responds to each learner's progress in real time.
+
+**What's live today**
+
+Our first product, Valkyria, is a fully operational, monetized web platform deployed at the Medical University of Silesia in Zabrze since early 2026. It covers all major preclinical subjects relevant to dental and medical education. It's not a prototype and it's not running in a controlled lab environment — it's a live SaaS product with paying customers, documented revenue, and measurable educational outcomes that we'll detail in the traction section.
+
+**What's launching next**
+
+The flagship product — Kurs na LDEK (Dental Licensing Exam Course) — launches in September 2026, targeting all approximately 3,500 students sitting the Polish LDEK annually. This is a subscription-based product (249 PLN/month) built around overlapping exam cohorts that generate continuous recurring revenue rather than seasonal spikes. The expansion roadmap extends from LDEK into LEK (physician licensing, 20,000+ annual candidates), then into secondary school biology and chemistry, and eventually into clinical simulation modules and B2G institutional partnerships with medical universities. Each step leverages the same core learning engine, the same content architecture, and the same distribution model — with increasing market size and decreasing marginal cost of expansion.
+
+**Why this matters for Aigorithmics**
+
+Our platform directly addresses Aigorithmics' stated need for the "development of intelligent systems to support educational processes using data analysis of participant activity and progress in digital environments to optimize teaching effectiveness and reduce the workload of teaching staff."
+
+This isn't a stretch or a creative reinterpretation. It's a literal description of what we already do: we built an intelligent system (ANTARES) that supports educational processes (exam preparation and clinical reasoning development) using data analysis of participant activity and progress (790,000+ learner interactions with granular behavioral metadata) in a digital environment (our web platform) to optimize teaching effectiveness (first-attempt pass rates from 60% to 97%) and reduce workload on teaching staff (students arrive at university seminars better prepared, require less remedial support, and generate fewer exam retakes that burden faculty).
+
+The collaboration with Aigorithmics represents a natural and high-value next step: evolving ANTARES from its current heuristic-driven architecture into a fully predictive, ML-powered adaptive learning engine. Aigorithmics brings deep expertise in predictive analytics, anomaly detection, and machine learning — capabilities developed across pharmaceutical, telecommunications, and energy verticals — that can be directly applied to our educational dataset. We bring a live, high-volume deployment environment with a proven product-market fit, a rich behavioral dataset, and the domain expertise in medical education that makes the AI outputs clinically meaningful.
+
+Together, we can build something that doesn't exist yet in the Polish market: an adaptive learning system that predicts individual student outcomes based on behavioral patterns and intervenes proactively — before a knowledge gap becomes an exam failure, and before an underprepared graduate becomes a patient safety risk.
+
+---
+
+### 17. What's your industry / sector?
+
+EdTech / Medical Education Technology (MedTech).
+
+We operate at the intersection of evidence-based learning science, artificial intelligence, and professional healthcare licensing. Specifically, we build adaptive, data-driven learning products for Polish healthcare students preparing for high-stakes certification exams — starting with dentistry (LDEK), with a clear expansion path into physician licensing (LEK).
+
+Our positioning within the AccelBoost framework sits across two verticals: **Medtech** (healthcare education, clinical competency development, AI-assisted medical training) and **IT/ICT** (SaaS platform, AI/ML-powered content delivery, learning analytics infrastructure).
+
+The broader market context: global EdTech is a $340B+ industry (HolonIQ, 2024), but investment has historically concentrated on K-12 and corporate training. Medical education technology — particularly in Central and Eastern Europe — remains structurally underserved, with most innovation originating from US-centric platforms (Osmosis, Lecturio, Amboss) that don't address local licensing exam requirements, language barriers, or the specific regulatory and clinical training realities of individual national healthcare systems. This gap is where Zenit Labs operates.
+
+---
+
+### 18. What problem do you solve?
+
+Polish dental education is experiencing a convergence of three simultaneous crises. None of them is temporary. None of them is being addressed by the current market. And together, they're creating a generation of dental graduates who are underprepared, under-practiced, and unsupported — entering a profession that demands precision and clinical judgment from day one.
+
+**Crisis 1: The question bank is being permanently eliminated.**
+
+The Polish regulatory authorities (Centrum Egzaminów Medycznych) have announced the phased elimination of the LDEK's publicly available question database. For the past decade, the dominant preparation strategy has been straightforward: obtain the published question bank, memorize the correct answers, and recognize patterns on exam day. This approach worked — not because it produced competent dentists, but because the exam format rewarded recognition over understanding.
+
+That era is ending. The decision is final and publicly documented. Students will increasingly face novel questions that require genuine mechanistic understanding and clinical reasoning, not pattern matching against a memorized set. The implications are severe: every existing preparation tool on the Polish market was architecturally designed for the question-bank model. Their content, their UX, their business logic — all optimized for a reality that is disappearing.
+
+This creates a structural first-mover advantage for us. We are launching Kurs na LDEK in September 2026, precisely as the first cohorts of students sit exams where the old preparation strategy starts breaking down. We didn't build a product and then get lucky with timing. We saw this regulatory shift coming and designed our entire product methodology around the world that's arriving.
+
+The same elimination is anticipated for LEK — the physician licensing exam — which would affect 20,000+ annual candidates and open the identical market dynamics for our LEK expansion product.
+
+**Crisis 2: Clinical exposure has collapsed.**
+
+Under Polish National Health Fund (NFZ) policy, dentistry is not classified as a life-saving medical intervention. This classification has driven systematic, ongoing funding cuts to dental university clinics over the past decade. The impact on student training is direct and measurable: third-year dental students at multiple Polish universities are now treating as few as two patients across an entire academic year. At some institutions, students complete their preclinical education having performed fewer procedures on live patients than their predecessors performed in a single semester.
+
+The practical foundation that makes theoretical knowledge meaningful — the tactile experience, the clinical context, the real-time decision-making under uncertainty — is simply no longer being delivered at the scale previous generations received. Students are increasingly asked to learn dentistry from textbooks and lectures alone. The gap between the lecture hall and the dental chair has never been wider, and every year it gets wider still.
+
+This crisis creates a specific, addressable demand: if students cannot build clinical intuition through patient contact, they need structured, intelligent tools that develop clinical reasoning through other means. That's precisely what our platform's mechanism-based explanation architecture is designed to do — bridge the gap between knowing a fact and understanding when and how to apply it.
+
+**Crisis 3: The internship safety net is disappearing.**
+
+The mandatory post-graduation internship — historically 12 months of supervised clinical practice that served as the final bridge between dental school and independent professional work — is being shortened to 6 months, with further reductions publicly discussed. This was the last institutional safety buffer: the period where young dentists consolidated their knowledge under mentorship, made their first independent clinical decisions with a supervisor nearby, and developed the procedural confidence that dental school alone couldn't provide.
+
+As the internship shrinks, the burden of clinical preparation shifts almost entirely onto individual students, who currently have no adequate tools to carry it. Universities are producing more graduates with less clinical experience, and the system that used to compensate for that gap is being deliberately reduced.
+
+**The human cost is already measurable.**
+
+77% of Polish medical students report psychological difficulties related to studying, and 93% declare severe exam-related stress (Fundacja Polki w Medycynie, 2025, n=726). This is not a motivation problem or a generational weakness. It's the predictable outcome of a system that simultaneously demands more from students while providing them with less — less clinical time, less exam predictability, less post-graduation support — and offers them no tools designed for their actual reality.
+
+At our own university, before we deployed our platform, the first-attempt biochemistry pass rate stood at 60%. Four out of ten students failed on their first try — not because the material was impossibly difficult, but because the available study methods were fundamentally mismatched to the cognitive demands of the exam. After one academic year with our platform, that number dropped to under 1% failure (1 student out of 118). Same exam. Same professors. Same grading standards. Different preparation methodology.
+
+**Why we're the ones solving this**
+
+We didn't discover this problem through market research or a consulting engagement. Our founding team are active dental students at the Medical University of Silesia — the same institution where our product launched. We experience the clinical exposure crisis, the question bank elimination, and the shortened internship timeline in real time, in the same classrooms and clinics as our customers. We built the product we needed because nobody else was building it, and the results speak for themselves.
+
+---
+
+### 19. How do you solve this problem? (What's the solution, how it works, what are its main features etc.)
+
+We replace passive memorization with a closed-loop, data-driven learning system that measures what each student knows, identifies what they don't, and adapts in real time to close the gap. Here's how each component works and why it matters in the context of the three crises described above.
+
+**Active Recall — the methodological foundation**
+
+Every interaction on the platform is a problem to solve, not a passage to absorb. Students don't read summaries and hope the information sticks. They answer questions, make decisions, and confront their own knowledge gaps in real time.
+
+This is the direct methodological response to Crisis 1 (question bank elimination). When the exam no longer rewards pattern recognition against a known question set, the only viable preparation strategy is genuine understanding. Active recall is the most evidence-backed method for building durable, retrievable knowledge. The research is unambiguous: retrieval practice produces stronger long-term retention than re-reading, highlighting, or summarizing (Roediger & Karpicke, 2006; Dunlosky et al., 2013). We didn't invent this methodology — we're the first Polish MedEdTech product to make it the architectural core rather than an optional feature.
+
+**Spaced Repetition — algorithmic memory management**
+
+Based on Ebbinghaus forgetting curve algorithms, the platform schedules each review at the mathematically optimal moment — the point just before the student's retention of that specific material would decay below retrievable threshold. The practical effect: students stop re-learning material from scratch before every exam session, and the platform absorbs the cognitive overhead of deciding what to study and when.
+
+This directly addresses the time compression caused by Crisis 3 (shortened internships) and Crisis 2 (reduced clinical hours). Students have objectively less time available for theoretical preparation than any previous generation. Spaced repetition doesn't create more hours in the day — it makes each study hour produce measurably more durable retention. For a student juggling coursework, limited clinical rotations, and exam preparation simultaneously, the difference between algorithmically managed review and self-directed chaos is often the difference between passing and failing.
+
+**Pareto 80/20 Prioritization — focus under constraint**
+
+The platform ranks all material by two dimensions: historical exam frequency (how often this topic appears on LDEK/university exams) and clinical relevance (how important this knowledge is for actual dental practice). Students engage with high-yield material first and work outward from there.
+
+This is simple in concept and extraordinarily difficult to execute well. It requires continuous analysis of exam databases, statistical frequency mapping, and clinical judgment about what genuinely matters versus what merely appears on exams. Our founding team's dual position — active dental students and product builders — gives us an ongoing advantage in maintaining this prioritization accurately.
+
+**ADHD-friendly UX — design for real cognitive conditions**
+
+The interface is built around a specific user reality: a tired, stressed, information-overloaded student studying at 11 PM during exam season, potentially managing attention regulation challenges that affect a significant portion of the medical student population (studies suggest ADHD prevalence among medical students ranges from 7-14%, with many cases undiagnosed).
+
+Concretely, this means: clean visual hierarchy with clear information layering, schemas and cause-effect diagrams instead of dense text blocks, minimal interface elements competing for attention, structured information delivery that works with attentional constraints rather than against them. Every screen presents exactly what the student needs at that moment — no sidebars, no unrelated suggestions, no cognitive noise.
+
+This isn't a nice-to-have accessibility feature. It's a core product decision that affects engagement, session duration, and return rates. Students who can actually focus on the material learn it faster, retain it longer, and come back more consistently. Our engagement metrics — which we'll detail in the traction section — reflect this.
+
+**ANTARES — the AI explanation engine**
+
+This is the technological heart of the platform and the primary point of collaboration with Aigorithmics.
+
+When a student answers any question, ANTARES generates a structured explanation built on a causal reasoning chain: mechanism first, clinical context second, conclusion third. The format mirrors how experienced clinicians actually think about medical problems — starting from the underlying physiology or pathology, tracing the chain of cause and effect, and arriving at the correct answer as a logical consequence rather than a memorized fact.
+
+Every explanation follows a consistent schema:
+- The core mechanism (what's actually happening biologically/chemically/clinically)
+- Why the correct answer follows from that mechanism
+- Why each incorrect option fails (with specific identification of the reasoning error each distractor is designed to test)
+- Clinical context where this distinction matters in real practice
+
+All explanations are backed by medical literature references and validated through a two-stage review process: initial generation (AI-assisted, human-edited), followed by faculty review by university lecturers with subject-matter expertise.
+
+The result is a content asset that's qualitatively different from anything else on the Polish market. Building a question bank is commodity work — any competitor can assemble 10,000 multiple-choice questions. Building 10,000+ mechanism-based explanations that teach clinical thinking rather than answer recognition is a multi-year editorial and scientific operation. We have a significant head start, and the Aigorithmics collaboration would accelerate the evolution from the current heuristic-driven system to a fully predictive, ML-powered adaptive engine.
+
+**Performance Analytics — the data layer**
+
+Each student has access to a real-time dashboard showing:
+- Accuracy rates per subject, per topic, per question category
+- Learning velocity — how quickly they're improving in each area
+- Weak-point identification — specific topics where performance is below threshold
+- Comparison against cohort averages (anonymized)
+- Predicted readiness for upcoming exams based on current trajectory
+
+This data layer is what transforms the platform from a static tool into a responsive system. It's also the foundation for the Aigorithmics partnership — the behavioral dataset generated by these analytics (790,000+ data points and growing) is the raw material for the predictive ML models we aim to build together.
+
+**Gamification — engagement through mechanics, not willpower**
+
+XP accumulation, daily streaks, year-group leaderboards, and a 1v1 duel mode where students can challenge classmates to head-to-head question battles. These mechanics serve a specific function: driving consistent daily engagement in an environment where institutional structures (regular lectures, supervised study, clinical rotations) are providing less and less external motivation.
+
+For a generation of students who will increasingly need to self-study without structured institutional support — because of shortened internships, reduced clinical hours, and the shift away from predictable exam formats — the ability to build and sustain an autonomous daily learning habit is not a gamification gimmick. It's a core product requirement. The streak mechanic alone, in our pilot data, correlates with a measurable increase in 7-day and 30-day retention rates.
+
+**Quality of distractors — a frequently overlooked differentiator**
+
+Every incorrect answer option on our platform is constructed with intentional pedagogical logic. Each distractor is designed to be plausible to a student who has a specific, identifiable gap in understanding — but clearly distinguishable for someone who genuinely understands the underlying mechanism.
+
+This matters because the quality of wrong answers determines the quality of learning. A badly constructed distractor (an obviously absurd option, a random term from an unrelated field) teaches nothing when eliminated. A well-constructed distractor that reflects a common misconception or a frequently confused mechanism teaches the student something valuable even when they get the answer wrong — because the explanation then addresses precisely the reasoning error the distractor was designed to expose.
+
+This distractor quality is maintained through detailed construction guidelines we developed internally, and it's one of the reasons our content produces measurably better learning outcomes than competitors who treat question writing as a volume exercise rather than a pedagogical design challenge.
+
+---
+
+### 20. Who are your main competitors (in Poland and abroad) and what's your unfair advantage/USP?
+
+**The Polish competitive landscape**
+
+The Polish MedEdTech market for licensing exam preparation is dominated by platforms that were built for physicians and expanded into dentistry as a secondary offering. This structural fact — that the market leaders optimize their products, pricing, and development resources for the LEK (20,000+ candidates/year) rather than the LDEK (3,500 candidates/year) — creates the market gap we're exploiting.
+
+**Więcej niż LEK** is the clear market leader in physician licensing exam preparation. They've built a strong brand, a large content library, a growing AI layer, and a polished mobile application. They're well-funded and well-recognized across Polish medical universities. Their dental module exists — but it reflects their fundamental business logic: when your revenue engine is physician preparation and your user base is overwhelmingly medical students, your product roadmap, your content investment, and your feature development naturally follow the money. Dentistry gets the leftover resources.
+
+For a dental student preparing for the LDEK, Więcej niż LEK offers a broad, capable platform built around someone else's exam. The content coverage is wide but not deep in dental-specific areas. The learning methodology is functional but not optimized for the specific challenges of LDEK preparation. It's the "good enough" option — and in a market where no one has built the purpose-built alternative, "good enough" has captured significant share. Our bet is that when a genuinely dental-first product enters the market at a competitive price point, "good enough" stops being good enough.
+
+**LEPoLEK** occupies a similar market position — strong brand recognition, historical presence at medical universities, loyal user base. But their product architecture is structurally different from ours: LEPoLEK is built around lectures, courses, and structured content delivery rather than adaptive, data-driven active learning. Their dental offering is static and slow to update. In the post-question-bank reality — where students need to build genuine understanding rather than memorize answers to known questions — a lecture-and-course model faces a fundamental mismatch between what it delivers and what the exam now demands.
+
+**EgzaminLDEK.pl** is the closest niche competitor and the most interesting one from a market positioning perspective. They're dental-specific, they offer flashcards, a study schedule builder, and a mobile app. They've identified the same gap we have: that dental students are underserved by physician-first platforms. The difference is architectural. EgzaminLDEK.pl remains anchored to the question-bank preparation model — content-first, methodology-light, with no meaningful analytics layer, no adaptive personalization, and no AI-powered explanation engine. It's a good benchmark for what the current market accepts. It is not a benchmark for what the market needs as the exam format evolves.
+
+**Konsylium24** provides free access to question databases and hosts a student community forum. It's the strongest free substitute in the market and serves an important function: it lowers the barrier to starting exam preparation and creates awareness of the gap between "having access to questions" and "being genuinely prepared." But it offers no learning methodology, no structured engagement mechanics, no personalization, and no UX designed for sustained use. It captures behavioral intent (students who want to prepare) without converting it into outcomes (students who are actually prepared). For us, Konsylium24 users represent a pre-qualified audience who already know they need help — they just haven't found a tool that delivers systematic results.
+
+**International competitors**
+
+**AMBOSS** (Germany) is the global gold standard in digital medical education. Sophisticated platform, evidence-based content, deep integration into European medical school curricula, strong brand among physicians and medical students across Germany, the UK, and increasingly the US market. AMBOSS validates the category's commercial viability — they've raised over €50M and built a genuinely valuable product. They're physician-focused with no meaningful dental vertical, and their pricing, content architecture, and market focus are built for a fundamentally different user profile. AMBOSS represents the ceiling of what a well-resourced MedEdTech platform can become — and a proof point that the category has serious enterprise value.
+
+**Anki** is our largest indirect competitor globally. It's the de facto spaced repetition tool among medical students worldwide — free, open-source, powerful for users who build and maintain their own flashcard decks. Anki is methodology without product: extraordinarily effective for the disciplined, self-directed learner who's willing to invest hours into deck construction and quality control, and completely inaccessible for the average student who needs structure, curated content, guided study paths, and engagement mechanics. Anki captures the same behavioral intent as our platform — "I want to use spaced repetition to learn more efficiently" — but serves it in a raw, unstructured format that works for perhaps 15-20% of the student population and fails the remaining 80%.
+
+**Osmosis** (US/Elsevier) and **Lecturio** (Germany/US) are broad medical education platforms with strong video and visual content libraries. Neither has a meaningful dental vertical, and both operate in a content-delivery model rather than an adaptive, performance-driven one. They represent the physician-first, US-centric bias of global MedEdTech investment — which is precisely why dental education in Central and Eastern Europe remains underserved by international players.
+
+**Our unfair advantages**
+
+**1. Founder-market fit that can't be replicated by an external team.**
+
+Our founding team are active dental students at the Medical University of Silesia — the same institution where our product launched and achieved near-total market penetration. We don't just understand our users' problems theoretically. We live them. We sit the same exams, attend the same lectures, experience the same clinical training gaps, and feel the same stress our customers feel. This produces a product intuition and a feedback velocity that no outside team — regardless of their budget or talent — can match. When we release a feature on Monday, we hear from our classmates by Tuesday whether it works. Our product improves every week because the people building it are embedded in the problem.
+
+**2. A distribution model that runs on trust, not ad spend.**
+
+We achieved 97% penetration among first-year and 99% among second-year dental students at our launch university with exactly zero Polish złoty spent on paid advertising. Total launch cost: 3,100 PLN. The mechanism is an ambassador network — 15 carefully selected student representatives per year group, each given free platform access and a personal referral code. These ambassadors generated 182 activated discount codes and 236 paid subscriptions through existing social infrastructure: year-group Messenger chats, WhatsApp study groups, Facebook communities, Discord servers, and face-to-face conversations in lecture halls.
+
+This works because of a structural property of medical and dental student communities: they're tight, hierarchical, and disproportionately influenced by peer recommendations. A classmate who passed biochemistry with a 99% score telling you "I used this platform" carries more weight than any Instagram ad campaign. We didn't invent this dynamic — we engineered our entire go-to-market around it. And crucially, the playbook is replicable: every new university we enter gets its own ambassador cohort, activated before launch, seeded through the same social network patterns that exist at every Polish medical school.
+
+**3. Dentistry-first product architecture.**
+
+Every content decision, every UX choice, every feature prioritization, every sprint planning session is made for one user: the Polish dental student preparing for the LDEK. This sounds obvious, but no competitor does it. Więcej niż LEK and LEPoLEK optimize for physicians because that's where their revenue concentration is. EgzaminLDEK.pl is closer to our niche but architecturally anchored to the old question-bank model. We have no competing priorities, no secondary user to satisfy, no physician-first revenue pressure pulling our development resources away from dentistry. Our product is built from the ground up for one exam, one user, one mission.
+
+**4. Timing that's structural, not coincidental.**
+
+The LDEK question bank elimination is not a temporary disruption. It's a permanent regulatory reset of what exam preparation requires. The tools that dominated the market for the past decade were optimized for a world that is ending. We are the only platform designed from scratch for the world that is arriving. Our flagship product launches in September 2026 — precisely as the first cohorts of students face an exam where the old approach starts failing. This isn't luck. We tracked the regulatory signals, designed our methodology to thrive in the new environment, and timed our market entry to the inflection point.
+
+**5. ANTARES as a defensible content and technology moat.**
+
+Our explanation engine is not a ChatGPT wrapper generating generic answers. Every ANTARES explanation is a structured, mechanism-based reasoning chain, faculty-reviewed and literature-backed. Building 10,000+ explanations at this quality level is a multi-year editorial and scientific operation. Competitors who decide to replicate this approach are looking at 18-24 months of content development before they can match our current library — by which time our Aigorithmics collaboration will have advanced the engine from heuristic-driven to fully predictive and ML-powered, creating a second-generation moat on top of the first.
+
+**6. A rich behavioral dataset with no equivalent on the Polish market.**
+
+790,000+ learner interactions, each tagged with granular metadata: student ID, question ID, subject, topic, accuracy, response time, attempt number, session context. No Polish MedEdTech competitor has this dataset for the dental student population. This data is the fuel for the Aigorithmics collaboration — and it grows with every student who uses the platform. The more students learn with us, the better our adaptive algorithms become, the better the learning outcomes, the more students choose us. This is a flywheel, and we're already spinning it.
+
+---
+
+### 21. What is your business and revenue model? (what's your marketing, sales and pricing strategy)
+
+**Business model: subscription SaaS**
+
+Zenit Labs operates on a subscription SaaS model — recurring revenue, near-zero marginal cost per additional user, and a distribution architecture that keeps customer acquisition costs structurally low at every growth stage. We are not building a one-time purchase product or a course with a fixed cohort. We're building a subscription business with year-round active paying users, driven by overlapping exam cohorts on offset timelines.
+
+**Two products, one lifecycle pipeline**
+
+The business currently runs two complementary revenue streams that serve different phases of the student journey and feed into each other:
+
+*Valkyria* (live and monetized) targets students during their preclinical university years, covering coursework subjects like biochemistry, physiology, microbiology, and biophysics. Priced at 49.99 PLN per 45-day access cycle. This is intentionally a low-friction entry point — the strategic goal of Valkyria isn't margin maximization, it's market penetration, habit formation, and pipeline construction. Every student who uses Valkyria during their first and second year becomes a pre-converted, platform-familiar lead for Kurs na LDEK when they reach their final year. We don't acquire the same customer twice. We nurture them through their natural academic lifecycle and convert them at the highest-value moment.
+
+*Kurs na LDEK* (launching September 2026) is the flagship revenue engine. Priced at 249 PLN/month in the steady state, with a typical subscription window of 5-7 months per student per exam cycle. The key architectural decision here is the cohort overlap model: the autumn 2026 cohort, the spring 2027 cohort, and the autumn 2027 cohort each run on offset timelines, creating a continuous, smooth cashflow curve rather than two seasonal revenue spikes per year. This is a structural advantage over competitors whose revenue profiles follow the biannual exam schedule — we've designed the product and pricing to flatten that cyclicality.
+
+The launch cohort (September 2026) will be offered pilot pricing at 149 PLN/month — a penetration strategy designed to maximize first-cohort adoption, generate verifiable social proof at scale across multiple universities simultaneously, and activate the ambassador network nationally. Price normalization to 249 PLN/month follows with the spring 2027 cohort, once market position is established and the first cohort's exam results provide undeniable proof of product value.
+
+**Pricing strategy and competitive positioning**
+
+Our pricing is positioned with precision: below the market ceiling to make the switching decision trivial, but firmly premium relative to free alternatives (Konsylium24, Anki, self-organized study groups) to signal product quality and justify continued development investment.
+
+For context on competitive pricing:
+- LEPoLEK: 299 PLN/month or 1,499 PLN/year
+- Więcej niż LEK: 1,799 PLN/6 months (effectively ~300 PLN/month)
+- Zenit Labs (Kurs na LDEK): 249 PLN/month
+
+For a student spending 5-7 months preparing for an exam that determines their entire career trajectory — the exam that grants their license to practice dentistry — 249 PLN/month is not a luxury expenditure. It's a career investment with a calculable return, priced 15-20% below the physician-first alternatives that aren't even optimized for their exam.
+
+Ambassador discount codes (15-20% reduction, bringing the effective price to approximately 200-212 PLN/month) serve a dual function: reducing first-purchase friction for price-sensitive students and incentivizing ambassadors to actively promote within their peer networks. The discount is not a margin sacrifice — it's a distribution investment with a documented and verifiable cost-per-acquisition.
+
+**Unit economics — documented and Stripe-verifiable**
+
+These numbers are derived from live transaction data, not projections:
+
+| Metric | Valkyria (pilot) | LDEK pilot (149 PLN) | LDEK at scale (249 PLN) |
+|--------|-----------------|----------------------|------------------------|
+| Net LTV per customer | 42 PLN | 195 PLN | 861 PLN |
+| CAC (incl. opportunity cost) | 3.74 PLN | 18.72 PLN | 56.36 PLN |
+| LTV:CAC ratio | 11.3x | 10.4x | 15.3x |
+| Net margin per customer | 84% | 88% | 92% |
+| Marginal cost per user | ~4 PLN | ~5 PLN | ~6 PLN |
+
+The SaaS industry benchmark for a healthy, investable business is a 3-5x LTV:CAC ratio. We're at 11x today and projecting 15x at scale. The pilot-stage ratios are not modeled assumptions — they're calculated directly from Stripe transaction records against documented acquisition costs.
+
+CAC at scale (56.36 PLN) includes the opportunity cost of free ambassador access — revenue we forgo by providing 15 platform subscriptions at no charge. When this cost is included, our unit economics still significantly exceed industry benchmarks. When it's excluded (since it's a non-cash cost), the cash CAC drops to approximately 11 PLN per paying customer.
+
+**Marketing and sales — the ambassador-driven distribution model**
+
+Our entire go-to-market is built around one empirical insight: in closed academic communities, peer trust is the only distribution channel that reliably converts.
+
+The ambassador program works as follows: we identify and recruit one carefully selected student representative per year group per university. Selection criteria prioritize academic reputation, social connectivity within the cohort, and genuine enthusiasm for the product — not marketing experience. Each ambassador receives:
+- Free, full platform access for the academic year
+- A personal referral code generating a 15-20% discount for their peers
+- A small per-conversion incentive (1-2 PLN per activated code)
+- Direct communication channel with the founding team for feedback and product input
+
+At our pilot deployment (Medical University of Silesia, Zabrze), 15 ambassadors generated 182 activated referral codes and 236 total paid subscriptions. The top 3 ambassadors alone accounted for over 70% of referral-driven sales. Total marketing expenditure: 0 PLN. Total acquisition cost (including opportunity cost of free access): 882 PLN for 236 paying customers.
+
+This model scales linearly and predictably: every new university we enter gets its own ambassador network, activated 2-3 months before product launch, seeded through student government contacts, academic society relationships, and faculty introductions. The social infrastructure — year-group Messenger chats, WhatsApp study communities, Facebook groups, Instagram pages, and face-to-face networks in lecture halls and clinics — exists identically at every Polish medical university. We don't need to build distribution channels. We plug into channels that already exist.
+
+Social media (Instagram, TikTok) will be activated from mid-2026, focused on educational content that demonstrates the methodology: study tips, mechanism explainers, exam strategy breakdowns, "how I passed biochemistry" testimonials from real users. This is content marketing with near-zero production cost, because our founding team are the target demographic creating content for their own peer group.
+
+Institutional partnerships with student government organizations, academic societies (e.g., Polskie Towarzystwo Studentów Stomatologii), and dental faculty provide legitimacy, accelerate ambassador recruitment, and create distribution entry points at new universities. Our founding team's existing network within the Polish dental student community — including the class president role at SUM — is the template we replicate.
+
+B2G institutional sales (university-wide platform licenses as supplementary educational tools) enter the roadmap from 2028, once student-level adoption and brand recognition are established nationally. University procurement follows student adoption, not the reverse.
+
+**Revenue projections — 18-month scenario model**
+
+Our financial model covers 18 months (April 2026 — September 2027) across 8 worksheets with 420 formulas, incorporating monthly cashflow projections, cohort-level revenue modeling, sensitivity analysis on pricing and penetration variables, and full P&L forecasting. Three scenarios:
+
+| Scenario | LDEK revenue (3 exam sessions) | Total with Valkyria | 18-month costs | Net result |
+|----------|-------------------------------|--------------------|-----------------|-----------| 
+| Pessimistic (3%/12%/30% penetration) | 590k PLN | 697k PLN | 867k PLN | -170k PLN |
+| Base (6%/22.5%/50% penetration) | 1,025k PLN | 1,132k PLN | 867k PLN | +266k PLN |
+| Optimistic (10%/30%/65% penetration) | 1,352k PLN | 1,459k PLN | 867k PLN | +593k PLN |
+
+Break-even penetration: 14% of the annual LDEK market (approximately 490 students out of 3,500). First profitable month in the base scenario: September 2026. Full investment payback: July 2027.
+
+Sensitivity analysis confirms the model's robustness: at the target price of 249 PLN/month, we remain profitable even at 15% market penetration. At the pessimistic pilot price of 149 PLN/month, break-even requires approximately 29% penetration — still achievable based on our pilot performance at SUM (97% penetration in a single university).
+
+**5-year growth roadmap**
+
+2026 — Launch Kurs na LDEK nationally. 6% market penetration target (first session). Establish brand at 5+ Polish dental universities.
+
+2027 — Scale to 50% LDEK market penetration (~900 active subscribers). Begin LEK market research and initial content development. Achieve annual revenue run-rate exceeding 1M PLN.
+
+2028 — Launch LEK preparation product. Initiate B2G institutional sales conversations with medical universities. Begin clinical simulation module R&D (panoramic radiograph interpretation, restorative dentistry frameworks).
+
+2029-2030 — Establish domestic MedEdTech leadership across LDEK and LEK segments. Evaluate Central and Eastern European market expansion (Czech Republic, Slovakia — similar exam structures, linguistic proximity). Build toward a comprehensive digital learning infrastructure for Polish healthcare education.
+
+---
+
+### 22. How mature is your product and what traction have you achieved so far?
+
+**Product maturity: fully operational, monetized SaaS in production**
+
+Zenit Labs is past the MVP stage. Valkyria is not a prototype, not a controlled pilot, and not a product waiting for its first paying customer. It is a live, revenue-generating SaaS platform that has been in continuous production since early 2026, serving real students preparing for real exams with measurable, documented outcomes.
+
+The current platform includes:
+- A comprehensive question bank covering all major preclinical subjects relevant to dental and medical education: biochemistry (enzymology, metabolism, porphyrin pathways, clinical biochemistry), physiology (cardiovascular, respiratory, renal, endocrine, gastrointestinal, nervous, musculoskeletal, reproductive, hematological systems), microbiology (bacteriology, virology, parasitology, mycology, immunology), molecular biology, biophysics, and biology/genetics
+- The ANTARES explanation engine generating mechanism-based, literature-backed, faculty-reviewed explanations for every question
+- Spaced repetition scheduling with per-student optimization
+- Pareto-based content prioritization across all subjects
+- Individual performance analytics dashboard (accuracy per subject, learning velocity, weak-point identification, cohort benchmarking)
+- Gamification layer: XP accumulation, daily streaks, year-group leaderboards, 1v1 duel mode
+- ADHD-friendly UX validated through continuous student feedback and iterative design cycles
+- Stripe-integrated payment infrastructure with automated subscription management, discount code processing, and ambassador tracking
+- Weekly release cycle with continuous deployment
+
+The product is stable, actively maintained, and under continuous iterative development by our core team.
+
+**Traction — all figures documented, Stripe-verifiable, and auditable**
+
+- **444 active users** across Year 1 and Year 2 dental and medical students at the Medical University of Silesia in Zabrze
+- **236 paid subscriptions** processed through Stripe — this is not a free-tier vanity metric; these are students who pulled out their credit cards and paid for the product
+- **790,000+ answers processed** across the platform, generating a rich, granular behavioral dataset on student learning patterns, knowledge gaps, engagement rhythms, and retention curves
+- **28,500 tests completed**, representing approximately 9,000 hours of active study time logged on the platform
+- **97% of Year 1** and **99% of Year 2** dental students at our launch university are active platform users — effectively complete cohort penetration, achieved organically
+- **First-attempt biochemistry pass rate: from 60% to over 97%** in a single academic year. This is the most important metric in our entire traction story. It's a direct, measurable, causally attributable outcome of platform adoption, documented against the prior year's cohort at the same university under identical examination conditions and grading standards. Year before our platform: 40% of students failed the first attempt. With our platform: 1 student out of 118.
+- **Launch cost: 3,100 PLN.** Marketing spend: 0 PLN. Break-even: achieved within the first month of operation. The pilot was funded entirely from personal savings and began generating positive net revenue before the end of its first billing cycle.
+- **Distribution model:** 15 student ambassadors across year groups, 182 activated referral codes, word-of-mouth propagation through existing academic social networks. CAC at pilot stage: under 4 PLN per paying user.
+
+**Revenue**
+
+Total pilot net revenue: 4,707 PLN, generated entirely on the Polish domestic market within the Medical University of Silesia ecosystem. This is intentional — our strategy is complete cohort penetration at a single institution before national rollout, creating a documented, verifiable proof of concept that can be replicated at every Polish dental university simultaneously upon Kurs na LDEK launch.
+
+International revenue is not applicable at the current stage. Our expansion roadmap addresses the Polish national market through 2027, with CEE market evaluation beginning in 2028-2029 once domestic market leadership is established.
+
+**18-month financial projection (pre-seed budget context)**
+
+Our detailed financial model projects a pre-seed funding need of 291,000 PLN to cover the April-August 2026 runway (company registration, team buildout, LDEK question bank development, platform scaling, launch preparation). The budget breaks down as: 125,000 PLN for product and technology, 95,000 PLN for content creation and validation, 50,000 PLN for team and operations, and 69,000 PLN (accounting for a reserve) for growth and market expansion activities. AccelBoost's grant of up to 400,000 PLN would fully cover this pre-seed requirement and provide additional runway for accelerated development during the IPA period.
+
+**Recognition and external validation**
+
+Zenit Labs has been selected as a **semifinalist in EEC Startup Challenge 2026**, placing us among the top 80 startups in Poland in the current cohort. This is our first external validation from a competitive selection process and represents independent confirmation of product quality and business model viability from a jury with no prior relationship to our team.
+
+We have not previously participated in acceleration programs. AccelBoost represents our first formal acceleration application — a decision made at the point where we have sufficient product maturity, documented traction, and a clear collaboration thesis (with Aigorithmics) to extract maximum value from the program's resources, network, and grant funding, rather than entering acceleration prematurely without a validated product.
+
+---
+
+### Proposed Collaboration with Aigorithmics Sp. z o.o.
+
+Zenit Labs directly addresses Aigorithmics' stated need for **"development of intelligent systems to support educational processes using data analysis of participant activity and progress in digital environments to optimize teaching effectiveness and reduce the workload of teaching staff."**
+
+This is not an abstract alignment statement. It's a concrete description of what our platform already does, and a specific thesis for what we can build together during the AccelBoost IPA.
+
+**What Zenit Labs brings to the partnership:**
+
+*A live, high-volume educational dataset.* 790,000+ learner interactions, each tagged with granular metadata: student identifier, question identifier, subject, topic, subtopic, accuracy (correct/incorrect), selected distractor, response time, attempt number (first try vs. retry), session timestamp, session duration, and cumulative performance trajectory. This dataset grows by approximately 5,000-8,000 new data points daily and represents the richest behavioral dataset on Polish dental student learning patterns in existence. No competitor has anything comparable.
+
+*A proven deployment environment.* 444 active users generating real-time behavioral data, with documented engagement patterns and measurable educational outcomes. This isn't a theoretical deployment scenario — it's a live production environment where ML model outputs can be validated against actual exam results within a single academic semester.
+
+*ANTARES — a working AI engine designed for ML enhancement.* The current ANTARES architecture is heuristic-driven: rule-based content prioritization, static forgetting-curve parameters, and manually curated explanation templates. But it was designed from inception with data pipeline hooks that support integration of ML-driven decision layers. The transition from heuristic to predictive is an engineering project, not an architectural rebuild — and it's the exact kind of project that Aigorithmics' expertise can accelerate dramatically.
+
+*Deep domain expertise in medical education.* Our founding team's dual identity — active dental students and product builders — provides subject-matter knowledge that ensures ML model outputs are clinically meaningful, educationally valid, and practically useful. AI without domain context produces noise. We provide the context.
+
+**What Aigorithmics brings to the partnership:**
+
+*Machine learning and deep learning capabilities* for building predictive models on educational behavioral data — including individual student pass/fail probability prediction, optimal review scheduling personalized to each learner's measured retention curve, and automated content difficulty calibration.
+
+*Anomaly detection expertise* applicable to learning pattern analysis: identifying early signals of student disengagement, detecting knowledge gap patterns that predict exam failure weeks before the exam occurs, and flagging content that consistently produces confusion (indicating a question quality or explanation clarity issue).
+
+*Predictive analytics experience* from pharmaceutical, telecommunications, and energy verticals — domains where time-series behavioral data is used to forecast outcomes and trigger interventions. The methodological transfer to educational outcome prediction is direct and well-documented in the ML literature.
+
+*Engineering capacity* to scale ANTARES from a heuristic-driven system to a fully data-driven adaptive engine, leveraging Aigorithmics' existing ML infrastructure and deployment expertise.
+
+**Proposed IPA structure (6-month AccelBoost acceleration):**
+
+*Phase 1 — Product Development (months 1-3):*
+- Integrate Aigorithmics' ML pipeline with Zenit Labs' learner data infrastructure
+- Build and train predictive models for three initial use cases:
+  (a) Individual student pass/fail probability based on platform activity patterns — enabling proactive intervention for at-risk students
+  (b) Personalized review scheduling optimized to each learner's measured retention characteristics — replacing the current population-averaged spaced repetition parameters
+  (c) Automated weak-point detection with ML-generated recommended study paths — moving from static analytics dashboards to dynamic, prescriptive learning guidance
+- Deliverable: working ML models validated against historical learner data, integrated into staging environment
+
+*Phase 2 — Product Testing / PoC (months 4-6):*
+- Deploy the ML-enhanced ANTARES engine to a live cohort of LDEK candidates preparing for the September 2026 exam session
+- Measure and document: prediction accuracy (predicted vs. actual exam outcomes), impact on student engagement metrics (session frequency, completion rates, retention), exam pass rate delta between ML-enhanced cohort and control group
+- Deliverable: documented PoC results with quantified performance improvements, publishable case study, and production-ready ML integration
+
+**Mutual value proposition:**
+
+For Aigorithmics: a live, measurable use case demonstrating their AI capabilities in a new vertical (education/MedTech), with documented outcomes, a growing dataset, and a case study suitable for portfolio presentation, business development, and potential academic publication. The educational AI market is growing rapidly (projected $20B+ globally by 2027), and a proven deployment with quantified results positions Aigorithmics to pursue additional EdTech partnerships.
+
+For Zenit Labs: a technical moat that transforms our competitive position. A predictive, ML-powered adaptive learning engine is something no Polish MedEdTech competitor can replicate quickly — it requires both the behavioral dataset (which we have and they don't) and the ML engineering expertise (which Aigorithmics provides). This collaboration doesn't just improve our product. It makes our product category-defining.
+
+---

@@ -1,0 +1,281 @@
+ID: ZAC09-043
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłową oceną zależności między wybarwieniem płytki nazębnej
+roztworem wskaźnikowym a motywacją pacjenta do zabiegów higienicznych jest
+stwierdzenie, że:
+
+A. wybarwienie płytki nazębnej jest metodą bardziej zrozumiałą dla pacjenta niż samo podanie liczbowej wartości wskaźnika higieny
+B. wybarwianie nalotów bywa powtarzane podczas kolejnych wizyt kontrolnych w celu oceny postępów leczenia
+C. niektóre środki wybarwiające różnicują kolorystycznie płytkę starą od niedawno odłożonej
+D. tabletki i roztwory wybarwiające złogi nazębne są pomocne w ocenie higieny jamy ustnej pacjenta
+E. wybarwienie płytki nazębnej zniechęca pacjenta do dalszych zabiegów higienicznych, gdyż uświadamia mu skalę dotychczasowych zaniedbań
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wybarwienie płytki nazębnej jest metodą bardziej zrozumiałą dla pacjenta i,
+wbrew odwróconej ocenie, **motywuje** go do dalszych zabiegów
+higienicznych, a nie zniechęca. Roztwory i tabletki wybarwiające bywają
+stosowane powtórnie podczas wizyt kontrolnych, a niektóre z nich różnicują
+kolorystycznie płytkę starą i niedawno odłożoną, co dodatkowo pomaga w
+ocenie higieny. Odwrócenie kierunku tej zależności — przypisanie
+wybarwianiu efektu zniechęcającego zamiast motywującego — jest sprzeczne z
+jego rzeczywistą rolą kliniczną.
+
+PROJEKT:
+encja: rola roztworów i tabletek wybarwiających w motywowaniu pacjenta do higieny
+dowód: [9.4] "Jest to metoda bardziej zrozumiała dla pacjenta i motywująca go do zabiegów higienicznych."
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: KLUCZ (fałszywe) | mutacja=kierunek, odwrócony efekt motywacyjny wybarwiania | kotwica=wybarwianie faktycznie silnie oddziałuje na zachowanie pacjenta, tylko w przeciwnym kierunku | granica=[9.4] "Jest to metoda bardziej zrozumiała dla pacjenta i motywująca go do zabiegów higienicznych."
+
+---
+
+ID: ZAC09-044
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Przyczyną mniejszej rozpuszczalności fluoroapatytu w kwasach w porównaniu z
+hydroksyapatytem jest to, że:
+
+A. jon F– zastępuje jon OH– w apatycie i wiąże się słabiej z grupą NH organicznego zrębu szkliwa, obniżając stabilność kryształu
+B. proces powstawania fluoroapatytu przebiega wyłącznie w warunkach zasadowych, co samo w sobie zwiększa jego odporność na kwasy
+C. fluoroapatyt zawiera więcej jonów wapnia niż hydroksyapatyt, co mechanicznie usztywnia strukturę krystaliczną szkliwa
+D. jon F– zastępuje jon OH– w apatycie, tworząc silniejsze wiązanie z grupą NH organicznego zrębu szkliwa i obniżając krytyczne pH rozpuszczalności szkliwa (4,5 wobec 5,5 dla hydroksyapatytu)
+E. proces zachodzi na drodze izojonowej wymiany OH– na F–, w wyniku której powstaje wyłącznie fluorek wapnia odkładający się trwale na powierzchni szkliwa, niezależnie od stężenia fluoru zastosowanego miejscowo i odczynu środowiska jamy ustnej
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Jon **F–** zastępuje jon **OH–** w apatycie, tworząc silniejsze wiązanie z
+grupą NH organicznego zrębu szkliwa, co zwiększa stabilność fluoroapatytu
+względem hydroksyapatytu. Kluczowym mechanizmem jest przy tym obniżenie
+**krytycznego pH** rozpuszczalności szkliwa — dla fluoroapatytu wynosi ono
+4,5, a dla hydroksyapatytu 5,5 — dzięki czemu fluoroapatyt pozostaje
+stabilny w warunkach, w których hydroksyapatyt już ulega demineralizacji.
+Ilość powstającego fluorku wapnia zależy przy tym od zastosowanego
+miejscowo stężenia fluoru i pH środowiska, więc twierdzenie o
+niezależności tego procesu od tych czynników jest błędne.
+
+PROJEKT:
+encja: mechanizm mniejszej rozpuszczalności fluoroapatytu w kwasach
+dowód: [9.5] "Jon F–, zastępując jon OH– w apatycie, tworzy silne powiązanie z grupą NH organicznego zrębu szkliwa. Warunkuje to większą stabilność fluoroapatytu w porównaniu z hydroksyapatytem."
+A: mutacja=kierunek, odwrócona siła wiązania | kotwica=podmiana jonu F– za OH– jest prawdziwym elementem mechanizmu | granica=[9.5] "tworzy silne powiązanie z grupą NH organicznego zrębu szkliwa" — silniejsze, nie słabsze
+B: mutacja=warunek, fałszywe ograniczenie do środowiska zasadowego | kotwica=reakcja chemiczna między fluorem a szkliwem jest realnym elementem mechanizmu | granica=[9.5] "Przy niskiej zawartości fluoru (< 50 ppm) i kwaśnym odczynie powstaje fluoroapatyt" — proces zachodzi także w środowisku kwaśnym
+C: mutacja=mechanizm, fałszywe wyjaśnienie przez zawartość wapnia i usztywnienie mechaniczne | kotwica=wapń rzeczywiście uczestniczy w tworzeniu obu związków | granica=[9.5] "obniżenie krytycznego pH dla rozpuszczalności szkliwa" — mechanizm jest chemiczny, nie mechaniczny
+D: KLUCZ
+E: mutacja=mechanizm, fałszywe ograniczenie do samego CaF2 niezależnie od stężenia i pH | kotwica=izojonowa wymiana i fluorek wapnia są realnymi elementami opisu | granica=[9.5] "Ilość powstałych produktów zależy od zastosowanego miejscowo stężenia fluoru w preparacie i jego pH"
+
+---
+
+ID: ZAC09-045
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Zalecany czas żucia gumy z ksylitolem po posiłku w celu profilaktyki
+próchnicy wynosi:
+
+A. 2–5 minut — czas wystarczający jedynie do usunięcia dużych resztek pokarmowych
+B. 5–8 minut, jednak wyłącznie u dzieci i młodzieży poniżej 18. roku życia
+C. 10–20 minut
+D. 25–30 minut, ponieważ dłuższe żucie proporcjonalnie zwiększa redukcję ryzyka próchnicy
+E. czas nieokreślony ściśle w minutach, lecz zależny indywidualnie od tempa wydzielania śliny u pacjenta i rodzaju środka słodzącego w gumie, przy czym u osób z ryzykiem próchnicy dopuszcza się jedynie gumy z dodatkiem fluoru w odpowiednim dawkowaniu
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zalecany czas żucia gumy z ksylitolem, sorbitolem lub fluorkiem po posiłku
+wynosi **10–20 minut**. Krótsze żucie, rzędu kilku minut, nie odpowiada
+zalecanemu przedziałowi czasowemu, a wydłużanie go do pół godziny nie jest
+opisywane jako proporcjonalnie skuteczniejsze. Ograniczenie zalecenia
+wyłącznie do osób niepełnoletnich jest nieuprawnione, podobnie jak
+rezygnacja z konkretnego przedziału czasowego na rzecz ogólnikowej
+indywidualizacji — dodatek fluoru jest rzeczywiście zarezerwowany dla osób
+z ryzykiem próchnicy, ale to nie zmienia samego zalecanego czasu żucia.
+
+PROJEKT:
+encja: zalecany czas żucia gumy z ksylitolem po posiłku
+dowód: [9.4] "w ciągu 10–20 minut po posiłku jest też skutecznym sposobem zapobiegania próchnicy"
+A: mutacja=czas, zaniżenie do bliskiego sąsiada liczbowego | kotwica=krótki czas brzmi jak ostrożne, konserwatywne zalecenie | granica=[9.4] "w ciągu 10–20 minut po posiłku"
+B: mutacja=czas i warunek, zaniżenie czasu i fałszywe ograniczenie wiekowe | kotwica=guma z ksylitolem bywa kojarzona głównie z profilaktyką u dzieci i młodzieży | granica=[9.4] "w ciągu 10–20 minut po posiłku" — brak ograniczenia wiekowego w zaleceniu
+C: KLUCZ
+D: mutacja=czas, zawyżenie do bliskiego sąsiada liczbowego z fałszywym uzasadnieniem proporcjonalności | kotwica=dłuższe żucie brzmi jak intuicyjnie skuteczniejsze | granica=[9.4] "w ciągu 10–20 minut po posiłku" — zalecenie ma górną granicę czasową
+E: mutacja=czas, usunięcie konkretnego przedziału na rzecz ogólnikowej indywidualizacji | kotwica=zastrzeżenie o fluorku „tylko dla osób z ryzykiem próchnicy” jest prawdziwym elementem materiału | granica=[9.4] "w ciągu 10–20 minut po posiłku" — zalecenie podaje konkretny przedział czasowy
+
+---
+
+ID: ZAC09-046
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka zgłasza trudności w oczyszczeniu miejsc pod przęsłem mostu
+protetycznego oraz w okolicy nieprawidłowo ustawionego zęba sąsiedniego,
+przy jednocześnie bardzo wąskich przestrzeniach międzyzębowych, w których
+nie mieści się szczoteczka „buteleczkowa". Najbardziej odpowiednim
+przyborem higienicznym będzie zastosowanie:
+
+A. szczoteczki międzyzębowej „buteleczkowej" o zredukowanej średnicy główki, mimo ogólnego zalecenia stosowania jej w szerokich przestrzeniach międzyzębowych
+B. zwykłej nitki dentystycznej bez gąbeczki czyszczącej, przesuwanej w kierunku poziomym wzdłuż powierzchni stycznych zębów
+C. wykałaczki o trójkątnym przekroju, stosowanej niezależnie od stanu otaczających brodawek dziąsłowych
+D. nitki Super Floss, przeznaczonej wyłącznie do oczyszczania powierzchni pod przęsłami mostów, bez zastosowania w okolicy nieprawidłowo ustawionych zębów
+E. szczoteczki międzyzębowej jednopęczkowej, zalecanej do oczyszczania niedostępnych miejsc pod przęsłami mostów i w okolicy nieprawidłowo ustawionych zębów
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Przy bardzo wąskich przestrzeniach międzyzębowych, w których nie mieści się
+szczoteczka „buteleczkowa", najlepiej sprawdza się szczoteczka
+**jednopęczkowa** — przeznaczona właśnie do miejsc o szczególnie trudnym
+dostępie, w tym pod przęsłami mostów i w okolicy nieprawidłowo ustawionych
+zębów. Wykałaczka nie rozwiązuje obu wskazanych problemów jednocześnie, a
+jej stosowanie jest przeciwwskazane, gdy brodawki dziąsłowe wypełniają
+przestrzenie międzyzębowe. Nitka Super Floss dobrze radzi sobie z
+powierzchnią pod przęsłem mostu, ale nie z dostępem do nieprawidłowo
+ustawionego zęba, a zwykła nitka przesuwana poziomo grozi uszkodzeniem
+przyczepu nabłonkowego zamiast rozwiązania problemu dostępu.
+
+PROJEKT:
+encja: dobór przyboru higienicznego przy trudnym dostępie pod mostem i przy nieprawidłowo ustawionym zębie, w wąskich przestrzeniach międzyzębowych
+dowód: [9.4] "Szczoteczki jednopęczkowe (ryc. 9.12) zalecane są do oczyszczania przestrzeni międzyzębowych o szczególnie trudnym dostępie. Nadają się one również doskonale do oczyszczania niedostępnych miejsc pod przęsłami mostów i w okolicy nieprawidłowo ustawionych zębów."
+A: mutacja=przybór, podmiana na szczoteczkę „buteleczkową” ze zredukowaną główką | kotwica=buteleczkowa to realny przybór, a zmniejszenie główki brzmi jak wiarygodne obejście problemu | granica=[9.4] "Szczoteczki „buteleczkowe” są szczególnie skuteczne w przypadku szerokich przestrzeni międzyzębowych" — nie wąskich
+B: mutacja=przybór, podmiana na zwykłą nitkę bez gąbeczki, z błędnym kierunkiem poziomym | kotwica=nitka to realny przybór higieniczny | granica=[9.4] "w kierunku pionowym, a nie poziomym, aby nie uszkodzić (przeciąć) przyczepu nabłonkowego"
+C: mutacja=przybór, podmiana na wykałaczkę z fałszywym pominięciem warunku brodawek | kotwica=wykałaczka to realny przybór higieniczny opisany w materiale | granica=[9.4] "Nie można zalecać używania ich w miejscach, w których brodawki dziąsłowe wypełniają przestrzenie międzyzębowe"
+D: mutacja=przybór, podmiana na Super Floss z fałszywym ograniczeniem zastosowania | kotwica=Super Floss faktycznie służy oczyszczaniu powierzchni pod przęsłami mostów | granica=[9.4] "szczególnie przydatna do oczyszczania dodziąsłowej powierzchni przęseł mostu" — nie rozwiązuje problemu przy nieprawidłowo ustawionym zębie
+E: KLUCZ
+
+---
+
+ID: ZAC09-047
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskazaniem do zastosowania past do zębów o niskim stężeniu fluorku (0,05%
+F–) jest:
+
+A. leczenie nadwrażliwości odsłoniętych szyjek zębów u osób dorosłych
+B. intensywna profilaktyka próchnicy u młodzieży w okresie dojrzewania
+C. stosowanie past leczniczych o wysokim stężeniu F– przekraczającym 0,15%
+D. wybielanie zębów u pacjentów zgłaszających się z przebarwieniami szkliwa
+E. codzienna profilaktyczna higiena jamy ustnej u małych dzieci
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Pasty fluorkowe o niskim stężeniu F– (0,05%) przeznaczone są do codziennej
+profilaktycznej higieny jamy ustnej u **małych dzieci**, u których wyższe
+stężenia fluoru niosłyby ryzyko połknięcia nadmiaru pasty. Pasty dla
+młodzieży i dorosłych mają wyższe stężenie F– (0,1–0,15%), a pasty
+lecznicze — powyżej 0,15%, więc podmiana grupy wiekowej lub przeznaczenia
+pasty na inny człon tej samej klasyfikacji jest błędem. Nadwrażliwość
+szyjek zębów i wybielanie zębów są z kolei zupełnie odrębnymi wskazaniami,
+realizowanymi innymi składnikami past, takimi jak hydroksyapatyt czy
+chlorek strontu, a nie samym niskim stężeniem fluoru.
+
+PROJEKT:
+encja: klasyfikacja past fluorkowych wg stężenia F– i grupy docelowej
+dowód: [9.4] "Pasty fluorkowe – najskuteczniejsze w zapobieganiu próchnicy zębów ze względu na zawartość F– – dzieli się na trzy grupy: pasty dla małych dzieci o niskim stężeniu F– (0,05%), pasty dla młodzieży i osób dorosłych o zwartości F– od 0,1 do 0,15%, pasty o wysokim stężeniu F– (ponad 0,15%) – pasty lecznicze."
+A: mutacja=wskazanie, podmiana grupy docelowej na dorosłych z nadwrażliwością | kotwica=nadwrażliwość szyjek zębów to realne wskazanie, tylko dla innych past | granica=[9.4] "Do skutecznych past znoszących nadwrażliwość zębów należą też pasty zawierające hydroksyapatyt i chlorek strontu"
+B: mutacja=wskazanie, podmiana grupy wiekowej na młodzież | kotwica=młodzież rzeczywiście należy do jednej z trzech grup past fluorkowych | granica=[9.4] "pasty dla młodzieży i osób dorosłych o zwartości F– od 0,1 do 0,15%" — wyższe stężenie niż 0,05%
+C: mutacja=stężenie, podmiana na pastę leczniczą (>0,15%) | kotwica=pasty lecznicze to realny, trzeci człon tej samej klasyfikacji | granica=[9.4] "pasty o wysokim stężeniu F– (ponad 0,15%) – pasty lecznicze" — inne stężenie niż 0,05%
+D: mutacja=wskazanie, podmiana na wybielanie zębów | kotwica=działanie wybielające jest wymienione wśród wymagań stawianych pastom | granica=[9.4] "działać wybielająco" — to osobna funkcja pasty, niezwiązana z niskim stężeniem F– dla dzieci
+E: KLUCZ
+
+---
+
+ID: ZAC09-048
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących past fluorkowych i ich klasyfikacji:
+
+1) Pasty dla małych dzieci mają najwyższe stężenie F– spośród trzech grup past fluorkowych.
+2) Pasty dla młodzieży i osób dorosłych mają stężenie F– przekraczające 0,15%.
+3) Pasty o stężeniu F– powyżej 0,15% zalicza się do past leczniczych.
+4) Pasty fluorkowe uznaje się za najskuteczniejsze w zapobieganiu próchnicy zębów ze względu na zawartość F–.
+5) Pasty zawierające hydroksyapatyt i chlorek strontu należą do skutecznych środków znoszących nadwrażliwość zębów.
+
+A. 2, 3, 4 i 5
+B. 2, 3 i 4
+C. 3, 4 i 5
+D. 1, 3 i 5
+E. tylko 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Pasty fluorkowe dzieli się na trzy grupy według stężenia F–, a te o
+stężeniu **powyżej 0,15%** zalicza się do past **leczniczych**. Uznaje się
+je za najskuteczniejsze w zapobieganiu próchnicy właśnie ze względu na
+zawartość fluoru, a osobno, dzięki dodatkowi hydroksyapatytu i chlorku
+strontu, niektóre pasty skutecznie znoszą nadwrażliwość zębów. Pasty dla
+małych dzieci mają natomiast **najniższe**, a nie najwyższe stężenie F–
+(0,05%), a pasty dla młodzieży i dorosłych mieszczą się w przedziale
+0,1–0,15%, a nie powyżej 0,15%.
+
+PROJEKT:
+encja: klasyfikacja past fluorkowych wg stężenia F– i ich dodatkowe właściwości
+dowód: [9.4] "pasty o wysokim stężeniu F– (ponad 0,15%) – pasty lecznicze"
+prawda: 3, 4, 5
+fałsz: 1 — [9.4] "pasty dla małych dzieci o niskim stężeniu F– (0,05%)"; 2 — [9.4] "pasty dla młodzieży i osób dorosłych o zwartości F– od 0,1 do 0,15%"
+A: mutacja=dodanie pozycji 2 | kotwica=pozycje 3, 4, 5 są prawdziwe, więc dodanie drugiej brzmi wiarygodnie | granica=[9.4] "pasty dla młodzieży i osób dorosłych o zwartości F– od 0,1 do 0,15%" — nie powyżej 0,15%
+B: mutacja=podmiana pozycji 5 na 2 | kotwica=pozycje 3, 4 są prawdziwe | granica=[9.4] "pasty dla młodzieży i osób dorosłych o zwartości F– od 0,1 do 0,15%" — pozycja 2 fałszywa
+C: KLUCZ
+D: mutacja=podmiana pozycji 4 na 1 | kotwica=pozycje 3, 5 są prawdziwe | granica=[9.4] "pasty dla małych dzieci o niskim stężeniu F– (0,05%)" — to najniższe, nie najwyższe stężenie
+E: mutacja=usunięcie pozycji 3, 4 | kotwica=pozycja 5 sama w sobie jest prawdziwa | granica=pomija dwie dodatkowe prawdziwe pozycje (3 i 4)
+długości opcji: [1, 3, 3, 3, 4]
+
+---
+
+ID: ZAC09-049
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje zależność między usunięciem
+nalotu z powierzchni grzbietowej języka a produkcją lotnych związków
+siarkowych odpowiedzialnych za przykry zapach z ust?
+
+A. usunięcie nalotu z języka nie wpływa w żaden sposób na produkcję lotnych związków siarkowych, gdyż powstają one głównie w kieszonkach dziąsłowych
+B. usunięcie nalotu z języka zmniejsza produkcję lotnych związków siarkowych, która jednak utrzymuje się mimo systematycznego oczyszczania języka przez zeskrobywanie nalotu
+C. usunięcie nalotu z języka całkowicie i trwale eliminuje produkcję lotnych związków siarkowych już po pierwszym zabiegu oczyszczania
+D. produkcja lotnych związków siarkowych rośnie po usunięciu nalotu z języka, ponieważ zeskrobywanie uszkadza nabłonek grzbietu języka
+E. usunięcie nalotu z języka zmniejsza produkcję lotnych związków siarkowych wyłącznie u pacjentów stosujących dodatkowo płukanki chlorheksydynowe
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Usunięcie nalotu z grzbietu języka **zmniejsza** produkcję lotnych związków
+siarkowych, ale nie eliminuje jej całkowicie — pewien poziom produkcji
+utrzymuje się mimo systematycznego zeskrobywania nalotu. Twierdzenie o
+całkowitym i trwałym wyeliminowaniu problemu po jednym zabiegu odwraca
+rzeczywistą, jedynie częściową skuteczność tej metody, podobnie jak
+twierdzenie o braku jakiegokolwiek wpływu lub o wzroście produkcji po
+oczyszczeniu. Efekt ten nie jest też uwarunkowany dodatkowym stosowaniem
+płukanek chlorheksydynowych — sam mechaniczny zabieg zeskrobywania nalotu
+wystarcza do częściowej redukcji.
+
+PROJEKT:
+encja: wpływ usuwania nalotu z języka na produkcję lotnych związków siarkowych (halitoza)
+dowód: [9.4] "Usunięcie nalotu z języka zmniejsza produkcję lotnych związków siarkowych, która jednak utrzymuje się mimo systematycznego oczyszczania języka przez zeskrobywanie nalotu."
+A: mutacja=charakter-relacji, fałszywy brak wpływu | kotwica=nalot na języku faktycznie jest źródłem lotnych związków siarkowych | granica=[9.4] "Nalot na grzbiecie języka jest źródłem lotnych związków siarkowych odpowiedzialnych za przykry zapach z ust"
+B: KLUCZ
+C: mutacja=stopień, fałszywe całkowite i trwałe wyeliminowanie efektu | kotwica=zmniejszenie produkcji po oczyszczeniu jest prawdziwym elementem zależności | granica=[9.4] "która jednak utrzymuje się mimo systematycznego oczyszczania języka przez zeskrobywanie nalotu"
+D: mutacja=kierunek, odwrócony efekt (wzrost zamiast spadku) | kotwica=zeskrobywanie nalotu jest realną, opisaną metodą oczyszczania języka | granica=[9.4] "Usunięcie nalotu z języka zmniejsza produkcję lotnych związków siarkowych"
+E: mutacja=warunek, fałszywe ograniczenie do pacjentów stosujących chlorheksydynę | kotwica=chlorheksydyna jest realnym środkiem opisanym w tym samym rozdziale | granica=[9.4] "Usunięcie nalotu z języka zmniejsza produkcję lotnych związków siarkowych" — bez warunku dodatkowego płukania

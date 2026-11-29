@@ -1,0 +1,391 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER01-001
+
+Zespół tkanek określanych mianem przyzębia obejmuje:
+
+A. dziąsło, zębinę korzeniową, ozębną i kość wyrostka zębodołowego
+B. dziąsło, cement korzeniowy, miazgę i kość wyrostka zębodołowego
+C. dziąsło, cement korzeniowy, ozębną i kość wyrostka zębodołowego
+D. dziąsło, cement korzeniowy, ozębną, kość wyrostka zębodołowego oraz błonę śluzową pokrywającą przedsionek jamy ustnej
+E. błonę śluzową wyrostka zębodołowego, cement korzeniowy, ozębną i kość wyrostka zębodołowego
+
+### PER01-002
+
+Oceń poprawność stwierdzeń dotyczących budowy dziąsła:
+
+1) Groszkowanie jest cechą powierzchni dziąsła wolnego.
+2) Bruzda dziąsłowa stanowi granicę między dziąsłem wolnym a dziąsłem właściwym.
+3) Linia śluzówkowo-dziąsłowa jest dobrze widoczna od strony podniebiennej zębów szczęki.
+4) Dziąsło jest jedyną strukturą przyzębia pozbawioną tkanki nabłonkowej.
+5) Przebieg bruzdy dziąsłowej w przybliżeniu odzwierciedla przebieg szczytu wyrostka zębodołowego.
+
+A. 2, 4 i 5
+B. 2 i 5
+C. 2 i 3
+D. tylko 2
+E. 1 i 3
+
+### PER01-003
+
+Komórka nabłonkowa dziąsła powstaje w warstwie podstawnej nabłonka zewnętrznego, dojrzewa, migruje ku powierzchni i złuszcza się w warstwie rogowej. Pełny cykl tej odnowy trwa około:
+
+A. 24 godzin
+B. 3 dni
+C. 5 dni
+D. 7 dni
+E. 21 dni
+
+### PER01-004
+
+Nabłonek łączący różni się budową od pozostałych typów nabłonka jamy ustnej, ponieważ tworzą go:
+
+A. dwie warstwy — podstawna i nadpodstawna
+B. dwie warstwy — podstawna i kolczysta
+C. trzy warstwy — podstawna, kolczysta i ziarnista
+D. cztery warstwy dojrzewające ku powierzchni — podstawna, kolczysta, ziarnista i rogowa
+E. dwie warstwy — nadpodstawna i rogowa
+
+### PER01-005
+
+Oceń poprawność stwierdzeń dotyczących nabłonka łączącego i przyczepu nabłonkowego:
+
+1) Przyczep nabłonkowy tworzą hemidesmosomy i wewnętrzna blaszka podstawna.
+2) Szerokie przestrzenie międzykomórkowe nabłonka łączącego wynikają z mniejszej liczby desmosomów niż w nabłonku jamy ustnej.
+3) Komórki plazmatyczne gromadzą się w obrębie nabłonka łączącego.
+4) Komórki uczestniczące w obronie immunologicznej docierają do nabłonka łączącego drogą naczyń krwionośnych dziąsła.
+5) W przekroju nabłonek łączący ma kształt klina zwróconego podstawą dowierzchołkowo.
+
+A. 2, 3 i 4
+B. żadne z wymienionych
+C. 1, 2 i 4
+D. tylko 4
+E. 1, 2 i 5
+
+### PER01-006
+
+Pacjentka zgłasza się trzy miesiące po zacementowaniu korony protetycznej na zębie 21; granicę preparacji umieszczono głęboko poddziąsłowo. Dziąsło brzeżne wokół korony jest zaczerwienione, obrzmiałe i krwawi przy sondowaniu. Higiena jamy ustnej jest bardzo dobra, na powierzchni korony nie stwierdza się złogów nazębnych. Bezpośrednią przyczyną utrzymującego się stanu zapalnego jest:
+
+A. mechaniczne uszkodzenie nabłonka łączącego podczas cementowania korony
+B. reakcja alergiczna na stop metali użyty w podbudowie korony, ujawniająca się po kilku tygodniach kontaktu z dziąsłem
+C. przeciążenie zgryzowe zęba, prowadzące do poszerzenia szpary ozębnej
+D. zanik blaszki zbitej wyrostka zębodołowego po opracowaniu zęba
+E. trwałe naruszenie przyczepu nadzębodołowego przez poddziąsłową granicę uzupełnienia
+
+### PER01-007
+
+Oceń poprawność stwierdzeń dotyczących cementu korzeniowego:
+
+1) Cement korzeniowy jest unerwiony, co odpowiada za dolegliwości bólowe przy obnażeniu korzenia.
+2) Bezkomórkowy cement obcowłóknisty (AEFC) pokrywa przywierzchołkową jedną trzecią korzenia.
+3) Komórkowy cement własnowłóknisty (CIFC) jest słabiej zmineralizowany niż AEFC, ale tworzy się szybciej.
+4) Cement korzeniowy nie ulega przebudowie, lecz ciągłemu nawarstwianiu.
+5) Włókna Sharpeya zakotwiczone w AEFC są wytwarzane przez cementoblasty.
+
+A. 3, 4 i 5
+B. 1, 2, 4 i 5
+C. 3 i 5
+D. 4 i 5
+E. 3 i 4
+
+### PER01-008
+
+Cechą, której stwierdzenie pozwala odróżnić zapalenie przyzębia od zapalenia dziąseł, jest:
+
+A. krwawienie dziąsła przy sondowaniu szczeliny
+B. obrzmienie brodawki międzyzębowej wskutek degradacji włókien kolagenowych dziąsła
+C. uszkodzenie przyczepu łącznotkankowego na połączeniu szkliwno-cementowym
+D. obecność biofilmu w szczelinie dziąsłowej
+E. zaczerwienienie i obrzmienie brzegu dziąsłowego
+
+### PER01-009
+
+Wskaż prawdziwe stwierdzenie dotyczące przyczepów wędzidełka wargi górnej w podziale Plačka:
+
+A. przyczep brodawkowy uznaje się za fizjologiczny
+B. przyczep śluzówkowy uznaje się za fizjologiczny
+C. przyczep penetrujący nie wymaga korekty chirurgicznej
+D. dodatni wynik testu pociągania świadczy o prawidłowym przyczepie wędzidełka
+E. przyczep dziąsłowy sięga poprzez przestrzeń międzyzębową do brodawki przysiecznej
+
+### PER01-010
+
+Do gabinetu zgłasza się 10-letni chłopiec z szeroką szparą między zębami 11 i 21. Wędzidełko wargi górnej jest krótkie i grube. Po pociągnięciu za wargę i napięciu wędzidełka obserwuje się zblednięcie brodawki międzyzębowej między siekaczami przyśrodkowymi. Wynik badania należy zinterpretować jako:
+
+A. test ujemny, przyczep fizjologiczny — postępowanie zachowawcze
+B. test ujemny, przyczep dziąsłowy — obserwacja do zakończenia wyrzynania kłów stałych
+C. test dodatni, przyczep śluzówkowy — brak wskazań do korekty
+D. test dodatni, przyczep patologiczny — wskazana korekta chirurgiczna
+E. test dodatni, przyczep dziąsłowy fizjologiczny — wystarczy kontrola za rok
+
+### PER01-011
+
+Oceń poprawność stwierdzeń dotyczących ozębnej:
+
+1) Szerokość szczeliny ozębnej mieści się w przedziale 0,1–0,4 mm, a z wiekiem wykazuje tendencję do zwężania się.
+2) Dominującym elementem komórkowym ozębnej są osteoblasty.
+3) Włókna elastyczne ozębnej to niemal wyłącznie włókna Sharpeya.
+4) Komórki Malasseza są pozostałością listewki zębowej.
+5) Macierz ozębnej w ponad 70% składa się z wody i tworzy poduszkę hydrauliczną amortyzującą obciążenia zgryzowe.
+
+A. 1 i 2
+B. tylko 5
+C. 1, 2, 3 i 4
+D. 2 i 5
+E. 1 i 5
+
+### PER01-012
+
+Zachowanie choćby fragmentu ozębnej warunkuje powodzenie zabiegu periodontologicznej chirurgii odtwórczej, ponieważ ozębna:
+
+A. jest bogato unaczyniona i unerwiona
+B. zawiera komórki Malasseza, czyli pozostałość pochewki nabłonkowej Hertwiga, gromadzącą się zwykle w okolicy furkacji
+C. stanowi rezerwuar osteoklastów uczestniczących w przebudowie kości
+D. zawiera komórki macierzyste odtwarzające kość i cement
+E. wytwarza macierz o zawartości wody przekraczającej 70%
+
+### PER01-013
+
+Wskaż rodzaj cementu korzeniowego, który jest wytwarzany przez komórkowy cement własnowłóknisty i wykazuje naprzemienny układ warstw:
+
+A. AEFC — bezkomórkowy cement obcowłóknisty
+B. AAC — bezkomórkowy cement bezwłóknisty
+C. CIFC — komórkowy cement własnowłóknisty
+D. CMSC — komórkowy cement warstwowy mieszany
+E. AEFC odkładany ogniskowo w miejscu kontaktu tkanki łącznej ze szkliwem
+
+### PER01-014
+
+Podczas odsłonięcia płata w okolicy zęba 41 stwierdzono owalny ubytek blaszki przedsionkowej odsłaniający środkową część korzenia. Brzeg kostny powyżej ubytku pozostaje zachowany i ciągły. Opisana zmiana to:
+
+A. dehiscencja blaszki przedsionkowej
+B. ubytek śródkostny jednościenny
+C. resorpcja zewnętrzna korzenia
+D. kieszonka kostna po utracie blaszki zbitej
+E. fenestracja blaszki przedsionkowej
+
+### PER01-015
+
+Cechą blaszki zbitej wyrostka zębodołowego nie jest:
+
+A. kotwiczenie w niej włókien Sharpeya ozębnej
+B. przyleganie do ozębnej w obrębie zębodołu
+C. wolniejsza przebudowa niż w kości korowej
+D. zanik następujący po usunięciu lub utracie zęba
+E. zlewanie się z warstwą korową przy zębach przednich
+
+### PER01-016
+
+Oceń poprawność stwierdzeń dotyczących unaczynienia przyzębia:
+
+1) Najbogatszą z sieci naczyniowych przyzębia jest sieć dziąsłowa.
+2) Tętnice podjęzykowe zaopatrujące przyzębie żuchwy są gałęziami tętnicy językowej.
+3) Usunięcie zęba eliminuje sieć ozębnową, co przy niewielkiej grubości wyrostka może prowadzić do zaniku kości.
+4) Liczne zespolenia tętniczo-żylne sprawiają, że uszkodzenie pojedynczego naczynia rzadko powoduje martwicę zaopatrywanych tkanek.
+5) Tętnice twarzowe zaopatrujące przyzębie żuchwy odchodzą od tętnicy szczękowej.
+
+A. 2, 3 i 4
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2 i 3
+
+### PER01-017
+
+Oceń poprawność stwierdzeń dotyczących szczeliny dziąsłowej i wyścielających ją nabłonków:
+
+1) Nabłonek wewnętrzny tworzy dziąsłową ścianę szczeliny dziąsłowej.
+2) W klinicznie zdrowym przyzębiu w nabłonku wewnętrznym występują sople nabłonkowe.
+3) W warunkach fizjologicznych w szczelinie dziąsłowej toczy się nieustanny podkliniczny stan zapalny.
+4) Nabłonek wewnętrzny ma silniej rozwiniętą warstwę rogową niż nabłonek zewnętrzny.
+5) Dno szczeliny dziąsłowej stanowi nabłonek łączący.
+
+A. tylko 1
+B. 1 i 3
+C. 2, 3 i 4
+D. 3, 4 i 5
+E. 1, 3 i 5
+
+### PER01-018
+
+Wskaż prawidłową kolejność warstw nabłonka zewnętrznego dziąsła, licząc od błony podstawnej w kierunku powierzchni:
+
+A. podstawna, kolczysta, ziarnista, rogowa
+B. podstawna, ziarnista, kolczysta, rogowa
+C. kolczysta, podstawna, ziarnista, rogowa
+D. podstawna, kolczysta, rogowa, ziarnista
+E. podstawna, nadpodstawna, ziarnista, rogowa
+
+### PER01-019
+
+Nieprawdziwe jest stwierdzenie dotyczące tkanki łącznej dziąsła i jej połączeń z zębem lub wszczepem:
+
+A. więzadła dziąsła zbudowane są głównie z kolagenu typu I
+B. wokół wszczepu śródkostnego wytwarza się więzadło okrężne
+C. przyczep łącznotkankowy ma około 1 mm grubości
+D. przy wszczepie śródkostnym wytwarza się przyczep łącznotkankowy
+E. degradacja włókien dziąsła powoduje obrzmienie brodawki międzyzębowej
+
+### PER01-020
+
+Oceń poprawność stwierdzeń dotyczących kości wyrostka zębodołowego:
+
+1) Warstwa korowa kości jest cieńsza w szczęce niż w żuchwie.
+2) Kość gąbczasta zawiera beleczki kostne formowane z osteonów.
+3) W okolicy zębów przednich między blaszką zbitą a warstwą korową znajduje się warstwa kości gąbczastej.
+4) Usunięcie okostnej może skutkować częściową utratą leżącej pod nią tkanki kostnej.
+5) Warstwa korowa jest najgrubsza w żuchwie, w okolicy zębów bocznych, od strony przedsionka.
+
+A. 1, 2, 4 i 5
+B. 2, 3, 4 i 5
+C. 1 i 2
+D. 1, 4 i 5
+E. 1, 2, 3 i 5
+
+### PER01-021
+
+Triadę Parmy, opisywaną w radiologicznym obrazie starzejącego się przyzębia, tworzą:
+
+A. hipercementoza, poszerzenie szpary ozębnej i zwiększenie liczby beleczek kostnych
+B. hipercementoza, zwężenie szpary ozębnej i zmniejszenie liczby beleczek kostnych
+C. resorpcja korzenia, zwężenie szpary ozębnej i zmniejszenie liczby beleczek kostnych
+D. hipercementoza, zwężenie szpary ozębnej i pogłębienie kieszonek przyzębnych
+E. hipercementoza, zwężenie szpary ozębnej i zanik blaszki zbitej wyrostka zębodołowego
+
+### PER01-022
+
+Zabieg periodontologiczny obejmujący cały obwód dziąsła wymaga znieczulenia zarówno od strony przedsionka, jak i od jamy ustnej właściwej, ponieważ:
+
+A. mechanoreceptory ozębnej wykazują bardzo dużą wrażliwość na bodźce obciążeniowe
+B. włókna nocyceptywne przyzębia mają stosunkowo niską wrażliwość na bodźce
+C. dziąsło od strony podniebiennej i językowej unerwiają inne zakończenia nerwowe niż od strony przedsionkowej
+D. przyzębie zębów szczęki unerwia nerw szczękowy, a przyzębie zębów żuchwy nerw żuchwowy
+E. gałęzie nerwu trójdzielnego zaopatrujące przyzębie tworzą liczne zespolenia z gałęziami nerwu twarzowego, co znosi działanie środka znieczulającego
+
+### PER01-023
+
+Oceń poprawność stwierdzeń dotyczących nabłonka łączącego i łęku międzyzębowego:
+
+1) Łęk międzyzębowy tworzy głównie nabłonek zewnętrzny jamy ustnej.
+2) Przy braku kontaktu sąsiadujących zębów łęk międzyzębowy się nie wytwarza.
+3) Pod względem czynnościowym nabłonek łączący porównywany jest do nabłonka jelitowego.
+4) Nagromadzenie komórek obronnych w nabłonku łączącym jest największe w części dokoronowej i środkowej.
+5) Nabłonek łączący wywodzi się z listewki zębowej.
+
+A. 4 i 5
+B. 1, 2 i 4
+C. 1, 2, 4 i 5
+D. 3 i 5
+E. 2 i 4
+
+### PER01-024
+
+Oceń poprawność stwierdzeń dotyczących składu i przebudowy cementu korzeniowego:
+
+1) Cement korzeniowy w około połowie zbudowany jest z substancji nieorganicznej, głównie hydroksyapatytu.
+2) Hipercementoza obserwowana u osób starszych jest następstwem ciągłego nawarstwiania cementu.
+3) Dokoronową granicę cementu stanowi połączenie szkliwno-cementowe.
+4) Bezkomórkowy cement bezwłóknisty stanowi miejsce zakotwiczenia włókien Sharpeya.
+5) Cement korzeniowy podlega przebudowie w tempie zbliżonym do kości wyrostka zębodołowego.
+
+A. 1, 2 i 3
+B. 1, 4 i 5
+C. 1, 3 i 4
+D. 1, 2, 3 i 5
+E. 2 i 3
+
+### PER01-025
+
+Wskaż prawdziwe stwierdzenie dotyczące szerokości dziąsła właściwego:
+
+A. definiuje ją odległość między bruzdą dziąsłową a linią śluzówkowo-dziąsłową
+B. definiuje ją odległość między brzegiem dziąsłowym a bruzdą dziąsłową
+C. wartość poniżej 2 mm jest udowodnionym czynnikiem ryzyka recesji dziąsła
+D. od strony podniebiennej zębów szczęki nie można jej wyznaczyć, ponieważ dziąsło właściwe w tej okolicy nie występuje
+E. jej pomiar obejmuje także głębokość szczeliny dziąsłowej
+
+### PER01-026
+
+Chłonka z przyzębia zębów przednich zbierana jest do węzłów chłonnych zaliczanych do:
+
+A. poziomu IB, wraz z węzłami podżuchwowymi
+B. poziomu IA — węzłów podbródkowych w trójkącie podbródkowym
+C. poziomu II, wraz z węzłami szyjnymi głębokimi górnymi
+D. poziomu IB — węzłów podżuchwowych i wewnątrzśliniankowych ślinianki podżuchwowej
+E. poziomu I bez dalszego podziału, ponieważ obecnie odchodzi się od rozdzielania węzłów podbródkowych i podżuchwowych
+
+### PER01-027
+
+Na zdjęciu zębowym zęba 46, leczonego endodontycznie przed tygodniem, stwierdzono symetryczne poszerzenie szpary ozębnej wzdłuż obu korzeni. Ząb jest tkliwy na nagryzanie, nie wykazuje ruchomości patologicznej, a głębokość kieszonek nie przekracza 3 mm. Obraz radiologiczny odpowiada:
+
+A. resorpcji blaszki zbitej w następstwie przewlekłego przeciążenia zgryzowego
+B. zwiększeniu ilości macierzy ozębnej w urazie lub zapaleniu
+C. utracie przyczepu łącznotkankowego na wysokości połączenia szkliwno-cementowego
+D. hipercementozie w przywierzchołkowej jednej trzeciej części korzenia zęba
+E. przerostowi włókien oksytalanowych oplatających korzeń, powstałemu wskutek zmiany obciążeń zgryzowych
+
+### PER01-028
+
+Oceń poprawność stwierdzeń dotyczących składników komórkowych i włóknistych ozębnej:
+
+1) Włókna oksytalanowe biegną prostopadle do powierzchni cementu korzeniowego.
+2) Osteoklasty nie występują w przestrzeni ozębnej.
+3) Amelogeniny zapoczątkowują różnicowanie komórek macierzystych w linie blastyczne tkanek przyzębia.
+4) Włókna Sharpeya przy obciążeniu zwiększają objętość i długość, a szerokość przestrzeni ozębnej może wzrosnąć nawet o połowę.
+5) W ozębnej stwierdza się obecność monocytów, makrofagów i neutrofili.
+
+A. 1, 3, 4 i 5
+B. tylko 4
+C. 2, 3 i 5
+D. 3, 4 i 5
+E. 1, 2 i 5
+
+### PER01-029
+
+Bariera oddzielająca środowisko zewnętrzne od wnętrza organizmu, którą współtworzy dziąsło, obejmuje ponadto:
+
+A. skórę, opłucną i błonę maziową stawów
+B. skórę, nabłonek dróg oddechowych i wsierdzie
+C. skórę, nabłonek dróg oddechowych i spojówkę
+D. skórę, osierdzie i nabłonek dróg oddechowych
+E. skórę, spojówkę i błonę śluzową zatok obocznych nosa
+
+### PER01-030
+
+W przekroju nabłonek łączący ma kształt wydłużonego klina, zwężającego się dowierzchołkowo do szerokości kilku komórek. Długość tego klina wynosi około:
+
+A. 0,5 mm
+B. 2 mm
+C. 4 mm
+D. 6 mm
+E. 10 mm

@@ -1,0 +1,210 @@
+-- ============================================================
+-- HISLEK-e2018-1c | Q754–Q771 | 18 pytań | Part C/3 (OSTATNI)
+-- source: 'LDEK 2018 sesja 1'
+-- ============================================================
+-- ⚠ PRZED URUCHOMIENIEM:
+--   Ten plik zawiera UPDATE question_count na końcu —
+--   uruchamiaj go JAKO OSTATNI, po Parts A i B.
+-- ============================================================
+
+-- Q754 → HIST-19-090 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-090','HIST-19',
+'Podczas krwawienia miesięcznego błona śluzowa szyjki macicy:',
+'[{"id":"a","text":"Nie ulega złuszczeniu"},{"id":"b","text":"Ulega złuszczeniu w całości"},{"id":"c","text":"Złuszczeniu ulega tylko część czynnościowa"},{"id":"d","text":"Ulega odnowie z komórek macierzystych nabłonkowych"},{"id":"e","text":"Ulega niewielkim zmianom morfologicznym"}]'::jsonb,
+'a',
+$E$Kluczowa różnica między **endometrium trzonu** a **błoną śluzową szyjki macicy**: **ENDOMETRIUM trzonu** — warstwa czynnościowa (stratum functionale) **ulega złuszczeniu podczas menstruacji** (↓progesteron → skurcz tętniczek spiralnych → niedokrwienie → martwica → krwawienie); warstwa podstawna (basale) nie złuszcza się, służy do regeneracji. **BŁONA ŚLUZOWA SZYJKI MACICY (endocervix)** — nabłonek jednowarstwowy walcowaty śluzotwórczy z gruczołami szyjkowymi — **NIE ulega złuszczaniu podczas menstruacji**, pozostaje nienaruszona. Zmienia jedynie charakter śluzu: estrogeny → śluz wodnisty, przepuszczalny dla plemników; progesteron → śluz gęsty, czopek. Krwawienie pochodzi wyłącznie z endometrium trzonu. Klucz A jednoznaczny. Klinika: cytologia szyjki (Pap) — komórki nabłonka stale dostępne niezależnie od fazy cyklu.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-754','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q755 → HIST-10-020 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-020','HIST-10',
+'Wskaż zdanie fałszywe o komórkach mięśniowych.',
+'[{"id":"a","text":"Między komórkami mięśniowymi nie występują połączenia międzykomórkowe"},{"id":"b","text":"Komórki mięśnia sercowego łączą się wstawkami zawierającymi nexusy i desmosomy"},{"id":"c","text":"Komórki mięśni gładkich łączą się przez nexusy (gap junctions)"},{"id":"d","text":"Sarkomer jest jednostką kurczliwą mięśnia poprzecznie prążkowanego"},{"id":"e","text":"Płytka motoryczna to synapsa nerwowo-mięśniowa"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] Klucz autora A (B–E rekonstruowane jako prawdziwe). **A — FAŁSZ**: między komórkami mięśniowymi **WYSTĘPUJĄ** połączenia: **MIĘSIEŃ SERCOWY** — kardiomiocyty łączą się **wstawkami (intercalated discs)** zawierającymi **desmosomy + fascia adherens** (mechaniczne, filamenty pośrednie/aktynowe) i **nexusy (gap junctions, koneksyna 43)** — elektryczne, umożliwiają synchroniczne skurcze (syncytium funkcjonalne); **MIĘSIEŃ GŁADKI** — komórki łączą **nexusy** (synchronizacja perystaltyki — typ unitarny: jelito, macica; typ multiunitarny: mniej połączeń). **MIĘSIEŃ SZKIELETOWY** — włókna mięśniowe (syncytia wielojądrowe) nie łączą się ze sobą nexusami; każde aktywowane indywidualnie przez **płytki motoryczne** (synapsy nerwowo-mięśniowe). Klucz A: twierdzenie o braku połączeń — fałszywe dla sercowego i gładkiego.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-755','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q756 → HIST-15-049 (T15=Oddechowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-049','HIST-15',
+'W nabłonku gardła:',
+'[{"id":"a","text":"Występuje nabłonek wielowarstwowy płaski w części ustnej i krtaniowej"},{"id":"b","text":"Występuje nabłonek wielorzędowy walcowaty migawkowy w części nosowej"},{"id":"c","text":"Występują gruczoły śluzowo-surowicze/surowiczo-śluzowe"},{"id":"d","text":"Wszystkie odpowiedzi prawidłowe"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'d',
+$E$[FLAGA MERYTORYCZNA] **Gardło (pharynx)** — trzy części z różnymi nabłonkami: **1) część nosowa (nasopharynx)** — powyżej podniebienia miękkiego, **nabłonek wielorzędowy walcowaty migawkowy (typu oddechowego)** z kubkowymi (B prawda); tu migdałek gardłowy (Luschki) i ujścia trąbek słuchowych; **2) część ustna (oropharynx)** i **3) krtaniowa (hypopharynx)** — od podniebienia miękkiego do przełyku, **nabłonek wielowarstwowy płaski nierogowaciejący** (kontakt z pokarmem; A prawda). W blaszce właściwej/podśluzowej: **gruczoły mieszane (surowiczo-śluzowe)** (C prawda). Wszystkie A–C poprawne → D. Klucz D logiczny. Flaga: pytanie poprawne merytorycznie, flaga ze względu na wysoką flagowalność batcha. Klinika: migdałki gardłowe (Luschki) i podniebienne (Palatinae) — pierścień Waldeyer'a — MALT; angina, przerost migdałków u dzieci.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-756','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q757 → HIST-15-050 (T15=Oddechowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-050','HIST-15',
+'W oskrzelikach:',
+'[{"id":"a","text":"Mogą występować blaszki chrzęstne"},{"id":"b","text":"Mogą występować pojedyncze grudki chłonne"},{"id":"c","text":"Mogą występować gruczoły surowicze produkujące surfaktant"},{"id":"d","text":"Brak prawidłowej odpowiedzi"},{"id":"e","text":"Brak w PDF"}]'::jsonb,
+'b',
+$E$[FLAGA MERYTORYCZNA] **Oskrzeliki (bronchioli)** — drogi oddechowe <1 mm, BEZ chrząstki (A FAŁSZ — kluczowa różnica z oskrzelami) i BEZ gruczołów podśluzówkowych. Ściana: nabłonek jednowarstwowy walcowaty migawkowy (stopniowo sześcienny → płaski), **komórki Clary (club cells)** — wydzielają CC10/CC16, surfaktant w małej ilości, detoksykują ksenobiotyki (CYP). **Surfaktant** produkowany przez **pneumocyty II typu w pęcherzykach** — nie przez gruczoły (C FAŁSZ — brak gruczołów!). **BALT (bronchus-associated lymphoid tissue)** — tkanka chłonna błony śluzowej dróg oddechowych, może tworzyć **pojedyncze grudki chłonne** w ścianie oskrzelików (B prawda — flaga, bo nieklasyczna prezentacja). Klucz B poprawnie. Klinika: zapalenie oskrzelików (bronchiolitis — RSV u dzieci), astma (skurcz mięśniówki gładkiej).$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-757','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q758 → HIST-18-076 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-076','HIST-18',
+'Oksytocyna:',
+'[{"id":"a","text":"Wywołuje skurcze porodowe macicy oraz skurcz komórek mioepitelialnych gruczołu mlekowego"},{"id":"b","text":"Jest produkowana przez korę nadnerczy"},{"id":"c","text":"Hamuje skurcz mięśniówki macicy"},{"id":"d","text":"Pobudza wydzielanie TSH"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Oksytocyna (OT)** — nonapeptyd, produkowany przez **neurony jąder podwzgórza** (głównie **jądro przykomorowe, PVN**; w mniejszym stopniu nadwzrokowe, SON), transportowany aksonalnie do **tylnego płata przysadki (neurohypofiza)**, magazynowany w ciałkach Herringa. Mechanizm: receptor **OXTR (Gq)** → fosfolipaza C → IP3 → Ca²⁺ → skurcz. Efekty: **1) skurcz macicy** — skurcze porodowe (wrażliwość macicy wzrasta w terminie ciąży przez estrogeny ↑OXTR); pętla dodatniego sprzężenia (odruch Fergusona); klinicznie: indukcja/wspomaganie porodu, prewencja atonii macicy; **2) skurcz komórek mioepitelialnych pęcherzyków mlekowych** — **wyrzut mleka (let-down reflex)** w odpowiedzi na ssanie (OT wyrzuca mleko, prolaktyna je produkuje). Inne: zachowania społeczne, tworzenie więzi. **Kora nadnerczy** produkuje kortykosteroidy i androgeny — NIE oksytocynę. Klucz A jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-758','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q759 → HIST-18-077 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-077','HIST-18',
+'Połącz hormon z działaniem: kortykosteron działa:',
+'[{"id":"a","text":"Przeciwzapalnie, przeciwobrzękowo, przeciwalergicznie i immunosupresyjnie"},{"id":"b","text":"Wyłącznie mineralokortykoidowo"},{"id":"c","text":"Wyłącznie gonadotropowo"},{"id":"d","text":"Pobudzająco na wydzielanie prolaktyny"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] **Kortykosteron** — **glukokortykoid (GK)** produkowany przez **warstwę pasmowatą (zona fasciculata) kory nadnerczy**. U ludzi głównym GK jest **kortyzol (hydrokortyzon)** — kortykosteron stanowi ~1/10 stężenia; u gryzoni kortykosteron jest dominujący. Mechanizm: **receptor GR (NR3C1)** — receptor jądrowy → translokacja do jądra → wiązanie do GRE w DNA. Działania: **metaboliczne** — glukoneogeneza, lipoliza, katabolizm mięśni; **przeciwzapalne** — hamowanie fosfolipazy A2 (lipokortyna/anneksyna I) → ↓prostaglandyny i leukotrieny; **immunosupresyjne** — apoptoza tymocytów, ↓cytokiny prozapalne (IL-1, IL-6, TNF); **przeciwalergiczne** — stabilizacja mastocytów; **przeciwobrzękowe** — ↓przepuszczalność naczyń. Działanie mineralokortykoidowe — słabe. Klucz A. Flaga: praktyka kliniczna dotyczy kortyzolu; kortykosteron rzadko omawiany odrębnie. Klinika GK: prednizon, deksametazon w astmie, AIH, transplantacjach.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-759','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q760 → HIST-19-091 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-091','HIST-19',
+'Spermatogeneza — zaznacz fałszywe.',
+'[{"id":"a","text":"Zachodzi pod wpływem LH i FSH"},{"id":"b","text":"Prowadzi bezpośrednio do powstania dojrzałych plemników"},{"id":"c","text":"Spermatogonia Ad stanowią pulę rezerwową"},{"id":"d","text":"Składa się ze spermatocytogenezy i spermiogenezy"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'b',
+$E$[FLAGA MERYTORYCZNA] **Spermatogeneza** — wytwarzanie plemników w kanalikach, ~64–74 dni. Dwa etapy: **1) spermatocytogeneza** — spermatogonie Ad (dark, **rezerwowe**; C prawda) → Ap → B → spermatocyty I rzędu (4n, mejoza I) → spermatocyty II rzędu → mejoza II → **spermatydy okrągłe (haploidalne)**; **2) spermiogeneza** — morfologiczne dojrzewanie spermatyd → dojrzałe plemniki: kondensacja chromatyny (histony → protaminy), akrosom z aparatu Golgiego, witka z centriolu, wstawka mitochondrialna, redukcja cytoplazmy. Klucz B — „**bezpośrednio**" jest fałszem: spermatogeneza ma 2 etapy i dopiero spermiogeneza daje dojrzałe plemniki ze spermatyd (nie ze spermatocytów). Regulacja: **LH** → komórki Leydiga → testosteron; **FSH** → komórki Sertolego → ABP, inhibina (A prawda; D prawda). Flaga: sformułowanie B trochę niejasne — klucz zachowany.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-760','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-006','HIST-02',
+'Stadium zarodka, w którym obecnych jest 12–16 komórek, to:',
+'[{"id":"a","text":"Morula"},{"id":"b","text":"Blastula"},{"id":"c","text":"Blastocysta"},{"id":"d","text":"Gastrula"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Bruzdkowanie zygoty — I tydzień**: zapłodnienie → zygota → podziały mitotyczne bez wzrostu objętości (blastomery): 2 komórki (~30 godz.) → 4 komórki → **8 komórek** (~kompakcja, E-kadheryny, polarność) → **MORULA (12–32 komórek)** (~4 dzień; łac. morum = jeżyna). Morula wchodzi do jamy macicy. **BLASTOCYSTA** (~5 dzień) — pojawia się jama (blastocoel), komórki dzielą się na **trofoblast** (łożysko) i **embrioblast/ICM** (zarodek). Implantacja ~6–7 dzień. **Blastula** — termin zwierząt niższych (odpowiednik blastocysty u ssaków bez wyraźnej ICM/trofoblastu). **Gastrula** — III tydzień, gastrulacja, formowanie 3 listków zarodkowych. Klucz A poprawnie. 12–16 komórek = morula (wczesna/późna, zależnie od definicji).$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-761','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q762 → HIST-16-034 (T6=Skóra → HIST-16)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-034','HIST-16',
+'Co znajduje się w tkance międzyzrazikowej gruczołu mlekowego?',
+'[{"id":"a","text":"Adipocyty"},{"id":"b","text":"Komórki Purkinjego"},{"id":"c","text":"Komórki Panetha"},{"id":"d","text":"Komórki Browicza-Kupffera"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Gruczoł mlekowy** — cewkowo-pęcherzykowy złożony z 15–20 płatów. Zrąb dzieli się na: **TKANKĘ MIĘDZYZRAZIKOWĄ (interlobularis)** — między zrazikami i płatami — **tkanka łączna włóknista z dużą ilością adipocytów** (tłuszcz daje większość objętości piersi nieaktywnej); **TKANKĘ WEWNĄTRZZRAZIKOWĄ (intralobularis)** — między pęcherzykami — luźna tkanka łączna komórkowata (fibroblasty, makrofagi, limfocyty, plazmocyty produkujące IgA do mleka), drobne naczynia. W ciąży/laktacji tkanka wewnątrzzrazikowa ulega hipertrofii, niemal eliminując tłuszcz z zraziku. Stąd pierś nieaktywna (dużo tłuszczu) vs aktywna (gruczołowa). Klucz A — adipocyty w tkance MIĘDZY-zrazikowej. **Purkinjego** — móżdżek/serce. **Panetha** — krypty jelita cienkiego. **Browicza-Kupffera** — makrofagi gwiaździste wątroby. Klucz A jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-762','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q763 → HIST-16-035 (T16=Górny PK/jama ust. → HIST-16)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-035','HIST-16',
+'Czego nie ma w dziąśle?',
+'[{"id":"a","text":"Naczyń krwionośnych"},{"id":"b","text":"Nerwów"},{"id":"c","text":"Naczyń limfatycznych"},{"id":"d","text":"Gruczołów śluzowych/surowiczo-śluzowych"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'d',
+$E$**Dziąsło (gingiva)** — błona śluzowa ściśle pokrywająca wyrostek zębodołowy i szyjki zębów. Nabłonek: **wielowarstwowy płaski, częściowo rogowaciejący (parakeratoza)** — narażony na siły żucia. Blaszka właściwa — tkanka łączna włóknista zbita z włóknami kolagenowymi (mocowanie do okostnej i cementu). Dziąsło jest **bardzo bogato unaczynione** (naczynia krwionośne i **limfatyczne** — chłonka do węzłów podżuchwowych, podbródkowych, szyjnych) i **unerwione** — sensorycznie przez nerw V (V2, V3). **GRUCZOŁÓW BRAK** — dziąsło to „skóra" jamy ustnej bez gruczołów; inne regiony jamy ustnej (policzki, podniebienie miękkie, dno jamy) mają gruczoły śluzowe/surowiczo-śluzowe. Klucz D jednoznaczny. Klinika: periodontitis — utrata przyczepu ozębnej i chłonnej drogi szerzenia się zakażeń zębowych.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-763','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q764 → HIST-14-085 (T14=Pokarmowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-14-085','HIST-14',
+'W dwunastnicy nie występują:',
+'[{"id":"a","text":"Gruczoły wielopokładowe"},{"id":"b","text":"Wewnątrznabłonkowe komórki gruczołowe"},{"id":"c","text":"A i B"},{"id":"d","text":"Brak w PDF"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] **Dwunastnica** — charakterystyczna struktura: **gruczoły Brunnera (glandulae duodenales)** w **warstwie PODŚLUZÓWKOWEJ** (jedyne tu i tylko tu!) — cewkowo-pęcherzykowe rozgałęzione, śluzowe i zasadowe (HCO3⁻) — neutralizują kwaśną treść żołądkową. Kosmki (krótkie i grube), krypty Lieberkühna, komórki Panetha (dno krypt), komórki enteroendokrynne. **Komórki kubkowe** — wewnątrznabłonkowe komórki gruczołowe produkujące śluz (pełnopokładowe enterocyty z mucyną) — są OBECNE (B fałszywe). **Gruczoły wielopokładowe** — termin niestandardowy; brak jasnego odpowiednika w klasycznej terminologii dla dwunastnicy; gruczoły Brunnera są rozgałęzione, nie „wielopokładowe" w klasycznym sensie. Klucz A: brak gruczołów wielopokładowych (sformułowanie niejasne, ale klucz autora A zachowany). Flaga: „gruczoły wielopokładowe" — nieklasyczne określenie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-764','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q765 → HIST-14-086 (T14=Pokarmowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-14-086','HIST-14',
+'Gdzie występuje najmniej krypt?',
+'[{"id":"a","text":"Okrężnica"},{"id":"b","text":"Wstępnica"},{"id":"c","text":"Wyrostek robaczkowy"},{"id":"d","text":"Jelito czcze"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'c',
+$E$**Krypty Lieberkühna** — proste cewkowe gruczoły wgłębione w blaszkę właściwą całego jelita cienkiego i grubego. **GĘSTOŚĆ KRYPT**: okrężnica, wstępnica, zstępnica — **bardzo gęsto**, długie, proste (największa gęstość w jelicie grubym — brak kosmków, „tylko krypty"). Jelito cienkie — krypty przeplatane z **kosmkami jelitowymi**. **WYROSTEK ROBACZKOWY (appendix)** — ściana w zasadzie jak okrężnica, ALE błona śluzowa i podśluzowa zdominowane przez **masywną tkankę chłonną (GALT)** — liczne, duże, zlewające się grudki chłonne wypierają normalną architekturę śluzówkową. **Krypt mniej** niż w okrężnicy — limfocyty zastępują normalną śluzówkę. Wyrostek = „migdałek brzucha" — funkcja immunologiczna (kwestionowana). Klucz C poprawnie. Klinika: appendicitis — najczęściej z niedrożności światła przez fekalit lub hipertrofię grudek chłonnych.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-765','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q766 → HIST-11-037 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-037','HIST-11',
+'Jaki wpływ mają katecholaminy na receptory adrenergiczne beta?',
+'[{"id":"a","text":"Skurcz tętnic"},{"id":"b","text":"Zwiększenie akcji/przewodnictwa serca"},{"id":"c","text":"Rozkurcz tętnic/oskrzeli"},{"id":"d","text":"A i B"},{"id":"e","text":"B i C"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] **Receptory β-adrenergiczne** sprzężone z Gs → cAMP. Podtypy: **β1 (serce, JGA nerek)** — chronotropizm+, dromotropizm+, inotropizm+, batmotropizm+; wydzielanie reniny → RAA → ↑RR. **β2 (oskrzela, naczynia mięśni szkieletowych, macica, wątroba)** — **rozkurcz oskrzeli**, rozkurcz naczyń mięśni szkieletowych, rozkurcz macicy, glikogenoliza (↑glukoza), lipoliza. **β3 (adipocyty brunatne)** — termogeneza, lipoliza. A (skurcz tętnic) — efekt **α1** (fenylefryna) — FAŁSZ dla β. Klucz E (B+C): β1 zwiększa akcję/przewodnictwo serca, β2 rozkurcza oskrzela i tętnice — poprawnie. Flaga: pytanie łączy efekty β1 i β2 pod jednym hasłem „receptory beta" — niejednoznaczność, klucz E zachowany. Patrz Q728 (HIST-11-034) — powtórka tego mechanizmu.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-766','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q767 → HIST-16-036 (T6=Skóra → HIST-16)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-036','HIST-16',
+'Nabłonek przewodu wyprowadzającego małego gruczołu potowego to:',
+'[{"id":"a","text":"Nabłonek dwuwarstwowy sześcienny"},{"id":"b","text":"Nabłonek jednowarstwowy płaski"},{"id":"c","text":"Nabłonek wielowarstwowy płaski rogowaciejący"},{"id":"d","text":"Nabłonek przejściowy"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Gruczoły potowe ekrynowe (małe)** — rozsiane po całej skórze (najwięcej na dłoniach, podeszwach, czole), wydzielają pot merokrynowo (woda, NaCl, mocznik), termoregulacja. Dwie części: **CZĘŚĆ WYDZIELNICZA (kłębkowa)** — w skórze właściwej/tkance podskórnej, nabłonek **jednowarstwowy walcowaty/sześcienny** z komórkami jasnymi (sekrecja wody i elektrolitów), ciemnymi (śluz, glikoproteiny) i mioepitelialnymi (skurcz przy wydzielaniu); **PRZEWÓD WYPROWADZAJĄCY** — biegnie spiralnie przez skórę właściwą i naskórek (w naskórku = akrosyringium — bez własnej ściany), **nabłonek DWUWARSTWOWY SZEŚCIENNY** (warstwa podstawna + powierzchowna) — reabsorbuje Na i Cl (pot hipotoniczny; przy mukowiscydozie CFTR → pot słony — test potu). **Gruczoły apokrynowe** — przewody wielowarstwowe sześcienne, uchodzą do mieszka włosowego. Klucz A poprawnie dla przewodu wyprowadzającego ekrynowego.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-767','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q768 → HIST-20-041 (T20=Zmysły)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-20-041','HIST-20',
+'Gruczoł łzowy jest gruczołem:',
+'[{"id":"a","text":"Złożonym"},{"id":"b","text":"Rozgałęzionym"},{"id":"c","text":"Cewkowo-pęcherzykowym o budowie zrazikowej"},{"id":"d","text":"A i C"},{"id":"e","text":"A, B i C"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] **Gruczoł łzowy (glandula lacrimalis)** — surowiczy gruczoł zewnątrzwydzielniczy, w dole gruczołu łzowego (kąt górno-boczny oczodołu), dwa płaty (oczodołowy i powiekowy). Klasyfikacja morfologiczna: **1) ZŁOŻONY** — rozgałęzione przewody wyprowadzające (10–12 przewodów uchodzi w spojówce powieki górnej); **2) ROZGAŁĘZIONY** — odcinki wydzielnicze rozgałęzione; **3) CEWKOWO-PĘCHERZYKOWY (tubulo-acinar)** — odcinki wydzielnicze mają kształt mieszany cewki i pęcherzyka; **4) ZRAZIKOWY** — przegrody łącznotkankowe dzielą na płaty i zraziki. Komórki wydzielnicze surowicze — wydzielają łzy (woda, elektrolity, **lizozym**, laktoferryna, **IgA wydzielnicza**, mucyny). Klucz autora E (A+B+C poprawne). Flaga: opcja D (A+C) też do obrony — „rozgałęziony" jako synonim „złożonego". Klucz E zachowany. Klinika: **zespół Sjögrena** — autoimmunologiczne niszczenie gruczołów łzowych i ślinianek (suchość oczu i ust, xerophthalmia, xerostomia).$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-768','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q769 → HIST-16-037 (T6=Skóra → HIST-16)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-037','HIST-16',
+'Jakim nabłonkiem wyścielony jest przewód wyprowadzający gruczołu mlekowego?',
+'[{"id":"a","text":"Jednowarstwowym sześciennym"},{"id":"b","text":"Jednowarstwowym walcowatym"},{"id":"c","text":"Dwuwarstwowym walcowatym"},{"id":"d","text":"Wielowarstwowym płaskim rogowaciejącym"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'c',
+$E$[FLAGA MERYTORYCZNA] **Gruczoł mlekowy — system przewodów**: pęcherzyk (alveolus) → przewodzik wewnątrzzrazikowy (ductus intralobularis) → przewód międzyzrazikowy (ductus interlobularis) → przewód płatowy (lactiferous duct) → zatoka mleczna (sinus lactiferous) → ujście na brodawce sutkowej (15–20 ujść). **Nabłonki**: pęcherzyk — jednowarstwowy sześcienny (laktacja) → płaski (spoczynek), + komórki mioepitelialne (oksytocyna → wyrzut mleka); drobne przewodziki wewnątrzzrazikowe — jednowarstwowy sześcienny; **PRZEWODY MIĘDZY- I ŚRÓDZRAZIKOWE ORAZ MLECZNE (lactiferous ducts)** — **DWUWARSTWOWY SZEŚCIENNY/WALCOWATY** (warstwa podstawna + powierzchowna); zatoka mleczna — dwuwarstwowy walcowaty; okolice brodawki — wielowarstwowy płaski rogowaciejący (skóra brodawki). Klucz C (dwuwarstwowy walcowaty) dla głównych przewodów mlecznych — poprawnie. Flaga: odpowiedź zależy od poziomu systemu przewodów — klucz C zachowany.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-769','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q770 → HIST-15-051 (T15=Oddechowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-051','HIST-15',
+'W błonie śluzowej nosa występują następujące gruczoły:',
+'[{"id":"a","text":"Przedsionek — łojowe i potowe"},{"id":"b","text":"Okolica oddechowa — gruczoły cewkowo-pęcherzykowe"},{"id":"c","text":"Okolica węchowa — gruczoły surowicze Bowmana"},{"id":"d","text":"A, B i C"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'d',
+$E$**Jama nosowa — trzy okolice histologicznie**: **1) PRZEDSIONEK (vestibulum nasi)** — nabłonek wielowarstwowy płaski rogowaciejący + włosy (vibrissae) + **gruczoły łojowe i potowe** (jak skóra; A prawda); **2) OKOLICA ODDECHOWA (regio respiratoria)** — większość powierzchni, nabłonek wielorzędowy walcowaty migawkowy z kubkowymi; blaszka właściwa: **gruczoły mieszane (surowiczo-śluzowe) cewkowo-pęcherzykowe** (B prawda); bogato unaczyniona — sploty żylne w małżowinach (klimatyzacja — ogrzewanie i nawilżanie powietrza); **3) OKOLICA WĘCHOWA (regio olfactoria)** — sklepienie jamy nosowej, nabłonek węchowy (neurony węchowe pierwotne, komórki podporowe, bazalne); blaszka właściwa: **GRUCZOŁY BOWMANA — surowicze cewkowo-pęcherzykowe** — wydzielają płyn rozpuszczający substancje zapachowe, zawiera białka transportujące zapach OBP (C prawda). A+B+C prawdziwe → D. Klucz D jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-770','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q771 → HIST-18-078 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-078','HIST-18',
+'Komórki C tarczycy parafolikularne:',
+'[{"id":"a","text":"Występują tylko w ścianie pęcherzyków"},{"id":"b","text":"Występują w ścianie pęcherzyków i poza nią"},{"id":"c","text":"Nie występują w ścianie pęcherzyków"},{"id":"d","text":"Brak w PDF"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'b',
+$E$**Komórki C (parafolikularne)** tarczycy — ~0.1% komórek, odrębne od tyreocytów. Pochodzenie: **grzebień nerwowy** — neuralna geneza, część układu **APUD/DNES** (diffuse neuroendocrine system); migrują z **5. kieszonki gardłowej (ciałko ostatnie)** do tarczycy. Lokalizacja: **W ŚCIANIE PĘCHERZYKÓW** — wbudowane między tyreocyty w nabłonku pęcherzykowym, ale **NIE STYKAJĄ się ze światłem pęcherzyka** (oddziela cienka cytoplazma tyreocytów lub błona podstawna); **POZA PĘCHERZYKAMI** — w przestrzeni międzypęcherzykowej (tkanka łączna). Stąd B — obie lokalizacje. **Funkcja**: wydzielają **KALCYTONINĘ (CT)** — peptyd 32 aa, hormon hipokalcemiczny: hamowanie **osteoklastów** (↓resorpcja kostna), ↑wydalanie Ca²⁺ i fosforanu z moczem. Klucz B poprawnie. Klinika: **rak rdzeniasty tarczycy (MTC)** — z komórek C; sporadyczny lub w **MEN 2A/2B** (mutacja RET); marker: kalcytonina; IHC: kalcytonina, chromogranina A, synaptofizyna.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-771','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- ============================================================
+-- UPDATE question_count — uruchamiaj PO wgraniu Parts A i B
+-- (tylko tematy, które dostały nowe pytania w batchu e2018-1)
+-- ============================================================
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-01' AND is_active=true) WHERE id='HIST-01';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-02' AND is_active=true) WHERE id='HIST-02';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-03' AND is_active=true) WHERE id='HIST-03';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-04' AND is_active=true) WHERE id='HIST-04';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-07' AND is_active=true) WHERE id='HIST-07';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-08' AND is_active=true) WHERE id='HIST-08';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-09' AND is_active=true) WHERE id='HIST-09';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-10' AND is_active=true) WHERE id='HIST-10';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-11' AND is_active=true) WHERE id='HIST-11';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-12' AND is_active=true) WHERE id='HIST-12';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-13' AND is_active=true) WHERE id='HIST-13';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-14' AND is_active=true) WHERE id='HIST-14';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-15' AND is_active=true) WHERE id='HIST-15';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-16' AND is_active=true) WHERE id='HIST-16';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-18' AND is_active=true) WHERE id='HIST-18';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-19' AND is_active=true) WHERE id='HIST-19';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-20' AND is_active=true) WHERE id='HIST-20';
+UPDATE topics SET question_count=(SELECT COUNT(*) FROM questions WHERE topic_id='HIST-21' AND is_active=true) WHERE id='HIST-21';

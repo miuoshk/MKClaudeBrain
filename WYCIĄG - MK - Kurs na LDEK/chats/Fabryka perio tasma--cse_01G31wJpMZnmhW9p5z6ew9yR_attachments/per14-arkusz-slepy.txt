@@ -1,0 +1,273 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER14-001
+
+Pacjent z brakiem skrzydłowym w żuchwie przeszedł zabieg regeneracyjny kieszonki kostnej i planowane jest u niego uzupełnienie ruchome. Leczenie protetyczne można u niego wdrożyć po upływie:
+
+A. 2 tygodni
+B. 6 tygodni
+C. 3 miesięcy
+D. 6 miesięcy
+E. 12 miesięcy
+
+### PER14-002
+
+Maksymalny zasięg opracowania stopnia korony protetycznej w głąb szczeliny dziąsłowej, przy którym nie dochodzi do naruszenia szerokości biologicznej, wynosi:
+
+A. 0,25 mm
+B. 0,5 mm
+C. 1,0 mm
+D. 1,5 mm
+E. 2,0 mm
+
+### PER14-003
+
+Wskaż prawidłowe stwierdzenie dotyczące urazu tkanek przyzębia towarzyszącego wykonaniu korony poddziąsłowej:
+
+A. Uraz jest następstwem poddziąsłowego położenia brzegu korony, a preparacja filaru pozostaje dla przyczepu obojętna
+B. Uraz wynika bardziej z preparacji filaru i procedur rejestracji brzegu niż z poddziąsłowego położenia korony
+C. Uraz powstaje głównie podczas cementowania korony ostatecznej, gdy nadmiar cementu pozostaje w szczelinie dziąsłowej
+D. Uraz zależy od materiału licującego koronę, ponieważ porcelana sprzyja odkładaniu płytki bardziej niż metal, a jej szorstkość drażni dziąsło brzeżne przez cały okres użytkowania uzupełnienia
+E. Uraz przypisuje się czasowi użytkowania uzupełnienia tymczasowego, a nie preparacji filaru
+
+### PER14-004
+
+Oceń poprawność stwierdzeń dotyczących zasad wykonywania koron protetycznych u pacjenta z chorobą przyzębia:
+
+1) Z punktu widzenia ochrony tkanek przyzębia najkorzystniejsze są korony poddziąsłowe.
+2) Wskazaniem do preparacji poddziąsłowej jest konieczność objęcia granicy wypełnienia lub połączenia tkanek zęba z wkładem koronowo-korzeniowym.
+3) Punkty styczne odbudowy umieszcza się bliżej brzegu dziąsłowego, aby chronić brodawkę dziąsłową.
+4) Szerokość biologiczną tworzą przyczep nabłonkowy i włókna ozębnej leżące poniżej brzegu wyrostka zębodołowego.
+5) Rodzaj stopnia preparacji dobiera się do powierzchni zęba oraz do typu wykonywanej korony.
+
+A. 4 i 5
+B. 1, 2 i 3
+C. 2 i 5
+D. tylko 5
+E. 3 i 5
+
+### PER14-005
+
+Odkładanie się płytki protez na powierzchniach stałych uzupełnień pozostających w kontakcie z dziąsłem:
+
+A. jest obfitsze na metalu niż na porcelanie i cyrkonie
+B. jest obfitsze na cyrkonie niż na metalu i porcelanie
+C. jest obfitsze na porcelanie niż na metalu i cyrkonie
+D. pozostaje jednakowe dla metalu, porcelany i cyrkonu
+E. zależy od rodzaju cementu mocującego, a nie od materiału korony
+
+### PER14-006
+
+Który kształt przęsła mostu zapewnia najlepsze warunki higieniczne w odcinku bocznym żuchwy:
+
+A. nakładka stykająca się z błoną śluzową całą powierzchnią
+B. zmodyfikowana nakładka o punktowym kontakcie z wyrostkiem
+C. przęsło siodełkowate obejmujące szczyt i obie powierzchnie wyrostka zębodołowego, dające szeroki kontakt z błoną śluzową
+D. przęsło o wąskim przekroju, ściśle przylegające do wyrostka
+E. przęsło wiszące, pozbawione kontaktu z błoną śluzową
+
+### PER14-007
+
+Oceń poprawność stwierdzeń dotyczących warunków tkankowych wokół wszczepu śródkostnego:
+
+1) Optymalna wysokość warstwy tkanek miękkich ponad granicą kości wynosi około 2 mm.
+2) Odległość między wszczepem a zębem własnym potrzebna dla wykształcenia brodawki wynosi 1,5-2,0 mm.
+3) Pozostawione resztki cementu są problemem nadbudów przykręcanych w takim samym stopniu jak cementowanych.
+4) Zmniejszenie warstwy tkanek miękkich ponad granicą kości może skutkować resorpcją kostną w fazie wgajania wszczepu.
+5) Włókna kolagenowe wokół wszczepu tworzą wobec penetracji substancji z jamy ustnej barierę skuteczniejszą niż nabłonek zębów.
+
+A. tylko 2
+B. 1, 2 i 5
+C. 3 i 5
+D. 1, 2 i 4
+E. 2, 4 i 5
+
+### PER14-008
+
+Oceń poprawność stwierdzeń dotyczących protez ruchomych u pacjenta z chorobą przyzębia:
+
+1) Tworzywo akrylowe protez częściowych osiadających jest nienasiąkliwe, co ogranicza przyleganie płytki protez.
+2) Pod płytą protezy osiadającej dochodzi do obniżenia temperatury i zwiększonego dopływu tlenu do błony śluzowej.
+3) W protezach częściowych osiadających obciążenie przenoszone jest na błonę śluzową podłoża przez płytę protezy.
+4) U pacjentów użytkujących protezy częściowe osiadające obserwuje się zwiększoną częstość próchnicy i zapalenia przyzębia.
+5) Wykonanie protezy szkieletowej zamyka pacjentowi drogę do późniejszego postępowania implantoprotetycznego.
+
+A. 3 i 5
+B. 1 i 4
+C. 1, 3 i 5
+D. 3 i 4
+E. 1, 2, 3 i 4
+
+### PER14-009
+
+Który z wymienionych objawów nie jest następstwem przeciążenia zwarciowego zębów i uzupełnień protetycznych:
+
+A. poszerzenie szpary ozębnej z towarzyszącą migracją zębów i resorpcją korzeni
+B. wyczuwalna wibracja zęba podczas zwarcia, czyli fremitus
+C. ubytki klinowe i nadmierne starcie powierzchni żujących
+D. postępująca ruchomość zębów o charakterze adaptacyjnym
+E. pigmentacja dziąsła jonami metalu wokół korony złożonej
+
+### PER14-010
+
+Oceń poprawność stwierdzeń dotyczących postępowania protetycznego w fazie korekcyjnej leczenia periodontologicznego:
+
+1) Zabiegi chirurgiczne w obrębie plastyki dziąsła lub poziomych ubytków kości wymagają wcześniejszej korekty zwarcia statycznego i dynamicznego.
+2) Szyna Essex opiera się na błonie śluzowej bezzębnego odcinka wyrostka i pokrywa podłoże protetyczne.
+3) Przy pionowym ubytku kości i planowanej regeneracji zaleca się szynę relaksacyjną obejmującą dziąsło brzeżne i wyrostek zębodołowy.
+4) Uzupełnienia tymczasowe przygotowywane przed zabiegiem chirurgicznym powinny mieć stopień poddziąsłowy.
+5) Uzupełnienia tymczasowe zakładane przed zabiegiem mają stabilizować zęby i umożliwiać kontrolę przyzębia w trakcie gojenia.
+
+A. 1 i 5
+B. 2 i 5
+C. 1, 4 i 5
+D. tylko 3
+E. 1 i 3
+
+### PER14-011
+
+Który warunek musi spełniać stop zastosowany w nowym uzupełnieniu u pacjenta z licznymi wypełnieniami amalgamatowymi:
+
+A. potencjał elektrochemiczny wyższy od amalgamatu o co najmniej jeden rząd wielkości
+B. zawartość metali szlachetnych przekraczająca połowę masy stopu
+C. przynależność do stopów złota, które jako metale szlachetne nie ulegają korozji w jamie ustnej
+D. odporność na polerowanie zachowująca gładkość powierzchni dośluzówkowej
+E. położenie blisko amalgamatu w szeregu napięciowym
+
+### PER14-012
+
+Pacjentce z cienkim fenotypem dziąsła przed pobraniem wycisku precyzyjnego zakładana jest nić retrakcyjna. Średnicę nici dobiera się na podstawie:
+
+A. głębokości sondowania szczeliny dziąsłowej przy preparowanym zębie
+B. szerokości dziąsła związanego wokół preparowanego zęba filarowego
+C. grubości tkanek miękkich ponad brzegiem kości wyrostka zębodołowego
+D. wysokości korony klinicznej zęba filarowego po opracowaniu stopnia
+E. zasięgu opracowania stopnia w głąb szczeliny dziąsłowej filaru
+
+### PER14-013
+
+Przyczyną lepszych wyników kontroli stanu przyzębia przy uzupełnieniach wykonanych techniką CAD/CAM jest szczelność brzeżna rzędu:
+
+A. 10-20 µm
+B. 25-35 µm
+C. 40-45 µm
+D. 50-60 µm
+E. 90-100 µm
+
+### PER14-014
+
+Zmianą, która nie występuje w błonie śluzowej podłoża pod płytą protezy częściowej osiadającej, jest:
+
+A. zmniejszenie grubości nabłonka wyściełającego podłoże protetyczne
+B. naciek z komórek zapalnych, plazmatycznych i limfocytów
+C. wzrost grubości nabłonka z wyraźną warstwą rogową na podłożu
+D. rumień zapalny błony śluzowej z uczuciem pieczenia
+E. odleżyny, przerosty i nadżerki błony śluzowej podłoża, powstające przy nieprawidłowym ukształtowaniu pobrzeża płyty
+
+### PER14-015
+
+Oceń poprawność stwierdzeń dotyczących wykonywania mostów u pacjenta z chorobą przyzębia:
+
+1) Prawo Ante'a wymaga, aby powierzchnia korzeni zębów filarowych była mniejsza od powierzchni zębów odtwarzanych.
+2) U pacjentów z chorobą przyzębia stosuje się prowadzenie grupowe z włączeniem zębów przedtrzonowych.
+3) Na powierzchni dośluzówkowej przęsła należy unikać łączenia metalu z porcelaną.
+4) Między przęsłem mostu a filarami pozostawia się przestrzeń chroniącą brodawki dziąsłowe.
+5) Kontakty mediotruzyjne są pożądane, ponieważ rozkładają obciążenie filarów mostu.
+
+A. 1, 2, 3, 4 i 5
+B. 2, 3 i 4
+C. 1, 2 i 5
+D. tylko 4
+E. 1, 2 i 3
+
+### PER14-016
+
+Odległość między sąsiadującymi wszczepami śródkostnymi, wymagana dla wykształcenia brodawki dziąsłowej, wynosi:
+
+A. 1,0 mm
+B. 1,5 mm
+C. 3,0 mm
+D. 4,5 mm
+E. 6,0 mm
+
+### PER14-017
+
+Oceń poprawność stwierdzeń dotyczących kontroli pacjenta protetycznego w fazie podtrzymującej leczenia periodontologicznego:
+
+1) Podczas wizyt kontrolnych mierzy się głębokość sondowania zarówno wokół zębów własnych, jak i wokół wszczepów.
+2) Fremitus to wyczuwalne przemieszczenie zęba stwierdzane podczas sondowania kieszonki przyzębnej.
+3) W tej fazie kontroluje się różnicę między relacją centralną a maksymalnym zaguzkowaniem zębów.
+4) Uczulenie na materiał uzupełnienia zalicza się do stanów chorobowych wywołanych odkładaniem biofilmu.
+5) Zaleganie cementu po osadzeniu uzupełnienia stanowi retencję dla płytki nazębnej i wymaga usunięcia.
+
+A. 1, 2 i 5
+B. 1, 3 i 5
+C. 2, 4 i 5
+D. 1 i 3
+E. 1, 2, 3 i 5
+
+### PER14-018
+
+Pacjentowi po plastyce dziąsła w odcinku przednim założono tymczasowe korony zblokowane stabilizujące zęby. Długoczasowe uzupełnienia protetyczne można u niego wykonać dopiero po upływie:
+
+A. 2-3 tygodni
+B. 6-8 tygodni
+C. 2-3 miesięcy
+D. 3-4 miesięcy
+E. 4-6 miesięcy
+
+### PER14-019
+
+Oceń poprawność stwierdzeń dotyczących uzupełnień tymczasowych i przygotowania pola preparacji:
+
+1) Uzupełnienia tymczasowe z tworzywa akrylowego pozostają obojętne dla przyzębia, dlatego zaleca się ich długie stosowanie.
+2) Nadmiar cementu czasowego pozostawiony w szczelinie dziąsłowej poprawia uszczelnienie brzegu uzupełnienia.
+3) Siła zakładania nici retrakcyjnej powinna przewyższać nacisk stosowany podczas sondowania.
+4) Uzupełnienie tymczasowe musi dokładnie obejmować granicę preparacji filaru.
+5) Kontur uzupełnienia czasowego odgrywa ważną rolę w formowaniu brodawki dziąsłowej wokół wszczepu.
+
+A. 4 i 5
+B. 2 i 4
+C. tylko 5
+D. 1 i 2
+E. 1, 3, 4 i 5
+
+### PER14-020
+
+Wskaż prawidłowe stwierdzenie dotyczące tkanek otaczających wszczep śródkostny:
+
+A. Wszczep przenosi siły na kość za pośrednictwem włókien ozębnej, dzięki czemu amortyzuje obciążenie podobnie jak ząb własny
+B. Włókna kolagenowe wokół wszczepu wnikają prostopadle w jego powierzchnię, tworząc barierę szczelniejszą niż przyczep nabłonkowy zęba
+C. Wszczep nie ma aparatu zawieszeniowego, a otaczające go włókna kolagenowe układają się kołowo i słabiej chronią przed penetracją drobnoustrojów
+D. Wszczep zespala się z kością dopiero po wytworzeniu wokół niego warstwy tkanki łącznej o unaczynieniu bogatszym niż w dziąśle zęba własnego, co czyni z niej barierę równorzędną przyczepowi nabłonkowemu
+E. Wszczep otoczony jest dziąsłem związanym o unaczynieniu obfitszym niż wokół zęba, co hamuje rozwój zapalenia

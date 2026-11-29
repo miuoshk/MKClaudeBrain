@@ -1,0 +1,391 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER02-001
+
+Oceń poprawność stwierdzeń dotyczących początkowej fazy zapalenia dziąseł:
+
+1) Faza ta daje już uchwytne objawy kliniczne w postaci krwawienia dziąsłowego po zgłębnikowaniu.
+2) Bakteryjne lipopolisacharydy aktywują drogę alternatywną dopełniacza, prowadząc do powstania składników C3a i C5a.
+3) Głównym czynnikiem chemotaktycznym uwalnianym przez keratynocyty nabłonka łączącego jest leukotrien B4.
+4) Pierwsze zmiany destrukcyjne w tkance łącznej dziąsła wywołują enzymy lizosomalne uwalniane przez limfocyty T.
+5) Zewnątrzkomórkowe pułapki neutrofilowe wydzielane do płynu dziąsłowego mają właściwości bakteriobójcze.
+
+A. 1 i 5
+B. tylko 5
+C. 2 i 4
+D. 2 i 5
+E. 2, 3, 4 i 5
+
+### PER02-002
+
+Pacjent z klinicznie zdrowym przyzębiem na potrzeby obserwacji zaprzestaje wszelkich zabiegów higienicznych na 21 dni. Równolegle prowadzone badanie płytki wykaże w tym czasie przesunięcie jej składu w kierunku:
+
+A. Gram-ujemnych pałeczek, bakterii nitkowatych i krętków
+B. Gram-dodatnich ziarniaków i pałeczek beztlenowych
+C. Gram-ujemnych ziarniaków i grzybów drożdżopodobnych
+D. Gram-dodatnich pałeczek i bakterii nitkowatych
+E. Gram-dodatnich ziarniaków, pałeczek i bakterii nitkowatych przy zaniku krętków
+
+### PER02-003
+
+Wskaż prawidłowe powiązanie rodzaju kamienia nazębnego z jego dominującym minerałem i źródłem wytrącanych soli:
+
+A. kamień poddziąsłowy, bruszyt, sole mineralne śliny
+B. kamień naddziąsłowy, bruszyt, sole mineralne śliny
+C. kamień naddziąsłowy, ortofosforan wapnia β, sole mineralne śliny
+D. kamień poddziąsłowy, hydroksyapatyt, sole surowicze wysięku zapalnego
+E. kamień poddziąsłowy, ortofosforan wapnia β, sole mineralne śliny precypitujące na cemencie korzeniowym
+
+### PER02-004
+
+Wczesne stadium zapalenia dziąseł, z krwawieniem po zgłębnikowaniu, zaczerwienieniem i obrzękiem dziąsła, rozwija się po akumulacji płytki nazębnej:
+
+A. po 6–12 godzinach, jeszcze bez nacieku komórkowego
+B. po 1–2 dniach, wraz z pojawieniem się przesięku
+C. po 2–4 dniach, w stadium jeszcze subklinicznym
+D. po 3–4 dniach, wraz z dominacją komórek plazmatycznych i limfocytów B w nacieku
+E. po 4–7 dniach, wraz z narastaniem liczby limfocytów T i makrofagów
+
+### PER02-005
+
+Wskaż prawidłowe powiązanie enzymu lub białka z jego rolą w metabolizmie tkanki łącznej przyzębia:
+
+A. TIMP 1–4, naturalny inhibitor metaloproteinaz w płynach ustrojowych
+B. makroglobulina α-2, tkankowy inhibitor metaloproteinaz macierzy
+C. MMP-20, kolagenaza-2 neutrofilów i marker miejscowej aktywności choroby przyzębia
+D. MMP-9, kolagenaza-3 wydzielana przez fibroblasty i keratynocyty
+E. MMP-8, kolagenaza-2 wydzielana przez neutrofile, marker choroby przyzębia
+
+### PER02-006
+
+Oceń poprawność stwierdzeń dotyczących resorpcji kości wyrostka zębodołowego w zapaleniu przyzębia:
+
+1) RANKL po połączeniu z receptorem RANK na preosteoklastach promuje ich proliferację i różnicowanie.
+2) Osteoprotegeryna działa jako rozpuszczalny receptor wabikowy wiążący RANKL.
+3) RANKL należy do rodziny interleukiny 1.
+4) Limfocyty Th17 należą do komórek pobudzających osteoklasty do resorpcji kostnej.
+5) Resorpcja kości zachodzi na drodze pośredniej stymulacji mechanizmu RANK–RANKL, a osteoklasty nie są pobudzane przez sygnaling zapalny wprost.
+
+A. tylko 5
+B. 1 i 4
+C. 1, 2 i 4
+D. 1, 4 i 5
+E. 1, 3 i 4
+
+### PER02-007
+
+Oceń poprawność stwierdzeń dotyczących zmian histopatologicznych w zapaleniu przyzębia:
+
+1) Zmiany komórkowe różnią się tu zasadniczo od obserwowanych w ustabilizowanym zapaleniu dziąseł.
+2) Kieszonka przyzębna powstaje przez oddzielenie przyczepu nabłonkowego od szkliwa bez utraty przyczepu łącznotkankowego.
+3) Nabłonek kieszonki, zachowując zdolność do proliferacji bocznej, przesuwa się dowierzchołkowo po powierzchni cementu korzeniowego.
+4) Fibroblasty pobudzane cytokinami prozapalnymi wydzielają metaloproteinazy niszczące włókna kolagenowe także w ozębnej.
+5) Utrata przyczepu łącznotkankowego jest bezpośrednim wynikiem enzymatycznego działania bakterii kieszonki.
+
+A. 2 i 3
+B. 2, 3, 4 i 5
+C. 3 i 4
+D. tylko 5
+E. 1 i 3
+
+### PER02-008
+
+Pacjentka z kieszonkami przyzębnymi o głębokości 6 mm i radiologicznie potwierdzoną utratą kości wyrostka zębodołowego pyta o przyczynę obniżenia się przyczepu. Bezpośrednią przyczyną utraty przyczepu łącznotkankowego jest:
+
+A. proteolityczne działanie kolagenaz bakteryjnych na włókna kolagenowe ozębnej
+B. odpowiedź immunologiczno-zapalna gospodarza niszcząca tkankę łączną przyczepu
+C. bezpośrednie wnikanie periopatogenów do cementu korzeniowego i jego demineralizacja
+D. mechaniczne rozwarstwienie przyczepu nabłonkowego przez masę biofilmu poddziąsłowego
+E. resorpcja kości wyrostka zębodołowego wyprzedzająca destrukcję włókien ozębnej i przyczepu łącznotkankowego
+
+### PER02-009
+
+Które zestawienie stadium periodontopatii z dominującą populacją komórek nacieku zapalnego tkanki łącznej dziąsła jest prawidłowe:
+
+A. początkowe zapalenie dziąseł, komórki plazmatyczne i limfocyty B
+B. wczesne zapalenie dziąseł, komórki plazmatyczne przewyższające liczebnie limfocyty T
+C. ustabilizowane zapalenie dziąseł, makrofagi i komórki dendrytyczne prezentujące antygen bakteryjny
+D. zapalenie przyzębia, limfocyty cytotoksyczne stanowiące około 60% nacieku
+E. wczesne zapalenie dziąseł, limfocyty T w proporcji CD4/CD8 2:1
+
+### PER02-010
+
+Oceń poprawność stwierdzeń dotyczących powstawania i organizacji biofilmu bakteryjnego:
+
+1) Mikrokolonie bakteryjne stanowią 15–20% objętości biofilmu, a resztę tworzy macierz polimerowa.
+2) Pierwszymi kolonizatorami osłonki nabytej są krętki i pałeczki Gram-ujemne.
+3) Po przekroczeniu progowego stężenia autoinduktorów dochodzi do skoordynowanej zmiany ekspresji genów w bakteriach wspólnoty.
+4) Nieodwracalne połączenie pierwszych kolonizatorów z osłonką nabytą zapewniają siły elektrostatyczne van der Waalsa.
+5) Horyzontalny transfer genów nasila chorobotwórczość biofilmu przez powstawanie oporności na antybiotyki.
+
+A. 1, 3 i 5
+B. 4 i 5
+C. 1, 2 i 3
+D. 1, 4 i 5
+E. tylko 5
+
+### PER02-011
+
+Oceń poprawność stwierdzeń dotyczących hipotez bakteryjnej patogenezy periodontopatii:
+
+1) Teoria nieswoistej płytki nazębnej tłumaczy powstawanie zapalenia przyzębia, lecz nie zapalenia dziąseł.
+2) Teoria swoistej płytki nazębnej zakłada egzogenność zakażenia i równą podatność osobniczą.
+3) Hipoteza ekologicznej płytki dopuszcza obecność periopatogenów w kieszonkach także w zdrowym przyzębiu.
+4) W modelu IMPEDE czynnikiem przejścia od mikrobiomu eubiotycznego do dysbiotycznego jest zapalenie.
+5) Teoria kluczowego patogenu wymaga wysokiej liczebności periopatogenu w biofilmie dla wywołania dysbiozy.
+
+A. 2, 3, 4 i 5
+B. tylko 1
+C. 1, 2 i 4
+D. 2, 3 i 4
+E. 2, 4 i 5
+
+### PER02-012
+
+Oceń poprawność stwierdzeń dotyczących czynników wirulencji periopatogenów:
+
+1) Gingipainy Porphyromonas gingivalis są arginino- i lizynoproteazami cysteinowymi degradującymi immunoglobuliny oraz składniki dopełniacza.
+2) Markerem wirulencji Aggregatibacter actinomycetemcomitans jest wydzielanie dentylizyn niszczących tkankę łączną.
+3) Porphyromonas gingivalis nasila biosyntezę IL-8, wzmagając chemotaksję neutrofilów do kieszonki.
+4) Białka błonowe RagA i RagB Porphyromonas gingivalis mogą się wiązać z podatnością na antybiotykooporność.
+5) Miropina Tannerella forsythia nasila degranulację neutrofilów w kieszonce przyzębnej.
+
+A. 1, 4 i 5
+B. 1 i 4
+C. 1, 2, 3 i 4
+D. 4 i 5
+E. 1 i 2
+
+### PER02-013
+
+Wskaż prawidłową kolejność etapów poprzedzających powstanie dojrzałego biofilmu na powierzchni zęba:
+
+A. osłonka nabyta, odwracalne przyleganie, adhezja, koagregacja
+B. osłonka nabyta, adhezja, odwracalne przyleganie, koagregacja
+C. odwracalne przyleganie, osłonka nabyta, koagregacja, adhezja
+D. adhezja, osłonka nabyta, odwracalne przyleganie, koagregacja
+E. osłonka nabyta, odwracalne przyleganie, koagregacja, adhezja
+
+### PER02-014
+
+Pacjent w wieku 19 lat ma szybko postępującą utratę przyczepu i kości przy niewielkiej ilości płytki, a w biofilmie poddziąsłowym stwierdzono szczep JP2 Aggregatibacter actinomycetemcomitans. Za szczególną chorobotwórczość tego szczepu odpowiada:
+
+A. leukotoksyna zabijająca leukocyty na drodze apoptozy
+B. gingipaina degradująca składniki dopełniacza i defensyny
+C. karylizyna rozkładająca TNF i hamująca kaskadę dopełniacza
+D. dentylizyna niszcząca tkankę łączną przyzębia
+E. genotoksyna o działaniu cytoletalnym wobec fibroblastów dziąsłowych
+
+### PER02-015
+
+Wskaż prawidłowe powiązanie hipotezy patogenezy periodontopatii z jej głównym założeniem:
+
+A. hipoteza nieswoistej płytki nazębnej, wzrost jednego lub wielu nabywanych periopatogenów wystarcza do powstania zapalenia przyzębia
+B. hipoteza swoistej płytki nazębnej, wysoka biomasa płytki wystarcza do wywołania periodontopatii
+C. hipoteza ekologicznej płytki, dysbiozę wywołuje periopatogen obecny w małych ilościach
+D. teoria kluczowego patogenu, nieliczny periopatogen dysregulujący odpowiedź zapalną przesuwa mikrobiom ku dysbiozie
+E. koncepcja infekcji oportunistycznej, o wzroście bakterii decyduje presja czynników środowiskowych
+
+### PER02-016
+
+Które zestawienie liczby gatunków prokariotów mikrobiomu jamy ustnej z odsetkiem filotypów niemożliwych do hodowli jest prawidłowe:
+
+A. 275 gatunków i 10% filotypów niehodowlanych
+B. 475 gatunków i 20% filotypów niehodowlanych
+C. 775 gatunków i 30% filotypów niehodowlanych
+D. 975 gatunków i 40% filotypów niehodowlanych
+E. 1275 gatunków i 57% filotypów niehodowlanych
+
+### PER02-017
+
+Wskaż zestaw bakterii tworzących kompleks czerwony biofilmu poddziąsłowego:
+
+A. Porphyromonas gingivalis, Tannerella forsythia i Fusobacterium nucleatum
+B. Porphyromonas gingivalis, Tannerella forsythia i Treponema denticola
+C. Porphyromonas gingivalis, Prevotella intermedia i Treponema denticola
+D. Aggregatibacter actinomycetemcomitans, Tannerella forsythia i Treponema denticola
+E. Porphyromonas endodontalis, Tannerella forsythia i Treponema denticola
+
+### PER02-018
+
+Które z wymienionych nie jest wtórnym czynnikiem sprzyjającym akumulacji biofilmu bakteryjnego:
+
+A. kamień poddziąsłowy na cemencie korzeniowym
+B. przyszyjkowe ubytki próchnicowe
+C. nieprawidłowe wypełnienia klasy II i V
+D. nieprawidłowa higiena jamy ustnej
+E. nieprawidłowe przyczepy wędzidełek warg
+
+### PER02-019
+
+Pacjentka w wieku 14 lat ma uogólnione, szybko postępujące zapalenie przyzębia z rozchwianiem zębów stałych, a poza jamą ustną hiperkeratozę dłoni i stóp oraz nawracające ropne zakażenia skóry. Obraz ten wskazuje na defekt dotyczący:
+
+A. adhezji leukocytów zależnej od integryn β2
+B. przekazywania sygnału przez receptor RANK na powierzchni preosteoklastów
+C. czynności neutrofilów uwarunkowanej mutacją genu katepsyny C
+D. dojrzewania limfocytów Th17 w nacieku zapalnym dziąsła
+E. wytwarzania osteoprotegeryny przez fibroblasty ozębnej
+
+### PER02-020
+
+Wskaż prawidłowe powiązanie subpopulacji limfocytów pomocniczych z wydzielanymi cytokinami i typem wspomaganej odpowiedzi:
+
+A. Th1, IL-4, IL-5 i IL-10, odpowiedź komórkowa
+B. Th2, IL-12 i IFN-γ, odpowiedź humoralna
+C. Th1, IL-12 i IFN-γ, odpowiedź komórkowa
+D. Th2, IL-17 i IL-21, odpowiedź humoralna
+E. Th17, IL-4, IL-10 i IL-13, odpowiedź komórkowa z nasileniem osteoklastogenezy
+
+### PER02-021
+
+Przyczyną silnego sygnału prozapalnego i osteoklastogenetycznego, który pojawia się wraz z napływem limfocytów Th17 do nacieku zapalnego, jest wydzielanie przez nie:
+
+A. IL-4, IL-5 i IL-13 nasilających odpowiedź humoralną
+B. IL-10 i TGF-β hamujących odpowiedź zapalną w ozębnej
+C. IL-12 i IFN-γ aktywujących makrofagi dziąsłowe
+D. IL-17 i IL-21 bez wpływu na wydzielanie metaloproteinaz i prostaglandyny E2
+E. IL-17, TNF-α i RANKL oraz nasilanie wydzielania MMP
+
+### PER02-022
+
+Oceń poprawność stwierdzeń dotyczących regulacji odpowiedzi immunologiczno-zapalnej w przyzębiu:
+
+1) Efektorowym receptorem dla bakterii Gram-ujemnych jest TLR4.
+2) W zdrowym przyzębiu i w pierwszych dwóch fazach zapalenia dziąseł główną rolę komórek prezentujących antygen pełnią komórki dendrytyczne.
+3) Głównymi mediatorami różnicowania limfocytów Th17 są IL-4 i IL-10.
+4) Stymulacja osi podwzgórzowo-przysadkowo-nadnerczowej hamuje odpowiedź Th1 na korzyść Th2.
+5) W zapaleniu przyzębia głównymi komórkami prezentującymi antygen w tkance łącznej stają się limfocyty B powiązane z Th2.
+
+A. żadne z wymienionych
+B. 2, 3, 4 i 5
+C. 1, 2 i 5
+D. 1, 2, 4 i 5
+E. 1, 3, 4 i 5
+
+### PER02-023
+
+Różnica między polimorfizmem pojedynczego nukleotydu a mutacją punktową polega na tym, że polimorfizm:
+
+A. jest allelem sprawczym choroby, a mutacja punktowa tylko czynnikiem ryzyka
+B. występuje w populacji z częstością allelu rzadszego przekraczającą 1%
+C. występuje w populacji z częstością allelu rzadszego poniżej 1%
+D. powstaje przez wstawienie lub wypadnięcie nukleotydu, a nie jego zastąpienie
+E. jest dziedziczony w sposób mendlowski, podczas gdy mutacja punktowa wieloczynnikowo
+
+### PER02-024
+
+Hiperreaktywność neutrofilów krwi obwodowej, opisywana u części pacjentów z zapaleniem przyzębia, przejawia się:
+
+A. nadmiernym, zależnym od receptora FcγR wydzielaniem reaktywnych form tlenu
+B. upośledzoną fagocytozą po stymulacji dopełniaczem receptora FcγR
+C. obniżonym wydzielaniem IL-1 i IL-8 po stymulacji lipopolisacharydem
+D. nadmiernym wydzielaniem cytokin ustępującym po leczeniu periodontologicznym
+E. brakiem odpowiedzi receptorów TLR2 i TLR4 na stymulację lipopolisacharydem Porphyromonas gingivalis
+
+### PER02-025
+
+Oceń poprawność stwierdzeń dotyczących genetycznego podłoża chorób przyzębia:
+
+1) Wpływ genów w zapaleniu przyzębia jest dominujący i ujawnia się niezależnie od czynników środowiskowych.
+2) Zespół Papillona-Lefevre'a dziedziczy się recesywnie i wynika z mutacji w genie katepsyny C.
+3) Odziedziczalność utraty przyczepu przynajmniej 2 mm oszacowano na 59%, a dla zapalenia dziąseł jej nie potwierdzono.
+4) Zapalenie przyzębia dziedziczy się w sposób monogenowy, typu mendlowskiego.
+5) Cechami chorób kompleksowych są powszechność, przewlekłość i wzrost ryzyka wraz z bliskością pokrewieństwa.
+
+A. 2, 3 i 4
+B. 1, 2, 3 i 5
+C. 3 i 5
+D. 1, 2 i 5
+E. 2, 3 i 5
+
+### PER02-026
+
+Oceń poprawność stwierdzeń dotyczących zmian epigenetycznych i badań genomowych w zapaleniu przyzębia:
+
+1) Metylacja dwunukleotydu CpG prowadzi do zahamowania transkrypcji i wyciszenia genu.
+2) Modyfikacja histonu powoduje rozluźnienie chromatyny i nasilenie transkrypcji.
+3) Niekodujące RNA i mikro-RNA regulują transkrypcję i hamują translację.
+4) Do opisanych zmian epigenetycznych należy hipometylacja genu IL-8 w następstwie nikotynizmu.
+5) Badanie asocjacyjne GWAS umożliwia jednoczesną analizę setek tysięcy polimorfizmów rozmieszczonych w całym genomie.
+
+A. 2, 3, 4 i 5
+B. 1 i 3
+C. 1, 2 i 4
+D. 1, 3, 4 i 5
+E. 1, 2, 3 i 5
+
+### PER02-027
+
+Wskaż zależność, która nie odpowiada współczesnemu modelowi wieloczynnikowej patogenezy zapalenia przyzębia:
+
+A. presja niekontrolowanego zapalenia wywołuje zmiany strukturalne i funkcjonalne biofilmu
+B. przejście zapalenia dziąseł w zapalenie przyzębia wymaga zmiany odpowiedzi gospodarza na nadmierną
+C. dysbiotyczny biofilm kieszonki powstaje jako pierwotna przyczyna nadmiernej odpowiedzi zapalnej gospodarza
+D. odpowiedź immunologiczno-zapalna gospodarza jest głównym czynnikiem napędzającym powstanie biofilmu dysbiotycznego
+E. płyn dziąsłowy jako wysięk bogaty w białka promuje rozwój i dojrzewanie biofilmu
+
+### PER02-028
+
+Oceń poprawność stwierdzeń dotyczących biofilmu na powierzchni wszczepów:
+
+1) Biofilm okołowszczepowy cechuje mniejsza bioróżnorodność gatunkowa niż biofilm poddziąsłowy.
+2) We wczesnej kolonizacji powierzchni wszczepu większe znaczenie mają siły elektrostatyczne i wiązanie jonów.
+3) Biofilm okołowszczepowy cechuje większa antybiotykooporność, w szczególności na beta-laktamy.
+4) Ilościowy profil bakteryjny jest najwyższy wokół zdrowych tkanek otaczających wszczep i maleje w kierunku zapalenia okołowszczepowego.
+5) Staphylococcus aureus występuje rzadziej w miejscach z zapaleniem okołowszczepowym niż w zdrowych tkankach wokół wszczepu.
+
+A. 1, 3 i 5
+B. 1, 2 i 3
+C. 1 i 3
+D. 1, 2 i 4
+E. tylko 4
+
+### PER02-029
+
+Przyczyną przejścia stanu zapalnego wokół wszczepu w zapalenie okołowszczepowe z tworzeniem ziarniny jest polaryzacja makrofagów w kierunku subtypu:
+
+A. M1 wydzielającego IL-1, IL-6 i TNF-α
+B. M2 wydzielającego IL-10 i wpływającego na naprawę tkanek
+C. M1 wydzielającego IL-4 i IFN-γ pobudzające fibroblasty
+D. M2 wydzielającego IL-1, IL-6 i TNF-α
+E. M1 wydzielającego IL-10 i TGF-β o działaniu przeciwzapalnym
+
+### PER02-030
+
+Który mechanizm uznaje się obecnie za główny czynnik etiologiczny zapalenia okołowszczepowego:
+
+A. transmisja ślinowa periopatogenów z habitatu zębowego i periodontalnego na powierzchnię osteozintegrowanego wszczepu
+B. przewaga polaryzacji makrofagów w kierunku subtypu M2 hamującego zapalenie
+C. bezpośrednia cytotoksyczność jonów metalu wobec osteoblastów kości wyrostka
+D. utrata osteointegracji poprzedzająca kolonizację bakteryjną szczeliny okołowszczepowej
+E. naruszenie równowagi między reakcją na ciało obce a odpowiedzią zapalno-immunologiczną gospodarza

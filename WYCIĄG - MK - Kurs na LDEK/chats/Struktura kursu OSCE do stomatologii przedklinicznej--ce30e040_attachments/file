@@ -1,0 +1,344 @@
+-- ============================================
+-- KURS NA OSCE — BANK PYTAŃ
+-- Materiałoznawstwo + Podstawy Protetyki I i II
+-- 7 tematów z sylabusa prowadzącej
+-- ============================================
+-- Run AFTER osce-schema-final.sql
+-- ============================================
+
+
+-- ============================================
+-- KNOWLEDGE CARDS
+-- ============================================
+
+-- ─────────────────────────────────────────────
+-- TEMAT 1: Masy wyciskowe
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "Masy wyciskowe — kompendium",
+  "content_md": "## Po co w ogóle masa wyciskowa?\nŻeby przenieść sytuację z jamy ustnej pacjenta do laboratorium. Wycisk → model gipsowy → na nim technik robi uzupełnienie. Masa musi wiernie oddać kształt tkanek.\n\n## Podział mas wyciskowych\n\n**Elastyczne odwracalne:**\n- **Hydrokoloidy odwracalne (agar)** — pod wpływem ciepła stają się płynne, po schłodzeniu żelują. Rzadko stosowane, bo wymagają specjalnych łyżek z chłodzeniem.\n\n**Elastyczne nieodwracalne:**\n- **Alginatowe** — najtańsze, najczęściej stosowane do wycisków orientacyjnych. Składnik czynny: alginian sodu + siarczan wapnia → żel alginianu wapnia. Wady: niska dokładność wymiarowa, skurcz po wyjęciu z ust (trzeba odlać gips w ciągu 10-15 min!), nie nadają się do prac precyzyjnych. Zalety: tanie, łatwe w użyciu, szybkie wiązanie.\n- **Silikonowe kondensacyjne (typ C)** — polikondensacja (uwalnia alkohol etylowy → skurcz!). Masa bazowa + aktywator. Dokładniejsze niż alginian, ale skurcz do 0.5%. Odlać gips w ciągu 30-60 min.\n- **Silikonowe addycyjne (typ A, poliwinylosiloksanowe, PVS)** — poliaddycja (brak produktu ubocznego → praktycznie zerowy skurcz). ZŁOTY STANDARD do prac precyzyjnych (korony, mosty). Stabilne wymiarowo — można odlać nawet po tygodniu. Wada: hydrofobowe (nowsze generacje mają surfaktanty).\n- **Polieterowe** — reakcja otwarcia pierścieni. Bardzo dokładne, hydrofilowe (dobrze pracują w wilgotnym środowisku). Wada: sztywne po związaniu → trudno wyjąć z ust przy podcięciach, droższe.\n\n**Sztywne:**\n- **Gipsowe** — rzadko do wycisków (głównie do modeli). Wycisk gipsowy: bardzo dokładny, ale kruchy, łamie się przy wyjmowaniu → stosowany w bezzębiu (brak podcięć).\n- **Tlenkowo-cynkowo-eugenolowe (ZnO-eugenol)** — wycisk czynnościowy w bezzębiu. Dokładne, ale kruche.\n\n## Akcesoria do mieszania\n- **Alginian:** miarka na proszek + cylinder miarowy na wodę → mieszanie szpatułką w gumowej misce (30-45s)\n- **Silikony C:** szpatułka na szklanej płytce lub bloczku\n- **Silikony A:** pistolet automix z końcówkami mieszającymi (pewność proporcji) lub ręcznie\n- **Polieterowe:** pistolet automix (Pentamix)\n\n## Jak zapamiętać?\nMyśl o tym tak: **alginian = zdjęcie telefonem** (szybkie, niedokładne), **silikon A = lustrzanka z makro** (precyzja, ale drogo), **silikon C = kompakt** (kompromis), **polieter = skaner 3D** (super dokładny, ale ciężki i drogi)."
+}' WHERE id = 'osce-prot-masy';
+
+UPDATE topics SET knowledge_card = '{
+  "title": "Masy wyciskowe — kompendium (materiałoznawstwo)",
+  "content_md": "→ Patrz: karta wiedzy w Stacji Protetyka → temat \"Masy wyciskowe\". Ten sam materiał, pogłębiony o właściwości fizykochemiczne.\n\n## Dodatkowe aspekty materiałoznawcze\n\n**Reakcje wiązania — co się dzieje chemicznie?**\n- Alginian: alginian Na + CaSO₄ → alginian Ca (żel) + Na₂SO₄. Regulator czasu wiązania: Na₃PO₄ (reaguje z Ca zanim ten zwiąże alginian).\n- Silikon C: polikondensacja — grupy OH + alkoksysilanowe → wiązanie Si-O-Si + alkohol (etanol). Ten alkohol ucieka → skurcz.\n- Silikon A: poliaddycja — grupy winylowe + Si-H (w obecności katalizatora Pt) → wiązanie Si-CH₂-CH₂-Si. Brak produktu ubocznego → brak skurczu.\n- Polieter: otwarcie pierścieni azyrydynowych → łańcuch polieterowy.\n\n**Dlaczego to ważne klinicznie?**\nBo skurcz masy = niedokładne uzupełnienie = korona nie pasuje. Dlatego do koron i mostów → silikon A lub polieter. Do protez całkowitych orientacyjnych → alginian wystarczy."
+}' WHERE id = 'osce-mat-masy';
+
+-- ─────────────────────────────────────────────
+-- TEMAT 2: Uzupełnienia protetyczne
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "Uzupełnienia protetyczne — stałe vs ruchome",
+  "content_md": "## Wielki podział\nUzupełnienie protetyczne = sztuczna konstrukcja zastępująca utracone zęby lub ich fragmenty. Dwa główne rodzaje: **stałe** (cementowane lub wkręcane, pacjent nie zdejmuje) i **ruchome** (pacjent zdejmuje do czyszczenia).\n\n## Uzupełnienia STAŁE\n\n**Korona protetyczna** — nakrywa cały ząb oszlifowany (filar). Rodzaje: pełnoceramiczna (estetyka!), metalowo-ceramiczna (MK — metal + porcelana), pełnometalowa (rzadko, tylko trzonowce). Zalety: trwałość, estetyka, pełna funkcja. Wady: wymaga oszlifowania dużej ilości tkanek zęba.\n\n**Most protetyczny** — uzupełnia brak 1-2 zębów. Filary (zęby podpierające, oszlifowane) + przęsło (sztuczne zęby). Zalety: stały, komfortowy. Wady: wymaga oszlifowania zdrowych filarów, trudniejsza higiena pod przęsłem.\n\n**Inlay** — wkład koronowy, wypełnia ubytek wewnątrz korony (jak plomba, ale wykonana w laboratorium). Onlay — pokrywa dodatkowo guzki. Overlay — pokrywa całą powierzchnię okluzyjną.\n\n**Licówka (veneer)** — cienka blaszka ceramiczna naklejana na powierzchnię wargową zęba. Minimalnie inwazyjna, głównie do celów estetycznych (przebarwienia, diastema, kształt).\n\n**Wkład koronowo-korzeniowy** — metalowy lub z włókna szklanego wkład wklejany do kanału korzeniowego zęba po leczeniu endo. Odbudowuje zrąb pod koronę, gdy za mało tkanek.\n\n## Uzupełnienia RUCHOME\n\n**Proteza częściowa osiadająca** — akrylowa płyta z zębami + klamry (metal/acetalowe) obejmujące zęby filarowe. Najtańsza opcja. Wady: ruchomość, dyskomfort, klamry widoczne.\n\n**Proteza szkieletowa (klamrowa)** — metalowa podbudowa (szkielet) + akryl + zęby. Znacznie mniejsza i stabilniejsza niż osiadająca. Elementy retencyjne: klamry (Ackersa, Bonnwilla, RPI), zasuwy, rygle.\n\n**Proteza całkowita** — przy pełnym bezzębiu. Retencja: przyssawka (podciśnienie), adhezja śliny, obciążenie mięśniowe. Górna trzyma lepiej niż dolna (większa powierzchnia podniebienia).\n\n## Jak zapamiętać wybór?\nPomyśl o tym jak o naprawie samochodu: **inlay = łatka na lakier** (mały ubytek), **korona = nowy zderzak** (cały element), **most = zderzak z sąsiednimi panelami** (trzeba ruszyć sąsiednie elementy), **proteza = auto zastępcze** (zdejmowane, nie idealne, ale jedzie)."
+}' WHERE id = 'osce-prot-uzupelnienia';
+
+-- ─────────────────────────────────────────────
+-- TEMAT 3: Łyżki wyciskowe i rodzaje wycisków
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "Łyżki wyciskowe i rodzaje wycisków",
+  "content_md": "## Łyżki wyciskowe\nŁyżka = naczynie, w którym umieszczasz masę wyciskową i wkładasz pacjentowi do ust.\n\n**Łyżki standardowe (fabryczne):**\n- Metalowe (chromowo-niklowe) — wielorazowe, perforowane lub gładkie\n- Plastikowe — jednorazowe, perforowane\n- Rozmiary: S, M, L (osobno na szczękę i żuchwę)\n- Perforacja = lepsze mechaniczne utrzymanie masy w łyżce (alginian!)\n- Gładkie = dla silikonu (retencja przez klej do łyżek, nie perforację)\n\n**Łyżki indywidualne:**\n- Wykonane na modelu orientacyjnym konkretnego pacjenta\n- Z akrylu (światłoutwardzalnego lub chemoutwardzalnego) lub termoplastycznego tworzywa\n- Stosowane do wycisków CZYNNOŚCIOWYCH (ostatecznych) w protetyce ruchomej\n- Dlaczego? Bo łyżka standardowa nie pasuje idealnie → grubość masy nierównomierna → zniekształcenie wycisku\n\n## Rodzaje wycisków\n\n**Wycisk anatomiczny (orientacyjny):**\n- Łyżka standardowa + alginian lub silikon\n- Oddaje anatomię tkanek W SPOCZYNKU\n- Cel: model orientacyjny (do planowania, do wykonania łyżki indywidualnej)\n\n**Wycisk czynnościowy:**\n- Łyżka indywidualna + masa ZnO-eugenol lub silikon\n- Pacjent wykonuje ruchy (otwieranie, przełykanie) → masa rejestruje DYNAMIKĘ tkanek miękkich\n- Stosowany przy bezzębiu — kluczowy dla retencji protezy całkowitej\n- Podtyp: wycisk mukokompresyjny (uciskający błonę) vs mukostatyczny (bezkompresyjny)\n\n**Wycisk kompresyjny:**\n- Uciska tkanki miękkie (np. silikon putty w łyżce)\n- Stosowany gdy chcemy, żeby proteza „siadała\" mocno na podłożu\n\n**Wycisk dwuwarstwowy (sandwich):**\n- Pierwsza warstwa: masa o wysokiej lepkości (putty) — wycisk wstępny\n- Druga warstwa: masa o niskiej lepkości (wash/light body) — uzupełnia detale\n- Standardowa technika w protetyce stałej (korony, mosty)\n\n## Skojarzenie\nŁyżka standardowa = buty z półki (mniej więcej pasują), łyżka indywidualna = buty szyte na miarę (idealnie). Wycisk anatomiczny = zdjęcie stopy, wycisk czynnościowy = skan stopy w ruchu."
+}' WHERE id = 'osce-prot-lyzki';
+
+-- ─────────────────────────────────────────────
+-- TEMAT 4: Oznaczanie zębów
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "Systemy oznaczeń zębów — FDI, Haderup, Zsigmondi",
+  "content_md": "## Ile mamy zębów?\nUzębienie stałe: **32 zęby** (8 na każdy kwadrant). Uzębienie mleczne: **20 zębów** (5 na kwadrant).\n\nKwadranty: prawy górny (1), lewy górny (2), lewy dolny (3), prawy dolny (4). UWAGA: liczymy z perspektywy PACJENTA (prawy pacjenta = Twoja lewa strona gdy patrzysz na niego).\n\n## System FDI (Viola) — międzynarodowy\nDwie cyfry: **kwadrant + pozycja zęba**.\n- Kwadranty stałe: 1 (prawy górny), 2 (lewy górny), 3 (lewy dolny), 4 (prawy dolny)\n- Kwadranty mleczne: 5, 6, 7, 8 (analogicznie)\n- Pozycje: 1 = sieczny przyśrodkowy → 8 = trzeci trzonowiec (ósemka)\n\nPrzykłady: **ząb 36** = lewy dolny pierwszy trzonowiec (szóstka). **Ząb 11** = prawy górny sieczny przyśrodkowy (jedynka). **Ząb 85** = prawy dolny drugi trzonowiec mleczny.\n\n## System Haderupa\n- Górne zęby: **+ po numerze** (np. 6+, 1+)\n- Dolne zęby: **– po numerze** (np. 6–, 1–)\n- Strona prawa: bez dodatkowego znaku\n- Strona lewa: + lub – PRZED numerem\n- Mleczne: z dodatkowym 0 przed cyfrą (np. 06+)\n\nPrzykłady: **6+** = prawy górny szósty ząb. **–6** = lewy dolny szósty ząb. **+1** = lewy górny jedynka.\n\n## System Zsigmondiego (krzyżowy)\nUżywa symbolu krzyża (┘└ ┐┌) do oznaczenia kwadrantu + numer zęba.\n- ┘= prawy górny, └ = lewy górny\n- ┐ = prawy dolny, ┌ = lewy dolny\n- Zęby mleczne: cyfry rzymskie (I-V) lub litery (a-e)\n\nPrzykład: **6┘** = prawy górny szósty. **┌6** = lewy dolny szósty.\n\n## Mega skrót do zapamiętania FDI\nKwadranty idą jak wskazówki zegara (z perspektywy pacjenta): 1→2→3→4 = prawy górny → lewy górny → lewy dolny → prawy dolny. Mleczne: +4 do numeru kwadrantu (1→5, 2→6, 3→7, 4→8)."
+}' WHERE id = 'osce-morf-oznaczanie';
+
+-- ─────────────────────────────────────────────
+-- TEMAT 5: Morfologia zębów
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "Morfologia zębów — cechy koron i korzeni",
+  "content_md": "## Grupy zębów i ich cechy\n\n### SIEKACZE (incisivi) — zęby 1 i 2\n- **Jedynka górna (11/21):** Największy siekacz. Korona łopatkowata, brzeg sieczny prosty. 1 korzeń (prosty, stożkowaty). Cecha kąta: kąt mezjalny ostrzejszy niż dystalny.\n- **Dwójka górna (12/22):** Mniejsza wersja jedynki, bardziej zaokrąglona. 1 korzeń (często zakrzywiony dystalnie).\n- **Jedynka dolna (31/41):** Najwęższa korona ze wszystkich zębów. 1 korzeń (spłaszczony M-D).\n- **Dwójka dolna (32/42):** Nieco szersza niż jedynka dolna. 1 korzeń.\n\n### KIEŁ (caninus) — ząb 3\n- **Kieł górny (13/23):** Najdłuższy korzeń ze wszystkich zębów! Korona z wyraźnym guzkiem (cuspis). 1 korzeń (masywny).\n- **Kieł dolny (33/43):** Mniejszy niż górny, ale też długi korzeń. 1 korzeń.\n\n### PRZEDTRZONOWCE (premolares) — zęby 4 i 5\n- **Czwórka górna (14/24):** 2 guzki (policzkowy i podniebienny), szczelina międzyguzkowa. **UWAGA: może mieć 2 korzenie!** (policzkowy + podniebienny) — jedyny przedtrzonowiec z dwoma korzeniami.\n- **Piątka górna (15/25):** 2 guzki (policzkowy większy). 1 korzeń.\n- **Czwórka dolna (34/44):** 2 guzki (policzkowy dominuje). 1 korzeń.\n- **Piątka dolna (35/45):** 3 guzki (1 policzkowy + 2 językowe) — forma przejściowa do trzonowca. 1 korzeń.\n\n### TRZONOWCE (molares) — zęby 6, 7, 8\n- **Szóstka górna (16/26):** 4 guzki + guzek Carabelliego (dodatkowy, na stronie podniebiennej guza mezialno-podniebiennego — cecha wyróżniająca!). **3 korzenie:** 2 policzkowe (mezialno- i dystalno-policzkowy) + 1 podniebienny (najdłuższy).\n- **Siódemka górna (17/27):** 4 guzki (guzek Carabelliego rzadziej). 3 korzenie (często zbieżne lub zrośnięte).\n- **Ósemka górna (18/28):** Bardzo zmienna morfologia! 3-5 guzków, korzenie często zrośnięte.\n- **Szóstka dolna (36/46):** 5 guzków (3 policzkowe + 2 językowe). **2 korzenie:** mezjalny + dystalny.\n- **Siódemka dolna (37/47):** 4 guzki. 2 korzenie.\n- **Ósemka dolna (38/48):** Zmienna. 2 korzenie (często zakrzywione, zrośnięte).\n\n## Cechy umożliwiające identyfikację strony\n1. **Cecha kąta:** kąt mezjalny korony ostrzejszy niż dystalny\n2. **Cecha krzywizny:** powierzchnia wargowa/policzkowa bardziej wypukła mezjalnie\n3. **Cecha korzenia:** wierzchołek korzenia odchylony dystalnie\n\n## Pro tip\nNa OSCE dostajesz model zęba → musisz go nazwać. Zacznij od: ile korzeni? (rozróżnia grupę) → ile guzków? (rozróżnia pozycję) → cechy strony (lewy vs prawy)."
+}' WHERE id = 'osce-morf-cechy-koron';
+
+UPDATE topics SET knowledge_card = '{
+  "title": "Korzenie zębów — szybka tabela",
+  "content_md": "## Ilość korzeni — reguła\n\n| Ząb | Górny | Dolny |\n|-----|-------|-------|\n| 1 (siekacz przyśrodkowy) | 1 | 1 |\n| 2 (siekacz boczny) | 1 | 1 |\n| 3 (kieł) | 1 | 1 |\n| 4 (I przedtrzonowiec) | **1 lub 2** ⚠️ | 1 |\n| 5 (II przedtrzonowiec) | 1 | 1 |\n| 6 (I trzonowiec) | **3** | **2** |\n| 7 (II trzonowiec) | 3 | 2 |\n| 8 (III trzonowiec) | zmienny (1-3) | zmienny (1-2) |\n\n## Nazwy korzeni\n\n**Trzonowce górne (3 korzenie):**\n- Korzeń mezialno-policzkowy (MB) — najczęściej ma dodatkowy kanał MB2!\n- Korzeń dystalno-policzkowy (DB)\n- Korzeń podniebienny (P) — najdłuższy\n\n**Trzonowce dolne (2 korzenie):**\n- Korzeń mezjalny (M) — zwykle 2 kanały\n- Korzeń dystalny (D) — zwykle 1 kanał\n\n**Czwórka górna (gdy 2 korzenie):**\n- Korzeń policzkowy\n- Korzeń podniebienny\n\n## Mnemonik\nGÓRNE trzonowce = **3** korzenie (jak trójnóg — stabilnie!). DOLNE trzonowce = **2** korzenie (jak nogi — chodzisz na dwóch). Czwórka górna = jedyny przedtrzonowiec, który może mieć 2 — **wyjątek do zapamiętania!**"
+}' WHERE id = 'osce-morf-korzenie';
+
+-- ─────────────────────────────────────────────
+-- TEMAT 6: OPG
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "30 struktur na OPG wg Różyło-Kalinowskiej",
+  "content_md": "## Co to jest OPG?\nOrtopantomogram (pantomogram, zdjęcie panoramiczne) — jedno zdjęcie RTG pokazujące OBIE szczęki, żuchwę, zęby, zatoki i okoliczne struktury. Lampa RTG krąży wokół głowy pacjenta.\n\n## 30 struktur do identyfikacji (Ryc. 13.1)\n\n**Zęby i wyrostki:**\n1. Zęby\n2. Wyrostek zębodołowy szczęki\n3. Część zębodołowa żuchwy\n\n**Jama nosowa:**\n4. Jama nosowa\n5. Małżowina nosowa dolna\n6. Przegroda nosa\n7. Kolec nosowy przedni\n\n**Podniebienie i język:**\n8. Podniebienie twarde\n9. Podniebienie miękkie\n10. Powietrze pomiędzy podniebieniem a powierzchnią języka\n11. Grzbiet języka\n\n**Oczodół i kość jarzmowa:**\n12. Dolny brzeg oczodołu\n13. Zatoka szczękowa (ściana przyśrodkowa, dolna, tylno-boczna)\n14. Kość jarzmowa\n\n**Staw skroniowo-żuchwowy i okolica:**\n15. Panewka stawu skroniowo-żuchwowego\n16. Otwór słuchowy zewnętrzny\n17. Płatek ucha\n18. Tylna ściana nosogardzieli\n\n**Tkanki miękkie i kręgosłup:**\n19. Więzadło rylcowo-gnykowe (jeżeli uwapnione)\n20. Kręgosłup szyjny\n\n**Żuchwa — struktury kostne:**\n21. Wyrostek kłykciowy\n22. Wyrostek dziobiasty\n23. Gałąź żuchwy\n24. Kąt żuchwy\n25. Trzon żuchwy\n\n**Żuchwa — otwory i kanały:**\n26. Otwór żuchwy\n27. Kanał żuchwowy\n28. Otwór bródkowy\n29. Otwór językowy\n\n**Kość gnykowa:**\n30. Kość gnykowa\n\n## Jak się uczyć?\nWydrukuj sobie panoramę z atlasu → zaklejaj post-itami → odsłaniaj po jednym i nazywaj. Powtarzaj aż 30/30 bez zastanowienia.\n\n## Pułapki na egzaminie\n- **Więzadło rylcowo-gnykowe** — widoczne TYLKO jeśli jest uwapnione (nie na każdym OPG!)\n- **Płatek ucha** — tak, widać go na RTG jako cień tkanki miękkiej\n- **Powietrze między podniebieniem a językiem** — ciemny pas, łatwo pomylić z patologią\n- **Otwór bródkowy** — przejaśnienie przy przedtrzonowcach dolnych, można pomylić z torbielą!"
+}' WHERE id = 'osce-morf-opg-struktury';
+
+-- ─────────────────────────────────────────────
+-- TEMAT 7: Klasyfikacje braków
+-- ─────────────────────────────────────────────
+UPDATE topics SET knowledge_card = '{
+  "title": "Klasyfikacje braków zębowych — Kennedy, Galasińska, Eichner",
+  "content_md": "## Po co klasyfikacja?\nŻeby szybko zakomunikować kolegom i technikowi JAKA jest sytuacja w ustach pacjenta i JAKI typ uzupełnienia protetycznego będzie potrzebny.\n\n## Klasyfikacja Kennedy\nDzieli ŁUKI ZĘBOWE (osobno górny i dolny) na 4 klasy wg lokalizacji braków.\n\n- **Klasa I:** Braki OBUSTRONNE za ostatnim zachowanym zębem (brak końcowy obustronny). Przykład: brak 6, 7, 8 po obu stronach. → Proteza z siodłami dystalnymi.\n- **Klasa II:** Brak JEDNOSTRONNY za ostatnim zachowanym zębem (brak końcowy jednostronny). Przykład: brak 6, 7, 8 po jednej stronie. → Proteza z jednym siodłem dystalnym.\n- **Klasa III:** Brak JEDNOSTRONNY z zachowanymi zębami po obu stronach luki (brak skrzydłowy). Przykład: brak 5, 6 ale 4 i 7 są. → Most lub proteza.\n- **Klasa IV:** Brak w ODCINKU PRZEDNIM przechodzący przez linię pośrodkową. Przykład: brak 1, 1, 2 po obu stronach. → Jedyna klasa BEZ modyfikacji!\n\n**Modyfikacje:** Dodatkowe luki poza głównym brakiem. Np. Kennedy klasa II mod. 1 = brak końcowy jednostronny + jedna dodatkowa luka po drugiej stronie. Klasa IV nie ma modyfikacji (bo brak przedni jest zawsze główny).\n\n**Reguły Applegate''a:** Jeśli jest wiele braków → klasyfikujesz wg NAJDALSZEGO braku (najbardziej dystalnego). Braki ósemek nie liczymy.\n\n## Klasyfikacja Galasińskiej\nPolska klasyfikacja, prostsza. Dzieli na grupy wg rozległości braków:\n- **Grupa I:** Braki pojedynczych zębów (luki)\n- **Grupa II:** Braki skrzydłowe (końcowe)\n- **Grupa III:** Braki rozległe (mieszane)\n- **Grupa IV:** Bezzębie\n\n## Klasyfikacja Eichnera\nOcenia STYKI ANTAGONISTYCZNE (kontakty między zębami górnymi i dolnymi) w 4 strefach podparcia.\n\n4 strefy podparcia: okolice przedtrzonowcowo-trzonowcowe po każdej stronie (łącznie 4 strefy: prawa górna-dolna, lewa górna-dolna).\n\n- **Grupa A:** Kontakty antagonistyczne we WSZYSTKICH 4 strefach.\n  - A1: pełne uzębienie\n  - A2: pojedyncze braki, ale kontakty zachowane\n  - A3: braki, kontakty nadal we wszystkich strefach\n- **Grupa B:** Kontakty antagonistyczne w 1-3 strefach (nie we wszystkich).\n  - B1: 3 strefy kontaktu\n  - B2: 2 strefy\n  - B3: 1 strefa\n  - B4: kontakty poza strefami podparcia (np. tylko w odcinku przednim)\n- **Grupa C:** BRAK kontaktów antagonistycznych.\n  - C1: obecne zęby w obu łukach, ale bez kontaktu\n  - C2: zęby w jednym łuku, bezzębie w drugim\n  - C3: bezzębie w obu łukach\n\n## Mnemonik Kennedy\n**I** = **I**t''s both sides (obustronny), **II** = **II**t''s one side (jednostronny), **III** = **III**n the middle (w środku łuku, skrzydłowy), **IV** = **IV**ory front (przód, przedni)."
+}' WHERE id = 'osce-prot-kennedy';
+
+UPDATE topics SET knowledge_card = '{
+  "title": "Klasyfikacja Galasińskiej",
+  "content_md": "→ Patrz karta wiedzy \"Klasyfikacje braków zębowych\" w temacie Kennedy — Galasińska omówiona tam razem z Kennedy i Eichner."
+}' WHERE id = 'osce-prot-galasinska';
+
+UPDATE topics SET knowledge_card = '{
+  "title": "Klasyfikacja Eichnera",
+  "content_md": "→ Patrz karta wiedzy \"Klasyfikacje braków zębowych\" w temacie Kennedy — Eichner omówiony tam razem z Kennedy i Galasińską."
+}' WHERE id = 'osce-prot-eichner';
+
+
+-- ============================================
+-- PYTANIA — TEMAT 1: MASY WYCISKOWE
+-- ============================================
+
+INSERT INTO questions (id, topic_id, text, options, correct_option_id, explanation, question_type, difficulty, learning_outcome) VALUES
+
+-- Q1
+('osce-mat-masy-001', 'osce-prot-masy',
+'Pacjent wymaga wykonania wycisku pod koronę pełnoceramiczną na ząb 21. Która masa wyciskowa będzie NAJLEPSZA do wycisku ostatecznego?',
+'[
+  {"id": "a", "text": "Masa alginatowa"},
+  {"id": "b", "text": "Masa silikonowa kondensacyjna (typ C)"},
+  {"id": "c", "text": "Masa silikonowa addycyjna (typ A, PVS)"},
+  {"id": "d", "text": "Masa polieterowa"}
+]',
+'c',
+'Korona pełnoceramiczna wymaga maksymalnej precyzji wycisku — chodzi o ułamki milimetra przy szczelinie brzeżnej. Silikon addycyjny (typ A) to złoty standard: reakcja poliaddycji nie wytwarza produktu ubocznego → praktycznie zerowy skurcz wymiarowy. Można go odlać nawet po tygodniu, bo wymiary się nie zmieniają. Polieterowa (D) też byłaby dopuszczalna (wysoka dokładność, hydrofilowa), ale jest sztywna i trudna do wyjęcia przy zachowanych zębach z podcięciami. Alginian (A) ma zbyt niską dokładność i skurcz — nadaje się tylko do wycisków orientacyjnych. Silikon C (B) ma skurcz rzędu 0.5% z powodu uwalniania etanolu — za dużo na precyzyjną koronę.',
+'single_choice', 'srednie', 'C.U14'),
+
+-- Q2
+('osce-mat-masy-002', 'osce-prot-masy',
+'Dlaczego masa silikonowa kondensacyjna (typ C) wykazuje skurcz po związaniu?',
+'[
+  {"id": "a", "text": "Reakcja polikondensacji uwalnia alkohol etylowy jako produkt uboczny, który odparowuje z masy"},
+  {"id": "b", "text": "Wypełniacz krzemionkowy absorbuje wodę ze śliny i następnie ją traci"},
+  {"id": "c", "text": "Katalizator platynowy powoduje kurczenie się łańcuchów polimerowych"},
+  {"id": "d", "text": "Tlenek cynku reaguje z eugenolem, tworząc kruchą strukturę krystaliczną"}
+]',
+'a',
+'To jest sedno różnicy między silikonem C a A. W silikonie C zachodzi POLIkondensacja: grupy OH reagują z alkoksysilanowymi → wiązanie Si-O-Si + alkohol etylowy. Ten alkohol to produkt uboczny, który ucieka z masy (odparowuje) → masa się kurczy (do ~0.5%). W silikonie A zachodzi POLIaddycja: grupy winylowe + Si-H → wiązanie Si-CH₂-CH₂-Si — zero produktu ubocznego, zero skurczu. Katalizator platynowy (C) to cecha silikonu A, nie C. Tlenek cynku z eugenolem (D) to zupełnie inna klasa — masy tlenkowe.',
+'single_choice', 'trudne', 'C.U14'),
+
+-- Q3
+('osce-mat-masy-003', 'osce-prot-masy',
+'W ciągu jakiego czasu należy odlać model gipsowy po wykonaniu wycisku alginatowego?',
+'[
+  {"id": "a", "text": "W ciągu 10-15 minut"},
+  {"id": "b", "text": "W ciągu 1 godziny"},
+  {"id": "c", "text": "W ciągu 24 godzin"},
+  {"id": "d", "text": "Czas nie ma znaczenia — alginian jest stabilny wymiarowo"}
+]',
+'a',
+'Alginian to hydrokoloid — żel zawierający ogromną ilość wody. Po wyjęciu z ust natychmiast zaczyna tracić wodę (synereza) i jednocześnie może ją pochłaniać z otoczenia (imbibicja). Oba procesy zniekształcają wycisk. Dlatego trzeba go odlać gipsem w ciągu 10-15 minut. To jest jedyna masa, przy której czas jest tak krytyczny. Dla porównania: silikon A możesz odlać nawet po tygodniu bez istotnej utraty dokładności.',
+'single_choice', 'latwe', 'C.U14'),
+
+-- Q4
+('osce-mat-masy-004', 'osce-prot-masy',
+'Jakie akcesoria są potrzebne do przygotowania masy alginatowej?',
+'[
+  {"id": "a", "text": "Pistolet automix z końcówką mieszającą"},
+  {"id": "b", "text": "Miarka na proszek, cylinder miarowy na wodę, gumowa misa, szpatułka"},
+  {"id": "c", "text": "Szklana płytka i szpatułka metalowa"},
+  {"id": "d", "text": "Lampa polimeryzacyjna i aplikator"}
+]',
+'b',
+'Alginian to proszek mieszany z wodą. Proporcje muszą być precyzyjne, dlatego: miarka (proszek) + cylinder miarowy (woda) → wsypujesz do gumowej misy → mieszasz szpatułką przez 30-45 sekund energicznymi ruchami dociskając do ścianek misy (eliminacja pęcherzyków powietrza). Pistolet automix (A) to silikon A/polieter. Szklana płytka (C) to cement lub silikon C. Lampa (D) to kompozyty.',
+'single_choice', 'latwe', 'C.U14'),
+
+-- Q5
+('osce-mat-masy-005', 'osce-prot-masy',
+'Masa polieterowa ma istotną wadę kliniczną, która ogranicza jej stosowanie u pacjentów z zachowanym uzębieniem. Jaka to wada?',
+'[
+  {"id": "a", "text": "Nieprzyjemny smak powodujący odruch wymiotny"},
+  {"id": "b", "text": "Wysoka sztywność po związaniu — trudność przy wyjmowaniu z ust w obecności podcięć"},
+  {"id": "c", "text": "Konieczność stosowania kleju do łyżek — bez niego masa nie trzyma się w łyżce"},
+  {"id": "d", "text": "Bardzo długi czas wiązania (ponad 10 minut) utrudniający pracę"}
+]',
+'b',
+'Polieter po związaniu jest SZTYWNY — bardziej niż silikony. Przy zębach naturalnych (szczególnie z wypukłymi równikami, stłoczeniami) wyjęcie wycisku wymaga sporej siły, co jest niekomfortowe dla pacjenta i grozi złamaniem wycisku lub uszkodzeniem zębów. Dlatego polieter sprawdza się lepiej w bezzębiu (brak podcięć) lub przy pojedynczych filarach. Smak (A) nie jest główną wadą. Klej do łyżek (C) jest potrzebny, ale to standard dla większości mas. Czas wiązania (D) jest porównywalny z silikonami.',
+'single_choice', 'srednie', 'C.U14'),
+
+-- Q6
+('osce-mat-masy-006', 'osce-prot-masy',
+'Który rodzaj masy wyciskowej jest HYDROFILOWY — dobrze pracuje w wilgotnym środowisku jamy ustnej?',
+'[
+  {"id": "a", "text": "Masa silikonowa addycyjna pierwszej generacji"},
+  {"id": "b", "text": "Masa alginatowa"},
+  {"id": "c", "text": "Masa polieterowa"},
+  {"id": "d", "text": "Masa gipsowa"}
+]',
+'c',
+'Masy polieterowe są z natury hydrofilowe — dobrze zwilżają się śliną i wiążą nawet w wilgotnym środowisku, co przekłada się na lepszą reprodukcję detali w warunkach klinicznych. Silikony addycyjne (A) w pierwotnej formie były hydrofobowe — dopiero nowsze generacje mają dodane surfaktanty zwiększające hydrofilność (ale to nie jest cecha naturalna materiału). Alginian (B) jest hydrofilowy, ale nie o to chodzi w tym pytaniu — pytamy o masy precyzyjne. Masa gipsowa (D) jest hydrofilowa, ale krucha i nie stosowana do standardowych wycisków.',
+'single_choice', 'srednie', 'C.U14'),
+
+
+-- ============================================
+-- PYTANIA — TEMAT 2: UZUPEŁNIENIA PROTETYCZNE
+-- ============================================
+
+-- Q7
+('osce-prot-uzup-001', 'osce-prot-uzupelnienia',
+'Pacjent po leczeniu endodontycznym zęba 11 ma znaczne zniszczenie korony. Jaki typ uzupełnienia protetycznego umożliwi odbudowę zrębu pod przyszłą koronę?',
+'[
+  {"id": "a", "text": "Inlay kompozytowy"},
+  {"id": "b", "text": "Wkład koronowo-korzeniowy + korona protetyczna"},
+  {"id": "c", "text": "Licówka ceramiczna"},
+  {"id": "d", "text": "Most adhezyjny"}
+]',
+'b',
+'Po leczeniu endodontycznym, gdy korona jest mocno zniszczona, nie ma wystarczającej ilości tkanek, żeby utrzymać koronę protetyczną. Wkład koronowo-korzeniowy (metalowy lub z włókna szklanego) wklejamy do kanału korzeniowego — odbudowuje on zrąb (kikut), na który potem cementujemy koronę. Inlay (A) wypełnia ubytek wewnątrz korony — wymaga zachowanych ścian. Licówka (C) to cienka blaszka na powierzchnię wargową — nie odbudowuje kikuta. Most adhezyjny (D) zastępuje brakujący ząb, a tu ząb jest obecny, tylko zniszczony.',
+'single_choice', 'srednie', 'C.U16'),
+
+-- Q8
+('osce-prot-uzup-002', 'osce-prot-uzupelnienia',
+'Jaka jest GŁÓWNA wada mostu protetycznego w porównaniu z implantem?',
+'[
+  {"id": "a", "text": "Niższa estetyka w odcinku przednim"},
+  {"id": "b", "text": "Konieczność oszlifowania zdrowych zębów filarowych"},
+  {"id": "c", "text": "Niemożliwość stosowania w odcinku bocznym"},
+  {"id": "d", "text": "Wymagana wymiana co 2-3 lata"}
+]',
+'b',
+'Most wymaga oszlifowania zębów filarowych — nawet jeśli te zęby są całkowicie zdrowe. Usuwamy zdrowe tkanki, żeby nałożyć koronę filarową. To jest nieodwracalne i zwiększa ryzyko powikłań (obnażenie miazgi, próchnica wtórna). Implant jest osadzany bezpośrednio w kości, nie ruszając sąsiednich zębów. Estetyka (A) — nowoczesne mosty MK i pełnoceramiczne są bardzo estetyczne. Most można stosować w odcinku bocznym (C). Trwałość (D) — prawidłowo wykonany most służy 10-15+ lat.',
+'single_choice', 'latwe', 'C.U16'),
+
+-- Q9
+('osce-prot-uzup-003', 'osce-prot-uzupelnienia',
+'Jaka jest różnica między inlay, onlay i overlay?',
+'[
+  {"id": "a", "text": "Inlay wypełnia ubytek wewnątrz korony, onlay pokrywa dodatkowo guzki, overlay pokrywa całą powierzchnię żującą"},
+  {"id": "b", "text": "Inlay jest z kompozytu, onlay z ceramiki, overlay z metalu"},
+  {"id": "c", "text": "Inlay jest tymczasowy, onlay jest stały, overlay jest ruchomy"},
+  {"id": "d", "text": "Inlay stosuje się w siekaczach, onlay w przedtrzonowcach, overlay w trzonowcach"}
+]',
+'a',
+'To jest kwestia ZAKRESU pokrycia: inlay (łac. in = wewnątrz) → wypełnia tylko ubytek wewnątrz korony (jak plomba, ale wykonana w laboratorium). Onlay (on = na) → oprócz ubytku pokrywa też jeden lub więcej guzków. Overlay (over = ponad) → pokrywa całą powierzchnię okluzyjną (żującą), chroniąc wszystkie guzki. Wszystkie trzy mogą być z ceramiki, kompozytu lub złota. Wszystkie są stałe (cementowane). Stosuje się je głównie w zębach bocznych (przedtrzonowce, trzonowce).',
+'single_choice', 'latwe', 'C.U16'),
+
+-- Q10
+('osce-prot-uzup-004', 'osce-prot-uzupelnienia',
+'Dlaczego proteza całkowita GÓRNA zazwyczaj ma lepszą retencję niż proteza całkowita DOLNA?',
+'[
+  {"id": "a", "text": "Górna ma większą powierzchnię przylegania (podniebienie) → silniejszy efekt przyssawki i adhezji śliny"},
+  {"id": "b", "text": "Górna jest wykonana z innego akrylu niż dolna, o lepszych właściwościach adhezyjnych"},
+  {"id": "c", "text": "Górna jest cięższa, więc grawitacja dociska ją do wyrostka"},
+  {"id": "d", "text": "Górna jest zawsze wzmocniona metalowym szkieletem, dolna nie"}
+]',
+'a',
+'Retencja protezy całkowitej opiera się na trzech fizykach: 1) podciśnienie (efekt przyssawki) — wymaga szczelnego obwodowego zamknięcia, 2) adhezja śliny — cienka warstwa śliny między protezą a błoną działa jak klej, 3) ciśnienie atmosferyczne. Proteza GÓRNA pokrywa podniebienie twarde → ogromna, gładka, wklęsła powierzchnia → doskonałe warunki do przyssania. Proteza DOLNA ma tylko wąski wyrostek zębodołowy żuchwy + język i dno jamy ustnej ją ciągle spychają. Materiał (B) jest identyczny. Grawitacja (C) wręcz pomaga górnej SPAŚĆ, nie trzymać. Szkielet (D) to proteza szkieletowa, nie całkowita.',
+'single_choice', 'srednie', 'C.U16'),
+
+
+-- ============================================
+-- PYTANIA — TEMAT 3: ŁYŻKI I WYCISKI
+-- ============================================
+
+-- Q11
+('osce-prot-lyzki-001', 'osce-prot-lyzki',
+'Do wycisku czynnościowego przy bezzębiu stosuje się łyżkę indywidualną. Dlaczego NIE wystarczy łyżka standardowa?',
+'[
+  {"id": "a", "text": "Łyżka standardowa jest za ciężka i powoduje dyskomfort"},
+  {"id": "b", "text": "Nierównomierna grubość masy w łyżce standardowej zniekształca wycisk — łyżka indywidualna zapewnia jednolitą warstwę masy"},
+  {"id": "c", "text": "Łyżka standardowa nie jest sterylna i nie może być użyta w gabinecie"},
+  {"id": "d", "text": "Łyżka indywidualna jest tańsza w produkcji niż zakup łyżek standardowych"}
+]',
+'b',
+'Kluczowe pojęcie: JEDNOLITA GRUBOŚĆ WARSTWY MASY. Łyżka standardowa nie pasuje do wyrostka konkretnego pacjenta → w jednym miejscu masa jest gruba (np. 5mm), w innym cienka (1mm). Grubsza warstwa = większy skurcz liniowy = większe zniekształcenie. Łyżka indywidualna jest wykonana na modelu orientacyjnym tego pacjenta → zapewnia równomierną, cienką warstwę masy (1-2mm) → minimalne zniekształcenie. To jest szczególnie krytyczne przy protezie całkowitej, gdzie retencja zależy od idealnego dopasowania.',
+'single_choice', 'srednie', 'C.U10'),
+
+-- Q12
+('osce-prot-lyzki-002', 'osce-prot-lyzki',
+'Czym różni się wycisk anatomiczny od czynnościowego?',
+'[
+  {"id": "a", "text": "Wycisk anatomiczny oddaje tkanki w spoczynku, czynnościowy rejestruje dynamikę tkanek miękkich podczas ruchów pacjenta"},
+  {"id": "b", "text": "Wycisk anatomiczny wykonuje się masą alginatową, czynnościowy wyłącznie masą gipsową"},
+  {"id": "c", "text": "Wycisk anatomiczny dotyczy tylko szczęki, czynnościowy tylko żuchwy"},
+  {"id": "d", "text": "Wycisk anatomiczny jest wykonywany cyfrowo, czynnościowy analogowo"}
+]',
+'a',
+'Anatomiczny = stan spoczynku. Pacjent siedzi z otwartymi ustami, masa wiąże. Pokazuje kształt wyrostka i zębów bez wpływu ruchów. Czynnościowy = stan dynamiczny. Pacjent WYKONUJE RUCHY (otwieranie, zamykanie, przełykanie, wysuwanie policzków) podczas wiązania masy w łyżce indywidualnej → masa rejestruje jak tkanki miękkie (fałdy przejściowe, więzadła, dno jamy ustnej) zachowują się w ruchu. To jest kluczowe dla retencji protezy — jeśli proteza wchodzi w strefę dynamiczną tkanek, będzie zrzucana przy jedzeniu i mówieniu.',
+'single_choice', 'latwe', 'C.U10'),
+
+-- Q13
+('osce-prot-lyzki-003', 'osce-prot-lyzki',
+'Dlaczego perforowane łyżki standardowe są preferowane do wycisków alginatowych?',
+'[
+  {"id": "a", "text": "Perforacja pozwala na swobodny przepływ powietrza, co przyspiesza wiązanie alginianu"},
+  {"id": "b", "text": "Alginian utrzymuje się w łyżce mechanicznie dzięki wciśnięciu w otwory perforacji"},
+  {"id": "c", "text": "Perforacja zmniejsza wagę łyżki, co zwiększa komfort pacjenta"},
+  {"id": "d", "text": "Perforacja umożliwia obserwację tkanek podczas wyciskania"}
+]',
+'b',
+'Alginian nie przykleja się chemicznie do metalu łyżki (w odróżnieniu od silikonów, które mają specjalne kleje adhezyjne). Jedynym sposobem utrzymania alginianu w łyżce jest retencja MECHANICZNA — masa wchodzi w otwory perforacji i po związaniu „trzyma się" fizycznie. Bez perforacji alginian mógłby się oderwać od łyżki przy wyjmowaniu z ust → wycisk zdeformowany. Silikony używają gładkich łyżek + klej do łyżek (bond chemiczny).',
+'single_choice', 'latwe', 'C.U10'),
+
+
+-- ============================================
+-- PYTANIA — TEMAT 4: OZNACZANIE ZĘBÓW
+-- (conversion_drill — speed mode, timer 10s)
+-- ============================================
+
+-- Q14
+('osce-morf-ozn-001', 'osce-morf-oznaczanie',
+'Ząb 46 w systemie FDI → podaj w systemie Haderupa:',
+'[
+  {"id": "a", "text": "6–"},
+  {"id": "b", "text": "–6"},
+  {"id": "c", "text": "6+"},
+  {"id": "d", "text": "+6"}
+]',
+'a',
+'Ząb 46 = kwadrant 4 (prawy dolny) + pozycja 6 (pierwszy trzonowiec). W Haderupie: dolny = minus (–), prawy = bez znaku przed cyfrą. Więc: 6– (cyfra, potem minus). Gdyby był lewy dolny (36), byłoby –6 (minus przed cyfrą).',
+'conversion_drill', 'latwe', 'A.U3'),
+
+-- Q15
+('osce-morf-ozn-002', 'osce-morf-oznaczanie',
+'Ząb 24 w systemie FDI → podaj w systemie Haderupa:',
+'[
+  {"id": "a", "text": "4+"},
+  {"id": "b", "text": "+4"},
+  {"id": "c", "text": "4–"},
+  {"id": "d", "text": "–4"}
+]',
+'b',
+'Ząb 24 = kwadrant 2 (lewy górny) + pozycja 4 (pierwszy przedtrzonowiec). Haderup: górny = plus (+), lewy = znak PRZED cyfrą. Więc: +4.',
+'conversion_drill', 'latwe', 'A.U3'),
+
+-- Q16
+('osce-morf-ozn-003', 'osce-morf-oznaczanie',
+'Ząb oznaczony w systemie Haderupa jako 3+ → podaj numer FDI:',
+'[
+  {"id": "a", "text": "13"},
+  {"id": "b", "text": "23"},
+  {"id": "c", "text": "33"},
+  {"id": "d", "text": "43"}
+]',
+'a',
+'Haderup: 3+ → cyfra PRZED plusem = prawy, plus = górny. Prawy górny = kwadrant 1 w FDI. Pozycja 3 = kieł. Więc: 13.',
+'conversion_drill', 'latwe', 'A.U3'),
+
+-- Q17
+('osce-morf-ozn-004', 'osce-morf-oznaczanie',
+'Ząb oznaczony w systemie Zsigmondiego jako ┌7 → podaj numer FDI:',
+'[
+  {"id": "a", "text": "17"},
+  {"id": "b", "text": "27"},
+  {"id": "c", "text": "37"},
+  {"id": "d", "text": "47"}
+]',
+'c',
+'Zsigmondi: ┌ = lewy dolny (krzyżyk pod i po prawej stronie cyfry). Lewy dolny = kwadrant 3 w FDI. Pozycja 7. Więc: 37.',
+'conversion_drill', 'latwe', 'A.U3'),
+
+-- Q18
+('osce-morf-ozn-005', 'osce-morf-oznaczanie',
+'Jak zapiszesz w systemie FDI prawy dolny drugi ząb mleczny?',
+'[
+  {"id": "a", "text": "42"},
+  {"id": "b", "text": "82"},
+  {"id": "c", "text": "52"},
+  {"id": "d", "text": "72"}
+]',
+'b',
+'Zęby mleczne: kwadranty 5-8 (= kwadrant stały

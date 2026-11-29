@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-126",
+      "text": "Rodzaj próchnicy obejmującej kilka przednich zębów w szczęce niemowląt związanej z karmieniem butelką to:",
+      "options": [
+        "próchnica wczesna",
+        "próchnica ostra",
+        "próchnica wtórna",
+        "próchnica bruzdowa",
+        "wszystkie powyższe odpowiedzi są nieprawidłowe"
+      ],
+      "correct": "b",
+      "explanation": "**Próchnica butelkowa** (*bottle caries*, *baby bottle tooth decay*) — atakuje **siekacze i kły szczęki** u niemowląt karmionych butelką ze słodzonymi napojami (zwłaszcza nocą, gdy ślina nie płynie). Klasyfikowana w polskim mianownictwie jako **próchnica ostra** (*caries acuta* / *rampant caries*) — szybko postępująca, miękka, jasnożółta, wielopowierzchniowa. **UWAGA terminologiczna**: w nowszej literaturze anglosaskiej używa się określenia *Early Childhood Caries (ECC)* — co w polskim często tłumaczone jako *próchnica wczesnego dzieciństwa* lub *próchnica wczesna*, więc opcja **A** też brzmi rozsądnie. Klucz jednak idzie za **B (próchnica ostra)** — bo kliniczna manifestacja to klasyczna ostra postać (szybka destrukcja, miękkie tkanki). *Próchnica wtórna* (C) — przy/pod wypełnieniami (Q127). *Próchnica bruzdowa* (D) — w bruzdach trzonowców, nie u niemowląt. Wybierz B, ale wiedz że ECC to to samo zjawisko w innym nazewnictwie."
+    },
+    {
+      "id": "mju-zal-127",
+      "text": "Do rozwoju próchnicy wtórnej dochodzi:",
+      "options": [
+        "przy zmniejszonym wydzielaniu śliny",
+        "tylko na siekaczach",
+        "najczęściej u małych dzieci",
+        "tylko na trzonowcach",
+        "pod wypełnieniami i wokół nich, niezależnie od rodzaju zębów"
+      ],
+      "correct": "e",
+      "explanation": "**Próchnica wtórna** (*caries secundaria*, *recurrent caries*) = nowy ubytek **przy granicy wypełnienia z zębem** (margines wypełnienia). Występuje na **każdym zębie z wypełnieniem** — nie ma predylekcji do konkretnej grupy. Etiologia: mikroprzecieki (*microleakage*) między materiałem (amalgamat, kompozyt) a zębem → bakterie i kwasy wnikają w szczelinę → demineralizacja od strony granicy. Czynniki ryzyka: złe założenie wypełnienia, korozja amalgamatu, polimeryzacyjny skurcz kompozytu (~2-3% obj.), pęknięcia szkliwa wokół brzegu. Pułapki — wszystkie ”tylko..." (B, D) lub *małe dzieci* (C) to fałszywe ograniczenia. *Kserostomia* (A) — ogólny czynnik ryzyka próchnicy (Q9 z 2023), ale **nie definiuje próchnicy wtórnej**. Klucz: próchnica wtórna = **pod/wokół wypełnień, dowolne zęby**."
+    },
+    {
+      "id": "mju-zal-128",
+      "text": "Spośród wymienionych gatunków bakterii, największy udział w rozwoju próchnicy ma:",
+      "options": [
+        "Streptococcus sanguinis",
+        "Veillonella dispar",
+        "Porphyromonas gingivalis",
+        "Actinomyces naeslundii",
+        "Streptococcus mutans"
+      ],
+      "correct": "e",
+      "explanation": "***Streptococcus mutans*** — **kluczowy patogen próchnicy**, inicjator demineralizacji (Q10 z 2023). Cechy odróżniające go od innych paciorkowców: **(1) silnie kwasolubny** (do pH ~4,5), **(2) silnie kwasotwórczy** (laktacydoza), **(3) sacharozozależny** (jedyny enzym GTF skutecznie wytwarza glukany matrycowe — Q6 z 2023), **(4) wiążę się z osłonką nabytą przez antygen I/II (PAc)**, **(5) toleruje skrajne pH dzięki F1F0-ATPazom**. Pułapki: **(A) S. sanguinis** — pionier **ZDROWEJ** płytki, *anti-mutans*; im więcej S. sanguinis tym mniej S. mutans (klasyczny *ecological plaque hypothesis*). **(B) V. dispar** — konsumuje kwas mlekowy (Q19/2023), funkcja anty-kariogenne. **(C) P. gingivalis** — patogen periodontitis, nie próchnicy (pH alkaliczne!). **(D) A. naeslundii** — pionier i ważny w próchnicy korzenia, ale nie próchnicy szkliwa. Klucz: *S. mutans = arch-villain*."
+    },
+    {
+      "id": "mju-zal-129",
+      "text": "Teoria DLVO to teoria tłumacząca:",
+      "options": [
+        "proces zasiedlania jamy ustnej mający miejsce u noworodka po porodzie drogami natury",
+        "proces zasiedlania jamy ustnej noworodka odbywający się po porodzie zakończonym cięciem cesarskim",
+        "proces oddziaływania między mikroorganizmem a podłożem",
+        "określa tempo zasiedlania jamy ustnej przez paciorkowce",
+        "tłumaczy proces próchnicy"
+      ],
+      "correct": "c",
+      "explanation": "**Teoria DLVO** (**D**erjaguin-**L**andau-**V**erwey-**O**verbeek) — Q12 z 2023. Opisuje **adhezję cząstek koloidalnych (w tym bakterii) do powierzchni** jako wypadkową dwóch sił: **(1)** *przyciągających* sił van der Waalsa (krótki zasięg, ~1 nm) i **(2)** *odpychających* sił elektrostatycznych (oba obiekty — bakteria i szkliwo — zwykle naładowane ujemnie). Bakteria pokonuje barierę odpychania na dystansie ~10-20 nm dzięki adhezynom (białkom fimbrialnym wiążącym do osłonki nabytej). To stadium **odwracalnej adhezji** (faza 1 tworzenia biofilmu — Q29/2023). Pułapki: **(A, B)** *zasiedlanie noworodka* — proces transmisji mikrobioty od matki (poród naturalny vs cesarka), nie ma związku z DLVO. **(D)** *tempo zasiedlania* — kinetyka, nie fizyka adhezji. **(E)** *próchnica* — DLVO opisuje krok 1 (adhezję), nie cały proces próchnicy."
+    },
+    {
+      "id": "mju-zal-130",
+      "text": "U 40-letniego pacjenta po leczeniu immunosupresyjnym stwierdzasz obecność białego nalotu na powierzchni błony śluzowej policzków i języka. Pobrany wymaz najlepiej posiać na podłoże:",
+      "options": [
+        "agar czekoladowy",
+        "agar z krwią",
+        "Löwensteina-Jensena",
+        "Sabourauda",
+        "Chapmana"
+      ],
+      "correct": "d",
+      "explanation": "**Biały nalot na śluzówce u pacjenta immunosupresyjnego** = **kandydoza rzekomobłoniasta** (*pseudomembranous candidiasis*, *thrush*) — ***Candida albicans*** (lub *C. glabrata*, *C. krusei*, *C. auris*). Drożdżaki to **grzyby**, więc podłoże specjalistyczne: **Sabouraud** (D) — niskie pH (5,6), wysoka zawartość glukozy, antybiotyki bakteriostatyczne (chloramfenikol/gentamycyna) — selekcjonuje grzyby przeciw bakteriom (Q44 z 2023). Pułapki: **(A) agar czekoladowy** — dla *Haemophilus*, *Neisseria* (Q106). **(B) agar z krwią** — uniwersalny dla większości bakterii. **(C) Löwenstein-Jensen** — dla prątków (Q46 z 2023). **(E) Chapman** — dla gronkowców (Q104, Q105). Wszystkie inne to **bakterie** — nie pomogą w diagnostyce grzybiczej. Klinicznie: leczenie kandydozy → nystatyna miejscowo, flukonazol systemowo; korekta immunosupresji jeśli możliwa."
+    },
+    {
+      "id": "mju-zal-131",
+      "text": "Wskaż prawdziwe zdanie dotyczące środków stosowanych do zwalczania próchnicy:",
+      "options": [
+        "w niskich wartościach pH bakterie są mniej wrażliwe na działanie związków fluoru",
+        "najskuteczniejszym sposobem profilaktyki próchnicy jest zastąpienie w diecie sacharozy sorbitolem",
+        "najefektywniejsze w zwalczaniu próchnicy są antybiotyki β-laktamowe",
+        "zmniejszenie produkcji kwasów przez paciorkowce zmienne może być spowodowane zastosowaniem zarówno chlorheksydyny, jak i związków fluoru",
+        "wszystkie powyższe odpowiedzi są nieprawidłowe"
+      ],
+      "correct": "d",
+      "explanation": "**Chlorheksydyna i fluor** — dwa pillary chemicznej profilaktyki próchnicy, oba **redukują produkcję kwasów** przez *S. mutans*: **(1) Fluor** (Q91 z 2022) — hamuje enolazę (glikoliza), PEP-PTS (transport cukrów), syntezę glikogenu. **(2) Chlorheksydyna** — biguanid kationowy, niszczy błonę cytoplazmatyczną bakterii Gram+, hamuje metabolizm i adhezję; *„złoty standard"* płukania w periodontologii (0,12-0,2%). Pułapki: **(A) odwrócenie** — w **niskim pH fluor jest BARDZIEJ aktywny** (HF, niezdysocjowany kwas fluorowodorowy, przenika błonę cytoplazmatyczną; w cytoplazmie pH wzrasta → dysocjacja → F- pułapkuje H+ co osłabia bakterię). **(B) sorbitol** — niefermentowalny, ale tylko *pasywny zamiennik*; **ksylitol** (Q80 z 2022) jest aktywny inhibicyjnie, sorbitol nie. **(C) antybiotyki β-laktamowe** — absurd; próchnicę leczy się higieną + fluorem + chlorheksydyną + dietą, antybiotyki nieskuteczne (biofilm + dysbioza populacji)."
+    },
+    {
+      "id": "mju-zal-132",
+      "text": "Wskaż, które powierzchnie zębów są najbardziej podatne na próchnicę:",
+      "options": [
+        "powierzchnie styczne zębów żuchwy",
+        "powierzchnie żujące trzonowców",
+        "powierzchnie językowe zębów żuchwy",
+        "powierzchnie językowe zębów szczęki górnej",
+        "powierzchnie policzkowe zębów szczęki górnej"
+      ],
+      "correct": "b",
+      "explanation": "Powtórka z 2022 (Q77) — **powierzchnie żujące (okluzyjne) trzonowców** są najbardziej kariogenne z trzech powodów: **(1) głębokie bruzdy i dołki** (*fissure caries*) — fizyczna nisza dla *S. mutans* niedostępna dla szczotki ani języka; **(2) długi okres dojrzewania szkliwa po wyrznięciu** (~2-3 lata) — *posteruptywna dojrzewałość* — świeże szkliwo bardziej porowate; **(3) położenie z tyłu łuku** — pacjenci źle szczotkują tylne zęby. Hierarchia podatności: **żujące > styczne > pozostałe**. *Powierzchnie styczne* (A, *aproksymalne*) — drugie w kolejności (Q14 z 2023 — *Actinomyces*-dominacja). *Powierzchnie językowe i policzkowe* (C, D, E) — najlepiej obmywane przez ślinę i ruchy mięśni → najmniejsze ryzyko. Profilaktyka: **lakowanie bruzd** (sealants) na pierwszych i drugich trzonowcach świeżo wyrzniętych — najskuteczniejsza metoda zapobiegania."
+    },
+    {
+      "id": "mju-zal-133",
+      "text": "Ryzyko rozwinięcia próchnicy szkliwa:",
+      "options": [
+        "jest wyższe u osób starszych niż u młodzieży",
+        "rośnie proporcjonalnie do ilości spożywanych pokarmów z dużą zawartością sacharozy",
+        "maleje wraz ze spadkiem pH w jamie ustnej",
+        "jest niższe u osób z zespołem Sjögrena",
+        "jest wyższe u osób podczas antybiotykoterapii"
+      ],
+      "correct": "b",
+      "explanation": "**Próchnica szkliwa** = funkcja **częstości spożywania sacharozy** (Q6 z 2023 — sacharoza to *arch-villain*). Każdy kontakt z cukrem → **krzywa Stephana**: spadek pH płytki poniżej krytycznej wartości 5,5 przez ~30-60 min → demineralizacja. Wzór ryzyka: **liczba ekspozycji × ich częstość >> ilość jednorazowa**. To dlatego *5 cukierków przez dzień* jest groźniejsze niż *1 cukierek + 1 odpowiednia higiena*. Pułapki — wszystkie odwrócenia: **(A)** *starsi* — większe ryzyko **próchnicy korzenia** (Q7/2023), ale nie szkliwa; szkliwo dojrzewa, staje się **bardziej oporne** z wiekiem (większa krystaliczność, mniej węglanu). **(C) odwrócenie** — niskie pH **rozpuszcza** szkliwo, zwiększa ryzyko, nie zmniejsza! **(D) odwrócenie** — *Sjögren* powoduje kserostomię (Q9/2023) → **wyższe** ryzyko, nie niższe. **(E) antybiotykoterapia** — może zaburzać mikrobiotę, ale nie zwiększa bezpośrednio ryzyka próchnicy (poza długoterminową dysbiozą)."
+    },
+    {
+      "id": "mju-zal-134",
+      "text": "Wśród wymienionych poniżej wskaż prawidłowe zestawienie cech morfologicznych i biochemicznych z gatunkiem drobnoustroju:",
+      "options": [
+        "Porphyromonas gingivalis -- Gram-dodatnie ziarniakopałeczki, które cechują się zdolnością pełzania",
+        "Lactobacillus acidophilus -- Gram-ujemne, alfa-hemolizujące, katalazododatnie ziarniaki wytwarzające spory",
+        "Streptococcus mutans -- bezwzględnie beztlenowe, nitkowate bakterie, które są często gramzmienne",
+        "Actinomyces israelii -- Gram-dodatnie bakterie sacharolityczne, które wytwarzają zielonożółty pigment",
+        "Corynebacterium matruchotii -- Gram-dodatnie bakterie, posiadające długie włókienka wyrastające na zewnątrz krótkich, grubych, pałeczkowatych komórek"
+      ],
+      "correct": "e",
+      "explanation": "***Corynebacterium matruchotii*** ma charakterystyczny **morfologiczny wygląd ”testu rurki probówkowej”** (*test tube brush*) — krótkie, grube pałeczki Gram+ z **długimi włókienkami** wyrastającymi na zewnątrz, dające w mikroskopie obraz przypominający szczotkę do mycia probówek. To unikalna cecha różnicująca w mikroskopii biofilmu. Pozostałe opisy to **klasyczne odwrócenia cech** (zgodnie z regułą *jeden niuans*): **(A) P. gingivalis** — **Gram-UJEMNE pałeczki**, nie *Gram(+) ziarniakopałeczki*; nie pełza (nieruchliwa). **(B) L. acidophilus** — **Gram-DODATNIE pałeczki, katalaza-UJEMNE**, **bez spor** (Lactobacillus nie wytwarza przetrwalników!). **(C) S. mutans** — **fakultatywny tlenowiec, ziarniak**, NIE *beztlenowy nitkowaty gramzmienny*. **(D) A. israelii** — **nie wytwarza zielonożółtego pigmentu** (to *N. subflava* — Q18 z 2023); jest sacharolityczna ale pigmentu brak. Klucz: każda wadliwa opcja ma odwrócone **2-3 cechy** naraz — najsilniejsza pułapka typu *pakiet bzdur*."
+    },
+    {
+      "id": "mju-zal-135",
+      "text": "Najczęstsza odmiana promienicy, odpowiadająca za 50-70% przypadków choroby to:",
+      "options": [
+        "promienica brzuszna",
+        "promienica szyjno-twarzowa",
+        "promienica piersiowa",
+        "promienica opon mózgowo-rdzeniowych",
+        "promienica rozsiana"
+      ],
+      "correct": "b",
+      "explanation": "**Promienica szyjno-twarzowa** (*cervicofacial actinomycosis*) — **50-70%** wszystkich przypadków promienicy (Q28 z 2023, Q52 z 2022). Patogeneza: ***Actinomyces israelii*** (komensal jamy ustnej, Gram+ pałeczka beztlenowa nitkowata) wnika w tkanki przez **uszkodzenia** — ekstrakcje zębów, urazy, próchnica głęboka, zabiegi stomatologiczne. Klinicznie: **przewlekły obrzęk** okolicy żuchwowo-szyjnej (*„lumpy jaw"*), **liczne przetoki** z **żółtawymi ziarnami siarkowymi** w wydzielinie. Lokalizacje: kąt żuchwy, okolica skroniowa, dół zaszczękowy. Pozostałe odmiany: **(A)** *brzuszna* (~20%) — po appendektomii, dziurawienie jelita. **(C)** *piersiowa* (~15%) — aspiracja drobnoustrojów do płuc. **(D, E)** *OUN, rozsiana* — rzadkie. Leczenie: **penicylina** długoterminowo (kilka miesięcy) + drenaż ropni. Klucz mnemoniczny: *promienica = szyja-brzuch-pierś w kolejności częstości*."
+    },
+    {
+      "id": "mju-zal-136",
+      "text": "Proteazy IgA, pile, lipooligosacharyd to czynniki zjadliwości wytwarzane przez:",
+      "options": [
+        "Moraxella catarrhalis",
+        "Veillonella parvula",
+        "Haemophilus influenzae",
+        "Neisseria meningitidis",
+        "Neisseria gonorrhoeae"
+      ],
+      "correct": "e",
+      "explanation": "***Neisseria gonorrhoeae*** (gonokoki) — patogen rzeżączki, ma **trzy klasyczne czynniki zjadliwości**: **(1) Proteazy IgA1** — specyficzne enzymy rozkładające ludzką IgA1 (główne przeciwciało śluzówkowe) → unika immune exclusion. **(2) Pile (fimbrie)** — białkowe wypustki do adhezji do nabłonka urogenitalnego/spojówkowego; podlegają **zmienności antygenowej** (rearanżacje genu pilS/pilE) co utrudnia odpowiedź immunologiczną. **(3) LOS (lipooligosacharyd)** — odmiana LPS bez antygenu O-specyficznego, ale z silnym lipidem A → endotoksyna, aktywuje cytokiny (gorączka, zapalenie). Również *N. meningitidis* (D) ma te trzy cechy, ale klinicznie kontekst pytania (proteaza IgA = najbardziej kojarzona z rzeżączką STD) wskazuje na **gonorrhoeae**. *Moraxella catarrhalis* (A) — produkuje β-laktamazy (Q67/2022), ale nie ten profil. *Veillonella* (B) i *Haemophilus* (C) — różne czynniki zjadliwości."
+    },
+    {
+      "id": "mju-zal-137",
+      "text": "Który z wymienionych enzymów wytwarzanych przez bakterie nie przyczynia się do osłabienia spójności tkanek przyzębia:",
+      "options": [
+        "peptydaza",
+        "hialuronidaza",
+        "glukozylotransferaza",
+        "chondroitynosulfataza",
+        "prawidłowe odpowiedzi to A i C"
+      ],
+      "correct": "c",
+      "explanation": "**Glukozylotransferaza (GTF)** *S. mutans* **buduje** matrycę biofilmu (glukany z sacharozy — Q6, Q23, Q33 z 2023), NIE niszczy tkanek przyzębia. To enzym **konstrukcyjny**, nie destrukcyjny. Stąd **C** — nie przyczynia się do osłabienia spójności tkanek. Pozostałe enzymy **faktycznie niszczą** tkanki przyzębia: **(A) Peptydazy** (m.in. gingipainy *P. gingivalis*) — rozkładają białka osłonki nabytej, kolagen, immunoglobuliny. **(B) Hialuronidaza** — degraduje kwas hialuronowy macierzy zewnątrzkomórkowej tkanek miękkich (*spreading factor* z *Streptococcus*, *Staphylococcus*). **(D) Chondroitynosulfataza** — rozkłada siarczany chondroityny w macierzy więzadeł ozębnej. Klucz dydaktyczny: GTF jest *pro-biofilmowa* (matryca → ochrona → trwałość), nie *pro-destrukcyjna* (kolagenoliza)."
+    }
+  ]
+}

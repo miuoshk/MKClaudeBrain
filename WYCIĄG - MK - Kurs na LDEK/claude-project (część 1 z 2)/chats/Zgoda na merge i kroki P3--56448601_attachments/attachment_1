@@ -1,0 +1,55 @@
+Robisz P3 ujednolicenia treści kursnaldek.pl: czytelność. Forma się zmienia, treść merytoryczna nie. Pisz do mnie po polsku, na luzie, konkretnie; listy zawsze w punktach, bez ściany tekstu.
+
+DOSTĘPY I ZASADY PRACY
+- Repo: github.com/miuoshk/KursNaLDEK (dodaj przez add_repo, sklonuj).
+- Baza: connector Supabase, project_id unfcpipxraiyacyzqanh. Masz zgodę na wgrywanie zmian do produkcji, ale WYŁĄCZNIE łatkami SQL ze strażnikami md5 przed i po (pliki ≤ 45 KB). Przy rozdziałach ustaw content_hash = sha256(md), word_count, version (podbij patch we frontmatterze), toc. Po każdej łatce sprawdź md5 w bazie i commitnij to samo w repo: repo i baza muszą być identyczne.
+- Dokument audytu: Claude Doc 8b5606b5-e562-4c22-a62b-d995b33c5db9. Sekcje: „Kanon docelowy”, „Porównanie i ranking”, „Plan ujednolicenia” (lista P3). Odhaczaj zrobione punkty z notą „Zrobione <data>: …”. Na początku każdej sesji przeczytaj notę, na czym skończyła poprzednia; gdy kończy Ci się miejsce, zostaw taką notę.
+- Git: każdy krok na osobnej gałęzi tresc/p3-<krok>, PR do main, merge squashem przez REST po zielonych `npm test` i `npm run test:content`. Na main od dawna czerwone i nie od nas: audyty ekranów, „Baza (migracje i testy SQL)”. Commity kończ liniami Co-Authored-By i Claude-Session (link tej sesji).
+- Treść: zero meta o egzaminach, kluczach, wejściówkach i kolokwiach poza ramką Pułapka; bez słowa „kluczowy”; „podręcznik” tylko o naszym; `npm run podrecznik:check` musi przejść (reguły E-WORDS, E-AKT, W-PAGE-LINE).
+
+NARZĘDZIA I MATERIAŁY
+- Gałąź tresc/p3-narzedzia, folder scripts/podrecznik/latki/ (opis w README.md):
+  - fields.ts – liczy pola rozdziału (md5, content_hash, word_count, toc);
+  - chapters_patch.sh <prefiks> [rev] – składa łatki dla rozdziałów zmienionych względem rewizji (przerywa, gdy zmieniły się kotwice sekcji – wtedy potrzebny pełny import);
+  - gen_patch.py – bloki SQL z overlay() i md5 przed/po;
+  - akt.py – klasyfikuje ramki :::aktualizacja (czysty podręcznik / mieszane / nowe źródło);
+  - metryki-2026-11-24.csv – 38 wskaźników dla 195 rozdziałów sprzed P1.
+  Na start: załóż PR z tej gałęzi do main, zmerguj, dalej pracuj od main.
+- Wzorzec dydaktyki to rozdziały biochemii (np. BCH-08, BCH-13): zobacz, jak tam wyglądają ZAPAMIĘTAJ, haczyk kliniczny, „Wytłumacz prościej”, analogie i łańcuchy przyczynowe – i rób tak samo.
+
+STAN NA START
+- P1 i P2 zamknięte: #255, #256, #257, #261 (farmakologia przeniesiona do ZENIT-MD v2 – 19 rozdziałów, 1196 haseł, 1447 fiszek), #265 (odsyłacze między przedmiotami). Tabela dawek z ChPL jest w main i w bazie.
+- Liczby z audytu (4857 samotnych „(s. N)”, 595 mieszanych ramek „Aktualizacja”, 1039 zdań głosu autorów, ok. 1400 przypisów z etykietą „źródło”) są sprzed migracji farmakologii – przelicz je w kroku 0.
+
+KROK 0 – kontrola przed startem
+- md5 wszystkich rozdziałów (notes kind='chapter', także farmakologia) repo vs baza; każdy rozjazd wyjaśnij i wyrównaj.
+- Przelicz: samotne „(s. N)”, ramki :::aktualizacja (czyste/mieszane), zdania głosu autorów, przypisy „źródło”.
+- Tabelę „przed P3” wpisz do dokumentu audytu.
+
+KROKI P3 – po każdym krótki raport do mnie: co weszło na produkcję, liczby przed/po
+1. Mechanika (skrypty + ręczna końcówka):
+   - samotne „(s. N)” na koniec poprzedniego akapitu;
+   - strony z nagłówków i z bibliografii haseł;
+   - numery rycin z książek i zdania typu „rycina 12.3 w książce” – zdania, które po wycięciu się psują, przeredaguj;
+   - przypisy z etykietą „źródło” → „Autor, rok”; URL-e i daty z prozy do :przypis[…]; DOI zamiast PubMed (gdzie sieć pozwala; jeśli nie – zostaw i wypisz listę).
+2. Mieszane ramki :::aktualizacja: tekst z podręcznika wyjmij poza ramkę, w ramce zostaw tylko nowszą informację ze źródłem; napraw ucięte źródła. Przedmiot po przedmiocie, każda ramka ręcznie.
+3. Głos autorów („X podaje”, „według Y”, „autor mówi”) → wiedza podana wprost. Nazwiska zostają przy klasyfikacjach i metodach (np. klasyfikacja Wilkesa). Ręcznie, bez zmiany sensu.
+4. Dydaktyka wg wzorca biochemii:
+   - haczyk kliniczny zamiast ZAPAMIĘTAJ, które tylko powtarza tekst (do 25% sekcji w END, PER, ORT);
+   - „Wytłumacz prościej” i analogia w sekcjach z wagą 3;
+   - łańcuchy przyczynowe pełnymi zdaniami;
+   - wagi sekcji przeliczone z rzeczywistych pytań.
+5. Druga fala, 40 słabszych rozdziałów: wybierz je z metryki-2026-11-24.csv (najwięcej ostrzeżeń, najniższy wynik solvera, najmniej ramek dydaktycznych) – listę pokaż mi przed startem. Potem: punktory, schematy z wykładów tam, gdzie istnieją, wspólny szablon bez pseudo-nagłówków.
+6. Hasła i fiszki:
+   - ZAPAMIĘTAJ bez tytułu wszędzie;
+   - analogia w każdym haśle (pole „wersja prostsza”);
+   - fiszka dla każdego hasła z wagą 3;
+   - co najmniej 3 typy fiszek na przedmiot;
+   - flaga „często pytane” wyliczana z danych o pytaniach.
+7. TYLKO PLAN do mojej akceptacji, bez wdrażania:
+   - podział gigantów (CHS-04, 05, 06, 09, 13, ORT-03, ORT-06, PED-07, 08, 09, 12, 13, 16) na rozdziały ≤ 12 tys. słów;
+   - naprawa struktury END-03 i END-09;
+   - scalenie albo uzupełnienie karzełków (CHS-01, PRO-01, PRO-16, PER-15);
+   - pokaż, co się stanie z id, URL-ami, powiązaniami pytań z sekcjami i postępem studentów.
+
+Decyzje nieodwracalne albo niejednoznaczne – zapytaj mnie, zanim zrobisz.

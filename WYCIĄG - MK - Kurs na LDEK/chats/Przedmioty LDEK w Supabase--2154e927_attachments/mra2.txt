@@ -1,0 +1,338 @@
+ID: CEM-MRA1-031
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: e
+ZASADA: Defibrylację wykonuje się w dwóch rytmach zatrzymania krążenia: migotaniu komór i częstoskurczu komorowym bez tętna.
+WYJAŚNIENIE:
+Wskazaniem do defibrylacji jest zatrzymanie krążenia w **rytmie do defibrylacji**: migotanie komór (VF) i częstoskurcz komorowy bez tętna (pVT). Oba rytmy łączy brak skutecznego rzutu serca przy zachowanej chaotycznej lub szybkiej aktywności komór.
+
+Defibrylacja to niesynchronizowane wyładowanie, które depolaryzuje krytyczną masę mięśnia sercowego i daje szansę na powrót rytmu zatokowego. Migotanie przedsionków u pacjenta z tętnem leczy się farmakologicznie albo **kardiowersją** zsynchronizowaną z załamkiem R, a nie defibrylacją.
+PIVOT: d | migotanie przedsionków z tętnem: kardiowersja synchronizowana, nie defibrylacja
+DLACZEGO-NIE:
+a: Migotanie przedsionków nie zatrzymuje krążenia; przy niestabilności stosuje się kardiowersję zsynchronizowaną, nie defibrylację.
+b: Migotanie komór jest wskazaniem, ale pomija drugi rytm do defibrylacji, czyli częstoskurcz komorowy bez tętna.
+c: Częstoskurcz komorowy bez tętna jest wskazaniem, ale pomija migotanie komór, najczęstszy rytm do defibrylacji.
+d: Łączy migotanie komór z migotaniem przedsionków, które wymaga kardiowersji, a nie defibrylacji.
+KONTRAST:
+| Cecha | Defibrylacja | Kardiowersja |
+|---|---|---|
+| Synchronizacja z R | brak | tak |
+| Stan pacjenta | zatrzymanie krążenia (VF, pVT) | tętno obecne, niestabilność |
+| Przykład | migotanie komór | migotanie przedsionków |
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 9] „Wykonanie defibrylacji manualnej na podstawie oceny zapisu EKG lub oceny zapisu kardiomonitora.”
+dowód: [mcr_rozp__2023 zał. 1 pkt 12] „Wykonanie kardiowersji w tachyarytmiach w przypadku pacjentów niestabilnych hemodynamicznie.”
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zabiegi-resuscytacyjne-u-dzieci.pdf] „częstoskurcz komorowy bez tętna (pVT) i migotanie komór (VF)”
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zaawansowane-zabiegi-resuscytacyjne.pdf] „nie do defibrylacji (asystolia i aktywność elektryczna bez tętna”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory wystarczająco opisane w komentarzach.
+---
+ID: CEM-MRA1-032
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Klasyfikacja wstrząsu krwotocznego wg ATLS opiera się na tętnie, ciśnieniu skurczowym, oddechach, diurezie i świadomości, nie na MAP.
+WYJAŚNIENIE:
+Tabela klas wstrząsu krwotocznego ATLS ocenia **częstość pracy serca**, ciśnienie skurczowe i ciśnienie tętna, częstość oddechów, diurezę, stan świadomości oraz perfuzję obwodową (nawrót włośniczkowy w starszych wydaniach). **Średnie ciśnienie tętnicze** nie jest parametrem tej klasyfikacji.
+
+Klasyfikacja ma służyć szybkiej ocenie przy łóżku chorego, bez obliczeń: spadek ciśnienia skurczowego pojawia się dopiero w III klasie (utrata ok. 30–40% objętości krwi), więc wcześniej wstrząs zdradzają tachykardia, tachypnoë, zaburzenia świadomości i opóźniony nawrót kapilarny.
+PIVOT: b | nawrót włośniczkowy należy do oceny perfuzji w klasyfikacji ATLS
+DLACZEGO-NIE:
+b: Nawrót włośniczkowy opisuje perfuzję obwodową i w tabeli ATLS wydłuża się wraz z klasą wstrząsu.
+c: Częstość oddechów rośnie z klasą wstrząsu i jest jednym z wierszy tabeli ATLS.
+d: Czynność serca to pierwszy parametr klasyfikacji; tachykardia pojawia się już w II klasie.
+e: Stan świadomości (od lekkiego niepokoju po splątanie i śpiączkę) jest parametrem klasyfikacji ATLS.
+PUŁAPKA: Średnie ciśnienie tętnicze bywa celem resuscytacji płynowej na OIT, ale nie służy do klasyfikowania ciężkości wstrząsu urazowego.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 8] „Zagrożenie wstrząsem. Przyczyny i objawy wstrząsu. Udzielanie kwalifikowanej pierwszej pomocy poszkodowanym we wstrząsie.”
+dowód-www: [https://mobile.fpnotebook.com/ER/Exam/HmrhgClsfctn.htm] „Delayed Capillary Refill”
+dowód-www: [https://mobile.fpnotebook.com/ER/Exam/HmrhgClsfctn.htm] „Prolonged Capillary Refills”
+pewność: 2
+spór-klucza: [siła: niska] ATLS 10 (2018) zastąpił w tabeli nawrót włośniczkowy deficytem zasad; średnie ciśnienie tętnicze nie występuje w żadnym wydaniu, więc klucz pozostaje jednoznaczny.
+---
+ID: CEM-MRA1-033
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Bradykardia u dorosłego to częstość serca poniżej 60/min (w części definicji poniżej 50/min); lekiem pierwszego rzutu jest atropina.
+WYJAŚNIENIE:
+Bradykardię rozpoznaje się przy częstości rytmu **poniżej 60/min**; część definicji klinicznych przyjmuje próg 50/min, stąd zakres 50–60/min w trzonie.
+
+W bradykardii niestabilnej ERC zaleca **atropinę 500 µg** dożylnie, powtarzaną co 3–5 minut do **dawki całkowitej 3 mg**. Przy braku efektu stosuje się stymulację przezskórną lub adrenalinę we wlewie. Amiodaron i nitrogliceryna nie przyspieszają rytmu serca.
+PIVOT: c | maksymalna dawka atropiny w bradykardii: 3 mg, nie 15 mg
+DLACZEGO-NIE:
+a: Salbutamol jest β2-mimetykiem i przyspiesza rytm serca; przedawkowanie daje tachykardię, nie bradykardię.
+c: Atropinę podaje się po 500 µg do łącznej dawki 3 mg; 15 mg to pięciokrotne przekroczenie.
+d: Nitrogliceryna łagodzi ból wieńcowy, ale nie leczy bradykardii i grozi hipotensją; lekiem pierwszego rzutu jest atropina.
+e: Amiodaron jest lekiem antyarytmicznym zwalniającym przewodzenie; w bradykardii nie stosuje się go nigdy, a nie zawsze.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 11] „Wykonanie przezskórnej elektrostymulacji serca w bradyarytmiach w przypadku pacjentów niestabilnych hemodynamicznie.”
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zaawansowane-zabiegi-resuscytacyjne.pdf] „należy podać 500 μg atropiny dożylnie”
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zaawansowane-zabiegi-resuscytacyjne.pdf] „do całkowitej dawki 3 mg”
+wiedza-ogólna: próg definicji bradykardii 60/min (ERC) i 50/min (część definicji klinicznych)
+pewność: 3
+uwaga: Pułapka pominięta — dawka atropiny opisana w PIVOT.
+---
+ID: CEM-MRA1-034
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: e
+ZASADA: Rytmy nie do defibrylacji to asystolia i aktywność elektryczna bez tętna (PEA); torsade de pointes bez tętna się defibryluje.
+WYJAŚNIENIE:
+Algorytm ALS dzieli rytmy zatrzymania krążenia na dwie grupy. **Nie do defibrylacji** są asystolia i czynność elektryczna bez tętna (PEA); postępowanie to RKO i adrenalina 1 mg jak najszybciej.
+
+Defibrylacja działa tylko wtedy, gdy w komorach istnieje chaotyczna lub szybka aktywność elektryczna, którą można przerwać. W asystolii nie ma czego zdepolaryzować, a w PEA problemem jest brak skurczu mechanicznego mimo zorganizowanej aktywności elektrycznej. Torsade de pointes bez tętna to polimorficzny częstoskurcz komorowy, czyli rytm do defibrylacji.
+PIVOT: a | asystolia to tylko jeden z dwóch rytmów nie do defibrylacji
+DLACZEGO-NIE:
+a: Asystolia jest rytmem nie do defibrylacji, ale pomija drugi taki rytm, czyli czynność elektryczną bez tętna.
+b: Migotanie komór to podstawowy rytm do defibrylacji.
+c: Czynność elektryczna bez tętna jest rytmem nie do defibrylacji, ale pomija asystolię.
+d: Torsade de pointes bez tętna to polimorficzny częstoskurcz komorowy, leczony defibrylacją i siarczanem magnezu.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 7] „Defibrylator zautomatyzowany – zasada działania, wskazania i przeciwwskazania do jego użycia.”
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zaawansowane-zabiegi-resuscytacyjne.pdf] „nie do defibrylacji (asystolia i aktywność elektryczna bez tętna”
+pewność: 3
+uwaga: Pułapka pominięta — torsade de pointes omówiony w komentarzu.
+---
+ID: CEM-MRA1-035
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Stan padaczkowy może przebiegać bez drgawek (niedrgawkowy stan padaczkowy) i rozpoznaje się go wtedy na podstawie EEG.
+WYJAŚNIENIE:
+Twierdzenie, że stanu padaczkowego nie można rozpoznać bez drgawek, jest fałszywe. Klasyfikacja ILAE wyróżnia **stan padaczkowy bez wyraźnych objawów ruchowych** (niedrgawkowy), np. z zaburzeniami świadomości, rozpoznawany w **EEG**.
+
+Pozostałe zdania są trafne: przedłużona czynność napadowa uszkadza neurony, dlatego stan padaczkowy przerywa się pilnie benzodiazepiną (np. diazepam, midazolam). Napad mogą wywołać odstawienie leków o działaniu depresyjnym na OUN oraz ostre uszkodzenia mózgu: uraz, guz, zapalenie.
+PIVOT: b | diazepam to benzodiazepina pierwszego rzutu w przerywaniu stanu padaczkowego
+DLACZEGO-NIE:
+a: Trafne: przedłużony stan padaczkowy prowadzi do śmierci i uszkodzenia neuronów, dlatego wymaga pilnego przerwania.
+b: Trafne: benzodiazepina, np. diazepam, jest lekiem pierwszego rzutu w przerywaniu stanu padaczkowego.
+d: Trafne: nagłe odstawienie benzodiazepin, a także opioidów i alkoholu, obniża próg drgawkowy i może wywołać stan padaczkowy.
+e: Trafne: ostre uszkodzenie mózgu (uraz, guz, zapalenie) może wywołać stan padaczkowy u osoby bez wcześniejszej padaczki.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 9] „Postępowanie z chorym na padaczkę w czasie i po ataku oraz w innych napadach drgawkowych.”
+dowód-www: [https://einstein.elsevierpure.com/en/publications/a-definition-and-classification-of-status-epilepticus-report-of-t] „divided into those with prominent motor systems, those without prominent motor systems,”
+dowód-www: [https://einstein.elsevierpure.com/en/publications/a-definition-and-classification-of-status-epilepticus-report-of-t] „including neuronal death, neuronal injury, and alteration of neuronal networks”
+pewność: 3
+uwaga: Pułapka pominięta — przeczenie w trzonie, komentarze wskazują zdania trafne.
+---
+ID: CEM-MRA1-036
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Rękoczyn Heimlicha (uciśnięcia nadbrzusza) służy usunięciu ciała obcego z dróg oddechowych u zadławionej osoby przytomnej.
+WYJAŚNIENIE:
+Rękoczyn Heimlicha to **uciśnięcia nadbrzusza** stosowane przy zadławieniu z nieskutecznym kaszlem, naprzemiennie z 5 uderzeniami w okolicę międzyłopatkową. Cel: usunięcie ciała obcego z dróg oddechowych.
+
+Gwałtowne uciśnięcie nadbrzusza unosi przeponę i podnosi ciśnienie w klatce piersiowej, co działa jak sztuczny kaszel wypychający ciało obce. Nie udrażnia dróg oddechowych przy zapadaniu się języka i nie zabezpiecza przed aspiracją.
+PIVOT: b | udrożnienie bezprzyrządowe to odgięcie głowy i uniesienie żuchwy, nie uciśnięcia nadbrzusza
+DLACZEGO-NIE:
+b: Bezprzyrządowe udrożnienie dróg oddechowych uzyskuje się odgięciem głowy z uniesieniem żuchwy lub wysunięciem żuchwy.
+c: Rękoczyn Heimlicha nie ma zastosowania w intubacji; tu pomaga np. ucisk krtani (BURP).
+d: Ochronę przed aspiracją zapewnia rurka dotchawicza z mankietem lub pozycja boczna, nie uciśnięcia nadbrzusza.
+e: Rękoczyn Heimlicha ma jednoznaczne zastosowanie: usunięcie ciała obcego przy zadławieniu.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 6] „usunięcia ciała obcego – stałego z dróg oddechowych, ucisku nadbrzusza lub masażu zewnętrznego serca,”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Podstawowe-zabiegi-resuscytacyjne.pdf] „do pięciu uciśnięć nadbrzusza”
+pewność: 3
+uwaga: Pułapka pominięta — pytanie definicyjne.
+---
+ID: CEM-MRA1-037
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: e
+ZASADA: Reguła dziewiątek: przód tułowia 18%, każda kończyna górna 9% (przód 4,5%), każda kończyna dolna 18%.
+WYJAŚNIENIE:
+Sumowanie wg **reguły dziewiątek Wallace’a**: przednia powierzchnia tułowia 18%, przednie powierzchnie obu kończyn górnych 2 × 4,5% = 9%, cała prawa kończyna dolna 18%. Razem **45%** powierzchni ciała.
+
+Reguła dzieli ciało dorosłego na obszary po 9% lub ich wielokrotności: głowa 9%, każda kończyna górna 9%, przód i tył tułowia po 18%, każda kończyna dolna 18%, krocze 1%. Tylko połowę wartości liczy się, gdy oparzona jest jedna powierzchnia kończyny.
+PIVOT: d | przód kończyn górnych to połowa ich wartości: 2 × 4,5%, nie 2 × 9%
+DLACZEGO-NIE:
+a: 15% to mniej niż sam przód tułowia (18%); wynik pomija kończyny.
+b: 25% odpowiada mniej więcej tułowiu z kończynami górnymi, bez prawej kończyny dolnej (18%).
+c: 30% nie uwzględnia całej kończyny dolnej, która sama odpowiada 18% powierzchni ciała.
+d: 36% powstaje przy pominięciu przednich powierzchni kończyn górnych (9%) albo zaniżeniu kończyny dolnej do 9%.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 11] „stosowania procedur postępowania w przypadku: oparzeń termicznych, odmrożeń, oparzeń chemicznych,”
+dowód-www: [https://www.wl.cm.umk.pl/panel/wp-content/uploads/Oparzenia.pdf] „K. górna (przód i tył)= 9%”
+dowód-www: [https://www.wl.cm.umk.pl/panel/wp-content/uploads/Oparzenia.pdf] „K. dolna (przód i tył) = 18%”
+dowód-www: [https://www.wl.cm.umk.pl/panel/wp-content/uploads/Oparzenia.pdf] „Klatka piersiowa(przód) = 9%”
+pewność: 3
+uwaga: Pułapka pominięta — rachunek opisany w Wyjaśnieniu i PIVOT.
+---
+ID: CEM-MRA1-038
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: d
+ZASADA: Odcinek szyjny chroni się kołnierzem, deską, stabilizatorami bocznymi i wysunięciem żuchwy; rękoczyn Heimlicha służy tylko zadławieniu.
+WYJAŚNIENIE:
+**Rękoczyn Heimlicha** (uciśnięcia nadbrzusza) służy usuwaniu ciała obcego z dróg oddechowych i nie ma żadnego związku ze stabilizacją kręgosłupa szyjnego.
+
+U ofiary wypadku komunikacyjnego zakłada się uraz kręgosłupa: drogi oddechowe udrażnia się rękoczynem Esmarcha (wysunięcie żuchwy bez odginania głowy), a głowę i szyję unieruchamia kołnierzem ortopedycznym, stabilizatorami bocznymi i deską ortopedyczną z pasami.
+PIVOT: a | wysunięcie żuchwy (Esmarch) udrażnia drogi bez odginania głowy, chroniąc kręgosłup
+DLACZEGO-NIE:
+a: Należy: wysunięcie żuchwy sposobem Esmarcha udrażnia drogi oddechowe bez odginania głowy, więc chroni odcinek szyjny.
+b: Należy: kołnierz ortopedyczny (typu Schantza) ogranicza ruchy odcinka szyjnego kręgosłupa.
+c: Należy: deska ortopedyczna z pasami unieruchamia cały kręgosłup podczas przenoszenia i transportu.
+e: Należy: stabilizatory boczne głowy uzupełniają kołnierz na desce ortopedycznej.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 10] „stabilizacji odcinka szyjnego kręgosłupa za pomocą kołnierza (jeden lub dwóch ratowników),”
+dowód: [kpp_rozp__2023 zał. pkt 10] „unieruchamiania poszkodowanego z urazem kręgosłupa z wykorzystaniem dostępnego sprzętu unieruchamiającego”
+pewność: 3
+uwaga: Pułapka pominięta — przeczenie w trzonie, element obcy oczywisty.
+treść: kołnierz Schantza to miękki kołnierz ortopedyczny, w ratownictwie stosuje się kołnierze sztywne | propozycja: kołnierza ortopedycznego
+---
+ID: CEM-MRA1-039
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: e
+ZASADA: Urazowe zatrzymanie krążenia wywołują hipowolemia, hipoksja, odma prężna, tamponada i ciężki uraz mózgu; NZK z przyczyny medycznej leczy się standardowo.
+WYJAŚNIENIE:
+Zawał serca nie jest przyczyną **urazowego zatrzymania krążenia**; NZK z przyczyny medycznej (zawał, zaburzenia rytmu), nawet z wtórnym urazem, prowadzi się wg standardowego algorytmu ALS.
+
+Urazowe NZK ma bardzo wysoką śmiertelność, a jego odwracalne przyczyny to hipowolemia z krwotoku, hipoksja (także po ciężkim urazie mózgu), odma prężna i tamponada. Dlatego **leczenie odwracalnych przyczyn**, w tym kontrola krwotoku zewnętrznego, ma pierwszeństwo przed uciśnięciami klatki piersiowej.
+PIVOT: b | w urazowym NZK kontrola krwotoku i odwracalnych przyczyn poprzedza uciśnięcia
+DLACZEGO-NIE:
+a: Trafne: śmiertelność w urazowym zatrzymaniu krążenia jest bardzo wysoka.
+b: Trafne: w urazowym NZK kontrola krwotoku i leczenie odwracalnych przyczyn mają pierwszeństwo przed uciśnięciami klatki piersiowej.
+c: Trafne: odma prężna to jedna z głównych odwracalnych przyczyn urazowego NZK, leczona odbarczeniem.
+d: Trafne: ciężki uraz mózgu prowadzi do bezdechu i hipoksji, a w efekcie do zatrzymania krążenia.
+PUŁAPKA: Zawał może spowodować wypadek, ale wtedy uraz jest wtórny i NZK leczy się wg algorytmu ALS, nie protokołu urazowego.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 19 i 22] „Odbarczenie odmy prężnej drogą nakłucia jamy opłucnowej. … Tamowanie krwawień zewnętrznych.”
+dowód-www: [https://medycynakatastrof.wl.cm.uj.edu.pl/cm/uploads/2017/07/Sytuacje-szczególne.pdf] „Śmiertelność w zatrzymaniach krążenia spowodowanych urazem jest bardzo wysoka.”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Sytuacje-szczegolne.pdf] „Jednoczasowe leczenie odwracalnych przyczyn ma pierwszeństwo nad uciśnięciami klatki piersiowej.”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Sytuacje-szczegolne.pdf] „W celu kontroli krwotoku należy stosować techniki ucisku zewnętrznego.”
+pewność: 2
+spór-klucza: [siła: niska] zdanie o rozpoczynaniu RKO od leczenia krwotoków jest uproszczeniem (ERC zaleca jednoczasowe leczenie odwracalnych przyczyn), ale zgodne z kierunkiem wytycznych; zawał jako przyczyna NZK wyklucza rozpoznanie urazowego NZK.
+---
+ID: CEM-MRA1-040
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: We wstrząsie anafilaktycznym lekiem pierwszego wyboru jest adrenalina domięśniowo 0,5 mg u dorosłego.
+WYJAŚNIENIE:
+Postępowaniem z wyboru w anafilaksji jest **adrenalina domięśniowo** (dorosły **0,5 mg**, w przednio-boczną część uda), powtarzana po 5 minutach przy braku poprawy.
+
+Adrenalina działa na receptory α (skurcz naczyń, wzrost ciśnienia, zmniejszenie obrzęku) i β (rozkurcz oskrzeli, hamowanie uwalniania mediatorów z komórek tucznych). Pozostałe leki są uzupełniające: płyny wyrównują hipowolemię, salbutamol skurcz oskrzeli, a glikokortykosteroidy i leki przeciwhistaminowe nie ratują życia w ostrej fazie.
+PIVOT: a | hydrokortyzon działa po godzinach, adrenalina w minutach
+DLACZEGO-NIE:
+a: Hydrokortyzon działa po kilku godzinach i nie odwraca wstrząsu; to leczenie wspomagające, nie z wyboru.
+b: Leki przeciwhistaminowe łagodzą objawy skórne, ale nie odwracają hipotensji ani skurczu oskrzeli.
+d: Salbutamol uzupełnia leczenie skurczu oskrzeli, nie działa na naczynia i nie leczy wstrząsu.
+e: Płyny wyrównują względną hipowolemię jako leczenie wspomagające po podaniu adrenaliny.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 31] „Epinephrinum roztwór do wstrzykiwań … Hydrocortisonum roztwór do wstrzykiwań … Clemastinum roztwór do wstrzykiwań”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Sytuacje-szczegolne.pdf] „adrenalinę (0,5 mg – tj. 0,5 ml z ampułki zawierającej 1 mg leku w 1 ml)”
+pewność: 3
+uwaga: Pułapka pominięta — kolejność leków opisana w Wyjaśnieniu.
+---
+ID: CEM-MRA1-041
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Otyłość u dorosłego wg WHO to BMI ≥ 30 kg/m²; nadwaga to BMI 25–29,9 kg/m².
+WYJAŚNIENIE:
+Wg WHO **otyłość** u dorosłych rozpoznaje się przy BMI **≥ 30 kg/m²**, a nadwagę przy BMI ≥ 25 kg/m².
+
+Klasyfikacja WHO: 18,5–24,9 masa prawidłowa, 25–29,9 nadwaga, 30–34,9 otyłość I stopnia, 35–39,9 otyłość II stopnia, ≥ 40 otyłość III stopnia (olbrzymia). Progi wynikają z gwałtownego wzrostu ryzyka cukrzycy typu 2, chorób sercowo-naczyniowych i zgonu powyżej BMI 30.
+PIVOT: e | 40 to próg otyłości III stopnia, nie otyłości w ogóle
+DLACZEGO-NIE:
+a: BMI 20 mieści się w zakresie masy prawidłowej (18,5–24,9).
+b: BMI 24 to górna część masy prawidłowej; nadwaga zaczyna się od 25.
+c: BMI 28 oznacza nadwagę (25–29,9), jeszcze nie otyłość.
+e: BMI 40 to próg otyłości III stopnia (olbrzymiej), a nie granica rozpoznania otyłości.
+PROJEKT:
+dowód: [npz_rozp__2021 zał. cz. V] „Wykaz zadań służących realizacji celu operacyjnego 1: Profilaktyka nadwagi i otyłości”
+dowód-www: [https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight] „obesity is a BMI greater than or equal to 30”
+pewność: 3
+uwaga: Pułapka pominięta — pytanie definicyjne.
+---
+ID: CEM-MRA1-042
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: e
+ZASADA: W BLS u dorosłego bez zabezpieczonych dróg oddechowych stosuje się 30 uciśnięć na 2 oddechy ratownicze.
+WYJAŚNIENIE:
+U dorosłego bez intubacji ERC zaleca naprzemiennie **30 uciśnięć i 2 oddechy** ratownicze. Uciśnięcia na głębokość 5–6 cm z częstością 100–120/min.
+
+Proporcja 30:2 wydłuża nieprzerwane serie uciśnięć, bo każda przerwa obniża ciśnienie perfuzji wieńcowej, a jego odbudowa trwa kilka uciśnięć. Proporcję 15:2 stosują profesjonaliści u dzieci; po intubacji uciska się bez przerw, wentylując 10 razy na minutę.
+PIVOT: d | 15:2 to proporcja pediatryczna dla personelu medycznego, u dorosłych 30:2
+DLACZEGO-NIE:
+a: Proporcja 5:1 pochodzi z dawnych wytycznych dla dwóch ratowników i nie jest zalecana.
+b: Proporcja 5:2 nie występuje w wytycznych ERC dla dorosłych.
+c: Proporcja 15:1 nie występuje w wytycznych ERC.
+d: Proporcja 15:2 dotyczy RKO u dzieci prowadzonej przez personel medyczny, nie u dorosłych.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 6] „znajomości zasad i parametrów prowadzenia zewnętrznego masażu serca,”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Podstawowe-zabiegi-resuscytacyjne.pdf] „po każdych 30 uciśnięciach wykonać dwa oddechy”
+pewność: 3
+uwaga: Pułapka pominięta — proporcja pediatryczna opisana w PIVOT.
+---
+ID: CEM-MRA1-043
+TEMAT: MRA-05
+TYP: SBA
+KLUCZ: a
+ZASADA: Hipotermię rozpoznaje się, gdy temperatura głęboka ciała spada poniżej 35 °C.
+WYJAŚNIENIE:
+**Hipotermia przypadkowa** to niezamierzony spadek temperatury głębokiej ciała **poniżej 35 °C**; mierzy się ją w przełyku, odbytnicy lub błonie bębenkowej.
+
+To zaburzenie ogólnoustrojowe, a nie miejscowe uszkodzenie zimnem. Wychłodzenie może wystąpić także przy dodatniej temperaturze otoczenia, np. w zimnej wodzie, przy wietrze, wilgotnym ubraniu lub u osób starszych i nietrzeźwych. Ogrzewanie dobiera się do stopnia hipotermii; w ciężkiej z zatrzymaniem krążenia stosuje się ECLS.
+PIVOT: c | hipotermia zależy od utraty ciepła, nie od temperatury powietrza powyżej 5 °C
+DLACZEGO-NIE:
+b: Odmrożenie to miejscowe uszkodzenie tkanek zimnem; hipotermia jest ogólnoustrojowym spadkiem temperatury głębokiej.
+c: Hipotermia występuje także przy temperaturze powyżej 5 °C, np. w wodzie, wietrze lub u osób unieruchomionych.
+d: Tlen hiperbaryczny nie jest leczeniem hipotermii; w ciężkiej postaci stosuje się ogrzewanie wewnętrzne lub ECLS.
+e: Ogrzewanie o 1 °C na 12 godzin jest zbyt wolne; w praktyce dąży się do wzrostu temperatury o 1–2 °C na godzinę.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 11] „zasad postępowania w przypadku wychłodzenia organizmu (hipotermii), z uwzględnieniem tlenoterapii,”
+dowód-www: [https://medycynakatastrof.wl.cm.uj.edu.pl/cm/uploads/2017/07/Sytuacje-szczególne.pdf] „niezamierzony spadek temperatury głębokiej ciała poniżej 35°C”
+wiedza-ogólna: tempo ogrzewania chorego w hipotermii
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory obalone w komentarzach.
+---
+ID: CEM-MRA1-044
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: c
+ZASADA: Oparzenie II stopnia rozpoznaje się po pęcherzach z płynem surowiczym na zaczerwienionym, bolesnym podłożu.
+WYJAŚNIENIE:
+Objawem typowym dla **oparzenia II stopnia** są **pęcherze z płynem surowiczym**; uszkodzenie obejmuje naskórek i część skóry właściwej.
+
+Oddzielenie naskórka od skóry właściwej i wysięk osocza z uszkodzonych naczyń tworzą pęcherz. Stopień I to tylko rumień i ból, stopień III to martwica pełnej grubości skóry (twarda, niebolesna), stopień IV obejmuje tkanki głębokie aż do zwęglenia.
+PIVOT: a | sam rumień i ból bez pęcherzy to oparzenie I stopnia
+DLACZEGO-NIE:
+a: Tylko ból i zaczerwienienie, bez pęcherzy, opisują oparzenie I stopnia ograniczone do naskórka.
+b: Twarda, napięta, niebolesna skóra to martwica pełnej grubości, czyli oparzenie III stopnia.
+d: Zwęglenie tkanek odpowiada oparzeniu IV stopnia obejmującemu mięśnie i kości.
+e: Pęcherze z płynem surowiczym są typowym objawem oparzenia II stopnia.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 11] „stosowania procedur postępowania w przypadku: oparzeń termicznych, odmrożeń, oparzeń chemicznych,”
+dowód-www: [https://www.wl.cm.umk.pl/panel/wp-content/uploads/Oparzenia.pdf] „pęcherz wypełniony przejrzystym płynem”
+pewność: 3
+uwaga: Pułapka pominięta — pytanie definicyjne.
+---
+ID: CEM-MRA1-045
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: b
+ZASADA: W RKO leki podaje się dożylnie, a przy braku dostępu doszpikowo; drogi domięśniowej ani podskórnej się nie stosuje.
+WYJAŚNIENIE:
+W zatrzymaniu krążenia leki podaje się **dożylnie**, a gdy dostęp żylny się nie udaje, **doszpikowo**. Drogę dotchawiczą dopuszczały dawne wytyczne (do ERC 2005), dlatego jedyny zestaw bez dróg domięśniowej i podskórnej obejmuje dożylną, doszpikową i dotchawiczą.
+
+Przy braku przepływu krwi lek podany domięśniowo lub podskórnie nie dociera do krążenia centralnego. Wchłanianie z drzewa oskrzelowego jest nieprzewidywalne, stąd od ERC 2010 drogi dotchawiczej nie zaleca się.
+PIVOT: d | droga domięśniowa nie działa przy braku krążenia
+DLACZEGO-NIE:
+a: Zestaw pomija drogę doszpikową i zawiera domięśniową, bezużyteczną przy braku przepływu krwi.
+c: Zestaw pomija drogę dożylną, podstawową w RKO, i zawiera domięśniową.
+d: Droga domięśniowa nie zapewnia wchłaniania leku przy zatrzymanym krążeniu.
+e: Droga podskórna nie zapewnia wchłaniania leku przy zatrzymanym krążeniu.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 18] „Podawanie produktów leczniczych drogą dożylną, domięśniową, podskórną, doustną, podjęzykową, wziewną, dotchawiczą, doodbytniczą oraz doszpikową.”
+dowód-www: [https://medycynakatastrof.wl.cm.uj.edu.pl/cm/uploads/2017/07/Zaawansowane-zabiegi-resuscytacyjne-u-dzieci.pdf] „Dotchawicza droga podawania leków nie jest już zalecana”
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zaawansowane-zabiegi-resuscytacyjne.pdf] „dostęp doszpikowy (io)”
+pewność: 2
+spór-klucza: [siła: średnia] wg ERC 2010–2021 prawdziwe są tylko drogi dożylna i doszpikowa; żaden zestaw nie odpowiada temu zbiorowi, wybrano zestaw zgodny z dawnymi wytycznymi.
+aktualność: od ERC 2010 (utrzymane w 2015, 2021 i 2025) drogi dotchawiczej nie zaleca się; leki w NZK podaje się iv lub io.
+treść: zestaw klucza zawiera drogę dotchawiczą, której wytyczne nie zalecają | propozycja: zastąpić zestaw z drogą dotchawiczą opcją „1 i 2”
+---

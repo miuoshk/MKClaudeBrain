@@ -1,0 +1,76 @@
+Sprawdzam oba skille: lokalizacja, sumy kontrolne, znaczniki wersji i pełna ścieżka testowa.
+
+One physical copy (the /mnt path is a symlink). Now the version markers, and a look at what differs in the fabryka SKILL.md.
+
+Nie mogę napisać „ZGODNE”. Wszystkie skrypty i referencje mają sumy zgodne ze wzorcem, ale brakuje jednego pliku (`wzorce-ufo3.txt`), a bez niego punkt 4 nie dał się przeprowadzić tak, jak go opisałeś. Nic nie poprawiałem i nic nie trafiło do bazy.
+
+## 1. Źródło
+
+Na dysku jest jedna fizyczna kopia każdego skilla. Właśnie tę czytam:
+
+- `/root/.claude/skills/synced/85800014-…_995b5add-…/ldek-fabryka/SKILL.md`
+- `/root/.claude/skills/synced/85800014-…_995b5add-…/ldek-eksport/SKILL.md`
+
+Ścieżka `/mnt/skills/plugins/ldek-*` z opisu skilli to symlink do tego samego katalogu, więc to nie jest druga kopia. Twój `find` jej nie wypisał, bo bez flagi `-L` nie wchodzi w symlinki. Starej wersji z pluginu obok nowej nie ma.
+
+## 2. Sumy kontrolne
+
+**ldek-fabryka**
+
+| plik | md5 | status |
+|---|---|---|
+| SKILL.md | 06e9d0404f0e083ad58b36f44440d150 | **RÓŻNY** (wyjaśnienie niżej) |
+| references/audyt.md | 1027df8f… | OK |
+| references/dystraktory.md | e1b34e82… | OK |
+| references/styl-cem.md | 7b911fb1… | OK |
+| references/ufo3/STANDARD-UFO-3.0.md | b2dcb99f… | OK |
+| references/ufo3/wzorce-ufo3.txt | — | **BRAK** |
+| scripts/apply_plan.py | 440442d9… | OK |
+| scripts/audit_batch.py | 37955d30… | OK |
+| scripts/blind_review.py | e1e1c58a… | OK |
+| scripts/coverage.py | bc00f7db… | OK |
+| scripts/plan_batch.py | 49d0b698… | OK |
+| scripts/prep_source.py | a93cad53… | OK |
+| scripts/registry.py | af2d4144… | OK |
+| scripts/ufo3_audit.py | cfd0cd27… | OK |
+| scripts/ufo3_build.py | 73969a2c… | OK |
+| scripts/ufo3_contract.py | ecb6d0f6… | OK |
+| scripts/ufo3_sql.py | e838273b… | OK |
+| scripts/ufo3_templates.py | 36b557f2… | OK |
+| scripts/verify_source.py | 2d9ad41c… | OK |
+| scripts/zest_builder.py | 36522b8d… | OK |
+
+**ldek-eksport**: wszystkie 10 plików OK, żadnego brakującego ani nadmiarowego.
+
+**Skąd różnica w SKILL.md fabryki.** W zainstalowanej kopii wartość `description:` we frontmatterze jest owinięta w cudzysłowy `"…"`, co daje 46 741 B zamiast 46 739 B. Kiedy zdejmę te dwa znaki, md5 wychodzi dokładnie **29ce3aa221db1ca0cd51fd26087217c5**, czyli wzorzec. Treść jest więc identyczna bajt w bajt, a cudzysłowy najpewniej dodała platforma, kiedy przepisywała YAML przy synchronizacji. Na działanie skilla nie ma to wpływu, ale formalnie suma się nie zgadza.
+
+## 3. Znaczniki wersji
+
+- Fabryka v4: jest `## Pakiet UFO 3.0` (linia 54) i jest `## Changelog v4 — UFO 3.0 (2026-10-09)` (linia 838). ✅
+- Eksport v2: jest `### 2a. Batch UFO 3.0 — bloki wyjaśnień…` (linia 60). ✅
+- Standard: jest `**Wersja:** 3.0.2 · **Data:** 2026-10-09`. ✅
+
+## 4. Test ścieżki
+
+Pliku `wzorce-ufo3.txt` nie ma nigdzie: ani w skillu, ani na dysku, ani w projekcie. W projekcie najbliżej jest `claude/ufo3/wzorce/poprawki-chs-ufo3.txt` z 2026-10-08, z tymi samymi trzema pytaniami (chs-10-014, chs-11-011, chs-11-027). Jego md5 to `4f2f188f…`, a nie `ee5d3d7a…`, więc to inny plik. Puściłem na nim całą ścieżkę jako zamiennik, ale **wyniki nie są miarodajne dla wzorca**:
+
+| krok | wynik |
+|---|---|
+| `ufo3_templates.py --selftest` | `selftest OK` ✅ (nie zależy od pliku) |
+| `ufo3_build.py build` | zbudowano 3 pozycje ✅ |
+| `ufo3_audit.py` | 3 pozycje, 0 FAIL, 0 WARN ✅ |
+| `validate.py --topic-id CHS-11` | 2 błędy: `chs-11-027: brak bloku WYJAŚNIENIE`, `puste wyjaśnienie` ❌ |
+| `to_sql.py` | przerwany, ten sam błąd parsowania ❌ |
+| `ufo3_sql.py` | przerwany, ten sam błąd ❌ |
+| `grep -c 'DO $ufo_do$'` | brak `out/b.sql` |
+| `audit_batch.py` (fabryka) | **2 linie z „BŁĄD”**: brak WYJAŚNIENIE w chs-11-027 oraz brak `prawda:` w PROJEKT |
+
+Błędy wynikają ze starego pliku, nie ze skryptów. SKILL.md v4 wymaga w zestawach pola `WYJAŚNIENIE:` (jedno zdanie) i wiersza `prawda:`, a plik z 10-08 powstał przed tą regułą. Najpewniej `wzorce-ufo3.txt` to właśnie jego wersja poprawiona pod v4. Same skrypty są zgodne z sumami wzorca, więc po dograniu właściwego pliku ścieżka powinna przejść. Potwierdzić to może jednak dopiero test na nim.
+
+## 5. Werdykt
+
+Rozbieżności:
+- **BRAK** `ldek-fabryka/references/ufo3/wzorce-ufo3.txt`. Przez to punkt 4 jest niewykonany na wzorcu, a SKILL.md fabryki odsyła do nieistniejącego pliku (linie 61, 491, 741).
+- **RÓŻNY** `ldek-fabryka/SKILL.md`. Jedyna różnica to cudzysłowy wokół `description:`, które dodała platforma. Treść jest zgodna z 29ce3aa2… po ich zdjęciu.
+
+Jeśli dogrannasz `wzorce-ufo3.txt` do skilla (albo wrzucisz go tu jako załącznik), powtórzę punkt 4 na właściwym pliku.

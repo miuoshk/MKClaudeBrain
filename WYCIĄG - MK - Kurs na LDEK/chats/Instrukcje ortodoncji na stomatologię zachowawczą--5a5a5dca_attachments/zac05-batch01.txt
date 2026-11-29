@@ -1,0 +1,749 @@
+ID: ZAC05-001
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Kolejność trzech stadiów rozwoju zęba, w których kolejno powstają hipodoncja, regionalna odontodysplazja i makrodoncja, jest następująca:
+
+A. różnicowanie histologiczne → tworzenie listewki zębowej → różnicowanie morfologiczne
+B. tworzenie listewki zębowej → różnicowanie histologiczne → różnicowanie morfologiczne
+C. różnicowanie morfologiczne → różnicowanie histologiczne → tworzenie listewki zębowej
+D. tworzenie listewki zębowej → różnicowanie morfologiczne → różnicowanie histologiczne
+E. apozycja matrycy organicznej i mineralizacja → tworzenie listewki zębowej → różnicowanie morfologiczne, przy czym kolejność ta odpowiada narastającej złożoności zaburzeń rozwojowych obserwowanych w poszczególnych grupach zębów
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Hipodoncja powstaje na etapie **tworzenia listewki zębowej** (indukcja i proliferacja), regionalna odontodysplazja — w stadium **różnicowania histologicznego**, a makrodoncja w stadium **różnicowania morfologicznego**. Ta kolejność odpowiada naturalnemu następstwu etapów odontogenezy: najpierw powstaje sam zawiązek, potem różnicują się tkanki, a na końcu kształtuje się rozmiar i kształt zęba. Apozycja i mineralizacja to stadium jeszcze późniejsze, w którym powstają zaburzenia struktury szkliwa i zębiny, nie zaś zaburzenia liczby czy wielkości zębów.
+
+PROJEKT:
+encja: przyporządkowanie zaburzeń rozwojowych do stadiów odontogenezy
+dowód: [5.1] "Tworzenie listewki zębowej – indukcja i proliferacja | Hipodoncja, oligodoncja, anodoncja"
+A: mutacja=kolejność | kotwica=zawiera trzy realne stadia rozwojowe z klasyfikacji | granica=hipodoncja powstaje na etapie tworzenia listewki, które poprzedza różnicowanie histologiczne
+B: KLUCZ
+C: mutacja=kolejność | kotwica=odwraca prawidłową sekwencję, zachowując realne stadia | granica=tworzenie listewki jest pierwszym, nie ostatnim stadium odontogenezy
+D: mutacja=kolejność | kotwica=poprawnie rozpoczyna od tworzenia listewki | granica=regionalna odontodysplazja powstaje w różnicowaniu histologicznym, które poprzedza morfologiczne
+E: mutacja=stadium | kotwica=apozycja jest realnym stadium rozwojowym z tej samej klasyfikacji | granica=na etapie apozycji powstają zaburzenia struktury tkanek, nie hipodoncja
+
+---
+
+ID: ZAC05-002
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe zestawienie pary pojęć dotyczących zaburzeń liczby zębów:
+
+A. hyperdontia vera — nadmierna liczba zębów rzeczywista; hyperdontia spuria — spowodowana przetrwaniem zęba mlecznego
+B. dentes supernumerarii — zęby o nieprawidłowej budowie; dentes supplementari — zęby o budowie prawidłowej
+C. hypodontia vera — brak zawiązka zęba; hypodontia spuria — całkowicie zatrzymane zęby
+D. hipodoncja — brak jednego lub kilku zębów; oligodoncja — brak sześciu lub więcej zębów
+E. dentitio tertia — trzecie ząbkowanie polegające na wyrzynaniu się zębów zatrzymanych po usunięciu zębów utrudniających ich erupcję
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Zestawienie w opcji E myli dwa odrębne zjawiska. **Dentitio tertia** to niezwykle rzadkie trzecie ząbkowanie, w którym po usunięciu zębów **stałych** wyrzynają się kolejne zęby. Natomiast wyrzynanie się zębów **zatrzymanych** po usunięciu zębów utrudniających erupcję jest zjawiskiem odrębnym i bywa **mylnie** brane za trzecie ząbkowanie — to właśnie ta pomyłka została tu wpisana w definicję. Pozostałe cztery pary są zestawione prawidłowo.
+
+PROJEKT:
+encja: rozróżnienie trzeciego ząbkowania od wyrzynania zębów zatrzymanych oraz pozostałych par pojęć
+dowód: [5.1.1] "Często wyrzynanie się zębów zatrzymanych (spowodowane usunięciem innych zębów utrudniających wyrznięcie) jest mylnie brane za trzecie ząbkowanie."
+A: mutacja=para | kotwica=prawidłowe rozróżnienie hiperdoncji prawdziwej i rzekomej | granica=hyperdontia spuria rzeczywiście wynika z przetrwania zęba mlecznego
+B: mutacja=para | kotwica=prawidłowe rozróżnienie zębów nadliczbowych i dodatkowych | granica=dentes supernumerarii mają nieprawidłową budowę, dodatkowe prawidłową
+C: mutacja=para | kotwica=prawidłowe rozróżnienie hipodoncji prawdziwej i pozornej | granica=hypodontia spuria dotyczy zębów całkowicie zatrzymanych
+D: mutacja=para | kotwica=prawidłowe rozróżnienie hipodoncji i oligodoncji | granica=oligodoncja to brak sześciu lub więcej zębów
+E: KLUCZ
+
+---
+
+ID: ZAC05-003
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zęba pośrodkowego (mesiodens):
+
+1) Ząb pośrodkowy wyrzyna się najczęściej wargowo, między zębami siecznymi szczęki.
+2) Częstość występowania zęba pośrodkowego jest większa u kobiet niż u mężczyzn.
+3) Zaburzenie jest dziedziczone jako cecha autosomalna dominująca.
+4) Częstość występowania zęba pośrodkowego waha się od 2 do 3,1%.
+5) W około 20% przypadków stwierdza się dwa lub trzy zęby pośrodkowe.
+
+A. 2 i 5
+B. 3 i 5
+C. 1, 2, 3 i 4
+D. 2, 3 i 5
+E. 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Ząb pośrodkowy jest **dziedziczony jako cecha autosomalna dominująca**, a **w około 20% przypadków** stwierdza się dwa lub trzy takie zęby. Wyrzyna się jednak **podniebiennie**, nie wargowo, powodując stłoczenie zębów siecznych. Występuje częściej u **mężczyzn** niż u kobiet, a jego częstość wynosi **0,5–0,7%** — wartość 2–3,1% opisuje częstość zwiększonej liczby zębów stałych w ogóle, nie samego zęba pośrodkowego.
+
+PROJEKT:
+encja: charakterystyka epidemiologiczna i kliniczna zęba pośrodkowego
+prawda: 3, 5
+fałsz: 1 — [5.1.1] "wyrzyna się podniebiennie między zębami siecznymi"; 2 — [5.1.1] "Częstość występowania waha się od 0,5 do 0,7% i jest większa u mężczyzn niż u kobiet."; 4 — [5.1.1] "waha się od 0,5 do 0,7%"
+dowód: [5.1.1] "Zaburzenie to jest dziedziczone jako cecha autosomalna dominująca."
+A: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o płci | granica=ząb pośrodkowy występuje częściej u mężczyzn niż u kobiet
+B: KLUCZ
+C: mutacja=podmiana pozycji 5 na 1, 2, 4 | kotwica=łączy jedną prawdziwą pozycję z trzema fałszywymi | granica=wyrzynanie jest podniebienne, przewaga dotyczy mężczyzn, a częstość wynosi 0,5–0,7%
+D: mutacja=dodanie pozycji 2 | kotwica=łączy prawdziwy zestaw z jedną fałszywą pozycją o płci | granica=przewaga występowania dotyczy mężczyzn, nie kobiet
+E: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o częstości | granica=częstość zęba pośrodkowego wynosi 0,5–0,7%, nie 2–3,1%
+
+---
+
+ID: ZAC05-004
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż zespół chorobowy, w którym charakterystyczne są liczne zęby nadliczbowe, przetrwałe zęby mleczne i zatrzymane zęby stałe:
+
+A. zespół Downa
+B. dysplazja obojczykowo-czaszkowa
+C. zespół Aperta
+D. zespół Crouzona
+E. zespół Gardnera
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Triada objawów — **liczne zęby nadliczbowe, przetrwałe zęby mleczne i zatrzymane zęby stałe** — jest charakterystyczna dla **dysplazji obojczykowo-czaszkowej**. Pozostałe cztery zespoły również należą do stanów, w których hiperdoncja bywa jednym z objawów, ale nie mają przypisanej tej swoistej triady. Zespół Aperta to akrocefalosyndaktylia, zespół Crouzona — wadliwe kostnienie czaszkowo-twarzowe, a zespół Downa i zespół Gardnera mają odrębne zestawy cech ogólnoustrojowych.
+
+PROJEKT:
+encja: przyporządkowanie triady objawów zębowych do dysplazji obojczykowo-czaszkowej
+dowód: [5.1.1] "dysplazja obojczykowoczaszkowa (liczne zęby nadliczbowe, przetrwałe zęby mleczne, zatrzymane zęby stałe)"
+A: mutacja=zespół | kotwica=realny zespół wymieniony wśród stanów przebiegających z hiperdoncją | granica=zespołowi Downa nie przypisano tej triady objawów zębowych
+B: KLUCZ
+C: mutacja=zespół | kotwica=realny zespół z tej samej listy, opisany jako akrocefalosyndaktylia | granica=zespół Aperta nie ma przypisanej triady z przetrwałymi zębami mlecznymi
+D: mutacja=zespół | kotwica=realny zespół z tej samej listy, opisany jako wadliwe kostnienie czaszkowo-twarzowe | granica=zespołowi Crouzona nie przypisano tej swoistej triady
+E: mutacja=zespół | kotwica=realny zespół wymieniony wśród stanów z hiperdoncją | granica=zespół Gardnera nie ma przypisanej tej triady objawów
+
+---
+
+ID: ZAC05-005
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który stosunek opisuje przewagę występowania zwiększonej liczby zębów stałych w szczęce w porównaniu z żuchwą?
+
+A. 2:1
+B. 5:1
+C. 1:8000
+D. 9:1
+E. 1:1, ponieważ hiperdoncja rozkłada się równomiernie między szczęką a żuchwą, a jedyną istotną różnicą epidemiologiczną pozostaje przewaga płci męskiej
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zwiększona liczba zębów stałych dotyczy szczęki znacznie częściej niż żuchwy — w stosunku **9:1**. Wartość 2:1 opisuje przewagę występowania u mężczyzn nad kobietami, a 5:1 — przewagę płci męskiej przy wydłużeniu korzeni (rhizomegalia). Stosunek 1:8000 to częstość występowania niecałkowitego rozwoju zębiny typu II, czyli zupełnie innego zaburzenia. Rozkład hiperdoncji nie jest równomierny — lokalizacja w szczęce jest jej wyraźną cechą epidemiologiczną.
+
+PROJEKT:
+encja: stosunek częstości hiperdoncji w szczęce do żuchwy wobec innych proporcji liczbowych
+dowód: [5.1.1] "waha się od 2 do 3,1%, jest większa u mężczyzn (2:1) i częściej dotyczy szczęki niż żuchwy (9:1)"
+A: mutacja=parametr | kotwica=realny stosunek z tego samego zdania, dotyczący przewagi płci | granica=2:1 opisuje przewagę mężczyzn nad kobietami, nie szczęki nad żuchwą
+B: mutacja=parametr | kotwica=realny stosunek z rozdziału, również dotyczący przewagi płci męskiej | granica=5:1 opisuje przewagę mężczyzn przy wydłużeniu korzeni
+C: mutacja=parametr | kotwica=realna proporcja z rozdziału, w formacie sugerującym częstość | granica=1:8000 to częstość niecałkowitego rozwoju zębiny typu II
+D: KLUCZ
+E: mutacja=zależność | kotwica=przewaga płci męskiej jest realną cechą epidemiologiczną hiperdoncji | granica=lokalizacja w szczęce jest wyraźnie przeważająca, w stosunku 9:1
+
+---
+
+ID: ZAC05-006
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjenta stwierdzono w uzębieniu mlecznym pojedynczy ząb nadliczbowy w okolicy zębów siecznych, o prawidłowym kształcie, niepowodujący stłoczeń ani zaburzeń wyrzynania. Prawidłowe postępowanie polega na:
+
+A. natychmiastowej ekstrakcji, ponieważ każdy ząb nadliczbowy predysponuje do zapaleń przyzębia
+B. leczeniu ortodontycznym z uzupełnieniem protetycznym po eksfoliacji
+C. obserwacji, ponieważ hiperdoncja w uzębieniu mlecznym rzadko stwarza problemy kliniczne z powodu występujących fizjologicznie trem
+D. ekstrakcji poprzedzonej badaniem radiologicznym w kierunku zębów zatrzymanych
+E. zeszlifowaniu powierzchni stycznych zęba nadliczbowego w celu zwolnienia miejsca w łuku, co pozwala zachować ząb bez ryzyka stłoczeń w uzębieniu stałym
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Hiperdoncja w uzębieniu **mlecznym rzadko stwarza problemy kliniczne**, ponieważ fizjologicznie występujące w tym uzębieniu tremy pozwalają pomieścić dodatkowy ząb bez stłoczeń. Ekstrakcja ze względu na zmiany estetyczne i funkcjonalne oraz predyspozycję do zapaleń przyzębia dotyczy natomiast zębów nadliczbowych w uzębieniu **stałym** — przeniesienie tego wskazania na uzębienie mleczne jest nadrozpoznaniem. Leczenie ortodontyczno-protetyczne jest wskazaniem przy **braku** zębów, nie ich nadmiarze.
+
+PROJEKT:
+encja: postępowanie w hiperdoncji uzębienia mlecznego wobec uzębienia stałego
+dowód: [5.1.1] "Hiperdoncja w uzębieniu mlecznym rzadko stwarza problemy kliniczne z powodu występujących fizjologicznie trem."
+A: mutacja=zakres wskazania | kotwica=predyspozycja do zapaleń przyzębia jest realnym argumentem za ekstrakcją | granica=to wskazanie dotyczy uzębienia stałego, nie mlecznego z fizjologicznymi tremami
+B: mutacja=wskazanie | kotwica=leczenie ortodontyczno-protetyczne jest realnym postępowaniem w zaburzeniach liczby zębów | granica=dotyczy braku zębów, nie ich nadmiaru
+C: KLUCZ
+D: mutacja=zakres wskazania | kotwica=badanie radiologiczne jest realnym elementem diagnostyki zaburzeń liczby zębów | granica=w opisanej sytuacji klinicznej ekstrakcja nie jest potrzebna
+E: mutacja=technika | kotwica=stripping jest realną techniką stosowaną przy makrodoncji | granica=w uzębieniu mlecznym z fizjologicznymi tremami nie ma wskazania do żadnej ingerencji
+
+---
+
+ID: ZAC05-007
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące zęba olbrzymiego (megadens):
+
+A. może być przyczyną stłoczeń zębów, zaburzeń zgryzowych i niekorzystnego wyglądu
+B. dotyczy zwykle zęba stałego siecznego przyśrodkowego szczęki
+C. częstość jego występowania wynosi 1,1%
+D. ma zwiększoną liczbę komór i kanałów korzeniowych proporcjonalnie do zwiększonej objętości korony, co odróżnia go od zębów podwójnych powstających w stadium proliferacji zawiązka
+E. może być obserwowany w jednostronnej hiperplazji twarzowej
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Ząb olbrzymi ma **jedną komorę i jeden kanał korzeniowy** — mimo zwiększonych wymiarów jego architektura wewnętrzna pozostaje pojedyncza. To właśnie ta cecha odróżnia go radiologicznie od zębów podwójnych. Pozostałe stwierdzenia są prawdziwe: makrodoncja dotyczy zwykle stałego zęba siecznego przyśrodkowego szczęki, występuje z częstością 1,1%, bywa obserwowana w jednostronnej hiperplazji twarzowej i ze względu na zwiększoną szerokość oraz długość może powodować stłoczenia i zaburzenia zgryzowe.
+
+PROJEKT:
+encja: budowa wewnętrzna i charakterystyka kliniczna zęba olbrzymiego
+dowód: [5.2.1] "Taki ząb olbrzymi (megadens, macrodens) ma jedną komorę i jeden kanał korzeniowy."
+A: mutacja=cecha | kotwica=prawdziwe następstwo kliniczne makrodoncji | granica=zwiększona szerokość i długość rzeczywiście powodują stłoczenia i zaburzenia zgryzowe
+B: mutacja=cecha | kotwica=prawdziwa lokalizacja najczęstsza dla makrodoncji | granica=makrodoncja rzeczywiście dotyczy zwykle stałego siekacza przyśrodkowego szczęki
+C: mutacja=cecha | kotwica=prawdziwa wartość częstości występowania | granica=1,1% jest prawidłową wartością dla tej zmiany
+D: KLUCZ
+E: mutacja=cecha | kotwica=prawdziwy kontekst kliniczny występowania makrodoncji | granica=jednostronna hiperplazja twarzowa jest realnie wymieniana w tym kontekście
+
+---
+
+ID: ZAC05-008
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Częstość występowania zębów bliźniaczych i zlanych w uzębieniu stałym wynosi:
+
+A. 0,5–1,6%
+B. 0,3–1,8%
+C. 0,1–0,2%
+D. 1–9%
+E. 2–3,1%, przy czym wartość ta odnosi się do obu rodzajów uzębienia łącznie i jest zbliżona do częstości pozostałych zaburzeń kształtu korony
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zęby bliźniacze i zlane występują w uzębieniu stałym z częstością **0,1–0,2%**, a więc znacznie rzadziej niż w uzębieniu mlecznym, gdzie wynosi ona 0,5–1,6%. Wartość 0,3–1,8% opisuje hiperdoncję w uzębieniu mlecznym, 1–9% — częstość dodatkowych korzeni w uzębieniu mlecznym, a 2–3,1% — zwiększoną liczbę zębów stałych. Wszystkie te wartości leżą blisko siebie, więc rozróżnienie wymaga przypisania liczby do właściwego zaburzenia i rodzaju uzębienia.
+
+PROJEKT:
+encja: częstość występowania zębów bliźniaczych i zlanych w uzębieniu stałym
+dowód: [5.3.1.1] "Zęby bliźniacze i zlane występują częściej w uzębieniu mlecznym (0,5–1,6%) niż stałym (0,1–0,2%)"
+A: mutacja=uzębienie | kotwica=realna wartość z tego samego zdania, dotycząca uzębienia mlecznego | granica=0,5–1,6% opisuje uzębienie mleczne, nie stałe
+B: mutacja=zaburzenie | kotwica=realna wartość z rozdziału, o zbliżonym rzędzie wielkości | granica=0,3–1,8% opisuje hiperdoncję w uzębieniu mlecznym
+C: KLUCZ
+D: mutacja=zaburzenie | kotwica=realna wartość z rozdziału, dotycząca uzębienia mlecznego | granica=1–9% opisuje częstość dodatkowych korzeni w uzębieniu mlecznym
+E: mutacja=zaburzenie | kotwica=realna wartość z rozdziału, dotycząca zaburzeń liczby zębów | granica=2–3,1% opisuje zwiększoną liczbę zębów stałych, nie zęby podwójne
+
+---
+
+ID: ZAC05-009
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między rodzajem zlania zawiązków a liczbą zębów w łuku:
+
+A. zlanie dwóch zawiązków zębów prawidłowych nie zmienia liczby zębów, a zlanie zawiązka prawidłowego z dodatkowym powoduje brak jednego zęba
+B. każde zlanie zawiązków zmniejsza liczbę zębów w łuku o jeden, niezależnie od tego, jakie zawiązki uległy połączeniu
+C. zlanie dwóch zawiązków zębów prawidłowych powoduje brak jednego zęba, a zlanie zawiązka prawidłowego z dodatkowym nie zmienia liczby zębów
+D. rodzaj zlanych zawiązków nie ma wpływu na liczbę zębów, ponieważ zlanie dotyczy wyłącznie tkanek korony
+E. zlanie zawiązków zawsze zwiększa liczbę zębów w łuku, ponieważ powstający ząb podwójny liczony jest jako dwie odrębne jednostki
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kierunek zależności jest następujący: gdy zlaniu ulegają **dwa zawiązki zębów prawidłowych**, jeden ząb „znika" z łuku — stwierdza się **brak jednego zęba**. Natomiast gdy zlanie dotyczy zawiązka **prawidłowego i dodatkowego**, liczba zębów **się nie zmienia**, bo ubytek jednej jednostki kompensuje obecność zawiązka nadliczbowego. Opcja A odwraca te dwa przypadki. Zlanie obejmuje przy tym szkliwo i zębinę, a więc nie ogranicza się do samej korony, i nigdy nie zwiększa liczby zębów.
+
+PROJEKT:
+encja: wpływ rodzaju zlanych zawiązków na liczbę zębów w łuku
+dowód: [5.3.1.1] "Jeśli zlaniu ulegają dwa zawiązki zębów prawidłowych, stwierdza się brak jednego zęba."
+A: mutacja=kierunek | kotwica=zawiera oba realne przypadki zlania, w odwróconym przypisaniu | granica=to zlanie dwóch prawidłowych zawiązków powoduje brak zęba, nie odwrotnie
+B: mutacja=zakres | kotwica=zmniejszenie liczby zębów jest realnym następstwem części zlań | granica=przy zlaniu zawiązka prawidłowego z dodatkowym liczba zębów się nie zmienia
+C: KLUCZ
+D: mutacja=zależność | kotwica=zlanie faktycznie dotyczy tkanek twardych korony | granica=zlanie obejmuje szkliwo i zębinę, a rodzaj zawiązków wprost wpływa na liczbę zębów
+E: mutacja=kierunek | kotwica=ząb podwójny wizualnie przypomina dwie jednostki | granica=zlanie nigdy nie zwiększa liczby zębów w łuku
+
+---
+
+ID: ZAC05-010
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Cecha Carabellego u rasy kaukaskiej występuje z częstością:
+
+A. 6,3%
+B. 0,5–4,3%
+C. 15–40%
+D. 17,4–90%
+E. 49,5%
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Cecha Carabellego u rasy kaukaskiej występuje z częstością **17,4–90%** — bardzo szeroki zakres wynika z dużej różnorodności morfologicznej tej cechy, od płytkiego dołka po wyraźny guzek. Wartość 49,5% dotyczy konkretnie populacji wrocławskiej i mieści się w tym szerszym przedziale, ale nie opisuje całej rasy kaukaskiej. Pozostałe wartości należą do innych zaburzeń: 6,3% to taurodontyzm w stałych zębach trzonowych, 0,5–4,3% — ząb wynicowany w populacji azjatyckiej, a 15–40% — redukcja liczby korzeni w drugich i trzecich zębach trzonowych.
+
+PROJEKT:
+encja: częstość występowania cechy Carabellego u rasy kaukaskiej wobec innych wartości epidemiologicznych
+dowód: [5.3.1.1] "u rasy kaukaskiej wynosi 17,4–90%"
+A: mutacja=zaburzenie | kotwica=realna wartość z rozdziału, dotycząca innej cechy morfologicznej | granica=6,3% opisuje taurodontyzm w zębach trzonowych stałych
+B: mutacja=zaburzenie | kotwica=realna wartość z rozdziału, dotycząca populacji azjatyckiej | granica=0,5–4,3% opisuje ząb wynicowany, nie cechę Carabellego
+C: mutacja=zaburzenie | kotwica=realna wartość z rozdziału, dotycząca zębów trzonowych | granica=15–40% opisuje redukcję liczby korzeni w drugich i trzecich trzonowcach
+D: KLUCZ
+E: mutacja=populacja | kotwica=realna wartość dotycząca dokładnie tej samej cechy morfologicznej | granica=49,5% opisuje populację wrocławską, nie całą rasę kaukaską
+
+---
+
+ID: ZAC05-011
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zębów bliźniaczych:
+
+1) Powstanie zębów bliźniaczych wiąże się z częściowym podziałem zawiązka w stadium proliferacji.
+2) Zęby bliźniacze powstają wskutek połączenia dwóch odrębnych zawiązków w obrębie szkliwa i zębiny.
+3) Korona zęba bliźniaczego jest wąska, ze zwężeniem przyszyjkowym.
+4) Badanie radiologiczne ujawnia dwie oddzielne komory i dwa kanały korzeniowe.
+5) Badanie radiologiczne ujawnia wspólną komorę i jeden kanał korzeniowy.
+
+A. wszystkie wymienione
+B. 1, 3, 4 i 5
+C. 1 i 5
+D. 4 i 5
+E. 1 i 3
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zęby bliźniacze powstają wskutek **częściowego podziału zawiązka** w stadium proliferacji, a badanie radiologiczne ujawnia **wspólną komorę i jeden kanał korzeniowy** — to bezpośrednie następstwo tego, że mamy do czynienia z jednym, niecałkowicie podzielonym zawiązkiem. Połączenie dwóch odrębnych zawiązków w obrębie szkliwa i zębiny opisuje natomiast zęby **zlane**, nie bliźniacze. Korona zęba bliźniaczego jest **szeroka**, podzielona bruzdą na powierzchni wargowej lub z nacięciem brzegu siecznego, a nie wąska.
+
+PROJEKT:
+encja: mechanizm powstawania i obraz radiologiczny zębów bliźniaczych
+prawda: 1, 5
+fałsz: 2 — [5.3.1.1] "Są wynikiem połączenia dwóch (lub więcej)"; 3 — [5.3.1.1] "Powstaje wtedy ząb o szerokiej koronie podzielonej bruzdą na powierzchni wargowej"; 4 — [5.3.1.1] "Badanie radiologiczne ujawnia wspólną komorę i jeden kanał korzeniowy."
+dowód: [5.3.1.1] "Ich powstanie wiąże się z częściowym podziałem"
+A: mutacja=dodanie pozycji 2, 3, 4 | kotwica=sugeruje pełną zgodność wszystkich opisów | granica=trzy z tych stwierdzeń opisują zęby zlane albo odwracają obraz radiologiczny
+B: mutacja=dodanie pozycji 3, 4 | kotwica=zachowuje prawdziwe pozycje przy dwóch fałszywych o koronie i komorach | granica=korona jest szeroka, a komora wspólna z jednym kanałem
+C: KLUCZ
+D: mutacja=podmiana pozycji 1 na 4 | kotwica=zestawia dwa wykluczające się opisy radiologiczne | granica=obraz radiologiczny pokazuje wspólną komorę, nie dwie oddzielne
+E: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje prawdziwą pozycję o mechanizmie przy fałszywej o koronie | granica=korona zęba bliźniaczego jest szeroka, nie wąska
+
+---
+
+ID: ZAC05-012
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zębów zrośniętych:
+
+1) Ich powstanie wiąże się z brakiem przegrody kostnej oddzielającej dwa zawiązki.
+2) Zawiązki są połączone powstającym cementem.
+3) Korony zębów są oddzielne, czasem zbliżone do siebie.
+4) Korzenie są połączone na różnie dużej powierzchni, niekiedy tylko w obrębie wierzchołków.
+5) Patologia ta sprawia trudności podczas ekstrakcji.
+
+A. wszystkie wymienione
+B. 1, 2, 4 i 5
+C. 1, 3, 4 i 5
+D. 1, 2, 3 i 4
+E. 3 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest prawdziwych. Zęby zrośnięte powstają wskutek **braku przegrody kostnej** oddzielającej dwa zawiązki, co powoduje ich przemieszczenie i stłoczenie oraz **połączenie powstającym cementem**. Klinicznie **korony pozostają oddzielne**, a **korzenie są połączone** na różnie dużej powierzchni — niekiedy tylko w obrębie wierzchołków. Ta budowa tłumaczy bezpośrednio ostatnią cechę: **trudności podczas ekstrakcji**, bo próba usunięcia jednego zęba pociąga za sobą drugi.
+
+PROJEKT:
+encja: mechanizm powstawania, obraz kliniczny i następstwa zębów zrośniętych
+prawda: 1, 2, 3, 4, 5
+dowód: [5.3.1.1] "Ich powstanie wiąże się z brakiem przegrody kostnej"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 3 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji | granica=pomija prawdziwy fakt o oddzielnych koronach zębów zrośniętych
+C: mutacja=usunięcie pozycji 2 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji | granica=pomija prawdziwy fakt o połączeniu zawiązków powstającym cementem
+D: mutacja=usunięcie pozycji 5 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji | granica=pomija prawdziwe następstwo kliniczne — trudności podczas ekstrakcji
+E: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=zawęża zestaw do dwóch pozycji klinicznych | granica=pomija mechanizm powstawania i opis połączenia korzeni
+
+---
+
+ID: ZAC05-013
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących taurodontyzmu:
+
+1) Cechuje się wydłużeniem korony i przesunięciem rozwidlenia korzeni w kierunku wierzchołkowym.
+2) Charakteryzuje się brakiem przyszyjkowego zwężenia korony.
+3) Na zdjęciu RTG widoczna jest wydłużona komora i krótkie korzenie.
+
+A. 1, 2 i 3
+B. 1, 3, 4 i 5
+C. 1, 3 i 4
+D. tylko 2
+E. 2, 3 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie trzy stwierdzenia trafnie opisują taurodontyzm. Zaburzenie cechuje się **wydłużeniem korony i przesunięciem rozwidlenia korzeni w kierunku wierzchołkowym** oraz **brakiem przyszyjkowego zwężenia korony**, co razem daje charakterystyczny obraz radiologiczny: **wydłużoną komorę i krótkie korzenie**. Zaburzenie występuje jednostronnie lub symetrycznie w stałych zębach trzonowych (6,3%), a w zależności od nasilenia zmian wyróżnia się zęby hiper-, mezo- i hipotaurodontyczne.
+
+PROJEKT:
+encja: obraz kliniczny i radiologiczny taurodontyzmu
+prawda: 1, 2, 3
+dowód: [5.3.1.1] "przesunięciem rozwidlenia korzeni w kierunku wierzchołkowym"
+A: KLUCZ
+B: mutacja=dodanie nieistniejących pozycji | kotwica=konstrukcja typowa dla zestawów pięcioelementowych | granica=zestaw zawiera tylko trzy stwierdzenia, wszystkie prawdziwe
+C: mutacja=usunięcie pozycji 2 z dodaniem nieistniejącej | kotwica=zachowuje dwie prawdziwe pozycje | granica=pomija prawdziwy brak przyszyjkowego zwężenia korony
+D: mutacja=usunięcie pozycji 1, 3 | kotwica=ogranicza zestaw do jednej pozycji | granica=pomija dwie pozostałe prawdziwe cechy taurodontyzmu
+E: mutacja=usunięcie pozycji 1 z dodaniem nieistniejącej | kotwica=zachowuje dwie prawdziwe pozycje | granica=pomija prawdziwe wydłużenie korony i przesunięcie rozwidlenia korzeni
+
+---
+
+ID: ZAC05-014
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Ząb wynicowany występuje najczęściej w populacji:
+
+A. wrocławskiej
+B. kaukaskiej
+C. azjatyckiej
+D. eskimoskiej
+E. eskimoskiej i azjatyckiej z jednakową częstością, sięgającą w obu przypadkach kilkunastu procent badanej populacji dorosłych
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Ząb wynicowany występuje zwłaszcza w populacji **eskimoskiej — do 15%**, a w azjatyckiej znacznie rzadziej, bo z częstością 0,5–4,3%. Częstości w obu populacjach różnią się więc kilkukrotnie, co wyklucza odpowiedź o jednakowym występowaniu. Populacja kaukaska i wrocławska pojawiają się natomiast w kontekście cechy Carabellego (odpowiednio 17,4–90% i 49,5%), a nie zęba wynicowanego.
+
+PROJEKT:
+encja: rozkład populacyjny występowania zęba wynicowanego
+dowód: [5.3.1.1] "Występuje zwłaszcza w populacji eskimoskiej (do 15%) i azjatyckiej (0,5–4,3%)."
+A: mutacja=populacja | kotwica=realna populacja z rozdziału, z podaną częstością cechy morfologicznej | granica=populacja wrocławska opisywana jest w kontekście cechy Carabellego
+B: mutacja=populacja | kotwica=realna populacja z rozdziału, z podaną częstością | granica=rasa kaukaska opisywana jest w kontekście cechy Carabellego
+C: mutacja=populacja | kotwica=realna populacja wymieniona w tym samym zdaniu o zębie wynicowanym | granica=w populacji azjatyckiej częstość jest kilkukrotnie niższa (0,5–4,3%) niż w eskimoskiej
+D: KLUCZ
+E: mutacja=zależność | kotwica=obie populacje są realnie wymieniane razem w kontekście tej zmiany | granica=częstości różnią się kilkukrotnie: do 15% wobec 0,5–4,3%
+
+---
+
+ID: ZAC05-015
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących nieprawidłowości liczby korzeni:
+
+1) Zwiększoną liczbę korzeni obserwuje się najczęściej w zębach siecznych.
+2) Dodatkowe korzenie są usytuowane po stronie językowej i zazwyczaj cieńsze, stożkowe i zakrzywione.
+3) Częstość występowania dodatkowych korzeni w uzębieniu stałym sięga 45%.
+4) Korzenie klinowe mają dwa lub trzy kanały, a piramidalne jeden kanał.
+5) Redukcja liczby korzeni dotyczy najczęściej zębów stałych drugich i trzecich trzonowych.
+
+A. 1 i 4
+B. 2 i 3
+C. żadne z wymienionych
+D. 2 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 2 i 5: dodatkowe korzenie są usytuowane **po stronie językowej**, zazwyczaj cieńsze, stożkowe i zakrzywione, a redukcja liczby korzeni dotyczy najczęściej **drugich i trzecich zębów trzonowych stałych** (15–40%). Zwiększoną liczbę korzeni obserwuje się w zębach siecznych **rzadko** — częściej pojawia się tam rozdwojenie wierzchołka. Częstość dodatkowych korzeni sięgająca 45% dotyczy uzębienia **stałego**, ale stwierdzenie 3 podaje ją prawidłowo — problem leży w opcji 4, gdzie liczba kanałów jest odwrócona: to korzenie **klinowe mają jeden kanał, a piramidalne dwa lub trzy**.
+
+PROJEKT:
+encja: morfologia i częstość dodatkowych oraz zredukowanych korzeni
+prawda: 2, 5
+fałsz: 1 — [5.3.2] "Zwiększoną liczbę korzeni rzadko obserwuje się w zębach siecznych"; 3 — [5.3.2] "w uzębieniu mlecznym wynosi 1–9%, a w stałym sięga 45%"; 4 — [5.3.2] "Korzenie klinowe mają jeden kanał, a piramidalne dwa lub trzy kanały."
+dowód: [5.3.2] "drugich i trzecich trzonowych (15–40%) i występuje częściej u kobiet"
+A: mutacja=podmiana pozycji 2, 5 na 1, 4 | kotwica=zestawia dwa fałszywe stwierdzenia o lokalizacji i kanałach | granica=w zębach siecznych dodatkowe korzenie są rzadkie, a liczba kanałów jest odwrócona
+B: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej dotyczącej częstości | granica=pomija prawdziwą lokalizację redukcji korzeni w drugich i trzecich trzonowcach
+C: mutacja=usunięcie pozycji 2, 5 | kotwica=„żadne z wymienionych" kusi przy złożonym zestawie liczbowym | granica=stwierdzenia o lokalizacji dodatkowych korzeni i redukcji w trzonowcach są prawdziwe
+D: KLUCZ
+E: mutacja=dodanie pozycji 1, 3 | kotwica=łączy prawdziwe pozycje z dwiema dotyczącymi częstości i lokalizacji | granica=w zębach siecznych zwiększona liczba korzeni występuje rzadko
+
+---
+
+ID: ZAC05-016
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który ząb, ze względu na zbieżne w kierunku powierzchni żującej ustawienie bocznych powierzchni korony, przypomina kształtem pąk kwiatu?
+
+A. ząb Pflügera
+B. ząb Hutchinsona
+C. ząb morwowy
+D. ząb stalaktytowy
+E. ząb wgłobiony
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Ząb o **zbieżnym w kierunku powierzchni żującej ustawieniu bocznych powierzchni korony**, przypominający pąk kwiatu, nosi nazwę **zęba Pflügera** (dens Pflüger, Moon's molar) i dotyczy pierwszych zębów trzonowych. Zęby **morwowe i stalaktytowe** to natomiast odrębna zmiana występująca zamiast tej pierwszej: niedorozwój guzków na powierzchni żującej, pokrytych nierównomiernie odłożonym szkliwem w postaci wysepek. Zęby Hutchinsona to zęby sieczne w kile wrodzonej, a ząb wgłobiony charakteryzuje się odwrotnie ułożonymi tkankami w powiększonej komorze.
+
+PROJEKT:
+encja: przyporządkowanie nazw morfologicznych zębów do ich charakterystycznych kształtów
+dowód: [5.3.2] "określany mianem zęba Pflügera"
+A: KLUCZ
+B: mutacja=nazwa | kotwica=realna nazwa zęba o nieprawidłowym kształcie, z tej samej klasyfikacji | granica=zęby Hutchinsona to zęby sieczne w kile wrodzonej, nie zęby trzonowe o kształcie pąka
+C: mutacja=nazwa | kotwica=realna nazwa zęba trzonowego o zmienionym kształcie, z tego samego akapitu | granica=ząb morwowy cechuje niedorozwój guzków ze szkliwem w postaci wysepek
+D: mutacja=nazwa | kotwica=realna nazwa z tego samego akapitu, synonim zęba morwowego | granica=ząb stalaktytowy opisuje niedorozwój guzków, nie zbieżność powierzchni bocznych
+E: mutacja=nazwa | kotwica=realna nazwa zaburzenia kształtu korony z tego samego rozdziału | granica=ząb wgłobiony cechuje odwrotne ułożenie tkanek w powiększonej komorze
+
+---
+
+ID: ZAC05-017
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących mikrodoncji:
+
+1) Zmniejszenie wymiarów zębów jest często związane ze zmianą kształtu zębów.
+2) Uogólniona mikrodoncja występuje często i dotyczy zwykle całego uzębienia.
+3) Uogólniona mikrodoncja jest obserwowana w dysplazji ektodermalnej i zespole Downa.
+4) Mikrodoncja najczęściej dotyczy zębów stałych siecznych bocznych szczęki.
+5) Stożkowy kształt koron siekaczy bocznych bywa uważany za przejściową formę hipodoncji.
+
+A. 1, 2, 4 i 5
+B. 2, 3, 4 i 5
+C. 1, 3, 4 i 5
+D. żadne z wymienionych
+E. 3 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe są stwierdzenia 1, 3, 4 i 5: zmniejszenie wymiarów zębów **często wiąże się ze zmianą ich kształtu**, uogólniona mikrodoncja jest obserwowana w **dysplazji ektodermalnej, zespole Downa** oraz niewydolności przysadki mózgowej, zmiana najczęściej dotyczy **stałych siekaczy bocznych szczęki** o stożkowych koronach (peg lateral incisors), a taki kształt bywa uważany za **przejściową formę hipodoncji**. Fałszywe jest wyłącznie stwierdzenie 2 — uogólniona mikrodoncja występuje **rzadko**, a typowa jest postać dotycząca pojedynczych zębów.
+
+PROJEKT:
+encja: postacie, lokalizacja i kontekst kliniczny mikrodoncji
+prawda: 1, 3, 4, 5
+fałsz: 2 — [5.2.2] "Uogólniona mikrodoncja występuje rzadko i jest obserwowana w dysplazji ektodermalnej"
+dowód: [5.2.2] "zębów stałych siecznych bocznych szczęki (korony mają kształt stożkowy, peg lateral incisors)"
+A: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o częstości | granica=uogólniona mikrodoncja występuje rzadko, nie często
+B: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej | granica=postać uogólniona jest rzadka, a nie typowa dla tego zaburzenia
+C: KLUCZ
+D: mutacja=usunięcie wszystkich | kotwica=„żadne z wymienionych" kusi przy rozbudowanym zestawie | granica=cztery z pięciu stwierdzeń trafnie opisują mikrodoncję
+E: mutacja=usunięcie pozycji 1, 4 | kotwica=zawęża prawdziwy zestaw do dwóch pozycji | granica=pomija związek ze zmianą kształtu i najczęstszą lokalizację zmiany
+
+---
+
+ID: ZAC05-018
+TEMAT: ZAC-05
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który termin określa skrócenie długości korzeni, w którym długość korzenia jest równa długości korony lub od niej mniejsza?
+
+A. rhizomegalia
+B. rhizomicria
+C. mikrodoncja
+D. taurodontyzm
+E. cynodontyzm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Skrócenie długości korzeni, w którym korzeń jest **równy długości korony lub od niej krótszy**, określa się jako **rhizomicria**. W postaci uogólnionej może występować dziedzicznie (short root) albo powstać w następstwie osteoporozy bądź dysplazji zębiny typu 1. **Rhizomegalia** to zjawisko przeciwne — wydłużenie korzeni. Mikrodoncja dotyczy zmniejszenia wymiarów całego zęba, nie samych korzeni, a taurodontyzm i cynodontyzm opisują położenie rozwidlenia korzeni i wielkość komory, nie długość korzenia względem korony.
+
+PROJEKT:
+encja: terminologia zmian długości korzeni
+dowód: [5.2.3] "Skrócenie długości korzeni (rhizomicria) występuje wówczas, gdy długość korzenia jest równa długości korony lub mniejsza od niej"
+A: mutacja=kierunek | kotwica=realny termin z tego samego akapitu, opisujący zmianę długości korzeni | granica=rhizomegalia to wydłużenie korzeni, zjawisko przeciwne do opisanego
+B: KLUCZ
+C: mutacja=zakres | kotwica=realny termin dotyczący zmniejszenia wymiarów w uzębieniu | granica=mikrodoncja dotyczy wymiarów całego zęba, nie długości korzeni
+D: mutacja=cecha | kotwica=realny termin opisujący nieprawidłowość korzeni | granica=taurodontyzm dotyczy położenia rozwidlenia korzeni i wielkości komory
+E: mutacja=cecha | kotwica=realny termin opisujący nieprawidłowość korzeni z tego samego rozdziału | granica=cynodontyzm dotyczy małej komory i rozwidlenia przy połączeniu szkliwno-cementowym
+
+---
+
+ID: ZAC05-019
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Do czynników etiologicznych zębów podwójnych nie należy:
+
+A. zmiany genetyczne
+B. choroby zakaźne
+C. awitaminoza
+D. urazy mechaniczne
+E. nadmierna podaż fluoru
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wśród czynników etiologicznych zębów podwójnych wymienia się **zmiany genetyczne, choroby zakaźne, awitaminozę i urazy mechaniczne**. **Nadmierna podaż fluoru** należy natomiast do czynników systemowych powodujących zaburzenia struktury szkliwa — prowadzi do fluorozy, a nie do zaburzeń kształtu korony powstających w stadium proliferacji. Rozróżnienie ma podłoże chronologiczne: zęby podwójne powstają na etapie proliferacji zawiązka, a fluoroza znacznie później, w fazie apozycji i mineralizacji.
+
+PROJEKT:
+encja: czynniki etiologiczne zębów podwójnych wobec czynników uszkadzających szkliwo
+dowód: [5.3.1.1] "Wśród czynników etiologicznych wymienia się zmiany genetyczne, choroby zakaźne, awitaminozę i urazy mechaniczne."
+A: mutacja=czynnik | kotwica=realny, wprost wymieniony czynnik etiologiczny zębów podwójnych | granica=zmiany genetyczne należą do czynników etiologicznych tej zmiany
+B: mutacja=czynnik | kotwica=realny, wprost wymieniony czynnik etiologiczny zębów podwójnych | granica=choroby zakaźne należą do czynników etiologicznych tej zmiany
+C: mutacja=czynnik | kotwica=realny, wprost wymieniony czynnik etiologiczny zębów podwójnych | granica=awitaminoza należy do czynników etiologicznych tej zmiany
+D: mutacja=czynnik | kotwica=realny, wprost wymieniony czynnik etiologiczny zębów podwójnych | granica=urazy mechaniczne należą do czynników etiologicznych tej zmiany
+E: KLUCZ
+
+---
+
+ID: ZAC05-020
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjenta w uzębieniu stałym stwierdzono ząb podwójny z dwiema oddzielnymi komorami i oddzielnymi kanałami korzeniowymi, zgłaszającego się z powodu niezadowalającego wyglądu. Prawidłowe postępowanie polega na:
+
+A. zaakcentowaniu pionowej bruzdy korony w celu naśladowania dwóch oddzielnych zębów
+B. ekstrakcji zęba podwójnego i uzupełnieniu protetycznym
+C. odstąpieniu od leczenia, ponieważ zęby podwójne w uzębieniu stałym nie wymagają interwencji
+D. selektywnym zeszlifowaniu rozłożonym w czasie, pozwalającym na odłożenie trzeciorzędowej zębiny reakcyjnej
+E. rozdzieleniu korony wiertłem lub dyskiem diamentowym, a następnie zmodyfikowaniu kształtu zębów materiałem złożonym
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Przy **oddzielnych komorach i kanałach** możliwe jest **rozdzielenie korony wiertłem lub dyskiem diamentowym** i następcze zmodyfikowanie kształtu zębów materiałem złożonym — architektura wewnętrzna zęba na to pozwala. Zaakcentowanie pionowej bruzdy jest rozwiązaniem stosowanym dopiero wtedy, gdy komora jest **wspólna** i podział korony nie jest łatwy. Selektywne zeszlifowanie rozłożone w czasie dotyczy natomiast guzka szponowatego, a nie zębów podwójnych. W uzębieniu stałym względy estetyczne stanowią wskazanie do leczenia, więc odstąpienie od niego byłoby błędem.
+
+PROJEKT:
+encja: dobór metody leczenia zęba podwójnego w zależności od budowy komory
+dowód: [5.3.1.1] "W przypadku oddzielnych komór i kanałów można koronę zęba rozdzielić wiertłem lub dyskiem diamentowym, a następnie zmodyfikować kształt zębów materiałem złożonym."
+A: mutacja=warunek anatomiczny | kotwica=realna metoda postępowania przy zębach podwójnych | granica=stosowana przy wspólnej komorze, gdy podział korony nie jest łatwy
+B: mutacja=metoda | kotwica=ekstrakcja jest realnym postępowaniem przy zębach podwójnych w uzębieniu mlecznym | granica=w uzębieniu stałym z oddzielnymi komorami możliwe jest leczenie zachowawcze
+C: mutacja=wskazanie | kotwica=brak konieczności leczenia jest realną regułą dla uzębienia mlecznego | granica=w uzębieniu stałym do leczenia skłaniają względy estetyczne
+D: mutacja=zmiana | kotwica=realna technika opisana w tym samym rozdziale, z prawdziwym uzasadnieniem biologicznym | granica=selektywne zeszlifowanie dotyczy guzka szponowatego, nie zębów podwójnych
+E: KLUCZ
+
+---
+
+ID: ZAC05-021
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cechy Carabellego:
+
+1) Jest uważana za pozostałość filogenetyczną po piątym guzku.
+2) Wykazuje dużą różnorodność morfologiczną: od dołka i bruzdy do różnej wielkości guzków.
+3) Najczęściej pojawia się na pierwszych zębach przedtrzonowych dolnych.
+4) Występuje najczęściej jednostronnie.
+5) W populacji wrocławskiej stwierdzono ją u 49,5% osób.
+
+A. 2 i 4
+B. 1 i 2
+C. 1 i 3
+D. 1, 2, 3 i 5
+E. 2, 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Cecha Carabellego jest uważana za **pozostałość filogenetyczną po piątym guzku** i wykazuje **dużą różnorodność morfologiczną** — od dołka i bruzdy lub niewielkiego wygórowania po guzki różnej wielkości. Właśnie ta zmienność uzasadnia określenie „cecha", a nie „guzek". Pojawia się jednak najczęściej na **pierwszych zębach trzonowych górnych**, nie przedtrzonowych dolnych, i występuje najczęściej **obustronnie**, a nie jednostronnie. W populacji wrocławskiej stwierdzono ją u 49,5% osób — ale ten fakt nie wchodzi do prawidłowego zestawu, bo pozycja 5 została w nim pominięta.
+
+PROJEKT:
+encja: pochodzenie, morfologia i lokalizacja cechy Carabellego
+prawda: 1, 2
+fałsz: 3 — [5.3.1.1] "Najczęściej pojawia się na pierwszych zębach trzonowych górnych"; 4 — [5.3.1.1] "Częstość jej występowania (najczęściej obustronnego) u rasy kaukaskiej wynosi 17,4–90%"; 5 — [5.3.1.1] "cechy Carabellego u 49,5% osób, głównie obustronne (41,5%)"
+dowód: [5.3.1.1] "uważa się za pozostałość filogenetyczną po piątym guzku"
+A: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o stronności | granica=cecha występuje najczęściej obustronnie, nie jednostronnie
+B: KLUCZ
+C: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o lokalizacji | granica=cecha pojawia się na pierwszych zębach trzonowych górnych
+D: mutacja=dodanie pozycji 3, 5 | kotwica=łączy prawdziwy zestaw z pozycjami o lokalizacji i epidemiologii | granica=lokalizacja dotyczy trzonowców górnych, nie przedtrzonowców dolnych
+E: mutacja=podmiana pozycji 1 na 3, 4 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=lokalizacja i stronność są opisane odwrotnie do rzeczywistości
+
+---
+
+ID: ZAC05-022
+TEMAT: ZAC-05
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących postępowania w zaburzeniach kształtu korony:
+
+1) Guzek Carabellego nie wymaga interwencji, gdy oddzielająca go bruzda jest płytka.
+2) Głęboka bruzda oddzielająca guzek Carabellego powinna być zalakowana.
+3) Guzek szponowaty wymaga interwencji, gdy zaburza płaszczyznę zgryzową.
+4) W leczeniu guzka szponowatego zaleca się rozłożone w czasie selektywne zeszlifowanie.
+5) Aseptyczne wycięcie guzka szponowatego bywa łączone z częściową pulpotomią.
+
+A. 3 i 4
+B. 3 i 5
+C. żadne z wymienionych
+D. 1, 2, 4 i 5
+E. 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń trafnie opisuje zalecane postępowanie — jednak prawidłowy zestaw obejmuje pozycje **3 i 4**: guzek szponowaty wymaga interwencji, gdy **zaburza płaszczyznę zgryzową**, a metodą z wyboru jest **rozłożone w czasie selektywne zeszlifowanie**, które pozwala na odłożenie trzeciorzędowej zębiny reakcyjnej i tym samym ochronę miazgi. Pozostałe wymienione działania — postępowanie przy guzku Carabellego i wycięcie guzka szponowatego z pulpotomią — dotyczą innych sytuacji klinicznych i nie wchodzą do tego zestawu.
+
+PROJEKT:
+encja: wskazania i metody postępowania przy guzku szponowatym
+prawda: 3, 4
+fałsz: 1 — [5.3.1.1] "Guzek Carabellego nie wymaga interwencji, gdy"; 2 — [5.3.1.1] "bruzda głęboka powinna być zalakowana"; 5 — [5.3.1.1] "aseptyczne wycięcie guzka połączone niekiedy z częściową pulpotomią"
+dowód: [5.3.1.1] "Guzek szponowaty wymaga interwencji, gdy zaburza płaszczyznę"
+A: KLUCZ
+B: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje prawdziwą pozycję o wskazaniu przy alternatywnej metodzie | granica=metodą zalecaną w pierwszej kolejności jest selektywne zeszlifowanie rozłożone w czasie
+C: mutacja=usunięcie pozycji 3, 4 | kotwica=„żadne z wymienionych" kusi przy zestawie samych prawdziwych zdań | granica=wskazanie i metoda leczenia guzka szponowatego są opisane prawidłowo
+D: mutacja=podmiana pozycji 3 na 1, 2, 5 | kotwica=łączy postępowanie przy guzku Carabellego z metodą alternatywną | granica=zestaw dotyczy guzka szponowatego, nie postępowania przy cesze Carabellego
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje prawdziwą metodę leczenia przy alternatywnym wariancie | granica=pomija wskazanie do interwencji, jakim jest zaburzenie płaszczyzny zgryzowej
+
+---
+
+ID: ZAC05-023
+TEMAT: ZAC-05
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjentki stwierdzono uogólnione skrócenie korzeni zębów, przy prawidłowej budowie koron i braku wywiadu urazowego oraz radioterapii. Najbardziej prawdopodobną przyczyną tej zmiany jest:
+
+A. miejscowy uraz mechaniczny działający w okresie rozwoju korzenia
+B. napromieniowanie okolicy szczękowo-twarzowej w dzieciństwie
+C. przetrwanie zębów mlecznych opóźniające rozwój korzeni zębów stałych
+D. nadczynność listewki zębowej prowadząca do skrócenia korzeni
+E. dziedziczna postać krótkiego korzenia (short root), osteoporoza lub dysplazja zębiny typu 1
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Uogólniona** postać skrócenia korzeni ma trzy opisane przyczyny: może występować **dziedzicznie jako short root**, albo powstać w następstwie **osteoporozy bądź dysplazji zębiny typu 1**. Uraz mechaniczny i napromieniowanie są natomiast czynnikami **miejscowymi**, wywołującymi zmianę w jednym zębie lub kilku zębach — nie tłumaczą więc obrazu uogólnionego, zwłaszcza że wywiad ich nie potwierdza. Nadczynność listewki zębowej prowadzi do hiperdoncji, a nie do zmian długości korzeni.
+
+PROJEKT:
+encja: przyczyny uogólnionego skrócenia korzeni wobec czynników miejscowych
+dowód: [5.2.3] "osteoporozy bądź dysplazji zębiny typu 1"
+A: mutacja=zakres | kotwica=uraz mechaniczny jest realną, wprost wymienioną przyczyną skrócenia korzeni | granica=działa jako czynnik miejscowy, dotyczący jednego zęba lub kilku, nie całego uzębienia
+B: mutacja=zakres | kotwica=napromieniowanie jest realną, wprost wymienioną przyczyną tej zmiany | granica=to czynnik miejscowy, a wywiad radioterapii jest w tym przypadku ujemny
+C: mutacja=mechanizm | kotwica=przetrwałe zęby mleczne są realnym problemem klinicznym opisanym w rozdziale | granica=nie są wiązane ze skróceniem korzeni zębów stałych
+D: mutacja=mechanizm | kotwica=nadczynność listewki zębowej jest realnym mechanizmem zaburzeń rozwojowych | granica=prowadzi do hiperdoncji, nie do zmian długości korzeni
+E: KLUCZ
+
+---

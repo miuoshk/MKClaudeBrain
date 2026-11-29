@@ -1,0 +1,856 @@
+ID: FARLEK-e2025-3-1048
+NR_LOKALNY: 1
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: odtrutki swoiste
+PYTANIE: Swoistą odtrutką na zatrucie metoprololem jest:
+A: acetylocysteina
+B: nalokson
+C: calcium chloratum
+D: glukagon
+E: flumazenil
+POPRAWNA: D
+WYJAŚNIENIE:
+**Metoprolol** to **β1-selektywny antagonista**; w ciężkim zatruciu wywołuje **bradykardię, hipotensję i wstrząs kardiogenny** oporne na aminy katecholowe (zablokowane receptory β). **Glukagon** omija ten blok — aktywuje **cyklazę adenylanową** niezależnie od receptora β, zwiększa cAMP w kardiomiocytach, podnosząc kurczliwość i częstość pracy serca. Dawka: bolus 3-10 mg i.v., potem wlew. Acetylocysteina to paracetamol, nalokson — opioidy, flumazenil — BZD, Ca²⁺ — blokery kanału wapniowego.
+---
+ID: FARLEK-e2025-3-1049
+NR_LOKALNY: 2
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: hipoaktywne pożądanie seksualne
+PYTANIE: Lekiem z grupy NDDI (multimodalnych modulatorów dopaminowo-serotoninowych) zarejestrowanym w leczeniu zaburzeń popędu płciowego u kobiet jest:
+A: wortioksetyna
+B: flibanseryna
+C: mirtazapina
+D: wilazodon
+E: bupropion
+POPRAWNA: B
+WYJAŚNIENIE:
+**Flibanseryna** jest zarejestrowana przez FDA w leczeniu **hipoaktywnego zaburzenia pożądania seksualnego (HSDD)** u kobiet przed menopauzą. Działa jako **agonista 5-HT1A i antagonista 5-HT2A** — zwiększa dopaminę i noradrenalinę w korze przedczołowej przy spadku serotoniny. Wortioksetyna i wilazodon to multimodalne leki przeciwdepresyjne (bez wskazania HSDD), mirtazapina to NaSSA, bupropion to NDRI. Działania niepożądane flibanseryny: senność, hipotensja (nasilona z alkoholem).
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2025-3-1050
+NR_LOKALNY: 3
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: leki przeciwpadaczkowe — mechanizmy
+PYTANIE: Leki przeciwpadaczkowe działające m.in. poprzez antagonizm receptora NMDA to:
+A: topiramat, felbamat
+B: lamotrygina, kwas walproinowy
+C: fenobarbital, diazepam
+D: lewetiracetam, topiramat
+E: karbamazepina, zonisamid
+POPRAWNA: A
+WYJAŚNIENIE:
+**Topiramat** i **felbamat** mają wielokierunkowy mechanizm, obejmujący **blokadę receptora NMDA** (a konkretnie podjednostki NR2B w przypadku felbamatu). Dodatkowo nasilają GABA i blokują kanały Na⁺. Lamotrygina i karbamazepina — kanały Na⁺; walproinian — GABA + Na⁺ + T-Ca²⁺; fenobarbital/diazepam — GABA-A; lewetiracetam — białko SV2A; zonisamid — Na⁺ + T-Ca²⁺. Felbamat ze względu na **anemię aplastyczną i hepatotoksyczność** stosowany rzadko (zespół Lennoxa-Gastauta).
+---
+ID: FARLEK-e2025-3-1051
+NR_LOKALNY: 4
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: TLPD — przedstawiciele
+PYTANIE: Wskaż leki będące trójcyklicznymi lekami przeciwdepresyjnymi (TLPD):
+A: amitryptylina, fluoksetyna
+B: opipramol, moklobemid
+C: mirtazapina, mianseryna
+D: klomipramina, amitryptylina
+E: dezypramina, duloksetyna
+POPRAWNA: D
+WYJAŚNIENIE:
+**Klomipramina i amitryptylina** to klasyczne **TLPD** — hamują wychwyt zwrotny noradrenaliny i serotoniny, blokują też receptory M, H1, α1 (stąd działania niepożądane: senność, suchość, hipotonia ortostatyczna, zaparcia). Fluoksetyna to SSRI, moklobemid — RIMA, mirtazapina i mianseryna — czterocykliczne (NaSSA/NaRI), duloksetyna — SNRI. Dezypramina jest TLPD, ale duloksetyna nie — dystraktor E "pół-prawdziwy". Klomipramina to lek z wyboru w OCD.
+---
+ID: FARLEK-e2025-3-1052
+NR_LOKALNY: 5
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 13
+TEMAT: Leki przeciwnowotworowe
+PODTEMAT: cytostatyki fazowo nieswoiste
+PYTANIE: Wskaż grupę leków cytostatycznych działających fazowo nieswoiście (na komórki we wszystkich fazach cyklu komórkowego):
+A: antymetabolity
+B: leki alkilujące
+C: alkaloidy Vinca
+D: taksany
+E: pochodne epipodofilotoksyny
+POPRAWNA: B
+WYJAŚNIENIE:
+**Leki alkilujące** (cyklofosfamid, ifosfamid, busulfan, pochodne nitrozomocznika, pochodne platyny) działają **fazowo nieswoiście** — uszkadzają DNA niezależnie od fazy cyklu, zabijając też komórki w G0. Antymetabolity (MTX, 5-FU, cytarabina) — faza S; taksany i alkaloidy Vinca — faza M (mitoza); epipodofilotoksyny (etopozyd) — faza G2/S (hamują topoizomerazę II). Fazowo nieswoiste mają zależność dawka-efekt liniową, fazowo swoiste — plateau.
+---
+ID: FARLEK-e2025-3-1053
+NR_LOKALNY: 6
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 13
+TEMAT: Leki przeciwnowotworowe
+PODTEMAT: cytostatyki fazowo swoiste
+PYTANIE: Wskaż grupę leków cytostatycznych działających fazowo swoiście (tylko na komórki w określonej fazie cyklu):
+A: antymetabolity
+B: leki alkilujące
+C: pochodne nitrozomocznika
+D: doksorubicyna
+E: pochodne platyny
+POPRAWNA: A
+WYJAŚNIENIE:
+**Antymetabolity** (metotreksat, 5-fluorouracyl, cytarabina, gemcytabina, 6-merkaptopuryna) działają **fazowo swoiście — w fazie S** (synteza DNA), zaburzając metabolizm puryn/pirymidyn lub funkcję polimeraz. Wykazują efekt plateau przy wzrastającej dawce. Alkilujące, nitrozomoczniki, platyny — fazowo nieswoiste. **Doksorubicyna** (antracyklina) — interkalacja DNA, inhibicja topoizomerazy II, działa głównie w S/G2, ale klasyfikowana jako fazowo nieswoista. Taksany, alkaloidy Vinca, etopozyd, bleomycyna — fazowo swoiste.
+---
+ID: FARLEK-e2025-3-1054
+NR_LOKALNY: 7
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: astma — terapia biologiczna
+PYTANIE: Przeciwciałem monoklonalnym łączącym się z domeną Fc krążącej IgE, stosowanym w leczeniu astmy oskrzelowej alergicznej, jest:
+A: dupilumab
+B: pitrakinra
+C: tezepelumab
+D: omalizumab
+E: reslizumab
+POPRAWNA: D
+WYJAŚNIENIE:
+**Omalizumab** wiąże się z **fragmentem Fc krążącej IgE** (epitop CH3), uniemożliwiając jej łączenie z receptorem **FcεRI** na komórkach tucznych i bazofilach. Zmniejsza degranulację i uwalnianie histaminy. Wskazanie: ciężka astma alergiczna, przewlekła pokrzywka spontaniczna. **Dupilumab** — anty-IL-4Rα; **reslizumab i mepolizumab** — anty-IL-5; **tezepelumab** — anty-TSLP; **pitrakinra** — antagonista IL-4. Omalizumab podaje się s.c. co 2-4 tyg., dawkowanie wg IgE i masy ciała.
+---
+ID: FARLEK-e2025-3-1055
+NR_LOKALNY: 8
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: LABA/u-LABA w POChP
+PYTANIE: Do ultradługo działających agonistów receptorów β2-adrenergicznych (u-LABA, działanie ≥24 h) zaliczamy:
+A: tiotropium i indakaterol
+B: ipratropium i formoterol
+C: indakaterol i olodaterol
+D: olodaterol i salmeterol
+E: tiotropium i salmeterol
+POPRAWNA: C
+WYJAŚNIENIE:
+**Indakaterol, olodaterol i wilanterol** to **u-LABA (ultra-LABA)** — wybiórczy agoniści **β2** o czasie działania **≥24 h**, podawani raz dziennie w POChP. **Salmeterol i formoterol** to klasyczne **LABA** (12 h, 2×/dobę). **Tiotropium i ipratropium** to antycholinergiki (LAMA/SAMA) — błąd kategoryzacji w dystraktorach A, B, E. Formoterol ma szybki początek działania (jak SABA), salmeterol wolny. u-LABA często łączone z LAMA (np. indakaterol + glikopironium) w POChP.
+---
+ID: FARLEK-e2025-3-1056
+NR_LOKALNY: 9
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: statyny
+PYTANIE: Lekiem hipolipemizującym będącym inhibitorem reduktazy HMG-CoA jest:
+A: gemfibrozyl
+B: pitawastatyna
+C: cholestyramina
+D: ezetymib
+E: ewolokumab
+POPRAWNA: B
+WYJAŚNIENIE:
+**Pitawastatyna** należy do **statyn** — inhibitorów **reduktazy HMG-CoA**, enzymu kluczowego w syntezie cholesterolu (przekształca HMG-CoA w mewalonian). Blokada zwiększa ekspresję receptorów LDL w wątrobie i obniża LDL-C o 30-55%. Gemfibrozyl — fibrat (aktywator PPAR-α); cholestyramina — żywica jonowymienna; ezetymib — inhibitor NPC1L1 (wchłanianie cholesterolu); ewolokumab — przeciwciało anty-PCSK9. Działania niepożądane statyn: **miopatia, rabdomioliza, wzrost AlAT, ryzyko cukrzycy**.
+---
+ID: FARLEK-e2025-3-1057
+NR_LOKALNY: 10
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Autakoidy (aminowe, peptydowe, purynowe, gazowe, lipidowe)
+PODTEMAT: leki antyhistaminowe II generacji
+PYTANIE: Do leków antyhistaminowych II generacji (z mniejszą penetracją do OUN) zaliczamy:
+A: feksofenadyna, cetyryzyna, klemastyna
+B: desloratadyna, ketotifen, rupatadyna
+C: lewocetyryzyna, dimenhydrynat, loratadyna
+D: bilastyna, azelastyna, cetyryzyna
+E: feksofenadyna, klemastyna, loratadyna
+POPRAWNA: D
+WYJAŚNIENIE:
+**II generacja** H1-blokerów: cetyryzyna, lewocetyryzyna, loratadyna, desloratadyna, **bilastyna, feksofenadyna, azelastyna, rupatadyna, ebastyna** — słabo penetrują BBB (małe powinowactwo do H1 w OUN, są substratami P-gp), więc minimalnie sedatywne i bez efektów antycholinergicznych. **Klemastyna, dimenhydrynat, ketotifen, prometazyna, hydroksyzyna** to I generacja — sedatywne, antymuskarynowe. Bilastyna nie jest metabolizowana — bezpieczna w niewydolności wątroby.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2025-3-1058
+NR_LOKALNY: 11
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: TLPD — przedstawiciele
+PYTANIE: Wskaż leki będące trójcyklicznymi lekami przeciwdepresyjnymi (TLPD):
+A: imipramina, fluoksetyna
+B: opipramol, moklobemid
+C: mirtazapina, mianseryna
+D: klomipramina, amitryptylina
+E: dezypramina, duloksetyna
+POPRAWNA: D
+WYJAŚNIENIE:
+**Klomipramina i amitryptylina** to klasyczne **TLPD** — hamują wychwyt zwrotny NA i 5-HT, blokują M, H1, α1. Pytanie powtórka — patrz objaśnienie z pytania 4. Imipramina i dezypramina to też TLPD, ale w opcjach A i E sparowane z **fluoksetyną (SSRI)** i **duloksetyną (SNRI)** — dystraktory nieprawidłowe. Opipramol — strukturalnie TLPD, ale działa jako antagonista σ1/σ2 (anksjolityk). Moklobemid — RIMA; mirtazapina/mianseryna — czterocykliczne (NaSSA).
+---
+ID: FARLEK-e2025-3-1059
+NR_LOKALNY: 12
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: leki przeciwpadaczkowe — szerokie spektrum
+PYTANIE: Lekiem przeciwpadaczkowym o najszerszym spektrum działania (skuteczny w napadach uogólnionych i częściowych) jest:
+A: etosuksymid
+B: fenytoina
+C: lamotrygina
+D: zonisamid
+E: kwas walproinowy
+POPRAWNA: E
+WYJAŚNIENIE:
+**Kwas walproinowy (walproinian)** ma **najszersze spektrum** — skuteczny w napadach uogólnionych toniczno-klonicznych, mioklonicznych, napadach nieświadomości (absence), atonicznych oraz częściowych. Mechanizm: blokada Na⁺, T-Ca²⁺, nasilenie GABA. **Etosuksymid** — tylko absence. **Fenytoina, karbamazepina** — głównie częściowe i toniczno-kloniczne, nasilają mioklonie i absence. **Lamotrygina** ma też szerokie spektrum, ale węższe niż VPA. Walproinian — **teratogenny (wady cewy nerwowej), hepatotoksyczny**.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2025-3-1060
+NR_LOKALNY: 13
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: analogi insuliny szybko działające
+PYTANIE: Wskaż szybko działający analog insuliny (początek działania ~15 min):
+A: insulina lispro
+B: insulina glarginowa
+C: insulina degludec
+D: insulina detemir
+E: insulina izofanowa (NPH)
+POPRAWNA: A
+WYJAŚNIENIE:
+**Insulina lispro** (oraz aspart, glulizyna) to **szybko działające analogi** — modyfikacja struktury (zamiana Pro↔Lys w pozycji B28/B29) zapobiega tworzeniu heksamerów, dając **początek działania 10-15 min, szczyt 1 h, czas trwania 3-5 h**. Podawana bezpośrednio przed posiłkiem. **Glargina, degludec, detemir** — analogi długo/ultradługo działające (basal). **Izofanowa (NPH)** — insulina o pośrednim działaniu (zawiesina z protaminą), klasyczna ludzka, nie analog.
+---
+ID: FARLEK-e2025-3-1061
+NR_LOKALNY: 14
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: HIV — leki anty-retrowirusowe
+PYTANIE: Do nukleozydowych/nukleotydowych inhibitorów odwrotnej transkryptazy (NRTI/NtRTI), stosowanych w leczeniu zakażeń HIV, NIE należy:
+A: adefowir
+B: lamiwudyna
+C: zydowudyna
+D: tenofowir
+E: newirapina
+POPRAWNA: E
+WYJAŚNIENIE:
+**Newirapina** to **nienukleozydowy inhibitor odwrotnej transkryptazy (NNRTI)** — wiąże się allosterycznie z RT, bez wymogu fosforylacji. Pozostałe to NRTI/NtRTI: **zydowudyna (AZT), lamiwudyna (3TC), tenofowir** (właściwie NtRTI — analog nukleotydu). **Adefowir** — formalnie NtRTI, dziś używany głównie w HBV (nie HIV) ze względu na nefrotoksyczność, ale strukturalnie należy do tej klasy. Działania niepożądane NRTI: **kwasica mleczanowa, steatoza wątroby, lipodystrofia** (zwłaszcza starsze).
+---
+ID: FARLEK-e2025-3-1062
+NR_LOKALNY: 15
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: antagoniści GP IIb/IIIa
+PYTANIE: Hamowanie agregacji płytek krwi poprzez zablokowanie receptora GP IIb/IIIa dla fibrynogenu osiągniemy stosując:
+A: abciksymab i eptifibatyd
+B: prasugrel i tikagrelor
+C: kwas acetylosalicylowy i klopidogrel
+D: dipirydamol i cylostazol
+E: worapaksar i tyklopidyna
+POPRAWNA: A
+WYJAŚNIENIE:
+**Antagoniści GP IIb/IIIa**: **abciksymab** (przeciwciało Fab anty-GP IIb/IIIa), **eptifibatyd** (cykliczny heptapeptyd RGD), **tyrofiban** (niepeptydowy mimetyk RGD). Blokują końcowy wspólny etap agregacji — wiązanie fibrynogenu. Stosowane i.v. w PCI/OZW. **Prasugrel, klopidogrel, tikagrelor** — antagoniści P2Y12; **ASA** — inhibitor COX-1; **dipirydamol, cylostazol** — PDE-3; **worapaksar** — antagonista PAR-1. Działania niepożądane: **krwawienia, małopłytkowość**.
+---
+ID: FARLEK-e2025-3-1063
+NR_LOKALNY: 16
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: choroba tętnic obwodowych
+PYTANIE: Lekiem stosowanym w terapii objawowej choroby tętnic kończyn dolnych (chromanie przestankowe) poprzez blokowanie kanałów wapniowych w naczyniach krwionośnych jest:
+A: bencyklan
+B: diltiazem
+C: klonidyna
+D: moksonidyna
+E: brak prawidłowej odpowiedzi
+POPRAWNA: A
+WYJAŚNIENIE:
+**Bencyklan** to lek wazodylatacyjny stosowany w **chorobie tętnic obwodowych i niedokrwieniu mózgu**. Mechanizm złożony, ale głównym składnikiem jest **blokada kanałów wapniowych** w mięśniach gładkich naczyń (głównie obwodowych), dając rozszerzenie i poprawę przepływu. Dodatkowo ma działanie spazmolityczne i przeciwagregacyjne. **Diltiazem** — CCB niedihydropirydynowy, ale stosowany w nadciśnieniu/dławicy/arytmii, nie w PAD. **Klonidyna i moksonidyna** — agoniści α2/imidazoliny (nadciśnienie). Inne w PAD: cylostazol, pentoksyfilina, naftidrofuryl.
+---
+ID: FARLEK-e2025-3-1064
+NR_LOKALNY: 17
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: inhibitory reniny
+PYTANIE: Lekiem stosowanym w terapii samoistnego nadciśnienia tętniczego poprzez bezpośrednie blokowanie reniny jest:
+A: spironolakton
+B: nezyrytyd
+C: furosemid
+D: aliskiren
+E: eplerenon
+POPRAWNA: D
+WYJAŚNIENIE:
+**Aliskiren** to jedyny zarejestrowany **bezpośredni inhibitor reniny (DRI)** — wiąże się z miejscem aktywnym reniny, blokując konwersję angiotensynogenu do angiotensyny I (hamuje cały układ RAA u źródła). Stosowany w HT samoistnym, monoterapia lub skojarzony (ale **przeciwwskazana kombinacja z ACEI/ARB u cukrzyków** — badanie ALTITUDE: ryzyko hiperkaliemii, AKI). **Spironolakton, eplerenon** — antagoniści MRA; **furosemid** — pętlowy; **nezyrytyd** — rekombinowany BNP (ostra HF).
+---
+ID: FARLEK-e2025-3-1065
+NR_LOKALNY: 18
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: β-adrenolityki — działania niepożądane
+PYTANIE: Prawdą jest, iż leki β-adrenolityczne (klasyczne, nieselektywne i β1-selektywne bez działania wazodylatacyjnego):
+A: powodują wzrost frakcji VLDL cholesterolu
+B: powodują wzrost frakcji LDL cholesterolu
+C: powodują wzrost frakcji HDL cholesterolu
+D: powodują spadek frakcji LDL cholesterolu
+E: powodują spadek histaminy
+POPRAWNA: A
+WYJAŚNIENIE:
+Klasyczne **β-adrenolityki** zaburzają profil lipidowy: **wzrost trójglicerydów i VLDL** oraz **spadek HDL** (mechanizm: zahamowanie lipazy lipoproteinowej przez blokadę β-receptorów w tkance tłuszczowej, spadek aktywności LCAT). LDL zwykle bez istotnych zmian. Efekt mniej wyrażony przy BB z ISA (acebutolol, pindolol) i wazodylatacyjnych (karwedilol, nebiwolol — może nawet poprawiać lipidogram). Inne efekty metaboliczne: **wzrost glikemii, maskowanie hipoglikemii**, zaburzenia erekcji.
+---
+ID: FARLEK-e2025-3-1066
+NR_LOKALNY: 19
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: antagoniści P2Y12 — tikagrelor
+PYTANIE: Doustnym lekiem przeciwpłytkowym, niebędącym tienopirydyną, działającym bezpośrednio i odwracalnie na receptor P2Y12, jest:
+A: tikagrelor
+B: klopidogrel
+C: kangrelor
+D: tiklopidyna
+E: prasugrel
+POPRAWNA: A
+WYJAŚNIENIE:
+**Tikagrelor** to **doustny**, **niebędący tienopirydyną** (jest cyklopentylotriazolopirymidyną) **odwracalny antagonista P2Y12**, nie wymaga aktywacji metabolicznej (działa bezpośrednio). Dawkowanie 90 mg 2×/dobę w OZW. **Klopidogrel, prasugrel, tiklopidyna** — tienopirydyny, prolekowe (CYP), nieodwracalne. **Kangrelor** — bezpośredni, odwracalny, ale **dożylny** (nie doustny), do PCI. Działania niepożądane tikagreloru: **duszność** (~10-15%, mechanizm adenozynowy), krwawienia, bradyarytmie.
+---
+ID: FARLEK-e2025-3-1067
+NR_LOKALNY: 20
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 17
+TEMAT: Hormony - podwzgórze, przysadka, tarczyca, kora nadnerczy, hormony płciowe
+PODTEMAT: inhibitory 5α-reduktazy
+PYTANIE: Inhibitorem 5α-reduktazy testosteronu jest:
+A: finasteryd
+B: cyproteron
+C: nilutamid
+D: klomifen
+E: sermorelina
+POPRAWNA: A
+WYJAŚNIENIE:
+**Finasteryd** (i **dutasteryd**) hamuje **5α-reduktazę** — enzym przekształcający testosteron w **dihydrotestosteron (DHT)**. Spadek DHT redukuje rozrost gruczołu krokowego i tendencję do łysienia androgenowego. Wskazania: **BPH, łysienie androgenowe** (1 mg, Propecia). **Cyproteron i nilutamid** — antagoniści receptora androgenowego (cyproteron też hamuje gonadotropiny). **Klomifen** — antagonista ER (indukcja owulacji). **Sermorelina** — analog GHRH. Działania niepożądane finasterydu: spadek libido, zaburzenia erekcji, ginekomastia.
+---
+ID: FARLEK-e2025-3-1068
+NR_LOKALNY: 21
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: leczenie otyłości — setmelanotyd
+PYTANIE: Lekiem stosowanym w leczeniu otyłości uwarunkowanej genetycznie (defekty szlaku leptyna-melanokortyna) jest:
+A: naltrekson
+B: setmelanotyd
+C: akarboza
+D: donepezyl
+E: anakinra
+POPRAWNA: B
+WYJAŚNIENIE:
+**Setmelanotyd** to **agonista receptora MC4R** (melanokortynowy-4) w podwzgórzu, regulującego apetyt i wydatek energetyczny. Stosowany w **otyłości genetycznej** spowodowanej niedoborem **POMC, PCSK1, LEPR** oraz w zespole Bardeta-Biedla. Aktywuje szlak leptyna-melanokortyna pomijając wadliwe ogniwo. Podawany s.c. **Naltrekson** (z bupropionem — Mysimba) — leczenie otyłości ogólnej; **akarboza** — inhibitor α-glukozydazy (DM2); **donepezyl** — inhibitor AChE (otępienie); **anakinra** — antagonista IL-1R.
+---
+ID: FARLEK-e2025-3-1069
+NR_LOKALNY: 22
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: leki rozszerzające źrenice
+PYTANIE: Lekiem rozszerzającym źrenice (mydriaza) jest:
+A: tropikamid
+B: cyklopentolat
+C: betanechol
+D: odpowiedzi A i B są prawidłowe
+E: odpowiedzi A i C są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Tropikamid i cyklopentolat** to **antagoniści muskarynowi** (krótko działające), wywołują **mydriazę i porażenie akomodacji (cykloplegia)** poprzez blokadę M3 w mięśniu zwieracza tęczówki i mięśniu rzęskowym. Stosowane w okulistyce diagnostycznie. Tropikamid — krócej (4-6 h), cyklopentolat — dłużej (24 h). **Betanechol** — agonista muskarynowy (wywołuje miozę i akomodację, stosowany w atonii pęcherza/jelit). Inne mydriatyki: atropina (długo działająca), fenylefryna (sympatykomimetyk α1 bez cykloplegii).
+---
+ID: FARLEK-e2025-3-1070
+NR_LOKALNY: 23
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: leczenie RZS — csDMARD
+PYTANIE: Do konwencjonalnych, syntetycznych leków modyfikujących przebieg choroby (csDMARD) stosowanych w leczeniu reumatoidalnego zapalenia stawów zaliczamy:
+A: etanercept, leflunomid
+B: infliksymab, penicylamina
+C: metotreksat, chlorochina
+D: sulfasalazyna, tofacytynib
+E: certolizumab, leflunomid
+POPRAWNA: C
+WYJAŚNIENIE:
+**csDMARD (conventional synthetic)**: **metotreksat (MTX, lek I rzutu), sulfasalazyna, hydroksychlorochina/chlorochina, leflunomid**, ew. cyklosporyna, azatiopryna, penicylamina, sole złota. **bDMARD** (biologiczne): infliksymab, etanercept, adalimumab, certolizumab (anty-TNFα), tocilizumab (anty-IL-6R), rytuksymab (anty-CD20), abatacept (CTLA-4-Ig). **tsDMARD** (celowane syntetyczne): tofacytynib, baricytynib, upadacytynib (inhibitory JAK). Dystraktor C poprawny: oba to klasyczne csDMARD; MTX z chlorochiną — kombinacja w trójleku z SSZ.
+---
+ID: FARLEK-e2025-3-1071
+NR_LOKALNY: 24
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Witaminy, biopierwiastki i suplementy diety
+PODTEMAT: witaminy rozpuszczalne w tłuszczach
+PYTANIE: Do witamin rozpuszczalnych w tłuszczach NIE zaliczamy:
+A: retinolu (witamina A)
+B: kalcyferolu (witamina D)
+C: tokoferolu (witamina E)
+D: rutyny (witamina P)
+E: filochinonu (witamina K1)
+POPRAWNA: D
+WYJAŚNIENIE:
+Witaminy **rozpuszczalne w tłuszczach**: **A, D, E, K** (mnemonik: **ADEK**) — kumulują się w wątrobie i tkance tłuszczowej, ryzyko hiperwitaminozy. **Rutyna (witamina P)** to **bioflawonoid**, rozpuszczalny w wodzie, działający uszczelniająco na naczynia. Wraz z witaminą C wzmacnia ścianę naczyń. Witaminy rozpuszczalne w wodzie: **B1, B2, B3, B5, B6, B7, B9, B12, C** + bioflawonoidy. Niedobory ADEK: A — ślepota zmierzchowa, D — krzywica/osteomalacja, E — neuropatia, K — krwawienia.
+---
+ID: FARLEK-e2025-3-1072
+NR_LOKALNY: 25
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: leki przeciwpadaczkowe — receptor NMDA
+PYTANIE: Leki przeciwpadaczkowe oddziałujące m.in. na receptor NMDA to:
+A: topiramat, felbamat
+B: lamotrygina, kwas walproinowy
+C: fenobarbital, diazepam
+D: lewetiracetam, topiramat
+E: karbamazepina, zonisamid
+POPRAWNA: A
+WYJAŚNIENIE:
+**Topiramat** wykazuje wielokierunkowy mechanizm: blokada kanałów **Na⁺**, nasilenie **GABA-A**, blokada **receptorów AMPA/kainowych** i **NMDA**, inhibicja **anhydrazy węglanowej**. **Felbamat** to silny antagonista podjednostki **NR2B receptora NMDA** + agonista GABA. Pytanie analogiczne do nr 3 — patrz objaśnienie tam. Lamotrygina/karbamazepina/zonisamid — blokery Na⁺; walproinian — Na⁺+GABA+T-Ca²⁺; lewetiracetam — SV2A; BZD i barbiturany — GABA-A.
+---
+ID: FARLEK-e2025-3-1073
+NR_LOKALNY: 26
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: worykonazol — działania niepożądane
+PYTANIE: Lekiem, który może powodować zaburzenia widzenia (zaburzenia widzenia barw, ostrości i jasności) jako charakterystyczne działanie niepożądane, jest:
+A: nifedypina
+B: albendazol
+C: amoksycylina
+D: worykonazol
+E: terbinafina
+POPRAWNA: D
+WYJAŚNIENIE:
+**Worykonazol** (triazol II generacji, lek z wyboru w **aspergilozie inwazyjnej**) wywołuje charakterystyczne **przemijające zaburzenia widzenia** u ~30% pacjentów: **zaburzenia widzenia barw, zwiększona jasność, błyski, niewyraźne widzenie**. Mechanizm: prawdopodobnie wpływ na funkcję pręcików/czopków siatkówki. Inne działania niepożądane: hepatotoksyczność, fotoreakcje skórne, ryzyko raka skóry przy długim stosowaniu. Worykonazol — silny inhibitor CYP2C19, 3A4, 2C9 (liczne interakcje).
+---
+ID: FARLEK-e2025-3-1074
+NR_LOKALNY: 27
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: neuroleptyki — fenotiazyny piperazynowe
+PYTANIE: Lekiem neuroleptycznym z grupy pochodnych fenotiazyny z łańcuchem piperazynowym jest:
+A: chlorpromazyna
+B: prochlorperazyna
+C: haloperidol
+D: chlorprotyksen
+E: klozapina
+POPRAWNA: B
+WYJAŚNIENIE:
+**Fenotiazyny piperazynowe**: **prochlorperazyna, perfenazyna, flufenazyna, trifluoperazyna** — silnie działające na receptor **D2**, dużo objawów pozapiramidowych, mniej sedatywne, słabsze działanie antymuskarynowe. **Chlorpromazyna i lewopromazyna** — fenotiazyny **alifatyczne** (sedatywne, antycholinergiczne). **Tiorydazyna** — fenotiazyna piperydynowa. **Haloperidol** — butyrofenon; **chlorprotyksen** — tioksanten; **klozapina** — dibenzodiazepina (atypowa). Prochlorperazyna szeroko stosowana też **przeciwwymiotnie**.
+---
+ID: FARLEK-e2025-3-1075
+NR_LOKALNY: 28
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: lewosimendan — uczulacz wapniowy
+PYTANIE: Lekiem o działaniu inotropowo dodatnim, będącym tzw. uczulaczem wapniowym (calcium sensitizer), jest:
+A: milrynon
+B: lewosimendan
+C: bozentan
+D: dopamina
+E: digoksyna
+POPRAWNA: B
+WYJAŚNIENIE:
+**Lewosimendan** zwiększa wrażliwość **troponiny C** na **Ca²⁺** w kardiomiocytach — wzmacnia kurczliwość bez wzrostu wewnątrzkomórkowego Ca²⁺ (mniejsze ryzyko arytmii i niedotlenienia). Dodatkowo otwiera **kanały K-ATP** w mięśniach gładkich naczyń — działanie naczyniorozszerzające. Stosowany **i.v. w ostrej dekompensacji HF**. **Milrynon** — inhibitor PDE-3 (wzrost cAMP); **dopamina** — agonista β1/D1; **digoksyna** — inhibitor Na⁺/K⁺-ATPazy; **bozentan** — antagonista receptorów endoteliny (PAH).
+---
+ID: FARLEK-e2025-3-1076
+NR_LOKALNY: 29
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 13
+TEMAT: Leki przeciwnowotworowe
+PODTEMAT: AML u chorych nieintensywnych — azacytydyna
+PYTANIE: Lekiem stosowanym w leczeniu ostrej białaczki szpikowej (AML) u chorych w wieku podeszłym, obciążonych wielochorobowo, niekwalifikujących się do chemioterapii intensywnej ani allo-HSCT, jest:
+A: doksorubicyna
+B: bendamustyna
+C: azacytydyna
+D: winkrystyna
+E: bleomycyna
+POPRAWNA: C
+WYJAŚNIENIE:
+**Azacytydyna** to **analog cytydyny — inhibitor metylotransferazy DNA (DNMT)** — powoduje hipometylację DNA, reaktywując geny supresorowe nowotworów. Wskazania: **MDS, AML** u pacjentów niekwalifikujących się do intensywnej chemioterapii (zwłaszcza ≥75 r.ż., wielochorobowość). Często łączona z **wenetoklaksem** (inhibitor BCL-2). **Doksorubicyna** — antracyklina (kardiotoksyczność); **winkrystyna** — chłoniaki, ALL; **bleomycyna** — chłoniaki, jądra; **bendamustyna** — CLL, NHL. Decytabina to drugi hipometylujący lek.
+---
+ID: FARLEK-e2025-3-1077
+NR_LOKALNY: 30
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: β-adrenolityki — celiprolol
+PYTANIE: Lekiem z grupy β-adrenolityków, który posiada dodatkowy mechanizm wazodylatacyjny polegający na działaniu agonistycznym na receptory β2 (jest jednocześnie β1-antagonistą i β2-agonistą), jest:
+A: nebiwolol
+B: karwedilol
+C: labetalol
+D: celiprolol
+E: bisoprolol
+POPRAWNA: D
+WYJAŚNIENIE:
+**Celiprolol** to unikalny BB: **selektywny antagonista β1** + **częściowy agonista β2** (oraz słaby antagonista α2). Działanie β2-agonistyczne daje **wazodylatację** i może być korzystne w POChP, dyslipidemii (mniej negatywny profil metaboliczny). **Nebiwolol** — wazodylatacja przez wzrost **NO**. **Karwedilol** — nieselektywny BB + α1-antagonista. **Labetalol** — BB + α1-antagonista (głównie HT ciążowe). **Bisoprolol** — czysty β1-selektywny bez ISA, klasyczny w HF.
+---
+ID: FARLEK-e2025-3-1078
+NR_LOKALNY: 31
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Witaminy, biopierwiastki i suplementy diety
+PODTEMAT: witamina K — działania niepożądane
+PYTANIE: Objawy niepożądane dużych dawek filochinonu (witaminy K1), zwłaszcza podawanego dożylnie, obejmują:
+A: zaczerwienienie skóry
+B: wydłużenie czasu protrombinowego
+C: sinicę
+D: wstrząs
+E: wszystkie odpowiedzi prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+**Filochinon i.v. w dużych dawkach** może wywołać reakcje rzekomoanafilaktyczne: **zaczerwienienie skóry, sinicę, hipotonię, wstrząs anafilaktoidalny**, niekiedy zgon — stąd preferowane podanie **doustne lub powolne i.v.** (rozcieńczone, ≤1 mg/min). **Paradoksalne wydłużenie PT** może wystąpić przy odbudowywaniu antykoagulacji u pacjentów na warfarynie — efekt rebound w pewnych protokołach. Inne dawki: i.m. — krwiaki u noworodków, ryzyko alergiczne. Witamina K3 (menadion) silniej toksyczna — hemoliza, kernicterus.
+---
+ID: FARLEK-e2025-3-1079
+NR_LOKALNY: 32
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: leki nasenne — antagoniści oreksyny
+PYTANIE: Stosowanym w celu indukcji i podtrzymania snu antagonistą receptorów dla oreksyny (hipokretyny) jest:
+A: eszopiklon
+B: buspiron
+C: difenhydramina
+D: suworeksant
+E: temazepam
+POPRAWNA: D
+WYJAŚNIENIE:
+**Suworeksant** (i lemborexant, daridorexant) to **DORA** (Dual Orexin Receptor Antagonist) — blokuje receptory **OX1R i OX2R**. **Oreksyna/hipokretyna** to neuropeptyd podwzgórza, kluczowy w utrzymaniu czuwania (niedobór → narkolepsja). Blokada promuje sen bez ingerencji w GABA. Mniejsze ryzyko uzależnienia i mniej dziennej sedacji niż BZD. **Eszopiklon, temazepam** — modulatory GABA-A (Z-leki/BZD); **buspiron** — agonista 5-HT1A (anksjolityk); **difenhydramina** — H1-bloker I gen.
+---
+ID: FARLEK-e2025-3-1080
+NR_LOKALNY: 33
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: zatrucie izoniazydem
+PYTANIE: W przypadkach zatrucia izoniazydem (INH) odtrutką z wyboru jest:
+A: hydroksykobalamina
+B: fomepizol
+C: pirydoksyna (witamina B6)
+D: acetylocysteina
+E: sylibinina
+POPRAWNA: C
+WYJAŚNIENIE:
+**Izoniazyd (INH)** w zatruciu wywołuje **drgawki oporne na BZD, kwasicę mleczanową, śpiączkę**. Mechanizm: INH wiąże **pirydoksal-5-fosforan (aktywna B6)** — kofaktor **dekarboksylazy kwasu glutaminowego (GAD)** syntetyzującej **GABA**. Niedobór GABA → drgawki. **Pirydoksyna i.v.** w dawce równej spożytemu INH (lub 5 g empirycznie) przywraca syntezę GABA. **Hydroksykobalamina** — cyjanki; **fomepizol** — metanol, glikol etylenowy; **N-acetylocysteina** — paracetamol; **sylibinina** — Amanita phalloides.
+---
+ID: FARLEK-e2025-3-1081
+NR_LOKALNY: 34
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: antybiotyki przeciwmalaryczne
+PYTANIE: Wskaż antybiotyki skuteczne wobec zarodźca malarii (Plasmodium spp.):
+A: doksycyklina, klindamycyna
+B: azytromycyna, cyprofloksacyna
+C: ampicylina, sulfadiazyna
+D: paromomycyna, metronidazol
+E: brak prawidłowej odpowiedzi
+POPRAWNA: A
+WYJAŚNIENIE:
+**Doksycyklina** (tetracyklina) — stosowana w **profilaktyce malarii** (P. falciparum w obszarach oporności na chlorochinę) i w leczeniu (z chininą). **Klindamycyna** — alternatywa u kobiet w ciąży i dzieci (z chininą lub artezunatem). Oba hamują syntezę białek w **apikoplaście** zarodźca. **Sulfadiazyna** — toksoplazmoza, nie malaria; **metronidazol** — pierwotniaki beztlenowe (giardioza, ameboza); **paromomycyna** — leiszmanioza, ameboza; **azytromycyna** — pewna aktywność, ale słaba. Klasyczne antymalaryki: chlorochina, meflochina, artemizyniny, atowakwon-proguanil.
+---
+ID: FARLEK-e2025-3-1082
+NR_LOKALNY: 35
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: ACEI — przedstawiciele
+PYTANIE: Wskaż osoczowe inhibitory konwertazy angiotensyny (ACEI):
+A: kaptopryl, chinapryl
+B: enalapryl, ramipryl
+C: fosinopryl, cylazapryl
+D: kaptopryl, enalapryl
+E: ramipryl, chinapryl
+POPRAWNA: D
+WYJAŚNIENIE:
+**Kaptopryl** (pierwszy ACEI, **bez grupy estrowej — aktywny per se**, krótko działający) i **enalapryl** (prolek — aktywny metabolit enalaprylat) są klasycznymi przedstawicielami **ACEI osoczowych** (działanie głównie na ACE krążącą). Pozostałe to też ACEI, ale w klasyfikacji "tkankowe vs osoczowe" niektóre (ramipryl, chinapryl, fosinopryl, cylazapryl) zalicza się do **tkankowych** (większa penetracja, dłuższe T1/2, korzystniejszy profil w HF/IHD). Klasyfikacja niejednoznaczna w literaturze. Wszystkie ACEI: kaszel, hiperkaliemia, AKI, obrzęk angioneurotyczny.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2025-3-1083
+NR_LOKALNY: 36
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: β-adrenolityki kardioselektywne
+PYTANIE: Do kardioselektywnych β-adrenolityków (β1-selektywnych) zaliczamy:
+A: betaksolol, bisoprolol, metoprolol
+B: nebiwolol, karwedilol, celiprolol
+C: esmolol, propranolol, sotalol
+D: acebutolol, betaksolol, pindolol
+E: nadolol, esmolol, bisoprolol
+POPRAWNA: A
+WYJAŚNIENIE:
+**Kardioselektywne β1-blokery (BBAAEEMN)**: **bisoprolol, betaksolol, atenolol, acebutolol, esmolol, metoprolol, nebiwolol** (selektywność dawko-zależna — w wysokich dawkach traci się). Korzystne u chorych z **POChP, cukrzycą, PAD**. **Propranolol, nadolol, sotalol, tymolol** — nieselektywne. **Karwedilol** — nieselektywny + α1; **celiprolol** — selektywny β1 + β2-agonista (wazodylatacja); **labetalol** — nieselektywny + α1. **Pindolol** — nieselektywny z ISA (acebutolol jest selektywny z ISA). Dystraktor E mylący — esmolol i bisoprolol są selektywne, ale nadolol nie.
+---
+ID: FARLEK-e2025-3-1084
+NR_LOKALNY: 37
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: agoniści receptorów muskarynowych
+PYTANIE: Do agonistów receptorów muskarynowych zaliczamy:
+A: karbachol, pilokarpina, pirenzepina
+B: atropina, muskaryna, betanechol
+C: latanoprost, pirenzepina, acetylocholina
+D: betanechol, karbachol, metacholina
+E: betaksolol, pilokarpina, karbachol
+POPRAWNA: D
+WYJAŚNIENIE:
+**Bezpośredni agoniści muskarynowi**: **acetylocholina, metacholina, betanechol, karbachol** (estry choliny) + **muskaryna, pilokarpina, cevimelin** (alkaloidy/syntetyczne). Betanechol — selektywny M3 (atonia pęcherza, jelit); karbachol — także aktywność nikotynowa; pilokarpina — jaskra, zespół Sjögrena. **Pirenzepina** — antagonista M1 (wrzód trawienny); **atropina** — antagonista M; **latanoprost** — analog PGF2α (jaskra); **betaksolol** — β1-bloker (jaskra). Objawy aktywacji muskarynowej: **SLUDGE** (Salivation, Lacrimation, Urination, Defecation, GI distress, Emesis).
+---
+ID: FARLEK-e2025-3-1085
+NR_LOKALNY: 38
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: fluorochinolony — Pseudomonas
+PYTANIE: Fluorochinolonem wykazującym największą aktywność przeciwko Pseudomonas aeruginosa jest:
+A: lewofloksacyna
+B: ofloksacyna
+C: moksyfloksacyna
+D: cyprofloksacyna
+E: enoksacyna
+POPRAWNA: D
+WYJAŚNIENIE:
+**Cyprofloksacyna** jest fluorochinolonem o najsilniejszej aktywności wobec **Pseudomonas aeruginosa** — lek z wyboru spośród tej grupy w zakażeniach pseudomonasowych (zakażenia dróg moczowych, zapalenie ucha zewnętrznego złośliwe, mukowiscydoza). **Lewofloksacyna** — pewna aktywność, ale słabsza. **Moksyfloksacyna** — szersze działanie na **G(+)** i **beztlenowce**, ale **NIE działa na Pseudomonas**. Mechanizm: inhibicja **gyrazy DNA (topoizomeraza II) i topoizomerazy IV**. Działania niepożądane: tendinopatia, wydłużenie QT, dysglikemia, neuropatia.
+---
+ID: FARLEK-e2025-3-1086
+NR_LOKALNY: 39
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: wankomycyna — glikopeptydy
+PYTANIE: Wankomycyna jest przedstawicielem grupy:
+A: glikopeptydów
+B: monobaktamów
+C: aminoglikozydów
+D: azalidów
+E: ketolidów
+POPRAWNA: A
+WYJAŚNIENIE:
+**Wankomycyna** (i teikoplanina, dalbawancyna, oritawancyna, telawancyna) to **glikopeptyd** — hamuje syntezę **ściany komórkowej G(+)** wiążąc się z **D-Ala-D-Ala** prekursora peptydoglikanu, blokując transpeptydację. Stosowana w zakażeniach **MRSA, enterokokami opornymi na ampicylinę, C. difficile** (p.o. nie wchłania się, lokalnie w jelicie). Działania niepożądane: **nefrotoksyczność, ototoksyczność, red man syndrome** (uwolnienie histaminy przy szybkim wlewie). **Monobaktamy** — aztreonam; **aminoglikozydy** — gentamycyna; **azalidy** — azytromycyna; **ketolidy** — telitromycyna.
+---
+ID: FARLEK-e2025-3-1087
+NR_LOKALNY: 40
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: statyny — pitawastatyna
+PYTANIE: Lekiem hipolipemizującym będącym inhibitorem reduktazy HMG-CoA jest:
+A: gemfibrozyl
+B: pitawastatyna
+C: cholestyramina
+D: kwas nikotynowy
+E: mipomersen
+POPRAWNA: B
+WYJAŚNIENIE:
+**Pitawastatyna** to **statyna** o średniej-wysokiej intensywności, **inhibitor reduktazy HMG-CoA** (enzymu konwertującego HMG-CoA do mewalonianu w syntezie cholesterolu). Spadek wewnątrzkomórkowego cholesterolu zwiększa ekspresję LDL-R w hepatocytach. **Gemfibrozyl** — fibrat (agonista PPAR-α, obniża TG); **cholestyramina** — żywica jonowymienna (wiąże kwasy żółciowe); **kwas nikotynowy (niacyna)** — hamuje lipolizę w adipocytach; **mipomersen** — antysensowny oligonukleotyd anty-ApoB100 (FH homozygotyczna). Pytanie powtórka — patrz 9.
+---
+ID: FARLEK-e2025-3-1088
+NR_LOKALNY: 41
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: katecholaminy — wstrząs septyczny
+PYTANIE: Aminą katecholową będącą lekiem z wyboru w przypadku hipotensji w przebiegu wstrząsu septycznego jest:
+A: dopamina
+B: dobutamina
+C: fenylefryna
+D: noradrenalina
+E: adrenalina
+POPRAWNA: D
+WYJAŚNIENIE:
+**Noradrenalina** jest **lekiem I rzutu** w hipotensji we wstrząsie septycznym (wytyczne Surviving Sepsis Campaign). Działa głównie przez **α1** (wazokonstrykcja) i częściowo β1 (lekkie wzmocnienie kurczliwości), podnosząc MAP bez znaczącej tachykardii. **Dopamina** dawniej alternatywa — dziś **niepreferowana** (więcej arytmii, większa śmiertelność w badaniu SOAP II). **Dobutamina** — wybór gdy współistnieje **niska CO** (β1-agonista). **Adrenalina** — wstrząs anafilaktyczny, II rzut w sepsie. **Fenylefryna** — czysty α1, rzadko stosowana.
+---
+ID: FARLEK-e2025-3-1089
+NR_LOKALNY: 42
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: rodzaje antagonizmu
+PYTANIE: Antagonistę, którego działanie można znieść poprzez zwiększenie stężenia agonisty (przesunięcie krzywej dawka-odpowiedź w prawo bez zmiany Emax), nazywamy:
+A: niekompetycyjnym
+B: allosterycznym
+C: kompetycyjnym
+D: farmakologicznym
+E: farmaceutycznym
+POPRAWNA: C
+WYJAŚNIENIE:
+**Antagonizm kompetycyjny (współzawodniczący)**: antagonista i agonista konkurują o to samo miejsce wiązania w receptorze. Wzrost stężenia agonisty **wypiera** antagonistę i **przywraca pełne Emax** — krzywa dawka-odpowiedź przesuwa się równolegle w prawo. Przykład: atropina vs ACh, naloxon vs morfina. **Niekompetycyjny/allosteryczny** — wiązanie poza miejscem aktywnym, **obniża Emax**, nieodwracalne lub trudno odwracalne (fenoksybenzamina, aspiryna na COX). **Farmakologiczny** — to ogólny termin (vs fizjologiczny — różne receptory dające przeciwne efekty). **Farmaceutyczny** — interakcja chemiczna in vitro.
+---
+ID: FARLEK-e2025-3-1090
+NR_LOKALNY: 43
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: antagoniści GP IIb/IIIa
+PYTANIE: Do antagonistów receptorów GP IIb/IIIa należą:
+A: dipirydamol, abciksymab
+B: tyklopidyna, prasugrel
+C: klopidogrel, tikagrelor
+D: worapaksar, tikagrelor
+E: eptifibatyd, tyrofiban
+POPRAWNA: E
+WYJAŚNIENIE:
+**Antagoniści GP IIb/IIIa** (blokery końcowego etapu agregacji — wiązania fibrynogenu): **abciksymab** (przeciwciało Fab), **eptifibatyd** (cykliczny peptyd z motywem KGD), **tyrofiban** (niepeptydowy mimetyk RGD). Stosowane **i.v. w OZW i PCI** wysokiego ryzyka. **Dipirydamol** — PDE-3 inh.; **tyklopidyna, klopidogrel, prasugrel, tikagrelor** — antagoniści P2Y12; **worapaksar** — antagonista PAR-1 (trombiny na płytkach). Działania niepożądane GPI: **krwawienia, małopłytkowość** (zwłaszcza abciksymab).
+---
+ID: FARLEK-e2025-3-1091
+NR_LOKALNY: 44
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: HIV — inhibitor wejścia (enfuwirtyd)
+PYTANIE: Wskaż lek będący inhibitorem wejścia (fuzji), stosowanym w leczeniu infekcji wirusem HIV:
+A: emtrycytabina
+B: tenofowir
+C: enfuwirtyd
+D: zydowudyna
+E: atazanawir
+POPRAWNA: C
+WYJAŚNIENIE:
+**Enfuwirtyd** to **syntetyczny peptyd 36-aminokwasowy** wiążący się z **białkiem gp41** otoczki HIV — blokuje **fuzję wirusa z błoną komórki** (uniemożliwia konformacyjną zmianę gp41 niezbędną do fuzji). Podawany **s.c. 2×/dobę**, drogi, stosowany w leczeniu pacjentów opornych. **Marawirok** to drugi inhibitor wejścia — antagonista koreceptora **CCR5**. **Emtrycytabina, tenofowir, zydowudyna** — NRTI/NtRTI; **atazanawir** — inhibitor proteazy (PI). Działania niepożądane enfuwirtydu: reakcje miejscowe w miejscu wstrzyknięcia, zapalenie płuc.
+---
+ID: FARLEK-e2025-3-1092
+NR_LOKALNY: 45
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: ACEI — działania niepożądane
+PYTANIE: Działania niepożądane inhibitorów konwertazy angiotensyny (ACEI) obejmują:
+A: hiperkaliemię
+B: hipoglikemię
+C: pogorszenie funkcji nerek (wzrost kreatyniny)
+D: A i B prawidłowe
+E: A i C prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+ACEI hamują tworzenie **angiotensyny II** i degradację **bradykininy**. Główne działania niepożądane: **hiperkaliemia** (spadek aldosteronu), **wzrost kreatyniny/ostra niewydolność nerek** (zwłaszcza przy zwężeniu obu tt. nerkowych — utrata efferentnej wazokonstrykcji), **kaszel suchy** (kumulacja bradykininy, ~10-15%), **obrzęk angioneurotyczny** (bradykinina), **hipotonia I dawki, teratogenność** (II/III trymestr). Bezwzględne p/wskazania: ciąża, obustronne zwężenie tt. nerkowych, obrzęk angioneurotyczny w wywiadzie. Hipoglikemia nie jest typowa.
+---
+ID: FARLEK-e2025-3-1093
+NR_LOKALNY: 46
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: astma — anty-IgE
+PYTANIE: Przeciwciało monoklonalne działające na fragment Fc immunoglobuliny IgE (stosowane w astmie alergicznej) to:
+A: omalizumab
+B: dupilumab
+C: benralizumab
+D: mepolizumab
+E: tezepelumab
+POPRAWNA: A
+WYJAŚNIENIE:
+**Omalizumab** — humanizowane przeciwciało anty-IgE wiążące się z **fragmentem Fc krążącej IgE** (epitop CH3), uniemożliwiając jej wiązanie z **FcεRI** na mastocytach/bazofilach. Pytanie powtórka — patrz 7. Wskazania: ciężka **astma alergiczna**, **przewlekła pokrzywka spontaniczna**, **alergiczne aspergilozowe zapalenie oskrzeli (ABPA)**, polipy nosa. **Dupilumab** — anty-IL-4Rα (blokuje IL-4 i IL-13); **mepolizumab i reslizumab** — anty-IL-5; **benralizumab** — anty-IL-5Rα; **tezepelumab** — anty-TSLP (alarmina).
+---
+ID: FARLEK-e2025-3-1094
+NR_LOKALNY: 47
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: anestetyki dożylne — barbiturany
+PYTANIE: Anestetykiem dożylnym będącym przedstawicielem barbituranów jest:
+A: propofol
+B: tiopental
+C: etomidat
+D: ketamina
+E: midazolam
+POPRAWNA: B
+WYJAŚNIENIE:
+**Tiopental** to **barbituran tio-pochodna** (i metoheksital, tiamylal) stosowany jako anestetyk dożylny do **indukcji znieczulenia**. Mechanizm: nasilenie aktywności **GABA-A** (przedłużenie otwarcia kanału Cl⁻). Szybki początek (15-30 s), krótki efekt (5-10 min — redystrybucja do tkanek). Dziś rzadko stosowany — wyparty przez propofol. **Propofol** — alkilofenol (diizopropyl); **etomidat** — pochodna imidazolu (hamuje syntezę kortyzolu); **ketamina** — antagonista NMDA (dysocjacyjna); **midazolam** — BZD. Działania niepożądane tiopentalu: hipotonia, depresja oddechu, laryngospazm.
+---
+ID: FARLEK-e2025-3-1095
+NR_LOKALNY: 48
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: leki przeciwgrzybicze — polieny
+PYTANIE: Lekiem o budowie polienowej, stosowanym w leczeniu inwazyjnych infekcji grzybiczych, cechującym się licznymi działaniami niepożądanymi (nefro- i hepatotoksyczność) jest:
+A: flucytozyna
+B: amfoterycyna B
+C: flukonazol
+D: kaspofungina
+E: terbinafina
+POPRAWNA: B
+WYJAŚNIENIE:
+**Amfoterycyna B** — **polien** (makrolaktonowy pierścień z wiązaniami nienasyconymi) — wiąże się z **ergosterolem** błony komórkowej grzyba, tworząc pory i powodując wyciek elektrolitów. Aktywność szeroka (Candida, Aspergillus, Cryptococcus, Mucor, Histoplasma). Stosowana **i.v.** w zakażeniach inwazyjnych. **Nefrotoksyczność** ("Amphoterrible") — głównie cewki — ograniczona w formach lipidowych (AmBisome). Inne: dreszcze, gorączka po infuzji, hipokaliemia, niedokrwistość. **Flucytozyna** — analog pirymidyny; **flukonazol** — triazol; **kaspofungina** — echinokandyna; **terbinafina** — allylamina.
+---
+ID: FARLEK-e2025-3-1096
+NR_LOKALNY: 49
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: tapentadol — mechanizm
+PYTANIE: Wskaż lek przeciwbólowy działający na receptory opioidowe μ oraz nasilający zstępujące hamowanie noradrenergiczne (poprzez blokadę wychwytu zwrotnego noradrenaliny):
+A: paracetamol
+B: tapentadol
+C: morfina
+D: nalokson
+E: ibuprofen
+POPRAWNA: B
+WYJAŚNIENIE:
+**Tapentadol** ma **podwójny mechanizm działania**: jest **agonistą receptora μ-opioidowego** + **inhibitorem wychwytu zwrotnego noradrenaliny (NRI)** — nasila zstępujące szlaki noradrenergiczne hamujące przewodnictwo bólowe w rdzeniu kręgowym. Skuteczny w bólu nocyceptywnym i neuropatycznym, z mniejszym ryzykiem zaparć i depresji oddechu niż morfina. Podobny mechanizm ma **tramadol** (agonista μ + SNRI, słabszy μ-efekt). **Paracetamol** — głównie ośrodkowy COX, słabe powinowactwo do TRPV1, CB1. **Morfina** — czysty agonista μ. **Nalokson** — antagonista μ.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2025-3-1097
+NR_LOKALNY: 50
+BATCH: e2025-3
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: antagoniści receptorów nikotynowych (Nn)
+PYTANIE: Wskaż antagonistę neuronalnych receptorów nikotynowych (Nn) — blokerów zwojowych:
+A: nikotyna
+B: heksametonium
+C: suksametonium
+D: atropina
+E: tubokuraryna
+POPRAWNA: B
+WYJAŚNIENIE:
+**Heksametonium** (i **trimetafan, mekamylamina**) — **bloker zwojowy**, antagonista neuronalnych receptorów **nikotynowych Nn** w **zwojach autonomicznych** (zarówno współczulnych jak i przywspółczulnych). Powoduje uogólnioną dezautonomizację. Historycznie używane w HT, dziś głównie eksperymentalnie/szkoleniowo. **Nikotyna** w małych dawkach — agonista Nn (w dużych — blok depolaryzacyjny). **Suksametonium, tubokuraryna** — antagoniści receptorów nikotynowych **mięśniowych (Nm)** w płytce nerwowo-mięśniowej (zwiotczające). **Atropina** — antagonista muskarynowy. Klasyczny efekt heksametonium: ortostaza, suchość, zaparcia.
+FLAGA: weryfikacja merytoryczna
+---

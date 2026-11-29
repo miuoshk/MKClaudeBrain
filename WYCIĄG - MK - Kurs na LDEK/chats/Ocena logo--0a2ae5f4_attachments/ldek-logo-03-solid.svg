@@ -1,0 +1,10 @@
+<svg width="240" height="300" viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wariant 3: ząb WYPEŁNIONY (solid), strzałka jako negative space wycięta w środku. Gold na teal. -->
+  <circle cx="120" cy="24" r="7.5" fill="#C9A84C"/>
+  <path fill="#C9A84C" fill-rule="evenodd" d="
+    M58 70 C58 50 80 44 94 52 C104 58 112 60 120 60 C128 60 136 58 146 52
+    C160 44 182 50 182 70 C188 104 178 132 170 162 C164 188 162 226 150 262
+    C145 276 131 276 127 261 C123 245 122 214 120 196 C118 214 117 245 113 261
+    C109 276 95 276 90 262 C78 226 76 188 70 162 C62 132 52 104 58 70 Z
+    M120 104 L138 134 L127 134 L127 200 L113 200 L113 134 L102 134 Z"/>
+</svg>

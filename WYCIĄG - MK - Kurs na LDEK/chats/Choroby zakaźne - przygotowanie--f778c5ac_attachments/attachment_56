@@ -1,0 +1,141 @@
+1. Kolizja ID wirtualnego topiku z realnym
+Tak — wirtualny ID jest obsługiwany przed ścieżką fetchTopicQuestionIds.
+
+
+startSession.ts
+Lines 216-263
+    if (topicId) {
+      const virtualTopic = parseVirtualThemeTopicId(topicId);
+      if (virtualTopic) {
+        // … fetchThemeLabelQuestionIds …
+        if (pool.length === 0) {
+          return { ok: false, message: t("errors.noQuestionsInTopic") };
+        }
+      } else {
+        // dopiero tu: lookup w `topics` + fetchTopicQuestionIds
+        pool = await fetchTopicQuestionIds(supabase, topicId, viewerTrack);
+        // …
+      }
+    }
+Przy rozpoznanym wirtualnym temacie nigdy nie leci WHERE topic_id = 'biofizyka-THEME-2025'. Przy pustej puli jest jawny błąd noQuestionsInTopic, nie ciche 0 pytań.
+
+Parser nie używa regexu na „THEME”. To whitelist — dokładne porównanie z definicją:
+
+
+virtualThemeTopics.ts
+Lines 35-44
+export function parseVirtualThemeTopicId(
+  topicId: string,
+): VirtualThemeTopicDefinition | null {
+  return (
+    VIRTUAL_THEME_TOPIC_DEFINITIONS.find(
+      (def) =>
+        buildVirtualThemeTopicId(def.contentSubjectId, def.themeLabel) ===
+        topicId,
+    ) ?? null
+  );
+}
+Realny topik BIOF-C3 czy hipotetyczny coś-THEME-coś nie zostanie złapany, dopóki nie ma wpisu w VIRTUAL_THEME_TOPIC_DEFINITIONS dającego dokładnie ten sam string co buildVirtualThemeTopicId(...). Jedyny zarejestrowany ID to biofizyka-THEME-2025.
+
+2. Tryby sesji i pula pytań
+TopicSessionConfigDialog buduje URL z tym samym topicId dla wszystkich trybów (inteligentna, przeglad, katalog). startSession najpierw buduje pool (dla wirtualnego — po theme_label), potem tryb tylko wybiera z puli:
+
+Katalog → chosenIds = pool (cała pula, max 5000 z dialogu)
+Inteligentna → Antares / due / unseen w obrębie pool + topicFilter = new Set(pool)
+Przegląd (egzamin) → shuffle(pool).slice(0, count)
+Wszystkie trzy korzystają z tej samej puli wirtualnej.
+
+Query — nie jest dosłownie subject_id AND theme_label, bo questions nie ma subject_id. Filtr to:
+
+topic_id IN (...) — widoczne topiki kanonu biofizyka (przez getSubjectScopeIds → fetchVisibleTopicIds)
+theme_label = '2025'
+is_active = true
+opcjonalnie filtr tracks (STOMA/LEK)
+
+fetchThemeLabelQuestions.ts
+Lines 17-38
+  const topicIds = await fetchVisibleTopicIds(
+    supabase,
+    getSubjectScopeIds(contentSubjectId),
+    track,
+  );
+  // …
+    let query = supabase
+      .from("questions")
+      .select("id, topic_id")
+      .in("topic_id", topicIds)
+      .eq("theme_label", themeLabel)
+      .eq("is_active", true)
+Semantycznie: aktywne pytania z theme_label='2025', których topic_id należy do działów merytorycznych biofizyki. Przy 70 aktywnych w bazie pula = 70.
+
+is_active: tak — .eq("is_active", true) (jak w działach merytorycznych w fetchActiveQuestionsForTopics).
+
+3. Liczniki — brak podwójnego liczenia
+Górny pasek przedmiotu (stats.totalQuestions)
+Wirtualny kafelek jest wykluczony z sumy:
+
+
+loadSubjectDashboard.ts
+Lines 332-336
+    for (const t of topics) {
+      if (isVirtualThemeTopicId(t.id)) continue;
+      totalQuestions += t.question_count;
+      answeredQuestions += t.answered_count;
+    }
+70 pytań z „2025” nie podbija licznika w StatsRow.
+
+Działy merytoryczne (C1..W5)
+Liczniki kafelków działów idą z fetchActiveQuestionsForTopics → countQuestionsByTopic tylko po topic_id, bez filtra theme_label:
+
+
+fetchActiveQuestionsForTopics.ts
+Lines 21-26
+    let query = supabase
+      .from("questions")
+      .select("id, topic_id")
+      .in("topic_id", topicIds)
+      .eq("is_active", true)
+
+fetchActiveQuestionsForTopics.ts
+Lines 47-51
+export function countQuestionsByTopic(rows: QuestionTopicRow[]): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const row of rows) {
+    counts.set(row.topic_id, (counts.get(row.topic_id) ?? 0) + 1);
+Pytanie z topic_id = BIOF-C3 i theme_label = '2025' wciąż liczy się w Bioreologii. Kafelek „2025” to widok dodatkowy (70 = COUNT po theme_label), nie zamiast działów.
+
+Dodatkowo
+STOMA / LEK — kafelek „2025”
+Nie robiłem live smoke na dwóch kontach, ale ścieżka kodu jest wspólna:
+
+/przedmioty/stoma-biofizyka i /przedmioty/lek-biofizyka → getCanonicalContentSubjectId(...) → biofizyka
+getVirtualThemeTopicsForContentSubject('biofizyka') → definicja „2025”
+Ten sam fetchActiveQuestionsForThemeLabel(..., 'biofizyka', '2025', viewerTrack)
+Oba powinny pokazać kafelek z licznikiem = liczba aktywnych pytań z theme_label='2025' (oczekiwane 70). Warto kliknąć oba URL po deployu — to 30 s smoke, którego tu nie uruchamiałem.
+
+Postęp po sesji „2025” vs dział merytoryczny
+Tak — progres jest per question_id, współdzielony między widokami.
+
+Zapis odpowiedzi:
+
+
+submitAnswer.ts
+Lines 128-135
+    const { data: existing } = await supabase
+      .from("user_question_progress")
+      .select(/* … */)
+      .eq("user_id", user.id)
+      .eq("question_id", parsed.data.questionId)
+      .maybeSingle();
+Dashboard przy wczytywaniu UQP aktualizuje oba klucze z tego samego wiersza:
+
+
+loadSubjectDashboard.ts
+Lines 251-254
+          if (tid) applyProgress(tid);
+          for (const virtualId of questionToVirtualTopics.get(r.question_id) ?? []) {
+            applyProgress(virtualId);
+          }
+Odpowiedź na pytanie w sesji „2025” od razu podbija postęp na kafelku działu (np. Bioreologia) i na „2025”. To pożądane zachowanie — jeden rekord UQP, dwa widoki agregacji.
+
+Uwaga: session_count / last_studied_at na kafelku działu liczy sesje z study_sessions.topic_id = BIOF-C3, a na „2025” — z topic_id = biofizyka-THEME-2025. Licznik „× sesji” może się różnić; answered X / Y na obu kafelkach będzie spójne dzięki UQP.

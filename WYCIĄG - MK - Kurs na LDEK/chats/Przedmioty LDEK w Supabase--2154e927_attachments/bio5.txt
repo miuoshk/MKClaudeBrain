@@ -1,0 +1,163 @@
+ID: CEM-BIO1-113
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: e
+ZASADA: Izba lekarska prowadzi rejestry lekarzy i praktyk lekarskich, ale nie rejestruje techników dentystycznych – to nie są jej członkowie.
+WYJAŚNIENIE:
+Zadania samorządu lekarzy wylicza **art. 5 ustawy o izbach lekarskich**: informowanie lekarzy o zasadach wykonywania zawodu i etyki (pkt 18), instytucje samopomocowe (pkt 19), rejestr praktyk lekarskich (pkt 11). Okręgowa rada lekarska wykonuje je na mocy art. 25. **Rejestru techników dentystycznych** ustawa nie przewiduje – technik nie jest członkiem izby lekarskiej.
+
+Samorząd zawodowy obejmuje wyłącznie lekarzy i lekarzy dentystów, więc prowadzi rejestry tylko ich i ich praktyk.
+
+Centralny Rejestr Lekarzy prowadzi Naczelna Rada Lekarska (art. 39 ust. 1 pkt 15), a nie izba okręgowa – to również nie jest zadanie okręgowe, choć jest zadaniem samorządu.
+PIVOT: b | Centralny Rejestr prowadzi Naczelna Rada Lekarska, ale zasila go dane z okręgowych rejestrów
+DLACZEGO-NIE:
+a: Należy do zadań izby: art. 5 pkt 18 – informowanie lekarzy o zasadach wykonywania zawodu, etyce i przepisach.
+b: To zadanie samorządu, ale wykonuje je Naczelna Rada Lekarska; izba okręgowa prowadzi okręgowy rejestr lekarzy i przekazuje dane do rejestru centralnego.
+c: Należy do zadań izby: art. 5 pkt 19 – prowadzenie instytucji samopomocowych i pomocy materialnej dla lekarzy.
+d: Należy do zadań izby: okręgowa rada prowadzi rejestr podmiotów wykonujących działalność leczniczą w zakresie praktyk lekarskich.
+PUŁAPKA: Słowo „Centralny” sugeruje organ naczelny, co czyni tę opcję równie poprawną jako „nie jest zadaniem izby okręgowej”; rejestr techników jest jednak spoza samorządu w ogóle.
+PROJEKT:
+dowód: [izby_lekarskie__aktualny art. 5 pkt 11] „prowadzenie rejestrów lekarzy, rejestru podmiotów wykonujących działalność leczniczą w zakresie praktyk lekarskich”
+dowód: [izby_lekarskie__aktualny art. 5 pkt 19] „prowadzenie instytucji samopomocowych i innych form pomocy materialnej dla lekarzy i ich rodzin”
+dowód: [izby_lekarskie__aktualny art. 39 ust. 1 pkt 15] „prowadzi Centralny Rejestr Lekarzy i Lekarzy Dentystów Rzeczypospolitej Polskiej”
+pewność: 2
+spór-klucza: [siła: średnia] Centralny Rejestr Lekarzy prowadzi Naczelna Rada Lekarska (art. 39 ust. 1 pkt 15), więc dosłownie także nie jest zadaniem izby okręgowej; wybrano rejestr techników jako jedyny spoza kompetencji samorządu lekarzy w ogóle.
+treść: dwie opcje nie są zadaniem izby okręgowej | propozycja: zastąpić opcję o Centralnym Rejestrze „prowadzenie okręgowego rejestru lekarzy i lekarzy dentystów”
+---
+ID: CEM-BIO1-114
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Ustawa nakazuje odnotować odmowę konsylium, opinii innego lekarza, obecności osoby bliskiej i odstąpienie od leczenia – odmowy recepty nie.
+WYJAŚNIENIE:
+Odmowa wystawienia recepty na lek, o który prosi pacjent, to zwykła decyzja terapeutyczna – **żaden przepis nie wymaga jej odnotowania** w dokumentacji. Pozostałe sytuacje mają wprost nałożony obowiązek wpisu.
+
+Art. 6 ust. 5 ustawy o prawach pacjenta obejmuje odmowę konsylium i opinii innego lekarza, art. 21 ust. 2 – odmowę obecności osoby bliskiej (małżonek nią jest), a art. 38 ust. 4 ustawy o zawodach lekarza – odstąpienie od leczenia.
+PIVOT: c | Małżonek jest osobą bliską, a odmowę jej obecności odnotowuje się w dokumentacji
+DLACZEGO-NIE:
+a: Odmowę zasięgnięcia opinii innego lekarza odnotowuje się w dokumentacji medycznej – art. 6 ust. 5 ustawy o prawach pacjenta.
+c: Małżonek jest osobą bliską; odmowę jej obecności przy świadczeniu odnotowuje się w dokumentacji (art. 21 ust. 2).
+d: Odmowę zwołania konsylium lekarskiego odnotowuje się w dokumentacji medycznej razem z żądaniem pacjenta.
+e: Odstąpienie od leczenia lekarz ma obowiązek uzasadnić i odnotować w dokumentacji medycznej (art. 38 ust. 4).
+KONTRAST:
+| Sytuacja | Podstawa wpisu |
+|---|---|
+| Odmowa konsylium lub opinii | art. 6 ust. 5 u.p.p. |
+| Odmowa obecności osoby bliskiej | art. 21 ust. 2 u.p.p. |
+| Odstąpienie od leczenia | art. 38 ust. 4 u.z.l. |
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 6 ust. 5] „Żądanie, o którym mowa w ust. 3, oraz odmowę, o której mowa w ust. 4, odnotowuje się w dokumentacji medycznej.”
+dowód: [prawa_pacjenta__2023 art. 21 ust. 2] „ze względu na bezpieczeństwo zdrowotne pacjenta. Odmowę odnotowuje się w dokumentacji medycznej.”
+dowód: [uzlek__2023 art. 38 ust. 4] „W przypadku odstąpienia od leczenia lekarz ma obowiązek uzasadnić i odnotować ten fakt w dokumentacji medycznej.”
+pewność: 3
+uwaga: Pułapka pominięta – trzy przepisy wpisu są równoległe, brak jednej dominującej pomyłki poza pivotem.
+---
+ID: CEM-BIO1-115
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Tajemnica lekarska nie obowiązuje, gdy trzeba przekazać niezbędne informacje o pacjencie lekarzowi sądowemu (art. 40 ust. 2 pkt 5).
+WYJAŚNIENIE:
+**Art. 40 ust. 2 pkt 5** ustawy o zawodach lekarza wprost wyłącza tajemnicę, gdy zachodzi potrzeba przekazania niezbędnych informacji o pacjencie **lekarzowi sądowemu**. Ujawnienie następuje wyłącznie w niezbędnym zakresie (ust. 2a).
+
+Tajemnica jest obowiązkiem związanym z informacją, a nie ze statusem lekarza – trwa po śmierci pacjenta, po przejściu na emeryturę i w czasie przerwy w wykonywaniu zawodu.
+PIVOT: c | Tajemnica trwa po śmierci pacjenta; zwolnić może zgoda osoby bliskiej, nie sam fakt śmierci
+DLACZEGO-NIE:
+a: Informacje ujawnione przez oskarżonego w związku z zarzucanym czynem są typowym przedmiotem tajemnicy, a nie wyjątkiem od niej.
+c: Lekarz jest związany tajemnicą również po śmierci pacjenta; zwolnienie wymaga zgody osoby bliskiej, więc nie następuje „zawsze”.
+d: Przejście na emeryturę nie znosi obowiązku – dotyczy on informacji uzyskanych w związku z wykonywaniem zawodu.
+e: Przerwa w wykonywaniu zawodu nie zwalnia z tajemnicy; obowiązek dotyczy wszystkich informacji uzyskanych wcześniej.
+PROJEKT:
+dowód: [uzlek__2023 art. 40 ust. 2 pkt 5] „zachodzi potrzeba przekazania niezbędnych informacji o pacjencie lekarzowi sądowemu”
+dowód: [uzlek__2023 art. 40 ust. 3] „jest związany tajemnicą również po śmierci pacjenta, chyba że zgodę na ujawnienie tajemnicy wyrazi osoba bliska”
+pewność: 3
+uwaga: Pułapka pominięta – kwalifikator „zawsze” w trzech dystraktorach jest jawny.
+---
+ID: CEM-BIO2-001
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Lekarz może uczestniczyć w badaniach sponsorowanych przez producentów sprzętu, ale nie w badaniach służących promocji tych produktów.
+WYJAŚNIENIE:
+**Art. 51d Kodeksu Etyki Lekarskiej** dopuszcza udział w badaniach sponsorowanych przez producentów leków lub wyrobów medycznych (sprzętu i wyposażenia), pod warunkiem upewnienia się, że są prowadzone zgodnie z zasadami etyki. Granicą jest **cel promocyjny** badania.
+
+Sponsor finansuje badanie, ale nie może kupować wyniku służącego reklamie – to jest źródło konfliktu interesów.
+
+Od 1 stycznia 2025 r. obowiązuje znowelizowany Kodeks Etyki Lekarskiej, którego art. 57 zakazuje udziału w badaniach, których wyłącznym celem jest promocja produktu.
+PIVOT: d | Konflikt interesów nie wyklucza udziału, tylko udział w badaniu promocyjnym
+DLACZEGO-NIE:
+a: Kodeks wprost dopuszcza udział w badaniach sponsorowanych, więc sam sponsoring nie jest niezgodny z etyką.
+b: Ograniczenia istnieją: badanie musi być etyczne i nie może mieć celu promocyjnego.
+c: Kategoryczny zakaz jest fałszywy – kodeks reguluje warunki udziału, a nie zabrania go.
+d: Ryzyko konfliktu interesów kodeks rozwiązuje warunkiem braku celu promocyjnego, a nie zakazem udziału.
+PROJEKT:
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „Lekarz biorący udział w badaniach sponsorowanych przez producentów leków lub wyrobów medycznych (sprzętu i wyposażenia medycznego) musi się upewnić, że badania te są prowadzone zgodnie z zasadami etyki.”
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „Lekarz nie powinien uczestniczyć w badaniach naukowych, których celem jest promocja tych produktów.”
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Lekarzowi nie wolno uczestniczyć w badaniach naukowych, których wyłącznym celem jest promocja tych produktów.”
+pewność: 3
+aktualność: KEL znowelizowany (uchwała Nadzwyczajnego XVI KZL z 18.05.2024, obowiązuje od 1.01.2025) – art. 57: zakaz dotyczy badań, których wyłącznym celem jest promocja.
+uwaga: Pułapka pominięta – brak dominującego mylącego elementu poza pivotem.
+---
+ID: CEM-BIO2-002
+TEMAT: BIP-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Przyrzeczenie lekarskie zobowiązuje do dochowania tajemnicy lekarskiej nawet po śmierci chorego.
+WYJAŚNIENIE:
+Fałszywe jest twierdzenie o tajemnicy „do momentu śmierci chorego”. **Przyrzeczenie lekarskie** zobowiązuje do dochowania tajemnicy lekarskiej **nawet po śmierci chorego**.
+
+Ta sama zasada wynika z art. 40 ust. 3 ustawy o zawodach lekarza: lekarz jest związany tajemnicą również po śmierci pacjenta, chyba że zgodę na ujawnienie wyrazi osoba bliska.
+PIVOT: e | „Bez żadnych różnic” w przyrzeczeniu oznacza jednakowy standard leczenia każdego chorego
+DLACZEGO-NIE:
+a: Trafne: przyrzeczenie zawiera zobowiązanie do stałego poszerzania wiedzy lekarskiej.
+b: Trafne: lekarz przyrzeka strzec godności stanu lekarskiego i niczym jej nie splamić.
+c: Trafne: lekarz przyrzeka przeciwdziałać cierpieniu i zapobiegać chorobom.
+e: Trafne: przyrzeczenie nakazuje nieść chorym pomoc bez żadnych różnic, co oznacza jednakowy standard leczenia.
+PROJEKT:
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „nie nadużywać ich zaufania i dochować tajemnicy lekarskiej nawet po śmierci chorego;”
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „stale poszerzać swą wiedzę lekarską i podawać do wiadomości świata lekarskiego”
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „chorym nieść pomoc bez żadnych różnic, takich jak: rasa, religia, narodowość,”
+dowód: [uzlek__2023 art. 40 ust. 3] „jest związany tajemnicą również po śmierci pacjenta, chyba że zgodę na ujawnienie tajemnicy wyrazi osoba bliska”
+pewność: 3
+uwaga: Pułapka pominięta – zmiana „nawet po śmierci” na „do momentu śmierci” jest jedynym elementem fałszu.
+---
+ID: CEM-BIO2-003
+TEMAT: BIP-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Najwyższym nakazem etycznym lekarza jest dobro chorego – salus aegroti suprema lex esto (art. 2 ust. 2 KEL).
+WYJAŚNIENIE:
+**Art. 2 ust. 2 Kodeksu Etyki Lekarskiej**: najwyższym nakazem etycznym lekarza jest **dobro chorego** (salus aegroti suprema lex esto). Mechanizmy rynkowe, naciski społeczne ani wymagania administracyjne nie zwalniają z tej zasady.
+
+Bezpieczeństwo, nieszkodzenie, sprawiedliwość i autonomia to ważne zasady, ale w kodeksie służą dobru chorego, a nie stoją ponad nim. Znowelizowany kodeks z 2025 r. zachował to samo brzmienie art. 2 ust. 2.
+PIVOT: d | Primum non nocere to zasada, ale najwyższym nakazem w KEL jest dobro chorego
+DLACZEGO-NIE:
+b: Bezpieczeństwo pacjenta jest składnikiem jego dobra, ale kodeks nie nazywa go najwyższym nakazem.
+c: Sprawiedliwość jest jedną z zasad bioetyki, nie najwyższym nakazem etycznym lekarza.
+d: Nieszkodzenie (primum non nocere) to zasada hipokratejska; kodeks jako najwyższy nakaz wskazuje dobro chorego.
+e: Autonomia pacjenta wyznacza granice działań lekarza, ale nie jest w kodeksie najwyższym nakazem.
+PROJEKT:
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „Najwyższym nakazem etycznym lekarza jest dobro chorego - salus aegroti suprema lex esto.”
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Najwyższym nakazem etycznym lekarza jest dobro chorego – salus aegroti suprema lex esto.”
+pewność: 3
+uwaga: Pułapka pominięta – brak elementu ponad pivot.
+---
+ID: CEM-BIO2-004
+TEMAT: BIP-02
+TYP: T-OCEN
+KLUCZ: c
+ZASADA: Lekarz ogranicza czynności medyczne do rzeczywiście potrzebnych pacjentowi, zgodnie z aktualnym stanem wiedzy (art. 6 KEL).
+WYJAŚNIENIE: Art. 6 Kodeksu Etyki Lekarskiej łączy swobodę wyboru metody z dwoma ograniczeniami: potrzebą pacjenta i aktualnym stanem wiedzy.
+STWIERDZENIA:
+1 | F | Zgodność z oczekiwaniami pacjenta | Oczekiwania pacjenta nie są kryterium z art. 6; lekarz nie wykonuje czynności zbędnych tylko dlatego, że pacjent ich chce. | Kryterium to rzeczywista potrzeba pacjenta, a nie jego oczekiwania.
+2 | P | Zgodność z aktualnym stanem wiedzy | Art. 6 KEL wprost wymaga, by ograniczenie czynności było zgodne z aktualnym stanem wiedzy.
+3 | F | Zalecenia indeksowanych czasopism | Kodeks nie odsyła do publikacji w czasopismach indeksowanych; wymaga zgodności z aktualnym stanem wiedzy. | Miarą jest aktualny stan wiedzy medycznej, nie miejsce publikacji.
+4 | P | Czynności rzeczywiście potrzebne pacjentowi | Art. 6 KEL nakazuje ograniczyć czynności medyczne do rzeczywiście potrzebnych choremu.
+5 | F | Katalog świadczeń refundowanych | Refundacja nie wyznacza zakresu czynności z punktu widzenia etyki; kodeks jej nie wymienia. | Zakres czynności wyznacza potrzeba pacjenta i stan wiedzy, nie koszyk świadczeń.
+PIVOT: 1 | Oczekiwania pacjenta ≠ rzeczywista potrzeba
+PROJEKT:
+dowód-www: [https://nil.org.pl/uploaded_images/1574857770_kodeks-etyki-lekarskiej.pdf] „Powinien jednak ograniczyć czynności medyczne do rzeczywiście potrzebnych choremu zgodnie z aktualnym stanem wiedzy.”
+dowód-www: [https://nil.org.pl/uploaded_images/1716532642_kel.pdf] „Powinien jednak ograniczyć czynności medyczne do rzeczywiście potrzebnych pacjentowi”
+pewność: 3
+uwaga: Pułapka pominięta – trzon niemal dosłownie cytuje art. 6.
+---

@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kurs na LDEK — Od pierwszego roku do egzaminu</title>
+<meta name="description" content="Adaptacyjna platforma do nauki dla studentów medycyny i stomatologii. Zdaj sesję za pierwszym razem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════
+   VARIABLES & RESET
+   ═══════════════════════════════════════ */
+:root {
+  --forest: #1B5E3B;
+  --forest-50: #E8F5EC;
+  --forest-light: #27875A;
+  --forest-glow: #1B5E3B40;
+  --forest-subtle: #1B5E3B15;
+  --gold: #C9A84C;
+  --gold-light: #E4CA72;
+  --gold-glow: #C9A84C30;
+  --bg: #060B08;
+  --bg-elevated: #0C140F;
+  --bg-card: #101A14;
+  --bg-card-hover: #152019;
+  --text: #E4EBE6;
+  --text-secondary: #8EA898;
+  --text-muted: #4D6556;
+  --border: #1A2B22;
+  --border-hover: #2A4035;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Grain overlay */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  opacity: 0.025;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 10000;
+}
+
+::selection { background: var(--forest); color: white; }
+
+a { color: inherit; text-decoration: none; }
+
+/* ═══════════════════════════════════════
+   AMBIENT BACKGROUND GRADIENTS
+   ═══════════════════════════════════════ */
+.ambient-orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ambient-orb-1 {
+  width: 600px; height: 600px;
+  top: -200px; right: -100px;
+  background: radial-gradient(circle, var(--forest-glow) 0%, transparent 70%);
+  animation: orbFloat 20s ease-in-out infinite;
+}
+
+.ambient-orb-2 {
+  width: 400px; height: 400px;
+  bottom: 30%; left: -100px;
+  background: radial-gradient(circle, var(--gold-glow) 0%, transparent 70%);
+  animation: orbFloat 25s ease-in-out infinite reverse;
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -40px) scale(1.05); }
+  66% { transform: translate(-20px, 30px) scale(0.95); }
+}
+
+/* ═══════════════════════════════════════
+   NAVIGATION
+   ═══════════════════════════════════════ */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 0 2rem;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.5s var(--ease);
+}
+
+.nav.scrolled {
+  background: rgba(6, 11, 8, 0.85);
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  position: relative;
+  z-index: 10;
+}
+
+.nav-logo-mark {
+  width: 38px; height: 38px;
+  background: linear-gradient(135deg, var(--forest) 0%, var(--forest-light) 100%);
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  box-shadow: 0 4px 20px var(--forest-glow);
+  transition: transform 0.3s var(--ease);
+}
+
+.nav-logo:hover .nav-logo-mark { transform: rotate(-8deg) scale(1.05); }
+
+.nav-logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.nav-logo-text span { color: var(--gold); }
+
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  position: relative;
+  z-index: 10;
+}
+
+.nav-links a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0;
+  width: 0; height: 2px;
+  background: var(--forest-light);
+  transition: width 0.3s var(--ease);
+}
+
+.nav-links a:hover { color: var(--text); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-cta-btn {
+  padding: 0.55rem 1.4rem;
+  background: var(--forest);
+  border: none;
+  border-radius: 100px;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s var(--ease);
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 2px 12px var(--forest-glow);
+}
+
+.nav-cta-btn:hover {
+  background: var(--forest-light);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px var(--forest-glow);
+}
+
+.nav-mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* ═══════════════════════════════════════
+   HERO
+   ═══════════════════════════════════════ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-bg img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 25% center;
+  opacity: 0;
+  transform: scale(1.08);
+  animation: heroImgReveal 2s var(--ease) 0.3s forwards;
+}
+
+@keyframes heroImgReveal {
+  to { opacity: 0.18; transform: scale(1); }
+}
+
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, var(--bg) 0%, transparent 25%),
+    linear-gradient(180deg, transparent 60%, var(--bg) 100%),
+    linear-gradient(90deg, var(--bg) 0%, transparent 50%);
+}
+
+.hero-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  width: 2px; height: 2px;
+  background: var(--forest-light);
+  border-radius: 50%;
+  opacity: 0;
+  animation: particleFloat linear infinite;
+}
+
+@keyframes particleFloat {
+  0% { opacity: 0; transform: translateY(100vh) scale(0); }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.6; }
+  100% { opacity: 0; transform: translateY(-10vh) scale(1); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8rem 2rem 4rem;
+  width: 100%;
+}
+
+.hero-overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 1.1rem 0.4rem 0.6rem;
+  background: var(--forest-subtle);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 0.8s forwards;
+}
+
+.hero-overline-dot {
+  width: 8px; height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--gold-glow);
+  animation: blink 2.5s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.75rem;
+}
+
+.hero-line {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-line-inner {
+  display: block;
+  opacity: 0;
+  transform: translateY(100%);
+  animation: lineReveal 1s var(--ease) forwards;
+}
+
+.hero-line:nth-child(1) .hero-line-inner { animation-delay: 1s; }
+.hero-line:nth-child(2) .hero-line-inner { animation-delay: 1.15s; }
+
+@keyframes lineReveal {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold);
+  position: relative;
+}
+
+.hero h1 em::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: 0;
+  width: 0; height: 3px;
+  background: var(--gold-glow);
+  animation: underlineGrow 1.2s var(--ease) 1.8s forwards;
+}
+
+@keyframes underlineGrow {
+  to { width: 100%; }
+}
+
+.hero-description {
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  color: var(--text-secondary);
+  max-width: 520px;
+  line-height: 1.75;
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 1.4s forwards;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 1.6s forwards;
+}
+
+.btn-hero {
+  padding: 1rem 2.25rem;
+  border-radius: 100px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s var(--ease);
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-hero-primary {
+  background: linear-gradient(135deg, var(--forest), var(--forest-light));
+  color: white;
+  box-shadow: 0 4px 24px var(--forest-glow), inset 0 1px 0 rgba(255,255,255,0.1);
+}
+
+.btn-hero-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--forest-light), #34a06e);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.btn-hero-primary:hover::before { opacity: 1; }
+.btn-hero-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 40px var(--forest-glow), inset 0 1px 0 rgba(255,255,255,0.15);
+}
+
+.btn-hero-primary span { position: relative; z-index: 1; }
+
+.btn-hero-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-hover);
+}
+
+.btn-hero-ghost:hover {
+  border-color: var(--text-muted);
+  background: rgba(255,255,255,0.03);
+  transform: translateY(-2px);
+}
+
+/* Hero metrics — student-relevant only */
+.hero-stats {
+  display: flex;
+  gap: 4rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 1.8s forwards;
+}
+
+.hero-stat { position: relative; }
+
+.hero-stat::before {
+  content: '';
+  position: absolute;
+  top: 4px; left: -2rem;
+  width: 1px; height: 40px;
+  background: var(--border);
+}
+
+.hero-stat:first-child::before { display: none; }
+
+.hero-stat-value {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.hero-stat-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: 0.15rem;
+}
+
+@keyframes slideUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ═══════════════════════════════════════
+   SECTIONS SHARED
+   ═══════════════════════════════════════ */
+.section {
+  padding: 7rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.section-overline {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forest-light);
+  margin-bottom: 0.75rem;
+}
+
+.section-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.section-sub {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.75;
+  max-width: 540px;
+  margin-bottom: 3.5rem;
+}
+
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Scroll reveal */
+.sr {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease);
+}
+
+.sr.vis {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sr-d1 { transition-delay: 0.05s; }
+.sr-d2 { transition-delay: 0.1s; }
+.sr-d3 { transition-delay: 0.15s; }
+.sr-d4 { transition-delay: 0.2s; }
+.sr-d5 { transition-delay: 0.25s; }
+.sr-d6 { transition-delay: 0.3s; }
+
+/* ═══════════════════════════════════════
+   PATH SELECTOR
+   ═══════════════════════════════════════ */
+#kierunki { scroll-margin-top: 5rem; }
+
+.path-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.path-tab {
+  flex: 1;
+  max-width: 340px;
+  padding: 1.75rem 2rem;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.4s var(--ease);
+  position: relative;
+  overflow: hidden;
+}
+
+.path-tab::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--forest-subtle), transparent);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.path-tab:hover { border-color: var(--border-hover); }
+.path-tab:hover::before { opacity: 1; }
+
+.path-tab.active {
+  border-color: var(--forest);
+  box-shadow: 0 0 0 1px var(--forest), 0 8px 40px var(--forest-glow);
+}
+
+.path-tab.active::before { opacity: 1; }
+
+.path-tab-emoji {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+.path-tab-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+.path-tab-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+/* ═══════════════════════════════════════
+   COURSE CARDS
+   ═══════════════════════════════════════ */
+.courses-panel { display: none; }
+.courses-panel.active {
+  display: block;
+  animation: panelIn 0.5s var(--ease);
+}
+
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.courses-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.courses-label:first-child { margin-top: 0; }
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.c-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  transition: all 0.4s var(--ease);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.c-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--forest), var(--forest-light));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s var(--ease);
+}
+
+.c-card:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3), 0 0 40px var(--forest-glow);
+}
+
+.c-card:hover::after { transform: scaleX(1); }
+
+.c-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.c-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.c-badge {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.c-badge-live {
+  background: rgba(39, 135, 90, 0.15);
+  color: var(--forest-light);
+  border: 1px solid rgba(39, 135, 90, 0.25);
+}
+
+.c-badge-soon {
+  background: rgba(201, 168, 76, 0.1);
+  color: var(--gold);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+}
+
+.c-badge-flag {
+  background: linear-gradient(135deg, rgba(201, 168, 76, 0.15), rgba(201, 168, 76, 0.05));
+  color: var(--gold-light);
+  border: 1px solid rgba(201, 168, 76, 0.25);
+}
+
+.c-card-subjects {
+  list-style: none;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.c-card-subjects li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  padding: 0.35rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 400;
+}
+
+.c-card-subjects li::before {
+  content: '';
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--forest-light);
+  flex-shrink: 0;
+}
+
+.c-card-subjects li.dim {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.c-card-subjects li.dim::before { background: var(--text-muted); }
+
+.c-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.c-price-num {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.c-price-per {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.c-btn {
+  padding: 0.6rem 1.4rem;
+  background: var(--forest);
+  color: white;
+  border: none;
+  border-radius: 100px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s var(--ease);
+  box-shadow: 0 2px 12px var(--forest-glow);
+}
+
+.c-btn:hover {
+  background: var(--forest-light);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px var(--forest-glow);
+}
+
+.c-btn.off {
+  background: var(--border);
+  color: var(--text-muted);
+  cursor: default;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════════
+   FEATURES
+   ═══════════════════════════════════════ */
+.feat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.feat {
+  padding: 2.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.4s var(--ease);
+  position: relative;
+}
+
+.feat:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.2);
+}
+
+.feat-icon {
+  width: 50px; height: 50px;
+  background: var(--forest-subtle);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 1.35rem;
+  margin-bottom: 1.25rem;
+  transition: all 0.4s var(--ease);
+}
+
+.feat:hover .feat-icon {
+  background: var(--forest-glow);
+  border-color: var(--forest);
+  transform: scale(1.05);
+}
+
+.feat h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.feat p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+/* ═══════════════════════════════════════
+   SHOWCASE (image + text)
+   ═══════════════════════════════════════ */
+.showcase {
+  padding: 7rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.showcase-visual {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.showcase-visual img {
+  width: 100%;
+  display: block;
+  transition: transform 6s var(--ease-out);
+}
+
+.showcase-visual:hover img { transform: scale(1.04); }
+
+.showcase-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+  pointer-events: none;
+}
+
+.showcase-visual::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.showcase-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.showcase-text p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  font-weight: 300;
+  margin-bottom: 2rem;
+}
+
+.check-list {
+  list-style: none;
+  margin-bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.check-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.check-mark {
+  width: 22px; height: 22px;
+  background: var(--forest-subtle);
+  border: 1px solid var(--forest);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-size: 0.65rem;
+  color: var(--forest-light);
+}
+
+/* ═══════════════════════════════════════
+   FAQ
+   ═══════════════════════════════════════ */
+.faq-list { max-width: 720px; }
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-q {
+  width: 100%;
+  padding: 1.5rem 0;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: color 0.3s;
+}
+
+.faq-q:hover { color: var(--gold); }
+
+.faq-q-icon {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: all 0.4s var(--ease);
+  line-height: 1;
+}
+
+.faq-item.open .faq-q-icon {
+  transform: rotate(45deg);
+  border-color: var(--forest);
+  color: var(--forest-light);
+  background: var(--forest-subtle);
+}
+
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s var(--ease);
+}
+
+.faq-a-inner {
+  padding-bottom: 1.5rem;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+.faq-item.open .faq-a {
+  max-height: 250px;
+}
+
+/* ═══════════════════════════════════════
+   FINAL CTA
+   ═══════════════════════════════════════ */
+.final-cta {
+  text-align: center;
+  padding: 8rem 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.final-cta::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px; height: 500px;
+  background: radial-gradient(ellipse, var(--forest-glow) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.final-cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.final-cta h2 em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.final-cta p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+/* ═══════════════════════════════════════
+   FOOTER
+   ═══════════════════════════════════════ */
+.footer {
+  padding: 2.5rem 2rem;
+  border-top: 1px solid var(--border);
+  position: relative;
+  z-index: 1;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.footer-brand span { color: var(--gold); opacity: 0.6; }
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.footer-links a {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover { color: var(--text-secondary); }
+
+.footer-copy {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .showcase-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .showcase-visual { order: -1; }
+  .feat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-mobile-toggle { display: block; }
+  .hero-content { padding: 7rem 1.25rem 3rem; }
+  .hero-stats { gap: 2rem; flex-wrap: wrap; }
+  .hero-stat::before { display: none; }
+  .hero-stat-value { font-size: 1.6rem; }
+  .path-tabs { flex-direction: column; }
+  .path-tab { max-width: 100%; }
+  .feat-grid { grid-template-columns: 1fr; }
+  .section { padding: 5rem 1.25rem; }
+  .showcase { padding: 5rem 1.25rem; }
+  .footer-inner { flex-direction: column; text-align: center; gap: 1.25rem; }
+  .courses-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .hero-buttons { flex-direction: column; }
+  .btn-hero { width: 100%; text-align: center; justify-content: center; }
+  .hero h1 { font-size: 2.5rem; }
+  .c-card { padding: 1.5rem; }
+  .final-cta { padding: 5rem 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- Ambient orbs -->
+<div class="ambient-orb ambient-orb-1"></div>
+<div class="ambient-orb ambient-orb-2"></div>
+
+<!-- ═══════ NAV ═══════ -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-mark">🦷</div>
+    <div class="nav-logo-text">Kurs na <span>LDEK</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#kierunki">Kursy</a></li>
+    <li><a href="#features">Jak to działa</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#kierunki" class="nav-cta-btn">Zacznij teraz</a>
+  <button class="nav-mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')" aria-label="Menu">☰</button>
+</nav>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="dental-chair.jpeg" alt="" loading="eager">
+  </div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-overline">
+      <span class="hero-overline-dot"></span>
+      Sesja czerwcowa 2026
+    </div>
+    <h1>
+      <span class="hero-line"><span class="hero-line-inner">Zdaj sesję.</span></span>
+      <span class="hero-line"><span class="hero-line-inner"><em>Za pierwszym razem.</em></span></span>
+    </h1>
+    <p class="hero-description">Adaptacyjna platforma do nauki dla studentów medycyny i stomatologii. Pytania egzaminacyjne, wyjaśnienia AI, gamifikacja — wszystko w jednym miejscu.</p>
+    <div class="hero-buttons">
+      <a href="#kierunki" class="btn-hero btn-hero-primary"><span>Wybierz swój kierunek →</span></a>
+      <a href="#features" class="btn-hero btn-hero-ghost">Jak to działa?</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-value">444+</div>
+        <div class="hero-stat-label">Aktywnych użytkowników</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">99.2%</div>
+        <div class="hero-stat-label">Zdawalność biochemii</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">790k+</div>
+        <div class="hero-stat-label">Rozwiązanych pytań</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">2 500+</div>
+        <div class="hero-stat-label">Pytań w bazie</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ COURSES ═══════ -->
+<section class="section" id="kierunki">
+  <div class="section-overline sr">Wybierz kierunek</div>
+  <h2 class="section-heading sr sr-d1">Od pierwszego roku<br>do egzaminu.</h2>
+  <p class="section-sub sr sr-d2">Wybierz kierunek i rok — platforma dopasuje pytania do Twojego poziomu i postępów.</p>
+
+  <div class="path-tabs sr sr-d3">
+    <div class="path-tab active" onclick="switchPath('stoma')">
+      <span class="path-tab-emoji">🦷</span>
+      <div class="path-tab-name">Stomatologia</div>
+      <div class="path-tab-sub">Rok 1–3 · OSCE · LDEK</div>
+    </div>
+    <div class="path-tab" onclick="switchPath('lek')">
+      <span class="path-tab-emoji">🩺</span>
+      <div class="path-tab-name">Lekarski</div>
+      <div class="path-tab-sub">Rok 1–3 · LEK</div>
+    </div>
+  </div>
+
+  <!-- STOMA -->
+  <div class="courses-panel active" id="panel-stoma">
+    <div class="courses-label">Kurs na PNM — Podstawowe Nauki Medyczne</div>
+    <div class="courses-grid">
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Rok 1</h3>
+          <span class="c-badge c-badge-live">✓ Czerwiec</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Biologia</li>
+          <li>Biofizyka</li>
+          <li>Chemia</li>
+          <li class="dim">Anatomia — wkrótce</li>
+          <li class="dim">Histologia — wkrótce</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">49 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn">Kup dostęp</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Rok 2</h3>
+          <span class="c-badge c-badge-live">✓ Czerwiec</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Biochemia</li>
+          <li>Fizjologia</li>
+          <li>Mikrobiologia</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">49 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn">Kup dostęp</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Rok 3</h3>
+          <span class="c-badge c-badge-live">✓ Czerwiec</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Farmakologia</li>
+          <li>Patomorfologia</li>
+          <li>Chirurgia</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">49 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn">Kup dostęp</button>
+        </div>
+      </div>
+    </div>
+    <div class="courses-label">Kursy egzaminacyjne</div>
+    <div class="courses-grid">
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Kurs na OSCE</h3>
+          <span class="c-badge c-badge-soon">Wkrótce</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Stacje kliniczne</li>
+          <li>Symulacje procedur</li>
+          <li>Komunikacja z pacjentem</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">99 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn off">Powiadom mnie</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Kurs na LDEK</h3>
+          <span class="c-badge c-badge-flag">★ Wrzesień 2026</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Pełny zakres LDEK</li>
+          <li>Baza pytań egzaminacyjnych</li>
+          <li>Adaptacyjny tryb nauki</li>
+          <li>Symulator egzaminu</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">249 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn off">Powiadom mnie</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEK -->
+  <div class="courses-panel" id="panel-lek">
+    <div class="courses-label">Kurs na PNM — Podstawowe Nauki Medyczne</div>
+    <div class="courses-grid">
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Rok 1</h3>
+          <span class="c-badge c-badge-live">✓ Czerwiec</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Biologia</li>
+          <li class="dim">Anatomia — wkrótce</li>
+          <li class="dim">Histologia — wkrótce</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">49 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn">Kup dostęp</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Rok 2</h3>
+          <span class="c-badge c-badge-soon">Wkrótce</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Biochemia</li>
+          <li>Fizjologia</li>
+          <li>Mikrobiologia</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">49 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn off">Powiadom mnie</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Rok 3</h3>
+          <span class="c-badge c-badge-soon">Wkrótce</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Farmakologia</li>
+          <li>Patomorfologia</li>
+          <li>Patofizjologia</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">49 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn off">Powiadom mnie</button>
+        </div>
+      </div>
+    </div>
+    <div class="courses-label">Kursy egzaminacyjne</div>
+    <div class="courses-grid">
+      <div class="c-card">
+        <div class="c-card-top">
+          <h3>Kurs na LEK</h3>
+          <span class="c-badge c-badge-flag">★ 2027</span>
+        </div>
+        <ul class="c-card-subjects">
+          <li>Pełny zakres LEK</li>
+          <li>Baza pytań egzaminacyjnych</li>
+          <li>Adaptacyjny tryb nauki</li>
+          <li>Symulator egzaminu</li>
+        </ul>
+        <div class="c-card-bottom">
+          <div><span class="c-price-num">249 zł</span><span class="c-price-per"> / mies.</span></div>
+          <button class="c-btn off">Powiadom mnie</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ FEATURES ═══════ -->
+<section class="section" id="features">
+  <div class="section-overline sr">Jak to działa</div>
+  <h2 class="section-heading sr sr-d1">Nauka, która się<br>dostosowuje.</h2>
+  <p class="section-sub sr sr-d2">Silnik ANTARES AI analizuje Twoje odpowiedzi i dobiera kolejne pytania — skupia się na tym, czego jeszcze nie umiesz.</p>
+  <div class="feat-grid">
+    <div class="feat sr sr-d1">
+      <div class="feat-icon">🎯</div>
+      <h3>Adaptacyjne pytania</h3>
+      <p>Algorytm uczy się Twoich słabych stron i serwuje pytania tam, gdzie masz luki. Zero marnowania czasu na to, co już umiesz.</p>
+    </div>
+    <div class="feat sr sr-d2">
+      <div class="feat-icon">🧠</div>
+      <h3>Wyjaśnienia AI</h3>
+      <p>Każde pytanie ma wyjaśnienie od ANTARES — mechanizm, schemat, skojarzenie. Jak korepetycje, nie jak podręcznik.</p>
+    </div>
+    <div class="feat sr sr-d3">
+      <div class="feat-icon">🏆</div>
+      <h3>Gamifikacja i ranking</h3>
+      <p>XP, poziomy, streak, ranking — rywalizuj ze znajomymi z roku. Nauka idzie lepiej, gdy ktoś depcze Ci po piętach.</p>
+    </div>
+    <div class="feat sr sr-d4">
+      <div class="feat-icon">📊</div>
+      <h3>Śledzenie postępów</h3>
+      <p>Radar chart kompetencji, progress bar na każdy przedmiot. Widzisz gdzie jesteś i ile Ci zostało.</p>
+    </div>
+    <div class="feat sr sr-d5">
+      <div class="feat-icon">📱</div>
+      <h3>Ucz się gdziekolwiek</h3>
+      <p>Pełna responsywność — telefon, tablet, laptop. W tramwaju, między zajęciami, o 2 w nocy przed egzaminem.</p>
+    </div>
+    <div class="feat sr sr-d6">
+      <div class="feat-icon">⚡</div>
+      <h3>Realne pytania egzaminacyjne</h3>
+      <p>Pytania pisane pod realne egzaminy na Twoim kierunku. Nie losowe quizy — pytania, które pojawiają się na sesji.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════ SHOWCASE ═══════ -->
+<div class="showcase">
+  <div class="showcase-grid">
+    <div class="showcase-visual sr">
+      <img src="scrubs.jpeg" alt="Student medycyny i stomatologii">
+    </div>
+    <div class="showcase-text">
+      <div class="section-overline sr">Dlaczego my</div>
+      <h2 class="sr sr-d1">Zbudowane przez studenta.<br>Dla studentów.</h2>
+      <p class="sr sr-d2">Kurs na LDEK nie powstał w korporacji. To platforma stworzona przez studenta stomatologii, który sam przeszedł przez sesje — wie co boli i co działa.</p>
+      <ul class="check-list sr sr-d3">
+        <li><span class="check-mark">✓</span> Prawie cały rocznik na SUM już korzysta</li>
+        <li><span class="check-mark">✓</span> Zdawalność biochemii wzrosła do 99.2%</li>
+        <li><span class="check-mark">✓</span> Break-even w pierwszym miesiącu</li>
+        <li><span class="check-mark">✓</span> Ponad 790 000 rozwiązanych pytań</li>
+      </ul>
+      <a href="#kierunki" class="btn-hero btn-hero-primary sr sr-d4"><span>Zobacz kursy →</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ═══════ FAQ ═══════ -->
+<section class="section" id="faq">
+  <div class="section-overline sr">FAQ</div>
+  <h2 class="section-heading sr sr-d1">Często zadawane pytania</h2>
+  <p class="section-sub sr sr-d2">Jeśli nie znajdziesz odpowiedzi — napisz do nas.</p>
+  <div class="faq-list">
+    <div class="faq-item sr">
+      <button class="faq-q" onclick="toggleFaq(this)">Jak długo mam dostęp po zakupie?<span class="faq-q-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Dostęp jest aktywny tak długo, jak trwa Twoja subskrypcja. Możesz anulować w dowolnym momencie — dostęp zostanie utrzymany do końca opłaconego okresu.</div></div>
+    </div>
+    <div class="faq-item sr sr-d1">
+      <button class="faq-q" onclick="toggleFaq(this)">Czy pytania są dopasowane do mojej uczelni?<span class="faq-q-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Aktualnie baza pytań jest zbudowana pod egzaminy na Śląskim Uniwersytecie Medycznym w Zabrzu. Pracujemy nad rozszerzeniem na kolejne uczelnie — pytania pokrywają się tematycznie z programem większości uczelni medycznych w Polsce.</div></div>
+    </div>
+    <div class="faq-item sr sr-d2">
+      <button class="faq-q" onclick="toggleFaq(this)">Co to jest ANTARES AI?<span class="faq-q-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">ANTARES to nasz silnik sztucznej inteligencji, który generuje rozbudowane wyjaśnienia do każdego pytania. Mechanizm, skojarzenie, schemat — wyjaśnione tak, żeby zapamiętać, a nie wykuć.</div></div>
+    </div>
+    <div class="faq-item sr sr-d3">
+      <button class="faq-q" onclick="toggleFaq(this)">Czy mogę korzystać na telefonie?<span class="faq-q-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Tak — platforma jest w pełni responsywna. Działa w przeglądarce na każdym urządzeniu, bez instalowania aplikacji.</div></div>
+    </div>
+    <div class="faq-item sr sr-d4">
+      <button class="faq-q" onclick="toggleFaq(this)">Jaka jest metoda płatności?<span class="faq-q-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Płatności obsługuje Stripe — akceptujemy karty (Visa, Mastercard), BLIK i Apple Pay. Bezpieczna, szyfrowana transakcja.</div></div>
+    </div>
+    <div class="faq-item sr sr-d5">
+      <button class="faq-q" onclick="toggleFaq(this)">Czy mogę przetestować za darmo?<span class="faq-q-icon">+</span></button>
+      <div class="faq-a"><div class="faq-a-inner">Tak — Rok 2 stomatologii (biochemia, fizjologia, mikrobiologia) jest dostępny w wersji darmowej. Przetestuj bez zobowiązań.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FINAL CTA ═══════ -->
+<section class="final-cta">
+  <h2 class="sr">Sesja nie czeka.<br><em>Ty też nie powinieneś.</em></h2>
+  <p class="sr sr-d1">Dołącz do 444+ studentów, którzy zdają za pierwszym razem.</p>
+  <a href="#kierunki" class="btn-hero btn-hero-primary sr sr-d2"><span>Zacznij teraz →</span></a>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Kurs na <span>LDEK</span> · by Zenit Labs</div>
+    <ul class="footer-links">
+      <li><a href="mailto:kontakt@kursnaldek.pl">Kontakt</a></li>
+      <li><a href="#">Regulamin</a></li>
+      <li><a href="#">Polityka prywatności</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Zenit Labs Sp. z o.o.</div>
+  </div>
+</footer>
+
+<!-- ═══════ JS ═══════ -->
+<script>
+// ——— Particles ———
+(function() {
+  const container = document.getElementById('particles');
+  for (let i = 0; i < 30; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (8 + Math.random() * 15) + 's';
+    p.style.animationDelay = Math.random() * 10 + 's';
+    p.style.width = p.style.height = (1 + Math.random() * 2) + 'px';
+    container.appendChild(p);
+  }
+})();
+
+// ——— Nav scroll ———
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// ——— Path switcher ———
+function switchPath(path) {
+  document.querySelectorAll('.path-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.courses-panel').forEach(p => p.classList.remove('active'));
+  if (path === 'stoma') {
+    document.querySelectorAll('.path-tab')[0].classList.add('active');
+    document.getElementById('panel-stoma').classList.add('active');
+  } else {
+    document.querySelectorAll('.path-tab')[1].classList.add('active');
+    document.getElementById('panel-lek').classList.add('active');
+  }
+}
+
+// ——— FAQ ———
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// ——— Scroll reveal (IntersectionObserver) ———
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('vis');
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.sr').forEach(el => obs.observe(el));
+
+// ——— Smooth parallax on hero image ———
+let ticking = false;
+window.addEventListener('scroll', () => {
+  if (!ticking) {
+    requestAnimationFrame(() => {
+      const heroImg = document.querySelector('.hero-bg img');
+      if (heroImg) {
+        const scroll = window.scrollY;
+        const rate = scroll * 0.3;
+        heroImg.style.transform = `scale(1) translateY(${rate}px)`;
+      }
+      ticking = false;
+    });
+    ticking = true;
+  }
+}, { passive: true });
+</script>
+</body>
+</html>

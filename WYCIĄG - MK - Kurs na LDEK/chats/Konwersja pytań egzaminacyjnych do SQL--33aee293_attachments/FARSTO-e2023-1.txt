@@ -1,0 +1,1701 @@
+ID: FARSTO-e2023-1-251
+NR_LOKALNY: 1
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: oporność na leki
+PYTANIE: Oporność na działanie leku może wynikać z:
+A: czynnego usuwania leku z komórki
+B: zwiększonego rozkładu metabolicznego leku
+C: wymiany receptorów
+D: odpowiedzi A i C są prawidłowe
+E: wszystkie odpowiedzi są prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+Oporność na leki może rozwijać się wieloma mechanizmami: **aktywne wyrzucanie leku z komórki** (pompy efluksowe, np. **P-glikoproteina**, MRP), **zwiększony metabolizm leku** (np. indukcja CYP, β-laktamazy bakteryjne), oraz **zmiany docelowego receptora** (mutacje, zmiana ekspresji, modyfikacja struktury). Wszystkie trzy mechanizmy są dobrze udokumentowane w farmakologii oporności — zarówno bakteryjnej (antybiotyki), jak i nowotworowej (cytostatyki), stąd odpowiedź **E**.
+---
+ID: FARSTO-e2023-1-252
+NR_LOKALNY: 2
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: aktywność wewnętrzna leku
+PYTANIE: Aktywność wewnętrzna leku to:
+A: zdolność leku do związania się z receptorem
+B: zdolność leku do pobudzenia receptora i wyzwolenia efektu farmakologicznego
+C: zdolność leku do związania się z dużą ilością różnych receptorów w jednym czasie
+D: ilość substancji czynnej, która z podanej dawki leku dostaje się do krążenia ogólnego
+E: ilość substancji czynnej, która jest uwalniana z preparatu farmaceutycznego po podaniu
+POPRAWNA: B
+WYJAŚNIENIE:
+**Aktywność wewnętrzna (intrinsic activity, α)** to zdolność leku do **wywołania efektu po związaniu z receptorem**. Pełny agonista ma α=1, antagonista α=0, agonista częściowy 0<α<1. Powinowactwo (A) to zdolność wiązania z receptorem — odrębne pojęcie. Odpowiedź D opisuje **biodostępność**, E — uwalnianie z postaci leku (LADME, faza farmaceutyczna). Te trzy parametry razem opisują zachowanie leku w organizmie, ale są pojęciowo różne.
+---
+ID: FARSTO-e2023-1-253
+NR_LOKALNY: 3
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: penicyliny z inhibitorami β-laktamaz
+PYTANIE: Lekiem, który czasem jest stosowany w połączeniu z inhibitorem β-laktamaz, jest:
+A: Amoksycylina
+B: Doksycyklina
+C: Tetracyklina
+D: Streptomycyna
+E: Azytromycyna
+POPRAWNA: A
+WYJAŚNIENIE:
+**Amoksycylina** to penicylina półsyntetyczna podatna na bakteryjne **β-laktamazy**. Klasyczne połączenie: **amoksycylina + kwas klawulanowy** (Augmentin) — inhibitor zabezpiecza antybiotyk przed enzymatyczną hydrolizą i rozszerza spektrum. Inne preparaty z inhibitorami: ampicylina+sulbaktam, piperacylina+tazobaktam, ceftazydym+awibaktam. Tetracykliny, aminoglikozydy (streptomycyna) i makrolidy (azytromycyna) nie są β-laktamami, więc inhibitory β-laktamaz są wobec nich bezużyteczne.
+---
+ID: FARSTO-e2023-1-254
+NR_LOKALNY: 4
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: aminoglikozydy
+PYTANIE: Wskaż zdanie prawdziwe dotyczące aminoglikozydów:
+A: cechują się działaniem poantybiotykowym
+B: są skuteczne w infekcjach bakteryjnych przestrzeni zewnątrzkomórkowej jak i wewnątrzkomórkowej
+C: wywierają działanie jedynie bakteriostatyczne
+D: nie występuje oporność bakteryjna na te antybiotyki
+E: odpowiedzi A i C są prawidłowe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Aminoglikozydy** (gentamycyna, amikacyna, tobramycyna) mają wyraźny **efekt poantybiotykowy (PAE)** — bakteriobójcze działanie utrzymuje się po spadku stężenia poniżej MIC, co uzasadnia dawkowanie raz dziennie. Działają **bakteriobójczo** (nie tylko statycznie — wyklucza C), wnikają słabo do komórek, więc są **nieskuteczne wobec patogenów wewnątrzkomórkowych** (wyklucza B). Oporność istnieje (enzymy modyfikujące, zmiany rybosomu, efflux) — wyklucza D. Mechanizm: wiązanie z **podjednostką 30S rybosomu**.
+---
+ID: FARSTO-e2023-1-255
+NR_LOKALNY: 5
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: leki przeciwgruźlicze
+PYTANIE: Do doustnych leków przeciwgruźliczych nie zalicza się:
+A: Izoniazydu
+B: streptomycyny
+C: ryfampicyny
+D: etambutolu
+E: Ryfabutyny
+POPRAWNA: B
+WYJAŚNIENIE:
+**Streptomycyna** to aminoglikozyd — jak inne leki z tej grupy nie wchłania się z przewodu pokarmowego i musi być podawana **parenteralnie (i.m. lub i.v.)**. Pozostałe leki przeciwprątkowe pierwszego rzutu (**izoniazyd, ryfampicyna, etambutol, pirazynamid**) i ryfabutyna są dostępne w formie doustnej. Mnemonik klasyczny RIPE: **R**ifampicyna, **I**zoniazyd, **P**irazynamid, **E**tambutol — wszystkie p.o.; streptomycyna pozostaje opcją zastrzykową w wybranych sytuacjach.
+---
+ID: FARSTO-e2023-1-256
+NR_LOKALNY: 6
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: chloramfenikol — działania niepożądane
+PYTANIE: Nieodwracalne uszkodzenie szpiku kostnego tzw. panmielopatia niezależna od dawki antybiotyku jest spowodowana stosowaniem:
+A: Chloramfenikolu
+B: Gryzeofulwiny
+C: Nystatyny
+D: Amfoterycyny B
+E: Dafloprystyny
+POPRAWNA: A
+WYJAŚNIENIE:
+**Chloramfenikol** powoduje dwa typy mielotoksyczności: (1) **odwracalne** zahamowanie szpiku zależne od dawki (przez hamowanie syntezy białek w mitochondriach); (2) **idiosynkratyczna panmielopatia (aplazja szpiku)** — rzadka, **niezależna od dawki**, często **nieodwracalna i śmiertelna** (1:25 000–40 000). Z tego powodu lek wycofano z większości wskazań — zostaje głównie w infekcjach zagrażających życiu bez alternatyw oraz w preparatach miejscowych okulistycznych.
+---
+ID: FARSTO-e2023-1-257
+NR_LOKALNY: 7
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: leki przeciwbiegunkowe
+PYTANIE: Loperamid jest wskazany do stosowania w leczeniu:
+A: zaparć
+B: wymiotów
+C: biegunek
+D: wzdęć
+E: jaskry
+POPRAWNA: C
+WYJAŚNIENIE:
+**Loperamid** to **agonista receptorów μ-opioidowych** w ścianie jelita. Hamuje perystaltykę (wydłuża czas pasażu), zmniejsza wydzielanie i nasila wchłanianie wody — efekt **przeciwbiegunkowy**. Praktycznie nie przenika **bariery krew-mózg** (substrat P-glikoproteiny), więc nie wywołuje euforii ani depresji oddechowej w dawkach terapeutycznych. Stosowany w biegunkach ostrych nieinfekcyjnych i przewlekłych. Przeciwwskazany w biegunkach krwistych i z gorączką (ryzyko megacolon toxicum).
+---
+ID: FARSTO-e2023-1-258
+NR_LOKALNY: 8
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: leki przeciwwrzodowe
+PYTANIE: Mizoprostol to lek będący:
+A: antagonistą dopaminy stosowanym w terapii wymiotów spowodowanych chemioterapią
+B: antagonistą 5-HT3 stosowanym w terapii wymiotów spowodowanych radioterapią
+C: pochodną prostaglandyny E stosowaną w leczeniu choroby wrzodowej
+D: substancją należącą do antagonistów receptora NK1, która stosowana jest jako środek uspokajający
+E: brak poprawnej odpowiedzi
+POPRAWNA: C
+WYJAŚNIENIE:
+**Mizoprostol** to syntetyczna **pochodna prostaglandyny E1**. Działa cytoprotekcyjnie na śluzówkę żołądka: zwiększa wydzielanie śluzu i wodorowęglanów, hamuje sekrecję HCl. Wskazanie: profilaktyka i leczenie **wrzodów polekowych (NLPZ)**. Powoduje skurcze macicy — przeciwwskazany w ciąży (kategoria X), ale wykorzystywany w położnictwie (indukcja porodu, poronienia farmakologiczne). Częste działanie niepożądane: **biegunka i bóle brzucha**.
+---
+ID: FARSTO-e2023-1-259
+NR_LOKALNY: 9
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: interakcje NLPZ
+PYTANIE: Efekt przeciwagregacyjny ASA może być zniesiony przy jednoczesnym stosowaniu:
+A: Ibuprofenu
+B: Paracetamolu
+C: Diklofenaku
+D: Celekoksybu
+E: prawidłowe odpowiedzi to B i C
+POPRAWNA: A
+WYJAŚNIENIE:
+**ASA** acetyluje nieodwracalnie **COX-1** w płytkach. **Ibuprofen** odwracalnie wiąże się z tym samym miejscem aktywnym i **blokuje dostęp ASA do COX-1**, znosząc trwałe hamowanie agregacji. Zalecenie: ASA min. **30 min przed** lub **8 h po** ibuprofenie. Paracetamol działa głównie ośrodkowo (słaby wpływ na COX płytkowy), diklofenak ma niewielki klinicznie wpływ, celekoksyb selektywnie blokuje COX-2 (płytki mają głównie COX-1) — nie konkurują efektywnie z ASA o COX-1 płytek.
+---
+ID: FARSTO-e2023-1-260
+NR_LOKALNY: 10
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: metamizol
+PYTANIE: Metamizol wywiera działanie:
+A: spazmolityczne
+B: przeciwbólowe
+C: przeciwgorączkowe
+D: odpowiedzi A, B i C są prawidłowe
+E: odpowiedzi B i C są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Metamizol (pyralgina)** to pochodna pirazolonu o działaniu **przeciwbólowym, przeciwgorączkowym i spazmolitycznym** (rozkurczowym na mięśnie gładkie). Mechanizm wieloskładnikowy: hamowanie COX (głównie OUN), aktywacja układu opioidowego, układ kannabinoidowy. Brak działania przeciwzapalnego. Stosowany w bólach kolkowych. **Rzadkie, ale groźne działanie niepożądane: agranulocytoza** — z tego powodu w wielu krajach wycofany. W Polsce dostępny, ostrożnie i krótkoterminowo.
+---
+ID: FARSTO-e2023-1-261
+NR_LOKALNY: 11
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: znieczulenie miejscowe — lidokaina
+PYTANIE: Wskaż zdanie fałszywe dotyczące lidokainy:
+A: działa szybko i długotrwale
+B: zawsze stosowana jest w połączeniu ze środkiem adrenomimetycznym
+C: może być stosowana jako lek przeciwarytmiczny
+D: należy do środków znieczulających typu amidów kwasowych
+E: może być podawana powierzchniowo, nasiękowo i przewodowo
+POPRAWNA: B
+WYJAŚNIENIE:
+**Lidokaina** NIE jest **zawsze** łączona z adrenomimetykiem — dodatek **adrenaliny** (wazokonstrykcja) wydłuża działanie i zmniejsza wchłanianie, ale jest **przeciwwskazany** w okolicach końcowych (palce, nos, prącie) i u pacjentów z chorobą wieńcową. Pozostałe zdania są prawdziwe: szybki początek i średnio długie działanie, **amid** (długo działający, metabolizm wątrobowy), **antyarytmik klasy Ib** (komorowe), aplikacja powierzchniowa/nasiękowa/przewodowa/dożylna.
+---
+ID: FARSTO-e2023-1-262
+NR_LOKALNY: 12
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: tiopental
+PYTANIE: Wskazaniem do podania tiopentalu jest:
+A: leczenie stanu padaczkowego
+B: krótkotrwałe znieczulenie podczas zabiegów chirurgicznych
+C: indukcja dłuższego znieczulenia podczas zabiegów chirurgicznych
+D: wszystkie odpowiedzi są prawidłowe
+E: żadna z odpowiedzi nie jest prawidłowa
+POPRAWNA: D
+WYJAŚNIENIE:
+**Tiopental** to **barbituran** ultrakrótko działający (i.v.). Wskazania: **indukcja znieczulenia ogólnego** (działanie po 30–60 s, trwa 5–10 min dzięki redystrybucji), **krótkotrwałe znieczulenie** do drobnych zabiegów, **leczenie stanu padaczkowego** opornego, redukcja ciśnienia śródczaszkowego. Mechanizm: nasilenie działania **GABA-A**. Ostrożnie u pacjentów z porfirią (przeciwwskazany!) i niestabilnością hemodynamiczną — silnie obniża RR. Współcześnie często zastępowany przez **propofol**.
+---
+ID: FARSTO-e2023-1-263
+NR_LOKALNY: 13
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: β-blokery — przeciwwskazania
+PYTANIE: Przeciwwskazaniem do stosowania β-blokerów jest:
+A: nadciśnienie tętnicze
+B: częstoskurcz komorowy
+C: astma
+D: jaskra
+E: nadczynność tarczycy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Astma oskrzelowa** jest klasycznym przeciwwskazaniem do **β-blokerów nieselektywnych** — blokada **β2 w oskrzelach** powoduje **bronchospazm**. Nawet kardioselektywne (bisoprolol, metoprolol) tracą selektywność w wyższych dawkach. Pozostałe pozycje to wskazania: nadciśnienie, częstoskurcz komorowy (zwłaszcza w iCAD), jaskra (tymolol miejscowo — zmniejsza produkcję cieczy wodnistej), nadczynność tarczycy (kontrola objawów adrenergicznych — tachykardia, drżenia; propranolol dodatkowo hamuje konwersję T4→T3).
+---
+ID: FARSTO-e2023-1-264
+NR_LOKALNY: 14
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: agoniści β2-adrenergiczni
+PYTANIE: Do adrenomimetyków pobudzających głównie receptory β2 należy:
+A: salbutamol
+B: dobutamina
+C: acebutolol
+D: klonidyna
+E: propranolol
+POPRAWNA: A
+WYJAŚNIENIE:
+**Salbutamol** to selektywny **agonista β2** — rozkurcza mięśnie gładkie oskrzeli (SABA, lek pierwszego rzutu w napadzie astmy). **Dobutamina** to agonista β1 (inotrop dodatni). **Acebutolol** i **propranolol** to β-blokery (β1-selektywny i nieselektywny). **Klonidyna** to ośrodkowy agonista **α2** stosowany w nadciśnieniu opornym. Typowe SABA: salbutamol, fenoterol; LABA: salmeterol, formoterol; ultra-LABA: indakaterol, wilanterol. Działania niepożądane β2-agonistów: drżenia, tachykardia, hipokaliemia.
+---
+ID: FARSTO-e2023-1-265
+NR_LOKALNY: 15
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: α-adrenomimetyki miejscowe
+PYTANIE: Oksymetazolina jest:
+A: α-adrenolitykiem do stosowania wyłącznie dożylnie
+B: β-adrenomimetykiem do stosowania miejscowego
+C: α-adrenomimetykiem stosowanym miejscowo
+D: β-adrenolitykiem stosowanym miejscowo i dożylnie
+E: brak prawidłowej odpowiedzi
+POPRAWNA: C
+WYJAŚNIENIE:
+**Oksymetazolina** to **agonista α1 i α2** (z przewagą α2) o silnym działaniu obkurczającym naczynia, stosowany **miejscowo** w aerozolach donosowych i kroplach do oczu jako lek obkurczający błonę śluzową (w katarze, nieżytach). Ryzyko **rhinitis medicamentosa** (zapalenia rebound) przy stosowaniu >5–7 dni. Ostrożnie u dzieci i pacjentów z nadciśnieniem. Inne podobne miejscowo: ksylometazolina, nafazolina, fenylefryna (głównie α1). Mnemonik: większość kropli do nosa „-azolin” = α-mimetyki.
+---
+ID: FARSTO-e2023-1-266
+NR_LOKALNY: 16
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: tiazydy
+PYTANIE: Lekiem, który działa w cewce dalszej poprzez blokowanie transportera Na+/Cl- jest:
+A: amlodypina i nitrendypina
+B: furosemid i torasemid
+C: werapamil i diltiazem
+D: hydrochlorotiazyd i indapamid
+E: wszystkie odpowiedzi są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Tiazydy (hydrochlorotiazyd) i tiazydopodobne (indapamid, chlortalidon)** hamują **kotransporter Na+/Cl- (NCC)** w **cewce dalszej (DCT)**. Efekt: umiarkowana diureza, retencja Ca2+ (osteoprotekcja), utrata K+ i Mg2+, hiperurykemia, hiperglikemia. **Furosemid/torasemid** — pętlowe (NKCC2 w ramieniu wstępującym pętli Henlego). **Amlodypina/nitrendypina** to CCB dihydropirydynowe; **werapamil/diltiazem** — niedihydropirydynowe CCB. Tylko D opisuje miejsce i mechanizm prawidłowo.
+---
+ID: FARSTO-e2023-1-267
+NR_LOKALNY: 17
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: leczenie HF
+PYTANIE: W przewlekłej niewydolności serca możemy stosować:
+A: karwedilol
+B: enalapryl
+C: walsartan
+D: furosemid
+E: wszystkie wymienione
+POPRAWNA: E
+WYJAŚNIENIE:
+W **HFrEF** stosuje się cztery filary leczenia („fantastic four”): **ACEI** (enalapryl) lub **ARB** (walsartan) lub **ARNI** (sakubitryl/walsartan), **β-bloker** (karwedilol, bisoprolol, metoprolol CR/XL, nebiwolol), **MRA** (spironolakton, eplerenon) oraz **SGLT-2i** (dapa-, empagliflozyna). **Diuretyki pętlowe (furosemid)** stosuje się objawowo przy zastoju/obrzękach. Wszystkie wymienione leki są zatem stosowane — odpowiedź E. Karwedilol jest β-blokerem z dodatkowym efektem α1-blokującym.
+---
+ID: FARSTO-e2023-1-268
+NR_LOKALNY: 18
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: iwabradyna
+PYTANIE: Iwabradyna jest lekiem, który poprzez hamowanie kanału If prowadzi do:
+A: zmniejszania siły skurczu
+B: zwolnienia akcji serca
+C: zwiększenia siły skurczu
+D: przyspieszenia akcji serca
+E: brak poprawnej odpowiedzi
+POPRAWNA: B
+WYJAŚNIENIE:
+**Iwabradyna** selektywnie hamuje **prąd If („funny current”)** w komórkach **węzła zatokowo-przedsionkowego**, spowalniając fazę 4 spontanicznej depolaryzacji. Efekt: wybiórcze **zwolnienie częstości rytmu zatokowego** **bez wpływu na kurczliwość, przewodzenie czy RR**. Wskazania: przewlekła **dławica piersiowa stabilna** i **HFrEF** z rytmem zatokowym ≥70/min mimo maks. dawki β-blokera. Działanie niepożądane charakterystyczne: **fosfeny** (świetlne błyski) — przejściowe.
+---
+ID: FARSTO-e2023-1-269
+NR_LOKALNY: 19
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: inhibitory czynnika Xa
+PYTANIE: Wybiórcze działanie hamujące czynnika Xa bez wpływu na trombinę wykazuje:
+A: fondaparynuks
+B: cylostazol
+C: dipirydamol
+D: heparyna niefrakcjonowana
+E: żadne z powyższych
+POPRAWNA: A
+WYJAŚNIENIE:
+**Fondaparynuks** to syntetyczny **pentasacharyd** wiążący **antytrombinę III** — kompleks ten inaktywuje **wybiórczo czynnik Xa**, bez wpływu na trombinę (IIa). Heparyna niefrakcjonowana hamuje **Xa i IIa równo**, HDCz (np. enoksaparyna) silniej Xa niż IIa, ale wciąż częściowo. **Cylostazol i dipirydamol** to leki przeciwpłytkowe (inhibitory PDE). Pozajelitowe DOAC podawane raz dziennie s.c. Wskazania: profilaktyka i leczenie ŻChZZ, OZW; HIT (alternatywa wobec heparyn).
+---
+ID: FARSTO-e2023-1-270
+NR_LOKALNY: 20
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: warfaryna — działania niepożądane
+PYTANIE: Do działań niepożądanych warfaryny możemy zaliczyć:
+A: martwicę skóry u kobiet podczas klimakterium
+B: krwawienia
+C: nudności, wymioty i biegunka
+D: prawidłowa odpowiedź to B i C
+E: prawidłowa odpowiedź to A, B i C
+POPRAWNA: E
+WYJAŚNIENIE:
+**Warfaryna** (antagonista wit. K, hamuje epoksydoreduktazę VKORC1) — typowe działania niepożądane: **krwawienia** (najczęstsze, zależne od INR), **dolegliwości żołądkowo-jelitowe** (nudności, wymioty, biegunka), oraz charakterystyczna **martwica skóry warfarynowa** — rzadkie powikłanie pierwszych dni leczenia, klasycznie u kobiet w obszarach tłuszczowych (piersi, pośladki, uda); wynika z przejściowego niedoboru białka C (krótki t1/2). Wszystkie trzy są opisanymi działaniami — odpowiedź E.
+---
+ID: FARSTO-e2023-1-271
+NR_LOKALNY: 21
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: GKS wziewne w astmie
+PYTANIE: Który z leków z grupy glikokortykosteroidów może być stosowany wziewnie w leczeniu astmy:
+A: mometazon
+B: hydrokortyzon
+C: lewomepromazyna
+D: prometazyna
+E: bilastyna
+POPRAWNA: A
+WYJAŚNIENIE:
+**Mometazon** to **wziewny glikokortykosteroid (wGKS)** stosowany jako lek **kontrolujący w astmie** (zmniejsza zapalenie eozynofilowe, redukuje nadreaktywność oskrzeli). Inne wGKS: budezonid, flutykazon, beklometazon, cyklezonid. **Hydrokortyzon** to GKS systemowy (i.v., p.o.) — nie wziewnie. **Lewomepromazyna** (neuroleptyk), **prometazyna** (lek przeciwhistaminowy I gen.), **bilastyna** (lek przeciwhistaminowy II gen.) — to nie GKS. wGKS są fundamentem leczenia astmy przewlekłej (GINA: od stopnia 1).
+---
+ID: FARSTO-e2023-1-272
+NR_LOKALNY: 22
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: leki długodziałające — astma/POChP
+PYTANIE: Do leków rozszerzających oskrzela o długim okresie działania należy:
+A: tiotropium i salbutamol
+B: ipratropium i formoterol
+C: ipratropium i salmeterol
+D: tiotropium i salmeterol
+E: tiotropium i fenoterol
+POPRAWNA: D
+WYJAŚNIENIE:
+**Tiotropium** — **LAMA** (długodziałający antycholinergik, 24 h). **Salmeterol** — **LABA** (długodziałający β2-agonista, 12 h). Oba długodziałające — odpowiedź D. **Ipratropium** to SAMA (krótkodziałający, 4–6 h), **salbutamol i fenoterol** — SABA (4–6 h). **Formoterol** to LABA, ale ipratropium jest krótkodziałające — wyklucza B. Mnemotechnika: leki kończące się na „-tropium” (tio-, glikopiro-, umekli-) długo, ipra- krótko; LABA na „-erol” w trybie 12+ h (salme-, forme-, indaka-, wilante-).
+---
+ID: FARSTO-e2023-1-273
+NR_LOKALNY: 23
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: SSRI
+PYTANIE: Do selektywnych inhibitorów wychwytu zwrotnego serotoniny zaliczamy:
+A: sertralinę i fluoksetynę
+B: amitryptylinę i doksepinę
+C: sertralinę i mianserynę
+D: fluwoksaminę i amitryptylinę
+E: sertralinę i mirtazapinę
+POPRAWNA: A
+WYJAŚNIENIE:
+**SSRI** klasycznie: **fluoksetyna, sertralina, paroksetyna, citalopram, escitalopram, fluwoksamina**. **Amitryptylina i doksepina** to **TLPD** (trójpierścieniowe). **Mianseryna i mirtazapina** to **NaSSA** (noradrenergiczne i specyficznie serotoninergiczne). Tylko A zawiera dwa prawdziwe SSRI. Profil SSRI: hamowanie SERT, opóźniony efekt 2–4 tyg., działania niepożądane — GI, dysfunkcje seksualne, ryzyko zespołu serotoninowego (połączenie z MAOI, tramadolem!), wzrost ryzyka krwawień.
+---
+ID: FARSTO-e2023-1-274
+NR_LOKALNY: 24
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: leki przeciwpadaczkowe — mechanizm
+PYTANIE: Karbamazepina i kwas walproinowy to leki:
+A: będące blokerami kanałów sodowych zależnych od napięcia
+B: będące inhibitorami monoaminooksydazy typu A
+C: będące inhibitorami katecholo-O-metylotransferazy
+D: będące agonistami receptorów dopaminergicznych typu 1 i 2
+E: będące antagonistami receptorów NMDA
+POPRAWNA: A
+WYJAŚNIENIE:
+**Karbamazepina** klasycznie blokuje **kanały sodowe zależne od napięcia** (stabilizacja stanu inaktywowanego, hamowanie wyładowań wysokoczęstotliwościowych). **Kwas walproinowy** ma **wieloraki mechanizm**: blokada kanałów Na+ (główne), wzmocnienie GABA-ergii, blokada kanałów T-Ca2+. Wspólny mianownik — blokada Na+ — odpowiedź A. Walproinian: szerokie spektrum (wszystkie typy napadów), teratogenny (wady cewy nerwowej!), hepatotoksyczny. Karbamazepina: ind. CYP3A4 (autoindukcja), SIADH, ryzyko SJS u HLA-B*1502.
+---
+ID: FARSTO-e2023-1-275
+NR_LOKALNY: 25
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: choroba Parkinsona — inhibitory COMT
+PYTANIE: Do inhibitorów COMT należą:
+A: tolkapon i entakapon
+B: selegilina i rasagilina
+C: karbidopa i benserazyd
+D: bromokryptyna i kabergolina
+E: brak poprawnej odpowiedzi
+POPRAWNA: A
+WYJAŚNIENIE:
+**Inhibitory COMT** (katecholo-O-metylotransferazy): **entakapon** (obwodowy), **tolkapon** (obwodowy + ośrodkowy, hepatotoksyczność!), **opikapon**. Dodawane do **L-DOPA/karbidopy** wydłużają jej działanie. **Selegilina, rasagilina** — inhibitory MAO-B. **Karbidopa, benserazyd** — inhibitory obwodowej **dekarboksylazy DOPA** (DDC). **Bromokryptyna, kabergolina** — agoniści dopaminowi (ergotaminowi). W ChP enzymy degradujące dopaminę: MAO-B i COMT — ich hamowanie wzmacnia efekt L-DOPA.
+---
+ID: FARSTO-e2023-1-276
+NR_LOKALNY: 26
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 17
+TEMAT: Hormony - podwzgórze, przysadka, tarczyca, kora nadnerczy, hormony płciowe
+PODTEMAT: tyreostatyki
+PYTANIE: Do tyreostatyków, które blokują przekształcenie jodku w jod, przez co zablokowane jest wbudowanie jodu w prekursory hormonów tarczycy, należy:
+A: propylotiouracyl
+B: nadchlorany
+C: jony jodku
+D: roztwór jodu w jodku potasu
+E: odpowiedzi A i B są prawidłowe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Propylotiouracyl (PTU)** i **tiamazol/metimazol** — **tionamidy** hamujące **peroksydazę tarczycową (TPO)**, która utlenia jodek (I−) do jodu (I2/I+) i sprzęga z tyrozyną w tyreoglobulinie. PTU dodatkowo hamuje obwodową konwersję **T4→T3** (deiodynaza). **Nadchlorany** blokują wychwyt jodku (symporter Na+/I−), nie przekształcenie. **Jod/jodek** w dużych dawkach hamują uwalnianie hormonów (efekt Wolffa-Chaikoffa). Mechanizm w pytaniu (blok przekształcenia jodku w jod) opisuje wyłącznie tionamidy — odpowiedź A.
+---
+ID: FARSTO-e2023-1-277
+NR_LOKALNY: 27
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 17
+TEMAT: Hormony - podwzgórze, przysadka, tarczyca, kora nadnerczy, hormony płciowe
+PODTEMAT: niewydolność kory nadnerczy
+PYTANIE: Farmakologia pierwotnej niewydolności nadnerczy oparta jest na suplementacji:
+A: hydrokortyzonu
+B: spironolaktonu
+C: fludrokortyzonu
+D: poprawna odpowiedź to A i C
+E: brak poprawnej odpowiedzi
+POPRAWNA: D
+WYJAŚNIENIE:
+W **chorobie Addisona (pierwotna niewydolność nadnerczy)** brakuje **glikokortykosteroidów i mineralokortykosteroidów** (uszkodzenie kory nadnerczy). Substytucja: **hydrokortyzon** (GKS, 15–25 mg/d w 2–3 dawkach) + **fludrokortyzon** (syntetyczny MKS, 0,05–0,2 mg/d). **Spironolakton** to antagonista receptora MKS — wręcz przeciwwskazany! W kryzysie nadnerczowym: i.v. hydrokortyzon w dużych dawkach + płyny. Wtórna niewydolność (przysadka): wystarcza GKS, MKS zachowane przez układ RAA.
+---
+ID: FARSTO-e2023-1-278
+NR_LOKALNY: 28
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: leki nasenne
+PYTANIE: Wskaż prawidłowe zdanie:
+A: zaleplon bardziej selektywnie niż benzodiazepiny wiąże się z podjednostką β kompleksu receptor GABA - kanał chlorkowy
+B: brotizolam może być stosowany długotrwale w leczeniu bezsenności
+C: melatonina działa nasennie poprzez zintegrowane z błoną komórkową receptory MT1 i MT2
+D: zolpidem jest bezpieczny dla starszych osób, gdyż nie zmniejsza napięcia mięśniowego i nie zwiększa ryzyka upadków
+E: kwas walerianowy powoduje zwiększenie wchłaniania zwrotnego GABA
+POPRAWNA: C
+WYJAŚNIENIE:
+**Melatonina** wiąże się z receptorami **MT1 (sen) i MT2 (rytm okołodobowy)** — sprzężonymi z białkiem Gi w błonie komórkowej. **A jest błędne** — Z-drugi (zaleplon, zolpidem) wybiórczo wiążą podjednostkę **α1** receptora GABA-A (a nie β). **B** — BZD i ich pochodne (brotizolam) nie powinny być stosowane długotrwale (tolerancja, uzależnienie). **D** — zolpidem u starszych zwiększa ryzyko upadków/złamań. **E** — kwas walerianowy hamuje rozkład GABA, nie zwiększa wychwytu.
+---
+ID: FARSTO-e2023-1-279
+NR_LOKALNY: 29
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: leki przeciwpadaczkowe — kanały sodowe
+PYTANIE: Do leków przeciwpadaczkowych blokujących kanały sodowe zależne od napięcia nie należy:
+A: rufinamid
+B: lamotrygina
+C: lakozamid
+D: prymidon
+E: fenytoina
+POPRAWNA: D
+WYJAŚNIENIE:
+**Prymidon** to prolek metabolizowany do **fenobarbitalu** i PEMA — mechanizm: nasilenie **GABA-A** (jak barbiturany), nie blokada Na+. Pozostałe blokują kanały Na+ zależne od napięcia: **fenytoina** (klasyk), **lamotrygina** (Na+ + presynaptyczna blokada uwalniania glutaminianu), **lakozamid** (powolna inaktywacja Na+), **rufinamid** (przedłużenie stanu nieaktywnego Na+, zarejestrowany w zespole Lennoxa-Gastauta). Mnemoniczna grupa „blokery Na”: PHE, CBZ, OXC, LTG, LCS, RUF, eslikarbazepina.
+---
+ID: FARSTO-e2023-1-280
+NR_LOKALNY: 30
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: fosfomycyna
+PYTANIE: Wskaż prawidłowe zdanie dotyczące fosfomycyny:
+A: jest antybiotykiem działającym bakteriostatycznie
+B: słabo przenika do tkanek, w tym także do kości
+C: w formie dożylnej jest bezpieczna u chorych z niewydolnością nerek – brak konieczności modyfikacji dawki
+D: ma wąskie spektrum działania
+E: stosowana doustnie w leczeniu niepowikłanych zakażeń dróg moczowych u kobiet
+POPRAWNA: E
+WYJAŚNIENIE:
+**Fosfomycyna** (trometamol) p.o. — **lek pierwszego wyboru w niepowikłanym ZUM u kobiet**: pojedyncza dawka 3 g, silne stężenia w moczu, skuteczna wobec **E. coli, Enterococcus**. Działa **bakteriobójczo** (hamuje MurA — pierwszy etap syntezy peptydoglikanu, blokując PEP→UDP-NAG-EP), więc A błędne. Forma **i.v.** wnika do tkanek (kości, OUN) — szerokie zastosowanie, B/D błędne. Wydalanie nerkowe — wymaga **dostosowania dawki przy GFR <40 ml/min**, więc C błędne.
+---
+ID: FARSTO-e2023-1-281
+NR_LOKALNY: 31
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: tetracykliny
+PYTANIE: Tetracykliny:
+A: powodują przebarwienia zębów i hipoplazję szkliwa
+B: zwiększają toksyczność metotreksatu i cyklosporyny
+C: zmniejszają działanie pochodnych kumaryny i sulfonylomocznika
+D: poprawne A i B
+E: poprawne A, B i C
+POPRAWNA: D
+WYJAŚNIENIE:
+**Tetracykliny** wiążą się z **Ca2+ w zębach i kościach** — powodują **trwałe przebarwienia zębów i hipoplazję szkliwa**, dlatego są **przeciwwskazane u dzieci <8 r.ż. i w ciąży**. Hamują wydalanie/wypierają **metotreksat i cyklosporynę** z białek osocza → **wzrost toksyczności**. **Nasilają (a nie osłabiają!)** działanie pochodnych kumaryny (zwiększone ryzyko krwawień, hipoprotrombinemia) i sulfonylomocznika (hipoglikemia) — stąd C błędne. Mechanizm: hamowanie 30S rybosomu, bakteriostatyczne.
+---
+ID: FARSTO-e2023-1-282
+NR_LOKALNY: 32
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: daptomycyna
+PYTANIE: Daptomycyna:
+A: wykazuje działanie wobec bakterii gram-ujemnych
+B: jest stosowana w leczeniu zapalenia płuc
+C: działaniem niepożądanym są bóle kończyn i podwyższona kinaza fosfokreatynowa
+D: poprawne A, B i C
+E: poprawne A i C
+POPRAWNA: C
+WYJAŚNIENIE:
+**Daptomycyna** to lipopeptyd działający wyłącznie wobec **bakterii Gram-dodatnich** (MRSA, VRE, MSSA — wyklucza A), powoduje depolaryzację błony bakteryjnej. **Nie stosuje się jej w zapaleniu płuc** — jest **inaktywowana przez surfaktant pęcherzykowy** (B błędne). Charakterystyczne działanie niepożądane to **miopatia** z **podwyższeniem CPK** i bólami mięśniowymi — kontroluje się CPK podczas leczenia. Wskazania: powikłane zakażenia skóry i tkanek miękkich, bakteriemia, prawostronne zapalenie wsierdzia (S. aureus).
+---
+ID: FARSTO-e2023-1-283
+NR_LOKALNY: 33
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: azole przeciwgrzybicze
+PYTANIE: Do przeciwgrzybiczych pochodnych azolowych stosowanych układowo nie należy:
+A: flukonazol
+B: worikonazol
+C: itrakonazol
+D: pozakonazol
+E: klotrimazol
+POPRAWNA: E
+WYJAŚNIENIE:
+**Klotrimazol** to **imidazol** stosowany **wyłącznie miejscowo** (kandydoza skóry, błon śluzowych, dermatomykozy) — słabo wchłania się z PP i jest toksyczny systemowo. **Azole układowe** to triazole: **flukonazol** (kandydoza, kryptokokoza), **itrakonazol** (aspergiloza, dermatofitozy), **worikonazol** (lek z wyboru w aspergilozie inwazyjnej), **pozakonazol** (profilaktyka u chorych z neutropenią). Mechanizm: hamowanie **14α-demetylazy lanosterolu (CYP51)** → blokada syntezy ergosterolu w błonie grzybów. Interakcje przez CYP3A4.
+---
+ID: FARSTO-e2023-1-284
+NR_LOKALNY: 34
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: leki anty-HIV — NRTI
+PYTANIE: Do nukleozydowych inhibitorów odwrotnej transkryptazy (NRTI) nie należy:
+A: tenofowir
+B: abakawir
+C: lamiwudyna
+D: zydowudyna
+E: emtrycytabina
+POPRAWNA: A
+WYJAŚNIENIE:
+**Tenofowir** to **nukleotydowy** inhibitor odwrotnej transkryptazy (**NtRTI** — TDF, TAF) — różni się od NRTI obecnością gotowej grupy fosforanowej (potrzebuje tylko 2 fosforylacji zamiast 3). Klasyczne **NRTI**: zydowudyna (AZT), lamiwudyna (3TC), emtrycytabina (FTC), abakawir, didanozyna, stawudyna. W praktyce klinicznej tenofowir bywa traktowany razem z NRTI (wszystkie hamują RT po fosforylacji), ale formalnie należy do NtRTI — to wyróżnia go w pytaniach egzaminacyjnych. Schemat HAART: 2 NRTI + 1 trzeci lek.
+---
+ID: FARSTO-e2023-1-285
+NR_LOKALNY: 35
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: heparyna — mechanizm
+PYTANIE: Zaznacz zdanie prawidłowe dotyczące heparyny:
+A: mechanizm jej działania polega na aktywacji antytrombiny, która hamuje trombinę
+B: mechanizm działania polega na hamowaniu antytrombiny, która hamuje trombinę
+C: mechanizm działania polega na aktywacji trombiny, która hamuje antytrombinę
+D: mechanizm działania polega na hamowaniu trombiny, która aktywuje antytrombinę
+E: brak zdania prawdziwego, wszystkie odpowiedzi są fałszywe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Heparyna** wiąże się z **antytrombiną III (ATIII)** i wielokrotnie (ok. 1000×) **przyspiesza inaktywację trombiny (IIa) oraz czynnika Xa**. Jest **kofaktorem ATIII**, sama nie inaktywuje czynników krzepnięcia. Heparyna niefrakcjonowana wymaga **3-składnikowego kompleksu** (heparyna + ATIII + IIa) — stąd wymóg długich łańcuchów dla hamowania IIa. **HDCz** (heparyny drobnocząsteczkowe) wystarcza krótszy łańcuch — hamują głównie Xa, słabiej IIa. Antidotum: **siarczan protaminy**.
+---
+ID: FARSTO-e2023-1-286
+NR_LOKALNY: 36
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: heparyna — działania
+PYTANIE: Zaznacz zdanie fałszywe dotyczące heparyny:
+A: do zahamowania trombiny niezbędny jest 3-składnikowy kompleks złożony z heparyny, trombiny i antytrombiny
+B: krótkie łańcuchy heparyny hamują czynniki XIa i IXa
+C: heparyna hamuje uwalnianie lipazy lipoproteinowej ze śródbłonka
+D: heparyna przyspiesza rozkład histaminy
+E: odtrutką przy przedawkowaniu heparyny jest siarczan protaminy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Heparyna UWALNIA (a nie hamuje!) lipazę lipoproteinową** ze śródbłonka, prowadząc do **klarowania osocza z TG** — efekt „clearing factor”. **A** prawidłowe — do hamowania IIa potrzebny pentasacharyd + długie ramię heparyny + ATIII + IIa. **B** — krótkie łańcuchy (HDCz, fondaparynuks) hamują Xa, IXa, XIa głównie przez ATIII; HDCz słabo hamuje IIa. **D** — heparyna przyspiesza inaktywację histaminy (DAO). **E** — protamina to odtrutka (kation neutralizujący anionowe ładunki heparyny).
+---
+ID: FARSTO-e2023-1-287
+NR_LOKALNY: 37
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: warfaryna — czynniki krzepnięcia
+PYTANIE: Antagoniści witaminy K hamują syntezę następujących czynników krzepnięcia krwi:
+A: II, III, V, X
+B: II, IV, X, XII
+C: II, VII, IX, X
+D: II, VII, IX, XI
+E: II, III, IV, X
+POPRAWNA: C
+WYJAŚNIENIE:
+**Witamina K** jest kofaktorem **γ-karboksylacji** reszt glutaminianowych w czynnikach **II, VII, IX, X** (czynniki zespołu protrombiny) oraz **białek C i S** (antykoagulacyjne). **Warfaryna/acenokumarol** hamują **VKORC1** — enzym regenerujący zredukowaną wit. K, blokując karboksylację. Klasyczny mnemonik: „**1972**” (czynniki 10, 9, 7, 2) lub **TENET** — Two, Seven, Nine, Ten. Najkrótszy okres półtrwania ma **czynnik VII** (~6 h) — stąd początkowe zaburzenie INR przed pełną antykoagulacją (lag-time 3–5 dni).
+---
+ID: FARSTO-e2023-1-288
+NR_LOKALNY: 38
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: antykoagulanty — zdania ogólne
+PYTANIE: Wskaż zdanie fałszywe:
+A: im wyższy INR, tym większa możliwość krwawień
+B: antidotum przy przedawkowaniu warfaryny stanowi witamina K
+C: danaparoid wskazany jest u pacjentów z chorobą zakrzepowo-zatorową z pozytywnym wywiadem w kierunku HIT-2
+D: abcyksymab stosowany jest przed rozpoczęciem przezskórnej angioplastyki naczyń wieńcowych
+E: brak zdania fałszywego, wszystkie zdania są prawdziwe
+POPRAWNA: E
+WYJAŚNIENIE:
+Wszystkie zdania A–D są prawdziwe — stąd E. **A** — INR rośnie z hipokoagulacją → wzrost ryzyka krwawień (cel 2,0–3,0). **B** — **wit. K1 (fitomenadion)** odwraca działanie VKA (p.o./i.v.), w krwawieniu pilnym + **PCC** (koncentrat zespołu protrombiny). **C** — **danaparoid** (heparynoid o niskim podobieństwie do heparyny) lub argatroban/biwalirudyna stosuje się w **HIT-2** (małopłytkowość poheparynowa typu 2 z zakrzepicą). **D** — **abcyksymab** (anty-GPIIb/IIIa) — podawany przed/podczas PCI.
+---
+ID: FARSTO-e2023-1-289
+NR_LOKALNY: 39
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: leki przeciwpłytkowe — antagoniści ADP
+PYTANIE: Do antagonistów receptorów ADP nie zaliczamy:
+A: prasugrelu
+B: klopidogrelu
+C: eptifibatydu
+D: tiklopidyny
+E: tikagreloru
+POPRAWNA: C
+WYJAŚNIENIE:
+**Eptifibatyd** to **antagonista receptora GPIIb/IIIa** (obok abcyksymabu, tirofibanu) — blokuje końcowy etap agregacji (mostkowanie fibrynogenu między płytkami). **Antagoniści P2Y12 (rec. ADP)**: tienopirydyny (**tiklopidyna, klopidogrel, prasugrel** — nieodwracalne, proleki) oraz **tikagrelor i kangrelor** (odwracalne, aktywne bezpośrednio). Klopidogrel — prolek aktywowany przez CYP2C19 (polimorfizm wpływa na efekt). Prasugrel — silniejszy, mniej zmienny. Tikagrelor — przewaga przy STEMI, ale ryzyko duszności.
+---
+ID: FARSTO-e2023-1-290
+NR_LOKALNY: 40
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: DOAC — riwaroksaban
+PYTANIE: Riwaroksaban jest:
+A: bezpośrednim, selektywnym i odwracalnym inhibitorem czynnika Xa
+B: bezpośrednim, selektywnym i odwracalnym inhibitorem czynnika II
+C: bezpośrednim, nieselektywnym i odwracalnym inhibitorem czynnika Xa
+D: bezpośrednim, nieselektywnym i nieodwracalnym inhibitorem czynnika II
+E: bezpośrednim, nieselektywnym i odwracalnym inhibitorem czynnika Xa
+POPRAWNA: A
+WYJAŚNIENIE:
+**Riwaroksaban** jest **bezpośrednim** (nie wymaga ATIII), **wybiórczym** i **odwracalnym** inhibitorem **czynnika Xa**. Inne „-ksabany” (apiksaban, edoksaban, betryksaban) działają analogicznie. **Dabigatran** — bezpośredni inhibitor IIa (trombiny). Doustna biodostępność ~80% (po posiłku — z wodą lub jedzeniem dla 15/20 mg). Wskazania: profilaktyka i leczenie ŻChZZ, udar w AF niezastawkowym, OZW (mała dawka). Odtrutka swoista: **andeksanet alfa**. Autor pliku zaznaczył, że C i E miały tę samą treść w arkuszu — wybór A pozostaje merytorycznie poprawny.
+---
+ID: FARSTO-e2023-1-291
+NR_LOKALNY: 41
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: DOAC — dabigatran
+PYTANIE: Eteksylan dabigatranu jest:
+A: inhibitorem trombiny
+B: inhibitorem protrombiny
+C: inhibitorem heparyny
+D: aktywatorem trombiny
+E: aktywatorem histaminy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Dabigatran** (eteksylan to prolek) jest **bezpośrednim, odwracalnym inhibitorem trombiny (IIa)** — wiąże miejsce aktywne enzymu niezależnie od ATIII. Pojawienie się dabigatranu uruchomiło erę DOAC obok inhibitorów Xa („-ksabany”). Wydalanie głównie nerkowe (~80%) — przeciwwskazany przy GFR <30 ml/min. **Odtrutka swoista: idarucizumab** (przeciwciało monoklonalne). Wskazania: profilaktyka i leczenie ŻChZZ, prewencja udaru w niezastawkowym AF. Bez kontroli INR, stałe dawkowanie.
+---
+ID: FARSTO-e2023-1-292
+NR_LOKALNY: 42
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: leki trombolityczne
+PYTANIE: Który z wymienionych leków nie jest trombolitykiem:
+A: alteplaza
+B: kwas traneksamowy
+C: reteplaza
+D: urokinaza
+E: tenekteplaza
+POPRAWNA: B
+WYJAŚNIENIE:
+**Kwas traneksamowy** to **lek antyfibrynolityczny** — analog lizyny hamujący wiązanie plazminogenu/plazminy z fibryną. Stosowany w krwawieniach (menorrhagia, urazy, krwawienia po ekstrakcjach zębów u pacjentów na antykoagulantach). Pozostałe wymienione to **trombolityki** aktywujące **plazminogen → plazmina** (rozpuszcza fibrynę): **alteplaza (rt-PA), reteplaza, tenekteplaza** — rekombinowane, fibrynoswoiste; **urokinaza, streptokinaza** — pierwsze generacje, niefibrynoswoiste. Wskazania trombolizy: STEMI, udar niedokrwienny, masywna zatorowość płucna.
+---
+ID: FARSTO-e2023-1-293
+NR_LOKALNY: 43
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: leki przeciwpłytkowe
+PYTANIE: Który z wymienionych leków nie jest lekiem przeciwpłytkowym:
+A: kwas acetylosalicylowy
+B: klopidogrel
+C: tiklopidyna
+D: tikagrelor
+E: dabigatran
+POPRAWNA: E
+WYJAŚNIENIE:
+**Dabigatran** to **antykoagulant** (bezpośredni inhibitor trombiny), nie przeciwpłytkowy. Trzy grupy leków przeciwpłytkowych: (1) inhibitory **COX-1 płytkowej** — **ASA**; (2) antagoniści **P2Y12 (rec. ADP)** — **klopidogrel, prasugrel, tikagrelor, tiklopidyna, kangrelor**; (3) antagoniści **GPIIb/IIIa** — abcyksymab, eptifibatyd, tirofiban. Inne: cilostazol, dipirydamol (inhibitory PDE). Antykoagulanty (warfaryna, heparyny, DOAC) wpływają na **kaskadę krzepnięcia**, nie na płytki bezpośrednio.
+---
+ID: FARSTO-e2023-1-294
+NR_LOKALNY: 44
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy — powinowactwo
+PYTANIE: Wskaż prawidłowy opis powinowactwa leku do receptorów opioidowych:
+A: częściowy agonista rec. μ to morfina
+B: czysty antagonista to buprenorfina
+C: czysty agonista to nalokson
+D: czysty agonista to pentazocyna
+E: czysty agonista to hydromorfon
+POPRAWNA: E
+WYJAŚNIENIE:
+**Hydromorfon** to **silny, czysty agonista receptora μ** (~5–7× silniejszy od morfiny). **Morfina** też jest **czystym agonistą μ** (nie częściowym — A błędne). **Buprenorfina** to **częściowy agonista μ** + antagonista κ — nie czysty antagonista (B błędne). **Nalokson** to **czysty antagonista** μ/κ/δ — odtrutka w zatruciu opioidami (C błędne). **Pentazocyna** to **agonista-antagonista** (κ-agonista, μ-antagonista) — D błędne. Silnie czyste agonisty μ: morfina, hydromorfon, fentanyl, oksykodon, metadon, heroina.
+---
+ID: FARSTO-e2023-1-295
+NR_LOKALNY: 45
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy — efekty obwodowe
+PYTANIE: Do efektów obwodowych dla leków opioidowych zaliczana jest/zaliczane są:
+A: depresja oddechowa
+B: zwężenie źrenic
+C: działanie przeciwkaszlowe
+D: wymioty
+E: analgezja
+POPRAWNA: E
+WYJAŚNIENIE:
+**Analgezja opioidowa** ma komponentę **ośrodkową (rdzeń, pień, kora)** ORAZ **obwodową** — receptory **μ** są obecne także na zakończeniach **nerwów czuciowych w tkankach** (zwłaszcza w zapaleniu), co wykorzystuje się w opioidach miejscowych (dostawowych). **Depresja oddechowa** (ośrodek oddechowy pnia), **mioza** (jądro Edingera-Westphala), **przeciwkaszlowe działanie** (ośrodek kaszlu w rdzeniu), **wymioty** (CTZ — area postrema) — wszystkie ośrodkowe. Inne obwodowe efekty: zaparcia, zatrzymanie moczu, świąd.
+---
+ID: FARSTO-e2023-1-296
+NR_LOKALNY: 46
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: sartany
+PYTANIE: Antagoniści receptora AT1 (sartany):
+A: są stosowane w leczeniu nadciśnienia pierwotnego
+B: niektóre leki z tej grupy są stosowane w leczeniu niewydolności serca
+C: do przeciwwskazań dla tej grupy należy ciężka niewydolność nerek
+D: wszystkie odpowiedzi są prawidłowe
+E: odpowiedzi A i B są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**ARB (sartany)** — losartan, walsartan, kandesartan, telmisartan, irbesartan, olmesartan — blokują **receptor AT1**, zmniejszają wazokonstrykcję i wydzielanie aldosteronu. **Wszystkie** wskazania prawdziwe: **NT pierwotne**, **HFrEF** (walsartan, kandesartan), **nefropatia cukrzycowa**, **prewencja po MI**. Przeciwwskazania: **ciąża** (teratogenne, kat. D/X), **obustronne zwężenie tt. nerkowych**, **hiperkaliemia**, **ciężka niewydolność nerek**. Profil podobny do ACEI, ale **bez suchego kaszlu** (bradykinina nie kumuluje się).
+---
+ID: FARSTO-e2023-1-297
+NR_LOKALNY: 47
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: CCB niedihydropirydynowe
+PYTANIE: Leki z grupy werapamilu:
+A: to np. nifedypina
+B: można stosować je w przypadku bloku przedsionkowo-komorowego
+C: to np. diltiazem
+D: są stosowane w tachykardiach komorowych
+E: wszystkie w/w odpowiedzi są błędne
+POPRAWNA: C
+WYJAŚNIENIE:
+**Werapamil i diltiazem** to **niedihydropirydynowe CCB** — działają głównie na **mięsień sercowy i węzeł AV** (ujemnie chronotropowe, dromotropowe, inotropowe). **A błędne** — nifedypina/amlodypina to dihydropirydyny (głównie naczynia). **B błędne** — w bloku AV są **przeciwwskazane** (pogłębiają zaburzenie). **D błędne** — werapamil stosuje się w **tachykardiach nadkomorowych (SVT)**, nie komorowych (w komorowych może być nawet groźny). Werapamil w AF/SVT zwalnia odpowiedź komór, w dławicy działa antyanginalnie.
+---
+ID: FARSTO-e2023-1-298
+NR_LOKALNY: 48
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: leki przeciwwymiotne — ondansetron
+PYTANIE: Zaznacz mechanizm działania ondansetronu:
+A: agonista receptora 5-HT1 (serotoniny)
+B: antagonista receptora 5-HT3 (serotoniny)
+C: agonista receptora IP-R (prostaglandyny I2)
+D: antagonista receptora dla LT1 (leukotrienowego)
+E: żadna z powyższych odpowiedzi nie jest prawidłowa
+POPRAWNA: B
+WYJAŚNIENIE:
+**Ondansetron** (i inne „-setrony”: granisetron, palonosetron, tropisetron) to **antagoniści receptora 5-HT3** w **CTZ** (area postrema) i obwodowych zakończeniach nerwu błędnego w jelicie. Lek z wyboru w wymiotach po **chemio-/radioterapii** i pooperacyjnych (PONV). Działania niepożądane: **zaparcia, bóle głowy, wydłużenie QT** (zwłaszcza ondansetron — ostrożnie u pacjentów z ryzykiem TdP). Palonosetron — najdłuższy t1/2, najsilniejszy w opóźnionych wymiotach po cytostatykach.
+---
+ID: FARSTO-e2023-1-299
+NR_LOKALNY: 49
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: mizoprostol — wskazania
+PYTANIE: Mizoprostol ma zastosowanie w:
+A: zapobieganiu przedwczesnemu porodowi
+B: profilaktyce choroby wrzodowej przy podawaniu NLPZ
+C: leczeniu choroby reumatycznej stawów jako jedyny lek
+D: hamowaniu reakcji anafilaktycznej
+E: prawidłowe są odpowiedzi A i B
+POPRAWNA: B
+WYJAŚNIENIE:
+**Mizoprostol** (analog PGE1) — główne wskazanie cytoprotekcyjne: **profilaktyka i leczenie wrzodów żołądka u osób przyjmujących NLPZ** (zwiększa wydzielanie śluzu, wodorowęglanów, zmniejsza HCl). W położnictwie wręcz **WYWOŁUJE** skurcze macicy — używany do **indukcji porodu, terminacji ciąży, kontroli krwawienia poporodowego** (off-label w wielu krajach). **A jest błędne** — mizoprostol nie hamuje, lecz indukuje porodowe skurcze (jest przeciwwskazany w ciąży zachowanej). C, D — bez podstaw.
+---
+ID: FARSTO-e2023-1-300
+NR_LOKALNY: 50
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy — wskazania
+PYTANIE: Agoniści receptorów opioidowych nie mają zastosowania w:
+A: kaszlu
+B: świądu
+C: obrzęku płuc
+D: zawału serca
+E: bólu nowotworowego
+POPRAWNA: B
+WYJAŚNIENIE:
+**Opioidy NASILAJĄ świąd** (uwolnienie histaminy z mastocytów + ośrodkowe działanie μ — częsty efekt uboczny, zwłaszcza morfiny i przy podaniu zewnątrzoponowym), więc świąd jest **przeciwwskazaniem względnym**, nie wskazaniem. Pozostałe są wskazaniami: **kaszel** (kodeina, dekstrometorfan — chociaż ten ostatni jest słabym ligandem opioidowym), **obrzęk płuc kardiogenny** (morfina i.v. — redukcja preload, lęku, duszności), **MI/OZW** (morfina przy uporczywym bólu wieńcowym), **ból nowotworowy** (drabina WHO — silne opioidy III stopnia).
+---
+ID: FARSTO-e2023-1-301
+NR_LOKALNY: 51
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy — różnicowanie
+PYTANIE: Zaznacz prawidłowe stwierdzenie na temat opioidów:
+A: stosowanie nalbufiny wiąże się z większym ryzykiem uzależnienia niż w przypadku morfiny
+B: buprenorfina pozwala osiągnąć silniejszy efekt przeciwbólowy niż morfina
+C: tramadol jest agonistą receptorów nie tylko opioidowych ale i serotoninowych oraz adrenergicznych
+D: metabolity kodeiny wykazują zarówno działanie przeciwkaszlowe i przeciwbólowe
+E: prawidłowe odpowiedzi to C i D
+POPRAWNA: D
+WYJAŚNIENIE:
+**Kodeina** to prolek — w wątrobie przez **CYP2D6** metabolizowany do **morfiny** (10%), która daje efekt **przeciwbólowy**. Sama kodeina i morfina mają **działanie przeciwkaszlowe** (rec. opioidowy w ośrodku kaszlu). **A błędne** — nalbufina jako agonista-antagonista ma **mniejsze ryzyko uzależnienia**. **B błędne** — buprenorfina to **częściowy agonista** μ, ma „efekt sufitowy” analgetyczny (poniżej morfiny). **C** — tramadol działa **na μ + hamuje wychwyt zwrotny serotoniny i noradrenaliny** (nie agonista 5-HT i α!) — sformułowanie błędne.
+---
+ID: FARSTO-e2023-1-302
+NR_LOKALNY: 52
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: selektywność COX
+PYTANIE: Zaznacz prawidłowe stwierdzenie na temat selektywności inhibitorów i izoenzymów cyklooksygenazy:
+A: w płytkach krwi występuje wyłącznie COX-2
+B: kwas acetylosalicylowy hamuje aktywność wyłącznie COX-2
+C: celekoksyb silniej hamuje COX-1 niż COX-2
+D: COX-1 jest enzymem obecnym zawsze w stałej ilości w poszczególnych tkankach
+E: diklofenak silniej hamuje COX-2 niż COX-1, ale podnosi stężenia enzymów wątrobowych bardziej niż inne NLPZ
+POPRAWNA: E
+WYJAŚNIENIE:
+**Diklofenak** ma **preferencję COX-2** (ratio ~3:1 dla COX-2), ale jednocześnie najczęściej wśród klasycznych NLPZ powoduje **podwyższenie ALT/AST**. **A błędne** — w płytkach jest **COX-1** (nie 2), generuje TXA2. **B błędne** — ASA nieodwracalnie hamuje **COX-1 i COX-2** (silniej COX-1, stąd działanie antyagregacyjne w małych dawkach). **C błędne** — celekoksyb selektywnie blokuje **COX-2**. **D błędne** — COX-1 jest konstytutywny, ale jego ilość może się zmieniać. Klasyfikacja: COX-1 constitutive, COX-2 inducible (zapalenie).
+---
+ID: FARSTO-e2023-1-303
+NR_LOKALNY: 53
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: paracetamol
+PYTANIE: Paracetamol:
+A: wykazuje silne działanie przeciwzapalne
+B: tłumi ból działając obwodowo
+C: w trakcie metabolizmu łączony jest z kwasem glukuronowym, siarkowym i glutationem
+D: jest bezpieczny u osób z niewydolnością wątroby
+E: ma szeroki indeks terapeutyczny
+POPRAWNA: C
+WYJAŚNIENIE:
+**Paracetamol** jest metabolizowany w wątrobie głównie przez **sprzęganie z kwasem glukuronowym (~60%) i siarkowym (~30%)**. Ok. **5–10%** przez **CYP2E1** tworzy toksyczny **NAPQI**, który w warunkach prawidłowych jest sprzęgany z **glutationem**. W przedawkowaniu glutation się wyczerpuje → martwica wątroby. **A błędne** — działanie przeciwzapalne jest słabe (działa głównie OUN). **B błędne** — działa głównie ośrodkowo. **D błędne** — przeciwwskazany/ostrożnie w niewydolności wątroby. **E błędne** — **wąski** indeks terapeutyczny (dawka toksyczna ~10 g; <4 g/d bezpiecznie). Odtrutka: **N-acetylocysteina**.
+---
+ID: FARSTO-e2023-1-304
+NR_LOKALNY: 54
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: lidokaina — wskazania
+PYTANIE: Wskazanie do stosowania lidokainy to:
+A: częstoskurcz komorowy, znieczulenie nasiękowe i przewodowe
+B: migotanie przedsionków, objawowe leczenie bólu neuropatycznego
+C: częstoskurcz przedsionków, dożylne znieczulenie ogólne
+D: migotanie przedsionków, premedykacja
+E: znieczulenie powierzchowne błon śluzowych i skóry, zwiotczenie mięśni
+POPRAWNA: A
+WYJAŚNIENIE:
+**Lidokaina** to **antyarytmik klasy Ib** (wg Vaughan-Williamsa) — blokuje kanały Na+ w stanie inaktywowanym, silniej działa na komórki **niedokrwione i depolaryzowane** komór, dlatego stosowana w **arytmiach komorowych** (zwłaszcza pozawałowych). W AF/SVT (arytmie nadkomorowe) nieskuteczna. Jako **anestetyk lokalny** — amid średnio długo działający, używany **nasiękowo, przewodowo, powierzchniowo** (w stomatologii klasyk). Plastry lidokainowe w **bólu neuropatycznym** (PHN). Nie zwiotcza mięśni (E błędne).
+---
+ID: FARSTO-e2023-1-305
+NR_LOKALNY: 55
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: toksyna botulinowa
+PYTANIE: Wskazania do stosowania toksyny botulinowej to:
+A: leczenie kurczu powiek
+B: profilaktyka przewlekłej migreny
+C: nadmierne pocenie się
+D: wszystkie odpowiedzi są prawidłowe
+E: brak poprawnej odpowiedzi
+POPRAWNA: D
+WYJAŚNIENIE:
+**Toksyna botulinowa** (BoNT-A) blokuje uwalnianie **acetylocholiny** z zakończeń presynaptycznych (rozszczepia **SNAP-25**). Wskazania: **kurcz powiek (blefaroskurcz), połowiczy kurcz twarzy**, **dystonie ogniskowe** (kręcz karku), **spastyczność po udarze**, **profilaktyka przewlekłej migreny** (≥15 dni/mies., schemat PREEMPT), **nadpotliwość pierwotna** (osi pachowe, dłonie, stopy), **nadczynność pęcherza**, **bruksizm**, ślinotok, zastosowania estetyczne. Działanie 3–4 mies., po czym aksony tworzą nowe połączenia.
+---
+ID: FARSTO-e2023-1-306
+NR_LOKALNY: 56
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: trucizny i odtrutki
+PYTANIE: Wybierz prawidłowy zestaw trucizny i odtrutki specyficznej:
+A: benzodiazepiny i nalokson
+B: flumazenil i alkohol metylowy
+C: paracetamol i kwas askorbinowy
+D: atropina i salicylan fizostygminy
+E: β-sympatykomimetyki i glukagon
+POPRAWNA: D
+WYJAŚNIENIE:
+W zatruciu **atropiną** (objawy antymuskarynowe: "hot/dry/red/blind/mad") stosuje się **fizostygminę** — odwracalny inhibitor AChE przenikający przez BBB, odwraca centralny i obwodowy efekt antycholinergiczny. **A błędne** — nalokson to odtrutka **opioidów** (na BZD — **flumazenil**). **B błędne** — odtrutką **metanolu** jest **fomepizol/etanol** (nie flumazenil). **C błędne** — w przedawkowaniu paracetamolu — **N-acetylocysteina**. **E błędne** — glukagon stosuje się w zatruciu **β-blokerami i CCB** (nie β-sympatykomimetykami). Klasyczne pary trucizna-odtrutka.
+---
+ID: FARSTO-e2023-1-307
+NR_LOKALNY: 57
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: α-adrenomimetyki miejscowe
+PYTANIE: Ksylometazolina jest:
+A: lekiem α-adrenomimetycznym
+B: agonistą receptorów β2-adrenergicznych
+C: antagonistą receptorów α-adrenergicznych
+D: lekiem β2-adrenomimetycznym
+E: prawidłowe są odpowiedzi B i D
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ksylometazolina** to **agonista α-adrenergiczny** (α1 i α2), działa miejscowo obkurczając naczynia śluzówki nosa — szybkie i długie zmniejszenie obrzęku w nieżytach nosa. Klasyczna grupa imidazolinowych α-mimetyków: ksylo-, oksy-, nafa-, teramet-, tetrahydrozolina. Działania niepożądane: **rhinitis medicamentosa** przy nadużywaniu (>5–7 dni), pieczenie, suchość. Systemowa absorpcja u dzieci może powodować bradykardię, depresję OUN, hipotensję (pobudzenie α2 ośrodkowych — efekt jak klonidyna).
+---
+ID: FARSTO-e2023-1-308
+NR_LOKALNY: 58
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: β-blokery — działania niepożądane
+PYTANIE: Do działań niepożądanych antagonistów receptorów β-adrenergicznych należą:
+A: osłabienie kurczliwości serca
+B: hipotensja
+C: zwiększenie oporu w drogach oddechowych
+D: wszystkie wymienione
+E: żadne z wymienionych
+POPRAWNA: D
+WYJAŚNIENIE:
+**β-blokery** blokując **β1** w sercu: **ujemna inotropia** (osłabienie kurczliwości), **chronotropia** (bradykardia), **hipotensja** (efekt łączny). Blokując **β2** w oskrzelach: **bronchokonstrykcja** → wzrost oporu w drogach oddechowych (groźne w astmie i POChP, zwłaszcza dla nieselektywnych). Inne działania niepożądane: zaostrzenie HF w niestabilnej fazie, maskowanie hipoglikemii u cukrzyków, zaburzenia seksualne, depresja, koszmary, zaburzenia lipidowe (TG↑, HDL↓), zaostrzenie zaburzeń krążenia obwodowego (objaw Raynauda).
+---
+ID: FARSTO-e2023-1-309
+NR_LOKALNY: 59
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: metyldopa — nadciśnienie w ciąży
+PYTANIE: Metyldopa:
+A: jest stosowana w leczeniu choroby Parkinsona
+B: jest prolekiem lewodopy
+C: jest stosowana głównie w leczeniu nadciśnienia u ciężarnych
+D: jest przeciwwskazana w ciąży
+E: jest prolekiem noradrenaliny
+POPRAWNA: C
+WYJAŚNIENIE:
+**Metyldopa** — **agonista ośrodkowych receptorów α2** (po metabolizmie do α-metylnoradrenaliny, „fałszywy neuroprzekaźnik”). Hamuje obwodową aktywność współczulną → ↓RR. **Lek pierwszego wyboru w nadciśnieniu u ciężarnych** — długa historia bezpieczeństwa stosowania, mimo wolniejszego działania. Alternatywy w ciąży: labetalol, nifedypina. Działania niepożądane: senność, dodatni test Coombsa (rzadko AIHA), uszkodzenie wątroby, hiperprolaktynemia. **NIE jest** prolekiem ani lewodopy ani noradrenaliny (B, E błędne).
+---
+ID: FARSTO-e2023-1-310
+NR_LOKALNY: 60
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: agoniści muskarynowi
+PYTANIE: Substancje będące agonistami receptorów muskarynowych:
+A: znajdują się w muchomorze czerwonym i orzechu areki
+B: zwiększają wydzielanie śliny
+C: mają zastosowanie w leczeniu jaskry
+D: odpowiedzi A, B i C są prawidłowe
+E: odpowiedzi A i C są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Muskaryna** występuje w **muchomorze czerwonym** (Amanita muscaria), **arekolina** w **orzechu areki** (Areca catechu) — naturalne agonisty muskarynowe. **Efekty muskarynowe (SLUDGE)**: **S**alivation, **L**acrimation, **U**rination, **D**efecation, **G**I distress, **E**mesis — w tym **wzrost wydzielania śliny**. **Pilokarpina** (alkaloid z Jaborandi) — agonista muskarynowy stosowany miejscowo w **jaskrze** (powoduje skurcz mięśnia rzęskowego → otwarcie kąta przesączania) oraz w **kserostomii** (np. po radioterapii głowy/szyi). Wszystkie odp. prawdziwe — D.
+---
+ID: FARSTO-e2023-1-311
+NR_LOKALNY: 61
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: leki antymuskarynowe
+PYTANIE: Leki cholinolityczne:
+A: wywołują zwężenie źrenic
+B: zwiotczają mięśnie gładkie przewodu pokarmowego
+C: spowalniają akcję serca
+D: odpowiedzi A, B i C są prawidłowe
+E: odpowiedzi A i C są prawidłowe
+POPRAWNA: B
+WYJAŚNIENIE:
+**Cholinolityki (antymuskarynowe)** blokują receptory M — efekty **odwrotne** do pobudzenia parasympatyku: **mydriaza** (rozszerzenie źrenicy, nie zwężenie — A błędne), **tachykardia** (przyspieszenie akcji serca — C błędne), **zwiotczenie mięśni gładkich** PP, dróg moczowych, oskrzeli, suchość błon śluzowych, retencja moczu, zaparcia, hipertermia. Klasyczny obraz: **"hot/dry/red/blind/mad"**. Przykłady: atropina, hioscyna (skopolamina), butylobromek hioscyny, oksybutynina, ipratropium. W stomatologii — premedykacja (zmniejszenie ślinotoku).
+---
+ID: FARSTO-e2023-1-312
+NR_LOKALNY: 62
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: leki wykrztuśne vs przeciwkaszlowe
+PYTANIE: Która z poniższych substancji nie ma działania wykrztuśnego:
+A: ambroksol
+B: acetylocysteina
+C: olejek anyżowy
+D: dekstrometorfan
+E: saponiny
+POPRAWNA: D
+WYJAŚNIENIE:
+**Dekstrometorfan** to **lek przeciwkaszlowy** (ośrodkowy antagonista NMDA, słaby agonista σ-1) — hamuje **odruch kaszlowy**, nie ma działania wykrztuśnego. Pozostałe to **wykrztuśne/mukolityczne**: **ambroksol** (sekretolityk, stymuluje surfaktant), **acetylocysteina** (rozrywa wiązania -S-S- w glikoproteinach śluzu — mukolityk), **olejek anyżowy** (drażni receptory, pobudza wydzielanie), **saponiny** (np. z korzenia mydlnicy — drażnią błonę śluzową, sekretomotoryczne). Reguła: w mokrym kaszlu nie łączyć leków przeciwkaszlowych z wykrztuśnymi.
+---
+ID: FARSTO-e2023-1-313
+NR_LOKALNY: 63
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: LABA — formoterol
+PYTANIE: Formoterol jest:
+A: β2-sympatykomimetykiem o długim czasie działania
+B: β2-sympatykomimetykiem o szybkim początku działania
+C: β2-sympatykomimetykiem o późnym początku działania
+D: prawidłowe są odpowiedzi A i B
+E: prawidłowe są odpowiedzi A i C
+POPRAWNA: D
+WYJAŚNIENIE:
+**Formoterol** jest unikalny wśród LABA — łączy **długie działanie (~12 h)** z **szybkim początkiem (~1–3 min)**, podobnym do SABA. Dzięki temu może być stosowany w schemacie **SMART/MART** (Single Maintenance And Reliever Therapy) — terapia podtrzymująca i ratunkowa jednym inhalatorem zawierającym **wGKS + formoterol** (budezonid/formoterol, beklometazon/formoterol). **Salmeterol** to klasyczny LABA o długim, ale wolnym początku (~30 min). Indakaterol, wilanterol, olodaterol — ultra-LABA (24 h, raz dziennie).
+---
+ID: FARSTO-e2023-1-314
+NR_LOKALNY: 64
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: wGKS w astmie
+PYTANIE: Do glikokortykosteroidów stosowanych wziewnie w astmie oskrzelowej nie należy:
+A: dipropionian beklometazonu
+B: budezonid
+C: prednizolon
+D: cyklezonid
+E: propionian flutykazonu
+POPRAWNA: C
+WYJAŚNIENIE:
+**Prednizolon** to **systemowy** glikokortykosteroid (p.o./i.v.) — używany w zaostrzeniu astmy (dawki 30–50 mg/d, 5–10 dni), ale **nie wziewnie**. Wziewne GKS (wGKS): **beklometazon, budezonid, flutykazon (propionian i furoinian), cyklezonid, mometazon** — formy z minimalnym wchłanianiem systemowym. Działania niepożądane wGKS: kandydoza jamy ustnej (płukać po podaniu!), chrypka, dysfonia, kaszel; przy wysokich dawkach — układowe (osteoporoza, zaćma, supresja osi HPA). wGKS to fundament leczenia astmy przewlekłej.
+---
+ID: FARSTO-e2023-1-315
+NR_LOKALNY: 65
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: leczenie POChP
+PYTANIE: Zaznacz prawidłowe stwierdzenie:
+A: w przewlekłej obturacyjnej chorobie płuc długodziałający antagoniści receptorów muskarynowych działają korzystniej niż β2-sympatykomimetyki
+B: teofilina jest jedynym z leków z wyboru w przewlekłej obturacyjnej chorobie płuc
+C: roflumilast hamuje fosfodiesterazę 4, która reguluje napięcie mięśniówki oskrzeli
+D: działaniem niepożądanym bromku tiotropium jest nadmierna produkcja śliny
+E: wszystkie z wymienionych stwierdzeń są nieprawidłowe
+POPRAWNA: A
+WYJAŚNIENIE:
+W **POChP** dominuje komponenta **cholinergiczna** (n. błędny) — dlatego **LAMA** (tiotropium, glikopironium, umeklidynium) działa nieco silniej niż **LABA**, choć w praktyce stosuje się też dual LABA/LAMA. **B** — teofilina nie jest lekiem z wyboru (wąski indeks, interakcje, kardiotoksyczność). **C** — roflumilast hamuje **PDE4** w **komórkach zapalnych** (zmniejsza zapalenie), nie reguluje napięcia mm. gładkiej. **D** — tiotropium powoduje **suchość w ustach** (antymuskarynowe!), nie wzrost ślinotoku.
+---
+ID: FARSTO-e2023-1-316
+NR_LOKALNY: 66
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: ACEI — kaszel
+PYTANIE: Wskaż prawidłowy mechanizm odpowiadający za występowanie kaszlu w trakcie terapii inhibitorami konwertazy angiotensyny:
+A: inhibitory konwertazy angiotensyny są agonistami izotypu receptorów histaminowych występującego w oskrzelach
+B: receptory dla angiotensyny AT2 są istotnymi receptorami hamującymi odruch kaszlowy
+C: konwertaza angiotensyny rozkłada bradykininę pobudzającą odruch kaszlu
+D: inhibitory konwertazy angiotensyny posiadają wolne grupy SH przez co mają działanie wykrztuśne
+E: brak prawidłowej odpowiedzi
+POPRAWNA: C
+WYJAŚNIENIE:
+**ACE = kininaza II** — degraduje **bradykininę**. Hamowanie ACE → **kumulacja bradykininy** (i substancji P) w drogach oddechowych → drażnienie zakończeń C nerwu błędnego → **suchy, uporczywy kaszel** u 5–20% pacjentów. Częściej u kobiet, rasy czarnej, Azjatów. To również tłumaczy ryzyko **obrzęku naczynioruchowego**. Rozwiązanie: zamiana na **ARB (sartan)** — blokują receptor AT1 bez wpływu na metabolizm bradykininy, więc nie wywołują kaszlu ani angioedema (zwykle).
+---
+ID: FARSTO-e2023-1-317
+NR_LOKALNY: 67
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: tachyfilaksja
+PYTANIE: Zjawisko, w którym dochodzi szybko do rozwoju tolerancji, a po zaprzestaniu podawania leku w dość krótkim czasie można znów wywołać efekt o prawidłowym nasileniu, nazywamy:
+A: tolerancją farmakodynamiczną
+B: tolerancją farmakokinetyczną
+C: potencjalizacją
+D: regulacją receptorów w górę
+E: tachyfilaksją
+POPRAWNA: E
+WYJAŚNIENIE:
+**Tachyfilaksja** — **szybko narastająca tolerancja** (w ciągu minut–godzin) z **szybkim powrotem wrażliwości** po odstawieniu leku. Klasyczne przykłady: efedryna (wyczerpywanie magazynów NA), nitrogliceryna (przerwy nocne!), psylocybina, MDMA. Mechanizm: szybka **desensytyzacja receptorów** (fosforylacja, internalizacja) lub wyczerpanie endogennych przekaźników. **Tolerancja farmakodynamiczna** — wolniej, dotyczy receptorów. **Farmakokinetyczna** — autoindukcja CYP (karbamazepina). **Potencjalizacja** — wzmocnienie. **Up-regulation** — wzrost liczby receptorów (po antagonistach).
+---
+ID: FARSTO-e2023-1-318
+NR_LOKALNY: 68
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: oporność na leki (powtórka)
+PYTANIE: Oporność na działanie leku może wynikać z:
+A: czynnego usuwania leku z komórki
+B: zwiększonego rozkładu metabolicznego leku
+C: wymiany receptorów
+D: odpowiedzi A i C są prawidłowe
+E: wszystkie odpowiedzi są prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+Wszystkie trzy mechanizmy są dobrze udokumentowane jako podstawy oporności na leki: **aktywny efflux** (pompy MDR1/P-gp, MRP, bacteryjne pompy typu AcrAB-TolC), **wzmożony metabolizm** (np. β-laktamazy bakteryjne, indukcja CYP, ekspresja enzymów inaktywujących cytostatyki — np. DHFR przy MTX), **zmiana receptora/celu** (mutacje miejsca wiązania, nadekspresja). Te mechanizmy występują równolegle — szczególnie w nowotworach (chemoorporność) i w bakteryjnej oporności wielolekowej (MDR). Stąd odpowiedź **E**.
+---
+ID: FARSTO-e2023-1-319
+NR_LOKALNY: 69
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: COX — działania kliniczne
+PYTANIE: Inhibitory cyklooksygenazy NIE WYKAZUJĄ działania:
+A: przeciwbólowego
+B: przeciwzapalnego
+C: przeciwagregacyjnego
+D: rozszerzającego oskrzela
+E: przeciwgorączkowego
+POPRAWNA: D
+WYJAŚNIENIE:
+**NLPZ** mają **4 efekty kliniczne**: przeciwbólowy, przeciwzapalny, przeciwgorączkowy, antyagregacyjny (głównie ASA przez COX-1 płytkową). **NIE rozszerzają oskrzeli** — wręcz przeciwnie, mogą wywoływać **bronchospazm** u osób z **astmą aspirynową (AERD/triada Samtera)**: hamowanie COX → przesunięcie metabolizmu kwasu arachidonowego w stronę **leukotrienów cysteinylowych** (LTC4, LTD4, LTE4) → silny skurcz oskrzeli, polipy nosa, eozynofilia. Leczenie astmy aspirynowej: unikać NLPZ, antyleukotrieny (montelukast).
+---
+ID: FARSTO-e2023-1-320
+NR_LOKALNY: 70
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 2
+TEMAT: Autakoidy (aminowe, peptydowe, purynowe, gazowe, lipidowe)
+PODTEMAT: leki przeciwhistaminowe H1
+PYTANIE: Leki blokujące receptor H1:
+A: są zaliczane do leków o działaniu przyczynowym
+B: są skuteczne w ostrych napadach astmy
+C: mają dodatkową właściwość hamowania uwalniania histaminy
+D: są kompetycyjnymi i odwracalnymi antagonistami tego receptora
+E: A i C poprawne
+POPRAWNA: D
+WYJAŚNIENIE:
+**Antagoniści H1** to **kompetycyjne, odwracalne antagonisty** receptora histaminowego H1 (technicznie odwrotne agonisty stabilizujące stan nieaktywny). Działają **objawowo, nie przyczynowo** (A błędne) — blokują efekty już uwolnionej histaminy. **W ostrym napadzie astmy nieskuteczne** (B błędne) — astma to głównie LTR i interleukinowy mechanizm, nie histaminowy. **Nie hamują uwalniania histaminy** z mastocytów (to robią kromony — kwas kromoglikanowy, nedokromil; C błędne). I generacja: difenhydramina, klemastyna, prometazyna. II gen.: cetyryzyna, loratadyna, feksofenadyna, bilastyna, desloratadyna.
+---
+ID: FARSTO-e2023-1-321
+NR_LOKALNY: 71
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy — działania niepożądane
+PYTANIE: Które z wymienionych działań niepożądanych nie jest charakterystyczne dla opioidów:
+A: zaparcia
+B: rozszerzone źrenice
+C: depresja oddechowa
+D: sedacja
+E: zatrzymanie moczu
+POPRAWNA: B
+WYJAŚNIENIE:
+Opioidy powodują **zwężenie źrenic (mioza)** przez pobudzenie jądra **Edingera-Westphala** — punktowate źrenice ("pinpoint pupils") są klasycznym objawem zatrucia opioidami obok depresji oddechowej i śpiączki. **Rozszerzenie źrenic** jest objawem zespołu **abstynencyjnego** (odstawienie) lub zatrucia substancjami sympatykomimetycznymi (kokaina, amfetamina). Pozostałe są typowe: **zaparcia** (μ w jelicie, tolerancja minimalna — często długotrwałe), **depresja oddechowa** (najgroźniejsza), **sedacja**, **zatrzymanie moczu** (skurcz zwieracza pęcherza, atonia detruzora).
+---
+ID: FARSTO-e2023-1-322
+NR_LOKALNY: 72
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: zatrucie morfiną
+PYTANIE: Objawem zatrucia morfiną nie jest:
+A: hipertermia
+B: zwężenie źrenic
+C: utrata przytomności
+D: depresja oddechowa
+E: sinica
+POPRAWNA: A
+WYJAŚNIENIE:
+W zatruciu opioidami obserwuje się **hipotermię** (nie hipertermię), nasiloną przez depresję ośrodkową termoregulacji. **Klasyczna triada zatrucia opioidami**: **mioza (punkcikowate źrenice) + depresja oddechowa + śpiączka**. Sinica jest wtórna do depresji oddechowej (hipowentylacja → hipoksja). Hipertermia natomiast występuje w zatruciach **sympatykomimetykami** (kokaina, amfetamina, MDMA), **antymuskarynowych**, w **zespole serotoninowym** i **NMS**. Odtrutka opioidów: **nalokson** (0,04–2 mg i.v., powtarzać; t1/2 krótkie!).
+---
+ID: FARSTO-e2023-1-323
+NR_LOKALNY: 73
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 2
+TEMAT: Autakoidy (aminowe, peptydowe, purynowe, gazowe, lipidowe)
+PODTEMAT: tryptany — migrena
+PYTANIE: Sumatryptan jest:
+A: agonistą receptorów 5-HT1B/1D
+B: antagonistą receptorów 5-HT1B/1D
+C: antagonistą receptorów 5-HT2A
+D: agonistą receptorów 5-HT2C
+E: antagonistą receptorów 5-HT3
+POPRAWNA: A
+WYJAŚNIENIE:
+**Sumatryptan** i inne „-tryptany” (zolmi-, rizatryptan, eletriptan, naratryptan, frovatryptan, almotryptan) to **selektywni agoniści receptorów 5-HT1B/1D**. Mechanizm w migrenie: **5-HT1B** → wazokonstrykcja tt. mózgowych i opon; **5-HT1D** → hamowanie uwalniania **CGRP** i innych neuropeptydów z zakończeń trójdzielnych; działanie na pień mózgu. Wskazane w **ostrym napadzie migreny** (nie profilaktyce). Przeciwwskazania: choroba wieńcowa, MI, udar, niekontrolowane NT, ergot. Nowsza grupa: **gepanty** (anty-CGRP małe cząsteczki) i przeciwciała anty-CGRP.
+---
+ID: FARSTO-e2023-1-324
+NR_LOKALNY: 74
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: antagoniści ADP (powtórka)
+PYTANIE: Do antagonistów receptorów ADP nie zaliczamy:
+A: prasugrelu
+B: klopidogrelu
+C: eptifibatydu
+D: tiklopidyny
+E: tikagreloru
+POPRAWNA: C
+WYJAŚNIENIE:
+**Eptifibatyd** to **inhibitor GPIIb/IIIa** — blokuje końcowy etap agregacji (mostkowanie fibrynogenu). Antagoniści **P2Y12 (rec. ADP płytek)**: tienopirydyny **klopidogrel, prasugrel, tiklopidyna** (proleki, wymagają aktywacji wątrobowej, działanie nieodwracalne), oraz odwracalne **tikagrelor i kangrelor** (bezpośrednie). Klopidogrel — najszerzej stosowany, ale CYP2C19 polimorfizm wpływa na skuteczność. Prasugrel — silniejszy, ostrożnie u >75 r.ż. i osób <60 kg. Tikagrelor (DAPT) — przewaga w STEMI, ryzyko duszności.
+---
+ID: FARSTO-e2023-1-325
+NR_LOKALNY: 75
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: riwaroksaban (powtórka)
+PYTANIE: Riwaroksaban jest:
+A: bezpośrednim, selektywnym i odwracalnym inhibitorem czynnika Xa
+B: bezpośrednim, selektywnym i odwracalnym inhibitorem czynnika II
+C: bezpośrednim, nieselektywnym i odwracalnym inhibitorem czynnika Xa
+D: bezpośrednim, nieselektywnym i nieodwracalnym inhibitorem czynnika II
+E: bezpośrednim, nieselektywnym i odwracalnym inhibitorem czynnika Xa
+POPRAWNA: A
+WYJAŚNIENIE:
+**Riwaroksaban** — **bezpośredni** (nie wymaga ATIII), **wybiórczy** i **odwracalny** inhibitor **czynnika Xa** w kaskadzie krzepnięcia. Cecha „bezpośredni” odróżnia DOAC od heparyn (te działają przez ATIII). Inne „-ksabany”: apiksaban, edoksaban, betryksaban. **Dabigatran** — bezpośredni inhibitor IIa. Wskazania DOAC: profilaktyka i leczenie ŻChZZ, prewencja udaru w niezastawkowym AF, w wybranych OZW (mała dawka). Odtrutka swoista dla -ksabanów: **andeksanet alfa**. Brak konieczności rutynowej kontroli krzepnięcia.
+---
+ID: FARSTO-e2023-1-326
+NR_LOKALNY: 76
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: dabigatran (powtórka)
+PYTANIE: Eteksylan dabigatranu jest:
+A: inhibitorem trombiny
+B: inhibitorem protrombiny
+C: inhibitorem heparyny
+D: aktywatorem trombiny
+E: aktywatorem histaminy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Dabigatran** (eteksylan to prolek pozajelitowo nieaktywny, aktywowany w wątrobie do dabigatranu) to **bezpośredni, odwracalny inhibitor trombiny (czynnika IIa)** — wiąże miejsce aktywne trombiny niezależnie od ATIII. Wskazania: profilaktyka i leczenie ŻChZZ, prewencja udaru w niezastawkowym AF. Wydalanie głównie nerkowe (~80%) → ostrożność przy GFR <50, przeciwwskazany <30 ml/min. **Odtrutka swoista: idarucizumab** (monoklonalne, wiąże dabigatran). Wprowadzenie dabigatranu zapoczątkowało erę DOAC obok inhibitorów Xa.
+---
+ID: FARSTO-e2023-1-327
+NR_LOKALNY: 77
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: trombolityki (powtórka)
+PYTANIE: Który z wymienionych leków nie jest trombolitykiem:
+A: alteplaza
+B: kwas traneksamowy
+C: reteplaza
+D: urokinaza
+E: tenekteplaza
+POPRAWNA: B
+WYJAŚNIENIE:
+**Kwas traneksamowy** to **antyfibrynolityk** — analog lizyny blokujący wiązanie plazminogenu z fibryną, stabilizuje skrzep. Stosowany przy krwawieniach (menorrhagia, urazy, krwawienia po ekstrakcjach zębów u pacjentów na lekach przeciwkrzepliwych, krwotok poporodowy — badanie WOMAN). Pozostałe są trombolitykami: aktywują **plazminogen → plazmina** (lizuje fibrynę): **alteplaza (rt-PA), reteplaza, tenekteplaza** (fibrynoswoiste); **urokinaza, streptokinaza** (niefibrynoswoiste, starsza generacja). Wskazania trombolizy: STEMI, udar niedokrwienny <4,5 h, masywna PE.
+---
+ID: FARSTO-e2023-1-328
+NR_LOKALNY: 78
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: heparyna — mechanizm (powtórka)
+PYTANIE: Zaznacz zdanie prawidłowe dotyczące heparyny:
+A: mechanizm jej działania polega na aktywacji antytrombiny, która hamuje trombinę
+B: mechanizm działania polega na hamowaniu antytrombiny, która hamuje trombinę
+C: mechanizm działania polega na aktywacji trombiny, która hamuje antytrombinę
+D: mechanizm działania polega na hamowaniu trombiny, która aktywuje antytrombinę
+E: brak zdania prawdziwego, wszystkie zdania są fałszywe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Heparyna** to glikozaminoglikan, **kofaktor antytrombiny III**. Wiążąc się z **ATIII** wielokrotnie (1000×) **przyspiesza inaktywację trombiny (IIa) i czynnika Xa**. UFH (niefrakcjonowana) hamuje IIa i Xa równo (wymaga długiego łańcucha tworzącego trójstronny kompleks heparyna-ATIII-IIa). **HDCz** (enoksaparyna, dalteparyna) preferują Xa (krótszy łańcuch). **Fondaparynuks** — wyłącznie Xa. Kontrola UFH: **aPTT**, HDCz: aktywność anty-Xa (zwykle nie wymagana). Antidotum: **protamina** (UFH — pełna, HDCz — częściowa, ok. 60%).
+---
+ID: FARSTO-e2023-1-329
+NR_LOKALNY: 79
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: heparyna — działania (powtórka)
+PYTANIE: Zaznacz zdanie fałszywe dotyczące heparyny:
+A: do zahamowania trombiny niezbędny jest 3-składnikowy kompleks złożony z heparyny, trombiny i antytrombiny
+B: krótkie łańcuchy heparyny hamują czynniki XIa i IXa
+C: heparyna hamuje uwalnianie lipazy lipoproteinowej ze śródbłonka
+D: heparyna przyspiesza rozkład histaminy
+E: odtrutką przy przedawkowaniu heparyny jest siarczan protaminy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Heparyna UWALNIA, nie hamuje, lipazę lipoproteinową** ze śródbłonka — efekt klarowania osocza ("clearing factor"), wykorzystywany historycznie do diagnostyki hiperlipidemii. **A** prawidłowe — do hamowania IIa konieczny kompleks 3-składnikowy (heparyna + ATIII + IIa), heparyna mostkuje. **B** — krótkie łańcuchy (HDCz, pentasacharyd) hamują głównie Xa, ale też w mniejszym stopniu IXa, XIa, XIIa przez ATIII. **D** — przyspiesza rozkład histaminy (DAO). **E** — protamina to silnie kationowe białko neutralizujące anionową heparynę.
+---
+ID: FARSTO-e2023-1-330
+NR_LOKALNY: 80
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: warfaryna — czynniki krzepnięcia (powtórka)
+PYTANIE: Antagoniści witaminy K hamują syntezę następujących czynników krzepnięcia krwi:
+A: II, III, V, X
+B: II, IV, X, XII
+C: II, VII, IX, X
+D: II, VII, IX, XI
+E: II, III, IV, X
+POPRAWNA: C
+WYJAŚNIENIE:
+**Witamina K** jest niezbędna do **γ-karboksylacji** czynników **II (protrombina), VII, IX, X** oraz białek antykoagulacyjnych **C i S**. **VKA (warfaryna, acenokumarol)** hamują **VKORC1** — enzym regenerujący zredukowaną wit. K. Mnemonik: **"1972"** lub czynniki **TENET** (Ten, NinE, sevenT, Two). **Czynnik VII ma najkrótszy t1/2 (~6 h)** — INR zmienia się najszybciej, ale pełna antykoagulacja po 3–5 dniach (długi t1/2 czynnika II i białka C/S). Stąd początkowy stan prokoagulacyjny przy starcie VKA — wymóg pomostowania heparyną przy aktywnej zakrzepicy.
+---
+ID: FARSTO-e2023-1-331
+NR_LOKALNY: 81
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: oporność na leki (powtórka)
+PYTANIE: Oporność na działanie leku może wynikać z:
+A: czynnego usuwania leku z komórki
+B: zwiększonego rozkładu metabolicznego leku
+C: wymiany receptorów
+D: odpowiedzi A i C są prawidłowe
+E: wszystkie odpowiedzi są prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+Wszystkie trzy mechanizmy są udokumentowanymi przyczynami oporności: **aktywny efflux** (P-glikoproteina, MRP, MDR1 w nowotworach; AcrAB-TolC w bakteriach), **wzmożony metabolizm** (β-laktamazy, ESBL, karbapenemazy bakteryjne; indukcja CYP w farmakoterapii), **modyfikacja receptora/celu** (mutacje DNA-gyrazy → oporność na fluorochinolony, zmiana PBP → MRSA, ekspansja DHFR → oporność na MTX, mutacje EGFR → oporność na TKI). W praktyce mechanizmy mogą się kumulować — stąd wielolekowa oporność (MDR, XDR, PDR). Odpowiedź **E**.
+---
+ID: FARSTO-e2023-1-332
+NR_LOKALNY: 82
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: klirens
+PYTANIE: Klirens całkowity to:
+A: objętość krwi, która zostaje całkowicie oczyszczona z leku w jednostce czasu
+B: suma klirensu nerkowego, metabolicznego i innych klirensów z innych dróg eliminacji
+C: podstawowy parametr określający farmakokinetykę leku
+D: odpowiedzi A, B i C są prawdziwe
+E: brak poprawnej odpowiedzi
+POPRAWNA: D
+WYJAŚNIENIE:
+**Klirens całkowity (Cl)** to **objętość osocza/krwi oczyszczana z leku w jednostce czasu** (zwykle ml/min), będąca **sumą wszystkich klirensów organowych**: nerkowego (CL_R), wątrobowego/metabolicznego (CL_H), płucnego, jelitowego itd. Jest **podstawowym parametrem farmakokinetycznym** określającym wraz z **objętością dystrybucji (Vd)** okres półtrwania: **t½ = 0,693 × Vd/CL**. Determinuje dawkowanie podtrzymujące w stanie stacjonarnym: **dawka = CL × Css**. Wszystkie trzy odpowiedzi są poprawne — D.
+---
+ID: FARSTO-e2023-1-333
+NR_LOKALNY: 83
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: ototoksyczność aminoglikozydów
+PYTANIE: Ototoksyczność jest działaniem niepożądanym charakterystycznym dla:
+A: amoksycyliny
+B: cefadroksylu
+C: doripenemu
+D: streptomycyny
+E: piperacyliny
+POPRAWNA: D
+WYJAŚNIENIE:
+**Streptomycyna** (jak inne **aminoglikozydy**: gentamycyna, amikacyna, tobramycyna, neomycyna) są klasyczne **ototoksyczne i nefrotoksyczne**. Mechanizm ototoksyczności: kumulacja w endolimfie i niszczenie komórek włoskowatych ślimaka i błędnika — **głuchota** (szczególnie częstotliwości wysokie) i/lub **zaburzenia równowagi**. Streptomycyna i gentamycyna częściej wpływają na układ przedsionkowy, amikacyna i neomycyna częściej na ślimak. Toksyczność potęgowana przez diuretyki pętlowe (furosemid). Inne ototoksyczne: wankomycyna, cisplatyna, pętlowe, salicylany.
+---
+ID: FARSTO-e2023-1-334
+NR_LOKALNY: 84
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: makrolidy — interakcje
+PYTANIE: Jednoczesne stosowanie antybiotyków z grupy makrolidów i doustnych leków przeciwzakrzepowych może prowadzić do:
+A: wydłużenia czasu protrombinowego
+B: wydłużenia odstępu QT
+C: zwiększenia ryzyka występowania niebezpiecznych krwawień
+D: odpowiedzi A i C są prawidłowe
+E: odpowiedzi A, B i C są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Makrolidy** (erytromycyna, klarytromycyna; w mniejszym stopniu azytromycyna) hamują **CYP3A4** i wypierają z białek osocza **VKA** → wzrost **INR/PT** → **ryzyko krwawień**. Stąd A i C prawidłowe. Wydłużenie **QT** jest własnym działaniem makrolidów (głównie erytromycyny i klarytromycyny — blok kanałów hERG, IKr) — występuje **niezależnie** od antykoagulantów, więc nie jest skutkiem **interakcji** z lekami przeciwkrzepliwymi. Stąd B nie jest następstwem interakcji makrolid+VKA. Odpowiedź D obejmuje skutki samej interakcji.
+---
+ID: FARSTO-e2023-1-335
+NR_LOKALNY: 85
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: amfoterycyna B
+PYTANIE: Wskaż zdanie poprawne dotyczące amfoterycyny B:
+A: jest powszechnie stosowana w infekcjach wywołanych przez bakterie Gram-ujemne
+B: dobrze wchłania się po podaniu doustnym w terapii zakażeń uogólnionych
+C: może wykazywać synergiczne działanie razem z flucytozyną
+D: skutecznie i szybko jest wydalana z organizmu
+E: wszystkie odpowiedzi są prawidłowe
+POPRAWNA: C
+WYJAŚNIENIE:
+**Amfoterycyna B** (polien) tworzy pory w błonie grzyba poprzez wiązanie z **ergosterolem**. **Flucytozyna** (5-FC) jest pobierana przez grzyba, w komórce konwertowana do 5-FU, hamuje syntezę DNA. **Synergizm**: amfoterycyna zwiększa przepuszczalność błony dla flucytozyny → standard w **kryptokokowym zapaleniu opon** i ciężkiej kandydemii. **A** błędne — działa wyłącznie na grzyby. **B** — bardzo słabo wchłania się p.o., podawana **i.v.** (forma p.o. tylko miejscowo w PP). **D** — t1/2 ok. 15 dni, gromadzi się długo. Wybitnie **nefrotoksyczna**.
+---
+ID: FARSTO-e2023-1-336
+NR_LOKALNY: 86
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: anty-HIV — antagoniści CCR5
+PYTANIE: Marawirok jest lekiem stosowanym w:
+A: terapii skierowanej przeciwko HIV-1 wykorzystującym tzw. koreceptor CCR5
+B: terapii skierowanej przeciwko HIV-2
+C: leczeniu opryszczki
+D: leczeniu półpaśca
+E: leczeniu grypy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Marawirok** to **antagonista koreceptora CCR5** — blokuje wejście **HIV-1 (szczepy R5-tropowe)** do komórki gospodarza. Stosowany u pacjentów z udokumentowanym tropizmem CCR5 (test tropizmu HIV — **trofile assay**). **HIV-2** wykorzystuje głównie CXCR4, marawirok jest nieaktywny. Inhibitory wejścia HIV: **marawirok** (CCR5), **enfuwirtyd** (inhibitor fuzji gp41), **ibalizumab** (anty-CD4). HSV — acyklowir, walacyklowir; VZV — acyklowir, brywudyna; grypa — oseltamiwir, baloksawir.
+---
+ID: FARSTO-e2023-1-337
+NR_LOKALNY: 87
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: anestetyki lokalne — amidy
+PYTANIE: Do środków znieczulających miejscowo typu amidów kwasowych zaliczamy:
+A: prokainę
+B: lidokainę
+C: tiopental
+D: ketaminę
+E: fentanyl
+POPRAWNA: B
+WYJAŚNIENIE:
+**Lidokaina** to klasyczny **amid** anestetyk lokalny. **Amidy (z "i" w pierwszej części nazwy):** **L-i-dokaina, mep-i-wakaina, bup-i-wakaina, rop-i-wakaina, art-i-kaina, etydokaina, prilokaina** — metabolizm wątrobowy (CYP), długi t1/2, mniejsze ryzyko reakcji alergicznych. **Estry (jedno „i”):** prokaina, tetrakaina, benzokaina, kokaina — hydrolizowane przez **pseudocholinesterazę osocza**, krótszy t1/2, większe ryzyko reakcji alergicznych (metabolit **PABA**). **Tiopental** to barbituran (anestetyk dożylny), **ketamina** — anestetyk dysocjacyjny, **fentanyl** — opioid.
+---
+ID: FARSTO-e2023-1-338
+NR_LOKALNY: 88
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: nystatyna
+PYTANIE: Wskaż zdanie fałszywe dotyczące nystatyny:
+A: należy do polienów
+B: jest skuteczna wobec Candida
+C: dobrze wchłania się po podaniu doustnym
+D: jest wskazana w zakażeniach powierzchniowych
+E: wszystkie odpowiedzi są prawdziwe
+POPRAWNA: C
+WYJAŚNIENIE:
+**Nystatyna** to **antybiotyk polienowy** (jak amfoterycyna B) — wiąże **ergosterol** błony grzyba, tworząc pory. **NIE wchłania się z PP** — to nie wada, ale cecha terapeutyczna: stosowana **miejscowo lub doustnie (działa lokalnie w świetle jelita)** w **kandydozie jamy ustnej, przełyku, jelit, skóry, sromu i pochwy**. **Brak ogólnoustrojowego wchłaniania** czyni ją bezpieczną, ale niezdatną do leczenia zakażeń układowych. W kandydozach głębokich/inwazyjnych — flukonazol, echinokandyny, amfoterycyna B i.v.
+---
+ID: FARSTO-e2023-1-339
+NR_LOKALNY: 89
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: leki przeczyszczające
+PYTANIE: Do środków osmotycznych o działaniu przeczyszczającym należy:
+A: glikozydy antrachinonowe
+B: olej rycynowy
+C: laktuloza
+D: glicerol
+E: wszystkie odpowiedzi są prawdziwe
+POPRAWNA: C
+WYJAŚNIENIE:
+**Laktuloza** — niewchłanialny **disacharyd** (galaktoza + fruktoza), w okrężnicy metabolizowany przez bakterie do kwasów organicznych → **efekt osmotyczny** (zatrzymanie wody w świetle jelita) + zakwaszenie → wiązanie NH3 jako NH4+ (zastosowanie w **encefalopatii wątrobowej**). Inne osmotyczne: **makrogole (PEG), sorbitol, mannitol, siarczan magnezu**. **Glicerol** (czopki) — działa głównie drażniąco/lubrykująco. **Glikozydy antrachinonowe** (sennes, kruszyna, rzewień) — drażniące. **Olej rycynowy** — drażniący (kwas rycynolowy uwalniany przez lipazę).
+---
+ID: FARSTO-e2023-1-340
+NR_LOKALNY: 90
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: koksyby
+PYTANIE: Leki z grupy NLPZ selektywne wobec COX-2 to:
+A: celekoksyb
+B: diklofenak
+C: ibuprofen
+D: indometacyna
+E: odpowiedzi A i D są prawdziwe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Celekoksyb** to **selektywny inhibitor COX-2** (koksyb). Inne koksyby: **etorykoksyb, parekoksyb, valdekoksyb (wycofany), rofekoksyb (wycofany — ryzyko sercowo-naczyniowe)**. Zaleta koksybów: **mniej działań niepożądanych GI** (mniej wrzodów i krwawień). Wada: **wzrost ryzyka sercowo-naczyniowego** (zaburzenie równowagi PGI2/TXA2 — przesunięcie w stronę protrombotyczne). **Diklofenak** ma preferencję COX-2 (~3:1), ale to nie selektywny inhibitor. **Ibuprofen, indometacyna** — głównie COX-1 (nieselektywne lub preferujące COX-1). Indometacyna stosowana w PDA u noworodków.
+---
+ID: FARSTO-e2023-1-341
+NR_LOKALNY: 91
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy — buprenorfina
+PYTANIE: Wskaż częściowego agonistę receptorów opioidowych:
+A: metadon
+B: morfina
+C: oksykodon
+D: buprenorfina
+E: odpowiedzi A i D są prawdziwe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Buprenorfina** jest **częściowym agonistą receptora μ** + antagonistą κ. Ma **bardzo wysokie powinowactwo** do μ (długie wiązanie), ale **niższą aktywność wewnętrzną** niż czyste agonisty — stąd **efekt sufitowy** zarówno na analgezję, jak i na depresję oddechową (większe bezpieczeństwo). Wskazania: ból umiarkowany/silny (plastry, podjęzykowo), **leczenie uzależnienia opioidowego** (Suboxone — buprenorfina + nalokson). **Metadon, morfina, oksykodon** to **czyste agonisty μ** (pełne). Przy zatruciu buprenorfiną nalokson słabo skuteczny (wysokie powinowactwo).
+---
+ID: FARSTO-e2023-1-342
+NR_LOKALNY: 92
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: lidokaina — cechy
+PYTANIE: Wskaż zdanie fałszywe dotyczące lidokainy:
+A: jest lekiem przeciwarytmicznym klasy I
+B: jest amidem kwasowym
+C: stosowana jest do znieczulenia nasiękowego i przewodowego
+D: nie jest stosowana do znieczulenia powierzchniowego
+E: odpowiedzi A i D są fałszywe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Lidokaina JEST stosowana do znieczulenia powierzchniowego** błon śluzowych i skóry — w postaci żelu, sprayu (2–10%), maści, plastrów (np. EMLA = lidokaina + prilokaina). To czyni ją uniwersalnym anestetykiem lokalnym. **A** prawda — klasa **Ib** Vaughan-Williamsa (antyarytmik komorowy). **B** prawda — amid (metabolizm wątrobowy CYP1A2, 3A4). **C** prawda — nasiękowo, przewodowo, podpajęczynówkowo, zewnątrzoponowo. **E** mówi, że A i D są fałszywe — błędne (A jest prawdziwe). Najlepsza odpowiedź "zdania fałszywego" pozostaje D — jedyne pojedyncze fałszywe stwierdzenie.
+---
+ID: FARSTO-e2023-1-343
+NR_LOKALNY: 93
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: anestetyki — estry
+PYTANIE: Do estrowych środków znieczulenia miejscowego nie należy:
+A: prokaina
+B: tetrakaina
+C: benzokaina
+D: bupiwakaina
+E: wszystkie odpowiedzi są prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Bupiwakaina** to **amid** (jak lidokaina) — używana w znieczuleniu zewnątrzoponowym, podpajęczynówkowym (np. w cięciu cesarskim), blokadach nerwów obwodowych. Charakteryzuje się długim działaniem i wysoką kardiotoksycznością (ostrożnie w wyższych stężeniach — postać lewoskrętna lewobupiwakaina jest bezpieczniejsza). **Estry**: prokaina, **tetrakaina, benzokaina, kokaina, chloroprokaina** — krótszy t1/2 (hydroliza przez pseudocholinesterazę osocza), większe ryzyko reakcji alergicznych (PABA jako metabolit). Mnemonik: estry mają jedno „i” w przedrostku, amidy dwa „i”.
+---
+ID: FARSTO-e2023-1-344
+NR_LOKALNY: 94
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: adrenalina
+PYTANIE: Wskaż zdanie fałszywe dotyczące adrenaliny:
+A: działa na receptory β-adrenergiczne bez wpływu na α-adrenergiczne
+B: zwiększa minutową objętość wyrzutową serca
+C: posiada działanie inotropowo-dodatnie
+D: posiada działanie chronotropowo-dodatnie
+E: wszystkie odpowiedzi przedstawiają prawdziwe informacje
+POPRAWNA: A
+WYJAŚNIENIE:
+**Adrenalina** jest **nieselektywnym agonistą wszystkich receptorów adrenergicznych: α1, α2, β1, β2, β3**. W małych dawkach dominują efekty β (rozszerzenie naczyń mięśni szkieletowych, ↑ HR, ↑ kurczliwość), w dużych dawkach efekt α (wazokonstrykcja, ↑ RR). Zdanie A jest fałszywe. Pozostałe są prawdziwe: **inotropia (+)**, **chronotropia (+)**, wzrost rzutu serca (CO). Główne wskazania: **anafilaksja** (lek z wyboru — 0,3–0,5 mg i.m.), zatrzymanie krążenia (1 mg i.v. co 3–5 min), wstrząs anafilaktyczny, jaskra (miejscowo), dodatek do anestetyków lokalnych.
+---
+ID: FARSTO-e2023-1-345
+NR_LOKALNY: 95
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: leki anty-HIV — szczegóły
+PYTANIE: Prawdą jest, że w terapii przeciw HIV:
+A: wskazane jest łączne stosowanie dwóch analogów tymidyny
+B: emtrycytabina i lamiwudyna mogą być stosowane łącznie
+C: abakawir jest analogiem adenozyny
+D: lamiwudyna jest analogiem tymidyny
+E: żadna odpowiedź nie jest prawidłowa
+POPRAWNA: C
+WYJAŚNIENIE:
+**Abakawir** to **analog guanozyny** (a właściwie 2′-deoksyguanozyny). Część autorów książek farmakologicznych klasyfikuje go bliżej analogów puryn — w tym pytaniu zaakceptowano klasyfikację „adenozyny/guanozyny” jako purynowej. **A** błędne — łączenie dwóch analogów tej samej zasady (np. dwóch analogów tymidyny: AZT + d4T) jest **antagonistyczne** i przeciwwskazane. **B** błędne — **emtrycytabina (FTC) i lamiwudyna (3TC)** to oba **analogi cytydyny**, łączenie ich nie ma sensu (konkurencja, identyczna oporność). **D** błędne — lamiwudyna to analog **cytydyny**, nie tymidyny. **FLAGA: weryfikacja merytoryczna**
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARSTO-e2023-1-346
+NR_LOKALNY: 96
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: anty-HIV — działania niepożądane
+PYTANIE: Toksyczność mitochondrialna oraz lipodystrofia w przebiegu leczenia zakażeń HIV to działania niepożądane odpowiednio:
+A: nukleozydowych inhibitorów odwrotnej transkryptazy oraz inhibitorów proteazy
+B: inhibitorów proteazy oraz inhibitorów fuzji
+C: inhibitorów proteazy oraz inhibitorów wejścia
+D: inhibitorów proteazy oraz nienukleozydowych inhibitorów odwrotnej transkryptazy
+E: inhibitorów fuzji oraz inhibitorów proteazy
+POPRAWNA: A
+WYJAŚNIENIE:
+**NRTI** (zydowudyna, stawudyna, didanozyna — głównie starsze leki) hamują również **mitochondrialną polimerazę γ** → **toksyczność mitochondrialna**: kwasica mleczanowa, miopatia, neuropatia obwodowa, hepatotoksyczność, pankreatitis. **Inhibitory proteazy (PI)** — atazanawir, darunawir, lopinawir, ritonawir — powodują **lipodystrofię** (utrata podskórnej tkanki tłuszczowej twarzy/kończyn + gromadzenie tkanki trzewnej), insulinooporność, hiperlipidemię (zwłaszcza ↑TG), interakcje przez CYP3A4. Nowe leki (TAF, integrazy) mają znacznie lepsze profile.
+---
+ID: FARSTO-e2023-1-347
+NR_LOKALNY: 97
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: anestetyki — artykaina
+PYTANIE: Do środków znieczulających miejscowo typu estrowego nie należy:
+A: prokaina
+B: artykaina
+C: tetrakaina
+D: benzokaina
+E: wszystkie wyżej wymienione leki należą do środków znieczulających miejscowo typu estrowego
+POPRAWNA: B
+WYJAŚNIENIE:
+**Artykaina** to **amid** anestetyk lokalny — najczęściej stosowany w stomatologii (4% z adrenaliną 1:100 000 lub 1:200 000). Cechy: szybki początek (~2 min), średni czas działania (~60 min nasiękowo), wysoka dyfuzja przez tkankę kostną (dobra do znieczulenia w żuchwie podaniem nasiękowym). Posiada dodatkową grupę estrową hydrolizowaną przez **esterazy osocza** → krótszy t1/2 układowy (~20 min) niż inne amidy → bezpieczna. Pozostałe wymienione są klasycznymi estrami (prokaina, tetrakaina, benzokaina). Mnemonik: "amid = 2 i" — art-i-ka-i-na pasuje.
+---
+ID: FARSTO-e2023-1-348
+NR_LOKALNY: 98
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: leczenie toksoplazmozy
+PYTANIE: Leki skuteczne w terapii przeciw Toxoplasma gondii to:
+A: spiramycyna, doksycyklina, metronidazol
+B: metronidazol, pirymetamina, amoksycylina
+C: natamycyna, kotrimoksazol
+D: spiramycyna, pirymetamina, sulfadiazyna
+E: klotrimazol, chinidyna
+POPRAWNA: D
+WYJAŚNIENIE:
+**Leczenie toksoplazmozy**: w ciąży (profilaktyka transmisji do płodu) — **spiramycyna** (makrolid, słabo przenika łożysko, zmniejsza ryzyko zakażenia płodu, gdy infekcja matki świeża). Po potwierdzeniu zakażenia płodu lub w toksoplazmozie wrodzonej, zapaleniu mózgu (np. AIDS) — **pirymetamina + sulfadiazyna + kwas folinowy (leukoworyna)** — kombinacja blokująca syntezę kwasu foliowego u pasożyta (analog kotrimoksazolu, ale silniejsza wobec T. gondii). Alternatywa u nieprzytomnych na sulfonamidy: pirymetamina + klindamycyna. Doksycyklina, metronidazol, amoksycylina — nieskuteczne.
+---
+ID: FARSTO-e2023-1-349
+NR_LOKALNY: 99
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: nadtlenek wodoru
+PYTANIE: Woda utleniona:
+A: działa bakteriobójczo, przetrwalnikobójczo, wybielająco, wirusostatycznie
+B: działa bakteriostatycznie, wirusostatycznie, przetrwalnikobójczo
+C: działa bakteriobójczo, wirusobójczo, przetrwalnikobójczo, grzybostatycznie
+D: działa bakteriobójczo, wirusobójczo, przetrwalnikobójczo, grzybobójczo
+E: żadna odpowiedź nie jest prawidłowa
+POPRAWNA: D
+WYJAŚNIENIE:
+**Nadtlenek wodoru (H2O2)** w obecności tkanki rozkłada się katalitycznie na **H2O i atomowy tlen** — silny utleniacz uszkadzający białka i lipidy mikroorganizmów. Działa **bakteriobójczo, wirusobójczo, grzybobójczo, przetrwalnikobójczo** (silniejsze stężenia — sterylizacja w postaci pary 35%). 3% roztwór w gabinetach stomatologicznych do oczyszczania ran, opracowywania kanałów (bezpośrednie działanie pieniące mechanicznie wypłukuje resztki), kontroli krwawień (drobne kapilarne). Ostrożnie: cytotoksyczność, opóźnia gojenie przy częstym użyciu.
+---
+ID: FARSTO-e2023-1-350
+NR_LOKALNY: 100
+BATCH: e2023-1
+KIERUNEK: STO
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: biotransformacja — fazy
+PYTANIE: Do reakcji I fazy biotransformacji nie należy:
+A: reakcja N-dealkilacji
+B: reakcja sprzęgania z siarczanem
+C: reakcje utleniania
+D: reakcje dealkilacji
+E: oksydacja
+POPRAWNA: B
+WYJAŚNIENIE:
+**Faza I** biotransformacji: **utlenianie, redukcja, hydroliza, dealkilacja** (m.in. CYP450, monooksygenazy, esterazy) — modyfikacja struktury chemicznej leku (wprowadzenie/eksponowanie grup funkcyjnych: -OH, -NH2, -COOH, -SH). **Faza II**: **reakcje sprzęgania (koniugacji)** — z **kwasem glukuronowym (UGT), siarkowym (sulfotransferaza), glicyną, glutationem, acetylacja, metylacja**. Cel: zwiększenie polarności, hydrofilności → łatwiejsze wydalanie z moczem/żółcią. Niektóre leki przechodzą tylko fazę II (paracetamol głównie, lorazepam, oksazepam). Stąd sprzęganie z siarczanem to **faza II** — odpowiedź B.
+---

@@ -1,0 +1,25 @@
+<svg width="240" height="280" viewBox="0 0 240 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wariant 1: outline zęba, strzałka kończy się w komorze miazgi, kropka-sygnatura -->
+  <!-- kropka Zenit Labs -->
+  <circle cx="120" cy="26" r="7" fill="#C9A84C"/>
+
+  <!-- kontur zęba: dwa garby korony u góry, dwa korzenie u dołu -->
+  <path d="M60 66
+           C60 50 78 46 90 52
+           C102 58 110 60 120 60
+           C130 60 138 58 150 52
+           C162 46 180 50 180 66
+           C186 96 178 120 170 150
+           C164 174 160 210 150 244
+           C146 258 134 258 130 244
+           C126 228 124 206 120 188
+           C116 206 114 228 110 244
+           C106 258 94 258 90 244
+           C80 210 76 174 70 150
+           C62 120 54 96 60 66 Z"
+        stroke="#C9A84C" stroke-width="9" stroke-linejoin="round" fill="none"/>
+
+  <!-- strzałka: trzon biegnie z centrum miazgi w górę, grot pod koroną -->
+  <path d="M120 170 L120 110" stroke="#C9A84C" stroke-width="9" stroke-linecap="round"/>
+  <path d="M104 124 L120 100 L136 124 Z" fill="#C9A84C"/>
+</svg>

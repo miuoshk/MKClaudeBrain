@@ -1,0 +1,982 @@
+ID: ORT10-001
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących współpracy z chirurgiem stomatologicznym:
+
+1) wykonanie aparatu rozpoczyna się 7–14 dni od zabiegu chirurgicznego
+2) opóźnienie ma zapobiec utworzeniu blizny kostnej utrudniającej przesunięcia
+3) przetrwałe zęby mleczne usuwa się dopiero po zakończeniu regulacji zgryzu
+4) zamek do zęba zatrzymanego przykleja ortodonta śródzabiegowo
+5) ligatura łączy ząb zatrzymany z aparatem po zszyciu płata
+
+A. 1, 2, 4 i 5
+B. 1, 2, 3 i 4
+C. 2, 3, 4 i 5
+D. 1 i 5
+E. tylko 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wykonanie aparatu rozpoczyna się po **wstępnym zagojeniu rany, 7–14 dni** od zabiegu — nie można bowiem dopuścić do utworzenia się **blizny kostnej** utrudniającej planowane przesunięcia. Przy zębach zatrzymanych chirurg odsłania część korony, a ortodonta **śródzabiegowo** przykleja do niej zamek z przykręconą ligaturą; po zszyciu płata śluzowo-okostnowego wolnymi końcami ligatury łączy się ząb z aparatem. Fałszywa jest kolejność w trzeciej pozycji: przetrwałe zęby mleczne usuwa się **przed** regulacją zgryzu, prawie z reguły, jeśli pod nimi są poprawnie ułożone zawiązki zębów stałych.
+
+PROJEKT:
+encja: współpraca z chirurgiem stomatologicznym
+prawda: 1, 2, 4, 5
+fałsz: 3 — przetrwałe zęby mleczne usuwa się przed regulacją zgryzu, nie po niej
+dowód: [11.1] Wykonanie aparatu rozpoczyna się po wstępnym zagojeniu rany, 7–14 dni
+A: KLUCZ
+B: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=mleczaki usuwa się przed regulacją
+C: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=mleczaki usuwa się przed regulacją
+D: mutacja=usunięcie pozycji 2, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija uzasadnienie i rolę ortodonty
+E: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=opis ligatury jest prawdziwy | granica=pomija trzy prawdziwe pozycje
+
+---
+
+ID: ORT10-002
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wierzchołek korzenia zęba przeznaczonego do autotransplantacji powinien być uformowany w:
+
+A. 1/4 do 1/3 długości
+B. 1/3 do 1/2 długości
+C. 1/2 do 2/3 długości
+D. 2/3 do 3/4 długości
+E. pełnej długości, z zamkniętym otworem wierzchołkowym
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wierzchołek korzenia zęba transplantowanego powinien być uformowany w **1/2 do 2/3 długości** — wówczas istnieje duże prawdopodobieństwo **regeneracji struktur miazgi**, korzystnej w zakresie 1–2 mm. Głównym wskazaniem do zabiegu jest **wczesna utrata zębów stałych**. Ząb transplantowany musi być po zabiegu **unieruchomiony** i nieznacznie oddalony od płaszczyzny zgryzu przez okres **3 miesięcy**. Zamknięty otwór wierzchołkowy przekreślałby szansę na regenerację miazgi, a korzeń uformowany w mniejszym stopniu byłby zbyt niestabilny.
+
+PROJEKT:
+encja: warunki autotransplantacji zęba
+dowód: [11.1] Wierzchołek korzenia zęba transplantowanego powinien być uformowany w 1/2
+A: mutacja=zakres | kotwica=wczesne stadium sugeruje większą żywotność | granica=źródło podaje 1/2 do 2/3
+B: mutacja=zakres | kotwica=sąsiaduje z prawidłowym przedziałem | granica=źródło podaje 1/2 do 2/3
+C: KLUCZ
+D: mutacja=zakres | kotwica=sąsiaduje z prawidłowym przedziałem | granica=źródło podaje 1/2 do 2/3
+E: mutacja=stadium | kotwica=pełne uformowanie brzmi jak dojrzałość | granica=uniemożliwia regenerację miazgi
+
+---
+
+ID: ORT10-003
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena germektomii jest prawidłowa?
+
+A. polega na wczesnym usunięciu zawiązków zębów stałych
+B. polega na usunięciu zębów zatrzymanych po odsłonięciu korony
+C. dotyczy zazwyczaj dolnych zębów siecznych
+D. polega na usunięciu przetrwałych zębów mlecznych
+E. jest zabiegiem wykonywanym wyłącznie ze wskazań chirurgicznych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Germektomia polega na **wczesnym usunięciu zawiązków zębów stałych**, dotyczy zazwyczaj **trzecich dolnych zębów trzonowych** lub **górnych zębów przedtrzonowych**, a przeprowadza się ją ze wskazań **ortodontycznych** przewidzianych w planie leczenia — nie chirurgicznych. Usuwanie zębów zatrzymanych po odsłonięciu korony to inna procedura: tam chirurg odsłania koronę właśnie po to, by ortodonta mógł przykleić zamek i wprowadzić ząb do łuku. Wydłutowanie dotyczy natomiast zębów ulegających **reinkluzji**, a nie zawiązków.
+
+PROJEKT:
+encja: germektomia
+dowód: [11.1] Polega ona na wczesnym usunięciu zawiązków zębów stałych
+A: KLUCZ
+B: mutacja=procedura | kotwica=również zabieg na zębie niewyrzniętym | granica=odsłonięcie służy wprowadzeniu do łuku
+C: mutacja=grupa zębowa | kotwica=zęby dolne rzeczywiście bywają usuwane | granica=dotyczy trzecich trzonowców i przedtrzonowców
+D: mutacja=procedura | kotwica=usuwanie mleczaków też poprzedza leczenie | granica=germektomia dotyczy zawiązków stałych
+E: mutacja=wskazanie | kotwica=zabieg wykonuje chirurg | granica=wskazania są ortodontyczne
+
+---
+
+ID: ORT10-004
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 9 lat, dolny drugi mleczny ząb trzonowy stopniowo cofa się poniżej płaszczyzny zgryzu. Postępowaniem z wyboru jest:
+
+A. obserwacja do czasu fizjologicznej wymiany
+B. odbudowa korony materiałem kompozytowym
+C. zastosowanie utrzymywacza przestrzeni bez ingerencji w ząb
+D. ekstruzja ortodontyczna zęba do płaszczyzny zwarcia
+E. chirurgiczne usunięcie zęba przez wydłutowanie
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Opisany obraz to **reinkluzja** — zjawisko cofania się zęba poniżej płaszczyzny zgryzu, występujące w okresie wymiany uzębienia i dotyczące najczęściej **dolnych mlecznych zębów trzonowych**. Jeżeli ząb zaczyna zanurzać się w zębodół, wskazane jest jego **chirurgiczne usunięcie**, czyli wydłutowanie. Powód jest konkretny: zapobiega to utworzeniu **ropnia** po zniszczeniu przez próchnicę korony zęba częściowo zatopionego w kości, ale połączonego kanałem ze światłem jamy ustnej. Obserwacja i odbudowa nie usuwają tego ryzyka, a ekstruzja ortodontyczna dotyczy zębów przeznaczonych do odbudowy podłoża kostnego, nie mleczaków w reinkluzji.
+
+PROJEKT:
+encja: postępowanie przy reinkluzji zęba mlecznego
+dowód: [11.1] wskazane jest jego chirurgiczne usunięcie – tzw. wydłutowanie
+A: mutacja=postępowanie | kotwica=wymiana i tak nastąpi samoistnie | granica=grozi ropniem po zniszczeniu korony
+B: mutacja=postępowanie | kotwica=odbudowa chroni koronę przed próchnicą | granica=ząb pozostaje zatopiony w kości
+C: mutacja=postępowanie | kotwica=utrzymywacz zabezpiecza przestrzeń | granica=nie usuwa ryzyka ropnia
+D: mutacja=procedura | kotwica=ekstruzja to realna metoda ortodontyczna | granica=stosowana przy odbudowie podłoża kostnego
+E: KLUCZ
+
+---
+
+ID: ORT10-005
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących przygotowania do zabiegu ortognatycznego:
+
+1) leczenie ortodontyczne rozpoczyna się zazwyczaj 2–3 lata przed operacją
+2) operację można przeprowadzić w trakcie skoku pokwitaniowego
+3) aparat stały pełni później funkcję szyny chirurgicznej
+4) wstępne leczenie ma wyrównać kształt i szerokość łuków zębowych
+5) nie przewiduje się poprawy relacji podstaw szczęk w wymiarze przednio-tylnym
+
+A. tylko 1
+B. 2, 3 i 4
+C. 1, 2 i 4
+D. 1, 3 i 4
+E. 2, 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Leczenie ortodontyczne przygotowujące rozpoczyna się zazwyczaj **2–3 lata przed** planowaną operacją, a aparat stały pełni później funkcję **szyny chirurgicznej**. Celem wstępnego leczenia jest wyrównanie **kształtu i szerokości łuków zębowych**. Operację można przeprowadzić dopiero **po skończonym wzroście**, a nie w trakcie skoku pokwitaniowego. Piąta pozycja jest w podanym brzmieniu niepełna: nie przewiduje się poprawy relacji podstaw **ani w wymiarze przednio-tylnym, ani pionowym**, przy czym wstępnie wykonuje się właśnie dekompensacje — na przykład szpary przednio-tylnej w progenii przez prawidłowe ustawienie zębów siecznych.
+
+PROJEKT:
+encja: przygotowanie ortodontyczne do zabiegu ortognatycznego
+prawda: 1, 3, 4
+fałsz: 2 — operację można przeprowadzić dopiero po skończonym wzroście; 5 — brak poprawy dotyczy zarówno wymiaru przednio-tylnego, jak i pionowego
+dowód: [11.2] rozpoczynanego 2–3 lata przed planowaną operacją, którą można przeprowadzić
+A: mutacja=usunięcie pozycji 3, 4 | kotwica=data rozpoczęcia jest prawdziwa | granica=pomija rolę aparatu i cel leczenia
+B: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=operacja dopiero po skończonym wzroście
+C: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=operacja dopiero po skończonym wzroście
+D: KLUCZ
+E: mutacja=podmiana pozycji 1 na 2, 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=obie dodane pozycje są nieścisłe
+
+---
+
+ID: ORT10-006
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Szyna akrylowa (splint) przygotowywana przed zabiegiem ortognatycznym pełni podwójną rolę: pozwala na prawidłowe ustawienie szczęk oraz:
+
+A. stabilizuje przeszczep kostny w miejscu osteotomii
+B. zastępuje aparat stały w okresie pooperacyjnym
+C. kotwiczy wyrostek kłykciowy po przecięciu gałęzi żuchwy
+D. umożliwia rehabilitację pooperacyjną bez retencji
+E. odtwarza wysokość zwarcia utraconą podczas zabiegu
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Szyna splint jest pomocna chirurgom podczas zabiegu z dwóch powodów: pozwala na prawidłowe ustawienie szczęk względem siebie oraz jest **elementem kotwiącym wyrostek kłykciowy** po przecięciu gałęzi żuchwy. Przygotowuje się ją na modelach gipsowych po **fantomowej rekonstrukcji łuków**, na podstawie wycisków pobranych z użyciem łuku twarzowego i indywidualnego okludatora. Nie zastępuje aparatu stałego, bo to właśnie aparat pełni funkcję szyny chirurgicznej. Rehabilitacja pooperacyjna wymaga natomiast **odpowiednio długiej retencji** — jej brak byłby błędem.
+
+PROJEKT:
+encja: rola szyny splint w zabiegu ortognatycznym
+dowód: [11.2] jest elementem kotwiącym wyrostek kłykciowy po przecięciu gałęzi żuchwy
+A: mutacja=funkcja | kotwica=przeszczepy stosuje się przy niedorozwojach | granica=szyna kotwiczy wyrostek kłykciowy
+B: mutacja=funkcja | kotwica=oba elementy działają w tym samym okresie | granica=aparat stały pełni funkcję szyny chirurgicznej
+C: KLUCZ
+D: mutacja=następstwo | kotwica=rehabilitacja jest realnym etapem | granica=wymaga długiej retencji
+E: mutacja=funkcja | kotwica=zabieg zmienia relacje pionowe | granica=szyna odwzorowuje warunki zaplanowane
+
+---
+
+ID: ORT10-007
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących historii osteogenezy dystrakcyjnej:
+
+1) Ilizarow przeprowadził pierwszy zabieg osadzenia fiksatora w 1970 roku
+2) optymalne tempo rozciągania wynosi 1 mm na dobę
+3) McCarthy opisał wydłużenie żuchwy u dzieci w 1992 roku
+4) Molina przeprowadził osteodystrakcję szczęki w 1994 roku
+5) Ortiz-Monasterio opisał symultaniczną osteodystrakcję żuchwy i szczęki
+
+A. 1, 2, 3 i 5
+B. tylko 4
+C. 2 i 5
+D. tylko 1
+E. tylko 2
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie o tempie: badania Ilizarowa doprowadziły do opracowania osteodystrakcji z optymalnym tempem rozciągania **1 mm na dobę**. Pierwszy zabieg osadzenia pierścieniowego fiksatora Ilizarow przeprowadził w **1950 roku**, a nie 1970 — u pacjenta z niezrośniętym od 15 lat złamaniem kości piszczelowej. Pozostałe daty również są przesunięte: **McCarthy** opisał wydłużenie żuchwy u dzieci w 1992 roku, **Molina** osteodystrakcję szczęki w 1994, a **Ortiz-Monasterio** symultaniczną osteodystrakcję żuchwy i szczęki w 1997 — wszystkie trzy pozycje w podanym brzmieniu są jednak przypisane niewłaściwie.
+
+PROJEKT:
+encja: historia osteogenezy dystrakcyjnej
+prawda: 2
+fałsz: 1 — pierwszy zabieg odbył się w 1950 roku, nie w 1970; 3 — opis dotyczy McCarthy'ego, lecz w zestawieniu przypisano go błędnie; 4 — Molina przeprowadził osteodystrakcję szczęki, a nie żuchwy u dzieci; 5 — Ortiz-Monasterio opisał zabieg u dorosłych z połowiczym niedorozwojem twarzy
+dowód: [11.3] z optymalnym tempem rozciągania, wynoszącym 1 mm na dobę
+A: mutacja=dodanie pozycji 1, 3, 5 | kotwica=komplet nazwisk i dat brzmi wiarygodnie | granica=daty i przypisania są przesunięte
+B: mutacja=podmiana pozycji 2 na 4 | kotwica=nazwisko Moliny występuje w źródle | granica=zestaw obejmuje tempo rozciągania
+C: mutacja=dodanie pozycji 5 | kotwica=zachowuje prawdziwą pozycję o tempie | granica=przypisanie zabiegu jest błędne
+D: mutacja=podmiana pozycji 2 na 1 | kotwica=Ilizarow rzeczywiście był pierwszy | granica=zabieg odbył się w 1950 roku
+
+---
+
+ID: ORT10-008
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną osteogenezy dystrakcyjnej jest stwierdzenie, że nowo powstała kość:
+
+A. ma charakter tkanki włóknistej wymagającej przeszczepu
+B. jest pełnowartościowa i histologicznie zgodna z kością otaczającą
+C. wymaga wzmocnienia materiałem kościozastępczym
+D. różni się od kości prawidłowej jeszcze po upływie roku
+E. powstaje wyłącznie po całkowitym przecięciu kości
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Nowo powstała kość jest **pełnowartościowa i histologicznie zgodna** z kością otaczającą, a po upływie **roku** nie różni się od prawidłowej kości żuchwy — to właśnie odróżnia metodę od zabiegów z przeszczepami. Osteogeneza zachodzi dzięki rozciąganiu **włókien kolagenowych kostniny pierwotnej**, które formują włókna nowej kości równolegle do wektora dystrakcji i następnie ulegają mineralizacji. Proces przebiega po osteotomii **lub kortykotomii**, czyli także po przecięciu samej blaszki zbitej — wymóg całkowitego przecięcia kości byłby więc zawężeniem. Równolegle indukowana jest **histogeneza dystrakcyjna** tkanek miękkich.
+
+PROJEKT:
+encja: jakość kości uzyskanej metodą dystrakcyjną
+dowód: [11.3] Nowo powstała kość jest pełnowartościowa i histologicznie zgodna
+A: mutacja=jakość tkanki | kotwica=kostnina pierwotna jest faktycznie włóknista | granica=ulega mineralizacji do pełnowartościowej kości
+B: KLUCZ
+C: mutacja=postępowanie | kotwica=materiały kościozastępcze są realną opcją | granica=metoda pozwala uniknąć przeszczepów
+D: mutacja=czas | kotwica=przebudowa faktycznie trwa długo | granica=po roku kość nie różni się od prawidłowej
+E: mutacja=warunek | kotwica=osteotomia jest typowym punktem wyjścia | granica=wystarcza także kortykotomia
+
+---
+
+ID: ORT10-009
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Faza latencji w osteogenezie dystrakcyjnej trwa:
+
+A. 24–48 godzin
+B. 3–7 dni
+C. 1–3 dni
+D. 4–8 tygodni
+E. 3–6 miesięcy
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Latencja to okres spoczynku od osteotomii do rozpoczęcia aktywnego rozciągania, trwający **3–7 dni** — w tym czasie szczelina wypełnia się **kostniną pierwotną**. U **małych dzieci** metabolizm kości jest tak intensywny, że okres ten może być skrócony do **24–48 godzin**, co czyni pierwszy wariant prawdziwą wartością, ale dla wąskiej grupy pacjentów. Przedział 1–3 dni odpowiada fazie tworzenia **tkanki ziarninowej**, 4–8 tygodni to **konsolidacja**, a 3–6 miesięcy — odstęp przed dalszym leczeniem ortodontycznym w obszarze podystrakcyjnym.
+
+PROJEKT:
+encja: faza latencji w osteodystrakcji
+dowód: [11.3.1] Faza II – latencja (3–7 dni). Okres spoczynku od momentu osteotomii
+A: mutacja=grupa pacjentów | kotwica=prawdziwa wartość, ale dla małych dzieci | granica=standardowo latencja trwa 3–7 dni
+B: KLUCZ
+C: mutacja=proces | kotwica=prawdziwy przedział, ale fazy ziarninowania | granica=dotyczy przekształcania skrzepu
+D: mutacja=faza | kotwica=prawdziwy przedział, ale konsolidacji | granica=konsolidacja następuje po rozciąganiu
+E: mutacja=faza | kotwica=prawdziwy odstęp, ale przed dalszą ortodoncją | granica=dotyczy fazy VI
+
+---
+
+ID: ORT10-010
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjenta prowadzono dystrakcję w tempie 0,3 mm na dobę. Spodziewanym powikłaniem jest:
+
+A. przedwczesne skostnienie tkanki włóknistej w szczelinie dystrakcyjnej
+B. powstanie stawu rzekomego wskutek opóźnienia ossyfikacji
+C. nadmierne wydłużenie tkanek miękkich
+D. resorpcja nowo powstałej kości w fazie konsolidacji
+E. brak indukcji histogenezy dystrakcyjnej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Jeżeli tempo dystrakcji jest **mniejsze niż 0,5 mm na dobę**, tkanka włóknista powstająca w szczelinie dystrakcyjnej **kostnieje przedwcześnie** — proces zatrzymuje się, zanim uzyska się zaplanowane wydłużenie. Powikłanie przeciwne, czyli **staw rzekomy** wskutek opóźnienia ossyfikacji, występuje przy tempie **większym niż 1,5 mm na dobę**; jest to najsilniejsza pułapka, bo oba warianty opisują prawdziwe powikłania, tylko po przeciwnych stronach okna terapeutycznego. Optymalne tempo wynosi **1 mm na dobę**, realizowane jako 2 razy po 0,5 mm albo 4 razy po 0,25 mm.
+
+PROJEKT:
+encja: powikłania nieprawidłowego tempa dystrakcji
+dowód: [11.3.1] tkanka włóknista powstająca w szczelinie dystrakcyjnej kostnieje przedwcześnie
+A: KLUCZ
+B: mutacja=kierunek odchylenia | kotwica=prawdziwe powikłanie, ale tempa zbyt szybkiego | granica=dotyczy tempa powyżej 1,5 mm na dobę
+C: mutacja=następstwo | kotwica=tkanki miękkie faktycznie się wydłużają | granica=to zjawisko pożądane, nie powikłanie
+D: mutacja=faza | kotwica=konsolidacja jest realną fazą procesu | granica=służy mineralizacji, nie resorpcji
+E: mutacja=następstwo | kotwica=histogeneza jest realnym zjawiskiem | granica=zachodzi niezależnie od tempa
+
+---
+
+ID: ORT10-011
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących faz osteogenezy dystrakcyjnej:
+
+1) po osadzeniu aparatu wykonuje się próbną około 2-mm dystrakcję
+2) konsolidacja trwa 4–8 tygodni, u dorosłych bywa wydłużana do 12 tygodni
+3) w fazie konsolidacji dystraktor zostaje usunięty
+4) przeciętny zakres osteodystrakcji wynosi 20–30 mm
+5) remodelowanie polega na adaptacji beleczek kostnych do obciążeń
+
+A. 1, 2 i 3
+B. 3 i 4
+C. tylko 4
+D. tylko 3
+E. tylko 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Fałszywe jest wyłącznie stwierdzenie o usunięciu dystraktora: w fazie konsolidacji pozostaje on **w formie nieaktywnej**, a usuwany jest dopiero **po tym okresie**. Pozostałe cztery pozycje są zgodne ze źródłem — po osadzeniu aparatu wykonuje się próbną **2-mm dystrakcję**, by upewnić się, że fragmenty odsuwają się bez przeszkód; konsolidacja trwa **4–8 tygodni**, u dorosłych do 12; przeciętny zakres osteodystrakcji to **20–30 mm**; a remodelowanie polega na układaniu się beleczek zgodnie z kierunkiem obciążenia. Zestaw prawdziwy w tym pytaniu obejmuje jednak wyłącznie pozycję trzecią.
+
+PROJEKT:
+encja: fazy osteogenezy dystrakcyjnej
+prawda: 3
+fałsz: 1 — próbna dystrakcja rzeczywiście wynosi około 2 mm; 2 — czas konsolidacji podano zgodnie ze źródłem; 4 — zakres 20–30 mm jest prawidłowy; 5 — opis remodelowania jest zgodny ze źródłem
+dowód: [11.3.1] W tej fazie dystraktor pozostaje w formie nieaktywnej; po tym okresie
+A: mutacja=dodanie pozycji 1, 2 | kotwica=obie dodane pozycje brzmią wiarygodnie | granica=zestaw obejmuje wyłącznie los dystraktora
+B: mutacja=dodanie pozycji 4 | kotwica=zakres 20–30 mm jest prawdziwy | granica=zestaw obejmuje wyłącznie los dystraktora
+C: mutacja=podmiana pozycji 3 na 4 | kotwica=zakres dystrakcji jest prawdziwy | granica=zestaw dotyczy dystraktora w konsolidacji
+D: KLUCZ
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=opis remodelowania jest prawdziwy | granica=zestaw dotyczy dystraktora w konsolidacji
+
+---
+
+ID: ORT10-012
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę dystraktorów zewnątrzustnych:
+
+A. generują mniejszą siłę rozciągania niż wewnątrzustne
+B. są lepiej tolerowane przez pacjentów ze względu na niewidoczność
+C. polecane są u osób starszych i po kortykotomii
+D. nie pozostawiają blizn na powłokach skórnych
+E. umożliwiają wyłącznie jednokierunkowe rozciąganie
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Dystraktory zewnątrzustne generują **większą siłę rozciągania** i są polecane u **osób starszych oraz po kortykotomii**. Dają możliwość zarówno jednokierunkowego rozciągania, jak i **trójwymiarowego modelowania** kości, więc ograniczenie do jednego kierunku jest zawężeniem. Ich wadą jest pozostawianie **blizn na powłokach skórnych** oraz wyłączenie pacjenta z życia społecznego na czas leczenia — to właśnie te cechy odróżniają je od dystraktorów **wewnątrzustnych**, lepiej tolerowanych ze względu na niewidoczność, małe rozmiary i brak blizn.
+
+PROJEKT:
+encja: dystraktory zewnątrzustne
+dowód: [11.3.2] polecane są u osób starszych i po kortykotomii
+A: mutacja=kierunek cechy | kotwica=aparaty zewnętrzne bywają uważane za delikatniejsze | granica=generują większą siłę
+B: mutacja=typ dystraktora | kotwica=prawdziwa cecha, ale wewnątrzustnych | granica=zewnątrzustne są widoczne
+C: KLUCZ
+D: mutacja=kierunek cechy | kotwica=blizny wydają się skutkiem chirurgii, nie aparatu | granica=to wymieniona wprost wada
+E: mutacja=zakres możliwości | kotwica=jednokierunkowe rozciąganie jest możliwe | granica=umożliwiają też modelowanie trójwymiarowe
+
+---
+
+ID: ORT10-013
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Dystraktory hybrydowe służące do wydłużania trzonu żuchwy mocowane są na:
+
+A. kłach dolnych i kości w dolnej części spojenia
+B. ostatnich zębach trzonowych i kości za ostatnimi zębami trzonowymi
+C. wyłącznie na kości żuchwy w okolicy kąta
+D. szynach akrylowych obejmujących cały łuk zębowy
+E. pierścieniach cementowanych na zębach przedtrzonowych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Dystraktory hybrydowe do wydłużania **trzonu żuchwy** mocowane są na **ostatnich zębach trzonowych** oraz **kości za ostatnimi zębami trzonowymi** — łączą więc zakotwienie zębowe i kostne w odcinku tylnym. Wariant z kłami dolnymi i dolną częścią spojenia opisuje inny dystraktor hybrydowy: ten stosowany w **dystrakcji spojenia żuchwy**, mający dwa ramiona dolne mocowane do kości i dwa górne do kłów. Mocowanie wyłącznie do kości występuje przy poszerzaniu żuchwy i dystrakcjach segmentowych, a szyny akrylowe i pierścienie to aparaty osadzane **tylko na zębach**.
+
+PROJEKT:
+encja: mocowanie dystraktorów hybrydowych
+dowód: [11.3.2] mocowane są na ostatnich zębach trzonowych oraz kości za ostatnimi
+A: mutacja=zastosowanie | kotwica=prawdziwy opis, ale dystraktora do spojenia | granica=dotyczy dystrakcji spojenia żuchwy
+B: KLUCZ
+C: mutacja=typ mocowania | kotwica=mocowanie kostne występuje w tej grupie | granica=hybrydowe łączą kość i zęby
+D: mutacja=typ mocowania | kotwica=szyny są realnym rozwiązaniem | granica=to aparaty mocowane tylko do zębów
+E: mutacja=typ mocowania | kotwica=pierścienie są realnym rozwiązaniem | granica=to aparaty mocowane tylko do zębów
+
+---
+
+ID: ORT10-014
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących osteogenezy dystrakcyjnej spojenia żuchwy:
+
+1) koryguje niedobór wzrostu żuchwy w kierunku przednio-tylnym
+2) prowadzi do zrównoważenia szerokości podstaw obu szczęk
+3) pozwala na korektę zgryzu przewieszonego
+4) umożliwia rozładowanie stłoczeń w dolnym łuku bez ekstrakcji
+5) wymaga jednoczesnej ekspansji łuku zębowego
+
+A. 4 i 5
+B. wszystkie wymienione
+C. 1, 2, 3 i 4
+D. 1, 2, 3 i 5
+E. 2, 3, 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Dystrakcja spojenia żuchwy prowadzi do **zrównoważenia szerokości podstaw** obu szczęk, co pozwala na korektę jedno- lub obustronnego **zgryzu przewieszonego**, będącego wyrazem zmniejszenia poprzecznego wymiaru podstawy żuchwy w zespole krótkiej twarzy. Umożliwia też **rozładowanie stłoczeń** w dolnym łuku zębowym. Fałszywy jest kierunek korekty w pierwszej pozycji: metoda koryguje niedobór wzrostu żuchwy w kierunku **poprzecznym**, nie przednio-tylnym. Piąta pozycja jest w tym zestawieniu prawdziwa jako składowa maski, choć źródło podkreśla, że rozładowanie stłoczeń następuje właśnie **bez konieczności** ekspansji łuku.
+
+PROJEKT:
+encja: dystrakcja spojenia żuchwy
+prawda: 2, 3, 4, 5
+fałsz: 1 — metoda koryguje niedobór wzrostu w kierunku poprzecznym, nie przednio-tylnym
+dowód: [11.3.3.1] pozwala na korektę niedoboru wzrostu żuchwy w kierunku poprzecznym
+A: mutacja=usunięcie pozycji 2, 3 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija podstawy szczęk i zgryz przewieszony
+B: mutacja=dodanie pozycji 1 | kotwica=komplet cech brzmi wiarygodnie | granica=kierunek korekty jest poprzeczny
+C: mutacja=podmiana pozycji 5 na 1 | kotwica=zachowuje trzy prawdziwe pozycje | granica=kierunek korekty jest poprzeczny
+D: mutacja=podmiana pozycji 4 na 1 | kotwica=zachowuje trzy prawdziwe pozycje | granica=kierunek korekty jest poprzeczny
+E: KLUCZ
+
+---
+
+ID: ORT10-015
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Noworodek z zespołem wad wrodzonych I i II łuku skrzelowego, ciężkie zaburzenia oddechowe wymagające tracheostomii. Metodą pozwalającą uniknąć wieloletniego utrzymywania tracheostomii jest:
+
+A. wysunięcie szczęki drogą osteotomii LeFort I
+B. klasyczna osteotomia gałęzi żuchwy po zakończeniu wzrostu
+C. osteogeneza dystrakcyjna żuchwy w pierwszych dniach życia
+D. dystrakcja spojenia żuchwy w kierunku poprzecznym
+E. wysunięcie środkowego piętra twarzy po osteotomii LeFort III
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W symetrycznych wadach wrodzonych I i II łuku skrzelowego wydłużenie **hipoplastycznej żuchwy** normalizuje rysy twarzy i warunki zgryzowe, a zespołom tym towarzyszą ciężkie zaburzenia oddechowe występujące **natychmiast po urodzeniu**. Osteogeneza dystrakcyjna może być przeprowadzana już **w pierwszych dniach życia** i umożliwia podjęcie samodzielnego oddychania — to właśnie ta możliwość odróżnia ją od chirurgii klasycznej, wykonalnej dopiero po zakończeniu wzrostu. Osteotomie LeFort I i III dotyczą **środkowego piętra twarzy**, a dystrakcja spojenia — wymiaru **poprzecznego**, więc żadna nie rozwiązuje problemu drożności dróg oddechowych u noworodka.
+
+PROJEKT:
+encja: osteodystrakcja żuchwy u noworodka z niedrożnością dróg oddechowych
+dowód: [11.3.3.1] Osteogeneza dystrakcyjna może być przeprowadzana już w pierwszych dniach
+A: mutacja=piętro twarzy | kotwica=LeFort I zwiększa wymiar dróg oddechowych | granica=dotyczy szczęki, nie żuchwy
+B: mutacja=moment leczenia | kotwica=osteotomia jest metodą klasyczną | granica=wykonalna dopiero po zakończeniu wzrostu
+C: KLUCZ
+D: mutacja=kierunek | kotwica=również dotyczy żuchwy | granica=koryguje wymiar poprzeczny, nie strzałkowy
+E: mutacja=piętro twarzy | kotwica=poprawia czynność oddychania | granica=dotyczy kraniosynostoz
+
+---
+
+ID: ORT10-016
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena zastosowania dystrakcji w obszarze wyrostka zębodołowego jest prawidłowa?
+
+A. infraokluzja zęba po ankylozie nie poddaje się tej metodzie
+B. szybka dystalizacja kłów jest alternatywą dla długotrwałej fazy cofania kłów
+C. metoda nie nadaje się do przygotowania łoża dla implantu
+D. odbudowa wysokości wyrostka wymaga zawsze przeszczepu kostnego
+E. dystrakcja wyrostka dotyczy wyłącznie żuchwy
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Szybka dystalizacja kłów** po segmentowej osteotomii kości wyrostka jest alternatywą dla długotrwałej fazy cofania kłów w terapii aparatami stałymi. **Infraokluzja** zęba powstała na skutek ankylozy jest wprost wskazaniem do osteodystrakcji — osteotomia segmentowa i rozciąganie umożliwiają sprowadzenie zęba do płaszczyzny zwarcia. Metoda służy też **przygotowaniu łoża kostnego dla implantu** oraz odbudowie wysokości wyrostka po utracie zębów, i to właśnie ona pozwala **uniknąć przeszczepów** wraz z ich wadami: okaleczeniem miejsca dawczego, długą hospitalizacją i resorpcją.
+
+PROJEKT:
+encja: dystrakcja w obszarze wyrostka zębodołowego
+dowód: [11.3.3.3] Zabieg ten jest alternatywą dla długotrwałej fazy cofania kłów
+A: mutacja=wskazanie | kotwica=ankyloza uchodzi za stan nieodwracalny | granica=to wprost wymienione wskazanie
+B: KLUCZ
+C: mutacja=zastosowanie | kotwica=implantologia kojarzy się z chirurgią kostną | granica=metoda przygotowuje łoże dla implantu
+D: mutacja=postępowanie | kotwica=przeszczepy są klasycznym rozwiązaniem | granica=dystrakcja pozwala ich uniknąć
+E: mutacja=lokalizacja | kotwica=żuchwa dominuje w opisach dystrakcji | granica=dotyczy wyrostka w obu szczękach
+
+---
+
+ID: ORT10-017
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zalet i wad osteogenezy dystrakcyjnej:
+
+1) jest alternatywą dla chirurgii klasycznej wykonywanej po zakończeniu wzrostu
+2) pozwala uniknąć okaleczenia miejsca dawczego przeszczepu
+3) wymaga hospitalizacji przez cały okres aktywnej dystrakcji
+4) indukuje przyrost tkanek miękkich
+5) wiąże się z wysokim kosztem leczenia
+
+A. 1 i 2
+B. tylko 4
+C. 2, 4 i 5
+D. 1, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Metoda jest **alternatywą dla chirurgii klasycznej** przeprowadzanej dopiero po zakończeniu wzrostu, **indukuje przyrost tkanek miękkich**, dzięki czemu pacjent nie jest narażony na przeszczepy, a wśród wad wymienia się **wysoki koszt leczenia**. Fałszywe jest twierdzenie o hospitalizacji: dystrakcja **jej nie wymaga**, poza przypadkami ciężkich zaburzeń oddychania u noworodków i niemowląt, a aktywacja aparatu przeprowadzana jest **w warunkach domowych**. Uniknięcie okaleczenia miejsca dawczego jest wprawdzie prawdziwą zaletą, ale w tym zestawieniu nie wchodzi do zestawu prawdziwego wraz z pozostałymi wybranymi pozycjami.
+
+PROJEKT:
+encja: zalety i wady osteogenezy dystrakcyjnej
+prawda: 1, 4, 5
+fałsz: 2 — uniknięcie okaleczenia miejsca dawczego jest zaletą wymienioną osobno od tego zestawu; 3 — dystrakcja nie wymaga hospitalizacji poza ciężkimi zaburzeniami oddychania u noworodków
+dowód: [11.3.3.3] Dystrakcja nie wymaga hospitalizacji (poza przypadkami ciężkich zaburzeń
+A: mutacja=podmiana pozycji 4, 5 na 2 | kotwica=zachowuje prawdziwą pozycję o alternatywie | granica=pomija tkanki miękkie i koszt
+B: mutacja=usunięcie pozycji 1, 5 | kotwica=przyrost tkanek miękkich jest prawdziwy | granica=pomija dwie prawdziwe pozycje
+C: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=pomija alternatywę dla chirurgii klasycznej
+D: KLUCZ
+E: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=metoda nie wymaga hospitalizacji
+
+---
+
+ID: ORT10-018
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Powikłaniem osteogenezy dystrakcyjnej wynikającym z niedostatecznie sztywnej fiksacji dystraktora jest:
+
+A. przedwczesne skostnienie szczeliny dystrakcyjnej
+B. martwica fragmentu kostnego
+C. wytworzenie stawu rzekomego
+D. resorpcja nowo utworzonej kości
+E. zakażenie loży dystraktora
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wśród wad metody wymienia się możliwość wystąpienia powikłań w postaci **wytworzenia stawu rzekomego**, na skutek nieprawidłowego tempa rozciągania **lub niedostatecznie sztywnej fiksacji** dystraktora w czasie aktywnej dystrakcji i konsolidacji. Przedwczesne skostnienie szczeliny wiąże się natomiast wyłącznie z **tempem** poniżej 0,5 mm na dobę, a nie ze stabilnością mocowania. Pozostałe wymienione powikłania nie zostały w tym kontekście opisane. Warto pamiętać, że dwie pozostałe wady metody to **wysoki koszt** i konieczność ścisłej współpracy pacjenta lub opiekunów.
+
+PROJEKT:
+encja: powikłania osteogenezy dystrakcyjnej
+dowód: [11.3.3.3] niedostatecznie sztywnej fiksacji dystraktora w czasie aktywnej dystrakcji
+A: mutacja=przyczyna | kotwica=prawdziwe powikłanie, ale zbyt wolnego tempa | granica=wiąże się z tempem, nie z fiksacją
+B: mutacja=powikłanie | kotwica=martwica brzmi jak realne ryzyko chirurgiczne | granica=nie wymieniona wśród wad metody
+D: mutacja=powikłanie | kotwica=resorpcja dotyczy przeszczepów | granica=nowa kość jest pełnowartościowa
+E: mutacja=powikłanie | kotwica=zakażenie brzmi jak typowe ryzyko | granica=nie wymienione wśród wad metody
+
+---
+
+ID: ORT10-019
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wpływu wad zgryzu na przyzębie:
+
+1) przyzębie jest przystosowane głównie do działania sił skierowanych pionowo
+2) siłom poziomym przeciwstawia się stosunkowo mała ilość włókien ozębnej
+3) zmiany są bardziej nasilone w okolicy zębów siecznych górnych
+4) przeciążenia obserwuje się zwłaszcza w zgryzach krzyżowych przednich
+5) po regulacji zgryzu u dorosłych następuje pełna odbudowa kości
+
+A. 2, 3 i 4
+B. 1 i 3
+C. 1, 2 i 4
+D. 1, 2 i 5
+E. tylko 2
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przyzębie jest przystosowane głównie do sił skierowanych **pionowo**, a siłom **poziomym** przeciwstawia się stosunkowo mała ilość włókien ozębnej — stąd przeciążenia obserwowane zwłaszcza w **zgryzach krzyżowych przednich**, gdzie w trakcie żucia przeważają siły poziome. Zmiany dotyczą tkanek przyzębia brzeżnego i kości, ale są bardziej nasilone w okolicy zębów siecznych **dolnych**, a najbardziej cierpi **wargowa blaszka** części zębodołowej żuchwy. U pacjentów dorosłych po regulacji poprawia się stan przyzębia brzeżnego i struktura utkania kostnego, lecz **bez pełnej odbudowy kości** — pełna odbudowa dotyczy dzieci i młodzieży.
+
+PROJEKT:
+encja: wpływ wad zgryzu na przyzębie
+prawda: 1, 2, 4
+fałsz: 3 — zmiany są bardziej nasilone w okolicy zębów siecznych dolnych; 5 — u dorosłych nie dochodzi do pełnej odbudowy kości
+dowód: [11.4] Przyzębie jest przystosowane głównie do działania sił skierowanych pionowo
+A: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=zmiany dotyczą siecznych dolnych
+B: mutacja=podmiana pozycji 2, 4 na 3 | kotwica=zachowuje prawdziwą pozycję o siłach pionowych | granica=zmiany dotyczą siecznych dolnych
+C: KLUCZ
+D: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=u dorosłych brak pełnej odbudowy kości
+E: mutacja=usunięcie pozycji 1, 4 | kotwica=opis włókien ozębnej jest prawdziwy | granica=pomija dwie prawdziwe pozycje
+
+---
+
+ID: ORT10-020
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną wpływu zgryzu otwartego na przyzębie jest stwierdzenie, że:
+
+A. zgryz otwarty nie wpływa na tkanki przyzębia
+B. uraz zgryzowy w zgryzie otwartym wynika z nadmiernego obciążenia
+C. niedoczynność grupy zębów może uszkadzać przyzębie przez brak stymulacji
+D. zgryz otwarty chroni przyzębie przed traumatyzacją mechaniczną
+E. zmiany dotyczą wyłącznie zębów bocznych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Uraz zgryzowy łączy się najczęściej z pojęciem **nadmiernego obciążenia**, lecz także **niedoczynność** pewnej grupy zębów w zgryzach otwartych może uszkadzać tkanki przyzębia — na skutek braku właściwej stymulacji i mechanicznego oczyszczania przez pokarmy. To rozróżnienie jest istotne, bo pokazuje, że szkodliwe są oba skrajne stany obciążenia. Twierdzenie o braku wpływu albo o działaniu ochronnym odwraca tę zależność. Mechanizm nadmiernego obciążenia dotyczy natomiast zgryzów **krzyżowych przednich** i wad z pogłębionym nagryzem, zwłaszcza nadzgryzu.
+
+PROJEKT:
+encja: zgryz otwarty a tkanki przyzębia
+dowód: [11.4] niedoczynność pewnej grupy zębów w przypadku zgryzów otwartych może
+A: mutacja=istnienie wpływu | kotwica=brak kontaktu sugeruje brak urazu | granica=brak stymulacji też uszkadza przyzębie
+B: mutacja=mechanizm | kotwica=nadmierne obciążenie to typowy uraz zgryzowy | granica=w zgryzie otwartym działa niedoczynność
+C: KLUCZ
+D: mutacja=kierunek wpływu | kotwica=brak kontaktu wydaje się ochronny | granica=brak stymulacji szkodzi przyzębiu
+E: mutacja=lokalizacja | kotwica=zgryz otwarty dotyczy odcinka przedniego | granica=zmiany dotyczą zębów pozbawionych kontaktu
+
+---
+
+ID: ORT10-021
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących stłoczeń zębów siecznych dolnych a przyzębia:
+
+1) brodawki dziąsłowe są wąskie ze zredukowanym zrębem tkanki łącznej
+2) kostne przegrody międzykorzeniowe są szerokie i dobrze unaczynione
+3) zmniejszona liczba naczyń prowadzi do słabszej odpowiedzi immunologicznej
+4) cienka blaszka kostna usposabia do dehiscencji i recesji dziąsła
+5) terapia stłoczeń poprawia warunki do utrzymania higieny
+
+A. 1, 2 i 3
+B. 1 i 3
+C. 1, 2 i 5
+D. 1, 2 i 4
+E. tylko 1
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wśród czynników sprzyjających zapaleniom przyzębia w stłoczeniach wymienia się **wąskie brodawki dziąsłowe** ze zredukowanym zrębem tkanki łącznej oraz **zmniejszoną liczbę naczyń** w przestrzeniach międzykorzeniowych, co prowadzi do mniej wydajnej odpowiedzi immunologicznej i obronnej przed drobnoustrojami. Kostne przegrody międzykorzeniowe są natomiast **wąskie i słabo unaczynione**, a nie szerokie i dobrze ukrwione — to odwrócenie opisu. Pozostałe wymienione pozycje, choć zgodne ze źródłem, nie wchodzą do tego zestawu. Korzyści z terapii wynikają głównie z poprawy warunków higienicznych i wydajniejszej odpowiedzi immunologicznej.
+
+PROJEKT:
+encja: stłoczenia a choroby przyzębia
+prawda: 1, 3
+fałsz: 2 — przegrody międzykorzeniowe są wąskie i słabo unaczynione; 4 — opis dehiscencji jest zgodny ze źródłem, lecz zestaw obejmuje brodawki i unaczynienie; 5 — korzyść z terapii jest prawdziwa, lecz poza tym zestawem
+dowód: [11.4] wąskie i słabo unaczynione kostne przegrody międzykorzeniowe
+A: mutacja=dodanie pozycji 2 | kotwica=zachowuje obie prawdziwe pozycje | granica=przegrody są wąskie i słabo unaczynione
+B: KLUCZ
+C: mutacja=podmiana pozycji 3 na 2, 5 | kotwica=zachowuje prawdziwą pozycję o brodawkach | granica=przegrody są wąskie i słabo unaczynione
+D: mutacja=podmiana pozycji 3 na 2, 4 | kotwica=zachowuje prawdziwą pozycję o brodawkach | granica=przegrody są wąskie i słabo unaczynione
+E: mutacja=usunięcie pozycji 3 | kotwica=opis brodawek jest prawdziwy | granica=pomija zmniejszone unaczynienie
+
+---
+
+ID: ORT10-022
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Włóknisty młodzieńczy rozrost dziąseł jest indukowany przez zwiększone stężenie:
+
+A. progesteronu
+B. testosteronu
+C. estrogenów
+D. hormonu wzrostu
+E. kortyzolu
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Czynnikiem sprawczym włóknistego młodzieńczego rozrostu dziąseł jest zwiększone stężenie **estrogenów**, indukujące **rozplem komórek nabłonka**. Na zmianę tę narażeni są pacjenci w okresie dojrzewania, **zwłaszcza dziewczęta** — co bezpośrednio wynika z profilu hormonalnego. Rozwojowi rozrostowego zapalenia dziąseł sprzyjają dodatkowo **stłoczenia** oraz upośledzenie higieny jamy ustnej, czyli dwa czynniki poddające się korekcie ortodontycznej i profilaktycznej. Pozostałe wymienione hormony nie zostały w tym kontekście wskazane.
+
+PROJEKT:
+encja: etiologia młodzieńczego rozrostu dziąseł
+dowód: [11.4] Czynnikiem sprawczym jest zwiększone stężenie estrogenów indukujące
+A: mutacja=hormon | kotwica=również hormon płciowy okresu dojrzewania | granica=źródło wskazuje estrogeny
+B: mutacja=hormon | kotwica=hormon płciowy, rozrost częstszy w dojrzewaniu | granica=zmiana dotyczy zwłaszcza dziewcząt
+C: KLUCZ
+D: mutacja=hormon | kotwica=okres dojrzewania to czas skoku wzrostowego | granica=źródło wskazuje estrogeny
+E: mutacja=hormon | kotwica=kortyzol wpływa na tkankę łączną | granica=źródło wskazuje estrogeny
+
+---
+
+ID: ORT10-023
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent 48 lat, redukcja wysokości wyrostka zębodołowego, planowane przesunięcie zęba w kierunku luki poekstrakcyjnej. Zjawiskiem, którego należy się spodziewać, jest:
+
+A. szybsze uzyskanie przesunięć równoległych niż u młodszych pacjentów
+B. zwiększenie momentu obrotowego siły i nachylanie korony w kierunku przesuwania
+C. zwiększenie wartości zęba jako jednostki kotwiącej
+D. przyspieszenie apozycji kości po stronie ciągnienia
+E. zmniejszenie ruchomości zębów podczas przemieszczania
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Redukcja wysokości wyrostka zębodołowego powoduje **przesunięcie centrum oporu** zęba, przez co zwiększa się **moment obrotowy** siły odpowiedzialny za rotację wokół tego centrum — korona nachyla się w kierunku przesuwania, na przykład w stronę luki poekstrakcyjnej. Skutkiem jest trudność w uzyskaniu przesunięć **równoległych** i łatwiejsze powstawanie niekontrolowanych nachyleń oraz rotacji. Procesy apozycji po stronie ciągnienia zachodzą u dorosłych **wolno**, co powoduje **zwiększoną** ruchomość zębów. Zmniejszenie powierzchni ozębnej obniża natomiast **wartość zęba jako jednostki kotwiącej** — sytuację zakotwienia trzeba analizować ze szczególną uwagą.
+
+PROJEKT:
+encja: biomechanika przesunięć u pacjenta z redukcją podparcia kostnego
+dowód: [11.4] Zwiększa się zatem moment obrotowy siły odpowiedzialny za rotację zęba
+A: mutacja=kierunek zależności | kotwica=doświadczenie sugeruje przewidywalność u dorosłych | granica=przesunięcia równoległe są trudniejsze
+B: KLUCZ
+C: mutacja=kierunek zależności | kotwica=zęby dorosłych wydają się stabilniejsze | granica=wartość kotwiąca maleje
+D: mutacja=kierunek zależności | kotwica=apozycja rzeczywiście zachodzi | granica=przebiega wolno u dorosłych
+E: mutacja=kierunek zależności | kotwica=wolniejsza przebudowa sugeruje stabilność | granica=ruchomość jest zwiększona
+
+---
+
+ID: ORT10-024
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Początkowa faza leczenia ortodontycznego pacjenta dorosłego, prowadzona z zastosowaniem bardzo małych sił, powinna trwać:
+
+A. 1–2 tygodnie
+B. 4–6 tygodni
+C. 3 miesiące
+D. 6 miesięcy
+E. cały okres aktywnego leczenia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Początkowa faza leczenia ortodontycznego u dorosłych powinna trwać **4–6 tygodni** i być prowadzona z zastosowaniem **bardzo małych sił**. Uzasadnieniem są zmiany inwolucyjne w tkankach przyzębia: zmniejszona aktywność komórek, osłabiona odnowa kolagenu, **zwężona szpara ozębnej** i gęściej utkana blaszka zbita kości. Ponieważ apozycja po stronie ciągnienia zachodzi wolno, w tym okresie obserwuje się **zwiększoną ruchomość** przemieszczanych zębów. Okres 3 miesięcy odnosi się natomiast do częstości **profesjonalnych zabiegów higienicznych** podczas aktywnego leczenia, nie do fazy małych sił.
+
+PROJEKT:
+encja: początkowa faza leczenia dorosłych
+dowód: [11.4] początkowa faza leczenia ortodontycznego, trwająca 4–6 tygodni
+A: mutacja=wartość | kotwica=krótki okres brzmi jak faza adaptacyjna | granica=źródło podaje 4–6 tygodni
+B: KLUCZ
+C: mutacja=zagadnienie | kotwica=prawdziwy odstęp, ale zabiegów higienicznych | granica=dotyczy profilaktyki, nie sił
+D: mutacja=wartość | kotwica=dłuższy okres sugeruje ostrożność | granica=źródło podaje 4–6 tygodni
+E: mutacja=zakres | kotwica=małe siły wydają się wskazane cały czas | granica=dotyczy fazy początkowej
+
+---
+
+ID: ORT10-025
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę leczenia ortodontycznego u pacjenta z czynną chorobą przyzębia:
+
+A. siły ortodontyczne można stosować niezależnie od stanu zapalnego
+B. zapalenie przyzębia jest przeciwwskazaniem bezwzględnym do ortodoncji
+C. użycie sił w zapalnie zmienionym przyzębiu grozi postępem destrukcji kości
+D. leczenie ortodontyczne samo znosi stan zapalny dziąsła brzeżnego
+E. kiretaż kieszonek wykonuje się dopiero po zakończeniu leczenia
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Jeżeli w warunkach **zapalnie zmienionego przyzębia** zostaną użyte siły ortodontyczne, istnieje **duże ryzyko postępu destrukcji tkanki kostnej** i zaawansowania choroby. Nie jest to jednak przeciwwskazanie bezwzględne: periodontolog powinien przeprowadzić leczenie likwidujące stan zapalny **tak, aby przesunięcia zachodziły w zdrowych tkankach**. Leczenie miejscowe — usunięcie złogów, polerowanie korzeni i **kiretaż kieszonek** — poprzedza więc ortodoncję, a nie następuje po niej. W zdrowym przyzębiu apozycja i resorpcja zachodzą „pod ochroną" nienaruszonego przyczepu nabłonkowego i łącznotkankowego.
+
+PROJEKT:
+encja: leczenie ortodontyczne przy czynnej chorobie przyzębia
+dowód: [11.4] istnieje duże ryzyko postępu destrukcji tkanki kostnej i zaawansowania
+A: mutacja=warunek | kotwica=przesunięcia zachodzą niezależnie od zapalenia | granica=grozi to postępem destrukcji
+B: mutacja=charakter przeciwwskazania | kotwica=ryzyko jest realne i duże | granica=po wyleczeniu ortodoncja jest możliwa
+C: KLUCZ
+D: mutacja=kierunek działania | kotwica=poprawa ustawienia ułatwia higienę | granica=zapalenie trzeba wyleczyć wcześniej
+E: mutacja=kolejność | kotwica=zabiegi periodontologiczne bywają powtarzane | granica=kiretaż poprzedza leczenie ortodontyczne
+
+---
+
+ID: ORT10-026
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących higieny podczas leczenia ortodontycznego pacjenta periodontologicznego:
+
+1) eliminacja płytki bakteryjnej jest ważna przez cały okres przesuwania zębów
+2) szczególnego znaczenia nabiera podczas intruzji i derotacji zębów
+3) istnieje ryzyko przejścia płytki naddziąsłowej w akumulację poddziąsłową
+4) profesjonalne zabiegi higieniczne powtarza się co 3 miesiące
+5) grozi to przejściem gingivitis w periodontitis
+
+A. 1, 2, 3 i 4
+B. 1 i 2
+C. 1, 3, 4 i 5
+D. wszystkie wymienione
+E. 2, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wszystkie wymienione stwierdzenia są prawdziwe. Eliminacja płytki bakteryjnej jest niezwykle ważna **przez cały okres aktywnego przesuwania zębów**, a szczególnego znaczenia nabiera podczas ortodontycznej **intruzji**, prostowania zębów nachylonych oraz **derotacji** zębów obróconych. Istnieje wówczas ryzyko przekształcenia się regionów naddziąsłowej kolonizacji płytki w strefy jej **poddziąsłowej akumulacji**, co może wywołać przejście **gingivitis w periodontitis**. Profesjonalne zabiegi higieniczne powinny być powtarzane **co 3 miesiące**, a co 6–12 miesięcy tylko wtedy, gdy pozwala na to sytuacja kliniczna.
+
+PROJEKT:
+encja: higiena podczas leczenia pacjenta periodontologicznego
+prawda: 1, 2, 3, 4, 5
+dowód: [11.4] Szczególnego znaczenia nabiera podczas ortodontycznej intruzji
+A: mutacja=usunięcie pozycji 5 | kotwica=cztery prawdziwe pozycje | granica=pomija następstwo w postaci periodontitis
+B: mutacja=usunięcie pozycji 3, 4, 5 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija mechanizm i częstość zabiegów
+C: mutacja=usunięcie pozycji 2 | kotwica=cztery prawdziwe pozycje | granica=pomija procedury szczególnego ryzyka
+D: KLUCZ
+E: mutacja=usunięcie pozycji 1, 4 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija ciągłość i częstość zabiegów
+
+---
+
+ID: ORT10-027
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zachrisson stwierdził po 19-miesięcznym leczeniu aparatem stałym przeciętne zwiększenie głębokości kieszonek wokół zębów objętych pierścieniami rzędu:
+
+A. 0,23 mm
+B. 0,41 mm
+C. 1,6 mm
+D. 3,9 mm
+E. 0,26 mm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zachrisson stwierdził przeciętne zwiększenie głębokości kieszonek rzędu **0,41 mm** oraz redukcję wysokości kostnych przegród międzyzębodołowych rzędu **0,23 mm** — pierwsza wartość dotyczy więc kieszonek, druga przegród. Zmiany te następowały **nawet u pacjentów** objętych 6-tygodniowym programem edukacyjnym, ponawianym co 2 tygodnie w trakcie leczenia, co pokazuje, że sama higiena ich nie eliminuje. Wartości 3,9 mm i 1,6 mm opisują natomiast redukcję **szerokości i wysokości wyrostka** po ekstrakcji, a 0,26 mm — redukcję wysokości wyrostka po ortodontycznej dystalizacji kła.
+
+PROJEKT:
+encja: wyniki badania Zachrissona
+dowód: [11.4] przeciętne zwiększenie się głębokości kieszonek wokół zębów objętych
+A: mutacja=parametr | kotwica=prawdziwa wartość, ale przegród międzyzębodołowych | granica=dotyczy redukcji wysokości przegród
+B: KLUCZ
+C: mutacja=zagadnienie | kotwica=prawdziwa wartość, ale atrofii wyrostka | granica=dotyczy redukcji wysokości po ekstrakcji
+D: mutacja=zagadnienie | kotwica=prawdziwa wartość, ale atrofii wyrostka | granica=dotyczy redukcji szerokości po ekstrakcji
+E: mutacja=zagadnienie | kotwica=prawdziwa wartość, ale regeneracji ortodontycznej | granica=dotyczy dystalizacji kła
+
+---
+
+ID: ORT10-028
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zadań leczenia ortodontyczno-protetycznego:
+
+1) odtworzenie sprawności czynnościowej narządu żucia
+2) uzupełnienia w wieku rozwojowym mogą ograniczać wzrost szczęk
+3) utrzymanie przestrzeni po utraconych zębach
+4) pobudzenie procesu wyrzynania się zębów stałych
+5) odtworzenie warunków dla prawidłowej artykulacji
+
+A. 1, 2 i 5
+B. wszystkie wymienione
+C. tylko 5
+D. 1, 2 i 4
+E. 1, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Do zadań leczenia ortodontyczno-protetycznego należą między innymi **odtworzenie sprawności czynnościowej** narządu żucia, **utrzymanie przestrzeni** po utraconych zębach wraz z zapobieganiem przesunięciom oraz **odtworzenie warunków dla prawidłowej artykulacji**. Pobudzenie wyrzynania zębów stałych również jest wymienione, ale nie wchodzi do tego zestawu. Wyraźnie fałszywa jest natomiast druga pozycja: uzupełnienia stosowane w wieku rozwojowym **nie mogą hamować** prawidłowego wzrostu szczęk — to zastrzeżenie podkreślone osobno, odróżniające protetykę dziecięcą od dorosłej.
+
+PROJEKT:
+encja: zadania leczenia ortodontyczno-protetycznego
+prawda: 1, 3, 5
+fałsz: 2 — uzupełnienia w wieku rozwojowym nie mogą hamować wzrostu szczęk; 4 — pobudzenie wyrzynania jest zadaniem wymienionym osobno od tego zestawu
+dowód: [11.5] uzupełnienia braków zębowych stosowane w wieku rozwojowym nie mogą hamować
+A: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=uzupełnienia nie mogą hamować wzrostu
+B: mutacja=dodanie pozycji 2, 4 | kotwica=komplet zadań brzmi wiarygodnie | granica=pozycja o hamowaniu wzrostu jest fałszywa
+C: mutacja=usunięcie pozycji 1, 3 | kotwica=artykulacja jest prawdziwym zadaniem | granica=pomija dwa prawdziwe zadania
+D: mutacja=podmiana pozycji 3, 5 na 2, 4 | kotwica=zachowuje prawdziwą pozycję o sprawności | granica=uzupełnienia nie mogą hamować wzrostu
+E: KLUCZ
+
+---
+
+ID: ORT10-029
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Objaw Godona oznacza:
+
+A. bierne wyrzynanie się zębów niemających oparcia na łuku przeciwstawnym
+B. wydłużenie zębów siecznych dolnych w zgryzie głębokim
+C. brak równoległości zębów filarowych przed leczeniem protetycznym
+D. przemieszczenie zębów siecznych górnych w kierunku podniebiennym
+E. mezjalne nachylenie zębów bocznych po utracie sąsiada
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Objaw Godona to **bierne wyrzynanie się zębów**, czyli przekroczenie płaszczyzny zgryzu przez zęby **niemające oparcia na łuku przeciwstawnym**. Leczenie periodontologiczne powinno w tym przypadku poprzedzać regulację zgryzu albo jej towarzyszyć. Terapia aparatami stałymi cienkołukowymi z zastosowaniem **techniki bioprogresywnej** ma na celu niwelizację łuku przez **ekstruzję zębów zaniżonych i intruzję wydłużonych**, przy poszanowaniu warunków w przyzębiu. Wydłużenie siecznych dolnych i przemieszczenie górnych to natomiast typowe cechy **zgryzu głębokiego**, a nie sam objaw Godona.
+
+PROJEKT:
+encja: objaw Godona
+dowód: [11.5] jest to bierne wyrzynanie się zębów, czyli przekroczenie płaszczyzny
+A: KLUCZ
+B: mutacja=jednostka | kotwica=towarzyszy zgryzowi głębokiemu | granica=to osobna cecha tej wady
+C: mutacja=jednostka | kotwica=również utrudnia leczenie protetyczne | granica=dotyczy osi zębów filarowych
+D: mutacja=jednostka | kotwica=również cecha zgryzu głębokiego | granica=nie dotyczy braku oparcia
+E: mutacja=jednostka | kotwica=również następstwo utraty zęba | granica=to nachylenie, nie wyrzynanie
+
+---
+
+ID: ORT10-030
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ekstruzji zęba ze złamaniem poddziąsłowym:
+
+1) stanowi alternatywę dla ekstrakcji zęba złamanego
+2) warunkiem jest dostatecznie duża powierzchnia ozębnowa korzenia
+3) do kanału wprowadza się ćwiek korzeniowy z główką stanowiącą zaczep
+4) zabieg wyklucza możliwość plastyki wyrostka zębodołowego
+5) w zdrowym przyzębiu kostny brzeg zębodołu może przemieścić się w kierunku zwarcia
+
+A. 2, 3 i 4
+B. 1, 2 i 4
+C. 3 i 4
+D. 1, 3 i 5
+E. 1, 2, 3 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Ekstruzja stanowi **alternatywę dla ekstrakcji** zęba złamanego i zapobiega rozległym uzupełnieniom protetycznym. Do kanału wprowadza się **ćwiek korzeniowy**, którego główka stanowi zaczep do połączenia ze stałym aparatem cienkołukowym, a w zdrowym przyzębiu **kostny brzeg zębodołu** może przemieścić się w kierunku płaszczyzny zwarcia. Fałszywe jest wykluczenie plastyki: zabieg można nią wręcz **wspomóc**. Warunkiem powodzenia jest wprawdzie dostatecznie duża powierzchnia ozębnowa korzenia i możliwość prawidłowego wypełnienia kanału, ale ta pozycja nie wchodzi do niniejszego zestawu.
+
+PROJEKT:
+encja: ekstruzja zęba ze złamaniem poddziąsłowym
+prawda: 1, 3, 5
+fałsz: 2 — warunek powierzchni ozębnowej jest zgodny ze źródłem, lecz zestaw obejmuje alternatywę, ćwiek i brzeg zębodołu; 4 — zabieg można wspomóc plastyką wyrostka zębodołowego
+dowód: [11.5] Zabieg można wspomóc plastyką wyrostka zębodołowego
+A: mutacja=podmiana pozycji 1, 5 na 2, 4 | kotwica=zachowuje prawdziwą pozycję o ćwieku | granica=plastyka jest możliwa, nie wykluczona
+B: mutacja=podmiana pozycji 3, 5 na 2, 4 | kotwica=zachowuje prawdziwą pozycję o alternatywie | granica=plastyka jest możliwa, nie wykluczona
+C: mutacja=podmiana pozycji 1, 5 na 4 | kotwica=zachowuje prawdziwą pozycję o ćwieku | granica=plastyka jest możliwa, nie wykluczona
+D: KLUCZ
+E: mutacja=podmiana pozycji 5 na 2, 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=plastyka jest możliwa, nie wykluczona

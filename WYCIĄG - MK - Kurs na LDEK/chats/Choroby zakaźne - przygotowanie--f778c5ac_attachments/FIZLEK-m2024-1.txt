@@ -1,0 +1,341 @@
+ID: FIZLEK-159
+NR_LOKALNY: 1
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: hemoglobina
+PYTANIE: Zakres normy stężenia hemoglobiny we krwi dorosłego mężczyzny wynosi w jednostkach SI:
+A: 6,9-9,9 mmol/l
+B: 7,4-12,3 mmol/l
+C: 9,1-12,9 mmol/l
+D: 8,4-11,2 mmol/l
+E: 10,2-13,7 mmol/l
+POPRAWNA: D
+WYJAŚNIENIE:
+Norma Hb u mężczyzn to **13,5-17,5 g/dl**, co w jednostkach SI daje ok. **8,4-11,2 mmol/l** (przelicznik **g/dl × 0,6206**). U kobiet norma jest niższa (12-16 g/dl, ok. 7,5-9,9 mmol/l). Jednostka molowa odnosi się do masy cząsteczkowej hemoglobiny (~64,5 kDa). Hb poniżej normy to niedokrwistość, powyżej — czerwienica (np. w przewlekłym niedotlenieniu). Pozostałe zakresy są zawyżone (E) lub zaniżone i nie odpowiadają wartościom referencyjnym dla dorosłego mężczyzny w jednostkach SI.
+---
+ID: FIZLEK-160
+NR_LOKALNY: 2
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: leukocyty
+PYTANIE: Zakres prawidłowej liczby granulocytów obojętnochłonnych we krwi obwodowej dorosłego człowieka wynosi:
+A: 4000-8000/pl
+B: 1800-8000/μl
+C: 4000-10000/µl
+D: 3500-8000/pl
+E: 2500-7800/μl
+POPRAWNA: B
+WYJAŚNIENIE:
+Bezwzględna liczba **neutrofilów** wynosi ok. **1800-8000/μl**. Stanowią one **40-70%** wszystkich leukocytów (których jest 4000-10000/μl). Opcje A i D mają błędną jednostkę (/pl — pikolitr, błąd typograficzny). Opcja C (4000-10000/µl) to zakres dla całkowitej liczby leukocytów, nie samych neutrofilów. Neutropenia poniżej 1500/μl zwiększa ryzyko infekcji bakteryjnych i grzybiczych, a poniżej 500/μl to agranulocytoza. Neutrofilia towarzyszy zakażeniom bakteryjnym i stresowi.
+---
+ID: FIZLEK-161
+NR_LOKALNY: 3
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: wskaźniki czerwonokrwinkowe
+PYTANIE: Aby obliczyć wskaźnik MCHC trzeba znać:
+A: liczbę krwinek czerwonych w 1 mm3 krwi i hematokryt
+B: jedynie stężenie hemoglobiny we krwi
+C: stężenie hemoglobiny we krwi i liczbę krwinek czerwonych w 1 mm3 krwi
+D: hematokryt i stężenie hemoglobiny we krwi
+E: stężenie hemoglobiny we krwi, liczbę krwinek czerwonych w 1 mm3 krwi i hematokryt
+POPRAWNA: D
+WYJAŚNIENIE:
+**MCHC** (średnie stężenie Hb w krwince) = **Hb / Ht** (×100), wyraża się w g/dl lub mmol/l. Potrzebne są więc tylko **stężenie hemoglobiny i hematokryt**. Odróżnij od **MCH** (Hb/liczba RBC — średnia masa Hb w krwince) oraz **MCV** (Ht/liczba RBC — średnia objętość krwinki). MCHC jest jedynym z tych wskaźników niezależnym od liczby erytrocytów — opisuje "wysycenie" krwinki hemoglobiną. Podwyższone w sferocytozie wrodzonej, obniżone w niedokrwistości z niedoboru żelaza (krwinki hipochromiczne).
+---
+ID: FIZLEK-162
+NR_LOKALNY: 4
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: hemostaza
+PYTANIE: Próba Rumpel-Leedego służy do badania:
+A: czasu krwawienia
+B: czasu krzepnięcia
+C: obecności plamki ślepej
+D: oczopląsu maskowanego ruchami nastawczymi gałek ocznych
+E: przepuszczalności ścian naczyń włosowatych
+POPRAWNA: E
+WYJAŚNIENIE:
+Próba **Rumpel-Leedego** (próba opaskowa, mankietowa) ocenia **wytrzymałość i przepuszczalność naczyń włosowatych** oraz funkcję płytek. Polega na ucisku ramienia mankietem (ciśnienie między skurczowym a rozkurczowym przez ~5 min) i liczeniu wybroczyn na przedramieniu. Dodatni wynik świadczy o **kruchości naczyń lub małopłytkowości** (skazy naczyniowe, trombocytopenia). To element hemostazy pierwotnej oceniający ścianę naczyń, a nie czas krwawienia (mierzony metodą Duke'a lub Ivy'ego).
+---
+ID: FIZLEK-163
+NR_LOKALNY: 5
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: ciśnienie tętnicze krwi
+PYTANIE: Podczas ćwiczeń z fizjologii zmierzono ciśnienie tętnicze krwi metodą Riva-Rocciego w modyfikacji Korotkowa uzyskując wynik 110/65 mmHg. Ciśnienie to należy uznać za:
+A: niskie prawidłowe
+B: niepodwyższone
+C: wysokie prawidłowe
+D: prawidłowe
+E: nie można na podstawie uzyskanych wyników określić do jakiej kategorii należy zbadane ciśnienie tętnicze
+POPRAWNA: B
+WYJAŚNIENIE:
+Wg klasyfikacji obowiązującej w Katedrze (ESC 2024): ciśnienie **niepodwyższone** to skurczowe **<120 mmHg i** rozkurczowe **<70 mmHg**. Wynik **110/65 mmHg** spełnia oba warunki → **niepodwyższone**. Ciśnienie podwyższone: skurczowe 120-139 lub rozkurczowe 70-89 mmHg; nadciśnienie tętnicze: skurczowe ≥140 lub rozkurczowe ≥90 mmHg. Autor wskazał kategorię "optymalne" (stara klasyfikacja WHO/ESC), ale wg aktualnych nazw wymaganych przez Katedrę poprawne jest **niepodwyższone** — obie wartości mieszczą się w progach.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FIZLEK-164
+NR_LOKALNY: 6
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Układ nerwowy
+PODTEMAT: EEG
+PYTANIE: Najmniejszą częstotliwością w zapisie EEG charakteryzują się fale:
+A: alfa
+B: beta
+C: gamma
+D: delta
+E: theta
+POPRAWNA: D
+WYJAŚNIENIE:
+Fale **delta (0,5-4 Hz)** mają **najniższą częstotliwość** i największą amplitudę — dominują w głębokim śnie wolnofalowym (NREM 3, sen wolnofalowy). Kolejność rosnącej częstotliwości: **delta < theta (4-8 Hz) < alfa (8-13 Hz) < beta (13-30 Hz) < gamma (>30 Hz)**. Alfa dominuje w czuwaniu z zamkniętymi oczami i relaksie, beta przy aktywności umysłowej i koncentracji, theta w sennośсi i fazie REM. Obecność fal delta u czuwającego dorosłego jest patologiczna (np. zmiany organiczne mózgu).
+---
+ID: FIZLEK-165
+NR_LOKALNY: 7
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: grupy krwi
+PYTANIE: U osoby dorosłej z grupą krwi B Rh(+) nie występują w warunkach prawidłowych przeciwciała:
+A: anty-A
+B: anty-A i anty-B
+C: anty-C
+D: anty-B i anty-D
+E: anty-E
+POPRAWNA: D
+WYJAŚNIENIE:
+Osoba z grupą **B** ma na erytrocytach antygen B, więc w osoczu posiada naturalne przeciwciała **anty-A** (zgodnie z regułą Landsteinera — przeciwciała przeciw nieobecnemu antygenowi). Jako **Rh(+)** (obecny antygen D) nie wytwarza anty-D. Zatem w warunkach prawidłowych nie występują **anty-B** (przeciw własnemu antygenowi) **ani anty-D** (Rh dodatni). Przeciwciała anty-C/anty-E układu Rh powstają wyłącznie po immunizacji (ciąża, przetoczenie), nie naturalnie — dlatego spośród podanych najlepiej pasuje odpowiedź D.
+---
+ID: FIZLEK-166
+NR_LOKALNY: 8
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: krzepnięcie
+PYTANIE: Badanie INR wykonywane jest w celu oceny przebiegu:
+A: wyłącznie wspólnej końcowej drogi procesu krzepnięcia
+B: wyłącznie zewnątrzpochodnego szlaku krzepnięcia
+C: wyłącznie wewnątrzpochodnego szlaku krzepnięcia
+D: zewnątrzpochodnego szlaku krzepnięcia i wspólnej końcowej drogi krzepnięcia
+E: wewnątrzpochodnego szlaku krzepnięcia i wspólnej końcowej drogi krzepnięcia
+POPRAWNA: D
+WYJAŚNIENIE:
+**INR** (międzynarodowy współczynnik znormalizowany) jest standaryzowaną formą **czasu protrombinowego (PT)**, który ocenia **szlak zewnątrzpochodny** (czynnik **VII**) **oraz drogę wspólną** krzepnięcia (czynniki X, V, II, I/fibrynogen). Stosowany do monitorowania leczenia **antagonistami witaminy K** (warfaryna, acenokumarol) — terapeutyczny INR zwykle 2,0-3,0. Szlak wewnątrzpochodny (czynniki XII, XI, IX, VIII) ocenia **APTT**. Mnemonik: "PT — Play Tennis (zewnątrz, droga eksTra), APTT — wewnątrz".
+---
+ID: FIZLEK-167
+NR_LOKALNY: 9
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: EKG
+PYTANIE: Zielona elektroda kończynowa jest elektrodą czynną w następujących odprowadzeniach klasycznego badania EKG:
+A: I i II
+B: I i III
+C: II i III
+D: I i aVF
+E: II i aVL
+POPRAWNA: C
+WYJAŚNIENIE:
+**Zielona** elektroda mocowana jest na **lewej nodze**. Lewa noga jest elektrodą czynną (dodatnią) w odprowadzeniach dwubiegunowych **II** (prawa ręka → lewa noga) **i III** (lewa ręka → lewa noga) oraz w jednobiegunowym **aVF**. W odprowadzeniu I czynne są obie ręce, nie noga. Mnemonik rozmieszczenia kolorów wg świateł i ziemi: "czeRwony — Ręka pRawa, żółty — lewa ręka, ziELOny — LEwa NOga, czarny — prawa noga (uziemienie)".
+---
+ID: FIZLEK-168
+NR_LOKALNY: 10
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: próba ortostatyczna
+PYTANIE: Najwcześniej występującą zmianą badanych parametrów układu krążenia podczas próby ortostatycznej jest:
+A: wzrost częstości rytmu serca
+B: zmniejszenie ciśnienia tętna
+C: spadek ciśnienia skurczowego
+D: wzrost ciśnienia rozkurczowego
+E: spadek częstości rytmu serca
+POPRAWNA: C
+WYJAŚNIENIE:
+Po pionizacji **grawitacyjnie zalega ~500-700 ml krwi** w kończynach dolnych → spada powrót żylny i objętość wyrzutowa → **przejściowy spadek ciśnienia skurczowego** jako pierwsza, bezpośrednia zmiana hemodynamiczna. Dopiero w odpowiedzi na to baroreceptory uruchamiają odruch z **przyspieszeniem rytmu serca** i wzrostem ciśnienia rozkurczowego (wtórnie). Autor wskazał spadek RR skurczowego jako zmianę najwcześniejszą.
+---
+ID: FIZLEK-169
+NR_LOKALNY: 11
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: osłuchiwanie serca
+PYTANIE: Zastawkę aorty należy osłuchiwać w:
+A: II przestrzeni międzyżebrowej prawej w linii przymostkowej
+B: IV przestrzeni międzyżebrowej prawej w linii przymostkowej
+C: II przestrzeni międzyżebrowej lewej w linii przymostkowej
+D: IV przestrzeni międzyżebrowej lewej w linii przymostkowej
+E: V przestrzeni międzyżebrowej prawej w linii przymostkowej
+POPRAWNA: A
+WYJAŚNIENIE:
+Punkt osłuchiwania **zastawki aortalnej** to **II przestrzeń międzyżebrowa prawa** przy mostku. Zastawka pnia płucnego — II międzyżebrze lewe; trójdzielna — IV/V międzyżebrze lewe przy mostku; mitralna — V międzyżebrze lewe w linii środkowoobojczykowej (koniuszek serca). Punkty osłuchiwania nie pokrywają się z anatomicznym położeniem zastawek — odzwierciedlają kierunek propagacji szmerów wzdłuż strumienia krwi. Mnemonik kolejności: "**APTM**" (Aorta, Płucna, Trójdzielna, Mitralna).
+---
+ID: FIZLEK-170
+NR_LOKALNY: 12
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: oś elektryczna serca
+PYTANIE: O prawogramie mówimy wówczas, gdy wektor osi elektrycznej serca znajduje się w przedziale:
+A: od -30 do -90 stopni
+B: od 0 do +90 stopni
+C: od -30 do +90 stopni
+D: od +90 do +180 stopni
+E: od +30 do +90 stopni
+POPRAWNA: D
+WYJAŚNIENIE:
+**Prawogram** (odchylenie osi w prawo) to oś elektryczna w zakresie **+90° do +180°**. Norma osi: **-30° do +90°**. Lewogram: **-30° do -90°**. Prawogram bywa fizjologiczny u dzieci, osób szczupłych i astеników; patologiczny w przeroście prawej komory, zatorowości płucnej, dekstrokardii, bloku tylnej wiązki lewej odnogi. Oś elektryczną wyznacza się najprościej z odprowadzeń kończynowych **I i aVF** — dodatnie QRS w obu oznacza oś prawidłową.
+---
+ID: FIZLEK-171
+NR_LOKALNY: 13
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: układ przedsionkowy
+PYTANIE: Kierunek oczopląsu obrotowego jest:
+A: pionowy
+B: zgodny z kierunkiem obrotów
+C: przeciwny do kierunku obrotów
+D: wahadłowy
+E: naprzemienny
+POPRAWNA: B
+WYJAŚNIENIE:
+Oczopląs ma fazę wolną i szybką; jego kierunek z definicji określa **faza szybka**. Podczas trwającego obrotu faza szybka (a więc kierunek oczopląsu) jest **zgodna z kierunkiem obrotów**. Wynika to z pobudzenia receptorów w kanałach półkolistych przez ruch endolimfy odginającej osklepek. Po zatrzymaniu obrotu pojawia się **oczopląs poobrotowy** o kierunku **przeciwnym** (endolimfa porusza się z inercji w drugą stronę). Bada się go w próbie obrotowej Baranyego oraz w próbie kalorycznej.
+---
+ID: FIZLEK-172
+NR_LOKALNY: 14
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: EKG
+PYTANIE: Zespół QRS w elektrokardiogramie obrazuje:
+A: depolaryzację komór
+B: depolaryzację przedsionków
+C: skurcz komór
+D: skurcz przedsionków
+E: repolaryzację komór
+POPRAWNA: A
+WYJAŚNIENIE:
+Zespół **QRS** odpowiada **depolaryzacji komór** (jednoczesnej z repolaryzacją przedsionków, która jest ukryta w QRS i niewidoczna). Załamek **P** — depolaryzacja przedsionków; odcinek/załamek **T** — repolaryzacja komór. Kluczowe rozróżnienie: EKG rejestruje zjawiska **elektryczne**, nie mechaniczne — skurcz (zjawisko mechaniczne) następuje krótko po depolaryzacji wskutek sprzężenia elektromechanicznego, ale nie jest tym, co bezpośrednio obrazuje zapis. Dlatego odpowiedzi "skurcz komór/przedsionków" są błędne.
+---
+ID: FIZLEK-173
+NR_LOKALNY: 15
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Układ krążenia
+PODTEMAT: odruchy z baroreceptorów
+PYTANIE: Masaż zatoki tętnicy szyjnej można wykonywać maksymalnie:
+A: 10 s
+B: 15 s
+C: 20 s
+D: 25 s
+E: 30 s
+POPRAWNA: B
+WYJAŚNIENIE:
+Masaż **zatoki szyjnej** (CSM) wykonuje się maksymalnie **5-10 s, nie dłużej niż ~15 s** po jednej stronie, nigdy obustronnie i pod kontrolą EKG. Pobudza **baroreceptory** zatoki tętnicy szyjnej → odruchowa **bradykardia** i spadek ciśnienia (wzrost napięcia nerwu błędnego, hamowanie układu współczulnego). Stosowany diagnostycznie (zespół zatoki szyjnej) i w przerywaniu częstoskurczów nadkomorowych. Ryzyko: zatorowość mózgowa przy blaszkach miażdżycowych — przeciwwskazany przy szmerze nad tętnicą szyjną.
+---
+ID: FIZLEK-174
+NR_LOKALNY: 16
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: spirometria
+PYTANIE: Wskaźnik Tiffeneau jest to stosunek:
+A: natężonej objętości wydechowej pierwszosekundowej do pojemności życiowej płuc
+B: objętości oddechowej do pojemności życiowej płuc
+C: zapasowej objętości wdechowej do czynnościowej pojemności zalegającej
+D: czynnościowej pojemności zalegającej do pojemności życiowej płuc
+E: pojemności życiowej do całkowitej pojemności płuc
+POPRAWNA: A
+WYJAŚNIENIE:
+Wskaźnik **Tiffeneau** = **FEV1/VC** (natężona objętość wydechowa pierwszosekundowa do pojemności życiowej), w procentach. Prawidłowo **>0,7 (70%)**, u młodych nawet >80%. Obniżony w zaburzeniach **obturacyjnych** (astma, POChP) — spada FEV1 przy zachowanej VC. W restrykcji wskaźnik bywa prawidłowy lub podwyższony, bo proporcjonalnie maleją oba parametry. Czasem podawany jako FEV1/FVC (Tiffeneau-Pinelliego). Kluczowe narzędzie różnicowania typu zaburzeń wentylacji.
+---
+ID: FIZLEK-175
+NR_LOKALNY: 17
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: droga wzrokowa
+PYTANIE: Uszkodzenie lewego pasma wzrokowego powoduje:
+A: niedowidzenie połowicze dwuskroniowe
+B: ubytek lewych połówek pól widzenia w obu oczach
+C: ubytek prawych połówek pól widzenia w obu oczach
+D: ubytek przyśrodkowej części pola widzenia jedynie w lewym oku
+E: ubytek bocznej części pola widzenia jedynie w lewym oku
+POPRAWNA: C
+WYJAŚNIENIE:
+**Lewe pasmo wzrokowe** prowadzi włókna z **lewych połówek siatkówek** obu oczu (skroniowa lewego oka + nosowa prawego oka), które odbierają obraz z **prawych połówek pól widzenia**. Uszkodzenie daje więc **prawostronne niedowidzenie połowicze jednoimienne** — ubytek prawych pól widzenia w obu oczach. Skrzyżowanie wzrokowe krzyżuje tylko włókna z części **nosowych** siatkówek; jego uszkodzenie (np. guz przysadki) daje niedowidzenie **dwuskroniowe** (A). Uszkodzenie nerwu wzrokowego — ślepota jednego oka.
+---
+ID: FIZLEK-176
+NR_LOKALNY: 18
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: PEF
+PYTANIE: Pomiar szczytowego przepływu powietrza wydechowego (PEF) wykonywany jest w celu oceny:
+A: pojemności życiowej płuc
+B: natężonej objętości wydechowej pierwszosekundowej
+C: oporów sprężystych płuc
+D: oporów niesprężystych płuc
+E: wskaźnika Tiffeneau
+POPRAWNA: D
+WYJAŚNIENIE:
+**PEF** (szczytowy przepływ wydechowy) zależy głównie od **drożności dużych dróg oddechowych** i oporów **niesprężystych** (oporu przepływu powietrza, zależnego od promienia dróg oddechowych). Maleje w obturacji i wymaga wysiłku oraz współpracy pacjenta. Mierzony pikflometrem — tani przyrząd do domowego monitorowania **astmy** i oceny zmienności dobowej. Opory sprężyste zależą natomiast od podatności płuc i napięcia powierzchniowego pęcherzyków (surfaktant), a nie od PEF — stąd odpowiedź D.
+---
+ID: FIZLEK-177
+NR_LOKALNY: 19
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Homeostaza i krew
+PODTEMAT: OB (sedymentacja)
+PYTANIE: Do czynników hamujących sedymentację krwinek nie należy:
+A: wzrost temperatury otoczenia, w której przeprowadzane jest badanie
+B: zwiększenie wartości ładunku ujemnego na powierzchni erytrocytów
+C: zwiększona lepkość krwi
+D: spadek stężenia globulin osocza
+E: zmniejszenie MCH
+POPRAWNA: A
+WYJAŚNIENIE:
+Pytanie typu "nie należy" — szukamy czynnika **przyspieszającego OB**. **Wzrost temperatury przyspiesza** sedymentację (zmniejsza lepkość osocza, nasila agregację), więc nie hamuje OB. Pozostałe czynniki **hamują** opadanie: silny ładunek ujemny erytrocytów (odpychanie), wysoka lepkość krwi, niskie globuliny (mniej mostków rulonizacji), małe MCH. Rulonizację nasilają **fibrynogen i globuliny** — białka ostrej fazy, dlatego OB rośnie w stanach zapalnych. Klasyczny dystraktor egzaminacyjny.
+---
+ID: FIZLEK-178
+NR_LOKALNY: 20
+BATCH: m2024-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Receptory, czucie i ruch
+PODTEMAT: odruchy rdzeniowe
+PYTANIE: Ośrodek odruchu z mięśnia czworogłowego uda zlokalizowany jest w rdzeniu kręgowym w segmentach:
+A: Th8-Th10
+B: S1-S2
+C: S2-S4
+D: L1-L3
+E: L2-L4
+POPRAWNA: E
+WYJAŚNIENIE:
+Odruch kolanowy (z mięśnia **czworogłowego uda**) zamyka się na poziomie **L2-L4** (głównie L3-L4), drogą nerwu udowego — to odruch monosynaptyczny na rozciąganie (proprioceptywny). Odruch ze ścięgna Achillesa: **S1-S2**; z mięśnia dwugłowego ramienia: C5-C6. Mnemonik amerykański "1-2-3-4": kostka/Achilles S1-S2, kolano L3-L4. Zniesienie odruchu kolanowego sugeruje uszkodzenie korzeni L2-L4 lub nerwu udowego; wygórowany — uszkodzenie górnego neuronu ruchowego.
+---

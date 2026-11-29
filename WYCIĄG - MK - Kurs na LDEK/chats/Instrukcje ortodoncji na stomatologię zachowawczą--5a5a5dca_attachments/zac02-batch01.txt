@@ -1,0 +1,391 @@
+ID: ZAC02-001
+TEMAT: ZAC-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłowe przyporządkowanie zadania do członka zespołu stomatologicznego:
+
+A. wykonywanie protez zębowych stałych i ruchomych należy do obowiązków higienistki dentystycznej
+B. prowadzenie działalności oświatowo-zdrowotnej w zakresie higieny jamy ustnej należy do obowiązków asystentki stomatologicznej
+C. dezynfekowanie i sterylizacja sprzętu należy do obowiązków technika dentystycznego
+D. lakowanie bruzd w ramach profilaktyki profesjonalnej należy do obowiązków higienistki dentystycznej
+E. prowadzenie dokumentacji dla instytucji ubezpieczeniowej należy wyłącznie do obowiązków technika dentystycznego
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**Lakowanie bruzd** w ramach profilaktyki profesjonalnej należy do zakresu działania **higienistki dentystycznej**, obok oczyszczania zębów ze złogów i polerowania. Wykonywanie protez zębowych to zadanie **technika dentystycznego**, a nie higienistki. Prowadzenie oświaty zdrowotnej to domena higienistki, nie asystentki, a dezynfekcja i sterylizacja sprzętu należą do obowiązków **asystentki**, nie technika — który pracuje zwykle w oddalonej pracowni i nie ma kontaktu z narzędziami gabinetowymi.
+
+PROJEKT:
+encja: przyporządkowanie zadań do ról w zespole stomatologicznym (higienistka, asystentka, technik, recepcjonistka)
+dowód: [2.2.1] "Wykonywanie zabiegów higieniczno-profilaktycznych w jamie ustnej pacjenta w zakresie tzw. profilaktyki profesjonalnej (oczyszczanie zębów ze złogów nazębnych, polerowanie zębów, stosowanie egzogenne środków profilaktycznych, lakowanie bruzd)."
+A: mutacja=rola | kotwica=higienistka wykonuje zabiegi w jamie ustnej, co kojarzy się z pracami technicznymi | granica=wykonywanie protez zębowych materiał przypisuje wprost technikowi dentystycznemu, nie higienistce
+B: mutacja=rola | kotwica=asystentka ma bezpośredni kontakt z pacjentem podczas wizyty | granica=prowadzenie oświaty zdrowotnej materiał przypisuje higienistce, której głównym zadaniem jest profilaktyka
+C: mutacja=rola | kotwica=technik pracuje z narzędziami, co kojarzy się ze sprzętem gabinetowym | granica=dezynfekcję i sterylizację sprzętu materiał przypisuje asystentce, technik pracuje zwykle w oddalonej pracowni
+D: KLUCZ
+E: mutacja=rola | kotwica=technik kojarzy się z formalnościami rozliczeniowymi wobec protetyki | granica=dokumentację dla instytucji ubezpieczeniowej materiał przypisuje recepcjonistce, a coraz częściej funkcję tę spełnia komputer
+
+---
+
+ID: ZAC02-002
+TEMAT: ZAC-02
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Do gabinetu zgłasza się pacjentka w zaawansowanej ciąży, wymagająca rutynowego leczenia zachowawczego. Prawidłowa decyzja lekarza dotycząca wyboru pozycji pacjentki podczas zabiegu to:
+
+A. zastosowanie metody pracy na cztery ręce przy leżącym pacjencie, ponieważ zapewnia ona najlepszy dostęp i widoczność pola operacyjnego niezależnie od stanu pacjentki
+B. zastosowanie metody pracy na sześć rąk przy leżącym pacjencie, ponieważ dodatkowa asysta higienistki dentystycznej pozwala skompensować ewentualny dyskomfort psychiczny pacjentki wynikający z pozycji leżącej i przyspiesza wykonanie zabiegu
+C. unikanie pozycji leżącej i wybór pozycji półleżącej lub siedzącej, ponieważ zaawansowana ciąża należy do przeciwwskazań do tej metody pracy
+D. zastosowanie pozycji leżącej wyłącznie przy jednoczesnym ograniczeniu użycia ssaka, ponieważ to on, a nie sama pozycja, stanowi przeciwwskazanie u kobiet w ciąży
+E. zastosowanie pozycji leżącej pod warunkiem skrócenia czasu zabiegu, ponieważ krótsze zabiegi w tej pozycji są mniej męczące dla pacjentki niezależnie od jej stanu ogólnego
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zaawansowana ciąża należy wprost do **przeciwwskazań** wymienionych dla metody pracy przy leżącym pacjencie, obok niewydolności krążenia, nadciśnienia i chorób kręgosłupa. W takiej sytuacji lekarz powinien wybrać **pozycję półleżącą lub siedzącą**, a nie próbować kompensować ryzyko dodatkową asystą czy skróceniem czasu zabiegu. Przeciwwskazaniem jest tu sama **pozycja ciała pacjentki**, a nie użycie ssaka, który materiał opisuje jako odrębną, mniejszą niedogodność tej metody.
+
+PROJEKT:
+encja: dobór pozycji pacjentki do zabiegu przy przeciwwskazaniach do pozycji leżącej
+dowód: [2.3.4] "Nie wszystkie zabiegi i nie u wszystkich pacjentów mogą być w ten sposób wykonywane (np. pobieranie wycisków, korekta zgryzu oraz u pacjentów z niewydolnością krążenia, z nadciśnieniem, z chorobami kręgosłupa, z niedrożnością nosa, u kobiet w zaawansowanej ciąży, a także osób otyłych)."
+A: mutacja=zakres wskazań | kotwica=metoda na cztery ręce jest opisana jako najlepsza pod względem dostępu i widoczności | granica=materiał wprost wymienia zaawansowaną ciążę wśród przeciwwskazań do tej metody
+B: mutacja=zakres wskazań | kotwica=dodatkowa asysta higienistki kojarzy się z większym komfortem pacjentki | granica=materiał nie przewiduje kompensowania przeciwwskazania dodatkową asystą, tylko zmianę pozycji
+C: KLUCZ
+D: mutacja=źródło przeciwwskazania | kotwica=ssak bywa opisywany jako niedogodność dla pacjenta | granica=materiał przypisuje przeciwwskazanie samej pozycji ciała, a nie użyciu ssaka
+E: mutacja=warunek | kotwica=krótsze zabiegi są opisane jako mniej męczące w tej pozycji | granica=materiał wiąże przeciwwskazanie ze stanem ogólnym pacjentki, nie z długością zabiegu
+
+---
+
+ID: ZAC02-003
+TEMAT: ZAC-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W 1992 roku w Polsce zatwierdzono zawód asystentki stomatologicznej, wymagający ukończenia:
+
+A. dwuletniego studium higieny dentystycznej
+B. rocznej szkoły
+C. trzyletnich wyższych studiów zawodowych licencjackich
+D. pięcioletnich studiów na kierunku lekarsko-dentystycznym, analogicznie do wymogów kształcenia stawianych lekarzom stomatologom rozpoczynającym samodzielną praktykę zawodową
+E. kursu doszkalającego bez określonego czasu trwania
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zawód asystentki stomatologicznej został w Polsce zatwierdzony w 1992 roku po ukończeniu **rocznej szkoły**. Dwuletnie studium oraz trzyletnie wyższe studia zawodowe licencjackie na kierunku zdrowie publiczne dotyczą **higienistki dentystycznej**, czyli zawodu o wyższym poziomie kształcenia. Pięcioletnie studia na kierunku lekarsko-dentystycznym są wymogiem stawianym lekarzom stomatologom, a nie personelowi pomocniczemu.
+
+PROJEKT:
+encja: wymóg formalnego kształcenia dla zawodu asystentki stomatologicznej w Polsce
+dowód: [2.2.2] "W 1992 roku został zatwierdzony zawód asystentki stomatologicznej po rocznej szkole."
+A: mutacja=czas kształcenia | kotwica=dwuletnie studium brzmi jak realny, formalny wymóg zawodowy w tej branży | granica=materiał przypisuje dwuletnie studium higienistce dentystycznej, nie asystentce
+B: KLUCZ
+C: mutacja=poziom kształcenia | kotwica=studia licencjackie kojarzą się z nowoczesnym standaryzowaniem zawodów medycznych | granica=trzyletnie studia licencjackie materiał przypisuje higienistce dentystycznej, zawodowi wyższego szczebla
+D: mutacja=poziom kształcenia | kotwica=długie studia kliniczne kojarzą się z każdym zawodem związanym z jamą ustną | granica=pięcioletnie studia dotyczą lekarzy stomatologów, nie personelu pomocniczego opisanego w materiale
+E: mutacja=formalność | kotwica=krótki kurs bez określonego czasu brzmi jak uproszczona ścieżka wejścia do zawodu | granica=materiał podaje konkretny, jednoznaczny czas kształcenia — rok, a nie kurs bez określonego czasu
+
+---
+
+ID: ZAC02-004
+TEMAT: ZAC-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zasad ergonomii w stomatologii:
+
+1) Ergonomia w stomatologii zajmuje się wyłącznie aparaturą i narzędziami pracy, z pominięciem organizacji pracy w gabinecie.
+2) Naczelną zasadą ergonomii jest dostosowanie aparatury i otoczenia do człowieka, a nie odwrotnie.
+3) Zasady ergonomii stawiają na pierwszym miejscu warunki otoczenia, przed problemami dotyczącymi człowieka.
+4) Ergonomia zajmuje się również zdrowiem, bezpieczeństwem i higieną pracy zespołu stomatologicznego.
+5) Pierwszy opis ergonomii jako nauki o pracy podał w XIX wieku polski inżynier Wojciech Jastrzębowski.
+
+A. 2, 4 i 5
+B. 1, 3, 4 i 5
+C. 2, 3 i 5
+D. 2 i 4
+E. 2, 3 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Naczelną zasadą ergonomii jest **dostosowanie aparatury i otoczenia do człowieka**, nie odwrotnie, a wśród jej zainteresowań materiał wymienia wprost zdrowie, bezpieczeństwo i higienę pracy zespołu. Pierwszy opis ergonomii jako nauki o pracy sformułował w **1857 roku** polski inżynier Wojciech Jastrzębowski. Ergonomia zajmuje się czterema problemami — człowiekiem, aparaturą, organizacją pracy i otoczeniem — a nie wyłącznie aparaturą, a **człowiek**, nie otoczenie, stoi na pierwszym miejscu wśród tych problemów.
+
+PROJEKT:
+encja: zakres zainteresowań ergonomii w stomatologii i jej naczelna zasada
+prawda: 2, 4, 5
+fałsz: 1 — [2.1] "Ergonomia w stomatologii zajmuje się czterema zasadniczymi problemami"; 3 — [2.1] "Ergonomia stawia problemy dotyczące człowieka na pierwszym miejscu."
+dowód: [2.1] "Naczelną zasadą ergonomii jest stwierdzenie, że człowiek nie może tak łatwo zmienić swych cech fizycznych, swej fizjologii i psychiki, dlatego trzeba zmienić i dostosować do niego aparaturę"
+A: KLUCZ
+B: mutacja=podmiana pozycji 2 na 1, 3 | kotwica=zestawia dwa fałszywe stwierdzenia o zakresie i priorytecie ergonomii z dwoma prawdziwymi | granica=ergonomia obejmuje cztery problemy, a człowiek — nie otoczenie — stoi na pierwszym miejscu
+C: mutacja=podmiana pozycji 4 na 3 | kotwica=zamienia prawdziwe stwierdzenie o zdrowiu i higienie na fałszywe o priorytecie otoczenia | granica=to problemy dotyczące człowieka, nie otoczenia, mają pierwszeństwo według materiału
+D: mutacja=usunięcie pozycji 5 | kotwica=ogranicza prawdziwy zestaw do dwóch węższych pozycji | granica=pomija fakt historyczny o Jastrzębowskim, który materiał podaje wprost
+E: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o priorytecie otoczenia | granica=to człowiek, nie otoczenie, stoi na pierwszym miejscu wśród problemów ergonomii
+
+---
+
+ID: ZAC02-005
+TEMAT: ZAC-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zakresu obowiązków asystentki stomatologicznej:
+
+1) Do obowiązków asystentki należy przygotowanie gabinetu stomatologicznego do pracy.
+2) Do obowiązków asystentki należy organizowanie profilaktyki chorób zębów i przyzębia w żłobkach i przedszkolach.
+3) Do obowiązków asystentki należy czynne asystowanie podczas zabiegu.
+4) Do obowiązków asystentki należy prowadzenie sprawozdawczości i dokumentacji w gabinecie.
+5) Do obowiązków asystentki należy wykonywanie protez zębowych na zlecenie lekarza.
+
+A. 1, 3 i 4
+B. 1, 3, 4 i 5
+C. 1 i 2
+D. 3, 4 i 5
+E. 1, 2 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zakres obowiązków asystentki obejmuje wprost **przygotowanie gabinetu do pracy**, **czynne asystowanie podczas zabiegu** oraz **prowadzenie sprawozdawczości i dokumentacji** w gabinecie. Organizowanie profilaktyki w żłobkach i przedszkolach materiał przypisuje higienistce dentystycznej, której głównym zadaniem jest oświata zdrowotna i profilaktyka poza gabinetem. Wykonywanie protez zębowych na zlecenie lekarza to zadanie technika dentystycznego, pracującego zwykle w osobnej pracowni.
+
+PROJEKT:
+encja: zakres obowiązków asystentki stomatologicznej wymieniony w materiale
+prawda: 1, 3, 4
+fałsz: 2 — [2.2.1] "Organizowanie i nadzorowanie profilaktyki chorób zębów i przyzębia w żłobkach, przedszkolach i szkołach"; 5 — [2.2.3] "wykonując na jego zlecenie protezy zębowe stałe i ruchome, aparaty ortodontyczne, szyny"
+dowód: [2.2.2] "Przygotowanie gabinetu stomatologicznego do pracy."
+A: KLUCZ
+B: mutacja=dodanie pozycji 5 | kotwica=zachowuje trzy prawdziwe pozycje, dokładając fałszywą o protetyce | granica=wykonywanie protez zębowych materiał przypisuje technikowi dentystycznemu, nie asystentce
+C: mutacja=podmiana pozycji 3, 4 na 2 | kotwica=zestawia jedną prawdziwą pozycję z fałszywą o profilaktyce środowiskowej | granica=organizowanie profilaktyki w placówkach oświatowych to zadanie higienistki, nie asystentki
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o protetyce | granica=wykonywanie protez zębowych materiał przypisuje wprost technikowi dentystycznemu
+E: mutacja=podmiana pozycji 3 na 2 | kotwica=zamienia prawdziwą pozycję o asyście na fałszywą o profilaktyce środowiskowej | granica=materiał przypisuje organizowanie profilaktyki w placówkach oświatowych higienistce dentystycznej
+
+---
+
+ID: ZAC02-006
+TEMAT: ZAC-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących skutków pracy stomatologa w pozycji stojącej i siedzącej:
+
+1) Praca w pozycji stojącej prowadzi głównie do żylaków kończyn dolnych, natomiast praca siedząca nie wiąże się z tym ryzykiem.
+2) Nieprawidłowości wynikające z pozycji siedzącej obejmują zmniejszone napięcie mięśni rąk, ponieważ nie trzeba ich unosić do góry.
+3) Praca w pozycji stojącej nigdy nie prowadzi do zmian w stawie biodrowym.
+4) Długotrwała praca w pozycji siedzącej sprzyja zakażeniom górnych dróg oddechowych.
+5) Najmniej wyczerpująca dla lekarza stomatologa jest praca w pozycji siedzącej przy leżącym pacjencie.
+
+A. 1 i 4
+B. 2 i 5
+C. tylko 4
+D. 1, 3 i 4
+E. 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Materiał wprost stwierdza, że długotrwała praca siedząca **sprzyja zakażeniom górnych dróg oddechowych**, a **najmniej wyczerpująca** dla lekarza stomatologa jest praca w pozycji siedzącej przy leżącym pacjencie. Zarówno praca stojąca, jak i siedząca prowadzą do żylaków kończyn dolnych — to nie jest ryzyko ograniczone wyłącznie do pozycji stojącej. Nieprawidłowości pozycji siedzącej obejmują natomiast **nadmierne**, a nie zmniejszone, napięcie mięśni rąk, a praca stojąca prowadzi właśnie do zmian w stawie biodrowym.
+
+PROJEKT:
+encja: skutki zdrowotne długotrwałej pracy stomatologa w pozycji stojącej i siedzącej
+prawda: 4, 5
+fałsz: 1 — [2.3.2] "Natomiast długotrwała praca siedząca powoduje zmiany w kręgosłupie, żylaki kończyn dolnych i okolicy odbytu oraz sprzyja zakażeniom górnych dróg oddechowych."; 2 — [2.3.2] "Nadmierne napięcie mięśni rąk ze względu na konieczność unoszenia ich do góry."; 3 — [2.3.2] "Tak więc długotrwała praca stomatologa w pozycji stojącej prowadzi przede wszystkim do zmian w kręgosłupie, w stawach biodrowym i skokowym"
+dowód: [2.3.2] "Najmniej wyczerpująca jest praca lekarza stomatologa w pozycji siedzącej przy leżącym pacjencie."
+A: mutacja=podmiana pozycji 4, 5 na 2, 3 | kotwica=zestawia dwa fałszywe stwierdzenia o napięciu mięśni i stawie biodrowym | granica=pozycja siedząca zwiększa, a nie zmniejsza napięcie mięśni rąk, a pozycja stojąca prowadzi do zmian w stawie biodrowym
+B: mutacja=usunięcie pozycji 4 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o metodzie najmniej wyczerpującej | granica=pomija fakt, że pozycja siedząca sprzyja zakażeniom górnych dróg oddechowych
+C: mutacja=usunięcie pozycji 5 | kotwica=ogranicza prawdziwy zestaw tylko do jednej pozycji o zakażeniach | granica=pomija fakt, że najmniej wyczerpująca jest praca siedząca przy leżącym pacjencie
+D: mutacja=dodanie pozycji 1, 3 | kotwica=łączy prawdziwy zestaw z dwoma fałszywymi stwierdzeniami o pozycji stojącej | granica=żylaki dotyczą obu pozycji, a pozycja stojąca prowadzi do zmian w stawie biodrowym wbrew stwierdzeniu
+E: KLUCZ
+
+---
+
+ID: ZAC02-007
+TEMAT: ZAC-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Praca statyczna mięśni stomatologa nie prowadzi do:
+
+A. zmęczenia mięśni i zmniejszenia wydajności pracy
+B. wyrównania miejscowego krążenia krwi
+C. zachwiania stosunku między zapotrzebowaniem a zaopatrzeniem mięśni w krew
+D. nagromadzenia produktów przemiany materii w obrębie napiętych statycznie mięśni, co dodatkowo pogłębia miejscowe niedotlenienie tkanek i przyspiesza subiektywne odczucie zmęczenia u pracującego lekarza
+E. miejscowego wzrostu ciśnienia i zagęszczenia krwi w naczyniach
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Wyrównanie miejscowego krążenia krwi** jest skutkiem pracy dynamicznej, w której skurcze i rozkurcze mięśni wyrównują krążenie — nie pracy statycznej. Praca statyczna mięśni prowadzi odwrotnie: do miejscowego wzrostu ciśnienia i zagęszczenia krwi, zachwiania stosunku między zapotrzebowaniem a zaopatrzeniem w krew, nagromadzenia produktów przemiany materii oraz w efekcie do **zmęczenia mięśni i zmniejszenia wydajności pracy**. Mechanizm ten materiał opisuje jako łańcuch przyczynowo-skutkowy, w którym każdy kolejny etap wynika z poprzedniego.
+
+PROJEKT:
+encja: łańcuch skutków pracy statycznej mięśni stomatologa
+dowód: [2.3.1] "Praca statyczna mięśni jest wynikiem wzmożenia ich napięcia bez skrócenia włókien mięśniowych, co wywołuje miejscowy wzrost ciśnienia i zagęszczenie krwi w naczyniach, zachwianie stosunku między zapotrzebowaniem a zaopatrzeniem w krew, a w rezultacie nagromadzenie produktów przemiany materii, zmęczenie mięśni i zmniejszenie wydajności pracy."
+A: mutacja=slot łańcucha | kotwica=zmęczenie i spadek wydajności to intuicyjny końcowy skutek przeciążenia mięśni | granica=materiał wprost wymienia ten skutek jako efekt pracy statycznej, więc nie może być kluczem pytania negatywnego
+B: KLUCZ
+C: mutacja=slot łańcucha | kotwica=zachwianie zapotrzebowania i zaopatrzenia w krew brzmi jak zaawansowany, mniej oczywisty skutek | granica=materiał wymienia ten skutek wprost jako element łańcucha pracy statycznej
+D: mutacja=slot łańcucha | kotwica=nagromadzenie metabolitów jest częstym skojarzeniem ze zmęczeniem mięśniowym | granica=materiał wymienia ten skutek wprost, a rozbudowany opis nie zmienia jego przynależności do łańcucha pracy statycznej
+E: mutacja=slot łańcucha | kotwica=wzrost ciśnienia i zagęszczenie krwi to pierwszy, najbardziej bezpośredni skutek napięcia mięśni | granica=materiał wymienia ten skutek jako początkowy element łańcucha pracy statycznej
+
+---
+
+ID: ZAC02-008
+TEMAT: ZAC-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż maksymalną liczbę obrotów na minutę osiąganą przez wiertarkę turbinową, zgodnie z materiałem:
+
+A. do 450 tys. obr./minutę
+B. do 120 tys. obr./minutę
+C. do 45 tys. obr./minutę
+D. do 4500 tys. obr./minutę
+E. do 900 tys. obr./minutę
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Materiał podaje wprost, że wiertarka turbinowa osiąga obroty **do 450 tys. obr./minutę**. Wartość 120 tys. obr./minutę dotyczy w materiale **wiertarki szybkoobrotowej**, czyli innego, wolniejszego urządzenia wymienionego w tym samym zdaniu. Pozostałe wartości — 45 tys., 4500 tys. i 900 tys. — nie występują w materiale i powstają przez przesunięcie przecinka lub podwojenie prawidłowej wartości.
+
+PROJEKT:
+encja: maksymalna liczba obrotów wiertarki turbinowej stosowanej w stomatologii zachowawczej
+dowód: [2.3.5] "wiertarka turbinowa do 450 tys. obr./minutę"
+A: KLUCZ
+B: mutacja=urządzenie | kotwica=ta sama jednostka i rząd wielkości, więc łatwo pomylić z prawidłową wartością | granica=materiał przypisuje 120 tys. obr./minutę wiertarce szybkoobrotowej, nie turbinowej
+C: mutacja=próg/wartość | kotwica=wygląda jak realny, zaokrąglony wynik przesunięcia przecinka | granica=materiał nie podaje wartości 45 tys. dla żadnego z opisanych urządzeń
+D: mutacja=próg/wartość | kotwica=zachowuje prawidłowe cyfry, tylko z przesuniętym rzędem wielkości | granica=materiał nie podaje wartości rzędu milionów dla żadnego z opisanych urządzeń
+E: mutacja=próg/wartość | kotwica=dwukrotność prawidłowej wartości może wydawać się wiarygodnym zaokrągleniem | granica=materiał nie podaje wartości 900 tys. dla żadnego z opisanych urządzeń
+
+---
+
+ID: ZAC02-009
+TEMAT: ZAC-02
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Autorem modyfikacji skandynawskiej metody pracy przy leżącym pacjencie, przyjętej na kongresie Europejskiego Towarzystwa Ergonomii Dentystycznej w 1997 roku w Kopenhadze, jest:
+
+A. Schön, twórca jednej z pierwszych modyfikacji metody pracy na cztery ręce wprowadzonych w Stanach Zjednoczonych jeszcze w latach pięćdziesiątych, przed powstaniem Europejskiego Towarzystwa Ergonomii Dentystycznej
+B. Barker
+C. Skovsgaard
+D. Killpatrick
+E. Beach
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Modyfikację skandynawską, przyjętą na kongresie ETED w 1997 roku w Kopenhadze i opartą na zasadzie „jeśli dobrze siedzisz i dobrze widzisz, to dobrze pracujesz", materiał przypisuje **Skovsgaardowi**. Schön, Barker, Killpatrick i Beach to autorzy wcześniejszych, amerykańskich modyfikacji metody pracy na cztery ręce z lat pięćdziesiątych — realne nazwiska z materiału, ale przypisane do innego etapu i innego kontynentu niż modyfikacja skandynawska.
+
+PROJEKT:
+encja: autorstwo modyfikacji skandynawskiej metody pracy przy leżącym pacjencie
+dowód: [2.3.2] "modyfikacja skandynawska Skovsgaarda"
+A: mutacja=osoba/etap | kotwica=to prawdziwe nazwisko z materiału, związane z tą samą metodą pracy na cztery ręce | granica=materiał przypisuje Schöna do wcześniejszych modyfikacji amerykańskich z lat pięćdziesiątych, nie do kongresu ETED w 1997 roku
+B: mutacja=osoba | kotwica=prawdziwe nazwisko wymienione w tym samym akapicie co modyfikacje metody pracy | granica=materiał przypisuje Barkera do modyfikacji amerykańskich sprzed powstania ETED
+C: KLUCZ
+D: mutacja=osoba | kotwica=prawdziwe nazwisko z tej samej listy autorów modyfikacji | granica=materiał przypisuje Killpatricka do modyfikacji amerykańskich z lat pięćdziesiątych
+E: mutacja=osoba | kotwica=prawdziwe nazwisko z tej samej listy autorów modyfikacji | granica=materiał przypisuje Beacha do modyfikacji amerykańskich, nie do kongresu ETED w Kopenhadze
+
+---
+
+ID: ZAC02-010
+TEMAT: ZAC-02
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Podczas zabiegu metodą na cztery ręce lekarz potrzebuje strzykawki wodnej do przepłukania pola zabiegowego, a asystentka musi jednocześnie obsługiwać ssak i podać formówkę. Zgodnie z zasadami podziału stanowisk pracy, prawidłowe rozmieszczenie tych elementów to:
+
+A. strzykawka wodna, ssak i formówka powinny znajdować się wyłącznie po stronie lekarza, ponieważ to on kieruje przebiegiem zabiegu
+B. strzykawka wodna znajduje się w zasięgu obu członków zespołu, natomiast ssak i formówka pozostają w dyspozycji asystentki
+C. strzykawka wodna i formówka znajdują się po stronie asystentki, a ssak wyłącznie po stronie lekarza, ponieważ to on decyduje o momencie odsysania
+D. wszystkie trzy elementy powinny być dostępne wyłącznie po stronie asystentki, aby odciążyć lekarza od czynności pomocniczych
+E. rozmieszczenie tych elementów nie ma znaczenia dla ergonomii pracy, o ile oboje mają wygodną pozycję siedzącą
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zgodnie z materiałem **strzykawka wodna** — podobnie jak dmuchawka i spray — znajduje się w zasięgu **obu członków zespołu**, natomiast **ssak i formówki** pozostają wyłącznie w dyspozycji asystentki. Centralizowanie wszystkich elementów po jednej stronie, czy to lekarza, czy asystentki, przeczy opisanemu w materiale racjonalnemu podziałowi stanowisk pracy na cztery ręce. Rozmieszczenie sprzętu ma bezpośrednie znaczenie dla ergonomii — funkcjonalne ustawienie w zasięgu ręki obojga jest jednym z warunków tej metody pracy.
+
+PROJEKT:
+encja: podział stanowisk i rozmieszczenie narzędzi między lekarzem a asystentką w pracy na cztery ręce
+dowód: [2.3.4] "Komplet narzędzi podstawowych z wiertłami i narzędziami kanałowymi powinien znajdować się w zasięgu rąk obu członków zespołu, podobnie strzykawka wodna, dmuchawka i spray. Natomiast asystentka ma do swojej tylko dyspozycji ssak, ślinociąg, kubek z wodą dla pacjenta i niektóre narzędzia, takie jak: formówki"
+A: mutacja=rozmieszczenie | kotwica=lekarz kieruje zabiegiem, więc intuicyjnie powinien mieć wszystko pod ręką | granica=materiał wprost przypisuje ssak i formówki wyłącznie asystentce, nie lekarzowi
+B: KLUCZ
+C: mutacja=rozmieszczenie | kotwica=lekarz decyduje o momencie odsysania, więc ssak kojarzy się z jego stanowiskiem | granica=materiał wprost przypisuje obsługę ssaka asystentce, nie lekarzowi
+D: mutacja=rozmieszczenie | kotwica=odciążenie lekarza od czynności pomocniczych brzmi jak cel racjonalizacji pracy | granica=materiał przypisuje strzykawkę wodną obu członkom zespołu, nie wyłącznie asystentce
+E: mutacja=znaczenie zasady | kotwica=wygodna pozycja siedząca jest rzeczywiście istotnym elementem ergonomii tej metody | granica=materiał opisuje funkcjonalne rozmieszczenie sprzętu jako odrębny, obowiązujący warunek tej metody pracy
+
+---
+
+ID: ZAC02-011
+TEMAT: ZAC-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między pozycją pacjenta a liczbą punktów podparcia jego ciała podczas zabiegu:
+
+A. pacjent w pozycji leżącej jest podparty w mniejszej liczbie punktów niż pacjent siedzący na fotelu
+B. liczba punktów podparcia nie różni się istotnie między pozycją leżącą a siedzącą
+C. pacjent siedzący na fotelu jest podparty w 16–20 punktach, a pacjent leżący tylko w 4–5 punktach
+D. pacjent w pozycji leżącej jest podparty w 16–20 punktach, a pacjent siedzący na fotelu tylko w 4–5 punktach
+E. liczba punktów podparcia zależy wyłącznie od rodzaju wykonywanego zabiegu, a nie od pozycji pacjenta
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Materiał podaje wprost, że pacjent w **pozycji leżącej** jest podparty w **16–20 punktach**, czyli na całej długości ciała, natomiast **pacjent siedzący** na fotelu jest podparty tylko w **4–5 punktach**. To większe podparcie zmniejsza napięcie nerwowo-mięśniowe pacjenta leżącego. Zamiana tych dwóch wartości miejscami to najczęstsza pułapka przy zapamiętywaniu tej zależności — kierunek jest odwrotny do intuicji, że fotel z oparciem daje więcej punktów podparcia niż leżenie.
+
+PROJEKT:
+encja: liczba punktów podparcia ciała pacjenta w pozycji leżącej i siedzącej
+dowód: [2.3.3] "Zmniejsza się jego napięcie nerwowo-mięśniowe dzięki leżącej pozycji, z podparciem w 16–20 punktach, a więc na całej długości ciała. Pacjent siedzący na fotelu jest podparty tylko w 4–5 punktach."
+A: mutacja=kierunek | kotwica=fotel z oparciem intuicyjnie kojarzy się z lepszym podparciem niż leżenie | granica=materiał wprost podaje odwrotną zależność — pozycja leżąca daje więcej punktów podparcia
+B: mutacja=zależność | kotwica=sugeruje, że różnica między pozycjami jest pomijalna | granica=materiał podaje konkretne, wyraźnie różne wartości dla obu pozycji
+C: mutacja=podmiana wartości między parą | kotwica=te same liczby co w kluczu, tylko zamienione miejscami między pozycjami | granica=materiał przypisuje 16–20 punktów pozycji leżącej, a nie siedzącej na fotelu
+D: KLUCZ
+E: mutacja=zależność | kotwica=rodzaj zabiegu rzeczywiście wpływa na wybór pozycji, co może mylić z przyczyną liczby punktów podparcia | granica=materiał wiąże liczbę punktów podparcia z pozycją ciała, a nie z rodzajem zabiegu
+
+---
+
+ID: ZAC02-012
+TEMAT: ZAC-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących niedogodności metody pracy przy leżącym pacjencie:
+
+1) Metoda pracy przy leżącym pacjencie może być stosowana bez ograniczeń u wszystkich pacjentów, niezależnie od stanu ogólnego.
+2) Ssak może być początkowo nieprzyjemny dla pacjenta, nadmiernie wysuszając i oziębiając jamę ustną.
+3) Strumień wody chłodzącej z turbiny nigdy nie stwarza ryzyka rozprzestrzenienia infekcji podczas zabiegu.
+4) Wszystkie unity stomatologiczne mają identycznie skonstruowane ssaki, bez różnic w poziomie hałasu czy długości wysięgnika.
+5) Strumień wody chłodzącej może podczas nieostrożnej pracy zalać twarz pacjenta.
+
+A. 1 i 4
+B. 2 i 5
+C. tylko 4
+D. 1, 3 i 4
+E. 2, 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Materiał wprost wymienia wśród niedogodności metody pracy przy leżącym pacjencie to, że **ssak może być początkowo nieprzyjemny dla pacjenta**, nadmiernie wysuszając jamę ustną, oraz że **strumień wody chłodzącej** może przy nieostrożnej pracy **zalać twarz pacjenta**. Metoda ta ma udokumentowane przeciwwskazania, więc nie może być stosowana bez ograniczeń u wszystkich pacjentów. Materiał podaje też, że w niektórych unitach ssaki są zbyt hałaśliwe lub mają zbyt krótki wysięgnik, a strumień wody chłodzącej może dawać „rozbryzg" infekcji — obie te rzeczy przeczą stwierdzeniom o jednolitości sprzętu i braku ryzyka infekcji.
+
+PROJEKT:
+encja: niedogodności metody pracy przy leżącym pacjencie związane ze sprzętem i przeciwwskazaniami
+prawda: 2, 5
+fałsz: 1 — [2.3.4] "Nie wszystkie zabiegi i nie u wszystkich pacjentów mogą być w ten sposób wykonywane"; 3 — [2.3.4] "odbijając się od zęba, dać duży „rozbryzg” infekcji z ust pacjenta, narażając zespół na zakażenie"; 4 — [2.3.4] "W niektórych unitach ssaki są zbyt hałaśliwe lub mają zbyt krótki „rękaw” (wysięgnik)"
+dowód: [2.3.4] "Strumień wody chłodzącej może podczas nieostrożnej pracy zalać twarz pacjenta"
+A: mutacja=podmiana pozycji 2, 5 na 1, 4 | kotwica=zestawia dwa fałszywe stwierdzenia o uniwersalności metody i jednolitości sprzętu | granica=metoda ma udokumentowane przeciwwskazania, a ssaki różnią się między unitami
+B: KLUCZ
+C: mutacja=usunięcie pozycji 2 i 5, dodanie 4 | kotwica=izoluje jedno fałszywe stwierdzenie o jednolitości sprzętu, licząc na skojarzenie z realnym problemem hałasu | granica=materiał opisuje różnice między unitami, a nie ich identyczną konstrukcję
+D: mutacja=podmiana pozycji 2, 5 na 1, 3, 4 | kotwica=zestawia trzy fałszywe stwierdzenia o uniwersalności metody, ryzyku infekcji i sprzęcie | granica=wszystkie trzy przeczą wprost opisanym w materiale ograniczeniom i ryzykom
+E: mutacja=podmiana pozycji 5 na 3, 4 | kotwica=zachowuje jedną prawdziwą pozycję o ssaku przy dwóch fałszywych o infekcji i sprzęcie | granica=materiał opisuje ryzyko rozbryzgu infekcji i różnice w konstrukcji ssaków między unitami
+
+---

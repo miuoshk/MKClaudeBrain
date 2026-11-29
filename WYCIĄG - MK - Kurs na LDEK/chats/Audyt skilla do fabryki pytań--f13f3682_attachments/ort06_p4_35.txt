@@ -1,0 +1,1147 @@
+ID: ORT06-301
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących historii techniki Edgewise:
+
+1) Angle skonstruował pionowy łuk taśmowy (ribbon-arch)
+2) łuk taśmowy leżał w poziomej szczelinie zamka
+3) Mershon wprowadził do leczenia łuk taśmowy w 1906 roku
+4) Angle rozwinął system aparatów wielopierścieniowych w 1917 roku
+5) Mershon wprowadził łuk językowy z przylutowanymi sprężynami
+
+A. 2, 4 i 5
+B. 2, 3, 4 i 5
+C. 2 i 5
+D. 2 i 3
+E. 1 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Łuk taśmowy leżał w **poziomej szczelinie zamka**, a **Mershon** wprowadził do leczenia w **1917 roku** łuk językowy z **przylutowanymi sprężynami**. Fałszywe są trzy pozostałe pozycje: Angle skonstruował łuk taśmowy **pionowy**, nie poziomy — dopiero jego ułożenie w zamku było poziome, co jest inną cechą tego samego elementu. To Mershon wprowadził łuk językowy w 1917 roku, a nie łuk taśmowy — tę datę i element przypisano niewłaściwej osobie. Angle rozwinął system wielopierścieniowy w **1906 roku**, nie 1917 — ta data należy do Mershona.
+
+PROJEKT:
+encja: historia techniki Edgewise
+prawda: 2, 5
+fałsz: 1 — [7.9.1] Skonstruował pionowy łuk taśmowy (ribbon-arch); 3 — [7.9.1] Mershon wprowadził do leczenia w 1917 roku łuk językowy z przylutowanymi sprężynami; 4 — [7.9.1] Na początku stulecia w 1906 roku Edward Angle rozwinął system aparatów wielopierścieniowych
+dowód: [7.9.1] Łuk taśmowy […] leżał w poziomej szczelinie zamka
+A: mutacja=podmiana pozycji 2 na 4 | kotwica=data 1917 pojawia się w tekście | granica=to data Mershona, nie Angle'a
+B: mutacja=dodanie pozycji 3, 4 | kotwica=komplet dat i nazwisk brzmi wiarygodnie | granica=obie daty są przypisane niewłaściwie
+C: KLUCZ
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje prawdziwą pozycję o poziomej szczelinie | granica=to Mershon wprowadził łuk językowy w 1917
+E: mutacja=podmiana pozycji 2 na 1 | kotwica=łuk pionowy brzmi jak realny opis konstrukcji | granica=łuk był skonstruowany pionowo, ale ułożony poziomo
+
+---
+
+ID: ORT06-302
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pierścienie stosowane jako elementy mocujące w technice Edgewise wykonane są ze stali chromoniklowej o grubości:
+
+A. 0,05 mm
+B. 0,1 mm
+C. 0,3 mm
+D. 0,5 mm
+E. 1,0 mm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pierścienie są fabrycznie wykonanymi obrączkami ze stali chromoniklowej o grubości **0,1 mm**, z dospawanym zaczepem, stosowanymi najczęściej na pierwsze i drugie zęby trzonowe. Zaczepy mocowane od strony policzkowej to rurki i zamki — w szczęce najczęściej stosuje się rurki **potrójne**, w żuchwie **podwójne**. Wartość 0,1 mm dotyczy samego pierścienia jako obrączki; nie należy jej mylić z grubością drutów stosowanych w kleszczach do pracy na łukach grubych (0,5–1,5 mm) ani cienkich (0,3–0,7 mm).
+
+PROJEKT:
+encja: grubość pierścieni w technice Edgewise
+dowód: [7.9.1] są to fabrycznie wykonane obrączki ze stali chromoniklowej o grubości 0,1 mm
+A: mutacja=wartość | kotwica=cieńsza obrączka sugeruje delikatność | granica=źródło podaje 0,1 mm
+B: KLUCZ
+C: mutacja=wartość | kotwica=sąsiaduje z zakresem grubości łuków cienkich | granica=dotyczy grubości drutu, nie pierścienia
+D: mutacja=wartość | kotwica=mieści się w zakresie łuków cienkich | granica=to grubość materiału łuku, nie pierścienia
+E: mutacja=wartość | kotwica=mieści się w zakresie łuków grubych | granica=to grubość materiału pracownianego, nie pierścienia
+
+---
+
+ID: ORT06-303
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących elementów mocujących w technice Edgewise:
+
+1) zaczepy mocowane są od strony językowej pierścienia
+2) zamki Edgewise mają szczelinę wąską w wymiarze poprzecznym
+3) zamki Begga mają szczelinę wąską w wymiarze poprzecznym
+4) druty ligaturowe stanowią główny element czynny łuku
+5) zamki wykonuje się wyłącznie ze stali
+
+A. tylko 2
+B. 1 i 2
+C. 1 i 3
+D. 1 i 4
+E. 2, 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Zaczepy** to metalowe paski, haczyki i uszka mocowane od strony **językowej** pierścienia. **Zamki Begga** mają szczelinę **wąską** w wymiarze poprzecznym — to właśnie odróżnia je od zamków **Edgewise**, w których szczelina jest **szeroka** (0,018" lub 0,022" szerokości przy głębokości 0,028"). Elementem czynnym łuku są **druty**, ale nie ligaturowe — te pełnią funkcję pomocniczą przy mocowaniu łuku do zamka. Zamki wykonuje się z różnych materiałów: stali, tytanu, tworzyw sztucznych i porcelany, nie wyłącznie ze stali.
+
+PROJEKT:
+encja: elementy mocujące w technice Edgewise
+prawda: 1, 3
+fałsz: 2 — [7.9.1] zamki, w których szczelina dla drutu jest szeroka w wymiarze poprzecznym – są to zamki Edgewise; 4 — [7.9.1] Druty – odgrywają rolę elementu czynnego; 5 — [7.9.1] Zamki: wykonane są ze stali, tytanu, tworzyw sztucznych i porcelany
+dowód: [7.9.1] zamki, w których szczelina jest wąska w wymiarze poprzecznym – są to zamki Begga
+A: mutacja=usunięcie pozycji 1, 3 | kotwica=opis szczeliny Edgewise wydaje się kluczowy | granica=to opis zamków Begga, nie Edgewise
+B: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje prawdziwą pozycję o zaczepach | granica=szeroka szczelina cechuje Edgewise, nie Begga
+D: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje prawdziwą pozycję o zaczepach | granica=elementem czynnym są druty ogólnie, nie ligaturowe
+E: mutacja=podmiana pozycji 1 na 2, 3, 4 | kotwica=komplet cech technicznych brzmi wiarygodnie | granica=trzy dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-304
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wytrzymałość na rozciąganie drutu twardego mieści się w przedziale:
+
+A. 500–650 N/mm²
+B. 1400–1600 N/mm²
+C. 1800–2000 N/mm²
+D. 2300–2500 N/mm²
+E. 2800–3000 N/mm²
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Według klasyfikacji opartej na wytrzymałości na rozciąganie drut **twardy** mieści się w przedziale **1400–1600 N/mm²**. Skala rośnie w czterech krokach: drut **miękki** (500–650 N/mm²), twardy, **sprężysty** (1800–2000 N/mm²) i **bardzo sprężysty** (2300–2500 N/mm²). W praktyce wytrzymałość na rozciąganie jest głównym kryterium oceny sprężystości drutu, a zgodnie z prawem Hooka im większa jest granica wytrzymałości, tym większa granica sprężystości materiału.
+
+PROJEKT:
+encja: klasyfikacja drutów wg wytrzymałości na rozciąganie
+dowód: [7.9.2] drut twardy 1400–1600 N/mm²
+A: mutacja=kategoria | kotwica=prawdziwy zakres, ale drutu miękkiego | granica=to najniższa kategoria w skali
+B: KLUCZ
+C: mutacja=kategoria | kotwica=prawdziwy zakres, ale drutu sprężystego | granica=to kategoria powyżej twardego
+D: mutacja=kategoria | kotwica=prawdziwy zakres, ale drutu bardzo sprężystego | granica=to najwyższa kategoria w skali
+E: mutacja=wartość | kotwica=wyższa wartość sugeruje większą wytrzymałość | granica=źródło kończy skalę na 2500 N/mm²
+
+---
+
+ID: ORT06-305
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących obróbki cieplnej drutów ortodontycznych:
+
+1) likwiduje napięcia wewnętrzne spowodowane obróbką plastyczną
+2) prowadzi do rekrystalizacji stopu
+3) temperatura procesu wynosi 260–460°C
+4) czas oddziaływania wynosi od 5 do 7,5 minuty
+5) dotyczy między innymi stali chromokobaltowej
+
+A. 1, 2 i 5
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Obróbka cieplna **likwiduje napięcia wewnętrzne** drutu spowodowane obróbką plastyczną i doprowadza do **rekrystalizacji** stopu, przebiegając w temperaturze **260–460°C**; dotyczy to między innymi **stali chromokobaltowej**, ogrzewanej do uzyskania ciemnobrązowego przebarwienia powierzchni. Fałszywy jest wyłącznie czas oddziaływania: wynosi on **od 0,5 do 0,75 minuty**, a nie od 5 do 7,5 minuty — dziesięciokrotne wydłużenie czasu w tej temperaturze zniszczyłoby właściwości drutu zamiast je poprawić.
+
+PROJEKT:
+encja: obróbka cieplna drutów ortodontycznych
+prawda: 1, 2, 3, 5
+fałsz: 4 — [7.9.2] czas jej oddziaływania od 0,5 do 0,75 min
+dowód: [7.9.2] Obróbka cieplna likwiduje napięcia wewnętrzne drutu, spowodowane obróbką plastyczną, i doprowadza do rekrystalizacji stopu
+A: mutacja=usunięcie pozycji 3, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija temperaturę procesu
+B: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=czas wynosi 0,5–0,75 minuty
+C: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=czas procesu wydaje się kluczowy | granica=cztery pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=czas wynosi 0,5–0,75 minuty
+E: KLUCZ
+
+---
+
+ID: ORT06-306
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena drutu typu twist flex jest prawidłowa?
+
+A. składa się z jednego grubego drutu o dużej średnicy
+B. daje dużą możliwość kontroli i precyzyjnego wiązania
+C. składa się z kilku cienkich drutów skręconych ze sobą
+D. nie wykazuje skłonności do rozplatania się na końcach
+E. jest zalecany głównie w fazie retencji aktywnej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Drut twist flex **składa się z 3, 6 lub 8 cienkich drutów skręconych ze sobą**, przez co uzyskuje się duże możliwości defleksyjne. Ma jednak **skłonność do rozplatania się** na końcach i może kaleczyć tkanki miękkie — dlatego przed osadzeniem należy jego końce zlutować. Daje **małą możliwość kontroli**, a zbyt mocne wiązanie może doprowadzić do niekontrolowanego wychylenia zębów siecznych. Wskazaniem jest faza **niwelizacji** oraz retainer, a nie faza retencji aktywnej — retencja jako taka nie jest fazą „aktywną" w tym sensie.
+
+PROJEKT:
+encja: drut twist flex
+dowód: [7.9.2] drut ten składa się z 3, 6 lub 8 cienkich drutów skręconych ze sobą
+A: mutacja=budowa | kotwica=grubszy drut kojarzy się ze stabilnością | granica=drut składa się z kilku cienkich splecionych żył
+B: mutacja=kontrola | kotwica=precyzja wydaje się zaletą materiału | granica=drut daje małą możliwość kontroli
+C: KLUCZ
+D: mutacja=cecha materiałowa | kotwica=lustrzane odwrócenie klucza | granica=drut ma skłonność do rozplatania się
+E: mutacja=wskazanie | kotwica=retencja kojarzy się ze stabilizacją | granica=wskazaniem jest faza niwelizacji i retainer
+
+---
+
+ID: ORT06-307
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących stopu tytanowo-molibdenowego (TMA):
+
+1) daje się lutować i spawać
+2) daje się łatwo formować bez ryzyka złamania przy ostrych zagięciach
+3) wykazuje bardzo duże tarcie
+4) stosowany jest w sprężynach retrakcyjnych i prostujących kły
+5) nie wolno wykonywać na nim zagięć powyżej 90°
+
+A. 1, 2 i 5
+B. tylko 4
+C. 2, 3 i 4
+D. 1, 3 i 4
+E. 1, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Stop TMA **daje się lutować i spawać**, wykazuje **bardzo duże tarcie** i stosowany jest w **sprężynach retrakcyjnych, prostujących kły oraz sprężynach intruzyjnych**. Fałszywe są dwie pozycje: przy ostrych zagięciach dodatek tytanu wpływa na **kruchość** stopu, co grozi złamaniem drutu — więc nie daje się on formować bez tego ryzyka. Ograniczenie zagięć do 90° dotyczy natomiast stopu **niklowo-tytanowego (NiTi)**, nie TMA — łuki NiTi powyżej tej wartości pękają i dlatego powinny być zaginane za rurkami na pierścieniach zębów trzonowych.
+
+PROJEKT:
+encja: stop tytanowo-molibdenowy (TMA)
+prawda: 1, 3, 4
+fałsz: 2 — [7.9.2] przy ostrych zagięciach występuje możliwość złamania drutu, gdyż dodatek tytanu wpływa na kruchość stopu; 5 — [7.9.2] można wykonywać na nim zagięcia tylko do 90°, później następuje pęknięcie drutu — to cecha stopu NiTi, nie TMA
+dowód: [7.9.2] sprężyny retrakcyjne, prostujące kły, sprężyny intruzyjne, łuki częściowe w technikach segmentowych
+A: mutacja=podmiana pozycji 3, 4 na 2, 5 | kotwica=obie pozycje brzmią jak realne właściwości | granica=obie są przekłamane lub przypisane innemu stopowi
+B: mutacja=usunięcie pozycji 1, 3 | kotwica=zastosowanie w sprężynach jest prawdziwe | granica=pomija lutowanie i wielkość tarcia
+C: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=ostre zagięcia grożą złamaniem
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=ograniczenie do 90° dotyczy stopu NiTi
+
+---
+
+ID: ORT06-308
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka w fazie niwelacji, planowane zastosowanie stopu niklowo-tytanowego zachowującego się jak stopy konwencjonalne, z liniową zmianą sprężystości i bardzo niskim modułem sprężystości. Właściwym wyborem jest stop typu:
+
+A. martenzyt, np. Nitinol
+B. pseudosupersprężysty, np. Sentaloy
+C. stal chromokobaltowa
+D. TMA
+E. twist flex
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Opisane cechy — zachowanie jak stopy konwencjonalne, **liniowa zmiana sprężystości** i **bardzo niski moduł sprężystości** z podatnością na ugięcie — odpowiadają stopowi **martenzytycznemu**, którego przykładem jest **Nitinol**. Odmiennie zachowuje się stop **pseudosupersprężysty**, na przykład Sentaloy: podczas zginania siła wzrasta do pewnego momentu, a przy dalszym zginaniu pozostaje **stała** (pseudosprężystość), co jest zachowaniem nieliniowym, przeciwnym do opisanego. Stal chromokobaltowa, TMA i twist flex to zupełnie inne materiały, nie należące do grupy stopów NiTi.
+
+PROJEKT:
+encja: martenzytyczny stop NiTi
+dowód: [7.9.2] Martenzyt (np. Nitinol) – zachowuje się jak stopy konwencjonalne (liniowa zmiana sprężystości) o bardzo niskim module sprężystości
+A: KLUCZ
+B: mutacja=typ stopu | kotwica=oba stopy należą do grupy NiTi | granica=pseudosprężystość to zachowanie nieliniowe
+C: mutacja=materiał | kotwica=obróbka termiczna kojarzy się z tym materiałem | granica=to inny stop, spoza grupy NiTi
+D: mutacja=materiał | kotwica=również stop stosowany w sprężynach | granica=TMA nie jest stopem NiTi
+E: mutacja=materiał | kotwica=również elastyczny drut wieloniciowy | granica=twist flex to skręcone druty stalowe
+
+---
+
+ID: ORT06-309
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną koncepcji łuku idealnego jest stwierdzenie, że:
+
+A. zakłada, iż ząb powinien pozostać w pozycji wynikającej z jego ustawienia anatomicznego
+B. opiera się na badaniach osób nieleczonych ortodontycznie z idealną okluzją
+C. nie uwzględnia podziału łuku na segmenty
+D. dotyczy wyłącznie kształtu łuku, pomijając jego wielkość i symetrię
+E. jest stosowana wyłącznie w przypadkach ekstrakcyjnych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Koncepcja łuku idealnego bazuje na badaniach przeprowadzanych u **zdrowych, nieleczonych ortodontycznie ochotników** z **idealną okluzją**. Zakłada ona, że każdy ząb ma swoje miejsce w łuku, **przeważnie inne**, niż to wynika z jego ustawienia anatomicznego — więc twierdzenie o pozostawieniu zęba w pozycji anatomicznej jest odwrotnością tej koncepcji. Łuki dzieli się na cztery **segmenty**: sieczny, kłowy, przedtrzonowcowy i trzonowcowy, a na koncepcję składają się kształt, **wielkość, symetria i harmonia** łuku — nie tylko kształt. Zasadę tę należy respektować szczególnie w przypadkach **nieekstrakcyjnych**.
+
+PROJEKT:
+encja: koncepcja łuku idealnego
+dowód: [7.9.2] Bazuje ona na badaniach przeprowadzanych u zdrowych, nieleczonych ortodontycznie ochotników z idealną okluzją
+A: mutacja=założenie | kotwica=lustrzane odwrócenie klucza | granica=ząb ma miejsce inne niż anatomiczne
+B: KLUCZ
+C: mutacja=struktura | kotwica=segmenty wydają się szczegółem technicznym | granica=łuk dzieli się na cztery segmenty
+D: mutacja=zakres | kotwica=kształt jest najbardziej oczywistym elementem | granica=obejmuje też wielkość, symetrię i harmonię
+E: mutacja=zastosowanie | kotwica=ekstrakcje wymagają precyzyjnego planowania | granica=szczególnie dotyczy przypadków nieekstrakcyjnych
+
+---
+
+ID: ORT06-310
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zagięcia pierwszego rzędu (1°), określane jako inset lub offset, odpowiadają:
+
+A. przesunięciom policzkowo-językowym poszczególnych zębów
+B. kontroli osi policzkowo-językowych zębów, czyli torkowi
+C. zagięciom angulacyjnym w płaszczyźnie pionowej
+D. korekcie linii pośrodkowej
+E. ustawieniu zębów w I klasie kłowej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Elementy 1°, określane jako **inset** (do wewnątrz) lub **offset** (na zewnątrz), odpowiadają **policzkowo-językowym przesunięciom** poszczególnych zębów. Kontrola osi policzkowo-językowych, czyli **tork**, to elementy **3°**, a zagięcia angulacyjne w płaszczyźnie pionowej (artistik, tip-back, sweep) to elementy **2°** — oba warianty przypisują opis niewłaściwemu rzędowi zagięć. Korekta linii pośrodkowej i ustawienie kłów w I klasie to zadania kliniczne konkretnych faz leczenia, nie definicje elementów łuku idealnego.
+
+PROJEKT:
+encja: elementy 1° (inset/offset)
+dowód: [7.9.2] odpowiadają policzkowo-językowym przesunięciom poszczególnych zębów
+A: KLUCZ
+B: mutacja=rząd elementu | kotwica=prawdziwa definicja, ale elementów 3° | granica=to definicja torku, nie inset/offset
+C: mutacja=rząd elementu | kotwica=prawdziwa definicja, ale elementów 2° | granica=to zagięcia angulacyjne, inny rząd
+D: mutacja=poziom opisu | kotwica=korekta linii to realne zadanie kliniczne | granica=to zadanie fazy leczenia, nie definicja elementu
+E: mutacja=poziom opisu | kotwica=I klasa kłowa to realny cel leczenia | granica=nie jest definicją zagięcia pierwszego rzędu
+
+---
+
+ID: ORT06-311
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących leczenia wbudowanego w zamki:
+
+1) polega na integracji angulacji i torku z budową zamka
+2) alternatywą jest wykonywanie tych elementów jako zagięć na łuku czworokątnym
+3) Jarabak po raz pierwszy zastosował zamki z torkiem i angulacją w 1963 roku
+4) technikę tę jako pierwszy zastosował Andrews w 1970 roku
+5) eliminuje konieczność stosowania jakichkolwiek zamków
+
+A. 1, 2 i 3
+B. 2, 3, 4 i 5
+C. tylko 4
+D. 2, 3 i 4
+E. 1, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Leczenie wbudowane w zamki polega na **integracji angulacji i torku z budową zamka**, w przeciwieństwie do wykonywania tych elementów jako **zagięć na łuku czworokątnym**. **Jarabak** po raz pierwszy zastosował zamki z torkiem i angulacją w **1963 roku** — to wcześniejsze rozwiązanie, na którym oparła się później technika straight-wire Andrewsa z **1970 roku**, a nie odwrotnie. Leczenie wbudowane w zamki **nie eliminuje** zamków — przeciwnie, to właśnie zamek staje się nośnikiem torku i angulacji zamiast samego łuku.
+
+PROJEKT:
+encja: leczenie wbudowane w zamki
+prawda: 1, 2, 3
+fałsz: 4 — [7.9.1] Jarabak po raz pierwszy w 1963 roku zastosował zamki z torkiem i angulacją — to Jarabak, nie Andrews, był pierwszy; 5 — leczenie wbudowane w zamki opiera się na zamkach, nie eliminuje ich
+dowód: [7.9.1] Jarabak po raz pierwszy w 1963 roku zastosował zamki z torkiem i angulacją
+A: KLUCZ
+B: mutacja=podmiana pozycji 1 na 4, 5 | kotwica=obie dodane pozycje brzmią jak fakty historyczne | granica=Jarabak wyprzedził Andrewsa o 7 lat
+C: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=data Andrewsa jest znana z innych źródeł | granica=to Jarabak był pierwszy w 1963
+D: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=Jarabak wyprzedził Andrewsa
+E: mutacja=podmiana pozycji 2, 3 na 4, 5 | kotwica=zachowuje prawdziwą pozycję o integracji | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-312
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W technice Edgewise wyróżnia się według Hasunda liczbę faz leczenia równą:
+
+A. 3
+B. 4
+C. 5
+D. 6
+E. 7
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Według Hasunda w technice Edgewise wyróżnia się **5 faz** leczenia: niwelacji, prowadzenia, kontrakcji, wyrównania i retencji. Każda faza ma swoje **zadania szczególne** (warunkujące przejście do fazy kolejnej) oraz **zadania przechodnie** (towarzyszące — kontrola zakotwienia, harmonia łuków, higiena), realizowane równolegle przez cały tok leczenia.
+
+PROJEKT:
+encja: liczba faz leczenia w technice Edgewise
+dowód: [7.9.3] W technice Edgewise wyróżnia się 5 faz leczenia (wg Hasunda)
+A: mutacja=liczba | kotwica=mniejsza liczba brzmi jak uproszczony podział | granica=źródło wymienia pięć faz
+B: mutacja=liczba | kotwica=sąsiaduje z prawidłową liczbą | granica=źródło wymienia pięć faz
+C: KLUCZ
+D: mutacja=liczba | kotwica=sąsiaduje z prawidłową liczbą | granica=źródło wymienia pięć faz
+E: mutacja=liczba | kotwica=większa liczba sugeruje szczegółowy podział | granica=źródło wymienia pięć faz
+
+---
+
+ID: ORT06-313
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących fazy niwelacji w technice Edgewise:
+
+1) można ją rozpocząć dopiero po zakończeniu fazy prowadzenia
+2) do zadań szczególnych należy derotacja zębów
+3) do zadań szczególnych należy wyrównanie pozycji zamków w płaszczyźnie poziomej i pionowej
+4) stosuje się w niej łuki o dużych siłach i małej sprężystości
+5) przykładem stosowanego łuku jest Nitinol 0,014"
+
+A. 1, 2 i 5
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Do zadań szczególnych fazy niwelacji należą między innymi **derotacja** zębów oraz **wyrównanie pozycji zamków** w płaszczyźnie poziomej i pionowej. Stosuje się w niej łuki przykładowo typu **Nitinol 0,014"** oraz Sentaloy 0,016". Fałszywe są dwie pozycje: to faza niwelacji jest **pierwszą** fazą leczenia, więc nie można jej rozpocząć po fazie prowadzenia — przeciwnie, to faza prowadzenia rozpoczyna się dopiero po wykonaniu zadań fazy niwelacji. Stosuje się w niej łuki o **małych siłach i dużej sprężystości**, a nie odwrotnie — duże siły przy małej sprężystości byłyby biologicznie niekorzystne na tym etapie.
+
+PROJEKT:
+encja: faza niwelacji w technice Edgewise
+prawda: 2, 3, 5
+fałsz: 1 — [7.9.3] II. Faza prowadzenia (można ją rozpocząć, gdy zadania […] zostały wykonane) — to faza niwelacji poprzedza fazę prowadzenia, nie odwrotnie; 4 — [7.9.3] W tej fazie stosuje się łuki o małych siłach i dużej sprężystości
+dowód: [7.9.3] wyrównanie rotacji (derotacja)
+A: mutacja=podmiana pozycji 3, 4 na 1 | kotwica=zachowuje dwie prawdziwe pozycje | granica=faza niwelacji poprzedza fazę prowadzenia
+B: mutacja=dodanie pozycji 1, 4 | kotwica=komplet cech brzmi wiarygodnie | granica=obie dodane pozycje są odwrócone
+C: mutacja=usunięcie pozycji 2, 3, 5 | kotwica=siły i sprężystość wydają się kluczowe | granica=trzy pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje dwie prawdziwe pozycje | granica=faza niwelacji jest pierwsza, nie druga
+E: KLUCZ
+
+---
+
+ID: ORT06-314
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Prawidłowa angulacja kłów uzyskiwana w fazie kontrakcji techniki Edgewise wynosi:
+
+A. 2–4°
+B. 6–9°
+C. 10–13°
+D. 14–17°
+E. 18–20°
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Do zadań szczególnych fazy kontrakcji należy uzyskanie prawidłowej **I klasy kłowej**, prawidłowej pozycji pionowej zębów siecznych, prawidłowej **angulacji kłów (6–9°)** oraz prawidłowej harmonii łuków w odcinku przednim. Łuki zalecane w tej fazie to 0,016" × 0,022" SS lub 0,017" × 0,022" SS. Faza kontrakcji trwa około 3 miesięcy przy comiesięcznych wizytach co 3 tygodnie, a jej celem jest zharmonizowanie ustawienia siecznego odcinka szczęki z żuchwą.
+
+PROJEKT:
+encja: angulacja kłów w fazie kontrakcji
+dowód: [7.9.3] prawidłowa angulacja kłów (6–9°)
+A: mutacja=wartość | kotwica=mały kąt sugeruje delikatną korektę | granica=źródło podaje 6–9°
+B: KLUCZ
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 6–9°
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 6–9°
+E: mutacja=wartość | kotwica=duży kąt sugeruje wyraźną korektę | granica=źródło podaje 6–9°
+
+---
+
+ID: ORT06-315
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena fazy retencji w technice Edgewise jest prawidłowa?
+
+A. czas jej trwania zależy wyłącznie od wieku pacjenta
+B. nie zależy od obecności trzecich zębów trzonowych
+C. o zakończeniu celów leczniczych informuje ocena telerentgenogramu bocznego czaszki
+D. jest niezależna od kierunku dalszego wzrostu pacjenta
+E. czas jej trwania jest zawsze identyczny niezależnie od wyjściowej wady
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+O zakończeniu celów leczniczych postawionych w planie leczenia informuje ocena zmian w **telerentgenogramie bocznym czaszki**. Rodzaj retencji i czas trwania tej fazy zależy od **wielu** czynników jednocześnie: wyjściowej nieprawidłowości, oczekiwanego jeszcze wzrostu i jego **kierunku**, funkcji mięśniowej narządu żucia, obecności **trzecich zębów trzonowych** oraz wzorca dziedziczenia — nie od samego wieku, nie jest niezależna od kierunku wzrostu, nie pomija obecności ósemek, a czas z pewnością **nie jest zawsze identyczny**, skoro zależy od tylu zmiennych.
+
+PROJEKT:
+encja: faza retencji w technice Edgewise
+dowód: [7.9.3] O zakończeniu celów leczniczych, postawionych w planie leczenia, informuje ocena zmian w telerentgenogramie bocznym czaszki
+A: mutacja=zakres czynników | kotwica=wiek jest łatwym do zmierzenia parametrem | granica=czas zależy od wielu czynników naraz
+B: mutacja=zależność | kotwica=obecność ósemek wydaje się drugorzędna | granica=to jeden z wymienionych czynników
+C: KLUCZ
+D: mutacja=zależność | kotwica=lustrzane odwrócenie klucza | granica=kierunek wzrostu jest wymienionym czynnikiem
+E: mutacja=stałość czasu | kotwica=ujednolicenie brzmi jak uproszczenie procedury | granica=czas zależy od wyjściowej wady
+
+---
+
+ID: ORT06-316
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Technikę łuku prostego (straight-wire) wprowadził do praktyki:
+
+A. Angle w 1906 roku
+B. Mershon w 1917 roku
+C. Jarabak w 1963 roku
+D. Ricketts w latach sześćdziesiątych XX wieku
+E. Andrews w 1970 roku
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Technikę łuku prostego wprowadził **Andrews w 1970 roku**. Zakłada ona użycie łuku prostego z zamkami, w które wbudowane zostały elementy 1°, 2° i 3° — dzięki temu zbędne jest wykonywanie zagięć na łuku, co znacznie skraca czas leczenia i wizyt. Pozostałe nazwiska i daty należą do historii technik cienkołukowych, ale opisują inne osiągnięcia: **Angle** (1906) — system wielopierścieniowy, **Mershon** (1917) — łuk językowy, **Jarabak** (1963) — zamki z torkiem i angulacją, a **Ricketts** rozwinął technikę bioprogresywną w latach sześćdziesiątych.
+
+PROJEKT:
+encja: autorstwo techniki straight-wire
+dowód: [7.9.4] Technika ta została wprowadzona przez Andrewsa w 1970 roku
+A: mutacja=autor i data | kotwica=Angle jest twórcą mechanizmu krawędziowego | granica=to system wielopierścieniowy z 1906
+B: mutacja=autor i data | kotwica=prawdziwa data, ale łuku językowego | granica=Mershon wprowadził inny element
+C: mutacja=autor i data | kotwica=prawdziwa data, ale zamków z torkiem | granica=Jarabak zintegrował tork z zamkiem, nie stworzył straight-wire
+D: mutacja=autor | kotwica=Ricketts również rozwinął technikę cienkołukową | granica=to technika bioprogresywna, inna nazwa
+E: KLUCZ
+
+---
+
+ID: ORT06-317
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących techniki straight-wire:
+
+1) element 2° uzyskano przez nachylenie szczeliny zamka w kierunku mezjodystalnym
+2) tork w slocie uzyskano przez nachylenie szczeliny zamka w kierunku zgryzowo-dziąsłowym
+3) tork w podstawie uzyskano przez nachylenie całego zamka
+4) skuteczność wysoce sprężystych łuków nie zależy od jakości zakotwienia
+5) zamki ekstrakcyjne mają elementy przeciwdziałające nachylaniu zębów granicznych z luką
+
+A. tylko 4
+B. 1, 2, 3 i 4
+C. 1, 2, 3 i 5
+D. 2, 3 i 5
+E. 1, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Element **2°** (angulacja) uzyskano przez nachylenie szczeliny zamka w kierunku **mezjodystalnym**, tork w **slocie** — przez nachylenie w kierunku **zgryzowo-dziąsłowym**, a tork w **podstawie** — przez nachylenie całego zamka. **Zamki ekstrakcyjne** zaopatrzone są w elementy antyrotacyjne, przeciwdziałające tendencji do nachylania się zębów graniczących z luką poekstrakcyjną. Fałszywa jest wyłącznie pozycja czwarta: skuteczność stosowania wysoce sprężystych łuków czworokątnych zależy **przede wszystkim od dobrego zakotwienia** — jego brak jest głównym niebezpieczeństwem tej techniki, nie czynnikiem obojętnym.
+
+PROJEKT:
+encja: mechanizm elementów 2° i 3° w technice straight-wire
+prawda: 1, 2, 3, 5
+fałsz: 4 — [7.9.4] skuteczność stosowania wysoce sprężystych łuków czworokątnych zależy przede wszystkim od dobrego zakotwienia
+dowód: [7.9.4] Element 2° to angulacja uzyskana przez nachylenie szczeliny zamka w stosunku do jego podstawy w kierunku mezjodystalnym
+A: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=zakotwienie wydaje się kluczowym zagadnieniem | granica=cztery pozostałe pozycje są prawdziwe
+B: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zakotwienie jest kluczowe dla skuteczności
+C: KLUCZ
+D: mutacja=usunięcie pozycji 1 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija mechanizm elementu 2°
+E: mutacja=podmiana pozycji 2, 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=zakotwienie jest kluczowe dla skuteczności
+
+---
+
+ID: ORT06-318
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę filozofii planowania w technice bioprogresywnej Rickettsa:
+
+A. planowanie opiera się wyłącznie na modelach gipsowych, bez telerentgenogramu
+B. VTO przesuwa struktury anatomiczne zgodnie z oczekiwanym średnim wzrostem
+C. technikę rozwinięto w latach osiemdziesiątych XX wieku
+D. brak przedniego kontaktu zębów nie ma znaczenia dla wzrostu żuchwy
+E. VTO planuje się na okres jednego roku leczenia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Podstawą planowania celu terapeutycznego jest **VTO (visual treatment objective)**: na telerentgenogramie przesuwa się struktury anatomiczne odpowiednio do **oczekiwanego przeciętnego wzrostu** w okresie **dwuletniego** leczenia ortodontycznego, biorąc pod uwagę wpływ zabiegów — powstaje w ten sposób nowy rysunek, czyli set-up. Ricketts rozwinął technikę w **latach sześćdziesiątych** XX wieku, udoskonaloną w latach siedemdziesiątych przez współpracowników. Według filozofii Rickettsa **brak przedniego kontaktu** zębów warunkuje rozwój doprzedni żuchwy w celu odzyskania zwarcia — to mechanizm o istotnym znaczeniu klinicznym, nie zjawisko obojętne.
+
+PROJEKT:
+encja: VTO w technice bioprogresywnej
+dowód: [7.9.5] Na telerentgenogramie przesuwa się struktury anatomiczne odpowiednio do oczekiwanego przeciętnego (średniego) wzrostu
+A: mutacja=narzędzie planowania | kotwica=modele gipsowe faktycznie są używane | granica=VTO opiera się na telerentgenogramie
+B: KLUCZ
+C: mutacja=okres | kotwica=sąsiadująca dekada brzmi wiarygodnie | granica=technikę rozwinięto w latach sześćdziesiątych
+D: mutacja=znaczenie mechanizmu | kotwica=brak kontaktu wydaje się szczegółem klinicznym | granica=warunkuje rozwój doprzedni żuchwy
+E: mutacja=horyzont czasowy | kotwica=rok brzmi jak typowy okres planowania | granica=VTO planuje się na okres dwuletni
+
+---
+
+ID: ORT06-319
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Łuk utility w technice bioprogresywnej formowany jest z drutu:
+
+A. stali nierdzewnej 0,016" × 0,022"
+B. niebieskiego Elgiloy 0,016" × 0,016"
+C. TMA 0,017" × 0,025"
+D. NiTi 0,014"
+E. twist flex 0,016"
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Łuk utility formowany jest z drutu **niebieski Elgiloy 0,016" × 0,016"**, przymocowanego do czterech zębów siecznych i, omijając kły oraz zęby przedtrzonowe, wnikającego w rurkę przydziąsłową pierścienia na zębie trzonowym. Dzięki długiemu ramieniu i przekrojowi łuku możliwe jest osiągnięcie **efektu bioprogresywnego**: zastosowanie łuku czworokątnego z kontrolą torku przy jednoczesnym użyciu **słabych sił**. Pozostałe kombinacje materiału i wymiaru pochodzą z tego samego rozdziału, ale opisują inne łuki i techniki.
+
+PROJEKT:
+encja: materiał łuku utility
+dowód: [7.9.5] Drutem, z którego formuje się łuk utility, jest niebieski Elgiloy 0,016" × 0,016"
+A: mutacja=materiał i wymiar | kotwica=wymiar zbliżony do fazy prowadzenia w Edgewise | granica=łuk utility formuje się z niebieskiego Elgiloy
+B: KLUCZ
+C: mutacja=materiał i wymiar | kotwica=TMA stosuje się w innych elementach tej techniki | granica=łuk utility to niebieski Elgiloy
+D: mutacja=materiał i wymiar | kotwica=NiTi to typowy materiał fazy niwelacji | granica=łuk utility to niebieski Elgiloy
+E: mutacja=materiał | kotwica=twist flex pojawia się w innym rozdziale | granica=łuk utility to niebieski Elgiloy
+
+---
+
+ID: ORT06-320
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących filozofii zakotwienia w technice Rickettsa:
+
+1) zakotwienie zębów trzonowych opiera się na warstwie zbitej kości
+2) łuk utility aktywuje się przez zagięcie tip-back, toe-in, tork, poszerzenie
+3) tork i angulacja zamków są identyczne jak w technice Edgewise
+4) łuki sekcyjne wywierają duże, krótkotrwałe siły
+5) większość sprężyn retrakcyjnych produkowana jest fabrycznie
+
+A. 1, 2 i 5
+B. tylko 4
+C. 2, 3 i 4
+D. 1, 3 i 4
+E. 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Filozofia zakotwienia w technice Rickettsa polega na zakotwieniu zębów trzonowych w **warstwie zbitej kości**, uzyskiwanym przez aktywację łuku utility zagięciami **tip-back, toe-in, tork i poszerzenie**. Większość sprężyn retrakcyjnych jest produkowana **fabrycznie**. Fałszywe są dwie pozycje: tork i angulacja zamków w tej technice **różnią się** od pozostałych technik, a nie są identyczne — to jedna z cech odróżniających metodę Rickettsa. Łuki sekcyjne, dzięki licznym pętlom w przebiegu, wywierają siły **małe i ciągłe**, a nie duże i krótkotrwałe.
+
+PROJEKT:
+encja: filozofia zakotwienia w technice Rickettsa
+prawda: 1, 2, 5
+fałsz: 3 — [7.9.5] Tork i angulacja zamków stosowanych w leczeniu tą techniką różnią się od pozostałych; 4 — [7.9.5] wywierają one małe ciągłe siły (0,016" × 0,0016")
+dowód: [7.9.5] Filozofia zakotwienia w technice Rickettsa polega na zakotwieniu zębów trzonowych w warstwie zbitej kości
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=łuki sekcyjne wydają się kluczowym elementem | granica=trzy pozostałe pozycje są prawdziwe
+C: mutacja=podmiana pozycji 1, 5 na 3 | kotwica=zachowuje prawdziwą pozycję o aktywacji | granica=tork w tej technice różni się od innych
+D: mutacja=podmiana pozycji 2, 5 na 3 | kotwica=zachowuje prawdziwą pozycję o zakotwieniu | granica=obie dodane pozycje są przekłamane
+E: mutacja=podmiana pozycji 1, 2 na 3, 4 | kotwica=zachowuje prawdziwą pozycję o sprężynach | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-321
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pasywne systemy zamków samoligaturujących opierają się w początkowej fazie leczenia na:
+
+A. dużych siłach z łuków stalowych
+B. pasywnej mechanice z użyciem słabych sił z łuków NiTi
+C. wyłącznie ligaturach drucianych
+D. sile nagryzu bez udziału łuku
+E. aktywnym nacisku zamka na łuk od pierwszej wizyty
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Samoligaturujące systemy oparte są na **pasywnej mechanice** w początkowej fazie leczenia, uzupełnionej stosowaniem **słabych sił** wyzwalanych przez superelastyczne **łuki niklowo-tytanowe**, niekiedy pokrywane jonami metali szlachetnych dla dodatkowego zmniejszenia tarcia. Dzięki temu w fazie pasywnej relacji zamek–łuk tarcie jest zredukowane, a słabe siły z łuku wraz z siłami mięśniowymi dają bardziej **biologiczną odpowiedź** tkanek. W miarę postępów leczenia system zmienia się z pasywnego poprzez interaktywny na **aktywny** — a nie odwrotnie, jak sugerowałby wariant o aktywnym nacisku od pierwszej wizyty.
+
+PROJEKT:
+encja: mechanizm systemów samoligaturujących
+dowód: [7.9.6] Samoligaturujące systemy są oparte na pasywnej mechanice w początkowej fazie leczenia
+A: mutacja=rodzaj sił i materiał | kotwica=duże siły kojarzą się ze skutecznością | granica=stosuje się słabe siły z łuków NiTi
+C: mutacja=element mocujący | kotwica=ligatury druciane istnieją w innych systemach | granica=to systemy bezligaturowe
+D: mutacja=źródło siły | kotwica=nagryz działa w innych aparatach mechaniczno-czynnościowych | granica=źródłem jest łuk NiTi
+E: mutacja=faza działania | kotwica=aktywność od początku brzmi jak intensywne leczenie | granica=faza początkowa jest pasywna
+
+---
+
+ID: ORT06-322
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena ograniczeń pasywnych systemów niskiego tarcia jest prawidłowa?
+
+A. sprawdzają się najlepiej tam, gdzie potrzebna jest precyzyjna kontrola torku
+B. są klinicznie najbardziej potrzebne w początkowych fazach leczenia
+C. eliminują całkowicie potrzebę stosowania mechaniki ślizgowej
+D. technika segmentowa Begga cierpi na te same ograniczenia
+E. system SLIDE pogłębia problemy techniki pasywnej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pasywne systemy niskiego tarcia są klinicznie potrzebne najbardziej **w początkowych fazach leczenia**, ale nie spełniają oczekiwań tam, gdzie potrzebna jest **precyzyjna kontrola nachyleń lub torku** albo pełna trójwymiarowa kontrola nad położeniem zębów — pierwszy wariant odwraca więc tę zależność. **Mechanika ślizgowa** może być stosowana na etapie zamykania przestrzeni, więc nie jest wyeliminowana. Technika segmentowa **Begga omija** te niedoskonałości, a nie cierpi na nie. System **SLIDE częściowo rozwiązał** te problemy, łącząc zalety techniki pasywnej i bezligaturowej z rozwiązaniami tradycyjnymi — nie pogłębia ich.
+
+PROJEKT:
+encja: ograniczenia pasywnych systemów niskiego tarcia
+dowód: [7.9.6] Pasywne systemy niskiego tarcia są klinicznie potrzebne najbardziej w początkowych fazach leczenia
+A: mutacja=kierunek oceny | kotwica=lustrzane odwrócenie klucza | granica=nie spełniają oczekiwań przy potrzebie precyzyjnej kontroli torku
+B: KLUCZ
+C: mutacja=zakres | kotwica=niskie tarcie sugeruje wyparcie innych metod | granica=mechanika ślizgowa nadal bywa stosowana
+D: mutacja=technika | kotwica=Begga to technika segmentowa niskiego tarcia | granica=Begga omija te ograniczenia
+E: mutacja=system | kotwica=SLIDE łączy elementy techniki pasywnej | granica=system rozwiązuje problemy, nie pogłębia ich
+
+---
+
+ID: ORT06-323
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent zakwalifikowany do leczenia aparatem stałym, planowane zakładanie pierścieni na pierwsze zęby trzonowe za tydzień. Postępowaniem bezpośrednio poprzedzającym tę wizytę jest:
+
+A. wytrawienie szkliwa kwasem fosforowym
+B. rozseparowanie zębów trzonowych
+C. dobór pierścieni na modelach gipsowych
+D. zacementowanie pierścieni cementem glasjonomerowym
+E. przyklejenie zamków przy użyciu pęsety
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Przed planowaną wizytą, na której będzie zakładany aparat stały, zęby trzonowe należy **rozseparować** — stosując okrągłe gumki separacyjne, drut mosiężny lub paski gumowe. Czas separacji wynosi **minimum 24 godziny**, co uzasadnia jej wykonanie z odpowiednim wyprzedzeniem przed wizytą docelową. Dobór pierścieni na modelach, ich cementowanie oraz wytrawianie szkliwa i przyklejanie zamków to kolejne etapy, następujące dopiero **po** rozseparowaniu i **podczas** samej wizyty założenia aparatu, nie przed nią.
+
+PROJEKT:
+encja: separacja zębów trzonowych przed założeniem aparatu
+dowód: [7.9.7] Przed planowaną wizytą, na której będzie zakładany aparat stały, zęby trzonowe należy rozseparować
+A: mutacja=etap | kotwica=wytrawianie jest realnym krokiem procedury | granica=następuje podczas wizyty, po separacji
+B: KLUCZ
+C: mutacja=etap | kotwica=dobór pierścieni to wczesny krok planowania | granica=poprzedza separację, nie następuje bezpośrednio przed wizytą
+D: mutacja=etap | kotwica=cementowanie to kolejny logiczny krok | granica=następuje podczas wizyty, po separacji
+E: mutacja=etap | kotwica=przyklejanie zamków kończy procedurę | granica=następuje na końcu wizyty, długo po separacji
+
+---
+
+ID: ORT06-324
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących separacji zębów przed leczeniem aparatem stałym:
+
+1) czas separacji wynosi minimum 24 godziny
+2) do gumek separacyjnych dodawany jest barwnik widoczny na zdjęciach rentgenowskich
+3) drut mosiężny stosowany do separacji ma grubość 0,6 mm
+4) gumowe lateksowe paski separacyjne są zalecane ze względu na łagodne działanie
+5) dostępne są gotowe sprężyny separacyjne z drutu NiTi
+
+A. 1, 2, 3 i 5
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 3 i 5
+E. 1, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Czas separacji wynosi **minimum 24 godziny**, a do gumek dodawany jest specjalny **barwnik** dający kontrast na zdjęciach rentgenowskich — na wypadek wepchnięcia gumki pod dziąsło. Drut mosiężny stosowany do separacji ma grubość **0,6 mm**, a w asortymencie niektórych firm dostępne są gotowe **sprężyny separacyjne z drutu NiTi**. Fałszywa jest wyłącznie ocena pasków lateksowych: gumowe lateksowe paski separacyjne **nie są polecane** ze względu na ich **traumatyzujące**, a nie łagodne, działanie na brodawkę dziąsłową.
+
+PROJEKT:
+encja: metody separacji zębów
+prawda: 1, 2, 3, 5
+fałsz: 4 — [7.9.7] Gumowe lateksowe paski separacyjne nie są polecane ze względu na ich traumatyzujące działanie na brodawkę dziąsłową
+dowód: [7.9.7] Czas separacji, tzn. pozostawienia gumek separacyjnych pomiędzy zębami, wynosi minimum 24 godziny
+A: KLUCZ
+B: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=paski lateksowe mają działanie traumatyzujące
+C: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=łagodne działanie brzmi jak zaleta | granica=cztery pozostałe pozycje są prawdziwe
+D: mutacja=usunięcie pozycji 1 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija czas trwania separacji
+E: mutacja=podmiana pozycji 2 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=paski lateksowe mają działanie traumatyzujące
+
+---
+
+ID: ORT06-325
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Dobrze wytrawione szkliwo, przygotowane do bezpośredniego przyklejenia zamka, powinno mieć barwę:
+
+A. lekko żółtawą
+B. kredowobiałą
+C. perłowoszarą
+D. jasnoróżową
+E. przezroczystą
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Po wytrawieniu powierzchni szkliwa kwasem fosforowym i starannym wypłukaniu suszy się je za pomocą strzykawki powietrznej — dobrze wytrawione szkliwo powinno mieć barwę **kredowobiałą**. To wizualny wskaźnik prawidłowego przebiegu trawienia, decydujący o sile wiązania kleju. Po osiągnięciu tej barwy przykłada się zamek specjalną pęsetą, stosując stosunkowo niewielką ilość materiału klejącego, tak aby nie wydostawał się spod podstawy zamka.
+
+PROJEKT:
+encja: barwa prawidłowo wytrawionego szkliwa
+dowód: [7.9.7] Dobrze wytrawione szkliwo powinno mieć kredowobiałą barwę
+A: mutacja=barwa | kotwica=odcień żółtawy bywa kojarzony z naturalnym szkliwem | granica=źródło podaje barwę kredowobiałą
+B: KLUCZ
+C: mutacja=barwa | kotwica=szarość sugeruje matowość powierzchni | granica=źródło podaje barwę kredowobiałą
+D: mutacja=barwa | kotwica=różowy odcień kojarzy się z podrażnieniem dziąsła | granica=dotyczy tkanek miękkich, nie szkliwa
+E: mutacja=barwa | kotwica=przezroczystość kojarzy się z niewytrawioną powierzchnią | granica=trawienie daje efekt matowy, kredowy
+
+---
+
+ID: ORT06-326
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę pozycjonowania zamków w bezpośredniej technice przyklejania:
+
+A. pozycja zamków jest jednakowa niezależnie od rodzaju wady zgryzowej
+B. w zgryzie otwartym zamki przykleja się bliżej brzegu dziąsłowego
+C. w pogłębionym nagryzie zamki przykleja się bliżej brzegu dziąsłowego
+D. bracket pozycjoner służy wyłącznie do zdejmowania zamków
+E. odległość od brzegu siecznego nie ma znaczenia klinicznego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pozycję zamków należy **indywidualizować**: w przypadkach **zgryzu otwartego** zamki przykleja się **bliżej brzegu dziąsłowego**, a w przypadkach **pogłębionego nagryzu** zębów siecznych — **bliżej brzegu siecznego**, czyli odwrotnie, niż podano w trzecim wariancie. Zamek ustawia się, biorąc pod uwagę jego odległość od brzegu siecznego, oś długą zęba oraz rodzaj nieprawidłowości zgryzowej — odległość ta ma więc istotne znaczenie kliniczne. Pomocnym narzędziem do prawidłowego **ustawiania** zamków, nie ich zdejmowania, jest tak zwany bracket pozycjoner.
+
+PROJEKT:
+encja: pozycjonowanie zamków zależnie od wady zgryzowej
+dowód: [7.9.7] W przypadkach zgryzu otwartego zamki przykleja się bliżej brzegu dziąsłowego
+A: mutacja=zasada | kotwica=jednolita procedura brzmi jak uproszczenie | granica=pozycję trzeba indywidualizować
+B: KLUCZ
+C: mutacja=wada zgryzowa | kotwica=prawdziwa lokalizacja, ale zgryzu otwartego | granica=w nagryzie pogłębionym zamki są bliżej brzegu siecznego
+D: mutacja=funkcja narzędzia | kotwica=narzędzia bywają wieloczynnościowe | granica=bracket pozycjoner służy ustawianiu zamków
+E: mutacja=znaczenie parametru | kotwica=odległość wydaje się szczegółem technicznym | granica=jest jednym z kryteriów pozycjonowania
+
+---
+
+ID: ORT06-327
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących techniki pośredniego klejenia zamków:
+
+1) zamki pozycjonuje się na modelu gipsowym
+2) do jamy ustnej przenosi się je za pomocą szyn transferowych
+3) jest obecnie uznawana za złoty standard w ortodoncji
+4) zdecydowanie mniej błędów obserwowano w tej metodzie niż w bezpośredniej
+5) badania wykazały jednoznacznie większą siłę łączenia niż w metodzie bezpośredniej
+
+A. 1, 2 i 4
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W technice pośredniej zamki **pozycjonuje się na modelu gipsowym**, a do jamy ustnej przenosi się je za pomocą **szyn transferowych**. Zdecydowanie **mniej błędów** obserwowano w tej metodzie niż w bezpośredniej. Fałszywe są dwie pozycje: metoda pośrednia **nie jest obecnie „złotym standardem"**, prawdopodobnie ze względu na wiele zmiennych etapów wymagających kontroli — a badania **nie wykazały jednoznacznie różnic** w sile łączenia z powierzchnią zęba między obiema procedurami, więc twierdzenie o jednoznacznie większej sile jest fałszywe.
+
+PROJEKT:
+encja: technika pośredniego klejenia zamków
+prawda: 1, 2, 4
+fałsz: 3 — [7.9.7] Metoda pośredniego klejenia zamków nie jest obecnie „złotym standardem"; 5 — [7.9.7] obecne badania nie wykazały jednoznacznie różnic w dokładności pozycji zamków czy sile łączenia z powierzchnią zęba między procedurami klejenia bezpośredniego i pośredniego
+dowód: [7.9.7] zdecydowanie mniej błędów obserwowano w przypadku metody pośredniej
+A: KLUCZ
+B: mutacja=dodanie pozycji 3 | kotwica=powszechne stosowanie sugeruje status standardu | granica=metoda nie jest złotym standardem
+C: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=liczba błędów wydaje się kluczowym wynikiem | granica=trzy pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=badania nie wykazały jednoznacznej różnicy siły
+E: mutacja=dodanie pozycji 3, 5 | kotwica=komplet cech brzmi wiarygodnie | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-328
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Faza niwelizacji w leczeniu aparatem stałym może trwać:
+
+A. od 2 tygodni do 1 miesiąca
+B. od 2 do 4 miesięcy
+C. od 4 do 6 miesięcy
+D. od 6 do 9 miesięcy
+E. od 9 do 12 miesięcy
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Faza niwelacji może trwać **od 2 do 4 miesięcy**, ze wskazanymi comiesięcznymi wizytami, w czasie których zdejmuje się łuk, co pozwala pacjentowi dokładnie oczyścić zęby, po czym łuk zakłada się ponownie z nowymi ligaturami, jeśli zadania fazy nie zostały wypełnione. Faza ta ma na celu pionowe i poziome wyrównanie szczelin zamków oraz potrzebne derotacje zębów, przy zastosowaniu łuków o dużej sprężystości.
+
+PROJEKT:
+encja: czas trwania fazy niwelizacji w leczeniu aparatem stałym
+dowód: [7.9.7] Faza niwelacji może trwać od 2 do 4 miesięcy
+A: mutacja=wartość | kotwica=krótki okres sugeruje szybki efekt | granica=źródło podaje 2–4 miesiące
+B: KLUCZ
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 2–4 miesiące
+D: mutacja=wartość | kotwica=dłuższy okres brzmi jak ostrożne oszacowanie | granica=źródło podaje 2–4 miesiące
+E: mutacja=wartość | kotwica=roczny okres kojarzy się z całym leczeniem | granica=źródło podaje 2–4 miesiące
+
+---
+
+ID: ORT06-329
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wzmacniania zakotwienia w fazie niwelacji:
+
+1) stosuje się mobilny łuk Goshgariana
+2) stosuje się miniimplanty ortodontyczne
+3) wzmocnienie zakotwienia jest konieczne w każdym przypadku, niezależnie od planu ekstrakcji
+4) stosuje się przylutowany łuk podniebienny
+5) stosuje się wyłącznie wyciągi zewnątrzustne
+
+A. 1, 2 i 4
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Do wzmocnienia zakotwienia stosuje się między innymi mobilny **łuk Goshgariana**, **miniimplanty ortodontyczne** oraz **przylutowany łuk podniebienny** — obok Quad-Helix, płyty Nance i łuku językowego. Fałszywe są dwie pozycje: wzmocnienie zakotwienia jest wskazane **szczególnie** przy niedostatecznym zaguzkowaniu międzyszczękowym oraz gdy plan leczenia zakłada **usunięcie zębów i zamykanie szpar poekstrakcyjnych** — nie w każdym przypadku bezwarunkowo. Metody wzmacniające obejmują też elementy **wewnątrzustne**, nie wyłącznie zewnątrzustne.
+
+PROJEKT:
+encja: metody wzmacniania zakotwienia
+prawda: 1, 2, 4
+fałsz: 3 — [7.9.7] W przypadkach niedostatecznego zaguzkowania międzyszczękowego, a szczególnie wówczas, gdy plan leczenia zakładał usunięcie zębów i zamykanie szpar poekstrakcyjnych — wzmocnienie jest wskazane w określonych sytuacjach, nie zawsze; 5 — [7.9.7] mobilnego łuku Goshgariana; przylutowanego łuku podniebiennego; Quad-Helix; płyty Nance; łuku językowego; miniimplantów ortodontycznych — metody obejmują też elementy wewnątrzustne
+dowód: [7.9.7] od przodu należy wzmocnić zakotwienie za pomocą wybranych metod, np. mobilnego łuku Goshgariana
+A: KLUCZ
+B: mutacja=dodanie pozycji 3 | kotwica=powszechność stosowania sugeruje bezwarunkowość | granica=wzmocnienie wskazane w określonych sytuacjach
+C: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=łuk podniebienny wydaje się typowym elementem | granica=trzy pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=metody obejmują też elementy wewnątrzustne
+E: mutacja=dodanie pozycji 3, 5 | kotwica=komplet metod brzmi wiarygodnie | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-330
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Korekta linii pośrodkowej w fazie prowadzenia wymaga zastosowania środków pomocniczych, gdy przesunięcie przekracza:
+
+A. 0,5 mm
+B. 1 mm
+C. 2 mm
+D. 4 mm
+E. 6 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Korekta linii pośrodkowej przesuniętej powyżej **2 mm** wymaga wykonania specjalnych czynności przed rozpoczęciem kolejnych faz leczenia — na przykład kombinacji wyciągów II i III klasy z wyciągiem ukośnym albo kombinacji otwartej i zamkniętej pętli Bull. Znaczenie tej korekty jest kluczowe: brak wyrównania linii pośrodkowej uniemożliwia dobre ustawienie kłów, a w konsekwencji prawidłowe zaguzkowanie po jednej stronie łuku.
+
+PROJEKT:
+encja: próg korekty linii pośrodkowej
+dowód: [7.9.7] Korekta linii pośrodkowej przesuniętej powyżej 2 mm wymaga wykonania specjalnych czynności
+A: mutacja=wartość | kotwica=niewielkie przesunięcie sugeruje niski próg interwencji | granica=źródło podaje próg 2 mm
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłowym progiem | granica=źródło podaje próg 2 mm
+C: KLUCZ
+D: mutacja=wartość | kotwica=większe przesunięcie brzmi jak wyraźny problem | granica=źródło podaje próg 2 mm
+E: mutacja=wartość | kotwica=znaczne przesunięcie sugeruje poważną wadę | granica=źródło podaje próg 2 mm
+
+---
+
+ID: ORT06-331
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena aktywacji łuku w fazie kontrakcji jest prawidłowa?
+
+A. w przypadkach ekstrakcyjnych aktywacja między wizytami nie powinna przekraczać 2 mm
+B. łuki kontrakcyjne stosowane są o wymiarach 0,014" SS
+C. dodatkowe stopnie intruzyjne stosuje się przy korekcie zgryzu otwartego
+D. wizyty kontrolne odbywają się co 6 tygodni
+E. w zgryzie otwartym przechylanie zębów siecznych łukiem kontrakcyjnym powoduje ich skracanie
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W przypadkach ekstrakcyjnych aktywacja łuku między poszczególnymi wizytami **nie powinna być większa niż 2 mm**, ze względu na duże niebezpieczeństwo utraty zakotwienia przy występujących siłach przeciwstawnych. Łuki kontrakcyjne to łuki prostokątne **16/22" SS, 17/22" SS**, znacznie grubsze niż 0,014". Dodatkowe stopnie intruzyjne i Sweep stosuje się przy korekcie **pogłębionego nagryzu**, a nie zgryzu otwartego — tam takie zagięcia są **niewskazane**, bo przechylanie zębów siecznych łukiem kontrakcyjnym w zgryzie otwartym prowadzi do ich **wydłużania**, nie skracania. Wizyty kontrolne odbywają się co **3 tygodnie**.
+
+PROJEKT:
+encja: aktywacja łuku w fazie kontrakcji
+dowód: [7.9.7] W przypadkach ekstrakcyjnych aktywacja łuku między poszczególnymi wizytami nie powinna być większa niż 2 mm
+A: KLUCZ
+B: mutacja=wymiar | kotwica=cienki drut kojarzy się z fazą wcześniejszą | granica=łuki kontrakcyjne są prostokątne, grubsze
+C: mutacja=wada zgryzowa | kotwica=stopnie intruzyjne brzmią uniwersalnie | granica=dotyczą korekty nagryzu pogłębionego
+D: mutacja=częstość wizyt | kotwica=dłuższy odstęp brzmi jak oszczędność czasu | granica=wizyty odbywają się co 3 tygodnie
+E: mutacja=skutek | kotwica=przechylanie zębów kojarzy się ze skracaniem | granica=w zgryzie otwartym zęby ulegają wydłużeniu
+
+---
+
+ID: ORT06-332
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Grubość łuku podstawowego w fazie wyrównania wynosi:
+
+A. 0,014" SS
+B. 0,016" × 0,016" SS
+C. 0,016" × 0,022" NiTi
+D. 0,017/0,022" SS
+E. 0,018" × 0,018" NiTi
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Grubość łuku podstawowego w fazie wyrównania wynosi **0,017/0,022" SS**. W tej fazie dokonuje się zamknięcia luk resztkowych z zastosowaniem łuku z pętlą Bull, elastycznego wyciągu koralikowego, wyciągu międzyszczękowego II lub III klasy albo maski Delaire'a. Na końcu fazy ocenia się optymalną okluzję i artykulację na podstawie indywidualnej analizy funkcjonalnej, a o osiągnięciu celu świadczy ocena zdjęcia pantomograficznego i teleradiologicznego.
+
+PROJEKT:
+encja: łuk podstawowy fazy wyrównania
+dowód: [7.9.7] Grubość łuku podstawowego w tej fazie wynosi 0,017/0,022" SS
+A: mutacja=materiał i wymiar | kotwica=prawdziwy wymiar, ale fazy niwelacji | granica=faza wyrównania używa łuku 0,017/0,022" SS
+B: mutacja=materiał i wymiar | kotwica=prawdziwy wymiar, ale fazy prowadzenia | granica=faza wyrównania używa łuku 0,017/0,022" SS
+C: mutacja=materiał i wymiar | kotwica=prawdziwy wymiar, ale fazy prowadzenia | granica=faza wyrównania używa łuku SS, nie NiTi
+E: mutacja=materiał i wymiar | kotwica=prawdziwy wymiar, ale fazy wyrównania w technice Edgewise | granica=tu chodzi o łuk podstawowy leczenia ogólnego
+
+---
+
+ID: ORT06-333
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zdejmowania aparatu stałego w fazie retencji:
+
+1) pierścienie zdejmuje się zawsze wyłącznie jednorazowo
+2) do zdejmowania pierścieni służą specjalne kleszcze
+3) do zdejmowania zamków służy narzędzie lift-off
+4) resztki kleju usuwa się sierpami i finirami bez uszkadzania szkliwa
+5) po zabiegu nie zaleca się stosowania preparatów fluorowych
+
+A. 1, 2 i 4
+B. 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2, 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Do zdejmowania pierścieni służą **specjalne kleszcze**, w których jedno ramię dzioba opiera się na powierzchni żującej, a drugie zachodzi pod krawędź pierścienia; zamki zdejmuje się narzędziem **lift-off**. Resztki kleju i cementu usuwa się za pomocą **sierpów i finirów**, które nie uszkadzają powierzchni szkliwa. Fałszywe są dwie pozycje: aparat stały zdejmuje się **stopniowo lub jednorazowo**, w zależności od przypadku, a nie zawsze jednorazowo. Na zakończenie zalecane jest **wtarcie preparatu zawierającego fluor**, a nie jego unikanie.
+
+PROJEKT:
+encja: procedura zdejmowania aparatu stałego
+prawda: 2, 3, 4
+fałsz: 1 — [7.9.7] Aparat stały zdejmuje się stopniowo lub jednorazowo w zależności od przypadku; 5 — [7.9.7] Na zakończenie zalecane jest wtarcie preparatu zawierającego fluor
+dowód: [7.9.7] Do zdejmowania pierścieni służą specjalne kleszcze
+A: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje dwie prawdziwe pozycje | granica=aparat zdejmuje się stopniowo lub jednorazowo
+B: KLUCZ
+C: mutacja=usunięcie pozycji 2, 3 | kotwica=sposób usuwania kleju wydaje się kluczowy | granica=pomija narzędzia do zdejmowania pierścieni i zamków
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=zaleca się wtarcie preparatu fluorowego
+E: mutacja=dodanie pozycji 1, 5 | kotwica=komplet procedury brzmi wiarygodnie | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-334
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Kleszcze ortodontyczne stosowane do pracy w jamie ustnej na łukach cienkich przeznaczone są do drutów o grubości:
+
+A. 0,1–0,2 mm
+B. 0,3–0,7 mm
+C. 0,5–1,5 mm
+D. 1,5–2,5 mm
+E. 2,5–3,5 mm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Kleszcze do pracy zarówno w jamie ustnej, jak i poza nią w przypadkach leczenia aparatami stałymi są delikatniejsze w formie, gdyż służą do pracy na łukach cienkich o grubości **0,3–0,7 mm**. Odróżnia je to od kleszczy stosowanych w pracowni technicznej do pracy na łukach grubych, o grubości **0,5–1,5 mm** — oba zakresy częściowo się pokrywają, ale odnoszą się do innych zastosowań i innej konstrukcji narzędzia.
+
+PROJEKT:
+encja: kleszcze do pracy na łukach cienkich
+dowód: [7.9.8] kleszcze do pracy zarówno w jamie ustnej, jak i poza nią […] są delikatniejsze w formie, gdyż służą do pracy na łukach cienkich (0,3–0,7 mm)
+A: mutacja=zakres | kotwica=bardzo cienki drut sugeruje delikatność narzędzia | granica=źródło podaje 0,3–0,7 mm
+B: KLUCZ
+C: mutacja=zakres | kotwica=prawdziwy zakres, ale kleszczy pracownianych | granica=to kleszcze do łuków grubych
+D: mutacja=zakres | kotwica=grubszy drut sugeruje mocniejsze narzędzie | granica=źródło podaje 0,3–0,7 mm
+E: mutacja=zakres | kotwica=znaczna grubość wykracza poza opisane kategorie | granica=źródło nie podaje takiego zakresu
+
+---
+
+ID: ORT06-335
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kleszczy ortodontycznych:
+
+1) różnią się od kleszczy stosowanych w innych dyscyplinach stomatologii
+2) kleszcze pracowniane stosuje się na łukach o grubości 0,5–1,5 mm
+3) kleszcze do pracy w jamie ustnej są bardziej masywne niż pracowniane
+4) asortyment kleszczy dzieli się na dwie zasadnicze grupy
+5) dobór kleszczy nie zależy od miejsca ich zastosowania
+
+A. 1, 2 i 4
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Kleszcze stosowane w ortodoncji **różnią się** z uwagi na specyfikę pracy od kleszczy używanych w innych dyscyplinach stomatologii. Szeroki asortyment dzieli się na **dwie zasadnicze grupy**: kleszcze pracowniane do łuków grubych (**0,5–1,5 mm**) oraz kleszcze do pracy w jamie ustnej i poza nią na łukach cienkich. Fałszywe są dwie pozycje: kleszcze do pracy w jamie ustnej są **delikatniejsze**, a nie bardziej masywne niż pracowniane — to logiczna konsekwencja pracy na cieńszych drutach. Dobór kleszczy **zależy** wprost od miejsca zastosowania — to właśnie kryterium podziału na obie grupy.
+
+PROJEKT:
+encja: klasyfikacja kleszczy ortodontycznych
+prawda: 1, 2, 4
+fałsz: 3 — [7.9.8] Kleszcze te są delikatniejsze w formie, gdyż służą do pracy na łukach cienkich; 5 — podział na dwie grupy wynika wprost z miejsca zastosowania kleszczy
+dowód: [7.9.8] Kleszcze stosowane w ortodoncji różnią się z uwagi na specyfikę pracy od kleszczy używanych w innych dyscyplinach stomatologii
+A: KLUCZ
+B: mutacja=dodanie pozycji 3 | kotwica=masywność bywa kojarzona z trwałością narzędzia | granica=kleszcze do jamy ustnej są delikatniejsze
+C: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=liczba grup wydaje się kluczowym faktem | granica=trzy pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=dobór kleszczy zależy od miejsca zastosowania
+E: mutacja=dodanie pozycji 3, 5 | kotwica=komplet cech brzmi wiarygodnie | granica=obie dodane pozycje są przekłamane

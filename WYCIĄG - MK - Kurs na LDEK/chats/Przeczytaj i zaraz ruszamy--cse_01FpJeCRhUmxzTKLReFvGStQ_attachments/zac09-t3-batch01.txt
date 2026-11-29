@@ -1,0 +1,335 @@
+ID: ZAC09-050
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących efektów fluorkowania wody pitnej:
+
+1) Fluorkowanie wody hamuje roczny przyrost ubytków próchnicy w granicach 50–60%.
+2) U dzieci pijących wodę fluorkowaną od urodzenia zęby są większe i mają grubsze szkliwo.
+3) Fluorkowanie wody całkowicie likwiduje próchnicę zębów.
+4) Fluor w dawkach stosowanych w profilaktyce próchnicy zwiększa ryzyko zachorowania na choroby serca i nowotwory.
+5) Działanie ochronne fluorkowania wody przed próchnicą utrzymuje się niezależnie od tego, czy dowóz fluoru jest stały, czy przerywany.
+
+A. 2 i 3
+B. 1, 2, 4 i 5
+C. 3 i 5
+D. 1 i 2
+E. żadne z wymienionych
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Fluorkowanie wody pitnej rzeczywiście hamuje roczny przyrost ubytków
+próchnicy w granicach **50–60%**, a u dzieci pijących taką wodę od
+urodzenia zęby są **większe i mają grubsze szkliwo**. Metoda ta nie
+likwiduje jednak próchnicy całkowicie, a fluor w dawkach profilaktycznych
+pozostaje **bez wpływu** na choroby serca, nerki, mózg i nowotwory, a nie
+zwiększa ich ryzyka. Ochronne działanie fluorkowania utrzymuje się
+wyłącznie przy **stałym** dowozie fluoru — po jego przerwaniu szkliwo traci
+swoje właściwości ochronne.
+
+PROJEKT:
+encja: efekty i mechanizm ochronnego działania fluorkowania wody pitnej
+dowód: [9.6] "hamuje natomiast roczny przyrost ubytków próchnicy w granicach 50–60%"
+prawda: 1, 2
+fałsz: 3 — [9.6] "Fluorkowanie wody nie likwiduje zupełnie próchnicy"; 4 — [9.6] "Fluor w dawkach stosowanych w profilaktyce próchnicy pozostaje bez wpływu na zachorowalność na choroby serca, nerek, mózgu, nowotwory i inne."; 5 — [9.6] "Działanie ochronne przed próchnicą utrzymuje się tylko wtedy, gdy optymalny dowóz fluoru jest stały."
+A: mutacja=podmiana pozycji 1 na 3 | kotwica=pozycja 2 jest prawdziwa | granica=[9.6] "Fluorkowanie wody nie likwiduje zupełnie próchnicy" — pozycja 3 fałszywa
+B: mutacja=dodanie pozycji 4, 5 | kotwica=pozycje 1, 2 są prawdziwe, więc rozszerzona kombinacja brzmi wiarygodnie | granica=[9.6] "pozostaje bez wpływu na zachorowalność..." oraz "tylko wtedy, gdy optymalny dowóz fluoru jest stały" — obie dodane pozycje fałszywe
+C: mutacja=podmiana pozycji 1, 2 na 3, 5 | kotwica=liczby „3” i „5” brzmią jak wiarygodna para | granica=obie pozycje (3 i 5) są fałszywe względem opisanych mechanizmów
+D: KLUCZ
+E: mutacja=usunięcie pozycji 1, 2 | kotwica=„żadne z wymienionych” bywa kuszącą odpowiedzią przy złożonych pytaniach | granica=pozycje 1 i 2 są prawdziwe, więc odpowiedź „żadne” jest błędna
+długości opcji: [0, 2, 2, 2, 4]
+
+---
+
+ID: ZAC09-051
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie podaje optymalną dzienną dawkę fluoru
+dla dorosłego człowieka?
+
+A. 1,5–2,0 mg
+B. 0,5–1,0 mg — wartość odpowiadająca zalecanej przez WHO zawartości fluoru w wodzie pitnej, a nie dziennej dawce fluoru dla człowieka
+C. 2,5–3,0 mg — wartość zbliżona do górnej granicy optymalnej dawki, lecz ją przekraczająca
+D. 1,0–1,5 mg — wartość nieco zaniżona względem rzeczywistego zakresu optymalnej dawki
+E. 3,0–5,0 mg, ponieważ przy uwzględnieniu dodatkowego spożycia fluoru z past do zębów, wody butelkowanej i pokarmów stałych całkowita dobowa ekspozycja na fluor u osoby dorosłej znacząco przekracza wartości podawane wyłącznie dla samej wody pitnej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Optymalna dzienna dawka fluoru dla dorosłego człowieka wynosi **1,5–2,0
+mg**. Wartość 0,5–1,0 mg dotyczy zalecanej przez WHO zawartości fluoru w
+wodzie pitnej, a nie sumarycznej dawki dobowej, więc mylenie tych dwóch
+wielkości jest częstym błędem. Wartości 1,0–1,5 mg i 2,5–3,0 mg to jedynie
+bliskie liczbowo, ale nieprawidłowe przybliżenia rzeczywistego zakresu, a
+łączenie wszystkich dodatkowych źródeł fluoru w jedną, znacznie wyższą
+wartość dobową nie odpowiada przyjętej definicji optymalnej dawki.
+
+PROJEKT:
+encja: optymalna dzienna dawka fluoru dla dorosłego człowieka
+dowód: [9.6] "Przyjmuje się, że optymalna dzienna dawka fluoru wynosi 1,5–2,0 mg."
+A: KLUCZ
+B: mutacja=wartość, podmiana na zakres zalecanej zawartości fluoru w wodzie wg WHO | kotwica=0,5–1,0 mg to realna wartość z tego samego akapitu, tylko dotycząca wody, nie dawki dobowej | granica=[9.6] "optymalna zawartość fluoru w wodzie... wynosi 0,5–1 mg/litr" — to stężenie w wodzie, nie dawka dobowa
+C: mutacja=wartość, bliski sąsiad liczbowy powyżej zakresu | kotwica=wartość bliska górnej granicy brzmi wiarygodnie | granica=[9.6] "optymalna dzienna dawka fluoru wynosi 1,5–2,0 mg" — górna granica to 2,0 mg, nie 3,0 mg
+D: mutacja=wartość, bliski sąsiad liczbowy poniżej zakresu | kotwica=wartość bliska dolnej granicy brzmi wiarygodnie | granica=[9.6] "optymalna dzienna dawka fluoru wynosi 1,5–2,0 mg" — dolna granica to 1,5 mg, nie 1,0 mg
+E: mutacja=wartość, znaczne zawyżenie z rozbudowanym pozornym uzasadnieniem | kotwica=dodatkowe źródła fluoru (pasty, pokarmy) są realnym elementem opisu | granica=[9.6] "Pożywienie dostarcza 0,2–0,5 mg fluoru" — dodatkowe źródła są niewielkie, nie prowadzą do wartości 3,0–5,0 mg
+
+---
+
+ID: ZAC09-052
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ogólnych zaleceń i profesjonalnej
+profilaktyki fluorkowej:
+
+1) Najbardziej ekonomiczną metodą profilaktyki fluorkowej jest zawsze profesjonalne fluorkowanie kontaktowe wykonywane przez lekarza stomatologa.
+2) Profesjonalne kontaktowe fluorkowanie powinno być stosowane przede wszystkim u dzieci poniżej 6. roku życia, niezależnie od ryzyka próchnicy.
+3) Najdroższe są metody profesjonalnej profilaktyki fluorkowej, stosowane przede wszystkim u osób z wysokim ryzykiem próchnicy, u młodzieży i u niepełnosprawnych.
+4) W ostatnich latach przeważa pogląd, że korzystniejsze jest zapewnienie odpowiedniej ilości fluoru w okresie po wyrznięciu zębów metodami profilaktyki egzogennej.
+5) Nie należy stosować na danym terenie więcej niż jednej metody fluorkowania endogennego (systemowego).
+
+A. żadne z wymienionych
+B. 1, 4 i 5
+C. tylko 3
+D. 2, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Najdroższe są metody profesjonalnej profilaktyki fluorkowej, stosowane
+przede wszystkim u osób z **wysokim ryzykiem próchnicy**, u młodzieży i u
+niepełnosprawnych, a najbardziej ekonomiczne są metody realizowane
+indywidualnie lub grupowo pod nadzorem, nie zaś zawsze profesjonalne
+fluorkowanie kontaktowe. W ostatnich latach przeważa pogląd o korzyściach z
+fluoru dostarczanego po wyrznięciu zębów metodami egzogennymi, a na danym
+terenie nie należy stosować więcej niż jednej metody fluorkowania
+endogennego. Profesjonalne kontaktowe fluorkowanie jest natomiast wskazane
+u dzieci z wysokim ryzykiem próchnicy i u młodzieży w określonym przedziale
+wiekowym, a nie u wszystkich dzieci poniżej 6. roku życia bez względu na
+ryzyko.
+
+PROJEKT:
+encja: zalecenia ogólne dotyczące profilaktyki fluorkowej i wskazania do metod profesjonalnych
+dowód: [9.6] "Najdroższe są metody profesjonalnej profilaktyki, która powinna być stosowana przede wszystkim u osób z wysokim ryzykiem próchnicy, u młodzieży i u niepełnosprawnych."
+prawda: 3, 4, 5
+fałsz: 1 — [9.6] "W kombinacji metod profilaktyki fluorkowej najbardziej ekonomiczne jest zastosowanie sposobów realizowanych przez zainteresowanych indywidualnie lub grupowo pod profesjonalnym nadzorem."; 2 — [9.7] "u młodzieży w wieku 12–18 lat"
+A: mutacja=usunięcie pozycji 3, 4, 5 | kotwica=„żadne z wymienionych” bywa kuszącą odpowiedzią przy złożonych pytaniach | granica=pozycje 3, 4 i 5 są prawdziwe, więc odpowiedź „żadne” jest błędna
+B: mutacja=podmiana pozycji 3 na 1 | kotwica=pozycje 4 i 5 są prawdziwe | granica=[9.6] "najbardziej ekonomiczne jest zastosowanie sposobów realizowanych... indywidualnie lub grupowo pod profesjonalnym nadzorem" — nie zawsze metoda profesjonalna
+C: mutacja=usunięcie pozycji 4, 5 | kotwica=pozycja 3 sama w sobie jest prawdziwa | granica=pomija dwie dodatkowe prawdziwe pozycje
+D: mutacja=podmiana pozycji 3 na 2 | kotwica=pozycje 4 i 5 są prawdziwe | granica=[9.7] "u młodzieży w wieku 12–18 lat" — brak ograniczenia wyłącznie do dzieci poniżej 6. roku życia
+E: KLUCZ
+długości opcji: [0, 1, 3, 3, 3]
+
+---
+
+ID: ZAC09-053
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących historii i norm fluorkowania wody
+pitnej:
+
+1) Fluorkowanie wody wprowadzono po raz pierwszy w 1952 roku w Europie, a dopiero później, w 1970 roku, w Stanach Zjednoczonych.
+2) Zgodnie z zaleceniami WHO optymalna zawartość fluoru w wodzie wynosi stałe 2 mg/litr, niezależnie od strefy klimatycznej.
+3) W Polsce fluorkowanie wody pitnej rozpoczęto w 1996 roku we Wrocławiu.
+4) Przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może dojść do próchnicy mnogiej, a nie do fluorozy zębów.
+5) Optymalna dzienna dawka fluoru dla dorosłego człowieka wynosi 5–10 mg.
+
+A. 1 i 4
+B. żadne z wymienionych
+C. tylko 1
+D. tylko 5
+E. 1, 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Fluorkowanie wody wprowadzono najpierw w **1945 roku** w Stanach
+Zjednoczonych, a dopiero od **1952 roku** rozpowszechniło się w Europie, a
+w Polsce, we Wrocławiu, rozpoczęto je w **1967 roku**. Zalecana przez WHO
+zawartość fluoru w wodzie zależy od strefy klimatycznej i wynosi
+**0,5–1 mg/litr**, a nie stałe 2 mg/litr, a przy stężeniu powyżej 2 mg/litr
+może wystąpić **fluoroza**, a nie próchnica mnoga. Optymalna dzienna dawka
+fluoru dla dorosłego wynosi **1,5–2,0 mg**, a nie 5–10 mg, więc żadne z
+podanych stwierdzeń nie jest prawdziwe.
+
+PROJEKT:
+encja: historia i normy fluorkowania wody pitnej — daty, stężenia, dawki
+dowód: [9.6] "Fluorkowanie wody wprowadzono w 1945 roku w miejscowości Grand Rapids w Stanach Zjednoczonych i niedługo potem w Kanadzie, a od 1952 roku w Europie."
+prawda: żadne
+fałsz: 1 — [9.6] "Fluorkowanie wody wprowadzono w 1945 roku... a od 1952 roku w Europie"; 2 — [9.6] "Zgodnie z zaleceniami WHO optymalna zawartość fluoru w wodzie, uzależniona od strefy klimatycznej, wynosi 0,5–1 mg/litr"; 3 — [9.6] "W Polsce fluorkowanie wody pitnej rozpoczęto w 1967 roku we Wrocławiu."; 4 — [9.6] "Przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może powstać szkliwo plamkowe (łagodna lub umiarkowana fluoroza)"; 5 — [9.6] "Przyjmuje się, że optymalna dzienna dawka fluoru wynosi 1,5–2,0 mg."
+A: mutacja=dodanie pozycji 4 | kotwica=pozycja 1 dotyczy realnych, znanych dat | granica=[9.6] "Fluorkowanie wody wprowadzono w 1945 roku... a od 1952 roku w Europie" — kolejność dat odwrócona
+B: KLUCZ
+C: mutacja=dodanie pozycji 1 | kotwica=1952 i 1970 to realne, choć przestawione daty z materiału | granica=[9.6] "Fluorkowanie wody wprowadzono w 1945 roku w miejscowości Grand Rapids w Stanach Zjednoczonych... a od 1952 roku w Europie"
+D: mutacja=dodanie pozycji 5 | kotwica=wartość 5–10 mg brzmi jak wiarygodna dawka dobowa | granica=[9.6] "optymalna dzienna dawka fluoru wynosi 1,5–2,0 mg" — nie 5–10 mg
+E: mutacja=dodanie pozycji 1, 2, 3, 5 | kotwica=cztery z pięciu pozycji odwołują się do realnych dat i wartości, tylko przekształconych | granica=wszystkie pięć stwierdzeń zawiera błąd liczbowy lub chronologiczny
+długości opcji: [0, 1, 1, 2, 4]
+
+---
+
+ID: ZAC09-054
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje zależność między stężeniem
+fluoru w wodzie pitnej a ryzykiem wystąpienia fluorozy zębów?
+
+A. fluoroza zębów występuje wyłącznie przy stężeniu fluoru w wodzie niższym niż zalecane przez WHO 0,5–1 mg/litr
+B. ryzyko fluorozy zębów jest identyczne niezależnie od stężenia fluoru w wodzie pitnej, o ile mieści się ono w granicach 0,5–3,2 mg/litr
+C. przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może powstać szkliwo plamkowe, jeśli zwiększony dowóz fluoru przypada na okres mineralizacji zębów
+D. fluoroza zębów rozwija się wyłącznie u osób dorosłych, u których mineralizacja zębów została już dawno zakończona
+E. przy stężeniu fluoru w wodzie wyższym od 0,5 mg/litr zawsze dochodzi do rozwoju fluorozy zębów, niezależnie od wieku pacjenta
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przy stężeniu fluoru w wodzie **wyższym niż 2 mg/litr**, jeśli zwiększony
+dowóz tego pierwiastka przypada na okres **mineralizacji zębów**, może
+powstać szkliwo plamkowe, czyli łagodna lub umiarkowana fluoroza. Zalecana
+przez WHO zawartość fluoru w wodzie (0,5–1 mg/litr) jest natomiast
+stężeniem optymalnym, hamującym próchnicę, a nie progiem wywołującym
+fluorozę. Fluoroza jest zjawiskiem swoistym dla okresu mineralizacji zębów,
+a więc dotyczy przede wszystkim dzieci, a nie dorosłych, u których zęby są
+już w pełni zmineralizowane.
+
+PROJEKT:
+encja: zależność między stężeniem fluoru w wodzie a ryzykiem fluorozy zębów
+dowód: [9.6] "Przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może powstać szkliwo plamkowe (łagodna lub umiarkowana fluoroza), jeśli zwiększony dowóz tego pierwiastka przypada na okres mineralizacji zębów."
+A: mutacja=kierunek, odwrócony próg stężenia | kotwica=zakres WHO (0,5–1 mg/litr) jest realną, znaną wartością z tego samego akapitu | granica=[9.6] "przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może powstać szkliwo plamkowe" — fluoroza wiąże się z wysokim, nie niskim stężeniem
+B: mutacja=charakter-relacji, fałszywe zrównanie ryzyka niezależnie od stężenia | kotwica=obie wartości graniczne (0,5 i 3,2 mg/litr) pochodzą z tego samego materiału | granica=[9.6] "Przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może powstać szkliwo plamkowe" — ryzyko rośnie ze stężeniem, nie jest stałe
+C: KLUCZ
+D: mutacja=warunek, fałszywe ograniczenie do dorosłych | kotwica=fluoroza jest realnym, opisanym w materiale zjawiskiem | granica=[9.6] "jeśli zwiększony dowóz tego pierwiastka przypada na okres mineralizacji zębów" — dotyczy dzieci, nie dorosłych
+E: mutacja=próg i kwantyfikator, zaniżony próg z fałszywą pewnością „zawsze” | kotwica=0,5 mg/litr to realna wartość progowa WHO z tego samego akapitu | granica=[9.6] "Przy stężeniu fluoru w wodzie wyższym od 2 mg/litr może powstać szkliwo plamkowe" — próg to 2 mg/litr, nie 0,5 mg/litr
+
+---
+
+ID: ZAC09-055
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kontaktowych metod profilaktyki
+fluorkowej:
+
+1) Pędzlowanie preparatami fluorkowymi wykonuje wyłącznie sam pacjent w warunkach domowych, bez udziału personelu stomatologicznego.
+2) Lakiery fluorkowe utrzymują się na powierzchni szkliwa od kilku godzin do kilku dni.
+3) Szczotkowanie zębów metodą Berggrena i Wellandera roztworem fluorku sodu stosuje się u dzieci już od 2. roku życia.
+4) Płukanie roztworami fluorków metodą Torella zapewnia redukcję próchnicy do 35%.
+5) Podczas szczotkowania i płukania preparatami fluoru dzieci powinny połykać niewielką ilość płynu, by wzmocnić działanie fluoru.
+
+A. 1 i 2
+B. żadne z wymienionych
+C. 2 i 3
+D. 2 i 4
+E. 2, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Lakiery fluorkowe utrzymują się na powierzchni szkliwa **od kilku godzin do
+kilku dni**, a płukanie roztworami fluorków metodą Torella zapewnia
+redukcję próchnicy **do 35%**. Pędzlowanie preparatami fluorkowymi
+wykonuje **lekarz stomatolog lub higienistka**, a nie sam pacjent w domu, a
+szczotkowanie metodą Berggrena i Wellandera stosuje się dopiero od
+**6. roku życia**, nie od drugiego. Dzieci nie powinny przy tym połykać
+płynu podczas szczotkowania czy płukania preparatami fluoru, ponieważ
+połknięty nadmiar fluoru nie wzmacnia, lecz jedynie zwiększa ryzyko
+działań niepożądanych.
+
+PROJEKT:
+encja: kontaktowe (miejscowe) metody profilaktyki fluorkowej — wykonawcy, czas trwania, wiek stosowania
+dowód: [9.7] "Wcieranie w zęby roztworów, żeli i lakierów fluorkowych przeprowadza lekarz stomatolog lub higienistka (przeszkolona asystentka) w gabinecie."
+prawda: 2, 4
+fałsz: 1 — [9.7] "Wcieranie w zęby roztworów, żeli i lakierów fluorkowych przeprowadza lekarz stomatolog lub higienistka (przeszkolona asystentka) w gabinecie."; 3 — [9.7] "Metodę tę stosuje się u dzieci od 6. roku życia."; 5 — [9.7] "dzieci nie powinny połykać płynu"
+A: mutacja=podmiana pozycji 4 na 1 | kotwica=pozycja 2 jest prawdziwa | granica=[9.7] "Wcieranie w zęby roztworów, żeli i lakierów fluorkowych przeprowadza lekarz stomatolog lub higienistka" — pozycja 1 fałszywa
+B: mutacja=usunięcie pozycji 2, 4 | kotwica=„żadne z wymienionych” bywa kuszącą odpowiedzią przy złożonych pytaniach | granica=pozycje 2 i 4 są prawdziwe, więc odpowiedź „żadne” jest błędna
+C: mutacja=podmiana pozycji 4 na 3 | kotwica=pozycja 2 jest prawdziwa | granica=[9.7] "Metodę tę stosuje się u dzieci od 6. roku życia." — pozycja 3 fałszywa (bliski sąsiad liczbowy)
+D: KLUCZ
+E: mutacja=podmiana pozycji 4 na 3, 5 | kotwica=pozycja 2 jest prawdziwa | granica=[9.7] "Metodę tę stosuje się u dzieci od 6. roku życia" oraz "dzieci nie powinny połykać płynu" — obie dodane pozycje fałszywe
+długości opcji: [0, 2, 2, 2, 3]
+
+---
+
+ID: ZAC09-056
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Prawidłowa chronologia rozwoju fluorkowania wody pitnej to:
+
+A. 1945 (Grand Rapids, USA) → 1952 (Europa) → 1967 (Wrocław, Polska) → 1996 (zamknięcie ostatniej stacji dla Wrocławia)
+B. 1952 (Grand Rapids, USA) → 1945 (Europa) → 1996 (Wrocław, Polska) → 1967 (zamknięcie ostatniej stacji dla Wrocławia)
+C. 1967 (Grand Rapids, USA) → 1996 (Europa) → 1945 (Wrocław, Polska) → 1952 (zamknięcie ostatniej stacji dla Wrocławia)
+D. 1945 (Grand Rapids, USA) → 1967 (Europa) → 1952 (Wrocław, Polska) → 1996 (zamknięcie ostatniej stacji dla Wrocławia)
+E. 1996 (Grand Rapids, USA) → 1967 (Europa) → 1952 (Wrocław, Polska) → 1945 (zamknięcie ostatniej stacji dla Wrocławia)
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Fluorkowanie wody wprowadzono najpierw w **1945 roku** w Grand Rapids w
+Stanach Zjednoczonych, a od **1952 roku** rozpowszechniło się w Europie. W
+Polsce fluorkowanie wody pitnej rozpoczęto we Wrocławiu w **1967 roku**, a
+ostatnią stację fluorkowania dla części tego miasta zamknięto w
+**1996 roku**. Każda zamiana kolejności tych czterech dat zaburza
+rzeczywisty, chronologiczny przebieg wdrażania tej metody profilaktyki.
+
+PROJEKT:
+encja: chronologia wdrażania fluorkowania wody pitnej
+dowód: [9.6] "Fluorkowanie wody wprowadzono w 1945 roku w miejscowości Grand Rapids w Stanach Zjednoczonych i niedługo potem w Kanadzie, a od 1952 roku w Europie."
+A: KLUCZ
+B: mutacja=permutacja dat, zamiana 1945↔1952 oraz 1967↔1996 | kotwica=wszystkie cztery daty są realnymi wydarzeniami z tego samego akapitu | granica=[9.6] "Fluorkowanie wody wprowadzono w 1945 roku... a od 1952 roku w Europie" — kolejność jest odwrotna
+C: mutacja=permutacja dat, przesunięcie o dwie pozycje | kotwica=te same cztery daty w innej kolejności brzmią jak wiarygodna alternatywa | granica=[9.6] "W Polsce fluorkowanie wody pitnej rozpoczęto w 1967 roku we Wrocławiu" — 1967 dotyczy Wrocławia, nie Grand Rapids
+D: mutacja=permutacja dat, zamiana 1952↔1967 | kotwica=obie daty środkowe (Europa i Wrocław) łatwo pomylić kolejnością | granica=[9.6] "a od 1952 roku w Europie" poprzedza "W Polsce fluorkowanie wody pitnej rozpoczęto w 1967 roku"
+E: mutacja=permutacja dat, pełne odwrócenie sekwencji | kotwica=te same cztery daty w odwrotnym kierunku brzmią jak naturalna alternatywa | granica=sekwencja biegnie chronologicznie od 1945 do 1996, nie odwrotnie
+
+---
+
+ID: ZAC09-057
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskazaniem do zastosowania najdroższej, profesjonalnej metody profilaktyki
+fluorkowej jest przede wszystkim:
+
+A. niska cena preparatów fluorkowych stosowanych w warunkach domowych
+B. brak dostępu pacjenta do jakiejkolwiek innej formy profilaktyki fluorkowej
+C. wysokie ryzyko próchnicy, wiek młodzieńczy lub niepełnosprawność pacjenta
+D. wyłącznie życzenie pacjenta niepoparte oceną ryzyka próchnicy
+E. konieczność jednoczesnego stosowania więcej niż jednej metody fluorkowania endogennego
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Najdroższe, profesjonalne metody profilaktyki fluorkowej powinny być
+stosowane przede wszystkim u osób z **wysokim ryzykiem próchnicy**, u
+**młodzieży** oraz u **niepełnosprawnych**. Niska cena preparatów domowych
+i sam brak dostępu do innej formy profilaktyki nie są wskazaniami do
+wyboru metody profesjonalnej, podobnie jak samo życzenie pacjenta bez
+oceny ryzyka. Jednoczesne stosowanie więcej niż jednej metody fluorkowania
+endogennego jest wręcz przeciwwskazane na tym samym terenie.
+
+PROJEKT:
+encja: wskazania do profesjonalnej, kontaktowej profilaktyki fluorkowej
+dowód: [9.6] "Najdroższe są metody profesjonalnej profilaktyki, która powinna być stosowana przede wszystkim u osób z wysokim ryzykiem próchnicy, u młodzieży i u niepełnosprawnych."
+A: mutacja=kryterium, fałszywe uzasadnienie niską ceną | kotwica=ekonomia metod jest realnym elementem materiału | granica=[9.6] "Najdroższe są metody profesjonalnej profilaktyki" — metoda profesjonalna jest droga, nie tania
+B: mutacja=kryterium, podmiana na brak dostępu do innej metody | kotwica=dostępność metod jest realnym elementem organizacji profilaktyki | granica=[9.6] "powinna być stosowana przede wszystkim u osób z wysokim ryzykiem próchnicy, u młodzieży i u niepełnosprawnych" — kryterium to ryzyko, nie brak alternatyw
+C: KLUCZ
+D: mutacja=kryterium, podmiana na samo życzenie pacjenta | kotwica=decyzja pacjenta jest realnym elementem praktyki klinicznej | granica=[9.6] "powinna być stosowana przede wszystkim u osób z wysokim ryzykiem próchnicy" — kryterium to ocena ryzyka, nie samo życzenie
+E: mutacja=kryterium, podmiana na łączenie metod endogennych | kotwica=zasada dotycząca liczby metod endogennych jest realnym elementem materiału | granica=[9.6] "Nie należy stosować na danym terenie więcej niż jednej metody fluorkowania endogennego (systemowego)."

@@ -1,0 +1,329 @@
+ID: ZAC09-058
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent powyżej 16. roku życia, z aparatem ortodontycznym stałym, u którego
+mimo regularnego szczotkowania standardową pastą fluorkową utrzymują się
+początkowe zmiany próchnicowe, powinien otrzymać zalecenie stosowania
+pasty do zębów o stężeniu fluoru:
+
+A. 500 ppm, jak u dzieci w wieku 6–24 miesięcy o niskim ryzyku próchnicy
+B. 1000 ppm, jak u dzieci w wieku 2–6 lat
+C. 1450 ppm, jak u osób powyżej 6. roku życia bez dodatkowych czynników ryzyka
+D. sięgającym 1,1%, czyli 5000 ppm
+E. dowolnym, ponieważ obecność aparatu ortodontycznego nie wpływa na dobór stężenia fluoru w paście
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Osobom, u których mimo regularnego szczotkowania standardową pastą
+fluorkową utrzymują się początkowe zmiany próchnicowe, stomatolog może
+zalecić pastę o **wysokiej zawartości fluoru, sięgającej 1,1% (5000 ppm)**.
+Do tej grupy zalicza się m.in. pacjentów powyżej 16. roku życia oraz osoby
+ze stałymi aparatami ortodontycznymi — a więc dokładnie profil opisany w
+pytaniu. Standardowe stężenia 500, 1000 i 1450 ppm są właściwe dla niższego
+ryzyka i młodszego wieku, a twierdzenie o dowolności stężenia pomija realny
+wpływ ryzyka próchnicy i obecności aparatu na dobór pasty.
+
+PROJEKT:
+encja: dobór stężenia fluoru w paście u pacjenta z wysokim ryzykiem próchnicy i aparatem ortodontycznym
+dowód: [9.7] "stomatolog może zalecić stosowanie past z wysoką zawartością fluoru, sięgającą 1,1%, czyli 5000 ppm"
+A: mutacja=stężenie, podmiana na najniższe z tabeli 9.5 | kotwica=500 ppm to realna wartość dla innej grupy ryzyka | granica=[9.7] "z obniżoną koordynacją motoryczną (niepełnosprawni) lub ze stałymi aparatami ortodontycznymi" — pacjent należy do grupy wysokiego ryzyka, nie niskiego
+B: mutacja=stężenie, podmiana na wartość dla dzieci 2–6 lat | kotwica=1000 ppm to realna wartość z tabeli dla innej grupy wiekowej | granica=[9.7] "pacjentów powyżej 16. roku życia" — opisany pacjent nie należy do tej grupy wiekowej
+C: mutacja=stężenie, podmiana na standardową wartość dla >6 lat bez czynników ryzyka | kotwica=1450 ppm to realna standardowa wartość z tabeli | granica=[9.7] "Osobom, u których powstają początkowe zmiany próchnicowe mimo codziennego regularnego używania standardowych fluorkowych past" — standardowe stężenie już zawiodło
+D: KLUCZ
+E: mutacja=warunek, fałszywy brak wpływu aparatu ortodontycznego na dobór pasty | kotwica=aparat ortodontyczny jest realnym, wymienionym czynnikiem ryzyka | granica=[9.7] "z obniżoną koordynacją motoryczną (niepełnosprawni) lub ze stałymi aparatami ortodontycznymi"
+
+---
+
+ID: ZAC09-059
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+W regionie, w którym niemożliwe jest fluorkowanie wody pitnej, naturalna
+zawartość fluoru w wodzie jest niska, a produkcja soli kuchennej jest
+scentralizowana, Światowa Organizacja Zdrowia zaleca wprowadzenie w
+pierwszej kolejności:
+
+A. fluorkowanej soli kuchennej
+B. fluorkowanego mleka podawanego dzieciom w szkołach
+C. tabletek fluorkowych Fluodar podawanych indywidualnie wszystkim mieszkańcom regionu
+D. profesjonalnego pędzlowania zębów preparatami fluorkowymi u całej populacji regionu
+E. jednoczesnego wprowadzenia fluorkowania soli kuchennej i fluorkowanego mleka szkolnego, ponieważ połączenie dwóch metod endogennych działa synergistycznie i przynosi większą redukcję próchnicy niż zastosowanie tylko jednej z nich, nawet przy spełnionych warunkach zalecanych dla samego fluorkowania soli
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+WHO zaleca wprowadzenie **fluorkowanej soli kuchennej** właśnie w sytuacji
+braku możliwości fluorkowania wody, niskiej naturalnej zawartości fluoru w
+wodzie i scentralizowanej produkcji soli — a więc dokładnie w warunkach
+opisanych w pytaniu. Fluorkowanie mleka jest metodą trudną i kosztowną,
+stosowaną głównie w szkołach, a nie zalecaną w pierwszej kolejności dla
+całych regionów, a tabletki fluorkowe i profesjonalne pędzlowanie to metody
+indywidualne lub profesjonalne, nie systemowe zalecenia populacyjne WHO.
+Łączenie dwóch metod fluorkowania endogennego na tym samym terenie jest
+wprost niewskazane, niezależnie od pozornej synergii.
+
+PROJEKT:
+encja: wskazania WHO do wprowadzenia fluorkowania soli kuchennej
+dowód: [9.6] "Światowa Organizacja Zdrowia zaleca wprowadzenie fluorkowanej soli w razie braku możliwości fluorkowania wody, niskiej naturalnej zawartości fluoru w wodzie i scentralizowanej produkcji soli."
+A: KLUCZ
+B: mutacja=metoda, podmiana na fluorkowanie mleka | kotwica=fluorkowanie mleka to realna, opisana metoda endogenna | granica=[9.6] "Fluorkowanie mleka jest bardzo trudne i kosztowne, dlatego nie znajduje szerokiego zastosowania"
+C: mutacja=metoda, podmiana na tabletki fluorkowe dla całej populacji | kotwica=tabletki Fluodar to realny, opisany preparat | granica=[9.6] "W okolicach o stężeniu fluorków w wodzie niższym od optymalnego lub śladowym dobrą metodą zapobiegania próchnicy jest stosowanie tabletek fluorkowych" — metoda indywidualna, nie zalecenie WHO dla całej populacji
+D: mutacja=metoda, podmiana na profesjonalne pędzlowanie całej populacji | kotwica=pędzlowanie to realna, opisana metoda kontaktowa | granica=[9.7] "Wcieranie w zęby roztworów, żeli i lakierów fluorkowych przeprowadza lekarz stomatolog lub higienistka" — metoda indywidualna lub profesjonalna, nie systemowa
+E: mutacja=metoda, fałszywe połączenie dwóch metod endogennych | kotwica=obie metody (sól, mleko) są realnymi, opisanymi metodami endogennymi | granica=[9.7] "Nie należy stosować na danym terenie więcej niż jednej metody fluorkowania endogennego (systemowego)."
+
+---
+
+ID: ZAC09-060
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskazaniem do podania mniejszej tabletki Zymafluor (0,55 mg NaF, ok.
+0,25 mg F–) zgodnie z zaleceniami European Academy of Paediatric Dentistry
+jest wiek dziecka wynoszący:
+
+A. 0–24 miesiące, przy zalecanej dziennej dawce fluoru równej zero
+B. 2–6 lat
+C. 7–18 lat, przy zalecanej dziennej dawce fluoru wynoszącej 0,50 mg
+D. powyżej 18 lat, poza zakresem tabeli zaleceń EAPD
+E. dowolny, pod warunkiem że stężenie fluoru w wodzie pitnej przekracza 0,3 mg/litr, ponieważ wówczas dawkowanie tabletkowe ustala się indywidualnie na podstawie oznaczenia stężenia związków fluoru w wodzie przez regionalne władze sanitarne, niezależnie od wieku dziecka
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zgodnie z tabelą zaleceń EAPD, dzieciom w wieku **2–6 lat** przypisana jest
+dzienna dawka fluoru **0,25 mg**, czyli dokładnie ta, którą zapewnia
+mniejsza tabletka Zymafluor. Dzieciom w wieku 0–24 miesięcy zalecana dawka
+wynosi zero, a w wieku 7–18 lat już 0,50 mg — czyli dawkę zapewnianą przez
+tabletkę większą, nie mniejszą. Tabela EAPD nie obejmuje wieku powyżej 18
+lat, a dawkowanie tabletkowe nie jest ustalane dowolnie na podstawie
+samego stężenia fluoru w wodzie — obowiązuje konkretny podział wiekowy
+niezależnie od tego stężenia.
+
+PROJEKT:
+encja: dawkowanie tabletek fluorkowych Zymafluor wg tabeli EAPD
+dowód: [9.6] "2–6 lat 0,25 mg"
+A: mutacja=grupa wiekowa, podmiana na najmłodszą grupę (0 mg) | kotwica=0–24 miesiące to realna, pierwsza grupa wiekowa tabeli | granica=[9.6] "0–24 miesięcy 0" — dawka zerowa, nie 0,25 mg
+B: KLUCZ
+C: mutacja=grupa wiekowa, podmiana na starszą grupę (0,50 mg) | kotwica=7–18 lat to realna, trzecia grupa wiekowa tabeli, odpowiadająca większej tabletce | granica=[9.6] "7–18 lat 0,50 mg" — to dawka większej tabletki (1,0 mg F–), nie mniejszej
+D: mutacja=grupa wiekowa, fałszywe rozszerzenie poza zakres tabeli | kotwica=tabela rzeczywiście ma górną granicę wiekową | granica=[9.6] "0–24 miesięcy 0 2–6 lat 0,25 mg 7–18 lat 0,50 mg" — tabela kończy się na 18. roku życia, bez osobnej kategorii dla dorosłych
+E: mutacja=warunek, fałszywa dowolność dawkowania niezależna od wieku | kotwica=stężenie fluoru w wodzie (< 0,3 mg/litr) jest realnym warunkiem stosowania tabeli | granica=[9.6] "Wiek Zalecana dzienna dawka fluoru" — dawkowanie zależy od konkretnego przedziału wiekowego, nie jest dowolne
+
+---
+
+ID: ZAC09-061
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zasad stosowania past fluorkowych:
+
+1) Dzieci do 6. roku życia powinny stosować pasty fluorkowe samodzielnie, bez nadzoru rodziców, w celu wyrobienia nawyku higienicznego.
+2) Zgodnie z zaleceniem Komisji Europejskiej maksymalna zawartość fluoru w pastach sprzedawanych bez recepty wynosi 0,15%, czyli 1500 ppm.
+3) Osobom z początkowymi zmianami próchnicowymi mimo regularnego stosowania standardowych past fluorkowych stomatolog może zalecić pasty z wysoką zawartością fluoru, sięgającą 1,1% (5000 ppm).
+4) Podział profilaktyki fluorkowej na metody endogenne i egzogenne nie jest ścisły, ponieważ fluorkowanie wody lub soli działa również egzogennie na uzębienie przez ślinę.
+5) Zbiorowe szczotkowanie lub płukanie jamy ustnej roztworami i żelami fluorkowymi nigdy nie powinno być prowadzone u dzieci poniżej 5 lat.
+
+A. 2, 3, 4 i 5
+B. 3 i 4
+C. 1, 3, 4 i 5
+D. tylko 1
+E. 1, 2, 3 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Maksymalna zawartość fluoru w pastach sprzedawanych bez recepty wynosi
+zgodnie z zaleceniem Komisji Europejskiej **0,15% (1500 ppm)**, a osobom z
+utrzymującymi się zmianami próchnicowymi stomatolog może zalecić pastę o
+stężeniu sięgającym **1,1% (5000 ppm)**. Podział na metody endogenne i
+egzogenne nie jest ścisły, a zbiorowe szczotkowanie lub płukanie
+preparatami fluorkowymi nigdy nie powinno być prowadzone u dzieci poniżej
+**5 lat**. Dzieci do 6. roku życia nie powinny natomiast stosować past
+fluorkowych samodzielnie — wymagają nadzoru rodziców, właśnie ze względu na
+ryzyko połknięcia pasty i rozwoju fluorozy.
+
+PROJEKT:
+encja: zasady stosowania past fluorkowych — stężenia, nadzór, podział metod
+dowód: [9.7] "dzieci do 6. roku życia nie powinny stosować past fluorkowych same, lecz pod nadzorem rodziców"
+prawda: 2, 3, 4, 5
+fałsz: 1 — [9.7] "dzieci do 6. roku życia nie powinny stosować past fluorkowych same, lecz pod nadzorem rodziców"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 2, 5 | kotwica=pozycje 3, 4 są prawdziwe | granica=pomija dwie dodatkowe prawdziwe pozycje (2 i 5)
+C: mutacja=podmiana pozycji 2 na 1 | kotwica=pozycje 3, 4, 5 są prawdziwe | granica=[9.7] "dzieci do 6. roku życia nie powinny stosować past fluorkowych same, lecz pod nadzorem rodziców" — pozycja 1 fałszywa
+D: mutacja=podmiana pozycji 2, 3, 4, 5 na 1 | kotwica=pozycja 1 brzmi jak realistyczne zalecenie dotyczące samodzielności dzieci | granica=[9.7] "nie powinny stosować past fluorkowych same, lecz pod nadzorem rodziców" — dokładne zaprzeczenie pozycji 1
+E: mutacja=podmiana pozycji 5 na 1 | kotwica=pozycje 2, 3, 4 są prawdziwe | granica=[9.7] "dzieci do 6. roku życia nie powinny stosować past fluorkowych same" — pozycja 1 fałszywa
+długości opcji: [1, 2, 4, 4, 4]
+
+---
+
+ID: ZAC09-062
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłową oceną zależności między sposobem przyjmowania fluoru z
+tabletek a rodzajem jego działania na zęby jest stwierdzenie, że:
+
+A. połykanie śliny zawierającej rozpuszczone jony fluoru warunkuje działanie wewnętrzne na szkliwo zębów jeszcze niewyrzniętych
+B. opłukiwanie śliną szkliwa zębów już wyrzniętych zapewnia działanie zewnętrzne jonów fluoru, zwane posterupcyjnym
+C. połykanie śliny zawierającej rozpuszczone jony fluoru warunkuje wyłącznie działanie zewnętrzne (posterupcyjne) na zęby już wyrznięte
+D. działanie przederupcyjne fluoru dotyczy zębów jeszcze niewyrzniętych, w przeciwieństwie do działania posterupcyjnego
+E. fluorkowanie kontaktowe (miejscowe) obejmuje działanie posterupcyjne jonów fluoru na powierzchnię już wyrzniętych zębów
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Połykanie śliny zawierającej rozpuszczone jony fluoru warunkuje działanie
+**wewnętrzne, przederupcyjne** — na szkliwo zębów jeszcze niewyrzniętych, a
+nie działanie zewnętrzne na zęby już wyrznięte. Opłukiwanie śliną szkliwa
+zębów wyrzniętych zapewnia z kolei działanie **zewnętrzne, posterupcyjne**,
+będące istotą fluorkowania kontaktowego (miejscowego). Odwrócenie tej
+zależności — przypisanie połykaniu śliny działania posterupcyjnego zamiast
+przederupcyjnego — jest sprzeczne z opisanym mechanizmem.
+
+PROJEKT:
+encja: przederupcyjne i posterupcyjne działanie fluoru z tabletek
+dowód: [9.6] "Połykanie śliny zawierającej rozpuszczone jony fluoru warunkuje działanie wewnętrzne na szkliwo zębów jeszcze niewyrzniętych (działanie przederupcyjne)."
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: KLUCZ (fałszywe) | mutacja=kierunek, odwrócony rodzaj działania połykania śliny | kotwica=połykanie śliny faktycznie warunkuje jakiś rodzaj działania fluoru, tylko przeciwny | granica=[9.6] "Połykanie śliny zawierającej rozpuszczone jony fluoru warunkuje działanie wewnętrzne na szkliwo zębów jeszcze niewyrzniętych (działanie przederupcyjne)."
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+
+---
+
+ID: ZAC09-063
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Nieprawidłową oceną zależności między częstotliwością a rodzajem
+stosowanej metody kontaktowej profilaktyki fluorkowej jest stwierdzenie,
+że:
+
+A. roztwory i żele fluorkowe pędzluje się zwykle 5–10 razy w roku co 2 tygodnie, a roztwory fluorku cyny(II) rzadziej — 1 lub 2 razy w roku
+B. lakiery fluorkowe wymagają aplikacji częściej niż roztwory i żele, ponieważ ich działanie na powierzchni szkliwa utrzymuje się krócej
+C. lakiery fluorkowe pędzluje się przynajmniej 2 razy w roku, a mimo to utrzymują się na powierzchni szkliwa od kilku godzin do kilku dni
+D. szczotkowanie metodą Berggrena i Wellandera przeprowadza się 5–10 razy w roku w odstępach 2-tygodniowych
+E. częstotliwość płukania roztworem fluorku sodu metodą Torella wynosi co tydzień lub co 2 tygodnie w ciągu całego roku szkolnego, co przy 15–30 płukaniach rocznie czyni tę metodę jedną z bardziej ekonomicznych spośród opisanych metod kontaktowych, mimo relatywnie niższej redukcji próchnicy sięgającej do 35%
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Lakiery fluorkowe aplikuje się rzadziej niż roztwory i żele — **przynajmniej
+2 razy w roku**, podczas gdy roztwory i żele pędzluje się **5–10 razy w
+roku co 2 tygodnie** (roztwory fluorku cyny(II) jeszcze rzadziej, 1–2 razy
+w roku). Dzieje się tak mimo że lakiery utrzymują się na powierzchni
+szkliwa **dłużej**, bo od kilku godzin do kilku dni, co pozwala na rzadszą
+aplikację, a nie odwrotnie. Odwrócenie tej zależności — twierdzenie, że
+lakiery wymagają częstszej aplikacji z powodu krótszego działania — jest
+sprzeczne z rzeczywistą relacją między czasem utrzymywania się preparatu a
+częstotliwością jego stosowania.
+
+PROJEKT:
+encja: częstotliwość stosowania różnych preparatów w kontaktowej profilaktyce fluorkowej
+dowód: [9.7] "Zabiegi pędzlowania roztworami i żelami przeprowadza się 5–10 razy w roku co 2 tygodnie (roztwory fluorku cyny(II) 1 lub 2 razy w roku), lakierami fluorkowymi zaś przynajmniej 2 razy w roku."
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: KLUCZ (fałszywe) | mutacja=kierunek, odwrócona zależność między czasem utrzymywania się a częstotliwością aplikacji | kotwica=lakiery i roztwory rzeczywiście różnią się częstotliwością, tylko w przeciwnym kierunku | granica=[9.7] "lakierami fluorkowymi zaś przynajmniej 2 razy w roku" — rzadziej, nie częściej niż roztwory i żele
+C: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+
+---
+
+ID: ZAC09-064
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ogólnych zasad i kombinowania metod
+profilaktyki fluorkowej:
+
+1) Nie należy stosować na danym terenie więcej niż jednej metody fluorkowania endogennego (systemowego).
+2) W kombinacji metod profilaktyki fluorkowej najbardziej ekonomiczne jest zastosowanie sposobów realizowanych przez zainteresowanych indywidualnie lub grupowo pod profesjonalnym nadzorem.
+3) Najdroższe są metody profesjonalnej profilaktyki, stosowane przede wszystkim u osób z wysokim ryzykiem próchnicy, u młodzieży i u niepełnosprawnych.
+4) W ostatnich latach przeważa pogląd, że korzystniejsze jest zapewnienie odpowiedniej ilości fluoru w okresie po wyrznięciu zębów metodami profilaktyki egzogennej (miejscowej).
+5) Profilaktyka fluorkowa próchnicy rzadko jest oparta na jednej metodzie i przeważnie stanowi kombinację dwóch lub więcej metod.
+
+A. 2, 3, 4 i 5
+B. tylko 5
+C. 1, 3, 4 i 5
+D. wszystkie wymienione
+E. 1, 2, 3 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest prawdziwych: nie należy stosować więcej niż
+jednej metody fluorkowania **endogennego** na danym terenie, a najbardziej
+ekonomiczne w kombinacji metod jest zastosowanie sposobów indywidualnych
+lub grupowych pod nadzorem, podczas gdy metody **profesjonalne** są
+najdroższe i zarezerwowane dla wysokiego ryzyka, młodzieży i
+niepełnosprawnych. Aktualnie przeważa pogląd o korzyściach z fluoru
+dostarczanego po wyrznięciu zębów metodami **egzogennymi**, a sama
+profilaktyka fluorkowa rzadko opiera się na jednej metodzie — zwykle jest
+**kombinacją** dwóch lub więcej sposobów.
+
+PROJEKT:
+encja: ogólne zasady i kombinowanie metod profilaktyki fluorkowej
+dowód: [9.7] "Nie należy stosować na danym terenie więcej niż jednej metody fluorkowania endogennego (systemowego)."
+prawda: 1, 2, 3, 4, 5
+A: mutacja=usunięcie pozycji 1 | kotwica=pozycje 2, 3, 4, 5 są prawdziwe | granica=pomija dodatkową prawdziwą pozycję (1)
+B: mutacja=usunięcie pozycji 1, 2, 3, 4 | kotwica=pozycja 5 sama w sobie jest prawdziwa | granica=pomija cztery dodatkowe prawdziwe pozycje
+C: mutacja=usunięcie pozycji 2 | kotwica=pozycje 1, 3, 4, 5 są prawdziwe | granica=pomija dodatkową prawdziwą pozycję (2)
+D: KLUCZ
+E: mutacja=usunięcie pozycji 5 | kotwica=pozycje 1, 2, 3, 4 są prawdziwe | granica=pomija dodatkową prawdziwą pozycję (5)
+długości opcji: [1, 4, 4, 4, 5]
+
+---
+
+ID: ZAC09-065
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Różnica ekonomiczna i zasięg działania między fluorkowaniem wody pitnej a
+profesjonalnym pędzlowaniem zębów preparatami fluorkowymi polega na tym,
+że:
+
+A. obie metody obejmują całą populację regionu przy zbliżonym koszcie jednostkowym na jednego mieszkańca
+B. fluorkowanie wody jest metodą indywidualną i drogą, a pędzlowanie zębów — metodą populacyjną i tanią
+C. obie metody są wykonywane wyłącznie przez lekarza stomatologa lub higienistkę w warunkach gabinetowych
+D. fluorkowanie wody wymaga indywidualnej zgody każdego mieszkańca regionu, podczas gdy pędzlowanie zębów jest metodą w pełni zbiorową i bezobsługową
+E. fluorkowanie wody obejmuje całą populację przy niskim koszcie jednostkowym, podczas gdy pędzlowanie jest metodą indywidualną, wykonywaną przez personel stomatologiczny, o wyższym koszcie jednostkowym
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Fluorkowanie wody pitnej jest metodą **systemową**, obejmującą całą
+populację regionu przy relatywnie niskim koszcie jednostkowym, podczas gdy
+profesjonalne pędzlowanie zębów jest metodą **indywidualną**, wykonywaną
+przez lekarza stomatologa lub higienistkę, a więc kosztowniejszą w
+przeliczeniu na jednego pacjenta. To odwrotność przypisania metody drogiej
+wodzie, a taniej i populacyjnej pędzlowaniu, jak i twierdzenia o zbliżonym
+koszcie jednostkowym obu metod. Pędzlowanie nie jest też metodą
+bezobsługową — zawsze wymaga udziału przeszkolonego personelu, w
+przeciwieństwie do fluorkowania wody, które nie wymaga indywidualnej zgody
+na każdy zabieg.
+
+PROJEKT:
+encja: różnice ekonomiczne i organizacyjne między fluorkowaniem wody a profesjonalnym pędzlowaniem
+dowód: [9.7] "Wcieranie w zęby roztworów, żeli i lakierów fluorkowych przeprowadza lekarz stomatolog lub higienistka (przeszkolona asystentka) w gabinecie."
+A: mutacja=charakter-relacji, fałszywe zrównanie kosztu i zasięgu obu metod | kotwica=obie metody rzeczywiście dotyczą profilaktyki fluorkowej | granica=[9.6] "8 z 10 największych miast w USA od lat ma fluorkowaną wodę" — fluorkowanie wody ma zasięg populacyjny, pędzlowanie indywidualny
+B: mutacja=kierunek, odwrócone przypisanie cech ekonomicznych | kotwica=obie cechy (indywidualna/droga, populacyjna/tania) są realne, tylko przypisane odwrotnie | granica=[9.7] "Wcieranie w zęby roztworów, żeli i lakierów fluorkowych przeprowadza lekarz stomatolog lub higienistka" — to metoda indywidualna, nie populacyjna
+C: mutacja=wykonawca, fałszywe zrównanie obu metod jako gabinetowych | kotwica=wykonywanie przez personel stomatologiczny jest realną cechą pędzlowania | granica=[9.6] "dodaje się fluor do wody w ilości 1 mg/litr" — fluorkowanie wody nie wymaga wizyty w gabinecie
+D: mutacja=charakter-relacji, fałszywe wymaganie zgody indywidualnej i fałszywa bezobsługowość pędzlowania | kotwica=kwestia zgody i obsługi personelu są realnymi elementami organizacji obu metod | granica=[9.7] "przeprowadza lekarz stomatolog lub higienistka" — pędzlowanie wymaga obsługi personelu, nie jest bezobsługowe
+E: KLUCZ

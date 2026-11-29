@@ -1,0 +1,224 @@
+ID: CEM-BIO1-001
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: b
+ZASADA: Indywidualną praktykę lekarza dentysty kontroluje (wizytuje) samorząd lekarski, czyli okręgowa izba lekarska przez okręgową radę lekarską.
+WYJAŚNIENIE:
+Praktyka zawodowa jest wpisana do rejestru prowadzonego przez **okręgową radę lekarską**. Kryterium jest proste: wizytację (kontrolę) praktyki wykonuje **organ prowadzący rejestr**, a ten należy do okręgowej izby lekarskiej.
+
+Art. 106 ust. 1 pkt 2 ustawy o działalności leczniczej wskazuje okręgową radę lekarską jako organ rejestrowy dla praktyk lekarskich. Art. 111 tej ustawy uprawnia organ rejestrowy do kontroli, a art. 25 pkt 14 ustawy o izbach lekarskich powierza radzie zarówno rejestr, jak i kontrole.
+
+Wojewoda prowadzi rejestr i kontroluje podmioty lecznicze, a nie praktyki zawodowe.
+PIVOT: e | organ rejestrowy praktyk lekarskich: rada okręgowej izby lekarskiej, nie organ administracji samorządowej
+DLACZEGO-NIE:
+a: Okręgowy rzecznik odpowiedzialności zawodowej prowadzi postępowanie wyjaśniające w sprawach przewinień zawodowych, a nie wizytacje praktyk.
+c: Rzecznik Praw Pacjenta prowadzi postępowania w sprawach naruszeń praw pacjentów, a nie wizytuje praktyk lekarskich.
+d: Sędzia sądu lekarskiego orzeka w sprawach odpowiedzialności zawodowej i nie wykonuje czynności kontrolnych w gabinetach.
+e: Starosta nie prowadzi rejestru praktyk lekarskich; rejestr praktyk prowadzi okręgowa rada lekarska właściwa dla miejsca wykonywania praktyki.
+PROJEKT:
+dowód: [dzialalnosc_lecznicza__2023 art. 106 ust. 1 pkt 2] „okręgowa rada lekarska właściwa dla miejsca wykonywania praktyki zawodowej lekarza – w odniesieniu do tych praktyk”
+dowód: [dzialalnosc_lecznicza__2023 art. 111 ust. 1] „Organ prowadzący rejestr jest uprawniony do kontroli podmiotów wykonujących działalność leczniczą”
+dowód: [izby_lekarskie__aktualny art. 25 pkt 14] „prowadzi rejestr podmiotów wykonujących działalność leczniczą w zakresie praktyk lekarskich na zasadach określonych w przepisach o działalności leczniczej oraz wykonuje kontrole na zasadach określonych w przepisach tej ustawy”
+pewność: 2
+uwaga: Ustawa używa pojęcia kontroli; „wizytacja” to termin z uchwał samorządu (art. 38 pkt 9a ustawy o izbach lekarskich). Organem formalnie jest okręgowa rada lekarska, czyli organ okręgowej izby lekarskiej.
+uwaga: Pułapka pominięta — brak wyraźnego błędnego rozumowania poza wyborem innego organu.
+---
+ID: CEM-BIO1-002
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: c
+ZASADA: Kartę zgonu może wystawić każdy lekarz, także lekarz dentysta, bo ustawa o zawodach lekarza obejmuje pojęciem „lekarz” również dentystę.
+WYJAŚNIENIE:
+Pytanie dotyczy prawa lekarza do stwierdzenia zgonu i wystawienia karty zgonu. Art. 43 ust. 1 ustawy o zawodach lekarza i lekarza dentysty mówi, że **lekarz może stwierdzić zgon**, a art. 3 ust. 1 tej ustawy rozciąga pojęcie lekarza na **lekarza dentystę**.
+
+Ustawodawca wyłącza dentystę tylko z dwóch czynności: uzależnienia karty zgonu od sekcji zwłok oraz wystawienia karty na podstawie cudzej dokumentacji (art. 43 ust. 2–3). Samo stwierdzenie zgonu i wypełnienie karty pozostaje w jego uprawnieniach.
+
+Od 22 czerwca 2023 r. zgon w trakcie akcji medycznej może ustalić także kierownik zespołu ratownictwa medycznego (art. 11 ust. 1 ustawy o cmentarzach).
+PIVOT: a | definicja ustawowa: „lekarz” obejmuje lekarza dentystę; wyłączenia dentysty dotyczą tylko art. 43 ust. 2–3
+DLACZEGO-NIE:
+a: Dentysta nie jest pozbawiony prawa do karty zgonu; ustawa wyłącza go wyłącznie z wystawiania karty po sekcji lub na podstawie cudzej dokumentacji.
+b: Członkowie Wojskowej Izby Lekarskiej są lekarzami w pełnym zakresie uprawnień, w tym do stwierdzania zgonu i wystawiania karty zgonu.
+d: Felczerzy nie są lekarzami; dawna ustawa o cmentarzach dopuszczała jedynie oględziny przez inne osoby powołane przez starostę w braku lekarza.
+e: Kierownik zespołu ratownictwa uzyskał uprawnienie dopiero w 2023 r. i tylko przy zgonie w trakcie akcji medycznej, więc nie jest to reguła ogólna.
+PUŁAPKA: Węższy zakres praktyki dentysty kusi, by odebrać mu uprawnienie, choć ustawa ogranicza je tylko w dwóch wąskich sytuacjach.
+PROJEKT:
+dowód: [uzlek__2023 art. 43 ust. 1] „Lekarz może stwierdzić zgon na podstawie osobiście wykonanych badań i ustaleń.”
+dowód: [uzlek__2023 art. 3 ust. 1] „Ilekroć w przepisach ustawy jest mowa o lekarzu bez bliższego określenia, rozumie się przez to również lekarza dentystę.”
+dowód: [uzlek__2023 art. 43 ust. 3] „Lekarz, z wyłączeniem lekarza dentysty, może wystawić kartę zgonu na podstawie dokumentacji badania pośmiertnego”
+dowód: [cmentarze__2023 art. 11 ust. 1 pkt 2] „kierownika zespołu ratownictwa medycznego, jeżeli zgon nastąpił w trakcie akcji medycznej”
+pewność: 2
+spór-klucza: [siła: niska] Od 22.06.2023 kierownik zespołu ratownictwa medycznego ustala zgon w trakcie akcji medycznej, więc opcja o lekarzach i kierujących ZRM jest częściowo trafna; to jednak uprawnienie warunkowe, a trzon pyta o lekarzy.
+---
+ID: CEM-BIO1-003
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: c
+ZASADA: Zabieg leczniczy bez zgody pacjenta to przestępstwo z art. 192 Kodeksu karnego, ścigane na wniosek pokrzywdzonego.
+WYJAŚNIENIE:
+Wykonanie zabiegu leczniczego bez zgody pacjenta jest **przestępstwem z art. 192 § 1 Kodeksu karnego** (grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2). Tryb ścigania określa § 2: **na wniosek pokrzywdzonego**.
+
+To przestępstwo wnioskowe: prokurator prowadzi postępowanie z urzędu dopiero po złożeniu wniosku przez pacjenta. Ustawodawca pozostawia pokrzywdzonemu decyzję, czy naruszenie jego autonomii ma trafić przed sąd karny.
+PIVOT: d | tryb wnioskowy (art. 192 § 2 k.k.), a nie ściganie z urzędu
+DLACZEGO-NIE:
+a: Czyn jest typem przestępstwa opisanym w art. 192 § 1 Kodeksu karnego, więc nie pozostaje bezkarny.
+b: Oskarżenie prywatne dotyczy m.in. zniewagi czy naruszenia nietykalności; art. 192 przewiduje tryb wnioskowy, w którym oskarża prokurator.
+d: Ściganie z urzędu wymagałoby braku zastrzeżenia trybu; art. 192 § 2 wprost uzależnia ściganie od wniosku pokrzywdzonego.
+e: Zagrożenie karą pozbawienia wolności do lat 2 przesądza, że to przestępstwo, a nie wykroczenie.
+KONTRAST:
+| Tryb ścigania | Kto inicjuje | Kto oskarża |
+|---|---|---|
+| z urzędu | organy ścigania | prokurator |
+| na wniosek pokrzywdzonego | wniosek pokrzywdzonego | prokurator |
+| z oskarżenia prywatnego | pokrzywdzony | pokrzywdzony |
+PROJEKT:
+dowód: [kodeks_karny__aktualny art. 192] „Kto wykonuje zabieg leczniczy bez zgody pacjenta, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2. § 2. Ściganie następuje na wniosek pokrzywdzonego.”
+pewność: 3
+uwaga: Plik kodeks_karny__2023.txt zawiera Kodeks karny skarbowy (Dz.U. 2023 poz. 654), nie Kodeks karny; użyto tekstu aktualnego — art. 192 k.k. nie zmieniał brzmienia.
+uwaga: Pułapka pominięta — kontrast trybów ścigania wyczerpuje temat.
+---
+ID: CEM-BIO1-004
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: c
+ZASADA: W szpitalach klinicznych obecność studentów w zakresie dydaktycznym nie wymaga ustawowej zgody pacjenta (art. 36 ust. 4 ustawy o zawodach lekarza).
+WYJAŚNIENIE:
+Co do zasady obecność osób trzecich przy świadczeniu wymaga zgody pacjenta (art. 22 ust. 2 ustawy o prawach pacjenta). Pytanie dotyczy jednak **szpitala klinicznego**, a tu działa **wyłączenie z art. 36 ust. 4** ustawy o zawodach lekarza i lekarza dentysty.
+
+W klinikach i jednostkach kształcących studentów nauk medycznych przepisu art. 22 ust. 2 nie stosuje się w zakresie niezbędnym do celów dydaktycznych. Ustawa nie nakłada więc na lekarza obowiązku uzyskania zgody.
+
+Kodeks Etyki Lekarskiej nadal wymaga zgody pacjenta na udział w demonstracjach dydaktycznych, ale to norma deontologiczna, nie ustawowa.
+PIVOT: a | wyjątek kliniczny z art. 36 ust. 4 uzlek uchyla wymóg zgody z art. 22 ust. 2 upp
+DLACZEGO-NIE:
+a: Ogólny wymóg zgody na obecność innych osób nie obowiązuje w klinikach w zakresie dydaktycznym z mocy art. 36 ust. 4 ustawy o zawodach lekarza.
+b: Zgoda kierownika oddziału nie jest przewidziana w ustawie ani jako warunek obecności studentów, ani jako uzupełnienie zgody pacjenta.
+d: Regulamin szpitala nie może uchylić obowiązku ustawowego; tu obowiązek nie istnieje z mocy samej ustawy.
+e: Przepisy wewnętrzne uczelni nie mają mocy uchylania ustaw; zwolnienie z wymogu zgody wynika wprost z ustawy.
+PUŁAPKA: Kodeks Etyki Lekarskiej wymaga zgody na demonstracje dydaktyczne, ale pytanie dotyczy obowiązku ustawowego, a ustawa w klinikach go wyłącza.
+PROJEKT:
+dowód: [uzlek__2023 art. 36 ust. 4] „w zakresie niezbędnym do celów dydaktycznych nie stosuje się art. 22 ust. 2 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta.”
+dowód: [prawa_pacjenta__2023 art. 22 ust. 2] „Uczestnictwo, a także obecność innych osób wymaga zgody pacjenta”
+dowód-www: [https://dzial-projektow.ignatianum.edu.pl/wp-content/uploads/sites/24/2023/09/1574857770_kodeks-etyki-lekarskiej.pdf] „Wymagane jest uzyskanie zgody pacjenta lub jego przedstawiciela ustawowego”
+pewność: 3
+---
+ID: CEM-BIO1-005
+TEMAT: BIP-01
+TYP: T-OCEN
+KLUCZ: b
+ZASADA: Pryncypializm Beauchampa i Childressa to cztery zasady: poszanowanie autonomii, nieszkodzenie, dobroczynność i sprawiedliwość.
+WYJAŚNIENIE: Równość nie jest odrębną zasadą tego modelu; mieści się w zasadzie sprawiedliwości jako sprawiedliwy podział świadczeń.
+STWIERDZENIA:
+1 | P | Poszanowanie autonomii pacjenta | Pierwsza z czterech zasad: pacjent zdolny do decyzji sam rozstrzyga o leczeniu po uzyskaniu informacji.
+2 | P | Nieszkodzenie | Zasada non-maleficence: nie wyrządzać pacjentowi krzywdy, unikać szkody przewyższającej korzyść.
+3 | F | Równość | Równość nie jest jedną z czterech zasad Beauchampa i Childressa; to element zasady sprawiedliwości. | Czwartą zasadą jest sprawiedliwość, obejmująca równy dostęp i sprawiedliwy podział zasobów.
+4 | P | Działanie dla dobra pacjenta | Zasada dobroczynności (beneficence): aktywne działanie na rzecz dobra chorego.
+5 | P | Sprawiedliwość | Zasada justice: sprawiedliwy podział korzyści, ryzyka i ograniczonych zasobów.
+PIVOT: 3 | równość jako składnik sprawiedliwości, nie samodzielna zasada
+PUŁAPKA: Równość brzmi jak oczywista wartość etyczna, ale model czterech zasad zamyka się na autonomii, nieszkodzeniu, dobroczynności i sprawiedliwości.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Principlism] „state that the following four prima facie principles lie at the core of moral reasoning in health care”
+pewność: 3
+---
+ID: CEM-BIO1-006
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: b
+ZASADA: Od prawomocnego orzeczenia Naczelnego Sądu Lekarskiego kasacja przysługuje do Sądu Najwyższego w terminie 2 miesięcy od doręczenia.
+WYJAŚNIENIE:
+Orzeczenie Naczelnego Sądu Lekarskiego kończy postępowanie w przedmiocie odpowiedzialności zawodowej i jest prawomocne. Jedynym nadzwyczajnym środkiem zaskarżenia jest **kasacja do Sądu Najwyższego**, wnoszona w terminie **2 miesięcy** od doręczenia.
+
+Art. 95 ust. 1 ustawy o izbach lekarskich przyznaje kasację stronom, ministrowi zdrowia i Prezesowi Naczelnej Rady Lekarskiej. Ukarany lekarz jest stroną, a jego kasację sporządza i podpisuje obrońca będący adwokatem albo radcą prawnym (art. 98 ust. 2).
+PIVOT: a | adresat kasacji (Sąd Najwyższy) a podmioty uprawnione do jej wniesienia (m.in. minister zdrowia)
+DLACZEGO-NIE:
+a: Minister zdrowia sam może wnieść kasację, ale nie jest organem, do którego się ją składa; rozpoznaje ją Sąd Najwyższy.
+c: Prezes Naczelnej Rady Lekarskiej należy do podmiotów uprawnionych do wniesienia kasacji, a nie do organów ją rozpoznających.
+d: Trybunał Konstytucyjny bada zgodność aktów normatywnych z Konstytucją i nie rozpoznaje kasacji od orzeczeń sądów lekarskich.
+e: Prezydent RP nie rozpoznaje środków zaskarżenia od orzeczeń sądów lekarskich.
+PUŁAPKA: Minister zdrowia i Prezes NRL pojawiają się w art. 95 jako uprawnieni do wniesienia kasacji, co myli ich z organem rozpoznającym.
+PROJEKT:
+dowód: [izby_lekarskie__aktualny art. 95 ust. 1] „Od prawomocnego orzeczenia Naczelnego Sądu Lekarskiego, kończącego postępowanie w przedmiocie odpowiedzialności zawodowej lekarzy, stronom, ministrowi właściwemu do spraw zdrowia i Prezesowi Naczelnej Rady Lekarskiej przysługuje kasacja do Sądu Najwyższego”
+pewność: 3
+---
+ID: CEM-BIO1-007
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: e
+ZASADA: Karta Praw Pacjenta z 1998 r. była komunikatem ministra zdrowia zbierającym przepisy, a nie aktem prawa; dziś prawa pacjenta określa ustawa z 2008 r.
+WYJAŚNIENIE:
+Karta Praw Pacjenta to opracowanie ministra zdrowia z **1998 r.**, opublikowane jako **komunikat**, które zbierało prawa pacjenta rozproszone w różnych ustawach. Nie była źródłem prawa i nie jest dziś obowiązującym dokumentem.
+
+Prawa pacjenta reguluje obecnie **ustawa z 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta**, która nie zawiera żadnej „Karty”. Hasło „Karta Praw Pacjenta” w placówkach oznacza jedynie informacyjne zestawienie przepisów.
+PIVOT: b | ustawa o prawach pacjenta z 2008 r. nie zawiera Karty; Karta była odrębnym komunikatem z 1998 r.
+DLACZEGO-NIE:
+a: Karta nie była aktem normatywnym, lecz zestawieniem istniejących przepisów, więc nie stanowi elementu ustawodawstwa.
+b: Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta reguluje prawa pacjenta samodzielnie i nie zawiera Karty jako swojej części.
+c: Ustawa o działalności leczniczej reguluje wykonywanie działalności leczniczej i nie zawiera Karty Praw Pacjenta.
+d: Rzecznik Praw Pacjenta chroni prawa pacjentów, ale nie tworzy Karty Praw Pacjenta jako dokumentu prawnego.
+PROJEKT:
+dowód-www: [https://ojs.tnkul.pl/index.php/rnp/article/download/7648/7635] „zebranych w jednym opracowaniu przez Ministerstwo Zdrowia w 1998 r. i opublikowane w formie komunikatu”
+pewność: 2
+treść: opcja nazywa Kartę „obwieszczeniem”, choć opublikowano ją jako komunikat | propozycja: „karta była komunikatem Ministra Zdrowia i Opieki Społecznej z 1998 r., który nie jest obecnie źródłem prawa”
+uwaga: Pułapka pominięta — byłaby wymuszona.
+---
+ID: CEM-BIO1-008
+TEMAT: BIP-03
+TYP: T-OCEN
+KLUCZ: c
+ZASADA: Ustawa o prawach pacjenta gwarantuje m.in. prawo do informacji, intymności i godności, tajemnicy oraz zgłaszania działań niepożądanych leków.
+WYJAŚNIENIE: Wszystkie cztery uprawnienia mają odrębne przepisy w ustawie o prawach pacjenta i Rzeczniku Praw Pacjenta.
+STWIERDZENIA:
+1 | P | Prawo do informacji o stanie zdrowia | Art. 9 ust. 1 ustawy o prawach pacjenta: pacjent ma prawo do informacji o swoim stanie zdrowia od osoby wykonującej zawód medyczny.
+2 | P | Poszanowanie godności i intymności | Art. 20 ust. 1: prawo do poszanowania intymności i godności, w szczególności w czasie udzielania świadczeń.
+3 | P | Poufność informacji o leczeniu | Art. 13: prawo do zachowania w tajemnicy informacji związanych z pacjentem przez osoby wykonujące zawód medyczny.
+4 | P | Zgłaszanie działania niepożądanego leku | Art. 12a: pacjent może zgłosić działanie niepożądane osobie wykonującej zawód medyczny, Prezesowi URPL lub podmiotowi odpowiedzialnemu.
+PIVOT: 4 | zgłaszanie działań niepożądanych leków jako ustawowe prawo pacjenta (rozdział 3a upp)
+PUŁAPKA: Zgłaszanie działań niepożądanych kojarzy się z obowiązkiem personelu, a jest też prawem pacjenta z rozdziału 3a ustawy.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 9 ust. 1] „Pacjent ma prawo do informacji o swoim stanie zdrowia.”
+dowód: [prawa_pacjenta__2023 art. 20 ust. 1] „Pacjent ma prawo do poszanowania intymności i godności, w szczególności w czasie udzielania mu świadczeń zdrowotnych.”
+dowód: [prawa_pacjenta__2023 art. 13] „Pacjent ma prawo do zachowania w tajemnicy przez osoby wykonujące zawód medyczny”
+dowód: [prawa_pacjenta__2023 art. 12a] „Pacjent lub jego przedstawiciel ustawowy, lub opiekun faktyczny ma prawo zgłaszania osobom wykonującym zawód medyczny”
+pewność: 3
+---
+ID: CEM-BIO1-009
+TEMAT: BIP-04
+TYP: SBA
+KLUCZ: d
+ZASADA: Rejestr Ukaranych Lekarzy i Lekarzy Dentystów RP prowadzi Naczelna Rada Lekarska, podobnie jak Centralny Rejestr Lekarzy.
+WYJAŚNIENIE:
+Rejestry ogólnokrajowe samorządu lekarskiego prowadzi **Naczelna Rada Lekarska**. Art. 39 ust. 1 pkt 16 ustawy o izbach lekarskich wymienia wprost **Rejestr Ukaranych Lekarzy i Lekarzy Dentystów RP**, a pkt 15 Centralny Rejestr Lekarzy.
+
+Sąd lekarski orzeka karę, ale rejestr jest zadaniem organu wykonawczego samorządu, a nie organu orzekającego.
+PIVOT: a | organ orzekający (sąd lekarski) a organ prowadzący rejestr (Naczelna Rada Lekarska)
+DLACZEGO-NIE:
+a: Naczelny Sąd Lekarski orzeka w sprawach odpowiedzialności zawodowej, ale rejestru ukaranych nie prowadzi.
+b: Wojewoda prowadzi rejestr podmiotów leczniczych, a nie rejestr ukaranych lekarzy.
+c: Minister Zdrowia nadzoruje samorząd lekarski, lecz rejestr ukaranych jest zadaniem samorządu.
+e: Naczelny Rzecznik Odpowiedzialności Zawodowej prowadzi postępowanie wyjaśniające i oskarża, nie prowadzi rejestru ukaranych.
+PROJEKT:
+dowód: [izby_lekarskie__aktualny art. 39 ust. 1 pkt 16] „prowadzi Rejestr Ukaranych Lekarzy i Lekarzy Dentystów Rzeczypospolitej Polskiej”
+pewność: 3
+uwaga: Pułapka pominięta — byłaby wymuszona.
+---
+ID: CEM-BIO1-010
+TEMAT: BIP-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Po śmierci pacjenta zgoda jednej osoby bliskiej nie zwalnia z tajemnicy, gdy sprzeciwia się inna osoba bliska; spór rozstrzyga sąd.
+WYJAŚNIENIE:
+Ojciec zmarłego (krewny I stopnia) i teściowa (powinowata w linii prostej) są **osobami bliskimi**. Zgoda ojca zwolniłaby lekarza z tajemnicy (art. 40 ust. 3), ale **sprzeciw innej osoby bliskiej** blokuje to zwolnienie (ust. 3a). Spór między osobami bliskimi rozstrzyga **sąd** (ust. 3b), więc ujawnienie jest możliwe dopiero po jego zgodzie.
+
+Ustawa chroni tajemnicę także po śmierci pacjenta i nie pozwala lekarzowi wybierać, którą osobę bliską usłuchać.
+PIVOT: a | sprzeciw osoby bliskiej blokuje zwolnienie, ale spór między osobami bliskimi rozstrzyga sąd (art. 40 ust. 3b)
+DLACZEGO-NIE:
+a: Sprzeciw teściowej nie zamyka sprawy definitywnie; w sporze osób bliskich sąd może wyrazić zgodę na ujawnienie tajemnicy.
+b: Tajemnica po śmierci pacjenta nie jest bezwzględna; uchyla ją zgoda osoby bliskiej albo zgoda sądu.
+c: Zmarły nie musiał zostawić pisemnej zgody; podstawą zwolnienia jest zgoda osoby bliskiej, a przy sporze zgoda sądu.
+e: Sprzeciw innej osoby bliskiej wyłącza zwolnienie z tajemnicy, więc ujawnienie wbrew teściowej bez zgody sądu jest niedopuszczalne.
+PUŁAPKA: Teściowa wygląda na osobę obcą rodzinie krwi, a jako powinowata w linii prostej jest osobą bliską i jej sprzeciw ma skutek prawny.
+PROJEKT:
+dowód: [prawa_pacjenta__2023 art. 3 ust. 1 pkt 2] „osoba bliska – małżonka, krewnego do drugiego stopnia lub powinowatego do drugiego stopnia w linii prostej”
+dowód: [uzlek__2023 art. 40 ust. 3a] „Zwolnienia z tajemnicy lekarskiej, o którym mowa w ust. 3, nie stosuje się, jeśli ujawnieniu tajemnicy sprzeciwi się inna osoba bliska”
+dowód: [uzlek__2023 art. 40 ust. 3b] „o ujawnienie tajemnicy lub o zakres jej ujawnienia, zgodę na ujawnienie tajemnicy wyraża sąd”
+dowód: [uzlek__2018 art. 40 ust. 3a] „Zwolnienia z tajemnicy lekarskiej, o którym mowa w ust. 3, nie stosuje się, jeśli ujawnieniu tajemnicy sprzeciwi się inna osoba bliska”
+pewność: 2
+spór-klucza: [siła: wysoka] W brzmieniu art. 40 sprzed nowelizacji z 2019 r. (tekst jedn. Dz.U. 2018 poz. 617) sprzeciw innej osoby bliskiej po prostu wyłączał ujawnienie, bez drogi sądowej — wtedy trafna była opcja o zakazie z powodu sprzeciwu teściowej. Klucz ustalono wg stanu prawa z daty bazy (ust. 3b, sąd rozstrzyga spór).

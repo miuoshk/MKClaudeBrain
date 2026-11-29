@@ -1,0 +1,162 @@
+{
+  "batch_label": "e_mju_zal_2024",
+  "topic_id": "MJU-ZAL",
+  "questions": [
+    {
+      "id": "mju-zal-201",
+      "text": "Wskaż prawidłowe zestawienie typów hemolizy z gatunkami Streptococcus:",
+      "options": [
+        "alfa-hemoliza: S. vestibularis; beta-hemoliza: S. anginosus",
+        "alfa-hemoliza: S. mutans; beta-hemoliza: S. vestibularis",
+        "alfa-hemoliza: S. pyogenes; beta-hemoliza: S. pneumoniae",
+        "alfa-hemoliza: S. salivarius; beta-hemoliza: S. agalactiae",
+        "alfa-hemoliza: S. mitis; beta-hemoliza: S. mutans"
+      ],
+      "correct": "a",
+      "explanation": "**Typy hemolizy paciorkowców**: **(1) alfa** — częściowa, zielonkawa strefa wokół kolonii (oxidative hemoliza, produkcja H2O2 utlenia hemoglobinę do methemoglobiny → zielony kolor); **(2) beta** — całkowita, klarowna strefa (streptolizyna O/S lizuje erytrocyty); **(3) gamma** — brak hemolizy. ***S. vestibularis*** (grupa salivarius) — alfa-hemoliza ✓. ***S. anginosus*** (grupa anginosus) — beta-hemoliza ✓ (chociaż czasem alfa lub gamma — szczepowo zależne). Stąd **A**. Pułapki — *odwrócenia typowych hemoliz*: **(B) S. mutans** — typowo **gamma** (brak hemolizy), nie alfa; *S. vestibularis* — alfa, nie beta. **(C) S. pyogenes** — klasyczna **beta** (Lancefield A), nie alfa; *S. pneumoniae* — alfa (zielonkawa wokół kolonii pod optochinem), nie beta. **(D) S. salivarius** — gamma; *S. agalactiae* (Lancefield B) — beta. **(E) S. mitis** — alfa; *S. mutans* — gamma. Klucz mnemoniczny: **alfa = zieleniejące (viridans, mitis, oralis, sanguinis, mutans-czasem)**; **beta = ropotwórcze (pyogenes, agalactiae, anginosus)**; **gamma = niekorzystne paciorkowce (Enterococcus, salivarius)**."
+    },
+    {
+      "id": "mju-zal-202",
+      "text": "Aggregatibacter actinomycetemcomitans serotyp a należy do kompleksu:",
+      "options": [
+        "czerwonego (P. gingivalis, T. denticola, T. forsythia)",
+        "zielonego (m.in. AA serotyp a, Capnocytophaga, Eikenella)",
+        "pomarańczowego (P. intermedia, F. nucleatum, P. micra)",
+        "purpurowego (Veillonella spp., Actinomyces odontolyticus)",
+        "żółtego (S. mitis, S. oralis, S. gordonii)"
+      ],
+      "correct": "b",
+      "explanation": "**Klasyfikacja Socranskyego** (1998) dzieli mikroflorę poddziąsłową na **6 kompleksów ekologicznych** według wzorców wzrostu w biofilmie i powiązań z chorobą: **żółty** (paciorkowce mitis, pionierzy), **zielony** (*Capnocytophaga*, *Eikenella corrodens*, *AA serotyp a*, *Campylobacter concisus*), **purpurowy** (*Veillonella*, *Actinomyces odontolyticus*), **pomarańczowy** (*P. intermedia*, *F. nucleatum*, *P. micra*, *C. rectus*), **czerwony** (klucz Q163/2025 — *P. gingivalis*, *T. denticola*, *T. forsythia*), **AA serotyp b** (poza klasyczną klasyfikacją — silnie patogenny w agresywnym periodontitis). Stąd **B**. **Ważny niuans**: ***AA serotyp a, c, d, e*** = kompleks **zielony** (mniej patogenny, częsty komensal), ale ***AA serotyp b*** = własny kompleks (super-leukotoksyna JP2 clone, klasyczny patogen *Localized Aggressive Periodontitis* u młodzieży, zwłaszcza afro-pochodzenia). Pułapki — pozostałe to **inne kompleksy bez AA**. Klucz: serotyp determinuje położenie ekologiczne — *a* jest niewinny, *b* niebezpieczny."
+    },
+    {
+      "id": "mju-zal-203",
+      "text": "Ostra kandydoza atroficzna (zanikowa) najczęściej dotyczy:",
+      "options": [
+        "ludzi zakażonych wirusem HIV",
+        "pacjentów po długotrwałej antybiotykoterapii",
+        "ludzi używających ruchomych protez stomatologicznych",
+        "ludzi w podeszłym wieku z kserostomią",
+        "noworodków i niemowląt karmionych butelką"
+      ],
+      "correct": "b",
+      "explanation": "**Ostra kandydoza atroficzna** (*acute atrophic candidiasis*, *acute erythematous candidiasis*) — czerwona, bolesna, **żywo-rumieniowa** błona śluzowa bez białego nalotu, najczęściej grzbiet języka (**zanik brodawek nitkowatych** = ”wygładzony język", *bald tongue*). Klasyczna etiologia: **długotrwała antybiotykoterapia** (zwłaszcza szerokospektrowa — tetracykliny, amoksycylina, klindamycyna) → zaburzenie równowagi mikrobiologicznej → eliminacja paciorkowców bakteryjnych konkurencyjnych → eksplozja *Candida albicans*. Stąd **B = ”antybiotykowy język"** (*antibiotic sore mouth*). Pułapki — **inne formy kandydozy**: **(A) HIV** — najczęściej **rzekomobłoniasta** (Q21/2023 — *thrush*), zdrapywalne białe naloty. **(C) protezy** — **przewlekła rumieniowa** (= stomatopatia protetyczna, Q214 niżej). **(D) starsi z kserostomią** — multifaktorialnie. **(E) noworodki** — **rzekomobłoniasta** (*thrush*, *muguet*) z przewodu pokarmowego matki. Klucz dydaktyczny: **forma → typowy pacjent**: ostra atroficzna → antybiotyk; przewlekła rumieniowa → proteza; rzekomobłoniasta → noworodek/HIV; hiperplastyczna → przewlekła nikotynizm/idiopatyczna."
+    },
+    {
+      "id": "mju-zal-204",
+      "text": "Czego NIE koduje plazmid bakteryjny?",
+      "options": [
+        "endotoksyn",
+        "egzotoksyn",
+        "oporności na antybiotyki",
+        "odporności na środki dezynfekcyjne",
+        "metabolizmu pomocniczego (np. degradacja nietypowych substratów)"
+      ],
+      "correct": "a",
+      "explanation": "**Endotoksyna** = **lipopolisacharyd (LPS)** lub **lipid A** — **integralny składnik strukturalny błony zewnętrznej** bakterii Gram-ujemnych (Q159/2025). Synteza LPS jest kodowana **chromosomalnie** (operony *lpx* — lipid A, *waa* — rdzeń, *rfb* — antygen O); są to **geny niezbywalne** (esencjalne dla przeżycia). Stąd **A**. Pozostałe (B-E) — wszystkie **typowe funkcje plazmidów**: **(B) egzotoksyny** — wiele klinicznych: toksyna **błonicy** (plazmid w *C. diphtheriae* — *„tox"* gene), toksyna **tężca** (plazmid pE88 w *C. tetani*), **botulinum** (plazmid + lizogen), toksyna *Shiga* (fag + plazmid w EHEC), TSST-1 (plazmid w *S. aureus*). **(C) oporność na antybiotyki** = klasyczna funkcja plazmidów R (*R-plasmids*) — β-laktamazy, MRSA *mecA*, VRE *vanA*, NDM-1. **(D) oporność na dezynfekty** — np. plazmid pSK1 u *S. aureus* (oporność na QAC, chlorheksydyna). **(E) metabolizm pomocniczy** — *plazmidy degradacyjne* (np. *Pseudomonas* + węglowodory ropy naftowej, plazmidy TOL, NAH). Klucz: **plazmid = ”bonus dla bakterii", chromosom = ”niezbędne ja"**; endotoksyna = strukturalna, chromosom."
+    },
+    {
+      "id": "mju-zal-205",
+      "text": "Kryptotopy to:",
+      "options": [
+        "hapteny bakteryjne podobne do substancji grupowych krwi, ułatwiające przyleganie",
+        "epitopy antygenów bakterii, które zmieniając konformację przestrzenną unikają wiązania z przeciwciałami wydzielniczymi",
+        "miejsca wiązania receptorów PRP-1, które podczas wiązania do hydroksyapatytu zmieniają konformację, odsłaniając ukryte fragmenty cząsteczki",
+        "adhezyny bakteryjne podobne do antygenów powierzchniowych C. neoformans, umożliwiające wiązanie A. viscosus do powierzchni hydroksyapatytu",
+        "żadna z powyższych odpowiedzi nie jest prawidłowa"
+      ],
+      "correct": "c",
+      "explanation": "**Kryptotop** (w kontekście **stomatologicznej osłonki nabytej**, *acquired pellicle*) = **ukryte miejsce wiązania na białku śliny** odsłaniane po **adsorpcji do powierzchni hydroksyapatytu**. Klasyczny przykład: ***PRP-1*** (***P***roline-***R***ich ***P***rotein 1) — *kwaśne białko bogate w prolinę* (acidic PRP) wydzielane przez gruczoły ślinowe; w roztworze ma jedną konformację, **po przyleganiu do szkliwa** podlega zmianie konformacji → **odsłonięcie kryptotypów** = **nowych miejsc wiązania dla bakterii** (zwłaszcza *S. gordonii*, *Actinomyces viscosus*). Klinicznie ważne: ten mechanizm tłumaczy **specyficzną adhezję pionierów do szkliwa pokrytego osłonką** (nie do gołego szkliwa!). Stąd **C**. Niuans: **w 2025 r. Q170 ten sam termin był definiowany ogólniej** (jako *epitop ujawniający się po zmianie konformacji antygenu*) — kryptotyp ma 2 znaczenia: (1) ogólne immunologiczne, (2) konkretne stomatologiczne (PRP-1). Tu klucz 2024 = znaczenie **stomatologiczne (PRP-1)**. Pułapki: **(A)** *hapteny grupowe* — antygeny ABO/Lewis na nabłonku, inne pojęcie. **(B)** *zmiana konformacji unikania przeciwciał* — to **antygenowa zmienność** (np. *N. gonorrhoeae* opa, pili), nie kryptotyp. **(D)** *adhezyny grzybicze* — pomylenie skali (białko śliny vs adhezyna mikroba). Klucz: kryptotyp = ”ukryte miejsce odkrywane po przylepieniu"."
+    },
+    {
+      "id": "mju-zal-206",
+      "text": "Biologiczne wskaźniki sterylizacji służą głównie do:",
+      "options": [
+        "kontroli wsadu (skuteczność cyklu sterylizacyjnego dla konkretnej partii)",
+        "kontroli pakietu (taśmy chemiczne na opakowaniu)",
+        "kontroli ekspozycji (oznakowanie strefy wewnątrz pakietu)",
+        "kontroli sterylności (testy na gotowych produktach po sterylizacji)",
+        "kontroli mycia (czystości narzędzi przed sterylizacją)"
+      ],
+      "correct": "a",
+      "explanation": "**Wskaźniki sterylizacji** dzielą się na **3 typy** (klasyfikacja PN-EN ISO 11140 i 11138): **(1) Wskaźniki BIOLOGICZNE** (BI, klasa biologiczna) — żywe przetrwalniki bakterii referencyjnych w ampułkach: ***Geobacillus stearothermophilus*** (Sporal A dla pary, Q199/2025), ***Bacillus atrophaeus*** (Sporal S dla suchego ciepła i EtO). Hodowla po cyklu pokazuje czy zginęły → **kontrola WSADU** (czy cały cykl dla tego konkretnego ładunku był skuteczny). **(2) Wskaźniki CHEMICZNE** (klasy 1-6): klasa 1 (taśmy, kontrola ekspozycji), 2 (Bowie-Dick), 3-5 (parametry), 6 (emulator cyklu). **(3) Wskaźniki FIZYCZNE** (czujniki temperatury, ciśnienia, czasu). Stąd **A**. Pułapki — *różne typy kontroli*: **(B) kontrola pakietu** — chemiczne (taśmy klasy 1). **(C) ekspozycja** — taśma na opakowaniu klasa 1. **(D) kontrola sterylności** — *Sterility Testing* (USP <71>), wykonywana **na gotowych produktach farmaceutycznych** (BP, EP), nie na rutynowych narzędziach. **(E) kontrola mycia** — testy ATP, białka resztowe — przed sterylizacją. Klucz: BI = wsad; chemiczne klasy 1-6 = pakiet/cykl."
+    },
+    {
+      "id": "mju-zal-207",
+      "text": "Od czego zależy szybkość penetracji pary wodnej w autoklawie?",
+      "options": [
+        "szybkość odpowietrzania komory w cyklu pracy autoklawu",
+        "rodzaj pakietu (gęstość, materiał opakowania)",
+        "materiały do sterylizacji wewnątrz pakietu (porowate vs lite)",
+        "odpowiedzi A i B",
+        "odpowiedzi A, B i C"
+      ],
+      "correct": "e",
+      "explanation": "**Penetracja pary nasyconej** w autoklawie wymaga **eliminacji wszystkich kieszeni powietrza** — para musi dotrzeć do wszystkich powierzchni narzędzi w pakiecie. Wszystkie 3 czynniki współdziałają: **(A) Odpowietrzanie** — kluczowe! Pre-vacuum cycle (wysokoodpróżniony cykl klasy B, EN-285) usuwa powietrze przez wielokrotne podciśnienia przed wpuszczeniem pary. Bez tego — *„kieszenie powietrzne"* = *„cold spots"* — para tam nie dotrze (test Bowie-Dick wykrywa tę wadę!). **(B) Rodzaj pakietu** — opakowania porowate (papier krepowany, włóknina SMS) → para penetruje łatwo; opakowania szczelne (rękawy plastikowe-papierowe Steriking) → wolniejsza penetracja, wymaga dłuższego cyklu. **(C) Materiały wewnątrz** — narzędzia porowate (gazy, fartuchy) potrzebują dłuższego czasu (10-20 min więcej); narzędzia lite (skalpele) — szybciej. Stąd **E = A + B + C**. Pułapki: **(D) tylko A+B** — niekompletne, brakuje materiałów wewnątrz. **(A, B, C samodzielnie)** — każde za wąskie. Klucz: trzy czynniki penetracji to **odpowietrzanie + opakowanie + zawartość**."
+    },
+    {
+      "id": "mju-zal-208",
+      "text": "Wskaż zdanie zawierające nieprawdziwą informację dotyczącą kamienia nazębnego:",
+      "options": [
+        "kamień nazębny to zmineralizowana płytka nazębna",
+        "kamień nazębny może być pokryty warstwą żywych bakterii",
+        "częstość występowania kamienia nazębnego wzrasta z wiekiem",
+        "pirofosforany oraz sole cynku przyspieszają mineralizację płytki nazębnej",
+        "obecność kamienia nazębnego zwiększa prawdopodobieństwo zapalenia przyzębia"
+      ],
+      "correct": "d",
+      "explanation": "**Pirofosforany i sole cynku** są klasycznymi **INHIBITORAMI** mineralizacji (nie przyspieszaczami!) — są **wbudowywane do past *tartar-control*** (Crest Pro-Health, Sensodyne Tartar). Mechanizm: pirofosforan (P2O7⁴⁻) **wiąże się z fosforanami wapnia** powierzchniowymi kryształów hydroksyapatytu → **blokuje wzrost kryształów** (kompetycyjny inhibitor); sole **cynku** (Zn²⁺) zastępują Ca²⁺ w strukturze → niestabilne kryształy. Stąd **D = odwrócenie prawdy = fałsz**. Pozostałe (A-C, E) — prawdziwe: **(A)** kamień = **zmineralizowana płytka** (apatyt + brushite + węglanapatyt, 70-90% hydroksyapatytu, 10-30% materia organiczna). **(B)** powierzchnia kamienia często **pokryta żywą płytką** (kamień to ”cmentarz", ale na nim nowa warstwa). **(C)** częstość rośnie z wiekiem (~30% u 20-latków, ~80% u 60-latków) — kumulacja przez lata. **(E)** kamień zwiększa retencję płytki bakteryjnej + jest mechaniczną pułapką → koreluje z periodontitis (chociaż **kamień sam w sobie nie wywołuje** zapalenia — to płytka na jego powierzchni). Klucz: pirofosforany + Zn = **anty-kamień** w pastach (Crest)."
+    },
+    {
+      "id": "mju-zal-209",
+      "text": "Program sterylizacji prionów w autoklawie parowym to:",
+      "options": [
+        "121°C, 1 atm nadciśnienia, 15-20 minut (standardowy cykl)",
+        "134°C, 2 atm nadciśnienia, 18 minut (cykl krótki)",
+        "134°C, 2 atm nadciśnienia, 60 minut (cykl prionowy WHO)",
+        "160°C, suche gorące powietrze przez 2 godziny",
+        "70°C + 1N NaOH przez 60 minut (alternatywa chemiczna)"
+      ],
+      "correct": "c",
+      "explanation": "**Sterylizacja prionów** (Q46/2023, Q146/2019) wymaga **najsilniejszych warunków**, bo PrPSc to β-arkusz, ekstremalnie odporny na: ciepło suche (do 600°C!), chemikalia (alkohole, formalina UTRWALAJĄ priony!), promieniowanie UV/γ. Skuteczne metody: **(1)** autoklaw **134°C × 60 min** (WHO/CDC, cykl prionowy), **(2)** 1-2N NaOH lub 2% NaOCl przez 60 min + niszczenie narzędzi po cyklu. Standardowy autoklaw (121°C/20min) NIE wystarcza — dla prionów MUSI być cykl ”prionowy” lub utylizacja narzędzi. Stąd **C**. Pułapki: **(A) 121°C × 20 min** — standardowy cykl dla zwykłych bakterii i spór, **NIEWYSTARCZAJĄCY** dla prionów. **(B) 134°C × 18 min** — cykl krótki dla materiałów termoodpornych, też niewystarczający dla prionów (potrzeba 60 min!). **(D) suche ciepło 160°C × 2h** — **NIE DZIAŁA** na priony (potrzeba 600°C!). **(E) NaOH 70°C** — częściowa metoda chemiczna (alkaliczna hydroliza), ale 1N NaOH przy 121°C × 30 min jest skuteczne, nie 70°C. Klucz: priony = **134°C × 60 min** (główna) lub **NaOH 1N + 121°C × 30 min** (alternatywa). Klinicznie: po operacjach u CJD/vCJD narzędzia często **utylizowane**, nie reused."
+    },
+    {
+      "id": "mju-zal-210",
+      "text": "Która z wymienionych metod NIE jest metodą dezynfekcji ciepłem wilgotnym?",
+      "options": [
+        "pasteryzacja (ogrzewanie wodne ~63-72°C, czas zależny od temperatury)",
+        "ogrzewanie w płomieniu palnika Bunsena (flambowanie ezy bakteriologicznej)",
+        "aparat Kocha (gotowanie w naczyniu, 100°C × kilka minut)",
+        "tyndalizacja (frakcjonowane ogrzewanie 80-100°C × 30 min × 3 dni)",
+        "gotowanie narzędzi w wodzie (100°C × 10-30 min)"
+      ],
+      "correct": "b",
+      "explanation": "**Ogrzewanie w płomieniu palnika Bunsena** (*flame sterilization*, **flambowanie**) — to **STERYLIZACJA ciepłem SUCHYM** (~1000°C w niebieskim stożku płomienia!), nie wilgotnym. Klasyczne zastosowanie: **wyżarzanie ezy bakteriologicznej** (Pt/Ni metalowa pętla) przed każdym pasażem — momentalna inaktywacja bakterii, spór, prionów. Stąd **B = odpowiedź pytania** = NIE jest metodą ciepła wilgotnego. Pozostałe (A, C, D, E) — wszystkie używają **wody/pary**: **(A) Pasteryzacja** (Louis Pasteur, 1864) — niskoozonująca dezynfekcja mleka, wina; HTST (72°C × 15s), LTLT (63°C × 30 min), UHT (135°C × 2-5s). **(C) Aparat Kocha** — gotowanie 100°C w wodzie pod ciśnieniem atmosferycznym. **(D) Tyndalizacja** (Q142/2019) — frakcjonowane ogrzewanie 30 min × 3 dni z wykorzystaniem **kiełkowania przetrwalników** między cyklami. **(E) Gotowanie** — klasyczna desfekcja domowa (butelki dla niemowląt). Klucz dydaktyczny: **ciepło wilgotne** = woda/para (autoklaw, pasteryzacja, gotowanie, tyndalizacja); **ciepło suche** = powietrze/płomień (Bunsen, suszarka, sterylizatory gorącego powietrza)."
+    },
+    {
+      "id": "mju-zal-211",
+      "text": "Wskaż zdanie FAŁSZYWE dotyczące rodzaju Neisseria:",
+      "options": [
+        "Neisseria meningitidis może wywołać zapalenie opon mózgowo-rdzeniowych",
+        "Neisseria gonorrhoeae wywołuje rzeżączkę (gonorrhoea)",
+        "Neisseria meningitidis posiada otoczkę polisacharydową (cel szczepionek koniugowanych)",
+        "Neisseria gonorrhoeae wytwarza proteazy IgA1 jako czynnik zjadliwości",
+        "za zespół Waterhouse'a-Friderichsena odpowiada Neisseria gonorrhoeae"
+      ],
+      "correct": "e",
+      "explanation": "**Zespół Waterhouse'a-Friderichsena** (*WFS*) = **piorunująca meningokokemia** z **krwotokiem do nadnerczy** → niewydolność kory nadnerczy → wstrząs (klasyczny zespół, śmiertelność 50-90%). Wywoływany przez ***Neisseria MENINGITIDIS*** (zwłaszcza serogrupy B i C, dzieci/młodzież w epidemiach), **NIE *N. gonorrhoeae***! Stąd **E = fałsz**. Manifestacja: nagła wysoka gorączka + **plamica martwicza** (wybroczyny, sińce krwotoczne) + spadek RR + niewydolność krążenia + DIC + adrenokortyzol ↓. Pozostałe (A-D) — prawdziwe: **(A)** *N. meningitidis* — klasyczna **bakteryjna meningitis epidemic** (gorączka + sztywność karku + zaburzenia świadomości; Kernig+, Brudziński+); szczepionki MenACWY, MenB. **(B)** *N. gonorrhoeae* — **rzeżączka** (STD, *the clap*); UTI, PID, niepłodność, ofthalmia neonatorum; oporność wzrastająca — *„last-line"* ceftriakson + azytromycyna. **(C)** otoczka polisacharydowa — cel szczepionek koniugowanych z białkiem nośnikowym (toxoid błonicy/tężca) → indukcja odpowiedzi T-zależnej u dzieci. **(D)** proteazy IgA1 + **pile + LOS** — klasyczna triada zjadliwości gonokoki (Q136/2019). Klucz: WFS = MENINGITIDIS, nie gonorrhoeae."
+    },
+    {
+      "id": "mju-zal-212",
+      "text": "Wskaż zdanie FAŁSZYWE dotyczące rodziny Neisseriaceae:",
+      "options": [
+        "są to dwoinki Gram-ujemne, oksydazododatnie",
+        "większość gatunków rośnie najlepiej na agarze czekoladowym",
+        "są kapnofilne (wymagają 5-10% CO2 w atmosferze)",
+        "wytwarzają oksydazę cytochromową (test pozytywny rutynowo)",
+        "wszystkie gatunki są sacharolityczne (fermentują glukozę i inne cukry)"
+      ],
+      "correct": "e",
+      "explanation": "**Nie wszystkie gatunki Neisseria są sacharolityczne** — fermentacja cukrów to **kluczowa cecha różnicująca** między gatunkami w identyfikacji laboratoryjnej. Klasyczna tabelka: ***N. gonorrhoeae*** fermentuje **TYLKO glukozę**; ***N. meningitidis*** — **glukozę + maltozę**; ***N. lactamica*** — **glukozę + maltozę + LAKTOZĘ** (jedyna lactose-fermenter); ***N. sicca*** — **glukozę + maltozę + sacharozę + fruktozę**; ***N. cinerea*** — **żaden cukier (asacharolityczna)**; ***Moraxella catarrhalis*** (taksonomicznie blisko Neisseria) — **asacharolityczna**. Stąd **E = odwrócenie prawdy = fałsz**. Pozostałe (A-D) — prawdziwe dla **całej rodziny Neisseriaceae**: **(A)** Gram(-) **dwoinki** (*diplococci*, *„coffee bean"*), oksydaza pozytywna. **(B)** Wymagająca — agar czekoladowy z czynnikami X+V (Q106/2019), Thayer-Martin (selektywny). **(C)** Kapnofilne — wymagają 5-10% CO2 dla optymalnego wzrostu (inkubator z CO2 lub świeca w słoiku). **(D)** **Oksydaza cytochromowa pozytywna** — klasyczny test różnicujący od *Enterobacteriaceae*, podstawowy odczyn rutynowy w diagnostyce. Klucz: profil cukrów = klucz identyfikacji Neisseria; **asacharolityczna *N. cinerea*** to wyjątek do zapamiętania."
+    }
+  ]
+}

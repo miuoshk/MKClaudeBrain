@@ -1,0 +1,384 @@
+<title>Mapa ciała</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: plansza anatomiczna (SVG z zoomem semantycznym) po lewej, panel szczegółów po prawej; na telefonie panel pod planszą */
+:root{
+  --bg:#eef1ee; --panel:#ffffff; --ink:#18211e; --muted:#5b6762; --line:#d5dcd8; --soft:#e3e9e5;
+  --skin:#dfe5e1; --skin-line:#b9c4be; --organ:#c9d5cf; --organ-line:#8fa39a;
+  --accent:#1f5f8b; --accent-ink:#ffffff; --heat:#b5472a; --hot:#f2c9bb;
+  --seg1:#2f7a55; --seg2:#b06a10; --seg3:#1f5f8b; --seg4:#8a3a6b; --seg0:#6b7570;
+  --b:#a8432a; --b-bg:#f7e4dd;
+  --f-disp:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121816; --panel:#1a2220; --ink:#e4ebe7; --muted:#9aa8a2; --line:#2e3a36; --soft:#232d2a;
+  --skin:#26302d; --skin-line:#3c4a45; --organ:#34423d; --organ-line:#6d837a;
+  --accent:#7fb6dd; --accent-ink:#0f1a22; --heat:#f0a58e; --hot:#5a3127;
+  --seg1:#7fcfa4; --seg2:#f0bf6e; --seg3:#7fb6dd; --seg4:#e19ac6; --seg0:#a7b2ad;
+  --b:#f0a58e; --b-bg:#3a2520; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121816; --panel:#1a2220; --ink:#e4ebe7; --muted:#9aa8a2; --line:#2e3a36; --soft:#232d2a;
+  --skin:#26302d; --skin-line:#3c4a45; --organ:#34423d; --organ-line:#6d837a;
+  --accent:#7fb6dd; --accent-ink:#0f1a22; --heat:#f0a58e; --hot:#5a3127;
+  --seg1:#7fcfa4; --seg2:#f0bf6e; --seg3:#7fb6dd; --seg4:#e19ac6; --seg0:#a7b2ad;
+  --b:#f0a58e; --b-bg:#3a2520; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-body);padding-inline:16px;padding-block:0;margin:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding-block:16px 12px;border-bottom:1px solid var(--line)}
+h1{font:700 1.5rem/1.1 var(--f-disp);margin:0;letter-spacing:-.01em}
+.sub{font:500 .74rem var(--f-mono);color:var(--muted);letter-spacing:.04em}
+.find{position:relative;flex:1 1 280px;max-width:420px;min-width:0}
+.find input{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.res{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--panel);border:1px solid var(--line);border-radius:6px;max-height:50vh;overflow:auto;z-index:9;box-shadow:0 8px 24px rgb(0 0 0/.16)}
+.res button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 12px;cursor:pointer}
+.res button:hover,.res button.on{background:var(--soft)}
+.res small{color:var(--muted);margin-left:6px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:20px;padding-block:14px 36px}
+.stagebox{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);font-size:.9rem}
+.crumbs button{border:0;background:none;padding:2px 6px;border-radius:4px;cursor:pointer;color:var(--accent);font-weight:600}
+.crumbs button[disabled]{color:var(--ink);cursor:default}
+.crumbs .sep{color:var(--muted)}
+.stage{position:relative;aspect-ratio:620/760;max-height:78vh;width:100%;margin-inline:auto}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity .35s}
+.stage svg.off{opacity:0;pointer-events:none}
+.skin{fill:var(--skin);stroke:var(--skin-line);stroke-width:1.5}
+.limb{fill:none;stroke:var(--skin);stroke-linecap:round}
+.limb-edge{fill:none;stroke:var(--skin-line);stroke-linecap:round}
+.org{cursor:pointer}
+.org .shape{fill:var(--organ);stroke:var(--organ-line);stroke-width:1.4;transition:fill .2s,opacity .25s}
+.org .detail{fill:none;stroke:var(--organ-line);stroke-width:1.1;opacity:.7;pointer-events:none}
+.org:hover .shape,.org:focus .shape{fill:var(--hot)}
+.org.dim .shape{opacity:.28}
+.org.hit .shape{fill:var(--heat);stroke:var(--heat)}
+.org.hit{animation:pulse 1.6s ease-in-out 2}
+@keyframes pulse{50%{opacity:.55}}
+.lbl{cursor:pointer}
+.lbl text{fill:var(--ink);font:600 13px var(--f-body)}
+.lbl .n{fill:var(--muted);font:500 11px var(--f-mono)}
+.lbl line{stroke:var(--organ-line);stroke-width:1;stroke-dasharray:2 3}
+.lbl.hit text{fill:var(--heat)}
+.lbl.dim{opacity:.35}
+.vessel{fill:none;stroke:var(--organ-line);stroke-width:5;stroke-linecap:round}
+.org.hit .vessel{stroke:var(--heat)}
+/* nefron */
+.seg{fill:none;stroke-linecap:round;stroke-linejoin:round;cursor:pointer;transition:stroke-width .15s,opacity .2s}
+.seg.dim{opacity:.25}
+.segl text{font:600 14px var(--f-body);fill:var(--ink)}
+.segl .pct{font:500 11px var(--f-mono);fill:var(--muted)}
+.segl{cursor:pointer}
+.segl line{stroke-width:1;stroke-dasharray:2 3}
+.pin{cursor:pointer}
+.pin rect{fill:var(--panel);stroke:var(--line)}
+.pin text{font:600 11.5px var(--f-body);fill:var(--ink)}
+.pin:hover rect,.pin.on rect{stroke:var(--accent);stroke-width:2}
+.pin.B text{fill:var(--b)}
+.note{font:500 11px var(--f-mono);fill:var(--muted)}
+.legend{position:absolute;left:12px;bottom:10px;font:500 .72rem var(--f-mono);color:var(--muted);background:var(--panel);padding:4px 8px;border-radius:4px;border:1px solid var(--line)}
+/* panel */
+aside{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 18px 22px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.kind{font:500 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+aside h2{font:700 1.45rem/1.15 var(--f-disp);margin:4px 0 8px;text-wrap:balance}
+aside p{margin:0 0 10px}
+.hint{color:var(--muted)}
+.olist{display:grid;gap:4px;margin-top:8px}
+.olist button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:7px 10px;cursor:pointer}
+.olist button:hover{border-color:var(--accent)}
+.olist .c{font:500 .78rem var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.tgt{border-top:1px solid var(--line);padding-block:10px}
+.tgt h3{font:600 1rem/1.25 var(--f-body);margin:0 0 2px}
+.tgt .e{color:var(--muted);font-size:.9rem;margin:0 0 6px}
+.segh{display:flex;align-items:center;gap:8px;font:600 .78rem var(--f-mono);text-transform:uppercase;letter-spacing:.07em;margin:14px 0 2px}
+.segh::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--sc)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:1px 9px;cursor:pointer;font-size:.88rem}
+.chip:hover{border-color:var(--accent)}
+.chip.B{border-color:var(--b);color:var(--b)}
+.bdg{font:700 .7rem var(--f-mono);padding:2px 6px;border-radius:3px;background:var(--b-bg);color:var(--b);letter-spacing:.04em}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:10px 0}
+dt{font:500 .7rem var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:3px}
+dd{margin:0}
+ul{margin:0;padding-left:1.1em}
+.sec{font:600 .74rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 6px;padding-top:10px;border-top:1px solid var(--line)}
+.card{border:1px dashed var(--line);border-radius:6px;padding:8px 10px;margin-bottom:6px;font-size:.92rem}
+.btn{border:1px solid var(--accent);color:var(--accent);background:none;border-radius:6px;padding:6px 12px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--accent);color:var(--accent-ink)}
+.why{background:var(--soft);border-radius:6px;padding:10px 12px;font-size:.92rem;margin-top:10px}
+@media (max-width:900px){.main{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}.stage{max-height:none}}
+@media (prefers-reduced-motion:reduce){.stage svg{transition:none}.org.hit{animation:none}}
+</style>
+
+<header>
+  <div>
+    <h1>Mapa ciała</h1>
+    <div class="sub" id="stat">FARMAKOLOGIA · PROTOTYP</div>
+  </div>
+  <div class="find">
+    <input id="q" type="search" placeholder="Wpisz lek, np. propranolol, furosemid…" autocomplete="off" aria-label="Szukaj leku">
+    <div class="res" id="res" hidden></div>
+  </div>
+</header>
+
+<div class="main">
+  <div class="stagebox">
+    <nav class="crumbs" id="crumbs" aria-label="Poziom mapy"></nav>
+    <div class="stage" id="stage">
+      <svg id="body" viewBox="-110 0 620 760" role="img" aria-label="Sylwetka człowieka z narządami">
+        <!-- sylwetka -->
+        <g aria-hidden="true">
+          <path class="limb-edge" stroke-width="37" d="M124 178 Q94 250 86 432"/>
+          <path class="limb-edge" stroke-width="37" d="M276 178 Q306 250 314 432"/>
+          <path class="limb-edge" stroke-width="47" d="M168 470 L160 735"/>
+          <path class="limb-edge" stroke-width="47" d="M232 470 L240 735"/>
+          <path class="limb" stroke-width="34" d="M124 178 Q94 250 86 432"/>
+          <path class="limb" stroke-width="34" d="M276 178 Q306 250 314 432"/>
+          <path class="limb" stroke-width="44" d="M168 470 L160 735"/>
+          <path class="limb" stroke-width="44" d="M232 470 L240 735"/>
+          <rect class="skin" x="182" y="116" width="36" height="40" rx="10"/>
+          <path class="skin" d="M118 168 Q200 140 282 168 Q298 260 296 400 Q296 476 254 488 L146 488 Q104 476 104 400 Q102 260 118 168 Z"/>
+          <ellipse class="skin" cx="200" cy="70" rx="47" ry="57"/>
+        </g>
+        <!-- narządy -->
+        <g class="org" data-o="naczynia" tabindex="0" role="button" aria-label="Naczynia">
+          <path class="vessel" d="M207 268 L207 478 M207 478 L178 520 M207 478 L232 520"/>
+          <path class="vessel" d="M196 236 Q170 200 150 210 M218 236 Q240 200 252 210" />
+          <rect x="196" y="300" width="22" height="170" fill="transparent"/>
+        </g>
+        <g class="org" data-o="mozg" tabindex="0" role="button" aria-label="Mózg">
+          <path class="shape" d="M164 64 Q160 26 200 22 Q240 26 236 64 Q238 88 214 92 L186 92 Q162 88 164 64 Z"/>
+          <path class="detail" d="M200 24 L200 90 M176 42 Q186 52 178 64 M222 42 Q212 52 220 64 M172 76 Q186 72 192 82 M228 76 Q214 72 208 82"/>
+        </g>
+        <g class="org" data-o="pluca" tabindex="0" role="button" aria-label="Płuca">
+          <path class="shape" d="M162 180 Q140 205 140 272 Q148 300 186 292 L190 190 Q180 175 162 180 Z"/>
+          <path class="shape" d="M238 180 Q260 205 260 272 Q252 300 214 292 L210 190 Q220 175 238 180 Z"/>
+          <path class="detail" d="M188 196 L168 230 M188 214 L160 258 M212 196 L232 230 M212 214 L240 258"/>
+        </g>
+        <g class="org" data-o="serce" tabindex="0" role="button" aria-label="Serce">
+          <path class="shape" d="M204 236 C192 220 168 236 184 258 L212 284 L236 256 C248 236 226 222 214 238 Z"/>
+          <path class="detail" d="M210 244 L212 282"/>
+        </g>
+        <g class="org" data-o="watroba" tabindex="0" role="button" aria-label="Wątroba">
+          <path class="shape" d="M146 312 Q146 296 172 298 L232 302 Q220 338 168 342 Q148 338 146 312 Z"/>
+        </g>
+        <g class="org" data-o="zoladek" tabindex="0" role="button" aria-label="Żołądek">
+          <path class="shape" d="M232 306 Q262 300 264 328 Q262 358 232 360 Q214 358 218 342 Q236 338 230 320 Z"/>
+        </g>
+        <g class="org" data-o="jelito" tabindex="0" role="button" aria-label="Jelito">
+          <rect class="shape" x="170" y="382" width="64" height="72" rx="20"/>
+          <path class="detail" d="M178 398 Q200 392 222 400 Q200 410 180 416 Q202 424 224 422 Q204 436 182 440"/>
+        </g>
+        <g class="org" data-o="nerki" tabindex="0" role="button" aria-label="Nerki">
+          <path class="shape" d="M150 352 Q136 360 138 382 Q142 404 156 400 Q164 392 158 376 Q164 362 150 352 Z"/>
+          <path class="shape" d="M250 352 Q264 360 262 382 Q258 404 244 400 Q236 392 242 376 Q236 362 250 352 Z"/>
+        </g>
+        <g class="org" data-o="krew" tabindex="0" role="button" aria-label="Krew i szpik">
+          <path class="shape" d="M90 314 Q80 330 80 340 Q80 352 90 352 Q100 352 100 340 Q100 330 90 314 Z"/>
+        </g>
+        <g class="org" data-o="mikro" tabindex="0" role="button" aria-label="Drobnoustroje">
+          <rect class="shape" x="392" y="96" width="60" height="30" rx="15"/>
+          <path class="detail" d="M452 111 Q470 104 478 116 M392 111 Q378 102 368 114"/>
+          <circle class="detail" cx="410" cy="111" r="4"/><circle class="detail" cx="432" cy="108" r="3"/>
+        </g>
+        <g id="labels"></g>
+      </svg>
+
+      <svg id="neph" class="off" viewBox="0 0 620 760" role="img" aria-label="Nefron z punktami działania leków">
+        <text class="note" x="24" y="34">NEFRON · ŚWIATŁO CEWKI = MOCZ PIERWOTNY</text>
+        <!-- naczynie doprowadzające -->
+        <path d="M24 150 L70 150" stroke="var(--organ-line)" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <!-- kłębuszek -->
+        <g class="segg" data-s="klebuszek">
+          <circle cx="112" cy="150" r="44" fill="none" stroke="var(--seg0)" stroke-width="5" class="seg" data-s="klebuszek"/>
+          <path d="M92 140 q8-14 16 0 t16 0 M94 158 q8 12 16 0 t16 0" fill="none" stroke="var(--organ-line)" stroke-width="3"/>
+        </g>
+        <path class="seg" data-s="proks" stroke="var(--seg1)" stroke-width="14" d="M154 136 C176 98 196 176 220 132 C242 92 262 174 284 128 L300 200"/>
+        <path class="seg" data-s="petla" stroke="var(--seg2)" stroke-width="9" d="M300 200 L300 590 Q300 640 336 640 Q372 640 372 590"/>
+        <path class="seg" data-s="petla" stroke="var(--seg2)" stroke-width="16" d="M372 590 L372 250"/>
+        <path class="seg" data-s="dyst" stroke="var(--seg3)" stroke-width="12" d="M372 250 C388 200 418 262 440 212 C460 170 486 228 508 190 L536 214"/>
+        <path class="seg" data-s="zbior" stroke="var(--seg4)" stroke-width="18" d="M548 80 L548 700"/>
+        <text class="note" x="538" y="728">→ moczowód</text>
+        <g id="seglabels"></g>
+        <g id="pins"></g>
+      </svg>
+      <div class="legend" id="legend">Liczba = leki z celem w narządzie</div>
+    </div>
+  </div>
+  <aside id="panel" aria-live="polite"></aside>
+</div>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function(){
+const D=JSON.parse(document.getElementById('data').textContent);
+const C=D.cele, L=D.leki, CNT=D.count;
+const ORG={
+ mozg:{n:'Mózg i OUN',lx:-100,ly:60,side:'L'}, pluca:{n:'Płuca i oskrzela',lx:-100,ly:230,side:'L'},
+ watroba:{n:'Wątroba',lx:-100,ly:318,side:'L'}, krew:{n:'Krew i szpik',lx:-100,ly:400,side:'L'},
+ nerki:{n:'Nerki',lx:-100,ly:470,side:'L'},
+ serce:{n:'Serce',lx:380,ly:250,side:'R'}, zoladek:{n:'Żołądek',lx:380,ly:330,side:'R'},
+ jelito:{n:'Jelito',lx:380,ly:420,side:'R'}, naczynia:{n:'Naczynia i śródbłonek',lx:380,ly:500,side:'R'},
+ mikro:{n:'Drobnoustroje',lx:380,ly:170,side:'R'}
+};
+const SEG={
+ klebuszek:{n:'Kłębuszek → filtracja',pct:'',c:'--seg0',t:['proces-osmoza-cewkowa'],x:112,y:150,lx:40,ly:250,why:'Lek osmotyczny przechodzi przez filtr, ale nie wraca do krwi → zatrzymuje wodę w świetle cewki na całej długości nefronu.'},
+ proks:{n:'Cewka proksymalna',pct:'ok. 65% Na⁺',c:'--seg1',t:['wegloanhydraza','sglt2','urat1'],x:230,y:132,lx:150,ly:60,why:'Tu wraca najwięcej sodu, ale dalsze odcinki odzyskują to, co tu „ucieknie” → inhibitory anhydrazy węglanowej to słabe diuretyki.'},
+ petla:{n:'Pętla Henlego, gruba część wstępująca',pct:'ok. 25% Na⁺',c:'--seg2',t:['nkcc2'],x:372,y:430,lx:400,ly:470,why:'Najwięcej Na⁺ wraca tu przez NKCC2, a za pętlą nie ma odcinka, który nadrobi stratę → diuretyki pętlowe są najsilniejsze. Ten sam transporter niesie Ca²⁺ i Mg²⁺ drogą okołokomórkową → ich utrata.'},
+ dyst:{n:'Kanalik dystalny',pct:'ok. 5–7% Na⁺',c:'--seg3',t:['ncc'],x:440,y:212,lx:400,ly:110,why:'Mniej Na⁺ do odzyskania → tiazydy działają słabiej, ale długo. Blokada NCC nasila wchłanianie Ca²⁺ → hipokalciuria.'},
+ zbior:{n:'Kanalik zbiorczy',pct:'ok. 2–3% Na⁺',c:'--seg4',t:['enac','receptor-mineralokortykoidowy','receptor-v2'],x:548,y:380,lx:380,ly:700,why:'Tu Na⁺ wraca w zamian za K⁺ (ENaC, sterowany aldosteronem) → blokada oszczędza potas. Woda wraca przez akwaporyny pod kontrolą ADH (V₂).'}
+};
+const $=s=>document.querySelector(s);
+const body=$('#body'), neph=$('#neph'), panel=$('#panel');
+const NS='http://www.w3.org/2000/svg';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let state={level:'body',organ:null,drug:null};
+$('#stat').textContent=`FARMAKOLOGIA · ${Object.keys(L).length} LEKÓW · ${Object.keys(C).length} CELÓW · PROTOTYP`;
+
+/* etykiety narządów */
+const lab=$('#labels');
+function centre(o){const g=body.querySelector(`.org[data-o="${o}"]`);const b=g.getBBox();return [b.x+b.width/2,b.y+b.height/2,b];}
+for(const [o,v] of Object.entries(ORG)){
+  const [cx,cy]=centre(o);
+  const g=document.createElementNS(NS,'g');g.setAttribute('class','lbl');g.dataset.o=o;
+  const tx=v.side==='L'?v.lx:v.lx, anchor=v.side==='L'?'start':'start';
+  const lx2=v.side==='L'?v.lx+92:v.lx-6;
+  g.innerHTML=`<line x1="${lx2}" y1="${v.ly-4}" x2="${cx}" y2="${cy}"/><text x="${tx}" y="${v.ly-4}" text-anchor="${anchor}">${esc(v.n.split(' ')[0])}</text><text class="n" x="${tx}" y="${v.ly+11}">${CNT[o]||0} leków</text>`;
+  g.addEventListener('click',()=>openOrgan(o));
+  lab.appendChild(g);
+}
+body.querySelectorAll('.org').forEach(g=>{
+  g.addEventListener('click',()=>openOrgan(g.dataset.o));
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openOrgan(g.dataset.o)}});
+});
+
+/* animacja viewBox */
+const HOME=[-110,0,620,760];
+let vb=[...HOME];
+function setVB(v){vb=v;body.setAttribute('viewBox',v.join(' '))}
+function tween(to,ms=650){return new Promise(res=>{
+  if(reduce){setVB(to);return res()}
+  const from=[...vb],t0=performance.now();
+  function step(t){let k=Math.min(1,(t-t0)/ms);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+    setVB(from.map((f,i)=>f+(to[i]-f)*k));if(k<1)requestAnimationFrame(step);else res();}
+  requestAnimationFrame(step);});}
+function boxFor(o){const [,,b]=centre(o);const pad=Math.max(b.width,b.height)*.9+30;const w=b.width+pad*2,h=w*760/620;return [b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h];}
+
+function dimOthers(o){body.querySelectorAll('.org,.lbl').forEach(g=>g.classList.toggle('dim',!!o&&g.dataset.o!==o));}
+function clearHits(){body.querySelectorAll('.hit').forEach(g=>g.classList.remove('hit'));}
+
+async function goBody(){
+  state={level:'body',organ:null,drug:state.drug};
+  neph.classList.add('off');body.classList.remove('off');
+  dimOthers(null);await tween(HOME);crumbs();
+  if(!state.drug)renderHome();
+}
+async function openOrgan(o){
+  clearHits();state.drug=null;state.organ=o;
+  if(o==='nerki'){
+    dimOthers(o);await tween(boxFor(o),700);
+    body.classList.add('off');neph.classList.remove('off');state.level='neph';
+    setVB(HOME);buildNeph();crumbs();renderNeph();return;
+  }
+  state.level='organ';dimOthers(o);crumbs();renderOrgan(o);await tween(boxFor(o));
+}
+function crumbs(){
+  const c=$('#crumbs');const parts=[['Ciało',goBody]];
+  if(state.organ)parts.push([ORG[state.organ].n,()=>openOrgan(state.organ)]);
+  if(state.level==='neph')parts.push(['Nefron',null]);
+  c.innerHTML='';parts.forEach((p,i)=>{
+    if(i){const s=document.createElement('span');s.className='sep';s.textContent='›';c.appendChild(s)}
+    const b=document.createElement('button');b.textContent=p[0];
+    if(i===parts.length-1)b.disabled=true;else b.onclick=p[1];c.appendChild(b);});
+  $('#legend').hidden=state.level==='neph';
+}
+
+/* panel */
+function chip(id){const l=L[id];return `<button class="chip${l.B?' B':''}" data-d="${id}">${esc(l.n)}</button>`}
+function bind(){panel.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>openDrug(b.dataset.d));
+  panel.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>openOrgan(b.dataset.o));}
+function renderHome(){
+  const list=Object.keys(ORG).sort((a,b)=>(CNT[b]||0)-(CNT[a]||0));
+  panel.innerHTML=`<div class="kind">Jak czytać mapę</div><h2>Gdzie działa lek?</h2>
+  <p>Kliknij narząd, żeby zobaczyć cele molekularne i leki, które w nie trafiają. <b>Nerki</b> mają pełny zoom do nefronu.</p>
+  <p class="hint">Wpisz nazwę leku u góry, a mapa podświetli wszystkie miejsca, w których działa. Tak widać, skąd biorą się działania niepożądane.</p>
+  <div class="olist">${list.map(o=>`<button data-o="${o}"><span>${esc(ORG[o].n)}</span><span class="c">${CNT[o]||0}</span></button>`).join('')}</div>`;bind();}
+function tgtBlock(id){const c=C[id];if(!c)return'';const ds=c.d.slice(0,14);
+  return `<div class="tgt"><h3>${esc(c.n)}</h3><p class="e">${esc(c.e)}</p><div class="chips">${ds.map(chip).join('')}${c.d.length>14?`<span class="hint">+${c.d.length-14}</span>`:''}</div></div>`;}
+function renderOrgan(o){
+  const ts=Object.keys(C).filter(k=>C[k].o.includes(o)&&C[k].d.length).sort((a,b)=>C[b].d.length-C[a].d.length);
+  panel.innerHTML=`<div class="kind">Narząd · ${ts.length} celów · ${CNT[o]||0} leków</div><h2>${esc(ORG[o].n)}</h2>
+  <p class="hint">W pełnej wersji tu otwiera się schemat narządu z przypiętymi lekami, tak jak w nerce.</p>${ts.slice(0,40).map(tgtBlock).join('')}`;bind();}
+function renderNeph(active){
+  const keys=active?[active]:Object.keys(SEG);
+  panel.innerHTML=`<div class="kind">Nerka › nefron</div><h2>${active?esc(SEG[active].n):'Gdzie działają diuretyki'}</h2>
+  ${active?`<div class="why">${esc(SEG[active].why)}</div>`:'<p class="hint">Kliknij odcinek nefronu albo lek przypięty do schematu. Im dalej od kłębuszka, tym mniej sodu do odzyskania → tym słabszy diuretyk.</p>'}
+  ${keys.map(s=>`<div class="segh" style="--sc:var(${SEG[s].c})">${esc(SEG[s].n)}${SEG[s].pct?` · ${SEG[s].pct}`:''}</div>${SEG[s].t.map(tgtBlock).join('')}`).join('')}
+  ${active?'<p style="margin-top:12px"><button class="btn" id="allseg">Pokaż cały nefron</button></p>':''}`;
+  bind();const a=$('#allseg');if(a)a.onclick=()=>{hiSeg(null);renderNeph()};}
+function hiSeg(s){neph.querySelectorAll('.seg').forEach(p=>p.classList.toggle('dim',!!s&&p.dataset.s!==s));}
+function buildNeph(){
+  const sl=$('#seglabels'),pins=$('#pins');sl.innerHTML='';pins.innerHTML='';
+  for(const [k,s] of Object.entries(SEG)){
+    const g=document.createElementNS(NS,'g');g.setAttribute('class','segl');
+    g.innerHTML=`<line x1="${s.x}" y1="${s.y}" x2="${s.lx}" y2="${s.ly-5}" stroke="var(${s.c})"/><text x="${s.lx}" y="${s.ly}" fill="var(${s.c})">${esc(s.n)}</text>${s.pct?`<text class="pct" x="${s.lx}" y="${s.ly+15}">${esc(s.pct)} wraca tutaj</text>`:''}`;
+    g.onclick=()=>{hiSeg(k);renderNeph(k)};sl.appendChild(g);
+    // pinezki leków (B najpierw), maks. 5 na odcinek
+    const ds=[...new Set(s.t.flatMap(t=>C[t]?C[t].d:[]))].sort((a,b)=>(L[b].B-L[a].B)).slice(0,5);
+    let y=s.ly+(s.pct?34:20);
+    ds.forEach(id=>{const l=L[id];const w=Math.max(60,l.n.length*6.6+16);
+      const p=document.createElementNS(NS,'g');p.setAttribute('class','pin'+(l.B?' B':''));p.dataset.d=id;
+      p.innerHTML=`<rect x="${s.lx}" y="${y-13}" width="${w}" height="19" rx="9.5"/><text x="${s.lx+8}" y="${y+1}">${esc(l.n)}</text>`;
+      p.onclick=()=>openDrug(id,true);pins.appendChild(p);y+=24;});
+  }
+  neph.querySelectorAll('.seg').forEach(p=>p.onclick=()=>{hiSeg(p.dataset.s);renderNeph(p.dataset.s)});
+}
+async function openDrug(id,stay){
+  const l=L[id];if(!l)return;state.drug=id;
+  neph.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',p.dataset.d===id));
+  const tg=l.c.map(([c,a])=>C[c]?`<li><b>${esc(a)}</b> · ${esc(C[c].n)}</li>`:'').join('');
+  panel.innerHTML=`<div class="kind">${esc(l.g)} ${l.B?'<span class="bdg">B</span>':''}</div><h2>${esc(l.n)}</h2>
+  <p>${esc(l.m)}</p>${l.e?`<p class="hint">${esc(l.e)}</p>`:''}
+  <dl><dt>Cele</dt><dd><ul>${tg}</ul></dd>
+  ${l.w.length?`<dt>Wskazania</dt><dd>${l.w.map(esc).join(' · ')}</dd>`:''}
+  ${l.dn.length?`<dt>DN</dt><dd>${l.dn.map(esc).join(' · ')}</dd>`:''}</dl>
+  <div class="sec">Działa też w (${l.o.length})</div>
+  <div class="chips">${l.o.map(o=>`<button class="chip" data-o="${o}">${esc(ORG[o]?ORG[o].n:o)}</button>`).join('')||'<span class="hint">brak przypisanego narządu</span>'}</div>
+  ${l.o.length>1?'<p class="hint" style="margin-top:8px">Każdy podświetlony narząd poza celem leczenia to kandydat na działanie niepożądane.</p>':''}
+  ${l.st?`<div class="why"><b>Stomatologia:</b> ${esc(l.st)}</div>`:''}
+  ${l.k.length?`<div class="sec">Karty do nauki</div>${l.k.map(k=>`<div class="card">${esc(k)}</div>`).join('')}`:''}
+  <p style="margin-top:12px"><button class="btn" id="onbody">Pokaż na ciele</button></p>`;
+  bind();$('#onbody').onclick=()=>showDrugOnBody(id);
+  if(!stay)showDrugOnBody(id);
+}
+async function showDrugOnBody(id){
+  const l=L[id];state.organ=null;state.level='body';
+  neph.classList.add('off');body.classList.remove('off');clearHits();crumbs();
+  body.querySelectorAll('.org,.lbl').forEach(g=>{const on=l.o.includes(g.dataset.o);g.classList.toggle('hit',on);g.classList.toggle('dim',!on);});
+  await tween(HOME);
+}
+/* wyszukiwarka */
+const ids=Object.keys(L).sort((a,b)=>L[a].n.localeCompare(L[b].n,'pl'));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
+const q=$('#q'),res=$('#res');let sel=0,cur=[];
+q.addEventListener('input',()=>{const v=norm(q.value.trim());if(v.length<2){res.hidden=true;return}
+  cur=ids.filter(i=>norm(L[i].n).includes(v)).sort((a,b)=>norm(L[a].n).indexOf(v)-norm(L[b].n).indexOf(v)).slice(0,12);sel=0;
+  res.innerHTML=cur.map((i,k)=>`<button class="${k?'':'on'}" data-i="${i}">${esc(L[i].n)}<small>${esc(L[i].g)}</small></button>`).join('')||'<button disabled>Brak leku o tej nazwie</button>';
+  res.hidden=false;res.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>pick(b.dataset.i));});
+q.addEventListener('keydown',e=>{if(res.hidden)return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+cur.length)%cur.length;res.querySelectorAll('button').forEach((b,k)=>b.classList.toggle('on',k===sel))}
+  if(e.key==='Enter'&&cur[sel]){e.preventDefault();pick(cur[sel])}
+  if(e.key==='Escape')res.hidden=true;});
+document.addEventListener('click',e=>{if(!e.target.closest('.find'))res.hidden=true});
+function pick(i){res.hidden=true;q.value=L[i].n;openDrug(i);}
+crumbs();
+// stan startowy: przykład propranololu na ciele
+const start=ids.find(i=>L[i].n==='propranolol');
+if(start)openDrug(start);else renderHome();
+})();
+</script>

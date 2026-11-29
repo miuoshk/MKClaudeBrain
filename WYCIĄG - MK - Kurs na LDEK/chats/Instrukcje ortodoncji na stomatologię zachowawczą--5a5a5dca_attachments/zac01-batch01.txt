@@ -1,0 +1,383 @@
+ID: ZAC01-001
+TEMAT: ZAC-01
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wywiadu ogólnego w postępowaniu lekarsko-stomatologicznym:
+
+1) Choroba wieńcowa oraz stan po wszczepieniu rozrusznika serca należą do chorób istotnych dla przebiegu leczenia stomatologicznego.
+2) Padaczka nie została wymieniona wśród chorób istotnych dla planowania leczenia stomatologicznego.
+3) W przypadku kobiety należy zawsze upewnić się, czy nie jest ona w ciąży.
+4) Informacje uzyskane podczas wywiadu ogólnego nie wchodzą w skład dokumentacji medycznej pacjenta.
+5) Zbieranie wywiadu ogólnego może odbywać się przy udziale asystentki stomatologicznej.
+
+A. 1, 3 i 5
+B. 1, 4 i 5
+C. 2 i 5
+D. 1, 3 i 4
+E. wszystkie wymienione
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Choroba wieńcowa oraz stan po wszczepieniu rozrusznika serca należą do chorób istotnie wpływających na przebieg leczenia stomatologicznego, obok m.in. padaczki, chorób nerek i cukrzycy. Informacje uzyskane podczas wywiadu ogólnego stanowią integralną część dokumentacji medycznej pacjenta, a u każdej kobiety lekarz powinien zawsze upewnić się co do ewentualnej ciąży. Zbieranie wywiadu ogólnego może odbywać się przy udziale asystentki stomatologicznej, co pozwala lekarzowi efektywniej gospodarować czasem wizyty.
+
+PROJEKT:
+encja: choroby i informacje istotne dla wywiadu ogólnego oraz status prawny zebranych danych
+prawda: 1, 3, 5
+fałsz: 2 — [1.1] "7. padaczkę,"; 4 — [1.1] "Uzyskane informacje stanowią część dokumentacji medycznej."
+dowód: [1.1] "choroby serca (choroba wieńcowa, stan po przebytym zawale, stan po wszczepieniu sztucznych zastawek lub rozrusznika serca, wady zastawkowe),"
+A: KLUCZ
+B: mutacja=podmiana pozycji 3 na 4 | kotwica=łączy dwa prawdziwe elementy z jednym fałszywym o dokumentacji | granica=stwierdzenie 4 przeczy zasadzie, że wywiad wchodzi w skład dokumentacji medycznej
+C: mutacja=podmiana pozycji 1, 3 na 2 | kotwica=zestawia fałszywe stwierdzenie z prawdziwym, licząc na pobieżne czytanie | granica=padaczka jest wprost wymieniona na liście chorób istotnych dla leczenia
+D: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje dwa prawdziwe elementy przy jednym fałszywym o dokumentacji | granica=informacje z wywiadu wprost stanowią część dokumentacji medycznej
+E: mutacja=dodanie pozycji 2, 4 | kotwica=kusi jako odpowiedź „bezpieczna”, obejmująca wszystko | granica=zawiera dwa fałszywe stwierdzenia, więc nie może być prawidłowa
+
+---
+
+ID: ZAC01-002
+TEMAT: ZAC-01
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłowe przyporządkowanie funkcji diagnostycznej do metody badania przedmiotowego zastosowanej w stomatologii zachowawczej:
+
+A. palpacja służy do oceny funkcji stawu skroniowo-żuchwowego
+B. opukiwanie służy do oceny rozmiaru ślinianek
+C. osłuchiwanie służy do oceny funkcji stawu skroniowo-żuchwowego
+D. oglądanie służy do określenia ruchomości zębów
+E. palpacja służy do oceny zasięgu zmian w przyzębiu okołowierzchołkowym
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Osłuchiwanie w badaniu przedmiotowym stomatologicznym służy do oceny funkcji stawu skroniowo-żuchwowego. Palpacja odpowiada za ocenę rozmiaru ślinianek, stanu węzłów chłonnych oraz — w formie zmodyfikowanej — za określenie ruchomości zębów. Opukiwanie stosuje się w badaniu zębów i przyzębia brzeżnego oraz okołowierzchołkowego, natomiast decydującym badaniem oceniającym zasięg i charakter zmian w przyzębiu jest rentgenodiagnostyka.
+
+PROJEKT:
+encja: funkcje diagnostyczne metod badania przedmiotowego (oglądanie, palpacja, opukiwanie, osłuchiwanie)
+A: mutacja=metoda | kotwica=palpacja rzeczywiście bada struktury okolicy stawu przez dotyk | granica=materiał przypisuje ocenę funkcji stawu skroniowo-żuchwowego osłuchiwaniu, nie palpacji
+B: mutacja=metoda | kotwica=opukiwanie kojarzy się z badaniem struktur okołozębowych | granica=ocena rozmiaru ślinianek należy do palpacji, nie opukiwania
+C: KLUCZ
+D: mutacja=metoda | kotwica=oglądanie jest pierwszym etapem badania i kojarzy się z oceną ogólną | granica=ruchomość zębów określa się zmodyfikowaną palpacją, nie oglądaniem
+E: mutacja=metoda | kotwica=palpacja bada tkanki okołowierzchołkowe pośrednio przez ucisk | granica=zasięg zmian w przyzębiu ocenia rentgenodiagnostyka, wskazana jako najważniejsze badanie ozębnej
+
+---
+
+ID: ZAC01-003
+TEMAT: ZAC-01
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Prawidłowa kolejność etapów postępowania lekarsko-stomatologicznego, zaczynając od wywiadu, to:
+
+A. wywiad → rozpoznanie → badanie przedmiotowe → plan profilaktyczno-leczniczy → dokumentacja medyczna
+B. wywiad → badanie przedmiotowe → rozpoznanie → plan profilaktyczno-leczniczy → dokumentacja medyczna
+C. wywiad → badanie przedmiotowe → plan profilaktyczno-leczniczy → rozpoznanie → dokumentacja medyczna
+D. wywiad → rozpoznanie → plan profilaktyczno-leczniczy → badanie przedmiotowe → dokumentacja medyczna
+E. badanie przedmiotowe → wywiad → rozpoznanie → plan profilaktyczno-leczniczy → dokumentacja medyczna
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Na postępowanie lekarsko-stomatologiczne składa się pięć etapów w ściśle określonej kolejności: wywiad, badanie przedmiotowe, rozpoznanie, plan profilaktyczno-leczniczy oraz prowadzenie dokumentacji medycznej. Rozpoznanie musi opierać się na danych z wywiadu i badania przedmiotowego, dlatego nie może go poprzedzać. Plan profilaktyczno-leczniczy z kolei wymaga wcześniej ustalonego rozpoznania, więc każda zamiana tej kolejności zaburza logikę procesu diagnostyczno-leczniczego.
+
+PROJEKT:
+encja: kolejność etapów postępowania lekarsko-stomatologicznego
+A: mutacja=kolejność | kotwica=rozpoznanie brzmi jak naturalny krok zaraz po wywiadzie | granica=materiał wymienia badanie przedmiotowe przed rozpoznaniem, nie odwrotnie
+B: KLUCZ
+C: mutacja=kolejność | kotwica=plan leczenia bywa kojarzony z etapem poprzedzającym postawienie diagnozy | granica=rozpoznanie musi poprzedzać plan profilaktyczno-leczniczy zgodnie z wymienioną kolejnością
+D: mutacja=kolejność | kotwica=przesuwa badanie przedmiotowe na dalszy etap, myląc kolejność diagnostyczną | granica=badanie przedmiotowe jest drugim etapem, zaraz po wywiadzie
+E: mutacja=kolejność | kotwica=badanie przedmiotowe bywa mylnie traktowane jako pierwszy kontakt z pacjentem | granica=materiał wymienia wywiad jako pierwszy etap postępowania
+
+---
+
+ID: ZAC01-004
+TEMAT: ZAC-01
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka lat 34 zgłasza się na wizytę kontrolną. W wywiadzie: szczotkowanie zębów 2 razy dziennie po 2 minuty, sporadyczne spożywanie słodyczy, stosowanie pasty z fluorem 2 razy dziennie bez dodatkowych preparatów fluorkowych. W badaniu przedmiotowym: brak aktywnych ognisk próchnicy początkowej, brak nowych ubytków w ciągu ostatniego roku, wskaźnik API na poziomie 20% powierzchni z płytką nazębną, wskaźnik GBI na poziomie 10% jednostek dziąsłowych, stymulowane wydzielanie śliny 1,2 ml/minutę. Na podstawie przedstawionych parametrów pacjentkę należy zakwalifikować do:
+
+A. grupy niskiego ryzyka próchnicy, ponieważ żaden z parametrów badania przedmiotowego nie osiągnął wartości 2 punktów
+B. grupy wysokiego ryzyka próchnicy, ponieważ obecność jakiejkolwiek płytki nazębnej wykrytej wskaźnikiem API świadczy o zaniedbaniach higienicznych kwalifikujących pacjentkę do najwyższej kategorii ryzyka
+C. grupy wysokiego ryzyka próchnicy, ze względu na krwawienie z dziąseł stwierdzone wskaźnikiem GBI
+D. grupy niskiego ryzyka próchnicy, ponieważ pacjentka nie ma aktywnych ognisk próchnicy ani nowych ubytków w ostatnim roku
+E. grupy średniego ryzyka próchnicy, ponieważ część ocenianych parametrów uzyskała wartość 1 punktu, a żaden nie osiągnął wartości 2 punktów
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Do grupy wysokiego ryzyka próchnicy kwalifikuje pacjenta uzyskanie najwyższej oceny, czyli 2 punktów, w choćby jednym z ocenianych parametrów — a żaden z parametrów pacjentki nie osiągnął tej wartości. Jednocześnie część parametrów (ekspozycja na fluor, API, GBI) uzyskała wartość 1 punktu, co wyklucza grupę niskiego ryzyka, gdzie wszystkie parametry powinny być ocenione na 0. Taki zestaw wyników odpowiada więc grupie średniego ryzyka próchnicy.
+
+PROJEKT:
+encja: kwalifikacja pacjenta do grupy ryzyka próchnicy na podstawie skali punktowej
+A: mutacja=próg | kotwica=brak wartości 2 w badaniu przedmiotowym sugeruje niskie ryzyko | granica=pomija fakt, że część parametrów uzyskała wartość 1 punktu, co wyklucza grupę niskiego ryzyka
+B: mutacja=próg | kotwica=jakakolwiek obecność płytki nazębnej kojarzy się z zaniedbaniem higienicznym | granica=wartość API do 30% odpowiada 1 punktowi, a nie progowi kwalifikującemu do wysokiego ryzyka
+C: mutacja=próg | kotwica=krwawienie z dziąseł budzi skojarzenie z poważnym stanem zapalnym | granica=wartość GBI do 15% odpowiada 1 punktowi, nie wartości granicznej dla wysokiego ryzyka
+D: mutacja=zakres danych | kotwica=brak nowych ubytków i ognisk próchnicy wydaje się wystarczający do niskiego ryzyka | granica=pomija podwyższone wartości pozostałych parametrów ocenionych na 1 punkt
+E: KLUCZ
+
+---
+
+ID: ZAC01-005
+TEMAT: ZAC-01
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent lat 58, po przebytym zawale serca, zgłasza się z bólem samoistnym zęba trzonowego wymagającym leczenia endodontycznego. W wywiadzie ogólnym pacjent podaje przyjmowanie leków przeciwzakrzepowych. Prawidłowe postępowanie lekarza obejmuje przede wszystkim:
+
+A. uwzględnienie choroby wieńcowej i przyjmowanych leków przeciwzakrzepowych w planowaniu leczenia, ponieważ oba te elementy istotnie wpływają na przebieg leczenia stomatologicznego
+B. pominięcie informacji o lekach przeciwzakrzepowych w planie leczenia, ponieważ dotyczą one wyłącznie farmakoterapii ogólnej
+C. rozpoczęcie leczenia endodontycznego bez uwzględnienia wywiadu ogólnego, ponieważ ból samoistny wymaga natychmiastowej interwencji niezależnie od stanu ogólnego pacjenta
+D. skierowanie pacjenta wyłącznie do kardiologa celem uzyskania pisemnej zgody na wykonanie zabiegu stomatologicznego, bez wcześniejszego przeprowadzenia wywiadu szczegółowego dotyczącego charakteru bólu
+E. przeprowadzenie wywiadu ogólnego wyłącznie w formie ustnej, bez odnotowania go w dokumentacji medycznej, ze względu na pilność zabiegu
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Choroby serca, w tym choroba wieńcowa, oraz przyjmowane leki — w tym leki przeciwzakrzepowe — należą do czynników wprost wymienionych jako wpływające na przebieg leczenia stomatologicznego, dlatego muszą zostać uwzględnione w planowaniu postępowania. Wywiad ogólny powinien poprzedzać podjęcie decyzji terapeutycznych niezależnie od pilności dolegliwości bólowych. Uzyskane w ten sposób informacje stanowią część dokumentacji medycznej pacjenta i nie mogą zostać pominięte ze względu na tempo zabiegu.
+
+PROJEKT:
+encja: postępowanie lekarza wobec pacjenta z chorobą ogólną wpływającą na leczenie stomatologiczne
+A: KLUCZ
+B: mutacja=zakres uwzględnianych danych | kotwica=leki przeciwzakrzepowe kojarzą się wyłącznie z leczeniem internistycznym | granica=materiał wprost wymienia leki przeciwzakrzepowe wśród czynników wpływających na przebieg leczenia stomatologicznego
+C: mutacja=kolejność postępowania | kotwica=ból samoistny sugeruje konieczność natychmiastowego działania bez formalności | granica=wywiad ogólny dotyczący chorób i leków musi poprzedzać planowanie leczenia niezależnie od pilności objawów
+D: mutacja=zakres postępowania | kotwica=choroba wieńcowa po zawale budzi skojarzenie z koniecznością konsultacji kardiologicznej | granica=materiał nie przewiduje pominięcia wywiadu szczegółowego na rzecz automatycznego skierowania do specjalisty
+E: mutacja=forma dokumentowania | kotwica=pilność zabiegu może sugerować uproszczenie procedury | granica=uzyskane informacje z wywiadu stanowią część dokumentacji medycznej niezależnie od trybu zabiegu
+
+---
+
+ID: ZAC01-006
+TEMAT: ZAC-01
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących metod diagnostycznych stosowanych w badaniu przedmiotowym w stomatologii zachowawczej:
+
+1) Termodiagnostyka jest podstawową metodą wykrywania próchnicy trudno dostępnej dla wzroku i narzędzi.
+2) Rentgenodiagnostyka nie jest wykorzystywana w ocenie stanu przyzębia okołowierzchołkowego.
+3) Osłuchiwanie jest metodą stosowaną w wykrywaniu ubytków próchnicowych niedostępnych wzrokowo.
+4) Skrzydłowo-zgryzowe zdjęcie rentgenowskie może być zastosowane w wykrywaniu trudno dostępnych ubytków próchnicowych.
+5) Elektrodiagnostyka jest wykorzystywana w ocenie stanu miazgi w przypadkach budzących wątpliwości.
+
+A. 2 i 3
+B. tylko 5
+C. 1, 3, 4 i 5
+D. 4 i 5
+E. 1 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Skrzydłowo-zgryzowe zdjęcie rentgenowskie należy do metod stosowanych w wykrywaniu trudno dostępnych dla wzroku i narzędzi ubytków próchnicowych, a elektrodiagnostyka wspomaga ocenę stanu miazgi w przypadkach budzących wątpliwości. Termodiagnostyka służy do oceny miazgi, a nie wykrywania próchnicy trudnodostępnej. Rentgenodiagnostyka jest najważniejszym badaniem oceniającym stan przyzębia okołowierzchołkowego, a osłuchiwanie dotyczy wyłącznie oceny funkcji stawu skroniowo-żuchwowego.
+
+PROJEKT:
+encja: metody diagnostyczne uzupełniające stosowane w wykrywaniu próchnicy i ocenie miazgi oraz przyzębia
+prawda: 4, 5
+fałsz: 1 — [1.2] "Ocenę stanu miazgi, w przypadkach budzących wątpliwości, uzupełnia się termodiagnostyką, elektrodiagnostyką i badaniem radiologicznym."; 2 — [1.2] "Najważniejszym i decydującym o rozpoznaniu badaniem ozębnej jest rentgenodiagnostyka."; 3 — [1.2] "Osłuchiwanie służy lekarzom stomatologom do oceny funkcji stawu skroniowo-żuchwowego."
+dowód: [1.2] "skrzydłowo-zgryzowe zdjęcie rentgenowskie"
+A: mutacja=podmiana pozycji 4, 5 na 2, 3 | kotwica=zestawia dwa fałszywe stwierdzenia dotyczące metod uzupełniających | granica=rentgenodiagnostyka jest wykorzystywana w ocenie przyzębia, a osłuchiwanie nie służy do wykrywania próchnicy
+B: mutacja=usunięcie pozycji 4 | kotwica=ogranicza prawdziwy zestaw tylko do jednej, węższej pozycji | granica=pomija skrzydłowo-zgryzowe zdjęcie rentgenowskie jako drugą prawdziwą metodę
+C: mutacja=dodanie pozycji 1, 3 | kotwica=łączy prawdziwy zestaw z dwoma fałszywymi stwierdzeniami o metodach | granica=termodiagnostyka dotyczy oceny miazgi, nie wykrywania próchnicy trudnodostępnej, a osłuchiwanie oceny stawu
+D: KLUCZ
+E: mutacja=podmiana pozycji 5 na 1 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej o termodiagnostyce | granica=termodiagnostyka nie jest metodą wykrywania trudno dostępnych ubytków próchnicowych
+
+---
+
+ID: ZAC01-007
+TEMAT: ZAC-01
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między liczbą punktów uzyskanych w skali oceny czynników ryzyka próchnicy a poziomem tego ryzyka:
+
+A. im wyższa liczba punktów uzyskanych w poszczególnych parametrach, tym niższe ryzyko próchnicy u pacjenta
+B. liczba punktów uzyskanych w skali nie ma związku z kwalifikacją pacjenta do grupy ryzyka próchnicy
+C. wyłącznie suma punktów ze wszystkich parametrów decyduje o zakwalifikowaniu do grupy wysokiego ryzyka, niezależnie od wyniku pojedynczego parametru
+D. uzyskanie przez pacjenta najwyższej oceny, czyli 2 punktów, w choćby jednym z ocenianych parametrów kwalifikuje go do grupy wysokiego ryzyka próchnicy
+E. ocena punktowa czynników ryzyka próchnicy dotyczy wyłącznie badania przedmiotowego, z pominięciem wywiadu
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zgodnie z materiałem, jeżeli jeden z ocenianych parametrów uzyska najwyższą ocenę, czyli 2 punkty, pacjent zostaje zakwalifikowany do grupy wysokiego ryzyka próchnicy — nie jest do tego potrzebna wysoka suma wszystkich parametrów. Ocena obejmuje zarówno czynniki analizowane na podstawie wywiadu, jak i badania przedmiotowego. Kierunek zależności jest jednoznaczny: wyższa ocena punktowa odpowiada wyższemu ryzyku, nigdy odwrotnie.
+
+PROJEKT:
+encja: zależność między liczbą punktów w skali oceny czynników ryzyka próchnicy a poziomem tego ryzyka
+A: mutacja=kierunek | kotwica=brzmi jak spójna logicznie, choć odwrócona zależność | granica=materiał wprost wiąże wyższą ocenę punktową z wyższym, nie niższym ryzykiem
+B: mutacja=zależność | kotwica=sugeruje, że punktacja to formalność bez konsekwencji klinicznych | granica=materiał opisuje wprost, jak punktacja przekłada się na kwalifikację do grupy ryzyka
+C: mutacja=warunek kwalifikacji | kotwica=sumowanie punktów wydaje się bardziej „sprawiedliwe” niż ocena pojedynczego parametru | granica=materiał wskazuje, że wystarczy jeden parametr oceniony na 2 punkty, nie suma wszystkich
+D: KLUCZ
+E: mutacja=zakres oceny | kotwica=badanie przedmiotowe kojarzy się jako główne źródło danych o ryzyku | granica=ocenie podlegają zarówno czynniki z wywiadu, jak i z badania przedmiotowego
+
+---
+
+ID: ZAC01-008
+TEMAT: ZAC-01
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Dokumentem należącym do dokumentacji indywidualnej wewnętrznej jest:
+
+A. skierowanie do innego zakładu opieki zdrowotnej
+B. historia choroby
+C. orzeczenie lekarskie
+D. zaświadczenie lekarskie wydawane pacjentowi na jego wniosek w celu przedłożenia w miejscu pracy lub nauki, potwierdzające fakt odbycia leczenia stomatologicznego
+E. sprawozdanie przekazywane do innego podmiotu leczniczego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Historia choroby jest podstawowym dokumentem dokumentacji indywidualnej wewnętrznej — prowadzi się ją czytelnie, chronologicznie, z podpisem osoby dokonującej wpisu. Skierowania, zaświadczenia, sprawozdania, orzeczenia i opinie lekarskie materiał zalicza natomiast do dokumentacji indywidualnej zewnętrznej, przeznaczonej na potrzeby pacjentów korzystających ze świadczeń poza zakładem. Rozróżnienie to decyduje między innymi o tym, gdzie dany dokument jest przechowywany.
+
+PROJEKT:
+encja: klasyfikacja dokumentów jako dokumentacja indywidualna wewnętrzna albo zewnętrzna
+A: mutacja=kategoria | kotwica=skierowanie kojarzy się z decyzją podjętą w tym samym zakładzie, w którym leczy się pacjent | granica=materiał wymienia skierowania do innego zakładu wprost jako dokumentację zewnętrzną
+B: KLUCZ
+C: mutacja=kategoria | kotwica=orzeczenie wydaje lekarz prowadzący, co kojarzy się z dokumentacją wewnętrzną | granica=orzeczenia i opinie lekarskie są w materiale wymienione jako dokumentacja zewnętrzna
+D: mutacja=kategoria | kotwica=zaświadczenie powstaje na podstawie danych z historii choroby prowadzonej wewnętrznie | granica=zaświadczenia zaliczono w materiale do dokumentacji indywidualnej zewnętrznej
+E: mutacja=kategoria | kotwica=sprawozdanie sporządza się na podstawie wewnętrznej dokumentacji leczenia | granica=sprawozdania są wymienione jako element dokumentacji indywidualnej zewnętrznej
+
+---
+
+ID: ZAC01-009
+TEMAT: ZAC-01
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż element, który nie jest wymagany jako dana identyfikująca lekarza w dokumentacji indywidualnej wewnętrznej:
+
+A. numer telefonu kontaktowego lekarza
+B. tytuł zawodowy
+C. numer prawa wykonywania zawodu
+D. podpis
+E. uzyskane specjalizacje
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+W dokumentacji indywidualnej wewnętrznej muszą znaleźć się dane identyfikujące lekarza: nazwisko i imię, tytuł zawodowy, uzyskane specjalizacje, numer prawa wykonywania zawodu oraz podpis. Numer telefonu kontaktowego lekarza nie jest wymieniony w materiale jako obowiązkowy element tych danych. Kompletność tych danych ma znaczenie dowodowe — pozwala jednoznacznie ustalić, kto sprawował opiekę nad pacjentem.
+
+PROJEKT:
+encja: dane identyfikujące lekarza wymagane w dokumentacji indywidualnej wewnętrznej
+A: KLUCZ
+B: mutacja=slot danych | kotwica=tytuł zawodowy brzmi jak formalność poboczna wobec danych kontaktowych | granica=materiał wprost wymienia tytuł zawodowy jako wymaganą daną identyfikującą lekarza
+C: mutacja=slot danych | kotwica=numer prawa wykonywania zawodu kojarzy się bardziej z rejestrem izby lekarskiej niż z dokumentacją pacjenta | granica=materiał wymienia ten numer wprost wśród danych identyfikujących lekarza
+D: mutacja=slot danych | kotwica=podpis wydaje się oczywisty i łatwo go uznać za pominięty w wyliczeniu | granica=podpis jest wprost wymieniony jako jeden z elementów danych identyfikujących lekarza
+E: mutacja=slot danych | kotwica=specjalizacje mogą wydawać się nieobowiązkowym uzupełnieniem | granica=uzyskane specjalizacje są wprost wymienione jako wymagana dana identyfikująca lekarza
+
+---
+
+ID: ZAC01-010
+TEMAT: ZAC-01
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zgody pacjenta na proponowane leczenie stomatologiczne:
+
+1) Zgoda pacjenta na proponowane leczenie musi być dobrowolna i świadoma.
+2) Zgoda pacjenta musi być poparta odrębnym oświadczeniem pisemnym lub wyraźnym, jednoznacznym oświadczeniem ustnym wpisanym w historię choroby.
+3) Informacja o wyborze sposobu leczenia powinna być przekazana pacjentowi w odpowiednim czasie przed zabiegiem, aby mógł swobodnie przemyśleć decyzję.
+4) Zgoda pacjenta na proponowane leczenie nie jest wymagana, jeżeli lekarz uzna zabieg za rutynowy.
+5) Świadoma zgoda pacjenta zwalnia lekarza z obowiązku informowania o ryzyku powikłań związanych z zabiegiem.
+
+A. żadne z wymienionych
+B. 1, 2, 3 i 4
+C. 1, 2 i 4
+D. 1, 3 i 5
+E. 1, 2 i 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Zgoda pacjenta na proponowane leczenie musi być dobrowolna i świadoma oraz poparta odrębnym oświadczeniem pisemnym lub jednoznacznym oświadczeniem ustnym wpisanym w historię choroby. Informacja o planowanym sposobie leczenia powinna zostać przekazana pacjentowi z odpowiednim wyprzedzeniem, aby mógł swobodnie przemyśleć decyzję. Materiał nie przewiduje zwolnienia z obowiązku uzyskania zgody przy zabiegach określanych jako rutynowe, a obowiązek poinformowania o ryzyku powikłań poprzedza samą zgodę i nie zostaje przez nią zniesiony.
+
+PROJEKT:
+encja: warunki formalne ważnej zgody pacjenta na leczenie stomatologiczne
+prawda: 1, 2, 3
+fałsz: 4 — [1.4.3] "Zgoda pacjenta na proponowane leczenie musi być dobrowolna i świadoma."; 5 — [1.4.3] "Przed przystąpieniem do leczenia należy poinformować pacjenta o planowanych zabiegach leczniczych i ich konsekwencjach, a także o ryzyku i możliwości wystąpienia powikłań związanych z planowanym leczeniem."
+dowód: [1.4.3] "Zgoda pacjenta na proponowane leczenie musi być poparta odrębnym oświadczeniem pisemnym lub wyraźnym, jednoznacznym oświadczeniem ustnym wpisywanym w historię choroby pacjenta."
+A: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=„żadne z wymienionych” kusi jako odpowiedź ostrożna, gdy student nie jest pewien żadnej pozycji | granica=trzy pierwsze stwierdzenia są wprost potwierdzone w materiale jako prawdziwe
+B: mutacja=dodanie pozycji 4 | kotwica=zachowuje trzy prawdziwe pozycje, dokładając jedną fałszywą o zabiegu rutynowym | granica=materiał nie przewiduje zwolnienia z obowiązku zgody przy zabiegach określanych jako rutynowe
+C: mutacja=podmiana pozycji 3 na 4 | kotwica=zamienia jedną prawdziwą pozycję na fałszywą przy zachowaniu tej samej długości zestawu | granica=informowanie pacjenta w odpowiednim czasie przed zabiegiem jest wymogiem wprost opisanym w materiale
+D: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o zwolnieniu z informowania o ryzyku | granica=obowiązek informowania o ryzyku powikłań poprzedza uzyskanie zgody i nie jest przez nią znoszony
+E: KLUCZ
+
+---
+
+ID: ZAC01-011
+TEMAT: ZAC-01
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Wskaż zabieg, od którego zgodnie z zasadami planowania leczenia najczęściej rozpoczyna się kompleksowe leczenie stomatologiczne pacjenta:
+
+A. lakowanie bruzd zębów trzonowych stałych
+B. korekta nawyku szczotkowania zębów
+C. eliminacja korzeni zębów nieprzydatnych w rehabilitacji protetycznej
+D. wybielanie przebarwionych zębów
+E. usuwanie kamienia nazębnego wykonywane w ramach profesjonalnych zabiegów profilaktycznych poprzedzających właściwe leczenie zachowawcze i periodontologiczne
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Leczenie kompleksowe rozpoczyna się najczęściej od najbardziej zaawansowanych procesów chorobowych, do których materiał zalicza między innymi eliminację korzeni zębów nieprzydatnych w rehabilitacji protetycznej, leczenie zaawansowanych chorób przyzębia oraz leczenie zębów z głębokimi ubytkami próchnicowymi. Lakowanie, korekta nawyków higienicznych i usuwanie kamienia nazębnego należą natomiast do postępowania profilaktycznego, które poprzedza właściwe leczenie. Wybielanie przebarwionych zębów nie jest w materiale wymienione wśród zabiegów decydujących o kolejności leczenia.
+
+PROJEKT:
+encja: zabieg, od którego najczęściej rozpoczyna się kompleksowe leczenie stomatologiczne
+A: mutacja=poziom zaawansowania | kotwica=lakowanie kojarzy się z pierwszym kontaktem terapeutycznym z zębem | granica=materiał zalicza lakowanie do postępowania profilaktycznego, poprzedzającego leczenie zaawansowanych procesów chorobowych
+B: mutacja=poziom zaawansowania | kotwica=korekta nawyków higienicznych bywa pierwszym elementem wizyty | granica=materiał umieszcza tę czynność w postępowaniu profilaktycznym, poprzedzającym leczenie zaawansowane
+C: KLUCZ
+D: mutacja=poziom zaawansowania | kotwica=wybielanie jako zabieg stomatologiczny może się kojarzyć z pilną interwencją | granica=materiał nie wymienia wybielania wśród zabiegów rozpoczynających leczenie zaawansowanych procesów chorobowych
+E: mutacja=poziom zaawansowania | kotwica=usuwanie kamienia nazębnego bywa pierwszym zabiegiem wykonywanym w gabinecie | granica=materiał zalicza ten zabieg do profilaktyki poprzedzającej leczenie zaawansowanych procesów chorobowych
+
+---
+
+ID: ZAC01-012
+TEMAT: ZAC-01
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących powikłań leczenia stomatologicznego i obowiązków lekarza z nimi związanych:
+
+1) Złamanie narzędzia w kanale jest przykładem powikłania, które może wystąpić mimo prawidłowego postępowania lekarza.
+2) Wystąpienie jakiegokolwiek powikłania podczas leczenia stomatologicznego zawsze świadczy o zaniedbaniu ze strony lekarza.
+3) Lekarz, u którego pacjenta wystąpiło powikłanie, nie ma obowiązku informowania pacjenta o jego zaistnieniu, jeśli powikłanie nie wynika z zaniedbania.
+4) Brak współpracy pacjenta, w tym niezgłaszanie się na terminowe wizyty, nie podlega odnotowaniu w karcie pacjenta.
+5) Lekarz stwierdzający powikłanie jest zobowiązany przedstawić pacjentowi sposób jego rozwiązania lub skierować pacjenta do innego specjalisty.
+
+A. 1 i 4
+B. 1 i 5
+C. 2 i 3
+D. tylko 1
+E. 1, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Złamanie narzędzia w kanale jest przykładem powikłania, które może wystąpić mimo prawidłowego, zgodnego ze sztuką postępowania lekarza — leczenie nie zawsze przynosi oczekiwane wyniki. W takiej sytuacji lekarz jest zobowiązany przedstawić pacjentowi sposób rozwiązania problemu lub skierować go do innego specjalisty, niezależnie od tego, czy powikłanie wynikało z zaniedbania. Obowiązek poinformowania pacjenta o powikłaniu obowiązuje zawsze, a brak współpracy ze strony pacjenta powinien zostać odnotowany w karcie.
+
+PROJEKT:
+encja: powikłania leczenia stomatologicznego i związane z nimi obowiązki lekarza
+prawda: 1, 5
+fałsz: 2 — [1.4.3] "Leczenie nie zawsze przynosi oczekiwane wyniki mimo najlepszych starań lekarza."; 3 — [1.4.3] "obowiązkiem lekarza stomatologa jest poinformowanie pacjenta o zaistnieniu powikłania oraz złagodzenie lub usunięcie go"; 4 — [1.4.3] "W karcie pacjenta powinien być też odnotowany fakt braku współpracy ze strony pacjenta"
+dowód: [1.4.3] "lekarz jest zobowiązany do przedstawienia pacjentowi sposobu, w jaki chce rozwiązać ten problem, lub do skierowania pacjenta do innego specjalisty"
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje jedną prawdziwą pozycję, dokładając fałszywą o dokumentowaniu współpracy pacjenta | granica=brak współpracy pacjenta wprost podlega odnotowaniu w karcie pacjenta
+B: KLUCZ
+C: mutacja=podmiana pozycji 1, 5 na 2, 3 | kotwica=zestawia dwa fałszywe stwierdzenia o odpowiedzialności lekarza, licząc na skojarzenie tematyczne | granica=powikłanie nie zawsze świadczy o zaniedbaniu, a obowiązek informowania obowiązuje niezależnie od jego przyczyny
+D: mutacja=usunięcie pozycji 5 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o powikłaniach | granica=pomija obowiązek przedstawienia sposobu rozwiązania problemu lub skierowania do specjalisty
+E: mutacja=dodanie pozycji 3 | kotwica=łączy dwie prawdziwe pozycje z fałszywym zwolnieniem z obowiązku informowania | granica=obowiązek poinformowania pacjenta o powikłaniu istnieje niezależnie od tego, czy wynika ono z zaniedbania
+
+---

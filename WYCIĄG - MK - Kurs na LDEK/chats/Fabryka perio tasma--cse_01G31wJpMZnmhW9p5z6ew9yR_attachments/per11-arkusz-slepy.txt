@@ -1,0 +1,365 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER11-001
+
+Oceń poprawność stwierdzeń dotyczących kryteriów sukcesu leczenia implantologicznego:
+
+1) Za pożądaną przy zdrowym wszczepie uznaje się głębokość sondowania przekraczającą 5 mm.
+2) Zmiany położenia brzegu kości wyrostka w ciągu pierwszego roku od obciążenia funkcjonalnego nie powinny przekroczyć 2 mm.
+3) Obowiązujące kryteria pozwalają wskazać zakres głębokości kieszonek odpowiadający zdrowym tkankom okołowszczepowym.
+4) Progresywna utrata kości brzeżnej przy wszczepie odpowiada rozpoznaniu zapalenia błony śluzowej wokół implantu.
+5) W latach następujących po pierwszym roku obciążenia roczna utrata kości nie powinna być większa niż 0,2 mm.
+
+A. 2, 4 i 5
+B. 2 i 5
+C. 1, 3, 4 i 5
+D. 1 i 5
+E. 2 i 4
+
+### PER11-002
+
+Pacjent chorujący na cukrzycę typu 2 został skierowany do kwalifikacji do leczenia implantologicznego. Wartością hemoglobiny glikowanej A1c, poniżej której kontrolę glikemii uznaje się za dobrą, jest:
+
+A. 5,0%
+B. 5,5%
+C. 6,5%
+D. 7,0%
+E. 8,0%
+
+### PER11-003
+
+Oceń poprawność stwierdzeń dotyczących budowy tkanek okołowszczepowych w zestawieniu z przyzębiem zęba naturalnego:
+
+1) Tkanki otaczające wszczep stomatologiczny pozbawione są cementu korzeniowego i więzadła ozębnej.
+2) Włókna kolagenowe strefy tkanki łącznej wnikają prostopadle w powierzchnię wszczepu.
+3) Nabłonek łączący przylega do powierzchni wszczepu za pośrednictwem hemidesmosomów.
+4) Tkanka łączna przy wszczepie jest uboga w komórki i naczynia krwionośne, przez co przypomina tkankę bliznowatą.
+5) Głębokość sondowania wokół wszczepu jest mniejsza niż wokół zęba naturalnego.
+
+A. 1, 2 i 4
+B. 1, 2, 3 i 5
+C. 1, 4 i 5
+D. 1, 3 i 4
+E. tylko 4
+
+### PER11-004
+
+Który zestaw wartości odpowiada maksymalnej wysokości brodawek dziąsłowych przy wszczepach stomatologicznych:
+
+A. 2,5 mm między wszczepem a zębem i 1,5 mm między dwoma wszczepami
+B. 3,0 mm między wszczepem a zębem i 2,0 mm między dwoma wszczepami
+C. 3,5 mm między wszczepem a zębem i 4,5 mm między dwoma wszczepami
+D. 4,0 mm między wszczepem a zębem i 4,0 mm między dwoma wszczepami
+E. 4,5 mm między wszczepem a zębem i 3,5 mm między dwoma wszczepami
+
+### PER11-005
+
+Wskaż prawidłowe stwierdzenie dotyczące osteointegracji wszczepu stomatologicznego:
+
+A. polega na wytworzeniu warstwy cementu korzeniowego na powierzchni tytanu
+B. wymaga więzadła ozębnej pośredniczącego między kością a powierzchnią wszczepu
+C. jest bezpośrednim strukturalnym i czynnościowym połączeniem kości z powierzchnią wszczepu
+D. przebiega przeciętnie w ciągu 6 miesięcy w żuchwie oraz w ciągu 3 miesięcy w szczęce
+E. polega na jednorazowym odłożeniu kości, po którym jej przebudowa przy wszczepie ustaje
+
+### PER11-006
+
+Pacjent po radioterapii okolicy głowy i szyi, który otrzymał dawkę 60 Gy, zgłasza się w celu odbudowy braku zębowego wszczepem. Właściwą kwalifikacją jest:
+
+A. odstąpienie od leczenia implantologicznego jako bezwzględnie przeciwwskazanego przy tej dawce
+B. leczenie implantologiczne bez ograniczeń, ponieważ dawka mieści się w zakresie niskiego ryzyka
+C. wprowadzenie wszczepu w ciągu pierwszych 12 miesięcy po radioterapii, jako okresie najmniejszego ryzyka
+D. uznanie leczenia implantologicznego za niewskazane w tym zakresie otrzymanej dawki promieniowania jonizującego
+E. ograniczenie wskazań do szczęki, w której wyniki leczenia implantologicznego po napromienianiu są lepsze
+
+### PER11-007
+
+Które stwierdzenie dotyczące pacjenta przyjmującego leki antyresorpcyjne nie jest prawdziwe:
+
+A. bisfosfoniany i denosumab hamują różnicowanie osteoklastów
+B. zmniejszony remodeling kości zwiększa prawdopodobieństwo martwicy kości szczęk
+C. sama osteoporoza upośledza osteointegrację wszczepów i obniża wskaźnik ich przeżycia
+D. u pacjenta leczonego antyresorpcyjnie z powodu choroby nowotworowej wszczepów nie należy wprowadzać
+E. u pacjenta leczonego antyresorpcyjnie z powodu osteoporozy zabieg można rozważyć w okresie przerwy w farmakoterapii
+
+### PER11-008
+
+Który przebieg odpowiada dwuetapowej procedurze wprowadzenia wszczepu stomatologicznego:
+
+A. śruba zamykająca i gojenie zamknięte, po odsłonięciu wszczepu śruba gojąca
+B. śruba gojąca i gojenie zamknięte, po odsłonięciu wszczepu śruba zamykająca
+C. śruba zamykająca i gojenie zamknięte, po odsłonięciu wszczepu łącznik ostateczny
+D. śruba gojąca wystająca z tkanek miękkich zakładana bezpośrednio po wprowadzeniu wszczepu, bez drugiego etapu chirurgicznego
+E. śruba zamykająca i gojenie zamknięte, bez drugiego etapu chirurgicznego
+
+### PER11-009
+
+Przyczyną utraty kości brzeżnej przy wszczepie stomatologicznym nie jest:
+
+A. mikroruchy łącznika protetycznego wewnątrz implantu i wynikający z nich przeciek bakteryjny
+B. zbyt głębokie umiejscowienie wypolerowanego kołnierza wszczepu w kości wyrostka
+C. przesunięcie łącznika protetycznego względem krawędzi implantu w kierunku poziomym
+D. nadmierna kompresja kości z jej przegrzaniem podczas nawiercania łoża wszczepu
+E. resztki cementu pozostawione w tkankach okołowszczepowych po osadzeniu uzupełnienia
+
+### PER11-010
+
+Wskaż prawidłowe stwierdzenie dotyczące wypolerowanej szyjki wszczepu stomatologicznego:
+
+A. jej zagłębienie w kości sprzyja osteointegracji na całej długości kołnierza
+B. jej zbyt głębokie umiejscowienie prowadzi do niefunkcjonalnej resorpcji kości wyrostka
+C. całą wypolerowaną część wszczepu należy pogrążyć poniżej brzegu kości wyrostka
+D. wszczep pozbawiony wypolerowanej szyjki wymaga pozycjonowania powyżej brzegu kości
+E. resorpcja kości sięga po zagłębieniu kołnierza do granicy z gwintem wierzchołkowym wszczepu
+
+### PER11-011
+
+Zestawieniem średnic wszczepów odpowiadającym odbudowywanym zębom jest:
+
+A. 3,5 mm dla dolnych siecznych, 4 mm dla kłów, co najmniej 4,5 mm dla trzonowych
+B. 3,5 mm dla dolnych siecznych, 4 mm dla trzonowych, co najmniej 4,5 mm dla kłów
+C. 3,5 mm dla kłów, 4 mm dla dolnych siecznych, co najmniej 4,5 mm dla trzonowych
+D. 3,5 mm dla trzonowych, 4 mm dla kłów, co najmniej 4,5 mm dla dolnych siecznych
+E. 3,5 mm dla przedtrzonowych, 4 mm dla górnych siecznych bocznych, co najmniej 4,5 mm dla dolnych siecznych
+
+### PER11-012
+
+Który kąt jest wartością graniczną, której nie powinno przekraczać wewnętrzne połączenie stożkowe wszczepu:
+
+A. 4°
+B. 10°
+C. 15°
+D. 20°
+E. 25°
+
+### PER11-013
+
+Oceń poprawność stwierdzeń dotyczących trójwymiarowego pozycjonowania wszczepu stomatologicznego:
+
+1) Optymalnie po stronie wargowej i podniebiennej wszczepu pozostawia się od 1,5 do 2 mm kości.
+2) Minimalna odległość 3 mm dotyczy wszczepu i sąsiadującego zęba, a 1,5 mm dwóch sąsiednich wszczepów.
+3) W odcinku estetycznym wszczep umieszcza się 1 do 2 mm dowierzchołkowo względem pożądanego brzegu dziąsła.
+4) Nad kanałem nerwu zębodołowego dolnego zaleca się zachowanie strefy bezpieczeństwa 2 mm.
+5) Między wszczepem a dnem zatoki szczękowej konieczne jest pozostawienie od 1 do 2 mm kości.
+
+A. 1, 2, 3 i 4
+B. 3 i 4
+C. 1 i 3
+D. 2, 3 i 5
+E. 1 i 4
+
+### PER11-014
+
+Oceń poprawność stwierdzeń dotyczących biologicznych czynników stabilności kości brzeżnej przy wszczepie:
+
+1) Minimalna pionowa grubość tkanek miękkich chroniąca kość wyrostka wynosi od 1 do 2 mm.
+2) Grubość tkanek miękkich w płaszczyźnie poziomej powinna wynosić co najmniej 2 mm.
+3) Zalecana minimalna szerokość tkanek skeratynizowanych wynosi 4 mm w wymiarze policzkowo-językowym.
+4) Pionową grubość tkanek miękkich ocenia się przed nacięciem tkanek, sondą wprowadzoną przez błonę śluzową.
+5) Przy braku stabilnych tkanek skeratynizowanych przy wszczepie powstaje efekt pompowania podczas czynności fizjologicznych.
+
+A. 1, 2, 3, 4 i 5
+B. tylko 4
+C. 3, 4 i 5
+D. 1, 2 i 5
+E. 2, 3 i 5
+
+### PER11-015
+
+Moment obrotowy przy wprowadzaniu wszczepu, poniżej którego rozpoznaje się brak stabilizacji pierwotnej i wybiera procedurę dwuetapową, wynosi:
+
+A. 10 Ncm
+B. 15 Ncm
+C. 25 Ncm
+D. 35 Ncm
+E. 45 Ncm
+
+### PER11-016
+
+Zależnością prawdziwą dla wszczepów krótkich w zestawieniu ze standardowymi jest:
+
+A. wszczep krótki mierzy od 4 do 6 mm, a standardowy co najmniej 7 mm
+B. wszczep krótki mierzy od 4 do 7,5 mm, a standardowy co najmniej 8 mm
+C. wszczep krótki mierzy poniżej 4 mm, a standardowy co najmniej 8,5 mm
+D. wszczep krótki mierzy od 4 do 9,5 mm, a standardowy co najmniej 10 mm
+E. wszczep krótki mierzy od 6 do 11,5 mm, a standardowy co najmniej 12 mm
+
+### PER11-017
+
+Oceń poprawność stwierdzeń dotyczących rozpoznawania i leczenia zapalenia tkanek okołowszczepowych:
+
+1) Rozpoznanie opiera się na łącznym stwierdzeniu krwawienia lub wysięku ropnego, kieszonki co najmniej 6 mm oraz ubytku kości co najmniej 3 mm.
+2) Ubytki kości przy wszczepie dzieli się na nadwyrostkowe i śródkostne, a najczęściej spotyka się ubytek kombinowany.
+3) Leczenie niechirurgiczne pozwala uzyskać zadowalającą odbudowę ubytku kości wokół wszczepu.
+4) Komponentę nadwyrostkową ubytku wygładza się w zabiegu implantoplastyki, a śródkostną poddaje augmentacji kości.
+5) W trakcie leczenia chirurgicznego zaleca się zdjęcie odbudowy protetycznej, co ułatwia dostęp do wszczepu.
+
+A. 2 i 5
+B. 1, 2, 4 i 5
+C. 1, 3, 4 i 5
+D. 2, 3 i 4
+E. 1, 2, 3 i 4
+
+### PER11-018
+
+Oceń poprawność stwierdzeń dotyczących wyboru uzupełnienia protetycznego i łącznika przy wszczepie:
+
+1) Głębiej umieszczona krawędź cementowania zmniejsza prawdopodobieństwo pozostawienia resztek cementu.
+2) Łączniki standardowe pozbawione są podcięć i mają marginesy naddziąsłowe.
+3) Przy pracach cementowanych zaleca się łączniki indywidualne bez podcięć i z brzegiem naddziąsłowym.
+4) Resztki cementu są czynnikiem ryzyka zapalenia błony śluzowej wokół wszczepu oraz zapalenia okołowszczepowego.
+5) W odcinku przednim preferuje się uzupełnienia cementowane ze względu na położenie marginesu korony.
+
+A. 3 i 4
+B. 4 i 5
+C. 3 i 5
+D. 1, 3 i 5
+E. 1, 2, 3 i 4
+
+### PER11-019
+
+W ciągu pierwszych 5 lat po zakończeniu leczenia implantologicznego badanie radiologiczne wszczepu zaleca się wykonywać:
+
+A. co 3 miesiące
+B. co roku
+C. co 2 lata
+D. co 3 lata
+E. co 5 lat
+
+### PER11-020
+
+Oceń poprawność stwierdzeń dotyczących kwalifikacji ogólnomedycznej do leczenia implantologicznego:
+
+1) Zakażenia wirusem HIV nie wiąże się z negatywnym wpływem na proces osteointegracji.
+2) Przy dobrej kontroli niedoczynności tarczycy leczenie implantologiczne nie jest przeciwwskazane.
+3) Uzupełnianie braków zębowych wszczepami u pacjenta z niekontrolowaną chorobą przyzębia jest przeciwwskazane.
+4) Choroby sercowo-naczyniowe i nadciśnienie tętnicze upośledzają osteointegrację wszczepów.
+5) Palenie papierosów pozostaje bez wpływu na częstość powikłań infekcyjnych i utratę kości brzeżnej.
+
+A. 1, 2 i 5
+B. 1, 3 i 5
+C. 1, 2, 3 i 4
+D. 2 i 5
+E. 1, 2 i 3
+
+### PER11-021
+
+Kolejnością materiałów protetycznych od najbardziej do najmniej biokompatybilnego w kontakcie z tkankami okołowszczepowymi jest:
+
+A. cyrkon, tytan, polerowany monolityczny dwukrzemian litu, ceramika skaleniowa
+B. tytan, cyrkon, ceramika skaleniowa, polerowany monolityczny dwukrzemian litu
+C. cyrkon, polerowany monolityczny dwukrzemian litu, ceramika skaleniowa, tytan
+D. tytan, polerowany monolityczny dwukrzemian litu, cyrkon, ceramika skaleniowa
+E. ceramika skaleniowa, cyrkon, tytan, polerowany monolityczny dwukrzemian litu
+
+### PER11-022
+
+Pacjentka wymaga odbudowy braku zęba w odcinku bocznym żuchwy. Pionowa grubość tkanek miękkich na grzbiecie wyrostka wynosi 2 mm, a ilość kości pozwala na dowolne pogrążenie wszczepu. Właściwym postępowaniem jest:
+
+A. pozycjonowanie wszczepu krestalnie i wykonanie poziomej augmentacji tkanek miękkich
+B. pozycjonowanie wszczepu nadwyrostkowo, aby wypolerowany kołnierz nie zetknął się z kością
+C. pionowa augmentacja tkanek miękkich przed implantacją, ponieważ ilość kości wyklucza zagłębienie wszczepu
+D. pozycjonowanie wszczepu subkrestalnie, aby zwiększyć pionowy wymiar tkanek miękkich
+E. pozycjonowanie wszczepu krestalnie, ponieważ grubość poniżej 3 mm nie wpływa na kość brzeżną
+
+### PER11-023
+
+Przyporządkowaniem ubytków kości powstałych w przebiegu periimplantitis do klas jest:
+
+A. klasa I obejmuje ubytki nadwyrostkowe, a klasa II ubytki śródkostne
+B. klasa I obejmuje ubytki poziome, a klasa II ubytki kombinowane
+C. klasa I obejmuje ubytki kombinowane, a klasa II ubytki śródkostne
+D. klasa I obejmuje ubytki śródkostne, a klasa II ubytki nadwyrostkowe
+E. klasa I obejmuje ubytki śródkostne, a klasa II ubytki kombinowane
+
+### PER11-024
+
+Wskaż prawidłowe stwierdzenie dotyczące występowania chorób tkanek okołowszczepowych:
+
+A. periimplant mucositis dotyczy około 22% pacjentów, a periimplantitis około 43%
+B. periimplant mucositis dotyczy około 43% pacjentów, a periimplantitis około 22%
+C. obie jednostki występują z podobną częstością, sięgającą około 43% pacjentów
+D. periimplantitis ma spójny i swoisty dla siebie mikrobiom, wyraźnie odmienny od biofilmu zdrowych tkanek
+E. konstrukcja uzupełnienia protetycznego utrudnia domową kontrolę biofilmu przy około 22% wszczepów
+
+### PER11-025
+
+Oceń poprawność stwierdzeń dotyczących śródzabiegowych czynników powodzenia leczenia implantologicznego:
+
+1) Szablon chirurgiczny wykorzystywany jedynie do pierwszego nawiertu odpowiada nawigacji pełnej.
+2) Preferowanym rodzajem wsparcia szablonu chirurgicznego są zęby i implanty.
+3) Klucz dynamometryczny pozwala określić stopień stabilizacji pierwotnej wszczepu.
+4) Nadmierna kompresja i przegrzanie kości podczas osteotomii należą do głównych przyczyn wczesnej utraty kości.
+5) Wykorzystanie szablonów chirurgicznych i nawigacji komputerowej zwiększa precyzję pozycjonowania wszczepu i skraca czas zabiegu.
+
+A. 2, 3 i 4
+B. 1, 3 i 4
+C. 2, 4 i 5
+D. tylko 5
+E. 1, 2, 4 i 5
+
+### PER11-026
+
+Wskaż prawidłowe stwierdzenie dotyczące profilu wyłaniania uzupełnienia opartego na wszczepie:
+
+A. kąt nachylenia profilu wyłaniania nie powinien przekraczać 25°
+B. kąt nachylenia profilu wyłaniania nie powinien przekraczać 45°
+C. stromy i szeroki profil wyłaniania sprzyja stabilności kości brzeżnej przy wszczepie
+D. zbyt szeroka baza tytanowa o krótkiej części przezdziąsłowej uciska kość przy wszczepie umieszczonym krestalnie
+E. krótka wysokość dziąsłowa bazy tytanowej działa niekorzystnie na kość niezależnie od głębokości pogrążenia wszczepu
+
+### PER11-027
+
+Oceń poprawność stwierdzeń dotyczących zapalenia błony śluzowej wokół wszczepu:
+
+1) Jest to stan zapalny tkanek miękkich związany z akumulacją biofilmu, bez dodatkowej utraty kości po jej początkowej przebudowie.
+2) Rozpoznanie wymaga stwierdzenia ubytku kości przy wszczepie sięgającego co najmniej 3 mm.
+3) Krwawienie podczas sondowania pojawia się w czasie do 30 sekund od sondowania.
+4) Podstawą leczenia jest chirurgiczna dekontaminacja powierzchni wszczepu połączona z implantoplastyką.
+5) W oczyszczaniu mechanicznym stosuje się kirety tytanowe, teflonowe i plastikowe oraz piaskarki z piaskiem glicynowym.
+
+A. 1, 3 i 5
+B. tylko 5
+C. 1, 2, 3 i 5
+D. 1, 3 i 4
+E. 2, 4 i 5
+
+### PER11-028
+
+Pacjent zgłasza się z wszczepem, wokół którego stwierdzono wysięk ropny, kieszonkę 7 mm oraz ubytek kości 4 mm z komponentą nadwyrostkową i śródkostną. Właściwym postępowaniem jest:
+
+A. ograniczenie leczenia do instruktażu higieny i oczyszczenia mechanicznego kiretami tytanowymi
+B. wygładzenie całej odsłoniętej powierzchni wszczepu i odstąpienie od augmentacji kości
+C. wypełnienie obu komponent ubytku materiałem kościozastępczym bez dekontaminacji powierzchni wszczepu
+D. leczenie niechirurgiczne z podaniem antyseptyków jako postępowanie wystarczające do odbudowy kości
+E. implantoplastyka komponenty nadwyrostkowej i augmentacja kości w obrębie komponenty śródkostnej

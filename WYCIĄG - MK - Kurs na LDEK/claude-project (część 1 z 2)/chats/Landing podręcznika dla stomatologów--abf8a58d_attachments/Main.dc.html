@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Podręcznik · Periodontologia</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F3E8}
+a{color:#2F5A33}a:hover{color:#173A2A}
+.navlink:hover{background:rgba(239,228,198,.08)}
+.chip:hover{background:rgba(239,228,198,.16)}
+.row:hover{background:#FBF8F0}
+.row:hover .rowgo{opacity:1;transform:translateX(0)}
+.tool:hover{border-color:#768D7D}
+.tool:hover .toolimg{transform:scale(1.03)}
+.res:hover{background:#F1ECDD}
+.pill:hover{border-color:#768D7D}
+.btn:hover{background:#244A35}
+.tab:hover{color:#173A2A}
+.srch:focus{outline:2px solid #B06A10;outline-offset:2px}
+@media (max-width: 900px){.side{display:none !important}.heroimg{display:none !important}.toc{grid-template-columns:1fr !important}.bento{grid-template-columns:1fr !important}.three{grid-template-columns:1fr !important}}
+</style>
+</helmet>
+<div style="font-family: 'Hanken Grotesk', Arial, sans-serif; color: #173A2A; background: #F7F3E8; min-height: 100vh; display: flex; flex-wrap: wrap; font-feature-settings: 'tnum' 1">
+
+  <!-- MENU BOCZNE (jak w aplikacji) -->
+  <aside class="side" style="flex: 0 0 248px; background: #173A2A; color: #EFE4C6; display: flex; flex-direction: column; padding: 20px 14px; box-sizing: border-box; gap: 6px">
+    <div style="display: flex; align-items: center; gap: 10px; padding: 4px 8px 18px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #EFE4C6; display: flex; align-items: center; justify-content: center"><img src="/_blob/222482104514b73d9f6756f4331cded7" alt="" style="height: 24px"></span>
+      <span style="display: flex; flex-direction: column; line-height: 1"><span style="font-size: 11px; opacity: .7">Kurs na</span><span style="font-size: 19px; font-weight: 800; letter-spacing: -0.02em">LDEK</span></span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px; padding: 10px 8px 16px; border-bottom: 1px solid rgba(239,228,198,.12); margin-bottom: 8px">
+      <span style="width: 34px; height: 34px; border-radius: 50%; background: #EFE4C6; color: #173A2A; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">MK</span>
+      <span style="display: flex; flex-direction: column"><span style="font-size: 13px; font-weight: 700">Miłosz Krysiak</span><span style="font-size: 11.5px; opacity: .7">Rok 5 · Stomatologia</span></span>
+    </div>
+    <a class="navlink" href="#" style="display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 0 10px; border-radius: 10px; color: #EFE4C6; text-decoration: none; font-size: 13.5px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Pulpit</a>
+    <a class="navlink" href="#" style="display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 0 10px; border-radius: 10px; color: #EFE4C6; text-decoration: none; font-size: 13.5px; background: rgba(239,228,198,.08); box-shadow: inset 2px 0 0 #E9A53A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Moje przedmioty</a>
+    <a class="navlink" href="#" style="display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 0 10px; border-radius: 10px; color: #EFE4C6; text-decoration: none; font-size: 13.5px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg>Statystyki</a>
+    <a class="navlink" href="#" style="display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 0 10px; border-radius: 10px; color: #EFE4C6; text-decoration: none; font-size: 13.5px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>Osiągnięcia</a>
+    <a class="navlink" href="#" style="display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 0 10px; border-radius: 10px; color: #EFE4C6; text-decoration: none; font-size: 13.5px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Ustawienia</a>
+  </aside>
+
+  <!-- TREŚĆ -->
+  <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+
+    <!-- górny pasek -->
+    <header style="height: 64px; border-bottom: 1px solid #E6E0CF; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; box-sizing: border-box; background: #F7F3E8">
+      <nav aria-label="Okruszki" style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #56695B">
+        <a href="#" style="color: #56695B; text-decoration: none">Rok 5</a><span aria-hidden="true">›</span>
+        <a href="Hub.dc.html" style="color: #56695B; text-decoration: none">Periodontologia</a><span aria-hidden="true">›</span>
+        <span style="color: #173A2A; font-weight: 600">Podręcznik</span>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 10px">
+        <button type="button" style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 10px 0 14px; border-radius: 999px; border: 1px solid #CFDBD1; background: #FFFFFF; font: inherit; font-size: 13px; color: #56695B; cursor: pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Szukaj w aplikacji…<span style="font-size: 11px; border: 1px solid #CFDBD1; border-radius: 6px; padding: 2px 6px">⌘K</span></button>
+        <button type="button" aria-label="Powiadomienia" style="width: 38px; height: 38px; border-radius: 50%; border: 0; background: transparent; color: #173A2A; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></button>
+        <span style="width: 34px; height: 34px; border-radius: 50%; background: #2F5A33; color: #EFE4C6; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">MK</span>
+      </div>
+    </header>
+
+    <main style="width: 100%; max-width: 1160px; margin: 0 auto; padding: 32px 32px 80px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+
+      <!-- tytuł + przełącznik Pytania / Podręcznik -->
+      <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+        <h1 style="margin: 0; font-size: 28px; line-height: 32px; font-weight: 800; letter-spacing: -0.03em">Periodontologia</h1>
+        <nav aria-label="Część przedmiotu" style="display: flex; gap: 4px; padding: 4px; background: #F1ECDD; border-radius: 999px">
+          <a class="tab" href="Hub.dc.html" style="min-height: 36px; display: flex; align-items: center; gap: 8px; padding: 0 18px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: #4A6E52; text-decoration: none">Pytania</a>
+          <a href="#" aria-current="page" style="min-height: 36px; display: flex; align-items: center; gap: 8px; padding: 0 18px; border-radius: 999px; font-size: 13.5px; font-weight: 700; color: #173A2A; text-decoration: none; background: #FFFFFF; box-shadow: 0 1px 2px rgba(23,58,42,.12)"><span style="width: 6px; height: 6px; border-radius: 50%; background: #E9A53A"></span>Podręcznik</a>
+        </nav>
+      </div>
+
+      <!-- HERO: okładka + wyszukiwanie -->
+      <section aria-labelledby="hero-t" style="position: relative; background: #173A2A; color: #EFE4C6; border-radius: 24px; overflow: visible; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 0; min-height: 440px">
+        <div style="padding: 48px 48px 40px; display: flex; flex-direction: column; gap: 22px; position: relative; z-index: 2">
+          <div style="font-size: 11.5px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #D6D9BF">Podręcznik · Kurs na LDEK</div>
+          <h2 id="hero-t" style="margin: 0; font-size: 52px; line-height: 54px; font-weight: 800; letter-spacing: -0.035em; color: #F7F3E8">Całe przyzębie<br>w jednej książce.</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 26px; color: #D6D9BF; max-width: 520px">Szesnaście rozdziałów ułożonych pod LDEK. Pytasz o pojęcie, dostajesz krótkie hasło z ryciną, a stamtąd jeden klik do rozdziału.</p>
+
+          <!-- wyszukiwarka -->
+          <div style="position: relative; max-width: 560px">
+            <label for="q" style="position: absolute; left: -9999px">Szukaj w podręczniku</label>
+            <div style="display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 10px 0 20px; background: #F7F3E8; border-radius: 16px; color: #173A2A; box-shadow: 0 12px 32px rgba(0,0,0,.18)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="q" class="srch" type="search" value="{{q}}" onInput="{{onQ}}" placeholder="Czego szukasz? np. BOP, stadium III, Miller" autocomplete="off" style="flex: 1; min-width: 0; height: 44px; border: 0; background: transparent; font: inherit; font-size: 16px; color: #173A2A">
+              <span style="font-size: 11px; border: 1px solid #CFDBD1; border-radius: 6px; padding: 3px 7px; color: #56695B">/</span>
+            </div>
+            <sc-if value="{{showResults}}" hint-placeholder-val="{{ false }}">
+              <div role="listbox" aria-label="Wyniki" style="position: absolute; left: 0; right: 0; top: 68px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 24px 48px rgba(18,48,31,.28); padding: 8px; z-index: 20; color: #173A2A">
+                <sc-if value="{{hasTop}}" hint-placeholder-val="{{ true }}">
+                  <div style="padding: 14px 14px 16px; margin-bottom: 6px; border-radius: 12px; background: #F7F3E8; display: flex; gap: 16px; align-items: flex-start">
+                    <img src="/_blob/02538587c96096c7c8a55b4fe3ea66cd" alt="" style="width: 56px; height: 70px; object-fit: contain; flex: none">
+                    <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+                      <div style="font-size: 10.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #4A6E52">Hasło · {{top.where}}</div>
+                      <div style="font-size: 17px; font-weight: 800; letter-spacing: -0.01em">{{top.name}}</div>
+                      <div style="font-size: 13.5px; line-height: 20px; color: #4A6E52">{{top.card}}</div>
+                      <div style="display: flex; gap: 14px; font-size: 13px; font-weight: 700; margin-top: 2px"><a href="#">Otwórz hasło</a><a href="#">Czytaj w rozdziale</a></div>
+                    </div>
+                  </div>
+                </sc-if>
+                <sc-for list="{{rest}}" as="r" hint-placeholder-count="4">
+                  <a class="res" href="#" role="option" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 12px; border-radius: 10px; text-decoration: none; color: #173A2A">
+                    <span style="font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #56695B; width: 64px; flex: none">{{r.kind}}</span>
+                    <span style="flex: 1; min-width: 0; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.name}}</span>
+                    <span style="font-size: 12.5px; color: #56695B; flex: none">{{r.where}}</span>
+                  </a>
+                </sc-for>
+                <sc-if value="{{noResults}}" hint-placeholder-val="{{ false }}">
+                  <div style="padding: 14px; font-size: 14px; color: #4A6E52">Nie mamy jeszcze takiego hasła. Spróbuj krótszego słowa albo skrótu.</div>
+                </sc-if>
+              </div>
+            </sc-if>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; max-width: 600px">
+            <span style="font-size: 12.5px; color: #B9C09E; margin-right: 4px">Często szukane:</span>
+            <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+              <button class="chip" type="button" onClick="{{c.pick}}" style="min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(239,228,198,.28); background: transparent; color: #EFE4C6; font: inherit; font-size: 12.5px; cursor: pointer">{{c.label}}</button>
+            </sc-for>
+          </div>
+
+          <dl style="margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid rgba(239,228,198,.16); padding-top: 22px">
+            <div style="padding-right: 26px; margin-right: 26px; border-right: 1px solid rgba(239,228,198,.16)"><dt style="font-size: 12px; color: #B9C09E">rozdziałów</dt><dd style="margin: 2px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">16</dd></div>
+            <div style="padding-right: 26px; margin-right: 26px; border-right: 1px solid rgba(239,228,198,.16)"><dt style="font-size: 12px; color: #B9C09E">haseł</dt><dd style="margin: 2px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">528</dd></div>
+            <div style="padding-right: 26px; margin-right: 26px; border-right: 1px solid rgba(239,228,198,.16)"><dt style="font-size: 12px; color: #B9C09E">rycin</dt><dd style="margin: 2px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">356</dd></div>
+            <div style="padding-right: 26px; margin-right: 26px; border-right: 1px solid rgba(239,228,198,.16)"><dt style="font-size: 12px; color: #B9C09E">algorytmów</dt><dd style="margin: 2px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">18</dd></div>
+            <div><dt style="font-size: 12px; color: #B9C09E">lektury</dt><dd style="margin: 2px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">ok. 9 h</dd></div>
+          </dl>
+        </div>
+
+        <!-- okładka z ryciną -->
+        <div class="heroimg" aria-hidden="true" style="position: relative; display: flex; align-items: center; justify-content: center; padding: 40px 40px 40px 0; z-index: 1">
+          <div style="position: relative; width: 100%; max-width: 380px; aspect-ratio: 3 / 4; border: 1px solid rgba(239,228,198,.22); border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 22px 20px 20px; box-sizing: border-box">
+            <div style="position: absolute; inset: 7px; border: 1px solid rgba(239,228,198,.10); border-radius: 3px"></div>
+            <div style="font-size: 10px; letter-spacing: .3em; color: #B9C09E">PYTANIA · PODRĘCZNIK</div>
+            <div style="position: relative; width: 72%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(239,228,198,.22); display: flex; align-items: center; justify-content: center">
+              <span style="position: absolute; top: 14%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #E9A53A"></span>
+              <img src="/_blob/7ad7d3144927964fd58a9c8f7ad24d25" alt="" style="width: 66%; height: 66%; object-fit: contain; margin-top: 12%">
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+              <div style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #F7F3E8">Periodontologia</div>
+              <div style="font-size: 10px; letter-spacing: .3em; color: #B9C09E">STOMATOLOGIA KLINICZNA</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CZYTAJ DALEJ -->
+      <section aria-label="Czytaj dalej" style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 20px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+        <div style="width: 64px; height: 80px; border-radius: 10px; background: #F7F3E8; display: flex; align-items: center; justify-content: center; flex: none"><img src="/_blob/02538587c96096c7c8a55b4fe3ea66cd" alt="" style="height: 64px"></div>
+        <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #4A6E52"><span style="width: 7px; height: 7px; border-radius: 50%; background: #E9A53A"></span>Czytasz teraz · rozdział 04</div>
+          <div style="font-size: 19px; font-weight: 800; letter-spacing: -0.015em; line-height: 24px">Diagnostyka chorób przyzębia i tkanek wokół implantów</div>
+          <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+            <div aria-label="Sekcja 4 z 9" style="display: flex; gap: 3px; width: 240px">
+              <span style="flex: 1; height: 5px; border-radius: 3px; background: #2F5A33"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #2F5A33"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #2F5A33"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #9DB5A4"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #ECE6D6"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #ECE6D6"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #ECE6D6"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #ECE6D6"></span><span style="flex: 1; height: 5px; border-radius: 3px; background: #ECE6D6"></span>
+            </div>
+            <span style="font-size: 13px; color: #4A6E52">Sekcja 4 z 9 · Choroby martwicze przyzębia · zostało ok. 27 min</span>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
+          <a href="#" style="font-size: 13.5px; font-weight: 600; color: #2F5A33">12 kart do powtórki</a>
+          <a class="btn" href="#" style="min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 22px; border-radius: 14px; background: #173A2A; color: #F7F3E8; text-decoration: none; font-size: 14.5px; font-weight: 700">Czytaj dalej<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </section>
+
+      <!-- SPIS TREŚCI -->
+      <section aria-labelledby="toc-t" style="display: flex; flex-direction: column; gap: 18px; margin-top: 12px">
+        <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <h2 id="toc-t" style="margin: 0; font-size: 24px; line-height: 30px; font-weight: 800; letter-spacing: -0.02em">Spis treści</h2>
+            <p style="margin: 0; font-size: 14px; color: #4A6E52">Cztery części, szesnaście rozdziałów. Kropki pokazują, jak często temat wraca na LDEK.</p>
+          </div>
+          <div role="group" aria-label="Filtr rozdziałów" style="display: flex; gap: 6px; flex-wrap: wrap">
+            <sc-for list="{{filters}}" as="f" hint-placeholder-count="4">
+              <button class="pill" type="button" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}" style="{{f.style}}">{{f.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; overflow: hidden">
+          <sc-for list="{{parts}}" as="p" hint-placeholder-count="4">
+            <div class="toc" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); border-top: {{p.border}}">
+              <div style="padding: 26px 24px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #EEF0EA; background: #FDFBF6">
+                <div style="font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #56695B">Część {{p.roman}}</div>
+                <div style="font-size: 17px; font-weight: 800; letter-spacing: -0.01em; line-height: 22px">{{p.title}}</div>
+                <div style="font-size: 12.5px; color: #56695B">{{p.meta}}</div>
+              </div>
+              <ol style="list-style: none; margin: 0; padding: 8px 0">
+                <sc-for list="{{p.chapters}}" as="c" hint-placeholder-count="3">
+                  <li>
+                    <a class="row" href="#" style="display: grid; grid-template-columns: 56px minmax(0, 1fr) 150px 24px; align-items: center; gap: 16px; min-height: 72px; padding: 10px 24px; text-decoration: none; color: #173A2A">
+                      <span style="font-size: 30px; font-weight: 800; letter-spacing: -0.04em; color: {{c.numColor}}">{{c.num}}</span>
+                      <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+                        <span style="font-size: 15.5px; font-weight: 700; line-height: 21px">{{c.title}}</span>
+                        <span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: #56695B">
+                          <span>{{c.meta}}</span>
+                          <sc-if value="{{c.hasStatus}}" hint-placeholder-val="{{ false }}"><span style="{{c.statusStyle}}">{{c.status}}</span></sc-if>
+                        </span>
+                      </span>
+                      <span style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end">
+                        <span aria-label="{{c.weightLabel}}" style="display: flex; gap: 4px; align-items: center"><span style="font-size: 11px; color: #56695B; margin-right: 4px">LDEK</span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{c.d1}}"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{c.d2}}"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{c.d3}}"></span></span>
+                        <span aria-hidden="true" style="display: flex; gap: 2px; width: 120px">
+                          <sc-for list="{{c.bars}}" as="b" hint-placeholder-count="8"><span style="flex: 1; height: 4px; border-radius: 2px; background: {{b.c}}"></span></sc-for>
+                        </span>
+                      </span>
+                      <span class="rowgo" aria-hidden="true" style="opacity: 0; transform: translateX(-4px); transition: all .18s ease-out; color: #2F5A33"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </a>
+                  </li>
+                </sc-for>
+              </ol>
+            </div>
+          </sc-for>
+          <sc-if value="{{tocEmpty}}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 40px; text-align: center; font-size: 14px; color: #4A6E52">Nic tu jeszcze nie ma. Słabe miejsca pojawią się po pierwszych odpowiedziach w Pytaniach.</div>
+          </sc-if>
+        </div>
+      </section>
+
+      <!-- NARZĘDZIA PODRĘCZNIKA -->
+      <section aria-labelledby="tools-t" style="display: flex; flex-direction: column; gap: 18px; margin-top: 12px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h2 id="tools-t" style="margin: 0; font-size: 24px; line-height: 30px; font-weight: 800; letter-spacing: -0.02em">Wszystko z tej książki, na skróty</h2>
+          <p style="margin: 0; font-size: 14px; color: #4A6E52">Te same hasła, ryciny i karty, które są w rozdziałach. Inne wejście, ta sama treść.</p>
+        </div>
+        <div class="bento" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(196px, auto); gap: 16px">
+
+          <a class="tool" href="#" style="grid-row: span 2; background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: #173A2A; transition: border-color .18s ease-out; overflow: hidden">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start">
+              <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #56695B">Atlas haseł</span><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.04em; line-height: 44px">528</span></div>
+              <span style="font-size: 12.5px; color: #56695B; margin-top: 4px">A–Z</span>
+            </div>
+            <p style="margin: 0; font-size: 14px; line-height: 21px; color: #4A6E52">Krótko i do rzeczy. Szukasz „BOP”, dostajesz BOP z ryciną, progami i odsyłaczem do rozdziału.</p>
+            <div style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 170px"><img class="toolimg" src="/_blob/7f5a2cdea2474dd0bd0121928c17a733" alt="" style="height: 190px; transition: transform .3s ease-out"></div>
+            <div aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 4px">
+              <span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">A</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">B</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">C</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">D</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">E</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">G</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">H</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">I</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">K</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">L</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">M</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">N</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">P</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">R</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">S</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">T</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">W</span><span style="width: 26px; height: 26px; border-radius: 7px; background: #F1ECDD; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">Z</span>
+            </div>
+          </a>
+
+          <a class="tool" href="#" style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 22px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 12px; text-decoration: none; color: #173A2A; transition: border-color .18s ease-out">
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #56695B">Karty</span>
+              <span style="font-size: 32px; font-weight: 800; letter-spacing: -0.04em; line-height: 36px">664</span>
+              <span style="font-size: 13.5px; line-height: 20px; color: #4A6E52">Pytanie z przodu, hasło z tyłu. Wracają, zanim zapomnisz.</span>
+              <span style="margin-top: auto; font-size: 13px; font-weight: 700; color: #2F5A33">12 na dziś</span>
+            </div>
+            <img class="toolimg" src="/_blob/35f14d35ced1ae1bf9143ad2607f6284" alt="" style="width: 96px; align-self: center; transition: transform .3s ease-out">
+          </a>
+
+          <a class="tool" href="#" style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 22px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 12px; text-decoration: none; color: #173A2A; transition: border-color .18s ease-out">
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #56695B">Ryciny</span>
+              <span style="font-size: 32px; font-weight: 800; letter-spacing: -0.04em; line-height: 36px">356</span>
+              <span style="font-size: 13.5px; line-height: 20px; color: #4A6E52">Wszystkie ryciny i schematy w jednej galerii, z opisem i źródłem.</span>
+              <span style="margin-top: auto; font-size: 13px; font-weight: 700; color: #2F5A33">Przeglądaj</span>
+            </div>
+            <img class="toolimg" src="/_blob/02538587c96096c7c8a55b4fe3ea66cd" alt="" style="width: 80px; align-self: center; justify-self: center; transition: transform .3s ease-out">
+          </a>
+
+          <a class="tool" href="#" style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 22px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 12px; text-decoration: none; color: #173A2A; transition: border-color .18s ease-out">
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #56695B">Mapa</span>
+              <span style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 26px">Jak hasła łączą się ze sobą</span>
+              <span style="font-size: 13.5px; line-height: 20px; color: #4A6E52">Od zdrowego przyzębia do leczenia podtrzymującego, w jednym widoku.</span>
+              <span style="margin-top: auto; font-size: 13px; font-weight: 700; color: #2F5A33">Otwórz mapę</span>
+            </div>
+            <img class="toolimg" src="/_blob/eb0b43c02c79463a6358b986bd54eaec" alt="" style="width: 96px; align-self: center; transition: transform .3s ease-out">
+          </a>
+
+          <a class="tool" href="#" style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 22px 24px; display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 12px; text-decoration: none; color: #173A2A; transition: border-color .18s ease-out">
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #56695B">Algorytmy</span>
+              <span style="font-size: 32px; font-weight: 800; letter-spacing: -0.04em; line-height: 36px">18</span>
+              <span style="font-size: 13.5px; line-height: 20px; color: #4A6E52">Drzewa decyzji: od badania do stadium, stopnia i planu leczenia.</span>
+              <span style="margin-top: auto; font-size: 13px; font-weight: 700; color: #2F5A33">Zobacz wszystkie</span>
+            </div>
+            <svg aria-hidden="true" viewBox="0 0 96 120" style="width: 88px; align-self: center; justify-self: center" fill="none" stroke="#5E7F6A" stroke-width="1.5"><rect x="30" y="6" width="36" height="20" rx="5"/><path d="M48 26v14M24 40h48M24 40v12M72 40v12"/><rect x="6" y="52" width="36" height="20" rx="5"/><rect x="54" y="52" width="36" height="20" rx="5"/><path d="M24 72v12M72 72v12"/><rect x="6" y="84" width="36" height="20" rx="5"/><rect x="54" y="84" width="36" height="20" rx="5" fill="#E9A53A" fill-opacity=".0"/><circle cx="72" cy="94" r="3" fill="#E9A53A" stroke="none"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- NA DZIŚ -->
+      <section aria-labelledby="today-t" style="display: flex; flex-direction: column; gap: 18px; margin-top: 12px">
+        <h2 id="today-t" style="margin: 0; font-size: 24px; line-height: 30px; font-weight: 800; letter-spacing: -0.02em">Od czego zacząć dziś</h2>
+        <div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+          <div style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px">
+            <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 800">Najczęściej na LDEK</span><span style="font-size: 12.5px; color: #56695B">Hasła, które najczęściej wracają w pytaniach</span></div>
+            <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+              <li><a class="res" href="#" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A; font-size: 14px; font-weight: 600">Stadia zapalenia przyzębia I–IV<span style="font-size: 12px; color: #56695B; font-weight: 500">rozdz. 04</span></a></li>
+              <li><a class="res" href="#" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A; font-size: 14px; font-weight: 600">Stopnie zapalenia przyzębia A–C<span style="font-size: 12px; color: #56695B; font-weight: 500">rozdz. 04</span></a></li>
+              <li><a class="res" href="#" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A; font-size: 14px; font-weight: 600">Powiększenie dziąseł wywołane lekami<span style="font-size: 12px; color: #56695B; font-weight: 500">rozdz. 04</span></a></li>
+              <li><a class="res" href="#" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A; font-size: 14px; font-weight: 600">Ropień przyzębny<span style="font-size: 12px; color: #56695B; font-weight: 500">rozdz. 04</span></a></li>
+            </ol>
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid #E3E8DF; border-radius: 20px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px">
+            <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 800">Twoje słabe miejsca</span><span style="font-size: 12.5px; color: #56695B">Z Twoich odpowiedzi w Pytaniach</span></div>
+            <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+              <li><a class="res" href="#" style="display: flex; flex-direction: column; gap: 6px; justify-content: center; min-height: 52px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A"><span style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600">Modyfikatory stopnia: palenie i HbA1c<span style="font-size: 12px; color: #8F2F22; font-weight: 700">32%</span></span><span style="height: 4px; border-radius: 2px; background: #ECE6D6; display: flex"><span style="width: 32%; border-radius: 2px; background: #B4583F"></span></span></a></li>
+              <li><a class="res" href="#" style="display: flex; flex-direction: column; gap: 6px; justify-content: center; min-height: 52px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A"><span style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600">Zmiany endodontyczno-periodontalne<span style="font-size: 12px; color: #8F2F22; font-weight: 700">41%</span></span><span style="height: 4px; border-radius: 2px; background: #ECE6D6; display: flex"><span style="width: 41%; border-radius: 2px; background: #B4583F"></span></span></a></li>
+              <li><a class="res" href="#" style="display: flex; flex-direction: column; gap: 6px; justify-content: center; min-height: 52px; padding: 0 8px; margin: 0 -8px; border-radius: 10px; text-decoration: none; color: #173A2A"><span style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 600">Martwicze choroby przyzębia<span style="font-size: 12px; color: #8A5A12; font-weight: 700">48%</span></span><span style="height: 4px; border-radius: 2px; background: #ECE6D6; display: flex"><span style="width: 48%; border-radius: 2px; background: #9DB5A4"></span></span></a></li>
+            </ol>
+          </div>
+          <div style="background: #173A2A; color: #EFE4C6; border-radius: 20px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; position: relative; overflow: hidden">
+            <div style="display: flex; flex-direction: column; gap: 2px; position: relative; z-index: 1"><span style="font-size: 15px; font-weight: 800; color: #F7F3E8">Sprawdź się po lekturze</span><span style="font-size: 12.5px; color: #B9C09E">Pytania tylko z rozdziałów, które już masz za sobą</span></div>
+            <div style="font-size: 40px; font-weight: 800; letter-spacing: -0.04em; color: #F7F3E8; position: relative; z-index: 1">97<span style="font-size: 14px; font-weight: 600; color: #B9C09E; letter-spacing: 0; margin-left: 8px">pytań z rozdz. 01–04</span></div>
+            <a href="#" style="position: relative; z-index: 1; margin-top: auto; min-height: 44px; display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 0 18px; border-radius: 12px; background: #F7F3E8; color: #173A2A; text-decoration: none; font-size: 14px; font-weight: 700">Przejdź do Pytań<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <img src="/_blob/7ad7d3144927964fd58a9c8f7ad24d25" alt="" aria-hidden="true" style="position: absolute; right: -24px; bottom: -40px; height: 210px; opacity: .22">
+          </div>
+        </div>
+      </section>
+
+      <!-- ŹRÓDŁA -->
+      <details style="border-top: 1px solid #E3E8DF; padding-top: 18px; margin-top: 8px">
+        <summary style="cursor: pointer; font-size: 13px; font-weight: 600; color: #4A6E52; min-height: 32px">Źródła i wydanie</summary>
+        <p style="margin: 10px 0 0; font-size: 13px; line-height: 20px; color: #56695B; max-width: 720px">Lista książek, z których korzystają rozdziały. Ryciny spoza naszej pracowni mają pod spodem nazwę książki, z której pochodzą.</p>
+      </details>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { q: '', filter: 'all' };
+  }
+  renderVals() {
+    const self = this;
+    const q = this.state.q;
+    const filter = this.state.filter;
+    const index = [
+      { kind: 'Hasło', name: 'Wskaźnik krwawienia przy zgłębnikowaniu (BOP)', where: 'rozdz. 05', keys: 'bop krwawienie wskaznik', card: 'Odsetek miejsc krwawiących po delikatnym zgłębnikowaniu. Poniżej 10% to zdrowe przyzębie, 10–30% zapalenie zlokalizowane, powyżej 30% uogólnione.' },
+      { kind: 'Hasło', name: 'Stadia zapalenia przyzębia I–IV', where: 'rozdz. 04', keys: 'stadium stadia staging iii iv', card: 'Stadium mówi, jak bardzo choroba jest zaawansowana. Ustalasz je po najcięższym miejscu: utracie przyczepu, utracie kości i liczbie straconych zębów.' },
+      { kind: 'Hasło', name: 'Stopnie zapalenia przyzębia A–C', where: 'rozdz. 04', keys: 'stopien grading a b c', card: 'Stopień mówi, jak szybko choroba postępuje. Zaczynasz od B i szukasz dowodów, żeby przesunąć go w górę albo w dół.' },
+      { kind: 'Hasło', name: 'Recesja dziąsła: klasyfikacja Millera i Cairo', where: 'rozdz. 10', keys: 'miller cairo recesja', card: 'Cairo dzieli recesje na RT1–RT3 według utraty przyczepu międzyzębowego. Miller to starszy podział na klasy I–IV.' },
+      { kind: 'Hasło', name: 'Wskaźnik płytki aproksymalnej (API)', where: 'rozdz. 05', keys: 'api plytka wskaznik aproksymalny', card: 'Odsetek powierzchni stycznych z płytką. Poniżej 25% higiena optymalna.' },
+      { kind: 'Hasło', name: 'Wskaźnik dziąsłowy (GI) Löe i Silness', where: 'rozdz. 05', keys: 'gi dziaslowy loe silness', card: 'Ocena stanu zapalnego dziąsła w skali 0–3 na czterech powierzchniach zęba.' },
+      { kind: 'Hasło', name: 'Modyfikatory stopnia: palenie tytoniu i HbA1c', where: 'rozdz. 04', keys: 'palenie hba1c cukrzyca modyfikator', card: 'Palenie co najmniej 10 papierosów dziennie albo HbA1c od 7,0% przesuwa stopień na C.' },
+      { kind: 'Hasło', name: 'Ropień przyzębny', where: 'rozdz. 04', keys: 'ropien abscess', card: 'Ograniczone ropne zapalenie w kieszonce przyzębnej, z bólem, obrzękiem i ruchomością zęba.' },
+      { kind: 'Algorytm', name: 'Stadium ustalamy od najcięższego miejsca', where: 'rozdz. 04', keys: 'stadium algorytm', card: '' },
+      { kind: 'Algorytm', name: 'Leczenie furkacji według stopnia Hampa', where: 'rozdz. 09', keys: 'furkacja hamp', card: '' },
+      { kind: 'Rozdział', name: 'Kliniczne badanie periodontologiczne', where: '05', keys: 'badanie kliniczne sondowanie', card: '' },
+      { kind: 'Rozdział', name: 'Diagnostyka obrazowa w periodontologii', where: '06', keys: 'rtg obrazowa radiologia cbct', card: '' },
+      { kind: 'Rycina', name: 'Pomiar głębokości kieszonki i poziomu przyczepu', where: 'rozdz. 05', keys: 'kieszonka sondowanie cal pd przyczep', card: '' }
+    ];
+    const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
+    const nq = norm(q.trim());
+    const hits = nq ? index.filter((e) => norm(e.name + ' ' + e.keys).includes(nq)) : [];
+    const topHit = hits.find((h) => h.kind === 'Hasło');
+    const rest = hits.filter((h) => h !== topHit).slice(0, 5);
+
+    const chips = ['BOP', 'Stadium III', 'Miller', 'HbA1c', 'Furkacja'].map((label) => ({ label, pick: () => self.setState({ q: label }) }));
+
+    const filterDefs = [
+      { id: 'all', label: 'Wszystkie · 16' },
+      { id: 'ldek', label: 'Najczęściej na LDEK' },
+      { id: 'weak', label: 'Moje słabe' },
+      { id: 'unread', label: 'Nieprzeczytane' }
+    ];
+    const filters = filterDefs.map((f) => {
+      const on = f.id === filter;
+      return {
+        label: f.label,
+        pressed: on ? 'true' : 'false',
+        pick: () => self.setState({ filter: f.id }),
+        style: 'min-height: 38px; padding: 0 14px; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; ' + (on ? 'background: #173A2A; color: #F7F3E8; border: 1px solid #173A2A' : 'background: #FFFFFF; color: #4A6E52; border: 1px solid #CFDBD1')
+      };
+    });
+
+    // r = przeczytane sekcje, m = opanowanie w Pytaniach (0..1) po sekcjach
+    const raw = [
+      ['01', 'Podstawy anatomii i fizjologii przyzębia', 8, 24, 29, 1, 'read', [0.8, 0.7, 0.9, 0.6, 0.7, 0.8, 0.9, 0.7]],
+      ['02', 'Etiopatogeneza chorób przyzębia i okołowszczepowych', 9, 23, 38, 2, 'read', [0.7, 0.6, 0.5, 0.7, 0.6, 0.4, 0.7, 0.8, 0.6]],
+      ['03', 'Epidemiologia periodontologiczna', 8, 13, 32, 1, 'read', [0.6, 0.5, 0.7, 0.8, 0.6, 0.5, 0.6, 0.7]],
+      ['04', 'Diagnostyka chorób przyzębia i tkanek wokół implantów', 9, 27, 43, 3, 'now', [0.6, 0.4, 0.3, 0, 0, 0, 0, 0, 0]],
+      ['05', 'Kliniczne badanie periodontologiczne', 8, 21, 37, 3, '', [0, 0, 0, 0, 0, 0, 0, 0]],
+      ['06', 'Diagnostyka obrazowa w periodontologii', 7, 23, 25, 1, '', [0, 0, 0, 0, 0, 0, 0]],
+      ['07', 'Profilaktyka chorób przyzębia', 9, 35, 48, 1, '', [0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['08', 'Niechirurgiczne leczenie chorób przyzębia', 9, 43, 52, 3, '', [0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['09', 'Chirurgiczne leczenie chorób przyzębia', 10, 91, 77, 2, '', [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['10', 'Terapia śluzówkowo-dziąsłowa', 5, 0, 14, 3, '', [0, 0, 0, 0, 0]],
+      ['11', 'Podstawy współczesnej implantologii stomatologicznej', 8, 23, 46, 1, '', [0, 0, 0, 0, 0, 0, 0, 0]],
+      ['12', 'Lasery w leczeniu chorób przyzębia i tkanek okołowszczepowych', 5, 0, 11, 2, '', [0, 0, 0, 0, 0]],
+      ['13', 'Leczenie podtrzymujące', 9, 22, 41, 1, '', [0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['14', 'Rehabilitacja protetyczna pacjentów z chorobami przyzębia', 4, 0, 12, 3, '', [0, 0, 0, 0]],
+      ['15', 'Leczenie ortodontyczne u pacjentów z zapaleniem przyzębia', 3, 0, 7, 3, '', [0, 0, 0]],
+      ['16', 'Związek zapalenia przyzębia z chorobami ogólnymi', 7, 11, 30, 2, '', [0, 0, 0, 0, 0, 0, 0]]
+    ];
+    const barColor = (m) => (m >= 0.7 ? '#2F5A33' : m >= 0.5 ? '#9DB5A4' : m > 0 ? '#B4583F' : '#ECE6D6');
+    const avg = (xs) => { const s = xs.filter((x) => x > 0); return s.length ? s.reduce((a, b) => a + b, 0) / s.length : 1; };
+    const chapter = (c) => {
+      const [num, title, sec, fig, min, w, st, m] = c;
+      const meta = sec + ' sekcji' + (fig ? ' · ' + fig + ' rycin' : '') + ' · ' + min + ' min';
+      let status = '', statusStyle = '';
+      if (st === 'read') { status = 'Przeczytany'; statusStyle = 'font-size: 11.5px; font-weight: 700; color: #2F6B35; background: #E4ECE5; padding: 2px 8px; border-radius: 999px'; }
+      if (st === 'now') { status = 'Czytasz · 4 z 9'; statusStyle = 'font-size: 11.5px; font-weight: 700; color: #173A2A; background: #F1ECDD; padding: 2px 8px; border-radius: 999px; box-shadow: inset 2px 0 0 #E9A53A'; }
+      return {
+        num, title, meta, status, statusStyle, hasStatus: !!status,
+        numColor: st === 'now' ? '#173A2A' : '#9DB5A4',
+        weightLabel: 'Waga na LDEK: ' + w + ' z 3',
+        d1: '#2F5A33', d2: w >= 2 ? '#2F5A33' : '#DCE3DA', d3: w >= 3 ? '#2F5A33' : '#DCE3DA',
+        bars: m.map((x) => ({ c: barColor(x) })),
+        w, st, weak: avg(m) < 0.5
+      };
+    };
+    const all = raw.map(chapter);
+    const keep = (c) => filter === 'all' || (filter === 'ldek' && c.w >= 3) || (filter === 'weak' && c.weak) || (filter === 'unread' && c.st !== 'read');
+    const partDefs = [
+      { roman: 'I', title: 'Przyzębie zdrowe i chore', nums: ['01', '02', '03'] },
+      { roman: 'II', title: 'Rozpoznanie', nums: ['04', '05', '06'] },
+      { roman: 'III', title: 'Leczenie', nums: ['07', '08', '09', '10', '11', '12', '13'] },
+      { roman: 'IV', title: 'Pacjent złożony', nums: ['14', '15', '16'] }
+    ];
+    const parts = partDefs.map((p) => {
+      const chs = all.filter((c) => p.nums.includes(c.num));
+      const mins = chs.reduce((a, c) => a + Number(c.meta.split(' · ').pop().replace(' min', '')), 0);
+      return { roman: p.roman, title: p.title, meta: chs.length + ' rozdz. · ok. ' + Math.round(mins / 60 * 10) / 10 + ' h', chapters: chs.filter(keep) };
+    }).filter((p) => p.chapters.length > 0).map((p, i) => ({ ...p, border: i === 0 ? '0' : '1px solid #EEF0EA' }));
+
+    return {
+      q,
+      onQ: (e) => self.setState({ q: e.target.value }),
+      showResults: nq.length > 0,
+      hasTop: !!topHit,
+      top: topHit || { name: '', where: '', card: '' },
+      rest,
+      noResults: nq.length > 0 && hits.length === 0,
+      chips,
+      filters,
+      parts,
+      tocEmpty: parts.length === 0
+    };
+  }
+}
+</script>
+</body>
+</html>

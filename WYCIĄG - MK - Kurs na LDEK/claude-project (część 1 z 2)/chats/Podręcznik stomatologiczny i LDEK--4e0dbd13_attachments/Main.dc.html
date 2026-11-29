@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Czytnik rozdziału · Kliniczne badanie periodontologiczne</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;display=swap">
+<style>
+body{margin:0;background:#002A27}
+a{color:#D9B45B}a:hover{color:#E8E0D0}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="min-height: 2300px; background: #002A27; color: #E8E0D0; font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; display: flex; flex-wrap: wrap; align-items: stretch;">
+
+  <nav aria-label="Menu główne" style="flex: 1 1 220px; max-width: 240px; background: #051615; border-right: 1px solid #1E4541; padding: 20px 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px;">
+    <div style="font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; color: #E8E0D0;">Kurs na <span style="color: #D9B45B;">LDEK</span></div>
+    <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px;">
+      <a href="#" style="text-decoration: none; color: #A6B9AB; padding: 10px 12px; border-radius: 10px;">Pulpit</a>
+      <a href="#" style="text-decoration: none; color: #E8E0D0; padding: 10px 12px; border-radius: 10px; background: #163B39;">Moje przedmioty</a>
+      <a href="#" style="text-decoration: none; color: #A6B9AB; padding: 10px 12px; border-radius: 10px;">Statystyki</a>
+      <a href="#" style="text-decoration: none; color: #A6B9AB; padding: 10px 12px; border-radius: 10px;">Ustawienia</a>
+    </div>
+  </nav>
+
+  <div style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column;">
+
+    <header style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 14px 32px; border-bottom: 1px solid #1E4541; background: #051615;">
+      <div style="font-size: 13px; color: #A6B9AB;"><a href="#" style="text-decoration: none;">LDEK</a> · <a href="#" style="text-decoration: none;">Periodontologia</a> · Podręcznik</div>
+      <label style="display: flex; align-items: center; gap: 8px; background: #0A2322; border: 1px solid #1E4541; border-radius: 999px; padding: 8px 14px; min-width: 280px; font-size: 13px; color: #A6B9AB;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input type="search" placeholder="Szukaj hasła lub sekcji, np. CAL" style="background: transparent; border: none; outline: none; color: #E8E0D0; font-size: 13px; flex: 1;">
+        <span style="border: 1px solid #1E4541; border-radius: 6px; padding: 1px 6px; font-size: 11px;">Ctrl K</span>
+      </label>
+    </header>
+
+    <div style="padding: 24px 32px 0 32px;">
+      <h1 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 38px;">Periodontologia</h1>
+      <div role="tablist" aria-label="Sekcje przedmiotu" style="display: flex; gap: 4px; margin-top: 16px; border-bottom: 1px solid #1E4541; flex-wrap: wrap;">
+        <button role="tab" aria-selected="true" style="background: none; border: none; border-bottom: 2px solid #C9A84C; color: #E8E0D0; font-size: 14px; font-weight: 600; padding: 10px 14px; cursor: pointer;">Podręcznik</button>
+        <button role="tab" aria-selected="false" style="background: none; border: none; color: #A6B9AB; font-size: 14px; padding: 10px 14px; cursor: pointer;">Karty do nauki</button>
+        <button role="tab" aria-selected="false" style="background: none; border: none; color: #A6B9AB; font-size: 14px; padding: 10px 14px; cursor: pointer;">Mapa i atlas</button>
+        <button role="tab" aria-selected="false" style="background: none; border: none; color: #A6B9AB; font-size: 14px; padding: 10px 14px; cursor: pointer;">Testy</button>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; padding: 24px 32px 64px 32px; align-items: flex-start;">
+
+      <aside aria-label="Sekcje rozdziału" style="flex: 1 1 220px; max-width: 250px; display: flex; flex-direction: column; gap: 12px;">
+        <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">ROZDZIAŁ 5 · SEKCJE</div>
+        <sc-for list="{{toc}}" as="s" hint-placeholder-count="7">
+          <a href="#" style="{{s.style}}">
+            <span style="{{s.dotStyle}}"></span>
+            <span style="flex: 1;">{{s.title}}</span>
+          </a>
+        </sc-for>
+        <div style="margin-top: 12px; border: 1px solid #1E4541; border-radius: 14px; padding: 16px; background: #0A2322; display: flex; flex-direction: column; gap: 8px;">
+          <div style="font-size: 13px; color: #A6B9AB;">Postęp rozdziału</div>
+          <div style="height: 6px; border-radius: 999px; background: #163B39;"><div style="width: 43%; height: 6px; border-radius: 999px; background: #C9A84C;"></div></div>
+          <div style="font-size: 13px; color: #E8E0D0;">3 z 7 sekcji · test zamykający czeka</div>
+        </div>
+      </aside>
+
+      <article style="flex: 999 1 560px; min-width: 0; max-width: 760px; display: flex; flex-direction: column; gap: 24px;">
+
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">KURS NA LDEK · PERIODONTOLOGIA · ROZDZIAŁ 5</div>
+          <h2 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 48px;">Kliniczne badanie periodontologiczne</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: #A6B9AB;">
+            <span style="border: 1px solid #1E4541; border-radius: 999px; padding: 4px 10px;">ok. 22 min</span>
+            <span style="border: 1px solid #1E4541; border-radius: 999px; padding: 4px 10px; display: flex; gap: 6px; align-items: center;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #C9A84C;"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #C9A84C;"></span><span style="width: 10px; height: 10px; border-radius: 50%; border: 1px solid #C9A84C; box-sizing: border-box;"></span> waga na LDEK</span>
+            <span style="border: 1px solid #1E4541; border-radius: 999px; padding: 4px 10px;">Górska, rozdz. 5, s. 53–66</span>
+          </div>
+          <div role="radiogroup" aria-label="Tryb czytania" style="display: flex; gap: 4px; background: #0A2322; border: 1px solid #1E4541; border-radius: 999px; padding: 4px; width: fit-content; margin-top: 4px;">
+            <button role="radio" aria-checked="{{pelny}}" onClick="{{setPelny}}" style="{{pelnyBtn}}">Pełny tekst</button>
+            <button role="radio" aria-checked="{{esencja}}" onClick="{{setEsencja}}" style="{{esencjaBtn}}">Tylko esencja</button>
+          </div>
+        </div>
+
+        <section aria-labelledby="pre-h" style="border: 1px solid #1E4541; border-radius: 14px; background: #163B39; padding: 20px 24px; display: flex; flex-direction: column; gap: 10px;">
+          <h3 id="pre-h" style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 19px; line-height: 26px;">Zanim zaczniesz: trzy pytania</h3>
+          <p style="margin: 0; font-size: 14px; line-height: 22px; color: #A6B9AB;">Odpowiedz, zanim przeczytasz. Zgadywanie też pomaga: lepiej zapamiętasz to, co przeczytasz za chwilę. Wrócimy do tych pytań na końcu rozdziału.</p>
+          <ol style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 24px; display: flex; flex-direction: column; gap: 4px;">
+            <li>Od jakiego punktu mierzysz utratę przyczepu: od brzegu dziąsła czy od CEJ?</li>
+            <li>Co znaczy kod 3 w badaniu przesiewowym CPITN?</li>
+            <li>Dlaczego BoP mówi o rozległości zapalenia, a nie o jego nasileniu?</li>
+          </ol>
+          <div style="font-size: 13px; color: #7FD6B4;">Odpowiedziano: 3 z 3</div>
+        </section>
+
+        <section aria-labelledby="sec-pomiary" style="display: flex; flex-direction: column; gap: 18px;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span style="width: 10px; height: 10px; border-radius: 50%; background: #C9A84C; flex: none;" aria-label="Bardzo ważne"></span>
+            <h3 id="sec-pomiary" style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 30px;">§4. PD, CAL i recesja: trzy pomiary, jeden punkt odniesienia</h3>
+          </div>
+
+          <div style="border: 1px solid #1E4541; border-left: 5px solid #C9A84C; border-radius: 10px; background: #2A3A27; padding: 16px 20px;">
+            <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">ZAPAMIĘTAJ</div>
+            <p style="margin: 6px 0 0 0; font-size: 16px; line-height: 26px;">CEJ się nie rusza, brzeg dziąsła tak. Dlatego <strong>CAL</strong> pokazuje rzeczywistą utratę przyczepu, a <strong>PD</strong> tylko głębokość kieszonki. Różnica między nimi to <strong>recesja</strong>.</p>
+          </div>
+
+          <sc-if value="{{pelny}}" hint-placeholder-val="{{ true }}">
+            <p style="margin: 0; font-size: 16px; line-height: 26px;">Przy badaniu przyzębia mierzysz sondą trzy odległości. Wszystkie kończą się w tym samym miejscu, na dnie kieszonki, ale zaczynają się w dwóch różnych punktach. <button onClick="{{showPd}}" style="background: none; border: none; padding: 0; color: #D9B45B; font-size: 16px; font-weight: 600; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 4px; cursor: pointer;">Głębokość sondowania (PD)</button> liczysz od brzegu dziąsła, który przesuwa się przy obrzęku albo recesji. <button onClick="{{showCal}}" style="background: none; border: none; padding: 0; color: #D9B45B; font-size: 16px; font-weight: 600; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 4px; cursor: pointer;">Kliniczną utratę przyczepu (CAL)</button> liczysz od połączenia szkliwno-cementowego, które jest stałe (s. 57).</p>
+          </sc-if>
+
+          <figure style="margin: 0; background: #FFFFFF; border-radius: 14px; padding: 20px 24px 16px 24px; display: flex; flex-direction: column; gap: 10px;">
+            <svg viewBox="0 0 640 380" role="img" aria-label="Schemat pomiaru PD, CAL i recesji na przekroju zęba" style="width: 100%; height: auto;">
+              <path d="M150 30 Q150 14 166 14 L238 14 Q254 14 254 30 L254 110 L150 110 Z" fill="#FFFFFF" stroke="#002A27" stroke-width="2"></path>
+              <path d="M150 110 L254 110 L246 250 Q232 352 202 362 Q172 352 158 250 Z" fill="#F4F0E8" stroke="#002A27" stroke-width="2"></path>
+              <path d="M262 160 Q276 150 300 150 L330 150 L330 370 L262 370 L262 300 Z" fill="#C9A84C" fill-opacity="0.36" stroke="#8A6A1C" stroke-width="1.5"></path>
+              <path d="M258 290 L330 290 L330 370 L250 370 Z" fill="#E8E0D0" stroke="#367368" stroke-width="1.5"></path>
+              <line x1="254" y1="160" x2="254" y2="285" stroke="#8A6A1C" stroke-width="3"></line>
+              <line x1="120" y1="110" x2="560" y2="110" stroke="#367368" stroke-width="1.5" stroke-dasharray="5 5"></line>
+              <line x1="262" y1="160" x2="560" y2="160" stroke="#367368" stroke-width="1" stroke-dasharray="2 4"></line>
+              <line x1="254" y1="285" x2="560" y2="285" stroke="#367368" stroke-width="1" stroke-dasharray="2 4"></line>
+              <text x="24" y="114" font-family="DM Sans, sans-serif" font-size="15" fill="#002A27">CEJ</text>
+              <text x="342" y="196" font-family="DM Sans, sans-serif" font-size="14" fill="#367368">dziąsło</text>
+              <text x="342" y="334" font-family="DM Sans, sans-serif" font-size="14" fill="#367368">kość wyrostka</text>
+              <text x="160" y="72" font-family="DM Sans, sans-serif" font-size="14" fill="#647E75">korona</text>
+              <path d="M450 160 L450 285" stroke="#002A27" stroke-width="2"></path>
+              <path d="M444 160 L456 160 M444 285 L456 285" stroke="#002A27" stroke-width="2"></path>
+              <text x="440" y="228" text-anchor="end" font-family="DM Sans, sans-serif" font-size="15" font-weight="600" fill="#002A27">PD 5 mm</text>
+              <path d="M520 110 L520 285" stroke="#002A27" stroke-width="2"></path>
+              <path d="M514 110 L526 110 M514 285 L526 285" stroke="#002A27" stroke-width="2"></path>
+              <text x="530" y="204" font-family="DM Sans, sans-serif" font-size="15" font-weight="600" fill="#002A27">CAL</text>
+              <text x="530" y="222" font-family="DM Sans, sans-serif" font-size="15" font-weight="600" fill="#002A27">7 mm</text>
+              <path d="M590 110 L590 160" stroke="#8A6A1C" stroke-width="2"></path>
+              <path d="M584 110 L596 110 M584 160 L596 160" stroke="#8A6A1C" stroke-width="2"></path>
+              <text x="560" y="96" font-family="DM Sans, sans-serif" font-size="14" font-weight="600" fill="#8A6A1C">recesja 2 mm</text>
+              <text x="342" y="156" font-family="DM Sans, sans-serif" font-size="13" fill="#647E75">brzeg dziąsła</text>
+              <text x="342" y="281" font-family="DM Sans, sans-serif" font-size="13" fill="#647E75">dno kieszonki</text>
+            </svg>
+            <figcaption style="font-size: 14px; line-height: 20px; color: #647E75;">Wszystkie trzy pomiary kończą się na dnie kieszonki. Recesja = CAL − PD, tutaj 7 − 5 = 2 mm. Schemat poglądowy, nie w skali.</figcaption>
+          </figure>
+
+          <sc-if value="{{pelny}}" hint-placeholder-val="{{ true }}">
+            <div style="border: 1px solid #1E4541; border-left: 5px solid #367368; border-radius: 10px; background: #0A2322; padding: 16px 20px;">
+              <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #A6B9AB;">ŁAŃCUCH</div>
+              <p style="margin: 6px 0 0 0; font-size: 16px; line-height: 28px;">Przyczep cofa się dowierzchołkowo → dno kieszonki schodzi → CAL rośnie. Jeśli brzeg dziąsła schodzi razem z nim → <button onClick="{{showRec}}" style="background: none; border: none; padding: 0; color: #D9B45B; font-size: 16px; font-weight: 600; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 4px; cursor: pointer;">recesja</button> rośnie, a PD może się w ogóle nie zmienić. Dlatego sama PD nie wystarcza do oceny, ile przyczepu pacjent stracił.</p>
+            </div>
+          </sc-if>
+
+          <div style="border: 1px solid #1E4541; border-radius: 10px; overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 15px; line-height: 22px; font-variant-numeric: tabular-nums;">
+              <thead>
+                <tr style="background: #002A27; text-align: left;">
+                  <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid #1E4541; font-weight: 600;">Pomiar</th>
+                  <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid #1E4541; font-weight: 600;">Od</th>
+                  <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid #1E4541; font-weight: 600;">Do</th>
+                  <th scope="col" style="padding: 12px 16px; border-bottom: 1px solid #1E4541; font-weight: 600;">Liczby do zapamiętania</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="background: #0A2322;"><td style="padding: 12px 16px; font-weight: 600;">PD</td><td style="padding: 12px 16px;">brzeg dziąsła</td><td style="padding: 12px 16px;">dno kieszonki</td><td style="padding: 12px 16px;">do 3 mm zdrowo; powyżej 5 mm do periodontologa (s. 56)</td></tr>
+                <tr style="background: #163B39;"><td style="padding: 12px 16px; font-weight: 600;">CAL</td><td style="padding: 12px 16px;">CEJ</td><td style="padding: 12px 16px;">dno kieszonki</td><td style="padding: 12px 16px;">miara rzeczywistej utraty przyczepu (s. 57, 62)</td></tr>
+                <tr style="background: #0A2322;"><td style="padding: 12px 16px; font-weight: 600;">Recesja</td><td style="padding: 12px 16px;">CEJ</td><td style="padding: 12px 16px;">brzeg dziąsła</td><td style="padding: 12px 16px;">recesja = CAL − PD (s. 57)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="border: 1px solid #1E4541; border-left: 5px solid #F19A90; border-radius: 10px; background: #0A2322; padding: 16px 20px;">
+            <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #F19A90;">PUŁAPKA</div>
+            <p style="margin: 6px 0 0 0; font-size: 16px; line-height: 26px;">Gdy brzeg dziąsła leży nad CEJ (np. przy przeroście dziąsła), CAL jest <strong>mniejszy</strong> od PD. Zdanie „CAL jest zawsze większy od PD” jest fałszywe.</p>
+          </div>
+
+          <sc-if value="{{pelny}}" hint-placeholder-val="{{ true }}">
+            <div style="border: 1px dashed #A6B9AB; border-radius: 10px; padding: 12px 16px;">
+              <button onClick="{{toggleWyt}}" aria-expanded="{{wytOpen}}" style="background: none; border: none; padding: 0; color: #E8E0D0; font-size: 14px; font-weight: 600; cursor: pointer; display: flex; gap: 8px; align-items: center;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"></path></svg>
+                Wytłumacz mi prościej
+              </button>
+              <sc-if value="{{wytOpen}}" hint-placeholder-val="{{ false }}">
+                <p style="margin: 10px 0 0 0; font-size: 15px; line-height: 24px; color: #E8E0D0;">Wyobraź sobie słup przy brzegu jeziora. CEJ to farba namalowana na słupie, zawsze na tej samej wysokości. Brzeg dziąsła to poziom wody: raz wyżej, raz niżej. Jeśli mierzysz od wody, wynik zmienia się z pogodą. Jeśli od farby, widzisz, ile naprawdę wypłukało piasku spod słupa.</p>
+              </sc-if>
+            </div>
+          </sc-if>
+
+          <section aria-labelledby="q-h" style="border: 1px solid #1E4541; border-radius: 14px; background: #163B39; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px;">
+            <div id="q-h" style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">SPRAWDŹ SIĘ</div>
+            <p style="margin: 0; font-size: 16px; line-height: 26px; font-weight: 500;">Ile wynosi wysokość recesji dziąsła na powierzchni przedsionkowej, jeżeli głębokość kieszonki (PD) wynosi 5 mm, a utrata przyczepu łącznotkankowego (CAL) 7 mm?</p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <sc-for list="{{options}}" as="o" hint-placeholder-count="5">
+                <button onClick="{{o.pick}}" style="{{o.style}}"><span style="font-weight: 600; width: 20px;">{{o.letter}}</span><span>{{o.text}}</span></button>
+              </sc-for>
+            </div>
+            <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+              <div style="border-top: 1px solid #1E4541; padding-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+                <div style="{{verdictStyle}}">{{verdict}}</div>
+                <p style="margin: 0; font-size: 15px; line-height: 24px;"><strong>Zasada:</strong> recesja = CAL − PD. CAL 7 mm obejmuje kieszonkę i recesję, więc po odjęciu PD 5 mm zostają 2 mm.</p>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px;">
+                  <a href="#" style="text-decoration: none; background: #C9A84C; color: #241A05; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 10px;">Dalej: §5 Furkacje i ruchomość</a>
+                  <a href="#" style="text-decoration: none; border: 1px solid #1E4541; color: #E8E0D0; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 10px;">Dodaj 2 karty CAL do powtórek</a>
+                </div>
+              </div>
+            </sc-if>
+          </section>
+
+          <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: #A6B9AB; border-top: 1px solid #1E4541; padding-top: 12px;">
+            <span>Zaznacz fragment tekstu: zakreśl, dodaj notatkę albo zrób z niego kartę.</span>
+            <a href="#" style="text-decoration: none;">Zgłoś zastrzeżenie do tej sekcji</a>
+          </div>
+        </section>
+      </article>
+
+      <aside aria-label="Panel kontekstu" style="flex: 1 1 300px; max-width: 340px; display: flex; flex-direction: column; gap: 16px;">
+        <div style="border: 1px solid #1E4541; border-radius: 14px; background: #0A2322; padding: 20px; display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">HASŁO</div>
+          <div style="display: flex; gap: 8px; align-items: flex-start;">
+            <span style="width: 10px; height: 10px; border-radius: 50%; background: #C9A84C; margin-top: 9px; flex: none;" aria-label="Bardzo ważne"></span>
+            <h3 style="margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 19px; line-height: 26px;">{{term.name}}</h3>
+          </div>
+          <p style="margin: 0; font-size: 15px; line-height: 24px;">{{term.summary}}</p>
+          <div style="font-size: 13px; color: #A6B9AB;">Także: {{term.aliases}} · s. {{term.pages}}</div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <a href="#" style="text-decoration: none; border: 1px solid #1E4541; border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 600; color: #E8E0D0;">Karty ({{term.karty}})</a>
+            <a href="#" style="text-decoration: none; border: 1px solid #1E4541; border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 600; color: #E8E0D0;">Pytania ({{term.pytania}})</a>
+            <a href="#" style="text-decoration: none; font-size: 14px; padding: 8px 4px;">Pełne hasło</a>
+          </div>
+        </div>
+
+        <div style="border: 1px solid #1E4541; border-radius: 14px; background: #0A2322; padding: 20px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">TWOJE SŁABE MIEJSCA</div>
+          <p style="margin: 0; font-size: 14px; line-height: 22px; color: #A6B9AB;">Z Twoich testów. Znacznik znika, gdy odpowiesz poprawnie.</p>
+          <div style="display: flex; justify-content: space-between; gap: 8px; font-size: 14px;"><span>BoP</span><span style="color: #F19A90;">2 błędy</span></div>
+          <div style="display: flex; justify-content: space-between; gap: 8px; font-size: 14px;"><span>Kody CPITN i PSR</span><span style="color: #EED9A0;">niska pewność</span></div>
+        </div>
+
+        <div style="border: 1px solid #1E4541; border-radius: 14px; background: #0A2322; padding: 20px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .18em; color: #D9B45B;">ZAPYTAJ PODRĘCZNIK</div>
+          <p style="margin: 0; font-size: 14px; line-height: 22px; color: #A6B9AB;">Odpowiada tylko z rozdziałów Kursu na LDEK, z linkiem do sekcji. Najpierw zada Ci pytanie.</p>
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A6B9AB;">Twoje pytanie
+            <input type="text" placeholder="Np. czym różni się kieszonka od szczeliny?" style="background: #002A27; border: 1px solid #1E4541; border-radius: 10px; padding: 10px 12px; color: #E8E0D0; font-size: 14px;">
+          </label>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { mode: 'pelny', term: 'cal', picked: null, wyt: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const terms = {
+      pd: { name: 'Głębokość sondowania PD', summary: 'PD to odległość od brzegu dziąsła do dna kieszonki. Do 3 mm przyzębie jest zdrowe, powyżej 5 mm pacjent powinien trafić do periodontologa.', aliases: 'PPD, probing depth, głębokość kieszonki', pages: '56, 62–64', karty: 1, pytania: 6 },
+      cal: { name: 'Kliniczna utrata przyczepu CAL', summary: 'CAL to odległość od połączenia szkliwno-cementowego (CEJ) do dna kieszonki. Punkt startu jest stały, więc CAL pokazuje rzeczywistą utratę przyczepu niezależnie od tego, gdzie akurat leży brzeg dziąsła.', aliases: 'clinical attachment loss, utrata przyczepu łącznotkankowego', pages: '57, 62', karty: 2, pytania: 10 },
+      rec: { name: 'Recesja dziąsła', summary: 'Recesja to dowierzchołkowe przesunięcie brzegu dziąsła z utratą przyczepu: CEJ staje się widoczne. Jej wysokość to CAL − PD.', aliases: 'recesja dziąsłowa, gingival recession, obnażenie korzenia', pages: '57', karty: 1, pytania: 9 }
+    };
+    const pill = (on) => on
+      ? 'background: #C9A84C; color: #241A05; border: none; border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 600; cursor: pointer;'
+      : 'background: transparent; color: #A6B9AB; border: none; border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 600; cursor: pointer;';
+    const tocData = [
+      ['Zdrowe przyzębie i czynniki ryzyka', 'done'],
+      ['Badania przesiewowe: CPITN i PSR', 'done'],
+      ['Wskaźniki płytki i krwawienia', 'done'],
+      ['PD, CAL i recesja', 'current'],
+      ['Furkacje i ruchomość zębów', 'todo'],
+      ['Recesje według Cairo', 'todo'],
+      ['Kość na zdjęciu: BL/wiek', 'todo']
+    ];
+    const toc = tocData.map(([title, st], i) => ({
+      title: (i + 1) + '. ' + title,
+      style: 'text-decoration: none; display: flex; gap: 10px; align-items: center; font-size: 14px; line-height: 20px; padding: 8px 10px; border-radius: 10px; ' + (st === 'current' ? 'background: #163B39; color: #E8E0D0; font-weight: 600;' : 'color: #A6B9AB;'),
+      dotStyle: 'width: 8px; height: 8px; border-radius: 50%; flex: none; ' + (st === 'done' ? 'background: #7FD6B4;' : st === 'current' ? 'background: #C9A84C;' : 'border: 1px solid #A6B9AB; box-sizing: border-box;')
+    }));
+    const opts = [['A', 'przy takich pomiarach nie występuje recesja dziąseł'], ['B', '1 mm'], ['C', '2 mm'], ['D', '7 mm'], ['E', '12 mm']];
+    const correct = 'C';
+    const options = opts.map(([letter, text]) => {
+      let look = 'border: 1px solid #1E4541; background: #0A2322; color: #E8E0D0;';
+      if (s.picked) {
+        if (letter === correct) look = 'border: 1px solid #7FD6B4; background: #0A2322; color: #E8E0D0;';
+        else if (letter === s.picked) look = 'border: 1px solid #F19A90; background: #0A2322; color: #E8E0D0;';
+        else look = 'border: 1px solid #1E4541; background: #0A2322; color: #A6B9AB;';
+      }
+      return { letter, text, style: 'display: flex; gap: 12px; align-items: center; text-align: left; width: 100%; border-radius: 10px; padding: 12px 14px; font-size: 15px; cursor: pointer; ' + look, pick: () => this.setState({ picked: letter }) };
+    });
+    const ok = s.picked === correct;
+    return {
+      pelny: s.mode === 'pelny',
+      esencja: s.mode === 'esencja',
+      pelnyBtn: pill(s.mode === 'pelny'),
+      esencjaBtn: pill(s.mode === 'esencja'),
+      setPelny: () => this.setState({ mode: 'pelny' }),
+      setEsencja: () => this.setState({ mode: 'esencja' }),
+      term: terms[s.term],
+      showPd: () => this.setState({ term: 'pd' }),
+      showCal: () => this.setState({ term: 'cal' }),
+      showRec: () => this.setState({ term: 'rec' }),
+      toc,
+      options,
+      answered: !!s.picked,
+      verdict: ok ? 'Poprawnie' : 'Błąd. Poprawna odpowiedź: C',
+      verdictStyle: 'font-size: 15px; font-weight: 700; color: ' + (ok ? '#7FD6B4' : '#F19A90') + ';',
+      wytOpen: s.wyt,
+      toggleWyt: () => this.setState({ wyt: !s.wyt })
+    };
+  }
+}
+</script>
+</body>
+</html>

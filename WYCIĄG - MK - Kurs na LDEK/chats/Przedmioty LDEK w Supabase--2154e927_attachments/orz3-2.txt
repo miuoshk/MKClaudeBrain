@@ -1,0 +1,283 @@
+ID: CEM-ORZ1-053
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: e
+ZASADA: W KRUS zasiłek chorobowy trwa do 180 dni, a przy rokowaniu odzyskania zdolności do pracy przedłuża się o dalsze maksymalnie 360 dni.
+WYJAŚNIENIE:
+Rolnik po 180 dniach zasiłku jest nadal niezdolny do pracy, ale rokuje poprawę. Art. 14 ust. 3 ustawy o ubezpieczeniu społecznym rolników przedłuża wtedy zasiłek chorobowy na okres niezbędny do przywrócenia zdolności do pracy, **nie dłużej niż o dalsze 360 dni**.
+
+W KRUS funkcję świadczenia rehabilitacyjnego pełni przedłużony zasiłek chorobowy. Za okres niezdolności trwającej dłużej niż 180 dni zasiłek wypłaca się na podstawie orzeczenia lekarza rzeczoznawcy KRUS, a nie samego zaświadczenia lekarskiego.
+PIVOT: c | 180 dni to podstawowy okres zasiłkowy, nie limit przedłużenia
+DLACZEGO-NIE:
+a: 60 dni nie jest limitem przedłużenia; art. 14 ust. 3 przewiduje dalsze 360 dni.
+b: 120 dni nie ma oparcia w ustawie o ubezpieczeniu społecznym rolników; przedłużenie sięga 360 dni.
+c: 180 dni to podstawowy okres zasiłkowy z art. 14 ust. 2, a nie maksymalne przedłużenie.
+d: 240 dni nie jest limitem przedłużenia; przepis mówi o dalszych 360 dniach.
+PUŁAPKA: Przenoszenie schematu z ustawy zasiłkowej (182 dni zasiłku, potem świadczenie rehabilitacyjne do 12 miesięcy) na KRUS, gdzie przedłuża się sam zasiłek chorobowy.
+KONTRAST:
+| Cecha | Ubezpieczenie chorobowe w ZUS | Ubezpieczenie rolników w KRUS |
+|---|---|---|
+| Podstawowy okres zasiłkowy | 182 dni (270 dni przy gruźlicy i w ciąży) | 180 dni |
+| Dalsza niezdolność z dobrym rokowaniem | świadczenie rehabilitacyjne do 12 miesięcy | przedłużenie zasiłku chorobowego o maks. 360 dni |
+PROJEKT:
+dowód: [krus__2023 art. 14 ust. 3] „a w wyniku dalszego leczenia i rehabilitacji rokuje odzyskanie zdolności do pracy, zasiłek chorobowy przedłuża się na okres niezbędny do przywrócenia zdolności do pracy, jednak nie dłużej niż o dalsze 360 dni”
+dowód: [krus__2023 art. 14 ust. 2] „Zasiłek chorobowy przysługuje za okres czasowej niezdolności do pracy, jednak nie dłużej niż przez 180 dni”
+dowód: [zasilkowa__2023 art. 18 ust. 2] „Świadczenie rehabilitacyjne przysługuje przez okres niezbędny do przywrócenia zdolności do pracy, nie dłużej jednak niż przez 12 miesięcy”
+pewność: 3
+---
+ID: CEM-ORZ1-054
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Czasowa niezdolność do pracy jest ryzykiem niestopniowalnym pokrywanym zasiłkiem chorobowym; długotrwała jest stopniowalna i daje rentę.
+WYJAŚNIENIE:
+Poprawnie zestawione jest tylko ryzyko **czasowej niezdolności do pracy**: ubezpieczony jest niezdolny albo zdolny do pracy, bez stopni, a świadczeniem jest **zasiłek chorobowy** (art. 6 ustawy zasiłkowej).
+
+Długotrwała niezdolność do pracy jest stopniowalna (całkowita albo częściowa, art. 12 ustawy o emeryturach i rentach z FUS) i rodzi prawo do renty. Niezdolność do samodzielnej egzystencji daje dodatek pielęgnacyjny, a starość — emeryturę.
+PIVOT: c | długotrwała niezdolność jest stopniowalna i daje rentę, nie jednorazowe odszkodowanie
+DLACZEGO-NIE:
+b: Niezdolność do samodzielnej egzystencji daje dodatek pielęgnacyjny, a rentę inwalidzką zastąpiła renta z tytułu niezdolności do pracy.
+c: Długotrwała niezdolność do pracy jest stopniowalna (całkowita lub częściowa) i rodzi prawo do renty, a nie do jednorazowego odszkodowania.
+d: Wypadek komunikacyjny nie jest odrębnym ryzykiem ubezpieczenia społecznego, a renty chorobowej i zasiłku wyrównawczego się z nim nie wiąże.
+e: Starość, czyli osiągnięcie wieku emerytalnego, daje prawo do emerytury, a nie do renty.
+KONTRAST:
+| Cecha | Czasowa niezdolność do pracy | Długotrwała niezdolność do pracy |
+|---|---|---|
+| Stopniowanie | brak | całkowita albo częściowa |
+| Świadczenie | zasiłek chorobowy, potem świadczenie rehabilitacyjne | renta z tytułu niezdolności do pracy |
+PROJEKT:
+dowód: [zasilkowa__2023 art. 6 ust. 1] „Zasiłek chorobowy przysługuje ubezpieczonemu, który stał się niezdolny do pracy z powodu choroby w czasie trwania ubezpieczenia chorobowego”
+dowód: [emerytury_renty__2023 art. 12 ust. 1] „Niezdolną do pracy w rozumieniu ustawy jest osoba, która całkowicie lub częściowo utraciła zdolność do pracy zarobkowej”
+dowód: [emerytury_renty__2023 art. 75 ust. 1] „Dodatek pielęgnacyjny przysługuje osobie uprawnionej do emerytury lub renty, jeżeli osoba ta została uznana za całkowicie niezdolną do pracy oraz do samodzielnej egzystencji”
+wiedza-ogólna: podział ryzyk ubezpieczeniowych na stopniowalne i niestopniowalne (doktryna prawa ubezpieczeń społecznych)
+pewność: 2
+---
+ID: CEM-ORZ1-055
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Dobrowolnie do ubezpieczeń emerytalnego i rentowych przystępują osoby, które nie spełniają warunków objęcia nimi obowiązkowo.
+WYJAŚNIENIE:
+Art. 7 ustawy o systemie ubezpieczeń społecznych przyznaje prawo do dobrowolnego objęcia ubezpieczeniami emerytalnym i rentowymi osobom, które **nie spełniają warunków do objęcia nimi obowiązkowo**.
+
+Pracownicy, osoby wykonujące pracę nakładczą, członkowie rolniczych spółdzielni produkcyjnych i osoby prowadzące pozarolniczą działalność są wymienieni w art. 6 tej ustawy jako podlegający tym ubezpieczeniom obowiązkowo. Dobrowolność jest więc rozwiązaniem dla osób bez tytułu do ubezpieczenia obowiązkowego.
+PIVOT: e | pozarolnicza działalność to tytuł obowiązkowy z art. 6; dobrowolne jest u niej tylko chorobowe
+DLACZEGO-NIE:
+a: Pracownicy podlegają ubezpieczeniom emerytalnemu i rentowym obowiązkowo (art. 6 ust. 1 pkt 1).
+c: Osoby wykonujące pracę nakładczą są objęte ubezpieczeniami emerytalnym i rentowymi obowiązkowo (art. 6 ust. 1 pkt 2).
+d: Członkowie rolniczych spółdzielni produkcyjnych podlegają tym ubezpieczeniom obowiązkowo (art. 6 ust. 1 pkt 3).
+e: Osoby prowadzące pozarolniczą działalność podlegają ubezpieczeniom emerytalnemu i rentowym obowiązkowo; dobrowolne jest u nich ubezpieczenie chorobowe.
+PUŁAPKA: Przedsiębiorca wybiera dobrowolnie ubezpieczenie chorobowe, nie emerytalne i rentowe — stąd mylenie go z grupą ubezpieczonych dobrowolnie.
+PROJEKT:
+dowód: [sus__2023 art. 7] „Prawo do dobrowolnego objęcia ubezpieczeniami emerytalnym i rentowymi przysługuje osobom, które nie spełniają warunków do objęcia tymi ubezpieczeniami obowiązkowo”
+dowód: [sus__2023 art. 6 ust. 1] „Obowiązkowo ubezpieczeniom emerytalnemu i rentowym podlegają, z zastrzeżeniem art. 8 i 9, osoby fizyczne, które na obszarze Rzeczypospolitej Polskiej są: 1) pracownikami, z wyłączeniem prokuratorów; 2) osobami wykonującymi pracę nakładczą”
+pewność: 3
+---
+ID: CEM-ORZ1-056
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: b
+ZASADA: ZUS przechowuje zaświadczenie lekarskie przez 3 lata, licząc od końca roku kalendarzowego, w którym je wystawiono.
+WYJAŚNIENIE:
+Zaświadczenia lekarskie o czasowej niezdolności do pracy trafiają do prowadzonego przez ZUS rejestru zaświadczeń. Art. 55b ust. 2 ustawy zasiłkowej nakazuje ZUS przechowywać każde zaświadczenie przez **3 lata**, licząc od końca roku kalendarzowego wystawienia.
+
+Termin biegnie od końca roku, a nie od dnia wystawienia, co ujednolica archiwizację wszystkich zaświadczeń z danego roku.
+PIVOT: d | 5 lat — termin spotykany przy innych dokumentach, nie przy zaświadczeniu w rejestrze ZUS
+DLACZEGO-NIE:
+a: 2 lata to okres krótszy niż ustawowy; art. 55b ust. 2 wskazuje 3 lata od końca roku wystawienia.
+c: 4 lata nie występują w art. 55b ustawy zasiłkowej; okres przechowywania wynosi 3 lata.
+d: 5 lat to okres dłuższy niż ustawowy; ZUS przechowuje zaświadczenie przez 3 lata.
+e: 6 lat nie ma oparcia w ustawie zasiłkowej; obowiązuje okres 3 lat.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 55b ust. 2] „Zakład Ubezpieczeń Społecznych przechowuje zaświadczenie lekarskie przez okres 3 lat, licząc od końca roku kalendarzowego, w którym je wystawiono”
+pewność: 3
+---
+ID: CEM-ORZ1-057
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Renta wypadkowa wynosi co najmniej 80% podstawy przy całkowitej, 60% przy częściowej niezdolności i 100% jako renta szkoleniowa.
+WYJAŚNIENIE:
+Osoba **całkowicie niezdolna do pracy** wskutek wypadku przy pracy lub choroby zawodowej otrzymuje rentę z ubezpieczenia wypadkowego nie niższą niż **80% podstawy jej wymiaru** (art. 18 ust. 1 pkt 1 ustawy wypadkowej).
+
+Ustawa wypadkowa gwarantuje minimalne procenty podstawy wymiaru, wyższe niż w rencie z FUS, bo szkoda wynika z ryzyka zawodowego. Dla częściowej niezdolności minimum to 60%, a renta szkoleniowa wynosi co najmniej 100% podstawy.
+PIVOT: b | 60% to minimum dla osoby częściowo niezdolnej do pracy
+DLACZEGO-NIE:
+a: 50% podstawy nie występuje w art. 18 ustawy wypadkowej; minimum przy całkowitej niezdolności to 80%.
+b: 60% podstawy to minimum dla osoby częściowo, a nie całkowicie niezdolnej do pracy.
+c: 70% podstawy nie jest progiem z art. 18; dla całkowitej niezdolności minimum wynosi 80%.
+e: 90% podstawy nie występuje w przepisie; próg dla całkowitej niezdolności to 80%, a dla renty szkoleniowej 100%.
+PUŁAPKA: Trzon łączy rentę z tytułu niezdolności do pracy z rentą szkoleniową, a ta druga ma osobne minimum 100% — rozstrzyga słowo „całkowicie niezdolnej”.
+PROJEKT:
+dowód: [wypadkowa__2023 art. 18 ust. 1] „Renta z tytułu niezdolności do pracy i renta szkoleniowa z ubezpieczenia wypadkowego nie może być niższa niż: 1) 80% podstawy jej wymiaru – dla osoby całkowicie niezdolnej do pracy”
+pewność: 3
+uwaga: Trzon mówi łącznie o rencie z tytułu niezdolności do pracy i rencie szkoleniowej; dla renty szkoleniowej minimum to 100%, klucz wynika z kwalifikatora „całkowicie niezdolnej do pracy”.
+---
+ID: CEM-ORZ1-058
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Zasiłek opiekuńczy na chorego członka rodziny innego niż dziecko przysługuje maksymalnie przez 14 dni w roku kalendarzowym.
+WYJAŚNIENIE:
+Opieka nad **innym niż dziecko** chorym członkiem rodziny daje zasiłek opiekuńczy najwyżej przez **14 dni w roku kalendarzowym** (art. 33 ust. 1 pkt 2 ustawy zasiłkowej).
+
+Dłuższe limity dotyczą dzieci: 60 dni rocznie na dziecko do 8 lat (np. zamknięcie żłobka lub choroba dziecka) albo chore dziecko do 14 lat oraz 30 dni na chore dziecko w wieku 14–18 lat. Łączny limit na dzieci i innych członków rodziny wynosi 60 dni.
+PIVOT: d | 60 dni to limit opieki nad dziećmi, a nie nad dorosłym członkiem rodziny
+DLACZEGO-NIE:
+b: 20 dni nie występuje w art. 33 ustawy zasiłkowej; dla innych członków rodziny limit wynosi 14 dni.
+c: 30 dni dotyczy opieki nad chorym dzieckiem w wieku 14–18 lat, a nie nad innym członkiem rodziny.
+d: 60 dni to limit opieki nad dziećmi do 14 lat oraz łączny limit roczny, a nie limit dla innego członka rodziny.
+e: 90 dni nie ma oparcia w ustawie zasiłkowej; limit dla innego członka rodziny to 14 dni.
+PROJEKT:
+dowód: [zasilkowa__2023 art. 33 ust. 1 pkt 2] „14 dni w roku kalendarzowym, jeżeli opieka sprawowana jest nad innymi członkami rodziny”
+dowód: [zasilkowa__2023 art. 33 ust. 1 pkt 1] „60 dni w roku kalendarzowym, jeżeli opieka sprawowana jest nad dziećmi, o których mowa w art. 32 ust. 1 pkt 1 i 2”
+pewność: 3
+---
+ID: CEM-ORZ1-059
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Na pisemny wniosek ubezpieczonego w zaświadczeniu lekarskim nie umieszcza się kodu B (ciąża) i kodu D (gruźlica).
+WYJAŚNIENIE:
+Art. 57 ust. 2 ustawy zasiłkowej pozwala ubezpieczonemu złożyć pisemny wniosek o pominięcie dwóch kodów: **kod B** (niezdolność przypadająca w okresie ciąży) i **kod D** (niezdolność spowodowana gruźlicą).
+
+Ciąża i gruźlica to dane o zdrowiu, które pacjent może chcieć ukryć przed płatnikiem widzącym zaświadczenie. Kody A (ta sama choroba po przerwie do 60 dni), C (nadużycie alkoholu) i E (choroba z art. 7 pkt 2, np. zakaźna o wylęganiu ponad 14 dni, po ustaniu ubezpieczenia) wpisuje się bez wyjątku.
+PIVOT: c | kod A wpływa na okres zasiłkowy, więc nie można go pominąć
+DLACZEGO-NIE:
+a: Kod A (ta sama choroba po przerwie do 60 dni) i kod C (nadużycie alkoholu) wpływają na prawo do zasiłku i nie podlegają pominięciu.
+c: Kod D można pominąć na wniosek, ale kod A, wpływający na okres zasiłkowy, umieszcza się zawsze.
+d: Kod D można pominąć na wniosek, ale kod E (niezdolność z art. 7 pkt 2 ustawy zasiłkowej) wpisuje się obowiązkowo.
+e: Kod A i kod E decydują o prawie do zasiłku lub jego okresie, więc nie podlegają pominięciu na wniosek.
+KONTRAST:
+| Kod | Znaczenie | Pominięcie na wniosek |
+|---|---|---|
+| A, C, E | ta sama choroba po przerwie do 60 dni, alkohol, art. 7 pkt 2 | nie |
+| B, D | ciąża, gruźlica | tak |
+PROJEKT:
+dowód: [zasilkowa__2023 art. 57 ust. 2] „W zaświadczeniu lekarskim, na pisemny wniosek ubezpieczonego, nie umieszcza się kodu „B” i „D”.”
+dowód: [zasilkowa__2023 art. 57 ust. 1] „kod B – oznacza niezdolność do pracy przypadającą w okresie ciąży”
+dowód: [zasilkowa__2023 art. 57 ust. 1] „kod D – oznacza niezdolność do pracy spowodowaną gruźlicą; 5) kod E – oznacza niezdolność do pracy spowodowaną chorobą, o której mowa w art. 7 pkt 2”
+pewność: 3
+uwaga: Opcje oznaczają kody literowe zaświadczenia (A–E), nie litery odpowiedzi.
+---
+ID: CEM-ORZ1-060
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Zasiłek chorobowy przysługuje ubezpieczonemu, który stał się niezdolny do pracy z powodu choroby w czasie trwania ubezpieczenia chorobowego.
+WYJAŚNIENIE:
+Definicję prawa do **zasiłku chorobowego** podaje art. 6 ust. 1 ustawy zasiłkowej: niezdolność do pracy z powodu choroby powstała **w czasie trwania ubezpieczenia chorobowego**.
+
+Pozostałe opcje opisują inne świadczenia tej samej ustawy: świadczenie rehabilitacyjne (po wyczerpaniu zasiłku), zasiłek wyrównawczy (zmniejszona sprawność do pracy), zasiłek macierzyński (urodzenie dziecka) i zasiłek opiekuńczy (opieka nad chorym dzieckiem).
+PIVOT: b | to definicja świadczenia rehabilitacyjnego, przysługującego po wyczerpaniu zasiłku
+DLACZEGO-NIE:
+b: Prawo po wyczerpaniu zasiłku chorobowego przy rokowaniu odzyskania zdolności to świadczenie rehabilitacyjne (art. 18), nie zasiłek chorobowy.
+c: Pracownikowi ze zmniejszoną sprawnością do pracy przysługuje zasiłek wyrównawczy, a nie zasiłek chorobowy.
+d: Urodzenie dziecka w okresie ubezpieczenia lub urlopu wychowawczego daje zasiłek macierzyński (art. 29).
+e: Zwolnienie z pracy na osobistą opiekę nad chorym dzieckiem do 14 lat daje zasiłek opiekuńczy (art. 32).
+PROJEKT:
+dowód: [zasilkowa__2023 art. 6 ust. 1] „Zasiłek chorobowy przysługuje ubezpieczonemu, który stał się niezdolny do pracy z powodu choroby w czasie trwania ubezpieczenia chorobowego”
+dowód: [zasilkowa__2023 art. 18 ust. 1] „Świadczenie rehabilitacyjne przysługuje ubezpieczonemu, który po wyczerpaniu zasiłku chorobowego jest nadal niezdolny do pracy”
+pewność: 3
+---
+ID: CEM-ORZ1-061
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Dobrowolne ubezpieczenia emerytalne i rentowe przysługują tylko osobom, które nie spełniają warunków objęcia nimi obowiązkowo.
+WYJAŚNIENIE:
+Art. 7 ustawy o systemie ubezpieczeń społecznych wiąże prawo do **dobrowolnego** objęcia ubezpieczeniami emerytalnym i rentowymi z brakiem tytułu do **ubezpieczenia obowiązkowego**.
+
+Pracownicy, duchowni i osoby prowadzące pozarolniczą działalność mają tytuł obowiązkowy z art. 6, a osoby na urlopie wychowawczym podlegają tym ubezpieczeniom obowiązkowo na mocy art. 9 ust. 6, jeśli nie mają innego tytułu ani prawa do emerytury lub renty.
+PIVOT: e | urlop wychowawczy to tytuł do ubezpieczeń obowiązkowych (art. 9 ust. 6)
+DLACZEGO-NIE:
+a: Pracownicy podlegają ubezpieczeniom emerytalnemu i rentowym obowiązkowo (art. 6 ust. 1 pkt 1).
+b: Duchowni są objęci ubezpieczeniami emerytalnym i rentowymi obowiązkowo (art. 6 ust. 1 pkt 10), a zatrudnieni w szkole także jako pracownicy.
+c: Prowadzenie pozarolniczej działalności to tytuł do obowiązkowych ubezpieczeń emerytalnego i rentowych (art. 6 ust. 1 pkt 5).
+e: Osoby przebywające na urlopie wychowawczym podlegają ubezpieczeniom emerytalnemu i rentowym obowiązkowo (art. 9 ust. 6).
+PUŁAPKA: Urlop wychowawczy kojarzy się z przerwą w zatrudnieniu i dobrowolnością, a ustawa przewiduje tu ubezpieczenie obowiązkowe finansowane z budżetu.
+PROJEKT:
+dowód: [sus__2023 art. 7] „Prawo do dobrowolnego objęcia ubezpieczeniami emerytalnym i rentowymi przysługuje osobom, które nie spełniają warunków do objęcia tymi ubezpieczeniami obowiązkowo”
+dowód: [sus__2023 art. 9 ust. 6] „a także osoby przebywające na urlopach wychowawczych podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym”
+pewność: 3
+---
+ID: CEM-ORZ1-062
+TEMAT: ORZ-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Niezdolny do pracy w rozumieniu ustawy o FUS to ten, kto utracił zdolność do pracy zarobkowej i nie rokuje jej odzyskania po przekwalifikowaniu.
+WYJAŚNIENIE:
+Cytat z trzonu to definicja **osoby niezdolnej do pracy** z art. 12 ust. 1 ustawy o emeryturach i rentach z FUS. Kluczowe są trzy elementy: utrata zdolności do pracy zarobkowej, naruszenie sprawności organizmu i **brak rokowania** odzyskania zdolności **po przekwalifikowaniu**.
+
+Stopnie niepełnosprawności (lekki, umiarkowany, znaczny) określa odrębna ustawa o rehabilitacji zawodowej i społecznej; emeryt to osoba uprawniona do świadczenia z tytułu wieku.
+PIVOT: c | stopnie niepełnosprawności to inny system orzekania (ustawa o rehabilitacji)
+DLACZEGO-NIE:
+b: Lekki stopień niepełnosprawności określa ustawa o rehabilitacji zawodowej i społecznej, a nie ustawa o FUS.
+c: Umiarkowany stopień niepełnosprawności to kategoria ustawy o rehabilitacji, niezależna od definicji niezdolności do pracy z ustawy o FUS.
+d: Średniego stopnia niepełnosprawności nie ma w polskim prawie; stopnie to lekki, umiarkowany i znaczny.
+e: Emeryt nabywa prawo do świadczenia z powodu osiągnięcia wieku, a nie utraty zdolności do pracy.
+PROJEKT:
+dowód: [emerytury_renty__2023 art. 12 ust. 1] „Niezdolną do pracy w rozumieniu ustawy jest osoba, która całkowicie lub częściowo utraciła zdolność do pracy zarobkowej z powodu naruszenia sprawności organizmu i nie rokuje odzyskania zdolności do pracy po przekwalifikowaniu”
+dowód: [niepelnosprawni__2023 art. 3 ust. 1] „Ustala się trzy stopnie niepełnosprawności: 1) znaczny; 2) umiarkowany; 3) lekki.”
+pewność: 3
+---
+ID: CEM-ORZ1-063
+TEMAT: ORZ-04
+TYP: SBA
+KLUCZ: b
+ZASADA: Dziecko poniżej 16 lat jest niepełnosprawne, gdy naruszenie sprawności trwa przewidywalnie ponad 12 miesięcy i wymaga ponadwiekowej opieki.
+WYJAŚNIENIE:
+Osobę przed ukończeniem 16 lat zalicza się do niepełnosprawnych (art. 4a ust. 1 ustawy o rehabilitacji zawodowej i społecznej), gdy naruszenie sprawności fizycznej lub psychicznej ma przewidywany okres trwania **powyżej 12 miesięcy** i wymaga opieki lub pomocy **przewyższającej wsparcie potrzebne w danym wieku**.
+
+U dzieci nie orzeka się stopnia niepełnosprawności, tylko samą niepełnosprawność, bo kryterium zdolności do pracy nie ma zastosowania. Orzeczenie wydaje powiatowy zespół do spraw orzekania o niepełnosprawności.
+PIVOT: c | 18 miesięcy — próg zawyżony; ustawa wskazuje 12 miesięcy
+DLACZEGO-NIE:
+a: Osoby przed ukończeniem 16 lat mogą zostać uznane za niepełnosprawne na podstawie art. 4a ustawy o rehabilitacji.
+c: Przepis wymaga przewidywanego okresu trwania naruszenia sprawności powyżej 12, a nie 18 miesięcy.
+d: Próg 24 miesięcy jest zawyżony; art. 4a mówi o okresie powyżej 12 miesięcy.
+e: Jedno ze zdań odtwarza wiernie art. 4a ust. 1 z progiem 12 miesięcy, więc negacja wszystkich odpada.
+PROJEKT:
+dowód: [niepelnosprawni__2023 art. 4a ust. 1] „Osoby, które nie ukończyły 16 roku życia zaliczane są do osób niepełnosprawnych, jeżeli mają naruszoną sprawność fizyczną lub psychiczną o przewidywanym okresie trwania powyżej 12 miesięcy”
+pewność: 3
+---
+ID: CEM-ORZ2-001
+TEMAT: ORZ-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Zaświadczenie lekarskie może zaczynać się po dniu badania najpóźniej 4. dnia po nim — przy dniach wolnych lub w trakcie orzeczonej niezdolności.
+WYJAŚNIENIE:
+Co do zasady zaświadczenie wystawia się od dnia badania lub od dnia następnego. Wyjątek z § 7 ust. 2 rozporządzenia o trybie orzekania o czasowej niezdolności do pracy dopuszcza początek okresu **nie później niż 4. dnia po dniu badania**.
+
+Wyjątek działa w dwóch sytuacjach: gdy bezpośrednio po dniu badania przypadają **dni wolne od pracy** albo gdy badanie odbywa się w okresie **wcześniej orzeczonej niezdolności** do pracy (kontynuacja zwolnienia).
+PIVOT: c | 3. dzień — limit zaniżony o jeden dzień
+DLACZEGO-NIE:
+a: Badanie w okresie wcześniej orzeczonej niezdolności to jedna z dwóch przesłanek, więc słowo „tylko” jest błędne.
+b: Przesłanką są dni wolne od pracy po dniu badania, nie wyłącznie niedziela, i obok niej istnieje druga przesłanka.
+c: Granica przypada nie później niż 4. dnia po dniu badania, a nie 3. dnia.
+e: Limit wynosi 4 dni, a dni wolne nie są jedyną przesłanką — wystarcza też badanie w trakcie orzeczonej niezdolności.
+PUŁAPKA: Mylenie dwóch liczb z § 7: zaświadczenie może zaczynać się do 4. dnia po badaniu, a wstecz obejmować najwyżej 3 dni przed badaniem.
+PROJEKT:
+dowód: [zla_rozp__2015 § 7 ust. 2] „Zaświadczenie lekarskie może być wystawione na okres rozpoczynający się po dniu badania, nie później jednak niż 4. dnia po dniu badania, jeżeli”
+dowód: [zla_rozp__2015 § 7 ust. 2] „bezpośrednio po dniu badania przypadają dni wolne od pracy; 2) badanie jest przeprowadzane w okresie wcześniej orzeczonej czasowej niezdolności do pracy”
+dowód: [zla_rozp__2015 § 7 ust. 3] „Okres orzeczonej czasowej niezdolności do pracy może obejmować okres nie dłuższy niż 3 dni poprzedzające dzień, w którym przeprowadzono badanie”
+pewność: 3
+---
+ID: CEM-ORZ2-002
+TEMAT: ORZ-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Członków zarządu ZUS (2–4 osoby) powołuje i odwołuje Rada Nadzorcza ZUS na wniosek Prezesa ZUS.
+WYJAŚNIENIE:
+Zarząd ZUS tworzą Prezes oraz **2–4 członków**. Art. 74 ust. 1 ustawy o systemie ubezpieczeń społecznych powierza ich powoływanie i odwoływanie **Radzie Nadzorczej na wniosek Prezesa Zakładu**.
+
+Podział ról zapewnia równowagę: Prezes dobiera współpracowników, a organ nadzorczy formalnie ich powołuje i może odwołać. Samego Prezesa ZUS powołuje Prezes Rady Ministrów.
+PIVOT: a | Rada Nadzorcza powołuje, ale tylko na wniosek Prezesa ZUS
+DLACZEGO-NIE:
+a: Rada Nadzorcza powołuje członków zarządu, ale nie samodzielnie — wymagany jest wniosek Prezesa ZUS.
+b: Prezes ZUS jedynie składa wniosek; powołuje i odwołuje Rada Nadzorcza.
+c: Minister właściwy do spraw zabezpieczenia społecznego nie składa wniosku o powołanie członków zarządu, a Prezes ZUS ich nie powołuje.
+e: Role są odwrócone: wniosek składa Prezes ZUS, a powołuje Rada Nadzorcza.
+PROJEKT:
+dowód: [sus__2023 art. 74 ust. 1] „Zarząd Zakładu składa się z Prezesa Zakładu oraz z 2–4 osób, powoływanych i odwoływanych przez Radę Nadzorczą Zakładu, na wniosek Prezesa Zakładu”
+pewność: 3
+---

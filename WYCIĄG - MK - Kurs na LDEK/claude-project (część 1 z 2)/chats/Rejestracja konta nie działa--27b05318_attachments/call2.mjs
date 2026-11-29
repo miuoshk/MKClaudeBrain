@@ -1,0 +1,15 @@
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
+const { encodeReply } = require('react-server-dom-webpack/client.node');
+const email = process.argv[2];
+const fd = new FormData();
+const f = {firstName:'Test',lastName:'Rejestracja',avatarEmoji:'🦷',nick:'regtest'+Date.now().toString().slice(-5),email,password:'TestHaslo!2026x',confirmPassword:'TestHaslo!2026x',courseType:'knnp',currentTrack:'stomatologia',currentYear:'2',acceptTerms:'on'};
+for (const [k,v] of Object.entries(f)) fd.append(k,v);
+const body = await encodeReply([{error:null,info:null,resendEmail:null}, fd]);
+const res = await fetch('https://kursnaldek.pl/register',{method:'POST',headers:{'Next-Action':'60c5b8b44f435171bb97b5f73779ff6cdc1dabf0e9','Accept':'text/x-component','Origin':'https://kursnaldek.pl'},body});
+const t = await res.text();
+console.log('STATUS', res.status);
+for (const [k,v] of res.headers) if (/action|redirect|location|set-cookie/i.test(k)) console.log('H', k, v.slice(0,200));
+console.log('LEN', t.length);
+console.log('HEAD', t.slice(0,400));
+const m = t.match(/^1:.*$/m); console.log('ROW1', m && m[0].slice(0,300));

@@ -1,0 +1,151 @@
+ZENIT LABS — CO ROBIMY I JAK TO DZIAŁA
+Wyjaśnienie dla inwestora
+===================================================
+
+
+CO ROBIMY (w jednym zdaniu)
+
+Budujemy platformę internetową, która pomaga studentom stomatologii zdać egzamin zawodowy (LDEK). Zamiast wkuwania na pamięć — student rozwiązuje pytania, a platforma mu tłumaczy, analizuje jego słabe punkty i mówi co powtórzyć.
+
+
+DLACZEGO TO MA SENS (problem)
+
+W Polsce co roku ok. 3500 osób zdaje egzamin LDEK (Lekarsko-Dentystyczny Egzamin Końcowy). Bez zdania tego egzaminu nie można pracować jako dentysta.
+
+Do tej pory studenci przygotowywali się tak: państwo publikowało bazę pytań, studenci je wkuwali na pamięć, i na egzaminie rozpoznawali te same pytania. To nie uczyło myślenia — uczyło zapamiętywania.
+
+Teraz rząd to zmienia (projekt ustawy UD384 z marca 2026): baza pytań znika, egzamin będzie składał się w 100% z nowych, tajnych pytań. Stare metody przygotowania przestają działać. Nikt na rynku nie ma produktu przygotowanego na tę zmianę. My mamy.
+
+Dodatkowo: staż podyplomowy (praktyka po studiach) jest skracany z 12 do 6 miesięcy. Studenci mają mniej czasu na naukę i mniej praktyki klinicznej. Potrzebują lepszych narzędzi.
+
+
+CO DOKŁADNIE SPRZEDAJEMY
+
+Dwa produkty, jeden za drugim:
+
+1. VALKYRIA (już działa, już zarabia)
+   - Pomaga studentom I i II roku zdawać egzaminy na uczelni
+   - Cena: 49,99 PLN za 45 dni dostępu
+   - To jest nasz "test rynku" — sprawdziliśmy czy ludzie chcą płacić. Chcą.
+
+2. KURS NA LDEK (start: wrzesień 2026)
+   - Przygotowuje do egzaminu zawodowego LDEK
+   - Cena: 249 PLN/miesiąc, studenci kupują na 5-7 miesięcy
+   - To jest główny produkt, na którym będziemy zarabiać
+
+
+JAK PLATFORMA DZIAŁA (technicznie, ale prosto)
+
+Wyobraź sobie to tak:
+
+Student wchodzi na stronę internetową (lub aplikację) i rozwiązuje test — pytania z zakresu egzaminu LDEK, np. z biochemii, fizjologii, farmakologii.
+
+Po każdym pytaniu platforma robi cztery rzeczy:
+
+1. TŁUMACZY — jeśli student źle odpowiedział, nie pokazuje mu tylko "poprawna odpowiedź to B". Pokazuje mu DLACZEGO odpowiedź to B: jaki jest mechanizm biologiczny, co się dzieje w organizmie, i gdzie student się pomylił w rozumowaniu. To robi nasz silnik ANTARES.
+
+2. ANALIZUJE — platforma zbiera dane o każdym studencie: w czym jest dobry, w czym słaby, jak szybko się uczy, które tematy mu sprawiają problem. Student widzi to na swoim dashboardzie (pulpicie) — wie dokładnie gdzie ma braki.
+
+3. PLANUJE POWTÓRKI — algorytm (spaced repetition) decyduje kiedy student powinien powtórzyć dane zagadnienie. Nie za wcześnie (strata czasu), nie za późno (zapomniał). W idealnym momencie tuż przed tym, jak by zapomniał.
+
+4. PRIORYTETYZUJE — nie wszystkie tematy są równie ważne na egzaminie. Platforma pokazuje najpierw te, które najczęściej pojawiają się na LDEK (zasada Pareto 80/20).
+
+Oprócz tego jest gamifikacja: punkty XP, serie dni nauki, ranking rocznika, tryb 1v1 (pojedynek z kolegą). To sprawia, że studenci wracają codziennie.
+
+
+STRUKTURA TECHNICZNA (schemat)
+
+Cała platforma to aplikacja internetowa (działa w przeglądarce, jak Facebook czy Gmail).
+
+Użytkownik (student)
+    |
+    v
+Strona internetowa (frontend)
+    |
+    v
+Serwer w chmurze (backend — Firebase/Google Cloud)
+    |
+    +---> Baza pytań LDEK (pytania + odpowiedzi + wyjaśnienia)
+    |
+    +---> Silnik ANTARES (generuje wyjaśnienia mechanizmów)
+    |
+    +---> Algorytm Spaced Repetition (planuje powtórki)
+    |
+    +---> Analityka (zbiera dane o postępach studenta)
+    |
+    +---> System płatności (Stripe — jak przy zakupach online)
+
+Wszystko działa w chmurze (nie mamy własnych serwerów). Koszt utrzymania jednego dodatkowego studenta to ok. 4-6 PLN. Reszta to marża.
+
+
+CO JUŻ OSIĄGNĘLIŚMY (twarde dowody)
+
+Pilotaż na Śląskim Uniwersytecie Medycznym w Zabrzu:
+
+- 444 aktywnych użytkowników
+- 236 osób zapłaciło (przez Stripe — dane weryfikowalne)
+- 97% I roku stomatologii korzysta z platformy
+- 99% II roku stomatologii korzysta z platformy
+- 790 000 udzielonych odpowiedzi na platformie
+- Zdawalność biochemii I termin: rok temu 61%, z naszą platformą 99,2%
+- Koszt uruchomienia pilotażu: 3 100 PLN
+- Wydane na marketing: 0 PLN
+- Zwrot kosztów: w pierwszym miesiącu
+- Przychód netto z pilotażu: 4 707 PLN
+
+
+JAK ZARABIAMY (model finansowy w skrócie)
+
+Model subskrypcyjny — student płaci co miesiąc, jak Netflix albo Spotify.
+
+Kluczowe liczby:
+
+Valkyria (teraz):
+- Student płaci średnio 42 PLN netto
+- Koszt pozyskania studenta: 3,74 PLN
+- Marża: 84%
+
+Kurs na LDEK (od września 2026):
+- Student płaci średnio 860 PLN netto (przez 5-7 miesięcy po 249 PLN)
+- Koszt pozyskania studenta: ok. 56 PLN
+- Marża: 92%
+
+Prognoza 18 miesięcy (scenariusz bazowy):
+- Przychód z LDEK + Valkyria: 1 132 000 PLN
+- Koszty: 867 000 PLN
+- Zysk netto: +266 000 PLN
+- Pierwszy rentowny miesiąc: wrzesień 2026
+- Zwrot całej inwestycji: lipiec 2027
+
+Żeby wyjść na zero, potrzebujemy 14% rynku LDEK (ok. 490 studentów z 3500).
+Na jednej uczelni osiągnęliśmy 97%. Potrzebujemy 14% w skali kraju.
+
+
+DLACZEGO INWESTYCJA JEST BEZPIECZNA (dla wuja)
+
+1. Produkt już działa i już zarabia — to nie jest pomysł na kartce.
+2. Rynek jest pewny — LDEK będzie istniał zawsze, bo bez niego nie można być dentystą.
+3. Rynek rośnie — zmiana egzaminu (UD384) sprawia, że studenci POTRZEBUJĄ nowych narzędzi.
+4. Konkurencja śpi — duzi gracze (Więcej niż LEK, LEPoLEK) ignorują stomatologię.
+5. Koszty są niskie — platforma w chmurze, każdy nowy student kosztuje nas 4-6 PLN.
+6. Dystrybucja jest darmowa — studenci polecają sobie nawzajem (model ambasadorski).
+7. Model jest powtarzalny — co roku nowy rocznik = nowi klienci, ten sam produkt.
+
+
+POTRZEBNE FINANSOWANIE
+
+291 000 PLN na okres kwiecień-sierpień 2026 (do startu Kursu na LDEK):
+- 125 000 PLN — produkt i technologia
+- 95 000 PLN — treści i walidacja merytoryczna
+- 50 000 PLN — zespół i operacje
+- 69 000 PLN — wzrost i ekspansja (w tym rezerwa)
+
+Równolegle aplikujemy o grant AccelBoost (do 400 000 PLN, bezzwrotny).
+Jeśli dostaniemy grant — pokryje on całość i więcej.
+
+
+STRUKTURA SPÓŁKI (planowana)
+
+ZENIT LABS Sp. z o.o.
+- Miłosz Krysiak: 90% udziałów, Prezes Zarządu
+- Romuald Bernard Krysiak: 10% udziałów, Wspólnik

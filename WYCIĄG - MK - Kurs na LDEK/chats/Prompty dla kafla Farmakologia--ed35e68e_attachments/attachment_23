@@ -1,0 +1,86 @@
+Build na produkcji jest zielony (`fe1f40f`). Skryptów SQL nie odpalałem — krok b (sesja studenta w farmakologii) wymaga zalogowanego konta, a migracja ma iść dopiero po tym.
+
+## 1. Etykieta „Uczelnia”
+
+`rg` nie ma typu `tsx`, więc szukałem w `app` i `features` po `*.ts` i `*.tsx`, z pominięciem `features/admin/**`.
+
+**Przed:**
+
+```
+features/session/lib/questionSourceBadge.spec.ts:45:        source: "uczelnia",
+features/session/lib/questionSourceBadge.spec.ts:48:      { kind: "uczelnia", label: "Egzamin Anatomia, Termin II 24/25" },
+features/session/lib/sourceFilter.spec.ts:22:    assert.equal(questionMatchesSource("uczelnia", "own", "ldew"), false);
+features/session/lib/sourceFilter.spec.ts:23:    assert.equal(questionMatchesSource("uczelnia", "reference", "ldew"), false);
+features/session/lib/sourceFilter.spec.ts:25:    assert.equal(questionMatchesSource("uczelnia", "reference", "knnp"), true);
+features/session/lib/catalogIndexes.ts:20:    else if (question.source === "cem" || question.source === "uczelnia") reference += 1;
+features/session/lib/publicSessionQuestion.ts:12:    if (raw !== "own" && raw !== "cem" && raw !== "uczelnia") return question;
+features/shared/lib/publicSource.ts:8:  source: "own" | "uczelnia" | "cem",
+features/shared/lib/publicSource.spec.ts:10:  assert.equal(toPublicSource("uczelnia"), "bank");
+features/shared/lib/publicSource.spec.ts:17:  assert.equal(JSON.stringify(PUBLIC_SOURCE_LABEL).includes("uczelnia"), false);
+features/session/lib/questionSourceBadge.ts:27:  | { kind: "uczelnia"; label: string }
+features/session/lib/questionSourceBadge.ts:41:  if (question.source === "uczelnia") {
+features/session/lib/questionSourceBadge.ts:43:    if (!label) return { kind: "uczelnia", label: "Uczelnia" };
+features/session/lib/questionSourceBadge.ts:44:    return { kind: "uczelnia", label };
+features/shared/components/QuestionSourceBadge.tsx:40:  if (model.kind === "uczelnia") {
+```
+
+**Po:**
+
+```
+features/session/lib/questionSourceBadge.spec.ts:43:    const campus = questionSourceBadgeModel({ source: "uczelnia" });
+features/session/lib/questionSourceBadge.spec.ts:45:    assert.equal(JSON.stringify(campus).includes("Uczelnia"), false);
+features/session/lib/questionSourceBadge.spec.ts:55:    assert.equal(badge.includes("Uczelnia"), false);
+features/session/lib/sourceFilter.spec.ts:22:    assert.equal(questionMatchesSource("uczelnia", "own", "ldew"), false);
+features/session/lib/sourceFilter.spec.ts:23:    assert.equal(questionMatchesSource("uczelnia", "reference", "ldew"), false);
+features/session/lib/sourceFilter.spec.ts:25:    assert.equal(questionMatchesSource("uczelnia", "reference", "knnp"), true);
+features/session/lib/catalogIndexes.ts:20:    else if (question.source === "cem" || question.source === "uczelnia") reference += 1;
+features/session/lib/publicSessionQuestion.ts:12:    if (raw !== "own" && raw !== "cem" && raw !== "uczelnia") {
+features/session/lib/publicSessionQuestion.ts:27:  if (rest.source !== "uczelnia") return rest;
+features/shared/lib/publicSource.ts:8:  source: "own" | "uczelnia" | "cem",
+features/session/lib/questionSourceBadge.ts:42:  if (question.source === "uczelnia" || question.publicSource === "bank") {
+features/shared/lib/publicSource.spec.ts:16:  assert.equal(toPublicSource("uczelnia"), "bank");
+features/shared/lib/publicSource.spec.ts:29:    source: "uczelnia",
+features/shared/lib/publicSource.spec.ts:37:  assert.equal(raw.includes("uczelnia"), false);
+features/shared/lib/publicSource.spec.ts:38:  assert.equal(raw.includes("Uczelnia"), false);
+features/shared/lib/publicSource.spec.ts:65:  assert.equal(JSON.stringify(PUBLIC_SOURCE_LABEL).includes("uczelnia"), false);
+```
+
+Napis „Uczelnia” zniknął z kodu pigułki. Zostaje wartość z bazy `source = "uczelnia"`, używana tylko po to, żeby na kliencie zamienić ją na `publicSource: "bank"` i etykietę „Bank powtórkowy”. `sourceExam` nie wchodzi już do podpisu pigułki. `sessionStorage` dostaje pytania po `presentStudentQuestions`, więc klucza `sourceCode` tam nie ma.
+
+## 3. Czego nie było w `2189171`
+
+Ten commit wycinał tylko odczyt kolumn. Kafelka 2026 i `sourceCode` w `sessionStorage` tam nie było. Jest to w `289f766`: kafelek „2026” schowany dla farmakologii, anatomii, histologii i `stoma-zakazne`; biofizyka 2026 zostaje. Wejście w ukryty kafelek po URL kończy się błędem tematu. Pytania z tego rocznika zostają w działach.
+
+## 2. RPC
+
+W kodzie aplikacji jest jedno wywołanie: `syncTopicQuestionCounts` → `refresh_topic_counts`. Oba miejsca w `adminActions.ts` podają już `createAdminClient()`. `import_cem_sheet`, `refresh_cem_repeat_counts` i `refresh_topic_question_count` nie mają wywołania z klienta użytkownika. Przełączania nie było.
+
+Trigger, w transakcji z `REVOKE` i `ROLLBACK` (produkcja nietknięta, `EXECUTE` dla `authenticated` dalej `true`):
+
+```
+ERROR: P0001: TRIGGER q=eng-u1-220 topic=ENG-U1 was_active=t count 252 -> 251
+```
+
+Licznik tematu spadł o 1 po `UPDATE is_active = false`. Trigger woła `refresh_topic_counts` jako właściciel, nie `refresh_topic_question_count`.
+
+**SECURITY DEFINER w `public` z EXECUTE dla anon lub authenticated** (24 funkcje łącznie; reszta nie ma EXECUTE dla tych ról):
+
+| funkcja | anon | auth | sprawdza rolę |
+|---|---|---|---|
+| import_cem_sheet(text, text, text, jsonb) | tak | tak | nie |
+| is_account_blocked(text, text) | tak | tak | nie |
+| leaderboard_period_stats(timestamptz) | tak | tak | nie |
+| refresh_cem_repeat_counts() | tak | tak | nie |
+| refresh_topic_counts(text[]) | tak | tak | nie |
+| refresh_topic_question_count(text) | tak | tak | nie |
+| trg_questions_refresh_topic_count() | tak | tak | nie |
+| get_readiness_percentile(uuid) | nie | tak | tak |
+| owns_practice(uuid) | nie | tak | tak |
+
+Zmieniam tylko te cztery z pliku `scripts/2026-10-10-revoke-definer-rpc.sql`. Plik i wersja down są w `fe1f40f`, na bazie ich nie ma.
+
+## Deploy
+
+Push na `main`: `8eaf3a4..fe1f40f`. Vercel: **success**, deployment produkcyjny `fe1f40f`.
+
+Żeby dokończyć b–e, zaloguj się jako student na produkcji (albo daj znać, że sesja w przeglądarce jest otwarta). Wtedy sprawdzę Network w sesji farmakologii i dopiero potem odpalę w SQL Editorze `hide-provenance.sql`, a po nim `revoke-definer-rpc.sql`.

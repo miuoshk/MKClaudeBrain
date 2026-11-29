@@ -1,0 +1,786 @@
+From 0eea169ccf264a35e02b1b06df73ed111775c3ba Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 21 Nov 2026 11:12:27 +0100
+Subject: [PATCH] =?UTF-8?q?Feedback:=20arkusze=20LDEK,=20pytania=20w=20pod?=
+ =?UTF-8?q?r=C4=99czniku=20jak=20w=20sesji,=20maska=20has=C5=82a?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Arkusze: nazwa „Arkusze LDEK” (pl/en/uk/ru), bez plakietki „Szkic”, puste sesje (0 ponumerowanych pytań) ukryte na liście
+- Podręcznik: pytania w rozdziale i pod hasłem na wspólnej karcie sesji (QuestionCard + SessionQuestionOptions): podział na linie, zestawy stwierdzeń, werdykt i wyjaśnienie UFO po odpowiedzi; akcje zwracają explanation/explanation_blocks dopiero po ocenie
+- Hasło: wpisane znaki krojem z okrągłą kropką (bullet Hanken Grotesk jest kwadratem)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01KwMbpuiSpqvcwk9iCBEViF
+---
+ app/globals.css                               |   8 ++
+ features/cem-exams/components/ExamCard.tsx    |   4 -
+ features/cem-exams/components/ExamsList.tsx   |   4 +-
+ features/podrecznik/api/chapterActions.ts     |   7 +-
+ features/podrecznik/api/checkAnswer.ts        |   7 +-
+ .../podrecznik/components/CheckQuestion.tsx   |  52 +++----
+ .../podrecznik/components/InlineQuestion.tsx  |  55 ++++----
+ .../components/PodrecznikQuestionCard.tsx     | 127 ++++++++++++++++++
+ features/podrecznik/lib/questionReveal.ts     |  17 +++
+ .../podrecznik/server/loadChapterQuestions.ts |   4 +-
+ .../podrecznik/server/loadCheckQuestion.ts    |   6 +-
+ messages/en.json                              |  18 +--
+ messages/pl.json                              |  18 +--
+ messages/ru.json                              |  12 +-
+ messages/uk.json                              |  12 +-
+ 15 files changed, 241 insertions(+), 110 deletions(-)
+ create mode 100644 features/podrecznik/components/PodrecznikQuestionCard.tsx
+ create mode 100644 features/podrecznik/lib/questionReveal.ts
+
+diff --git a/app/globals.css b/app/globals.css
+index 6a6ea71..4f31951 100644
+--- a/app/globals.css
++++ b/app/globals.css
+@@ -577,3 +577,11 @@ body:has(.studio-shell) {
+     display: none !important;
+   }
+ }
++
++/* Maska hasła: Hanken Grotesk ma kwadratowy znak • (U+2022), więc wpisane hasło wyglądało jak
++   rząd kwadracików. Wpisane znaki rysuje krój systemowy z okrągłą kropką; placeholder zostaje w Hanken.
++   Poza warstwą, żeby wygrać z klasą font-body na polu. */
++input[type="password"]:not(:placeholder-shown) {
++  font-family: Arial, ui-sans-serif, system-ui, sans-serif;
++  letter-spacing: 0.12em;
++}
+diff --git a/features/cem-exams/components/ExamCard.tsx b/features/cem-exams/components/ExamCard.tsx
+index f2f7d3d..89a5317 100644
+--- a/features/cem-exams/components/ExamCard.tsx
++++ b/features/cem-exams/components/ExamCard.tsx
+@@ -8,7 +8,6 @@ import { formatExamLabel } from "@/features/shared/lib/formatExamLabel";
+ import { questionCountMessage } from "@/features/cem-exams/lib/examStatus";
+ import type { ExamOverviewItem } from "@/features/cem-exams/lib/schemas";
+ import { cn } from "@/lib/utils";
+-import { Badge } from "@/features/shared/components/ui/Badge";
+ import { ButtonLink } from "@/features/shared/components/ui/Button";
+ 
+ export const EXAM_CARD_MIN_HEIGHT = "min-h-[212px]";
+@@ -30,9 +29,6 @@ export async function ExamCard({ item }: { item: ExamOverviewItem }) {
+           <h3 className="font-bold text-heading-sm text-primary">
+             {formatExamLabel(item, (season) => t(`season.${season}`))}
+           </h3>
+-          {!item.is_published ? (
+-            <Badge tone="emphasis">{t("card.draft")}</Badge>
+-          ) : null}
+         </div>
+         <p className="mt-1 font-body text-body-xs text-secondary">
+           {t(count.key, count.values)}
+diff --git a/features/cem-exams/components/ExamsList.tsx b/features/cem-exams/components/ExamsList.tsx
+index d5ed731..e13ee2f 100644
+--- a/features/cem-exams/components/ExamsList.tsx
++++ b/features/cem-exams/components/ExamsList.tsx
+@@ -3,8 +3,10 @@ import { ExamYearGroup } from "@/features/cem-exams/components/ExamYearGroup";
+ import { groupExamsByYear } from "@/features/cem-exams/lib/examStatus";
+ import type { ExamOverviewItem } from "@/features/cem-exams/lib/schemas";
+ 
+-export async function ExamsList({ items }: { items: ExamOverviewItem[] }) {
++/** Sesja bez ponumerowanych pytań (tylko historia wystąpień) nie jest arkuszem do rozwiązania. */
++export async function ExamsList({ items: all }: { items: ExamOverviewItem[] }) {
+   const t = await getTranslations("cemExams");
++  const items = all.filter((item) => item.question_count > 0);
+   if (items.length === 0) {
+     return (
+       <p className="rounded-card border border-border bg-surface-card p-6 font-body text-body-md text-secondary">
+diff --git a/features/podrecznik/api/chapterActions.ts b/features/podrecznik/api/chapterActions.ts
+index 70a14ec..f3f28da 100644
+--- a/features/podrecznik/api/chapterActions.ts
++++ b/features/podrecznik/api/chapterActions.ts
+@@ -6,6 +6,7 @@ import { addDaysYmd, warsawYmd } from "@/lib/datetime/warsawCalendar";
+ import { ALGO_ID_RE, isLeaf, walk } from "@/features/podrecznik/lib/algorithm";
+ import { loadAlgorithm } from "@/features/podrecznik/server/loadAlgorithms";
+ import { insertOnce, resolveAnsweredAt } from "@/features/podrecznik/lib/offlineAnswer";
++import { toQuestionReveal, type QuestionReveal } from "@/features/podrecznik/lib/questionReveal";
+ 
+ const base = { subjectId: z.string().regex(/^[a-z0-9-]{2,80}$/), noteId: z.string().regex(/^[a-z0-9-]{2,80}$/) };
+ const anchor = z.string().regex(/^[a-z0-9][a-z0-9-]{0,79}$/);
+@@ -56,7 +57,7 @@ const answerSchema = z.object({
+ });
+ 
+ /** saved=false: ocena jest, ale zapis zdarzenia się nie udał (kolejka offline ponowi). */
+-export type ChapterAnswer = { ok: true; correct: boolean; correctOptionId: string; saved: boolean } | { ok: false };
++export type ChapterAnswer = ({ ok: true; correct: boolean; correctOptionId: string; saved: boolean } & QuestionReveal) | { ok: false };
+ 
+ /** Pytanie w rozdziale: ocena na serwerze; pretest → 'chapter_pretest' (bez wpływu na opanowanie), reszta → 'chapter_question'. */
+ export async function answerChapterQuestion(input: z.input<typeof answerSchema>): Promise<ChapterAnswer> {
+@@ -64,7 +65,7 @@ export async function answerChapterQuestion(input: z.input<typeof answerSchema>)
+   if (!p.success) return { ok: false };
+   const scope = await chapterScope(p.data.subjectId, p.data.noteId);
+   if (!scope) return { ok: false };
+-  const { data: q } = await scope.admin.from("questions").select("id, correct_option_id, topic_id, is_active").eq("id", p.data.questionId).maybeSingle();
++  const { data: q } = await scope.admin.from("questions").select("id, correct_option_id, topic_id, is_active, explanation, explanation_blocks").eq("id", p.data.questionId).maybeSingle();
+   if (!q?.is_active) return { ok: false };
+   const { data: md } = await scope.admin.from("notes").select("md").eq("id", p.data.noteId).maybeSingle();
+   // Klucz tylko dla pytań osadzonych w tym rozdziale (inaczej akcja zdradzałaby odpowiedź na dowolne id).
+@@ -85,7 +86,7 @@ export async function answerChapterQuestion(input: z.input<typeof answerSchema>)
+   }, scope.access.userId);
+   if (outcome === "foreign") return { ok: false };
+   if (outcome === "error") console.error("[answerChapterQuestion] zapis zdarzenia nieudany");
+-  return { ok: true, correct, correctOptionId: q.correct_option_id, saved: outcome !== "error" };
++  return { ok: true, correct, correctOptionId: q.correct_option_id, saved: outcome !== "error", ...toQuestionReveal(q) };
+ }
+ 
+ const quizSchema = z.object({ ...base, figureId: z.string().regex(/^[a-z0-9][a-z0-9-]{2,79}$/), correct: z.number().int().min(0).max(50), total: z.number().int().min(1).max(50), mistakes: z.array(z.string().max(80)).max(50) });
+diff --git a/features/podrecznik/api/checkAnswer.ts b/features/podrecznik/api/checkAnswer.ts
+index c0725e2..0c9dee0 100644
+--- a/features/podrecznik/api/checkAnswer.ts
++++ b/features/podrecznik/api/checkAnswer.ts
+@@ -3,6 +3,7 @@
+ import { z } from "zod";
+ import { assertSubjectAccess } from "@/features/shared/server/assertSubjectAccess";
+ import { createAdminClient } from "@/lib/supabase/admin";
++import { toQuestionReveal, type QuestionReveal } from "@/features/podrecznik/lib/questionReveal";
+ 
+ const inputSchema = z.object({
+   subjectId: z.string().regex(/^[a-z0-9-]{2,80}$/),
+@@ -11,7 +12,7 @@ const inputSchema = z.object({
+   optionId: z.string().min(1).max(20),
+ });
+ 
+-export type CheckResult = { ok: true; correct: boolean; correctOptionId: string } | { ok: false };
++export type CheckResult = ({ ok: true; correct: boolean; correctOptionId: string } & QuestionReveal) | { ok: false };
+ 
+ /** „Sprawdź się” w karcie: ocenia odpowiedź na serwerze i zapisuje learning_events 'podrecznik_check'. */
+ export async function checkAnswer(input: z.input<typeof inputSchema>): Promise<CheckResult> {
+@@ -21,7 +22,7 @@ export async function checkAnswer(input: z.input<typeof inputSchema>): Promise<C
+   const admin = createAdminClient();
+   const { data: question } = await admin
+     .from("questions")
+-    .select("id, correct_option_id, topic_id, is_active")
++    .select("id, correct_option_id, topic_id, is_active, explanation, explanation_blocks")
+     .eq("id", parsed.data.questionId)
+     .maybeSingle();
+   if (!question?.is_active || !question.topic_id) return { ok: false };
+@@ -38,5 +39,5 @@ export async function checkAnswer(input: z.input<typeof inputSchema>): Promise<C
+     payload: { concept_id: parsed.data.conceptId, question_id: question.id, correct },
+   });
+   if (error) console.error("[checkAnswer]", error.message);
+-  return { ok: true, correct, correctOptionId: question.correct_option_id };
++  return { ok: true, correct, correctOptionId: question.correct_option_id, ...toQuestionReveal(question) };
+ }
+diff --git a/features/podrecznik/components/CheckQuestion.tsx b/features/podrecznik/components/CheckQuestion.tsx
+index f7a2353..5a053cd 100644
+--- a/features/podrecznik/components/CheckQuestion.tsx
++++ b/features/podrecznik/components/CheckQuestion.tsx
+@@ -2,13 +2,13 @@
+ 
+ import { useState, useTransition } from "react";
+ import { useTranslations } from "next-intl";
+-import { cn } from "@/lib/utils";
+ import { checkAnswer, type CheckResult } from "@/features/podrecznik/api/checkAnswer";
++import { PodrecznikQuestionCard, type PodrecznikAnswerState } from "@/features/podrecznik/components/PodrecznikQuestionCard";
+ import type { CheckQuestion as Question } from "@/features/podrecznik/server/loadCheckQuestion";
+ 
+ type Props = { subjectId: string; conceptId: string; question: Question };
+ 
+-/** Jedno pytanie z bazy pod kartą. Odpowiedź ocenia serwer; wynik idzie do learning_events. */
++/** Jedno pytanie z bazy pod kartą hasła, na karcie jak w sesji. Ocena na serwerze; wynik idzie do learning_events. */
+ export function CheckQuestion({ subjectId, conceptId, question }: Props) {
+   const t = useTranslations("podrecznik");
+   const [picked, setPicked] = useState<string | null>(null);
+@@ -16,43 +16,27 @@ export function CheckQuestion({ subjectId, conceptId, question }: Props) {
+   const [pending, start] = useTransition();
+ 
+   const answer = (optionId: string) => {
+-    if (result || pending) return;
++    if (result?.ok || pending) return;
+     setPicked(optionId);
+     start(async () => setResult(await checkAnswer({ subjectId, conceptId, questionId: question.id, optionId })));
+   };
+ 
++  const answerState: PodrecznikAnswerState | null = result?.ok
++    ? { correct: result.correct, correctOptionId: result.correctOptionId, reveal: { explanation: result.explanation, explanationBlocks: result.explanationBlocks } }
++    : null;
++
+   return (
+-    <section aria-labelledby={`check-${question.id}`} className="mt-6 rounded-card border border-border bg-surface-card p-4">
+-      <h3 id={`check-${question.id}`} className="text-heading-sm text-primary">{t("check")}</h3>
+-      <p className="mt-2 font-body text-body text-primary">{question.text}</p>
+-      <ul className="mt-3 flex flex-col gap-2">
+-        {question.options.map((option) => {
+-          const isCorrect = result?.ok && result.correctOptionId === option.id;
+-          const isWrong = result?.ok && picked === option.id && !result.correct;
+-          return (
+-            <li key={option.id}>
+-              <button
+-                type="button"
+-                disabled={Boolean(result) || pending}
+-                aria-pressed={picked === option.id}
+-                onClick={() => answer(option.id)}
+-                className={cn(
+-                  "min-h-11 w-full rounded-field border px-3 py-2 text-left font-body text-body text-primary transition duration-200 ease-out",
+-                  "border-border hover:bg-surface-card-hover disabled:cursor-default",
+-                  isCorrect && "border-status-ok bg-status-ok-bg",
+-                  isWrong && "border-status-error bg-status-error-bg",
+-                )}
+-              >
+-                <span className="mr-2 font-semibold uppercase">{option.id}.</span>
+-                {option.text}
+-              </button>
+-            </li>
+-          );
+-        })}
+-      </ul>
+-      <p role="status" className="mt-3 font-body text-label text-secondary">
+-        {result ? (result.ok ? (result.correct ? t("checkCorrect") : t("checkWrong")) : t("checkFailed")) : ""}
+-      </p>
++    <section className="mt-6 rounded-card border border-border bg-surface-card p-4 md:p-5">
++      <PodrecznikQuestionCard
++        question={question}
++        eyebrow={t("check")}
++        picked={picked}
++        answer={answerState}
++        pending={pending}
++        locked={false}
++        notice={result && !result.ok ? t("checkFailed") : null}
++        onSelect={answer}
++      />
+     </section>
+   );
+ }
+diff --git a/features/podrecznik/components/InlineQuestion.tsx b/features/podrecznik/components/InlineQuestion.tsx
+index ae1b758..97ab877 100644
+--- a/features/podrecznik/components/InlineQuestion.tsx
++++ b/features/podrecznik/components/InlineQuestion.tsx
+@@ -1,12 +1,12 @@
+ "use client";
+ 
+-import { useEffect, useState, useTransition } from "react";
++import { useEffect, useRef, useState, useTransition } from "react";
+ import { useTranslations } from "next-intl";
+-import { cn } from "@/lib/utils";
+ import type { ChapterAnswer } from "@/features/podrecznik/api/chapterActions";
+ import { SYNCED_EVENT, submitChapterAnswer, type SyncedDetail } from "@/features/podrecznik/hooks/offlineAnswers";
+ import { useReader } from "@/features/podrecznik/hooks/useReader";
+ import type { CheckQuestion } from "@/features/podrecznik/server/loadCheckQuestion";
++import { PodrecznikQuestionCard, type PodrecznikAnswerState } from "@/features/podrecznik/components/PodrecznikQuestionCard";
+ 
+ type Role = "pretest" | "sekcja" | "zamykajacy";
+ 
+@@ -29,47 +29,42 @@ export function InlineQuestion({ question, role }: { question: CheckQuestion; ro
+       const detail = (event as CustomEvent<SyncedDetail>).detail;
+       if (detail.key !== queuedKey) return;
+       setQueuedKey(null);
+-      setResult({ ok: true, correct: detail.correct, correctOptionId: detail.correctOptionId, saved: true });
++      // Kolejka nie niesie wyjaśnienia: po synchronizacji sam werdykt.
++      setResult({ ok: true, correct: detail.correct, correctOptionId: detail.correctOptionId, saved: true, explanation: "", explanationBlocks: null });
+       if (role === "zamykajacy") reportClosing(question.id, detail.correct);
+     };
+     window.addEventListener(SYNCED_EVENT, onSynced);
+     return () => window.removeEventListener(SYNCED_EVENT, onSynced);
+   }, [queuedKey, role, question.id, reportClosing]);
+ 
+-  const answer = (optionId: string, target: HTMLElement) => start(async () => {
++  const rootRef = useRef<HTMLDivElement>(null);
++  const answer = (optionId: string) => start(async () => {
++    if (result?.ok || queuedKey) return;
+     setPicked(optionId);
+-    const anchor = target.closest("section[id]")?.id ?? null;
++    const anchor = rootRef.current?.closest("section[id]")?.id ?? null;
+     const res = await submitChapterAnswer({ subjectId: reader.subjectId, noteId: reader.noteId, questionId: question.id, optionId, role, anchor });
+     if (res.kind === "queued") { setQueuedKey(res.key); return; }
+     setResult(res.result);
+     if (res.result.ok && role === "zamykajacy") reportClosing(question.id, res.result.correct);
+   });
+ 
++  const answerState: PodrecznikAnswerState | null = result?.ok
++    ? { correct: result.correct, correctOptionId: result.correctOptionId, reveal: result.explanation || result.explanationBlocks ? { explanation: result.explanation, explanationBlocks: result.explanationBlocks } : null }
++    : null;
++  const notice = queuedKey ? t("offlineQueued") : result && !result.ok ? t("checkFailed") : null;
++
+   return (
+-    <section aria-labelledby={`q-${question.id}`} data-role={role} className="my-6 rounded-card border border-border bg-surface-card p-4 not-prose">
+-      <p className="font-body text-label text-secondary">{t(TITLES[role])}</p>
+-      <h3 id={`q-${question.id}`} className="mt-1 font-body text-body text-primary">{question.text}</h3>
+-      <ul className="podr-options mt-3 flex flex-col gap-2">
+-        {question.options.map((option) => {
+-          const isCorrect = result?.ok && option.id === result.correctOptionId;
+-          const isWrong = result?.ok && picked === option.id && !result.correct;
+-          return (
+-            <li key={option.id}>
+-              <button type="button" disabled={Boolean(result?.ok) || Boolean(queuedKey) || pending} aria-pressed={picked === option.id}
+-                onClick={(event) => answer(option.id, event.currentTarget)}
+-                className={cn("min-h-11 w-full rounded-field border border-border px-3 py-2 text-left font-body text-body text-primary hover:bg-surface-card-hover disabled:cursor-default",
+-                  isCorrect && "border-status-ok bg-status-ok-bg", isWrong && "border-status-error bg-status-error-bg")}>
+-                <span className="mr-2 font-semibold uppercase">{option.id}.</span>{option.text}
+-              </button>
+-            </li>
+-          );
+-        })}
+-      </ul>
+-      {result || queuedKey ? (
+-        <p role="status" className="mt-3 font-body text-label text-secondary">
+-          {queuedKey ? t("offlineQueued") : !result?.ok ? t("checkFailed") : result.correct ? t("checkCorrect") : t("checkWrong")}
+-        </p>
+-      ) : null}
+-    </section>
++    <div ref={rootRef} data-role={role} className="my-6 rounded-card border border-border bg-surface-card p-4 not-prose md:p-5">
++      <PodrecznikQuestionCard
++        question={question}
++        eyebrow={t(TITLES[role])}
++        picked={picked}
++        answer={answerState}
++        pending={pending}
++        locked={Boolean(queuedKey)}
++        notice={notice}
++        onSelect={answer}
++      />
++    </div>
+   );
+ }
+diff --git a/features/podrecznik/components/PodrecznikQuestionCard.tsx b/features/podrecznik/components/PodrecznikQuestionCard.tsx
+new file mode 100644
+index 0000000..062fd16
+--- /dev/null
++++ b/features/podrecznik/components/PodrecznikQuestionCard.tsx
+@@ -0,0 +1,127 @@
++"use client";
++
++import { useMemo, type ComponentProps } from "react";
++import { useTranslations } from "next-intl";
++import { CircleCheck, CircleX, LoaderCircle } from "lucide-react";
++import { QuestionCard } from "@/features/shared/components/question/QuestionCard";
++import { SessionQuestionOptions } from "@/features/shared/components/question/SessionQuestionOptions";
++import { ExplanationView } from "@/features/shared/components/ufo/ExplanationView";
++import { inspectExplanationBlocks } from "@/features/shared/lib/explanationBlocks";
++import type { QuestionReveal } from "@/features/podrecznik/lib/questionReveal";
++import type { CheckQuestion } from "@/features/podrecznik/server/loadCheckQuestion";
++import { cn } from "@/lib/utils";
++
++type CardQuestion = ComponentProps<typeof QuestionCard>["question"];
++
++/** Stan po odpowiedzi. reveal=null: wynik bez wyjaśnienia (np. odpowiedź zsynchronizowana z kolejki offline). */
++export type PodrecznikAnswerState = {
++  correct: boolean;
++  correctOptionId: string;
++  reveal: QuestionReveal | null;
++};
++
++type Props = {
++  question: CheckQuestion;
++  eyebrow: string;
++  picked: string | null;
++  answer: PodrecznikAnswerState | null;
++  pending: boolean;
++  locked: boolean;
++  /** Komunikat zamiast werdyktu (błąd sprawdzania, odpowiedź w kolejce offline). */
++  notice?: string | null;
++  onSelect: (optionId: string) => void;
++};
++
++function letterOf(question: CardQuestion, optionId: string): string {
++  const index = question.options.findIndex((option) => option.id === optionId);
++  return index < 0 ? optionId.toUpperCase() : String.fromCharCode(65 + index);
++}
++
++/**
++ * Pytanie w podręczniku na tej samej karcie co w sesji: treść z podziałem na linie i listą stwierdzeń,
++ * odpowiedzi z kolorami sesji, werdykt i pełne wyjaśnienie UFO po odpowiedzi.
++ */
++export function PodrecznikQuestionCard({ question, eyebrow, picked, answer, pending, locked, notice, onSelect }: Props) {
++  const t = useTranslations("cemExams");
++  const card = useMemo<CardQuestion>(() => {
++    const correctOptionId = answer?.correctOptionId ?? "";
++    const inspected = answer?.reveal && correctOptionId
++      ? inspectExplanationBlocks(answer.reveal.explanationBlocks, {
++          questionId: question.id,
++          optionIds: question.options.map((option) => option.id),
++          options: question.options,
++          correctOptionId,
++        })
++      : null;
++    return {
++      id: question.id,
++      text: question.text,
++      options: question.options,
++      correctOptionId,
++      explanation: answer?.reveal?.explanation ?? "",
++      explanationBlocks: inspected?.blocks ?? null,
++      explanationBlocksStatus: inspected?.status,
++      imageUrl: question.imageUrl,
++      topicName: "",
++      disableOptionShuffle: true,
++    };
++  }, [question, answer]);
++
++  const showFeedback = Boolean(answer);
++
++  return (
++    <div className="not-prose">
++      <p className="font-body text-label text-secondary">{eyebrow}</p>
++      <QuestionCard question={card} showTopicName={false}>
++        <SessionQuestionOptions
++          sessionId={`podrecznik-${question.id}`}
++          q={card}
++          selectedOptionId={picked}
++          isShowingFeedback={showFeedback}
++          optionsLocked={locked || pending || showFeedback}
++          onSelectOption={onSelect}
++        />
++      </QuestionCard>
++      {pending ? (
++        <p role="status" className="mt-4 inline-flex items-center gap-2 font-body text-body-md text-secondary">
++          <LoaderCircle className="size-4 animate-spin motion-reduce:animate-none" strokeWidth={1.5} aria-hidden />
++          {t("question.checking")}
++        </p>
++      ) : null}
++      {!pending && notice ? (
++        <p role="status" className="mt-4 font-body text-body-md text-secondary">{notice}</p>
++      ) : null}
++      {answer ? (
++        <section aria-label={t("question.explanation")} className="mt-5 space-y-4">
++          <p
++            role="status"
++            className={cn(
++              "inline-flex items-center gap-2 font-body text-body-lg font-semibold",
++              answer.correct ? "text-status-ok" : "text-status-error",
++            )}
++          >
++            {answer.correct ? (
++              <CircleCheck className="size-5" strokeWidth={1.5} aria-hidden />
++            ) : (
++              <CircleX className="size-5" strokeWidth={1.5} aria-hidden />
++            )}
++            {answer.correct ? t("question.correct") : t("question.wrong", { letter: letterOf(card, card.correctOptionId) })}
++          </p>
++          {answer.reveal && card.explanationBlocksStatus !== "invalid" ? (
++            <ExplanationView
++              mode="summary"
++              blocks={card.explanationBlocks ?? null}
++              options={card.options}
++              correctOptionId={card.correctOptionId}
++              selectedOptionId={picked}
++              isCorrect={answer.correct}
++              questionText={card.text}
++              legacyExplanation={card.explanation}
++              questionId={question.id}
++            />
++          ) : null}
++        </section>
++      ) : null}
++    </div>
++  );
++}
+diff --git a/features/podrecznik/lib/questionReveal.ts b/features/podrecznik/lib/questionReveal.ts
+new file mode 100644
+index 0000000..16c4b5b
+--- /dev/null
++++ b/features/podrecznik/lib/questionReveal.ts
+@@ -0,0 +1,17 @@
++/**
++ * Wyjaśnienie pytania z bazy, zwracane dopiero po odpowiedzi (przed nią klient nie zna klucza).
++ * Te same pola co karta pytania w sesji, żeby podręcznik pokazywał identyczne UFO.
++ */
++export type QuestionReveal = {
++  explanation: string;
++  explanationBlocks: unknown;
++};
++
++type RevealRow = { explanation?: unknown; explanation_blocks?: unknown };
++
++export function toQuestionReveal(row: RevealRow): QuestionReveal {
++  return {
++    explanation: typeof row.explanation === "string" ? row.explanation : "",
++    explanationBlocks: row.explanation_blocks ?? null,
++  };
++}
+diff --git a/features/podrecznik/server/loadChapterQuestions.ts b/features/podrecznik/server/loadChapterQuestions.ts
+index 627bdc4..6b8533f 100644
+--- a/features/podrecznik/server/loadChapterQuestions.ts
++++ b/features/podrecznik/server/loadChapterQuestions.ts
+@@ -6,7 +6,7 @@ import type { CheckQuestion } from "@/features/podrecznik/server/loadCheckQuesti
+ export async function loadChapterQuestions(md: string): Promise<Record<string, CheckQuestion>> {
+   const ids = [...new Set([...md.matchAll(/::pytanie\{id="([^"]+)"/g)].map((m) => m[1]!))];
+   if (!ids.length) return {};
+-  const { data } = await createAdminClient().from("questions").select("id, text, options, is_active, question_type").in("id", ids);
++  const { data } = await createAdminClient().from("questions").select("id, text, options, is_active, question_type, image_url").in("id", ids);
+   const out: Record<string, CheckQuestion> = {};
+   for (const row of data ?? []) {
+     if (!row.is_active || (row.question_type && row.question_type !== "single_choice")) continue;
+@@ -14,7 +14,7 @@ export async function loadChapterQuestions(md: string): Promise<Record<string, C
+     const options = Array.isArray(raw)
+       ? raw.flatMap((o: { id?: unknown; text?: unknown }) => (typeof o?.id === "string" && typeof o?.text === "string" ? [{ id: o.id, text: o.text }] : []))
+       : [];
+-    if (options.length >= 2) out[row.id] = { id: row.id, text: row.text, options };
++    if (options.length >= 2) out[row.id] = { id: row.id, text: row.text, options, imageUrl: row.image_url ?? null };
+   }
+   return out;
+ }
+diff --git a/features/podrecznik/server/loadCheckQuestion.ts b/features/podrecznik/server/loadCheckQuestion.ts
+index 0c140fb..ca4e271 100644
+--- a/features/podrecznik/server/loadCheckQuestion.ts
++++ b/features/podrecznik/server/loadCheckQuestion.ts
+@@ -1,14 +1,14 @@
+ import "server-only";
+ import type { SupabaseClient } from "@supabase/supabase-js";
+ 
+-export type CheckQuestion = { id: string; text: string; options: { id: string; text: string }[] };
++export type CheckQuestion = { id: string; text: string; options: { id: string; text: string }[]; imageUrl: string | null };
+ 
+ /** Pytanie „Sprawdź się” bez klucza odpowiedzi (klucz zna tylko akcja checkAnswer). */
+ export async function loadCheckQuestion(admin: SupabaseClient, questionId: string | null): Promise<CheckQuestion | null> {
+   if (!questionId) return null;
+   const { data } = await admin
+     .from("questions")
+-    .select("id, text, options, is_active, question_type")
++    .select("id, text, options, is_active, question_type, image_url")
+     .eq("id", questionId)
+     .maybeSingle();
+   if (!data?.is_active || (data.question_type && data.question_type !== "single_choice")) return null;
+@@ -17,5 +17,5 @@ export async function loadCheckQuestion(admin: SupabaseClient, questionId: strin
+     ? raw.flatMap((option: { id?: unknown; text?: unknown }) =>
+         typeof option?.id === "string" && typeof option?.text === "string" ? [{ id: option.id, text: option.text }] : [])
+     : [];
+-  return options.length >= 2 ? { id: data.id as string, text: data.text as string, options } : null;
++  return options.length >= 2 ? { id: data.id as string, text: data.text as string, options, imageUrl: (data.image_url as string | null) ?? null } : null;
+ }
+diff --git a/messages/en.json b/messages/en.json
+index 79251a1..a3068fc 100644
+--- a/messages/en.json
++++ b/messages/en.json
+@@ -99,7 +99,7 @@
+     "mainNavAriaLabel": "Main navigation",
+     "dashboard": "Dashboard",
+     "mySubjects": "My subjects",
+-    "cemExams": "CEM exam papers",
++    "cemExams": "LDEK exam papers",
+     "statistics": "Statistics",
+     "achievements": "Achievements",
+     "settings": "Settings",
+@@ -1470,7 +1470,7 @@
+     "sessionHistory": {
+       "empty": "You don't have any sessions yet.",
+       "today": "today",
+-      "cemExam": "CEM exam paper",
++      "cemExam": "LDEK exam paper",
+       "cemModes": {
+         "egzamin": "Simulation",
+         "nauka": "Study"
+@@ -1493,7 +1493,7 @@
+   "marketing": {
+     "metadata": {
+       "title": "Kurs na LDEK: a question atlas for the LDEK, the LDEW and dental school",
+-      "description": "{questions} questions from the CEM bank, from universities and from our authors, {explained} with explanations. A review plan, CEM papers in exam mode and three tracks: LDEK, LDEW, Dental school."
++      "description": "{questions} questions from the CEM bank, from universities and from our authors, {explained} with explanations. A review plan, LDEK papers in exam mode and three tracks: LDEK, LDEW, Dental school."
+     },
+     "skip": "Skip to content",
+     "nav": {
+@@ -1644,7 +1644,7 @@
+         "pulpit": "The dashboard shows a 16-tooth arc, number tiles and an activity map that includes the current week.",
+         "catalog": "On iPad and phone the question catalogue has a compact filter bar that hides as you scroll.",
+         "entries": "{entries} approved periodontology entries in the atlas, linked to questions and explanations.",
+-        "sheets": "CEM papers in two modes: a timed exam simulation and study mode with an explanation after every question. A score and an answer review at the end.",
++        "sheets": "LDEK papers in two modes: a timed exam simulation and study mode with an explanation after every question. A score and an answer review at the end.",
+         "history": "Every CEM question shows which exam sessions it appeared in.",
+         "shared": "The LDEK now uses the clinical bank shared with the LDEW and has 4 subjects of its own."
+       },
+@@ -2127,7 +2127,7 @@
+     "answers": "Answers",
+     "uniqueAnswered": "{count, plural, one {# distinct question} other {# distinct questions}}",
+     "accuracy": "Accuracy",
+-    "accuracyHint": "Excluding CEM papers",
++    "accuracyHint": "Excluding LDEK papers",
+     "studyTime": "Study time",
+     "studyTimeHint": "Including unfinished sessions",
+     "streak": "Streak",
+@@ -2179,12 +2179,12 @@
+   },
+   "cemExams": {
+     "meta": {
+-      "listTitle": "CEM exam papers",
+-      "runnerTitle": "CEM exam paper",
++      "listTitle": "LDEK exam papers",
++      "runnerTitle": "LDEK exam paper",
+       "resultTitle": "Exam paper result"
+     },
+     "list": {
+-      "title": "CEM exam papers",
++      "title": "LDEK exam papers",
+       "intro": "Real exams from past sessions. A timed simulation or calm, question-by-question study.",
+       "empty": "Exam papers will appear here soon.",
+       "otherYears": "Other"
+@@ -2788,7 +2788,7 @@
+   "diagnoza": {
+     "title": "Diagnostic test",
+     "resultTitle": "Diagnostic test result",
+-    "lead": "{count, plural, one {# question} other {# questions}} from CEM papers, {minutes, plural, one {# minute} other {# minutes}}. Afterwards you get a score for each LDEK part and a study path in the Textbook.",
++    "lead": "{count, plural, one {# question} other {# questions}} from LDEK papers, {minutes, plural, one {# minute} other {# minutes}}. Afterwards you get a score for each LDEK part and a study path in the Textbook.",
+     "ruleCem": "CEM questions only, without disputed or voided ones.",
+     "ruleWeights": "The number of questions from each part matches its weight on the LDEK.",
+     "rulePath": "The path orders parts and chapters from the biggest gap, with estimated reading time.",
+diff --git a/messages/pl.json b/messages/pl.json
+index 15bcf06..e87a5d7 100644
+--- a/messages/pl.json
++++ b/messages/pl.json
+@@ -99,7 +99,7 @@
+     "mainNavAriaLabel": "Główna nawigacja",
+     "dashboard": "Pulpit",
+     "mySubjects": "Moje przedmioty",
+-    "cemExams": "Arkusze CEM",
++    "cemExams": "Arkusze LDEK",
+     "statistics": "Statystyki",
+     "achievements": "Osiągnięcia",
+     "settings": "Ustawienia",
+@@ -711,7 +711,7 @@
+     "sessionHistory": {
+       "empty": "Nie masz jeszcze żadnych sesji.",
+       "today": "dzisiaj",
+-      "cemExam": "Arkusz CEM",
++      "cemExam": "Arkusz LDEK",
+       "cemModes": {
+         "egzamin": "Symulacja",
+         "nauka": "Nauka"
+@@ -1493,7 +1493,7 @@
+   "marketing": {
+     "metadata": {
+       "title": "Kurs na LDEK: atlas pytań do LDEK, LDEW i na studia",
+-      "description": "{questions} pytań z bazy CEM, z uczelni i od autorów kursu, {explained} z wyjaśnieniem. Plan powtórek, arkusze CEM w trybie egzaminu i trzy ścieżki: LDEK, LDEW, Studia."
++      "description": "{questions} pytań z bazy CEM, z uczelni i od autorów kursu, {explained} z wyjaśnieniem. Plan powtórek, arkusze LDEK w trybie egzaminu i trzy ścieżki: LDEK, LDEW, Studia."
+     },
+     "skip": "Przejdź do treści",
+     "nav": {
+@@ -1644,7 +1644,7 @@
+         "pulpit": "Pulpit pokazuje łuk 16 zębów, kafle z liczbami i mapę aktywności z bieżącym tygodniem.",
+         "catalog": "Katalog pytań na iPadzie i telefonie ma zwarty pasek filtrów, który chowa się przy przewijaniu.",
+         "entries": "{entries} zatwierdzonych haseł z periodontologii w atlasie, połączonych z pytaniami i wyjaśnieniami.",
+-        "sheets": "Arkusze CEM w dwóch trybach: symulacja egzaminu na czas i nauka z wyjaśnieniem po każdym pytaniu. Na końcu wynik i przegląd odpowiedzi.",
++        "sheets": "Arkusze LDEK w dwóch trybach: symulacja egzaminu na czas i nauka z wyjaśnieniem po każdym pytaniu. Na końcu wynik i przegląd odpowiedzi.",
+         "history": "Pod pytaniem CEM widać, na których sesjach egzaminu wystąpiło.",
+         "shared": "LDEK korzysta ze wspólnego banku klinicznego z LDEW i ma 4 przedmioty tylko dla siebie."
+       },
+@@ -2127,7 +2127,7 @@
+     "answers": "Odpowiedzi",
+     "uniqueAnswered": "{count, plural, one {# różne pytanie} few {# różne pytania} many {# różnych pytań} other {# różnych pytań}}",
+     "accuracy": "Trafność",
+-    "accuracyHint": "Bez arkuszy CEM",
++    "accuracyHint": "Bez arkuszy LDEK",
+     "studyTime": "Czas nauki",
+     "studyTimeHint": "Także sesje przerwane",
+     "streak": "Seria",
+@@ -2179,12 +2179,12 @@
+   },
+   "cemExams": {
+     "meta": {
+-      "listTitle": "Arkusze CEM",
+-      "runnerTitle": "Arkusz CEM",
++      "listTitle": "Arkusze LDEK",
++      "runnerTitle": "Arkusz LDEK",
+       "resultTitle": "Wynik arkusza"
+     },
+     "list": {
+-      "title": "Arkusze CEM",
++      "title": "Arkusze LDEK",
+       "intro": "Prawdziwe egzaminy z poprzednich sesji. Symulacja na czas albo spokojna nauka pytanie po pytaniu.",
+       "empty": "Arkusze pojawią się tu wkrótce.",
+       "otherYears": "Pozostałe"
+@@ -2792,7 +2792,7 @@
+   "diagnoza": {
+     "title": "Test diagnostyczny",
+     "resultTitle": "Wynik testu diagnostycznego",
+-    "lead": "{count, plural, one {# pytanie} few {# pytania} many {# pytań} other {# pytania}} z arkuszy CEM, {minutes, plural, one {# minuta} few {# minuty} many {# minut} other {# minuty}}. Po teście dostajesz wynik w każdej części LDEK i ścieżkę nauki w Podręczniku.",
++    "lead": "{count, plural, one {# pytanie} few {# pytania} many {# pytań} other {# pytania}} z arkuszy LDEK, {minutes, plural, one {# minuta} few {# minuty} many {# minut} other {# minuty}}. Po teście dostajesz wynik w każdej części LDEK i ścieżkę nauki w Podręczniku.",
+     "ruleCem": "Tylko pytania CEM, bez pytań spornych i unieważnionych.",
+     "ruleWeights": "Liczba pytań z każdej części odpowiada jej wadze na LDEK.",
+     "rulePath": "Ścieżka ustawia części i rozdziały od największej luki, z szacowanym czasem czytania.",
+diff --git a/messages/ru.json b/messages/ru.json
+index 5a55768..f7a7394 100644
+--- a/messages/ru.json
++++ b/messages/ru.json
+@@ -99,7 +99,7 @@
+     "mainNavAriaLabel": "Основная навигация",
+     "dashboard": "Панель",
+     "mySubjects": "Мои предметы",
+-    "cemExams": "Листы CEM",
++    "cemExams": "Листы LDEK",
+     "statistics": "Статистика",
+     "achievements": "Достижения",
+     "settings": "Настройки",
+@@ -1476,7 +1476,7 @@
+     "sessionHistory": {
+       "empty": "У вас пока нет ни одной сессии.",
+       "today": "сегодня",
+-      "cemExam": "Лист CEM",
++      "cemExam": "Лист LDEK",
+       "cemModes": {
+         "egzamin": "Симуляция",
+         "nauka": "Обучение"
+@@ -2179,12 +2179,12 @@
+   },
+   "cemExams": {
+     "meta": {
+-      "listTitle": "Листы CEM",
+-      "runnerTitle": "Лист CEM",
++      "listTitle": "Листы LDEK",
++      "runnerTitle": "Лист LDEK",
+       "resultTitle": "Результат листа"
+     },
+     "list": {
+-      "title": "Листы CEM",
++      "title": "Листы LDEK",
+       "intro": "Настоящие экзамены прошлых сессий. Симуляция на время или спокойное обучение вопрос за вопросом.",
+       "empty": "Листы скоро появятся здесь.",
+       "otherYears": "Другие"
+@@ -2788,7 +2788,7 @@
+   "diagnoza": {
+     "title": "Диагностический тест",
+     "resultTitle": "Результат диагностического теста",
+-    "lead": "{count, plural, one {# вопрос} few {# вопроса} many {# вопросов} other {# вопроса}} из листов CEM, {minutes, plural, one {# минута} few {# минуты} many {# минут} other {# минуты}}. После теста ты получишь результат по каждой части LDEK и путь обучения в Учебнике.",
++    "lead": "{count, plural, one {# вопрос} few {# вопроса} many {# вопросов} other {# вопроса}} из листов LDEK, {minutes, plural, one {# минута} few {# минуты} many {# минут} other {# минуты}}. После теста ты получишь результат по каждой части LDEK и путь обучения в Учебнике.",
+     "ruleCem": "Только вопросы CEM, без спорных и аннулированных.",
+     "ruleWeights": "Число вопросов из каждой части соответствует её весу на LDEK.",
+     "rulePath": "Путь упорядочивает части и главы от самого большого пробела, с примерным временем чтения.",
+diff --git a/messages/uk.json b/messages/uk.json
+index 296e0b9..897e471 100644
+--- a/messages/uk.json
++++ b/messages/uk.json
+@@ -99,7 +99,7 @@
+     "mainNavAriaLabel": "Головна навігація",
+     "dashboard": "Панель",
+     "mySubjects": "Мої предмети",
+-    "cemExams": "Аркуші CEM",
++    "cemExams": "Аркуші LDEK",
+     "statistics": "Статистика",
+     "achievements": "Досягнення",
+     "settings": "Налаштування",
+@@ -1476,7 +1476,7 @@
+     "sessionHistory": {
+       "empty": "У вас ще немає жодної сесії.",
+       "today": "сьогодні",
+-      "cemExam": "Аркуш CEM",
++      "cemExam": "Аркуш LDEK",
+       "cemModes": {
+         "egzamin": "Симуляція",
+         "nauka": "Навчання"
+@@ -2179,12 +2179,12 @@
+   },
+   "cemExams": {
+     "meta": {
+-      "listTitle": "Аркуші CEM",
+-      "runnerTitle": "Аркуш CEM",
++      "listTitle": "Аркуші LDEK",
++      "runnerTitle": "Аркуш LDEK",
+       "resultTitle": "Результат аркуша"
+     },
+     "list": {
+-      "title": "Аркуші CEM",
++      "title": "Аркуші LDEK",
+       "intro": "Справжні іспити попередніх сесій. Симуляція на час або спокійне навчання питання за питанням.",
+       "empty": "Аркуші незабаром з’являться тут.",
+       "otherYears": "Інші"
+@@ -2788,7 +2788,7 @@
+   "diagnoza": {
+     "title": "Діагностичний тест",
+     "resultTitle": "Результат діагностичного тесту",
+-    "lead": "{count, plural, one {# питання} few {# питання} many {# питань} other {# питання}} з аркушів CEM, {minutes, plural, one {# хвилина} few {# хвилини} many {# хвилин} other {# хвилини}}. Після тесту ти отримаєш результат з кожної частини LDEK і шлях навчання в Підручнику.",
++    "lead": "{count, plural, one {# питання} few {# питання} many {# питань} other {# питання}} з аркушів LDEK, {minutes, plural, one {# хвилина} few {# хвилини} many {# хвилин} other {# хвилини}}. Після тесту ти отримаєш результат з кожної частини LDEK і шлях навчання в Підручнику.",
+     "ruleCem": "Лише питання CEM, без спірних і анульованих.",
+     "ruleWeights": "Кількість питань з кожної частини відповідає її вазі на LDEK.",
+     "rulePath": "Шлях упорядковує частини й розділи від найбільшої прогалини, з орієнтовним часом читання.",
+-- 
+2.43.0
+

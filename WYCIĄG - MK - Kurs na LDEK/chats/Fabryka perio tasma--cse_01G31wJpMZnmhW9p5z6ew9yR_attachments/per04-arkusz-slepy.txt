@@ -1,0 +1,391 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER04-001
+
+Cztery zasadnicze grupy obowiązującej klasyfikacji chorób przyzębia i chorób wokół implantów to:
+
+A. zdrowe przyzębie oraz choroby dziąseł, zapalenia przyzębia, inne stany chorobowe wpływające na przyzębie, deformacje śluzówkowo-dziąsłowe
+B. zdrowe przyzębie oraz choroby dziąseł, zapalenia przyzębia, urazowe siły zgryzowe, choroby i zmiany w obrębie tkanek wokół implantów
+C. zdrowe przyzębie oraz choroby dziąseł, martwicze choroby przyzębia, inne stany chorobowe wpływające na przyzębie, choroby tkanek wokół implantów
+D. zdrowe przyzębie oraz choroby dziąseł, zapalenia przyzębia, inne stany chorobowe wpływające na przyzębie, choroby tkanek wokół implantów
+E. choroby dziąseł wywołane biofilmem, zapalenia przyzębia, inne stany chorobowe wpływające na przyzębie, choroby tkanek wokół implantów
+
+### PER04-002
+
+Oceń poprawność stwierdzeń dotyczących genezy i budowy obowiązującej klasyfikacji chorób przyzębia:
+
+1) Pierwszą klasyfikację chorób przyzębia ogłoszono w 1999 roku, a jej autorem była Amerykańska Akademia Periodontologiczna.
+2) Klasyfikacja z 1999 roku obowiązywała do 2018 roku.
+3) Warsztaty, na których opracowano obowiązującą klasyfikację, odbyły się w 2018 roku w Chicago.
+4) Ropnie przyzębne i zmiany endodontyczno-periodontalne zaliczono do grupy zapaleń przyzębia.
+5) Ubytek tkanek miękkich i twardych wokół implantów wyodrębniono jako osobną jednostkę chorobową.
+
+A. tylko 3
+B. 3 i 5
+C. 2 i 5
+D. 2, 3, 4 i 5
+E. 1 i 2
+
+### PER04-003
+
+W okresie remisji po przebytym zapaleniu przyzębia o klinicznie zdrowym dziąśle na zredukowanym przyzębiu świadczy:
+
+A. wskaźnik krwawienia przy zgłębnikowaniu poniżej 10% badanych punktów przy jednoczesnym braku radiologicznej utraty kości wyrostka zębodołowego
+B. wskaźnik krwawienia przy zgłębnikowaniu poniżej 10% badanych punktów przy braku dalszej progresji utraty przyczepu
+C. wskaźnik krwawienia przy zgłębnikowaniu przekraczający 10% badanych punktów przy braku dalszej progresji utraty przyczepu
+D. całkowity brak zmiany położenia klinicznego przyczepu wraz z nienaruszoną kością wyrostka zębodołowego
+E. brak krwawienia przy zgłębnikowaniu przy wydłużonych koronach klinicznych i obecnych recesjach dziąsła
+
+### PER04-004
+
+Oceń poprawność stwierdzeń dotyczących rozpoznawania stanu zdrowia tkanek przyzębia i tkanek wokół implantów:
+
+1) Klinicznie zdrowe dziąsło występuje także przy niektórych rodzajach recesji oraz przy wydłużeniu koron klinicznych.
+2) Głównym parametrem różnicującym stan zdrowia od patologii jest krwawienie przy zgłębnikowaniu.
+3) Rozpoznanie zdrowego dziąsła wymaga braku radiologicznej utraty kości wyrostka zębodołowego.
+4) Zdrowe dziąsło cechuje brak zaczerwienienia, obrzęku i objawów zgłaszanych przez pacjenta.
+5) Zdrowe tkanki wokół implantów rozpoznaje się przy zachowanym, niezredukowanym podparciu kostnym wszczepu.
+
+A. 1 i 2
+B. 2, 4 i 5
+C. 1, 2, 4 i 5
+D. 1, 3 i 4
+E. 1, 2 i 4
+
+### PER04-005
+
+Oceń poprawność stwierdzeń dotyczących zapalenia dziąseł:
+
+1) Zapalenie dziąseł rozpoznaje się przy wskaźniku krwawienia przekraczającym 30% badanych punktów.
+2) Postać zlokalizowaną rozpoznaje się wtedy, gdy wskaźnik krwawienia przekracza 30% miejsc badanych.
+3) Zapaleniu dziąseł towarzyszy brak postępu utraty położenia przyczepu klinicznego.
+4) Zapalenie dziąseł może rozwinąć się na zredukowanym przyzębiu po wyleczonym zapaleniu przyzębia.
+5) Odczyn zapalny w zapaleniu dziąseł obejmuje również ozębną i kość wyrostka zębodołowego.
+
+A. 1, 2, 3 i 4
+B. 1 i 3
+C. 1, 4 i 5
+D. 3 i 5
+E. 3 i 4
+
+### PER04-006
+
+Które stwierdzenie trafnie oddaje różnicę między zapaleniem dziąseł na zredukowanym przyzębiu a remisją zapalenia przyzębia:
+
+A. w obu stanach jest przebyta utrata przyczepu, lecz o zapaleniu dziąseł przesądza krwawienie w ponad 10% punktów bez dalszej progresji
+B. w obu stanach jest przebyta utrata przyczepu, lecz o zapaleniu dziąseł przesądza dalsza progresja utraty przyczepu przy krwawieniu poniżej 10% punktów
+C. zapalenie dziąseł na zredukowanym przyzębiu wyklucza radiologiczną utratę kości, którą stwierdza się dopiero w remisji zapalenia przyzębia
+D. oba stany różni głębokość kieszonek, która przy zapaleniu dziąseł nie przekracza 3 mm, a w remisji zapalenia przyzębia jest większa
+E. zapalenie dziąseł na zredukowanym przyzębiu obejmuje ozębną i kość wyrostka, a remisja zapalenia przyzębia ogranicza się do dziąsła
+
+### PER04-007
+
+Wskaż zestawienie parametru z jego wartością, które nie odpowiada kryteriom rozpoznawania zapalenia dziąseł:
+
+A. wskaźnik krwawienia przy klinicznie zdrowym dziąśle — mniej niż 10% badanych punktów
+B. wskaźnik krwawienia w postaci zlokalizowanej — nieprzekraczający 30% miejsc badanych
+C. wskaźnik krwawienia w postaci uogólnionej — powyżej 30% miejsc badanych
+D. zakres odczynu zapalnego — dziąsło wraz z ozębną i kością wyrostka
+E. próg rozpoznania czynnego zapalenia dziąseł — ponad 10% punktów badanych
+
+### PER04-008
+
+Który objaw jest typowy dla zapalenia dziąseł spowodowanego wyłącznie obecnością biofilmu nazębnego:
+
+A. zblednięcie brzegu dziąsłowego z jednoczesnym uwypukleniem girlandy dziąsłowej
+B. martwica szczytów brodawek międzyzębowych pokrytych szarawym nalotem
+C. obniżenie brzegu dziąsłowego z odsłonięciem powierzchni korzenia
+D. zatarcie girlandy dziąsłowej z obrzmieniem brodawek międzyzębowych
+E. wysięk ropny wydobywający się z kieszonki przy ucisku dziąsła
+
+### PER04-009
+
+Wskaż parę, w której oba czynniki modyfikujące przebieg zapalenia dziąseł są czynnikami ogólnoustrojowymi:
+
+A. nawisające wypełnienie i niewyrównana cukrzyca
+B. suchość jamy ustnej i choroba hematologiczna
+C. ubytek próchnicowy i wadliwe uzupełnienie protetyczne
+D. palenie tytoniu i retencyjne miejsce przy wypełnieniu
+E. zaburzenia hormonów płciowych i nieprawidłowe odżywianie
+
+### PER04-010
+
+U 16-letniego chłopca leczonego od czterech miesięcy z powodu padaczki stwierdzono rozrost dziąseł najbardziej nasilony w odcinku przednim szczęki i żuchwy. Za obraz kliniczny najprawdopodobniej odpowiada przyjmowanie:
+
+A. nifedypiny, czyli leku blokującego kanały wapniowe
+B. cyklosporyny, czyli leku immunosupresyjnego
+C. fenytoiny, czyli leku przeciwpadaczkowego
+D. doustnego leku antykoncepcyjnego zawierającego estrogeny
+E. kwasu walproinowego, czyli innego leku przeciwpadaczkowego
+
+### PER04-011
+
+Złuszczające zapalenie dziąseł towarzyszące chorobom autoimmunologicznym skóry i błon śluzowych:
+
+A. w dwóch trzecich przypadków pojawia się dopiero po ustąpieniu zmian skórnych choroby podstawowej
+B. jest zmianą wywołaną biofilmem nazębnym, nasilaną przez współistniejącą chorobę skóry
+C. w dwóch trzecich przypadków jest pierwszym objawem choroby lub towarzyszy zmianom skórnym
+D. ogranicza się do dziąsła brzeżnego i nie obejmuje dziąsła właściwego
+E. jest objawem swoistym dla pęcherzycy zwykłej i nie występuje w przebiegu liszaja płaskiego ani tocznia
+
+### PER04-012
+
+Wskaż zmianę, która nie należy do chorób dziąseł niewywołanych biofilmem nazębnym:
+
+A. dziedziczna włókniakowatość dziąseł o podłożu genetycznym
+B. powiększenie dziąseł wywołane przewlekłym przyjmowaniem cyklosporyny
+C. plazmocytowe zapalenie dziąseł o nieznanej etiologii
+D. obwodowy ziarniniak olbrzymiokomórkowy zlokalizowany w obrębie dziąsła
+E. keratoza tarciowa powstająca wskutek przewlekłego urazu mechanicznego dziąsła
+
+### PER04-013
+
+Oceń poprawność stwierdzeń dotyczących chorób dziąseł o etiologii zapalnej i autoimmunologicznej:
+
+1) Złuszczające zapalenie dziąseł występuje w przebiegu pęcherzycy zwykłej, pemfigoidu, liszaja płaskiego i tocznia rumieniowatego.
+2) Odczyn dziąsła na pasty do zębów i płukanki ma charakter nadwrażliwości typu I.
+3) Rumień wielopostaciowy zaliczono do chorób dziąseł o etiologii zapalnej i autoimmunologicznej.
+4) Choroba Leśniowskiego-Crohna i sarkoidoza należą do zmian odczynowych o charakterze nadziąślaków.
+5) Stan zapalny dziąsła w tych jednostkach pojawia się również na dziąśle właściwym.
+
+A. 3, 4 i 5
+B. 1, 3 i 5
+C. tylko 3
+D. 2, 4 i 5
+E. 1, 3, 4 i 5
+
+### PER04-014
+
+Oceń poprawność stwierdzeń dotyczących chorób dziąseł niewywołanych biofilmem nazębnym:
+
+1) Choroby dziąseł niewywołane biofilmem podzielono ze względu na genezę na cztery grupy.
+2) Podstawą rozpoznania nadziąślaków jest badanie histopatologiczne.
+3) Do stanów przednowotworowych w obrębie dziąsła zaliczono leukoplakię i erytroplakię.
+4) Szkorbut objawia się w jamie ustnej intensywnym stanem zapalnym i samoistnym krwawieniem.
+5) Martwicze zapalenie dziąseł wywołują Actinobacillus actinomycetemcomitans oraz Porphyromonas gingivalis.
+
+A. 1, 2, 3 i 4
+B. 1, 2 i 3
+C. tylko 4
+D. 2, 3 i 5
+E. 2, 3 i 4
+
+### PER04-015
+
+Zestawienie postaci martwiczej choroby przyzębia z zakresem zmian, które jest prawidłowe, to:
+
+A. martwicze zapalenie dziąseł — zmiany obejmujące dziąsło oraz kość wyrostka zębodołowego
+B. martwicze zapalenie przyzębia — zmiany ograniczone do szczytów brodawek międzyzębowych
+C. martwicze zapalenie jamy ustnej — zmiany ograniczone do dziąsła i brodawek międzyzębowych
+D. martwicze zapalenie przyzębia — gwałtowna utrata przyczepu klinicznego i kości wyrostka zębodołowego
+E. martwicze zapalenie dziąseł — zmiany martwicze dziąsła z jednoczesnym zajęciem błony śluzowej policzków i podniebienia
+
+### PER04-016
+
+Oceń poprawność stwierdzeń dotyczących martwiczych chorób przyzębia:
+
+1) Do czynników ryzyka zalicza się złą higienę jamy ustnej, palenie tytoniu, stres i zakażenie HIV.
+2) Martwiczym chorobom przyzębia nie towarzyszy powiększenie węzłów chłonnych ani stan podgorączkowy.
+3) Choroba wywołana jest inwazją Gram-dodatnich tlenowych bakterii saprofitycznych.
+4) U dorosłych stanem predysponującym jest zakażenie HIV z liczbą CD4+ poniżej 200 i oznaczalnym poziomem wirusa.
+5) U dzieci najczęstszym stanem predysponującym jest przewlekłe przyjmowanie leków przeciwpadaczkowych.
+
+A. 4 i 5
+B. 2 i 5
+C. 1, 2, 3 i 4
+D. 1, 3 i 4
+E. 1 i 4
+
+### PER04-017
+
+Wskaż parametr, który należy określić u pacjenta z rozpoznanym zapaleniem przyzębia, aby zakwalifikować go do właściwego stadium choroby:
+
+A. odsetek zębów z kieszonkami przekraczającymi 4 mm i 6 mm z dodatnim krwawieniem
+B. odsetek zębów z kieszonkami płytszymi niż 3 mm i ujemnym wynikiem krwawienia przy zgłębnikowaniu
+C. liczba zębów utraconych z powodu próchnicy oraz jej powikłań okołowierzchołkowych
+D. liczba zębów wykazujących poziomy ubytek kości w obrębie furkacji korzeni
+E. stężenie hemoglobiny glikowanej oznaczone w dniu postawienia rozpoznania zapalenia przyzębia
+
+### PER04-018
+
+Wskaż zestaw pomiarów, który upoważnia do rozpoznania zapalenia przyzębia:
+
+A. utrata przyczepu 2 mm interproksymalnie przy dwóch sąsiadujących ze sobą zębach oraz kieszonki 3 mm
+B. utrata przyczepu 3 mm interproksymalnie na dwóch niesąsiadujących zębach powstała wskutek nawisu wypełnienia
+C. utrata przyczepu 2 mm na powierzchni przedsionkowej trzech zębów oraz kieszonki 3 mm
+D. utrata przyczepu 2 mm interproksymalnie na dwóch niesąsiadujących zębach oraz kieszonki 3 mm
+E. utrata przyczepu 3 mm na powierzchni językowej dwóch zębów oraz kieszonki 4 mm
+
+### PER04-019
+
+U 52-letniego pacjenta maksymalna interproksymalna utrata przyczepu wynosi 6 mm, radiologiczna utrata kości przekracza jedną trzecią dokoronową korzeni, maksymalna głębokość kieszonek to 7 mm, stwierdza się pionowe ubytki kości oraz zajęcie furkacji drugiego stopnia, trzy zęby utracono z powodu choroby przyzębia, zmiany obejmują 45% zębów, a funkcja żucia jest zachowana. Rozpoznanie brzmi:
+
+A. stadium II, postać uogólniona
+B. stadium III, postać zlokalizowana
+C. stadium III, postać uogólniona
+D. stadium IV, postać zlokalizowana
+E. stadium IV, postać uogólniona
+
+### PER04-020
+
+Który zestaw wartości granicznych odpowiada stadium II zapalenia przyzębia:
+
+A. CAL 1–2 mm, radiologiczna utrata kości do 15%, maksymalna głębokość kieszonek do 4 mm
+B. CAL 3–4 mm, radiologiczna utrata kości do 15%, maksymalna głębokość kieszonek do 5 mm
+C. CAL 3–4 mm, radiologiczna utrata kości od 15% do 1/3 dokoronowej, maksymalna głębokość kieszonek do 5 mm
+D. CAL 3–4 mm, radiologiczna utrata kości powyżej 1/3 dokoronowej, maksymalna głębokość kieszonek do 5 mm
+E. CAL 5 mm i więcej, radiologiczna utrata kości powyżej 1/3 dokoronowej, maksymalna głębokość kieszonek 6 mm i więcej
+
+### PER04-021
+
+Wskaż cechę, która przesądza o zakwalifikowaniu zapalenia przyzębia do stadium IV zamiast do stadium III:
+
+A. utrata co najmniej pięciu zębów w następstwie zapalenia przyzębia
+B. maksymalna interproksymalna utrata przyczepu wynosząca 5 mm i więcej
+C. radiologiczna utrata kości przekraczająca jedną trzecią dokoronową korzenia
+D. obecność zajęcia furkacji drugiego lub trzeciego stopnia przy zębach trzonowych szczęki i żuchwy
+E. maksymalna głębokość kieszonek przyzębnych wynosząca 6 mm i więcej
+
+### PER04-022
+
+Oceń poprawność stwierdzeń dotyczących zasad ustalania stadium zapalenia przyzębia:
+
+1) Stadium określa się pierwotnie za pomocą utraty przyczepu klinicznego, a gdy nie jest to możliwe, na podstawie radiologicznej utraty kości.
+2) Zajęcie furkacji drugiego lub trzeciego stopnia może przenieść przypadek do stadium III lub IV.
+3) Rozróżnienie między stadium III a stadium IV opiera się głównie na złożoności choroby.
+4) W stadium I dopuszcza się utratę dwóch zębów spowodowaną zapaleniem przyzębia.
+5) U pacjentów po leczeniu głównymi wyznacznikami stadium pozostają utrata przyczepu i radiologiczna utrata kości.
+
+A. 1, 2, 3 i 5
+B. 1, 3 i 5
+C. 4 i 5
+D. 1, 2, 3 i 4
+E. 1, 2, 4 i 5
+
+### PER04-023
+
+Wskaż stwierdzenie, które nie odpowiada zasadom określania zasięgu i stadium zapalenia przyzębia:
+
+A. postać zlokalizowaną rozpoznaje się przy zajęciu mniej niż 30% zębów
+B. postać uogólnioną rozpoznaje się przy zajęciu 30% zębów lub większej ich liczby
+C. usunięcie czynnika predysponującego upoważnia do obniżenia stadium choroby
+D. zasięg choroby dopisuje się do stadium jako jego opis kliniczny
+E. w opisie zasięgu wyróżnia się też postać sieczno-trzonową
+
+### PER04-024
+
+Oceń poprawność stwierdzeń dotyczących stopni zapalenia przyzębia:
+
+1) Stopień A rozpoznaje się przy utracie przyczepu mniejszej niż 2 mm w ciągu 5 lat.
+2) Stosunek procentowej utraty kości do wieku pacjenta powyżej 1,00 odpowiada stopniowi C.
+3) Fenotyp z dużymi złogami i małą destrukcją tkanek odpowiada stopniowi C.
+4) Bezpośrednim dowodem progresji jest utrata kości lub utrata przyczepu w funkcji czasu.
+5) Przy braku dowodów bezpośrednich progresję szacuje się na podstawie utraty kości w funkcji czasu w najbardziej zaawansowanym miejscu.
+
+A. 2, 3, 4 i 5
+B. 2, 4 i 5
+C. 1, 4 i 5
+D. 1, 2 i 4
+E. 1 i 3
+
+### PER04-025
+
+Zapalenie przyzębia występujące jako objaw choroby ogólnoustrojowej:
+
+A. powinno być klasyfikowane według choroby podstawowej zgodnie z klasyfikacją ICD
+B. stanowi odrębne stadium zapalenia przyzębia rozpoznawane u chorych na cukrzycę
+C. rozwija się w mechanizmie zależnym od biofilmu, który nasila choroba ogólnoustrojowa
+D. ogranicza się do chorób o umiarkowanym wpływie na przebieg zapalenia, takich jak otyłość i osteoporoza
+E. wymaga rozpoznania jako pierwotna jednostka periodontologiczna, a chorobę ogólnoustrojową odnotowuje się dopiero jako czynnik modyfikujący przebieg leczenia
+
+### PER04-026
+
+Wskaż wartość, której stwierdzenie u pacjenta przemawia za stopniem C zapalenia przyzębia:
+
+A. palenie mniej niż 10 papierosów dziennie w ciągu ostatnich pięciu lat
+B. cukrzyca z poziomem hemoglobiny glikowanej wynoszącym 7,0% lub więcej
+C. poziom hemoglobiny glikowanej poniżej 7,0% u chorego na cukrzycę
+D. utrata przyczepu mniejsza niż 2 mm w ciągu ostatnich 5 lat
+E. iloraz procentowej utraty kości i wieku pacjenta w przedziale 0,25 do 1,00
+
+### PER04-027
+
+U 45-letniego pacjenta z zapaleniem przyzębia nie ma wcześniejszej dokumentacji radiologicznej, w najbardziej zaawansowanym miejscu utrata kości sięga 30%, chory wypala 15 papierosów dziennie i nie ma cukrzycy. Prawidłowe określenie stopnia choroby to:
+
+A. stopień C, ponieważ czynnik ryzyka podnosi stopień wynikający z dowodu pośredniego
+B. stopień A, ponieważ nie udokumentowano progresji choroby w ciągu ostatnich 5 lat
+C. stopień B, ponieważ iloraz utraty kości i wieku mieści się w przedziale od 0,25 do 1,00
+D. stopień B, ponieważ palenie modyfikuje stadium choroby, a nie jej stopień
+E. stopień C, ponieważ iloraz utraty kości i wieku pacjenta przekracza wartość 1,00
+
+### PER04-028
+
+Pacjent leczony z powodu zapalenia przyzębia zgłasza się z nagłym bólem i wrażliwością zęba na opuk, stwierdza się wygórowanie tkanek, patologiczną ruchomość zęba oraz wysięk ropny z głębokiej kieszonki, przy prawidłowej reakcji miazgi na testy żywotności i bez cech uszkodzenia korzenia. Rozpoznanie brzmi:
+
+A. zmiana endodontyczno-periodontalna stopnia 1 u pacjenta z zapaleniem przyzębia
+B. zmiana endodontyczno-periodontalna przebiegająca z pęknięciem korzenia zęba
+C. ropień przyzębny u pacjenta bez choroby przyzębia, wywołany wniknięciem ciała obcego pod dziąsło
+D. martwicze zapalenie przyzębia z martwicą szczytów brodawek międzyzębowych
+E. ropień przyzębny u pacjenta z zapaleniem przyzębia, powstały wskutek zaostrzenia choroby
+
+### PER04-029
+
+Oceń poprawność stwierdzeń dotyczących ropni przyzębnych i zmian endodontyczno-periodontalnych:
+
+1) Zmiany endo-periodontalne bez uszkodzenia korzenia dzieli się na trzy stopnie zależne od szerokości i liczby zajętych powierzchni.
+2) Stopień 3 rozpoznaje się przy głębokich kieszonkach przyzębnych na więcej niż jednej powierzchni zęba.
+3) Do zmian endo-periodontalnych z uszkodzeniem korzenia zaliczono perły szkliwne i zagłębienia rozwojowe.
+4) Ropnie przyzębne są najrzadszą przyczyną utraty zębów w fazie leczenia podtrzymującego.
+5) Typowym objawem zespołu endo-perio jest negatywna lub zmieniona odpowiedź na testy żywotności miazgi.
+
+A. 1, 2, 3, 4 i 5
+B. 1, 2 i 5
+C. 2 i 5
+D. 3, 4 i 5
+E. 1, 2 i 4
+
+### PER04-030
+
+Oceń poprawność stwierdzeń dotyczących tkanek wokół implantów:
+
+1) Zdrowe tkanki wokół implantów rozpoznaje się przy niewielkim krwawieniu podczas zgłębnikowania.
+2) Zapalenie błony śluzowej wokół implantu cechuje postępująca utrata kości wokół wszczepu.
+3) Periimplantitis charakteryzuje się stanem zapalnym błony śluzowej i postępującą utratą kości.
+4) Zapalenie błony śluzowej wokół implantu wywołuje najczęściej biofilm.
+5) Ubytki tkanek wokół implantów cechują znaczne ubytki grzbietu wyrostka zębodołowego.
+
+A. 2 i 3
+B. tylko 4
+C. 1, 4 i 5
+D. 3, 4 i 5
+E. 2, 4 i 5

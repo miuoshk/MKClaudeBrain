@@ -1,0 +1,985 @@
+ID: ORT06-201
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących centrum oporu i centrum rotacji zęba:
+
+1) centrum oporu jest tożsame z centrum rotacji przy każdym ruchu zęba
+2) dla zębów jednokorzeniowych centrum oporu leży około 1/3 długości korzenia od szyjki
+3) centrum oporu przesuwa się dokoronowo przy chorobach przyzębia
+4) dla zębów wielokorzeniowych centrum oporu leży w okolicy rozwidlenia korzeni
+5) położenie obu centrów jest niezależne od budowy kości wokół zęba
+
+A. 1 i 2
+B. tylko 5
+C. 1 i 4
+D. 1, 2, 3 i 4
+E. 2 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Dla zębów **jednokorzeniowych** centrum oporu leży w odległości około **1/3 długości korzenia** od szyjki, a dla **wielokorzeniowych** — w okolicy **rozwidlenia korzeni**. Centrum oporu i centrum rotacji to dwa **odrębne** punkty: pierwszy to punkt przyłożenia wypadkowej siły ciężkości, drugi — punkt, przez który przechodzi oś obrotu; utożsamianie ich jest błędem pojęciowym. Położenie obu punktów **zależy** od budowy tkanki kostnej wokół zęba — przy chorobach przyzębia ulega **znacznemu obniżeniu**, a nie przesunięciu dokoronowemu, co jest odwróceniem kierunku.
+
+PROJEKT:
+encja: centrum oporu i centrum rotacji zęba
+prawda: 2, 4
+fałsz: 1 — centrum oporu i centrum rotacji to dwa odrębne punkty; 3 — przy chorobach przyzębia centrum oporu ulega obniżeniu, nie przesunięciu dokoronowemu; 5 — położenie obu centrów zależy od budowy kości wokół zęba
+dowód: [7.6] Środek ciężkości dla zębów wielokorzeniowych znajduje się w okolicy rozwidlenia korzeni zęba, dla zębów jednokorzeniowych w odległości około 1/3 długości korzenia zęba od jego szyjki
+A: mutacja=usunięcie pozycji 4 | kotwica=pozycja o zębach jednokorzeniowych jest prawdziwa | granica=pomija zęby wielokorzeniowe
+B: mutacja=podmiana pozycji 2, 4 na 5 | kotwica=niezależność brzmi jak uproszczenie | granica=położenie zależy od budowy kości
+C: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowuje prawdziwą pozycję o wielokorzeniowych | granica=oba centra są odrębnymi punktami
+D: mutacja=dodanie pozycji 1, 3 | kotwica=komplet cech brzmi wiarygodnie | granica=obie dodane pozycje są odwrócone
+E: KLUCZ
+
+---
+
+ID: ORT06-202
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Jeżeli punkt przyłożenia siły znajduje się bardzo blisko centrum oporu zęba, uzyskuje się:
+
+A. liniowe przesunięcie zęba
+B. kontrolowane nachylenie zęba
+C. czysty tork
+D. rotację zęba wokół osi długiej
+E. niekontrolowane nachylenie zęba
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Jeżeli siła przyłożona do zęba znajduje się blisko jego centrum oporu, oś obrotu **ginie w nieskończoności** i uzyskuje się **liniowe przesunięcie** — w praktyce klinicznej trudne do osiągnięcia, bo wymaga bezpośredniego przyłożenia siły w tym punkcie. Nachylenie **kontrolowane** zachodzi, gdy centrum rotacji leży przy wierzchołku korzenia, a **niekontrolowane** — gdy punkt przyłożenia siły oddalony jest od centrum oporu, na przykład przez łuk wargowy płytki Schwarza. Tork powstaje, gdy siła przyłożona jest **apikalnie** względem centrum oporu, a centrum obrotu leży dokoronowo — to sytuacja przeciwna do opisanej.
+
+PROJEKT:
+encja: skutek przyłożenia siły blisko centrum oporu
+dowód: [7.6] Jeżeli siła przyłożona do zęba znajduje się blisko jego środka oporu (ciężkości), to oś obrotu ginie w nieskończoności i uzyskuje się liniowe przesunięcie
+A: KLUCZ
+B: mutacja=warunek | kotwica=prawdziwy ruch, ale przy sile blisko wierzchołka | granica=centrum rotacji leży wtedy przy wierzchołku
+C: mutacja=warunek | kotwica=tork to realny ruch korzenia | granica=wymaga siły apikalnej względem centrum oporu
+D: mutacja=ruch | kotwica=rotacja wymaga pary sił | granica=nie jest skutkiem przyłożenia blisko centrum oporu
+E: mutacja=warunek | kotwica=prawdziwy ruch, ale przy sile oddalonej | granica=tu siła działa blisko centrum oporu
+
+---
+
+ID: ORT06-203
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących stosunku momentu siły do siły (M/F):
+
+1) w nachyleniu niekontrolowanym M/F wynosi 0/1
+2) w nachyleniu kontrolowanym M/F wynosi od 4/1 do 7/1
+3) w translacji M/F wynosi 10/1
+4) w torku M/F musi wynosić co najmniej 12/1
+5) największa wartość M/F odpowiada nachyleniu niekontrolowanemu
+
+A. tylko 5
+B. 1, 2, 3 i 4
+C. 2, 3 i 5
+D. 1, 3 i 4
+E. 1, 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W nachyleniu **niekontrolowanym** stosunek M/F wynosi **0/1**, w nachyleniu **kontrolowanym** — od **4/1 do 7/1**, w **translacji** — **10/1**, a w **torku**, wymagającym co najmniej **12/1**, wartość jest największa spośród czterech kombinacji. Fałszywe jest przypisanie największej wartości nachyleniu niekontrolowanemu — tam współczynnik jest **najmniejszy**, bo punkt przyłożenia siły leży blisko centrum oporu, a punkt obrotu tuż obok niego przesunięty ku wierzchołkowi. Rosnąca wartość M/F od 0/1 do 12/1 odzwierciedla przesuwanie się centrum rotacji od korony w stronę nieskończoności, a dalej ku wierzchołkowi korzenia.
+
+PROJEKT:
+encja: stosunek momentu siły do siły w czterech kombinacjach ruchu
+prawda: 1, 2, 3, 4
+fałsz: 5 — największa wartość M/F odpowiada torkowi, nie nachyleniu niekontrolowanemu
+dowód: [7.6] Stosunek momentu siły do siły działającej na ten ząb wynosi: M/F = 0/1
+A: mutacja=usunięcie pozycji 1, 2, 3, 4 | kotwica=skrajność bywa kluczem | granica=cztery pozycje liczbowe są prawdziwe
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 4 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija nachylenie niekontrolowane i tork
+D: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija nachylenie kontrolowane
+E: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=największa wartość odpowiada torkowi
+
+---
+
+ID: ORT06-204
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zastosowane siły ortodontyczne nie powinny na ogół przekraczać wartości:
+
+A. 20 g na 1 cm² powierzchni korzenia
+B. 50 g na 1 cm² powierzchni korzenia
+C. 100 g na 1 cm² powierzchni korzenia
+D. 150 g na 1 cm² powierzchni korzenia
+E. 200 g na 1 cm² powierzchni korzenia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zastosowane siły nie powinny na ogół przekraczać **50 g na 1 cm² powierzchni korzenia**. Wartość ta koresponduje z klasyfikacją Schwarza: siły **IV stopnia**, przekraczające **50 g/cm²**, doprowadzają do zgniecenia tkanek przyzębia i nie powinny być stosowane w leczeniu. Bezpieczny zakres obejmuje siły **II i III stopnia** (15–50 g/cm²) — słabe i średnie, wykorzystywane w aparatach regulacyjnych. Siły **I stopnia** (do 15 g/cm²) są podprogowe i nie powodują zmiany położenia zęba.
+
+PROJEKT:
+encja: graniczna wartość siły ortodontycznej na powierzchnię korzenia
+dowód: [7.6] nie powinny na ogół przekraczać siły 50 g na 1 cm² powierzchni korzenia
+A: mutacja=wartość | kotwica=sąsiaduje z prawidłową granicą | granica=źródło podaje 50 g/cm²
+B: KLUCZ
+C: mutacja=wartość | kotwica=dwukrotność prawidłowej granicy | granica=to zakres IV stopnia, szkodliwy
+D: mutacja=wartość | kotwica=wartość skrajna sugeruje bezpieczeństwo | granica=przekracza próg uszkodzenia tkanek
+E: mutacja=wartość | kotwica=czterokrotność prawidłowej granicy | granica=zdecydowanie przekracza próg IV stopnia
+
+---
+
+ID: ORT06-205
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących optymalnych sił dla wybranych ruchów zębów:
+
+1) nachylenie małych zębów wymaga siły 20–30 g
+2) translacja większych zębów wymaga siły 100–150 g
+3) ekstruzja wymaga siły większej niż intruzja
+4) przemieszczenie korzenia dużego zęba wymaga siły 120–150 g
+5) rotacja wymaga siły mniejszej niż intruzja
+
+A. 1, 2, 3 i 4
+B. 3 i 5
+C. tylko 4
+D. 1, 2 i 4
+E. wszystkie wymienione
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Nachylenie małych zębów wymaga siły **20–30 g**, translacja większych zębów **100–150 g**, a przemieszczenie korzenia dużego zęba **120–150 g** — trzy wartości wprost z tabeli optymalnych sił. Ekstruzja (**30–75 g**) wymaga siły rzeczywiście **większej** niż intruzja (**15–25 g**), co odzwierciedla różnicę w podatności strefy nacisku i ciągnienia. Fałszywa jest ostatnia pozycja: rotacja wymaga siły **50–75 g**, czyli **większej**, a nie mniejszej niż intruzja — to odwrócenie relacji między dwoma sąsiadującymi w tabeli ruchami.
+
+PROJEKT:
+encja: optymalne siły dla różnych ruchów zębów
+prawda: 1, 2, 3, 4
+fałsz: 5 — rotacja wymaga siły 50–75 g, większej niż intruzja (15–25 g)
+dowód: [7.6] Nachylenia małych zębów: 20–30 g
+A: KLUCZ
+B: mutacja=podmiana pozycji 1, 2, 4 na 5 | kotwica=obie pozycje o porównaniach brzmią wiarygodnie | granica=rotacja wymaga większej siły niż intruzja
+C: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=przemieszczenie korzenia jest prawdziwe | granica=pomija trzy prawdziwe pozycje
+D: mutacja=usunięcie pozycji 3 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija porównanie ekstruzji i intruzji
+E: mutacja=dodanie pozycji 5 | kotwica=komplet cech brzmi wiarygodnie | granica=rotacja wymaga większej siły niż intruzja
+
+---
+
+ID: ORT06-206
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena czterech stopni działania biologicznego według Schwarza jest prawidłowa?
+
+A. siły I stopnia powodują natychmiastową zmianę położenia zęba
+B. siły II stopnia przerywają całkowicie krążenie krwi w naczyniach włosowatych
+C. siły III stopnia przekraczają ciśnienie kapilarne, nie zaciskając całkowicie ozębnej
+D. siły IV stopnia są zalecane przy leczeniu wymagającym szybkich efektów
+E. siły wykorzystywane w aparatach regulacyjnych to wyłącznie I i IV stopień
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Siły **III stopnia** (20–50 g/cm²) przekraczają ciśnienie kapilarne krwi, **nie zaciskając jednak całkowicie** tkanki ozębnowej. Siły **I stopnia** są podprogowe (do 15 g/cm²) i **nie powodują** zmiany położenia zęba — przykładem jest równowaga sił mięśni warg i policzków. Siły **II stopnia** (15–20 g/cm²) są słabe lub krótkotrwałe i **nie przerywają** krążenia krwi w naczyniach włosowatych, tylko częściowo zwężają przestrzeń ozębnową. Siły **IV stopnia**, przekraczające 50 g/cm², doprowadzają do zgniecenia tkanek przyzębia i **nie powinny** być w ogóle stosowane. W aparatach regulacyjnych wykorzystuje się siły **II i III** stopnia.
+
+PROJEKT:
+encja: cztery stopnie działania biologicznego Schwarza
+dowód: [7.6] siły nacisku przekraczają ciśnienie kapilarne krwi, nie zaciskając jednak całkowicie tkanki ozębnowej (20–50 g/cm²)
+A: mutacja=stopień i skutek | kotwica=siły podprogowe brzmią jak minimalny bodziec | granica=I stopień nie zmienia położenia zęba
+B: mutacja=stopień i skutek | kotwica=słabe siły kojarzą się z brakiem efektu | granica=II stopień tylko częściowo zwęża przestrzeń
+C: KLUCZ
+D: mutacja=zalecenie | kotwica=duża siła sugeruje szybszy efekt | granica=IV stopień nie powinien być stosowany
+E: mutacja=zakres | kotwica=skrajne stopnie brzmią jak bezpieczny wybór | granica=stosuje się stopnie II i III
+
+---
+
+ID: ORT06-207
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących stref nacisku i ciągnienia w ozębnej:
+
+1) w strefie nacisku następuje resorpcja kości
+2) w strefie ciągnienia następuje apozycja kości
+3) strefa ciągnienia charakteryzuje się zwężeniem szpary ozębnowej
+4) w strefie ciągnienia fibroblasty przybierają kształt wrzecionowaty
+5) w strefie nacisku przepływ w naczyniach krwionośnych ulega przyspieszeniu
+
+A. 1, 2, 3 i 4
+B. 1, 2, 4 i 5
+C. 3 i 5
+D. tylko 4
+E. 1, 2 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W strefie **nacisku** następuje **resorpcja kości**, a w strefie **ciągnienia** — **apozycja kości**; w tej drugiej strefie komórki ozębnej, głównie fibroblasty, przybierają **kształt wrzecionowaty**, układając się wzdłuż pęczków włókien. Fałszywe jest przypisanie zwężenia szpary strefie ciągnienia: to strefa **nacisku** charakteryzuje się **zredukowaną szerokością** szpary ozębnowej, podczas gdy strefa ciągnienia ulega **poszerzeniu**. W strefie nacisku przepływ w naczyniach krwionośnych i chłonnych ulega natomiast **spowolnieniu**, nie przyspieszeniu.
+
+PROJEKT:
+encja: strefy nacisku i ciągnienia w ozębnej
+prawda: 1, 2, 4
+fałsz: 3 — zwężenie szpary ozębnowej cechuje strefę nacisku, nie ciągnienia; 5 — w strefie nacisku przepływ w naczyniach ulega spowolnieniu, nie przyspieszeniu
+dowód: [7.6] Strefa nacisku charakteryzuje się zredukowaną szerokością szpary ozębnej
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zwężenie cechuje strefę nacisku
+B: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=w strefie nacisku przepływ zwalnia
+C: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=obie pozycje brzmią jak realne cechy | granica=oba kierunki są odwrócone
+D: mutacja=usunięcie pozycji 1, 2 | kotwica=fibroblasty rzeczywiście zmieniają kształt | granica=pomija resorpcję i apozycję kości
+E: KLUCZ
+
+---
+
+ID: ORT06-208
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent 14 lat, ekstrakcja z powodu leczenia ortodontycznego, planowane cofanie kła. Ze względu na zaokrąglony przekrój korzenia kła spodziewanym powikłaniem rotacji jest:
+
+A. brak jakichkolwiek zmian w ozębnej
+B. trwałe uszkodzenie włókien ozębnej bez możliwości powrotu
+C. częsty nawrót wady po zakończeniu leczenia
+D. natychmiastowa resorpcja korzenia
+E. całkowite ustanie ruchu zęba
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rotacja wywołuje zmiany uzależnione od kształtu przekroju korzenia. Jeżeli jest on zbliżony do **koła** — jak w zębach siecznych i **kłach** — powoduje jedynie **naciągnięcie włókien**, których bardzo wysoka **zdolność powrotu do stanu wyjściowego** jest przyczyną **częstych nawrotów wady**. To właśnie ten mechanizm uzasadnia przedłużoną retencję po korekcie rotacji. Przy innych przekrojach poziomych korzenia dochodzi do różnych stanów nacisku i pociągania na powierzchni zębodołu, a nie do jednorodnego naciągnięcia włókien.
+
+PROJEKT:
+encja: rotacja zęba o okrągłym przekroju korzenia
+dowód: [7.6] których bardzo wysoka zdolność powrotu do stanu wyjściowego jest przyczyną częstych nawrotów wady
+A: mutacja=skutek | kotwica=naciągnięcie brzmi jak zmiana minimalna | granica=włókna ulegają naciągnięciu, nie są bez zmian
+B: mutacja=charakter zmiany | kotwica=naciągnięcie sugeruje trwałe uszkodzenie | granica=włókna wracają do stanu wyjściowego
+C: KLUCZ
+D: mutacja=powikłanie | kotwica=resorpcja to realne ryzyko ruchu zęba | granica=tu opisano naciąganie włókien, nie resorpcję
+E: mutacja=skutek | kotwica=ustanie ruchu opisano przy innych mechanizmach | granica=ruch zachodzi, ale grozi nawrotem
+
+---
+
+ID: ORT06-209
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących resorpcji bezpośredniej kości zębodołu:
+
+1) występuje przy słabym nacisku niezaburzającym krążenia krwi
+2) osteoklasty pojawiają się w strefie ucisku po 24 godzinach
+3) po 36 godzinach w strefie ciągnienia pojawia się pasmo osteoblastów
+4) po 2–4 dniach w strefie ciągnienia widoczne są osteoidy
+5) proces trwa od 1 do 2 tygodni, zanim wystąpi resorpcja
+
+A. wszystkie wymienione
+B. 1, 2, 3 i 4
+C. tylko 5
+D. 2, 3 i 4
+E. 1 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Resorpcja bezpośrednia występuje przy **słabym nacisku**, nie przerywającym krążenia krwi. Po **12 godzinach** obserwuje się wzmożoną proliferację komórek, po **24 godzinach** pojawiają się **osteoklasty** w strefie ucisku, po **36 godzinach** w strefie ciągnienia powstaje pasmo **osteoblastów**, a po **2–4 dniach** widoczne są tam **osteoidy** — znak rozpoczynającej się apozycji. Fałszywy jest natomiast czas trwania: **1–2 tygodnie zanim wystąpi resorpcja** to opóźnienie charakterystyczne dla resorpcji **pośredniej**, wywoływanej przez siły zbyt duże i niefizjologiczne — resorpcja bezpośrednia przebiega znacznie szybciej.
+
+PROJEKT:
+encja: resorpcja bezpośrednia kości zębodołu
+prawda: 1, 2, 3, 4
+fałsz: 5 — okres 1–2 tygodni przed wystąpieniem resorpcji cechuje resorpcję pośrednią, nie bezpośrednią
+dowód: [7.6] przy słabym nacisku, nie przerywając krążenia krwi, przy którym jest zachowana aktywność komórkowa
+A: mutacja=dodanie pozycji 5 | kotwica=komplet etapów czasowych brzmi wiarygodnie | granica=1–2 tygodnie cechuje resorpcję pośrednią
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 2, 3, 4 | kotwica=czas trwania procesu bywa kluczowy | granica=cztery pozycje opisują resorpcję bezpośrednią
+D: mutacja=usunięcie pozycji 1 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija warunek słabego nacisku
+E: mutacja=podmiana pozycji 2, 3, 4 na 5 | kotwica=zachowuje prawdziwą pozycję o nacisku | granica=1–2 tygodnie cechuje resorpcję pośrednią
+
+---
+
+ID: ORT06-210
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka 16 lat, nachylenie zęba siecznego dużą siłą jednorazową. Po dwóch godzinach obserwacji przewidywanym stanem ozębnej w strefie największego ucisku jest:
+
+A. proliferacja fibroblastów
+B. nieodwracalna martwica
+C. wzmożona aktywność osteoklastów
+D. brak jakichkolwiek zmian
+E. odwracalne niedokrwienie
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zbyt duże, niefizjologiczne siły wywołują w strefie największego ucisku **martwicę ozębnej**, zwłaszcza przy nachyleniu zęba — to opis resorpcji **pośredniej**. Po **dwóch godzinach martwica jest nieodwracalna**, a sąsiadująca z nią kość zębodołu jest resorbowana **pośrednio, podminowująco**, z przestrzeni szpiku sąsiedniej kości gąbczastej, gdzie aktywność komórkowa jest zachowana. Cały proces do wystąpienia resorpcji trwa **1–2 tygodnie**, a w tym okresie **nie ma żadnego ruchu zęba** — dopiero potem następuje przerywane, a następnie ciągłe powolne przesuwanie.
+
+PROJEKT:
+encja: martwica ozębnej po sile jednorazowej dużej
+dowód: [7.6] Po dwóch godzinach martwica jest nieodwracalna
+A: mutacja=proces | kotwica=proliferacja cechuje resorpcję bezpośrednią | granica=tu działa siła duża, nie słaba
+B: KLUCZ
+C: mutacja=komórki | kotwica=osteoklasty pojawiają się w resorpcji bezpośredniej | granica=po 24 godzinach, przy słabym nacisku
+D: mutacja=skutek | kotwica=krótki czas sugeruje brak reakcji | granica=po dwóch godzinach martwica jest już nieodwracalna
+E: mutacja=charakter zmiany | kotwica=niedokrwienie brzmi jak stan przejściowy | granica=po dwóch godzinach staje się nieodwracalne
+
+---
+
+ID: ORT06-211
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zakotwienie, w którym opór jednostki kotwiącej jest identyczny z oporem jednostki przesuwanej, nazywa się zakotwieniem:
+
+A. maksymalnym
+B. stacjonarnym
+C. wzajemnym
+D. umiarkowanym
+E. minimalnym
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zakotwienie **wzajemne** charakteryzuje się identycznym oporem jednostki kotwiącej i jednostki przesuwanej — klasycznym przykładem jest **zamykanie diastemy**, gdzie oba sąsiadujące zęby przesuwają się ku sobie w równym stopniu. Zakotwienie **stacjonarne** to sytuacja przeciwna: jednostka kotwiąca stawia **wielki opór** jednostce przesuwanej. Maksymalne, umiarkowane i minimalne to podział zakotwienia stacjonarnego **według użytej siły**, a nie odrębne kategorie równorzędne z wzajemnym i stacjonarnym.
+
+PROJEKT:
+encja: zakotwienie wzajemne
+dowód: [7.6] Wzajemne – opór jednostki kotwiącej jest identyczny z oporem jednostki przesuwanej, np. zamykanie diastemy
+A: mutacja=rodzaj | kotwica=maksymalne to realny podział siły | granica=to podział zakotwienia stacjonarnego
+B: mutacja=rodzaj | kotwica=opór wielki sugeruje sytuację opisaną | granica=stacjonarne ma nierówny opór obu jednostek
+C: KLUCZ
+D: mutacja=rodzaj | kotwica=umiarkowane to realny stopień siły | granica=to podział zakotwienia stacjonarnego
+E: mutacja=rodzaj | kotwica=minimalne to realny stopień siły | granica=to podział zakotwienia stacjonarnego
+
+---
+
+ID: ORT06-212
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena miniimplantów ortodontycznych jest prawidłowa?
+
+A. wymagają skomplikowanych zabiegów chirurgicznych do umieszczenia
+B. po umieszczeniu wymagają okresu osteointegracji przed obciążeniem
+C. mogą być natychmiast obciążone siłami ortodontycznymi
+D. ich usunięcie zawsze pozostawia trwały ubytek w kości
+E. wykonuje się je wyłącznie ze stali chirurgicznej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Miniimplanty charakteryzuje **natychmiastowa możliwość obciążenia** siłami ortodontycznymi — to jedna z kluczowych zalet odróżniających je od implantów **osteointegracyjnych**, które wymagają czasu osteointegracji przed obciążeniem. Procedura umieszczenia jest **prosta**, niewymagająca skomplikowanych zabiegów chirurgicznych, a łatwe usunięcie **nie pozostawia ubytku** w tkance kostnej. Wykonuje się je z różnych materiałów biokompatybilnych: stali chirurgicznej, stopu tytanowo-wanadowego oraz stopów tytanu, a nie wyłącznie ze stali.
+
+PROJEKT:
+encja: charakterystyka miniimplantów
+dowód: [7.7] Natychmiastowa możliwość obciążenia siłami ortodontycznymi
+A: mutacja=procedura | kotwica=implantacja kojarzy się z chirurgią | granica=procedura jest prosta
+B: mutacja=typ implantu | kotwica=prawdziwa cecha, ale implantów osteointegracyjnych | granica=miniimplanty obciąża się natychmiast
+C: KLUCZ
+D: mutacja=następstwo usunięcia | kotwica=implant wydaje się trwale osadzony | granica=usunięcie nie pozostawia ubytku
+E: mutacja=materiał | kotwica=stal jest jednym z materiałów | granica=stosuje się też stopy tytanu
+
+---
+
+ID: ORT06-213
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klasyfikacji implantów ortodontycznych:
+
+1) implanty podniebienne należą do grupy osteointegracyjnych
+2) minipłytki wymagają czasu osteointegracji przed obciążeniem
+3) onplanty zaliczane są do implantów osteointegracyjnych
+4) miniśruby dopuszczają natychmiastowe obciążenie
+5) implanty okolicy zatrzonowcowej należą do grupy nieosteointegracyjnej
+
+A. 1, 2, 3 i 4
+B. 1, 3 i 4
+C. tylko 2
+D. 2 i 5
+E. 1, 2, 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Do implantów **osteointegracyjnych**, wymagających obciążenia dopiero po czasie osteointegracji, należą **implanty podniebienne**, implanty okolicy zatrzonowcowej, **onplanty** i implanty ortodontyczne. Do implantów **nieosteointegracyjnych**, dopuszczających natychmiastowe obciążenie, należą minipłytki, **miniimplanty (miniśruby)** i ortoimplanty. Fałszywe są więc dwie pozycje: **minipłytki** dopuszczają natychmiastowe obciążenie, a nie wymagają osteointegracji, a **implanty okolicy zatrzonowcowej** należą do grupy osteointegracyjnej, nie nieosteointegracyjnej — obie pozycje zamieniają obie grupy miejscami.
+
+PROJEKT:
+encja: klasyfikacja implantów ortodontycznych
+prawda: 1, 3, 4
+fałsz: 2 — minipłytki dopuszczają natychmiastowe obciążenie, nie wymagają osteointegracji; 5 — implanty okolicy zatrzonowcowej należą do grupy osteointegracyjnej
+dowód: [7.7] Implanty osteointegracyjne – obciążenie po czasie osteointegracji: implanty podniebienne, implanty okolicy zatrzonowcowej, onplanty
+A: mutacja=dodanie pozycji 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=minipłytki obciąża się natychmiast
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=minipłytki kojarzą się z osteointegracją | granica=minipłytki są nieosteointegracyjne
+D: mutacja=podmiana pozycji 1, 3, 4 na 5 | kotwica=obie pozycje brzmią jak realne przypisania | granica=obie grupy są zamienione miejscami
+E: mutacja=dodanie pozycji 2, 5 | kotwica=komplet brzmi wiarygodnie | granica=obie dodane pozycje są odwrócone
+
+---
+
+ID: ORT06-214
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Metoda wprowadzania implantów obejmująca nawiercanie, gwintowanie i wkręcanie, stosowana przy większości implantów protetycznych, to metoda:
+
+A. implantów samowkręcających
+B. implantów samogwintujących
+C. wstępnego gwintowania
+D. jednoetapowa z zaznaczeniem miejsca
+E. dwuetapowa uniwersalna
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Metoda **wstępnego gwintowania**, stosowana przy większości implantów protetycznych, obejmuje kolejno: **nawiercanie, gwintowanie, wkręcanie**. Implanty **samowkręcające**, typowe dla większości miniimplantów ortodontycznych, wprowadza się metodą jedno- lub dwuetapową z zaznaczeniem miejsca, bez osobnego gwintowania. Implanty **samogwintujące** wymagają natomiast sekwencji: zaznaczenie, nawiercenie, wprowadzenie — jednoetapowo lub dwuetapowo przy grubej warstwie kortykalnej. Wszystkie trzy metody różnią się właśnie obecnością i kolejnością etapu gwintowania.
+
+PROJEKT:
+encja: metoda wstępnego gwintowania
+dowód: [7.7] Wstępne gwintowanie (większość implantów protetycznych): nawiercanie–gwintowanie–wkręcanie
+A: mutacja=metoda | kotwica=prawdziwa metoda, ale bez osobnego gwintowania | granica=stosowana przy miniimplantach ortodontycznych
+B: mutacja=metoda | kotwica=prawdziwa metoda z innej sekwencji | granica=obejmuje zaznaczenie, nie gwintowanie wstępne
+C: KLUCZ
+D: mutacja=etapowość | kotwica=jednoetapowość brzmi jak uproszczenie | granica=metoda obejmuje trzy odrębne etapy
+E: mutacja=etapowość | kotwica=dwuetapowość dotyczy innych implantów | granica=to metoda z gwintowaniem wstępnym
+
+---
+
+ID: ORT06-215
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących sił i biomechaniki miniimplantów:
+
+1) sprężynki NiTi łączące miniimplant z zębami działają siłą 50–150 g
+2) linia działania siły powinna przebiegać przez oś długą miniimplantu
+3) momenty siły wokół głównej osi MI są dobrze tolerowane
+4) projekt aparatu należy wykonać przed umieszczeniem MI
+5) miniimplanty stanowią zakotwienie wewnątrzustne pozazębowe
+
+A. 1, 2, 4 i 5
+B. 3 i 5
+C. tylko 3
+D. 1, 3 i 4
+E. wszystkie wymienione
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Źródłem siły łączącej miniimplant z przemieszczanymi zębami mogą być **sprężynki NiTi** działające siłą **50–150 g**. Linia działania siły powinna zawsze przebiegać przez **oś długą** miniimplantu, dlatego **precyzyjne zaprojektowanie** aparatu należy wykonać **przed** jego umieszczeniem. Miniimplanty stanowią przykład **wewnątrzustnego pozazębowego** zakotwienia maksymalnego. Fałszywa jest ocena tolerancji momentów siły: momenty powstałe wokół głównej osi MI, dające ruch wkręcający lub wykręcający, **nie są dobrze tolerowane** i **powinno się ich unikać**.
+
+PROJEKT:
+encja: siły i biomechanika miniimplantów
+prawda: 1, 2, 4, 5
+fałsz: 3 — momenty siły wokół głównej osi MI nie są dobrze tolerowane i należy ich unikać
+dowód: [7.7] Momenty siły powstałe wokół głównej osi MI (ruch wkręcający lub wykręcający) nie są dobrze tolerowane
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija sprężynki, oś i projekt aparatu
+C: mutacja=usunięcie pozycji 1, 2, 4, 5 | kotwica=projekt aparatu wydaje się kluczowy | granica=momenty siły nie są dobrze tolerowane
+D: mutacja=podmiana pozycji 2, 5 na 3 | kotwica=zachowuje prawdziwą pozycję o sprężynkach | granica=momenty siły nie są dobrze tolerowane
+E: mutacja=dodanie pozycji 3 | kotwica=komplet cech brzmi wiarygodnie | granica=momenty siły nie są dobrze tolerowane
+
+---
+
+ID: ORT06-216
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka 32 lata, liczne braki zębowe w strefach podparcia, planowane cofnięcie i intruzja zębów przednich górnych bez współpracy zdyscyplinowanego noszenia aparatu zewnątrzustnego. Najkorzystniejszym rozwiązaniem zakotwienia jest:
+
+A. płytka Nance
+B. łuk Goshgariana
+C. miniimplant ortodontyczny
+D. Headgear
+E. Lip-bumper
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Miniimplanty stanowią zakotwienie **maksymalne**, wymagane przy trudnościach w uzyskaniu zakotwienia u pacjentów **dorosłych** z brakami zębowymi w strefach podparcia. Wskazaniem wprost wymienionym jest **cofnięcie i/lub intruzja zębów przednich**. Kluczowa przewaga nad tradycyjnymi metodami — płytką Nance, łukiem Goshgariana czy Headgearem — polega na tym, że **nie wymagają współpracy** pacjenta, bo działają jako stałe, ciągłe źródło siły niezależne od dyscypliny noszenia. Lip-bumper jest natomiast aparatem czynnościowym stosowanym w żuchwie, o zupełnie innym mechanizmie.
+
+PROJEKT:
+encja: wskazania do miniimplantu jako zakotwienia
+dowód: [7.7] pozwala na zastąpienie z dużą skutecznością tradycyjnych procedur zakotwienia z wykorzystaniem elementów wewnątrz- i zewnątrzustnych, takich jak płytka Nance, łuk Goshgariana, Headgear, Lip-bumper, które wymagają współpracy ze strony pacjenta
+A: mutacja=metoda | kotwica=realna metoda zakotwienia | granica=wymaga współpracy pacjenta
+B: mutacja=metoda | kotwica=realny aparat grubołukowy | granica=wymaga współpracy pacjenta
+C: KLUCZ
+D: mutacja=metoda | kotwica=klasyczny aparat zewnątrzustny | granica=wymaga zdyscyplinowanego noszenia
+E: mutacja=aparat | kotwica=również aparat wzmacniający zakotwienie | granica=to aparat czynnościowy w żuchwie
+
+---
+
+ID: ORT06-217
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną aparatów grubołukowych jest stwierdzenie, że:
+
+A. wykonuje się je z drutów o przekroju okrągłym i średnicy 0,3–0,5 mm
+B. umocowuje się je wyłącznie przez przywiązanie do standardowych zamków
+C. wykonuje się je z drutów o przekroju okrągłym i średnicy 0,8–1,1 mm
+D. nazwa wynika z zastosowania grubej warstwy akrylu
+E. nie mogą być przylutowane bezpośrednio do pierścieni
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Nazwa „grubołukowe" związana jest z wykonaniem z **drutów ze stali nierdzewnej**, o przekroju **okrągłym** i średnicy **od 0,8 do 1,1 mm** — a nie z zastosowaniem akrylu, którego te aparaty w większości nie mają. Wspólną cechą jest umocowanie do pierścieni zacementowanych na zębach trzonowych na jeden z **trzech** sposobów: przez przywiązanie do specjalnych lub standardowych zamków, albo przez **bezpośrednie przylutowanie** drutu do pierścieni — ograniczenie do jednej metody, tak jak zawężenie do zamków standardowych, jest niepełne.
+
+PROJEKT:
+encja: definicja aparatów grubołukowych
+dowód: [7.8] wykonaniem ich z drutów ze stali nierdzewnej, o przekroju okrągłym i średnicy od 0,8 do 1,1 mm
+A: mutacja=wartość | kotwica=cienki drut sugeruje elastyczność | granica=źródło podaje 0,8–1,1 mm
+B: mutacja=zakres | kotwica=zamki standardowe to jedna z metod | granica=dopuszczalne jest też przylutowanie
+C: KLUCZ
+D: mutacja=źródło nazwy | kotwica=akryl kojarzy się z masywnością aparatu | granica=nazwa wynika z grubości drutu
+E: mutacja=metoda | kotwica=lutowanie brzmi jak metoda trwała | granica=przylutowanie jest jedną z dopuszczalnych metod
+
+---
+
+ID: ORT06-218
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących łuku W i aparatu Quad-Helix:
+
+1) łuk W został opisany przez Rickettsa
+2) łuk W polecany jest szczególnie u pacjentów z rozszczepem szczęki
+3) Quad-Helix ma w korpusie sześć okrągłych zamkniętych pętelek
+4) ramiona boczne Quad-Helix przylegają do podniebiennych powierzchni zębów bocznych
+5) Quad-Helix jest dostępny wyłącznie jako aparat wykonywany indywidualnie
+
+A. 1, 2 i 4
+B. 3 i 5
+C. tylko 1
+D. 1, 2, 3 i 4
+E. 2, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Łuk W został opisany przez **Rickettsa** i polecany jest szczególnie u pacjentów **z rozszczepem szczęki** do poszerzania przedniej części łuku zębowego. Ramiona boczne aparatu Quad-Helix **przylegają do podniebiennych powierzchni zębów bocznych**. Fałszywe są dwie pozycje liczbowe: w skład korpusu Quad-Helix wchodzą **cztery**, nie sześć, okrągłe zamknięte pętelki — nazwa aparatu wprost to sugeruje. Quad-Helix jest dostępny zarówno jako **łuk gotowy** w różnych rozmiarach, jak i wykonywany **indywidualnie**, więc ograniczenie do jednej opcji jest błędne.
+
+PROJEKT:
+encja: łuk W i aparat Quad-Helix
+prawda: 1, 2, 4
+fałsz: 3 — korpus Quad-Helix zawiera cztery pętelki, nie sześć; 5 — Quad-Helix jest dostępny zarówno jako gotowy, jak i indywidualny
+dowód: [7.8.1] W skład korpusu wchodzą połączone cztery okrągłe zamknięte pętelki
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=obie pozycje liczbowe brzmią jak szczegóły techniczne | granica=obie są przekłamane
+C: mutacja=usunięcie pozycji 2, 4 | kotwica=autorstwo łuku W jest prawdziwe | granica=pomija wskazanie i budowę ramion
+D: mutacja=podmiana pozycji 3 na dodanie | kotwica=zachowuje trzy prawdziwe pozycje | granica=korpus ma cztery pętelki, nie sześć
+E: mutacja=podmiana pozycji 1 na 3, 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-219
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Aparat Bi-Helix różni się od Quad-Helix przede wszystkim tym, że:
+
+A. wykonany jest z drutu o mniejszej średnicy
+B. nie ma pętli w tylnej części podniebienia
+C. jest przeznaczony wyłącznie do łuku dolnego
+D. nie może być dostępny jako łuk gotowy
+E. nie daje efektu ortopedycznego w uzębieniu mieszanym
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Aparat Bi-Helix, wykonany z **tej samej średnicy drutu** co Quad-Helix, ma prostszą konstrukcję: **nie ma pętli w tylnej części podniebienia**, za to ma pętle przednie na wysokości zębów siecznych bocznych — poprawia to komfort użytkowania bez ograniczania zastosowania. Podobnie jak Quad-Helix, służy głównie do poszerzania łuku **górnego**, choć znane są modyfikacje dla dolnego, i jest dostępny zarówno jako **łuk gotowy**, jak i wykonywany indywidualnie. W uzębieniu mlecznym i wczesnym mieszanym oba aparaty dają efekt **ortopedyczny i ortodontyczny**.
+
+PROJEKT:
+encja: różnica między Bi-Helix a Quad-Helix
+dowód: [7.8.1] Nie ma w nim pętli w tylnej części podniebienia, ale są pętle przednie na wysokości zębów siecznych bocznych
+A: mutacja=parametr | kotwica=grubość drutu bywa różna między aparatami | granica=oba wykonuje się z tej samej średnicy
+B: KLUCZ
+C: mutacja=łuk | kotwica=modyfikacje dolne istnieją | granica=oba aparaty służą głównie łukowi górnemu
+D: mutacja=dostępność | kotwica=prostsza budowa mogłaby sugerować wyłącznie wersję gotową | granica=dostępny w obu formach
+E: mutacja=efekt | kotwica=uzębienie mieszane bywa okresem ograniczonym | granica=daje efekt ortopedyczny i ortodontyczny
+
+---
+
+ID: ORT06-220
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną aktywacji aparatów typu Quad-Helix jest stwierdzenie, że:
+
+A. rozpiętość łuku aktywnego jest mniejsza od rozpiętości istniejącej w jamie ustnej
+B. ponowna aktywacja następuje po 1–2 miesiącach leczenia
+C. aktywację najlepiej przeprowadzać bezpośrednio w jamie ustnej
+D. aparaty cementuje się w formie nieaktywnej
+E. system MIA utrudnia wysuwanie łuku w celu aktywacji
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Ponowna aktywacja łuku następuje po **1–2 miesiącach** leczenia. Aparaty cementuje się w formie **zaktywowanej**, a rozpiętość łuku aktywnego jest **większa o połowę szerokości zęba trzonowego** od rozpiętości istniejącej w jamie ustnej — nie mniejsza. Aktywacja **w jamie ustnej** utrudnia kontrolę zarówno kierunku, jak i wielkości sił, dlatego wskazana jest aktywacja **poza jamą ustną**, na modelu. System **MIA** według Bartelsa ma zmodyfikowany kształt rurek podniebiennych właśnie po to, żeby **ułatwić**, a nie utrudnić, wysuwanie łuku podczas aktywacji.
+
+PROJEKT:
+encja: aktywacja aparatów typu Quad-Helix
+dowód: [7.8.1] Ponowna aktywacja łuku następuje po 1–2 miesiącach leczenia
+A: mutacja=kierunek relacji | kotwica=lustrzane odwrócenie klucza | granica=rozpiętość aktywna jest większa
+B: KLUCZ
+C: mutacja=miejsce aktywacji | kotwica=jama ustna wydaje się naturalnym miejscem | granica=trudno kontrolować kierunek i siłę sił
+D: mutacja=forma cementowania | kotwica=nieaktywna forma brzmi bezpieczniej | granica=cementuje się w formie zaktywowanej
+E: mutacja=funkcja systemu | kotwica=modyfikacja rurek brzmi jak dodatkowa trudność | granica=system MIA ułatwia wysuwanie łuku
+
+---
+
+ID: ORT06-221
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących łuku podniebiennego Goshgariana:
+
+1) wykonany jest z drutu o średnicy 0,9 mm
+2) w linii pośrodkowej ma wygięcie w kształcie U otwarte do przodu
+3) stosowany jest głównie do zwiększenia stabilizacji zębów trzonowych
+4) umożliwia policzkowe torkowanie korzeni zębów trzonowych
+5) nie umożliwia wykorzystania jednostronnego torku do ruchu zęba przeciwstawnego
+
+A. 1, 3 i 4
+B. 2 i 5
+C. tylko 3
+D. 1, 3, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Łuk Goshgariana wykonany jest z drutu o średnicy **0,9 mm**, stosowany głównie do **zwiększenia stabilizacji** zębów trzonowych, a przez odpowiednią aktywację umożliwia między innymi **policzkowe torkowanie korzeni** zębów trzonowych, przez co uzyskuje się wzmocnienie zakotwiczenia. Fałszywe są dwie pozycje: wygięcie w linii pośrodkowej ma kształt U otwarte **do tyłu**, nie do przodu, a jednostronny tork **umożliwia** wywołanie ruchu zęba przeciwstawnego w płaszczyźnie pionowej — to jedno z wymienionych zastosowań aparatu, a nie ograniczenie.
+
+PROJEKT:
+encja: łuk podniebienny Goshgariana
+prawda: 1, 3, 4
+fałsz: 2 — wygięcie w linii pośrodkowej ma kształt U otwarte do tyłu; 5 — jednostronny tork umożliwia wywołanie ruchu zęba przeciwstawnego
+dowód: [7.8.2] W linii pośrodkowej znajduje się wygięcie w kształcie U otwarte do tyłu
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=obie pozycje brzmią jak szczegóły konstrukcyjne | granica=obie są przekłamane
+C: mutacja=usunięcie pozycji 1, 4 | kotwica=stabilizacja jest prawdziwym zastosowaniem | granica=pomija średnicę drutu i torkowanie
+D: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=tork umożliwia ruch zęba przeciwstawnego
+E: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=tork umożliwia ruch zęba przeciwstawnego
+
+---
+
+ID: ORT06-222
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 9 lat, ząb w zgryzie przewieszonym po stronie prawej. Modyfikacja łuku podniebiennego do leczenia tej wady zakończona jest po stronie zajętej trzema pętlami ustawionymi w kształcie trójkąta. Trzecia pętla, będąca zakończeniem ramienia odgiętego pod kątem 60°, rzutuje na:
+
+A. przestrzeń między zębem w zgryzie przewieszonym a zębem dystalnym sąsiednim
+B. przestrzeń między dwiema poprzednimi pętlami
+C. powierzchnię żującą zęba w zgryzie przewieszonym
+D. przestrzeń między zębem w zgryzie przewieszonym a zębem mezjalnym sąsiednim
+E. brzeg dziąsłowy zęba sąsiedniego od strony dystalnej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Trzecia pętla, zakończenie ramienia odgiętego pod kątem **60°**, rzutuje na **przestrzeń między dwiema poprzednimi pętlami**. Pierwsza pętla rzutuje natomiast na przestrzeń między zębem w zgryzie przewieszonym a **zębem dystalnym sąsiednim**, a druga ustawiona jest do przodu od pierwszej. Ząb w zgryzie przewieszonym ligaturuje się drutem przechodzącym przez poszczególne pętle i szczelinę zamka przyklejonego na jego **policzkowej** powierzchni — dokręcana ligatura stopniowo wprowadza ząb do łuku, nie działa bezpośrednio na powierzchnię żującą ani brzeg dziąsłowy.
+
+PROJEKT:
+encja: modyfikacja łuku podniebiennego w zgryzie przewieszonym
+dowód: [7.8.3] Kolejna pętla ustawiona jest do przodu od pierwszej, trzecia zaś, będąca zakończeniem ramienia odgiętego pod kątem 60°, rzutuje na przestrzeń między dwiema poprzednimi
+A: mutacja=numer pętli | kotwica=prawdziwy opis, ale pierwszej pętli | granica=to zadanie pierwszej, nie trzeciej pętli
+B: KLUCZ
+C: mutacja=struktura docelowa | kotwica=ząb jest ostatecznym celem działania | granica=pętla rzutuje na przestrzeń, nie powierzchnię
+D: mutacja=kierunek | kotwica=sąsiedztwo zęba jest realnym punktem odniesienia | granica=chodzi o ząb dystalny, nie mezjalny
+E: mutacja=struktura docelowa | kotwica=brzeg dziąsłowy sąsiaduje z pętlami | granica=pętle rzutują na przestrzenie międzyzębowe
+
+---
+
+ID: ORT06-223
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena aparatu Nance jest prawidłowa?
+
+A. płytka akrylowa może kontaktować się z dziąsłem brzeżnym
+B. służy do wzmocnienia zakotwienia zębów trzonowych stałych w szczęce
+C. biegnie wzdłuż zębów bocznych bez zachowania odstępu
+D. jest wykonywany wyłącznie z drutu o średnicy 1,5 mm
+E. płytka akrylowa nie może kontaktować się z błoną śluzową podniebienia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Aparat Nance służy do **wzmocnienia zakotwienia** zębów trzonowych stałych w **szczęce**. Wykonany jest z okrągłego drutu o średnicy **0,9 mm**, biegnie wzdłuż zębów bocznych w **oddaleniu 1,5–3,5 mm**, a płytka akrylowa o kształcie motyla leży **w kontakcie z błoną śluzową podniebienia**, sięgając niemal do wysokości drugich zębów przedtrzonowych — nie może ona jednak kontaktować się z **dziąsłem brzeżnym ani z brodawką przysieczną**, co jest odwrotnością obu skrajnych wariantów.
+
+PROJEKT:
+encja: aparat Nance
+dowód: [7.8.4] Aparat Nance służy do wzmocnienia zakotwienia zębów trzonowych stałych w szczęce
+A: mutacja=kontakt | kotwica=lustrzane odwrócenie klucza | granica=płytka nie może kontaktować się z dziąsłem brzeżnym
+B: KLUCZ
+C: mutacja=odstęp | kotwica=brak odstępu sugeruje stabilność | granica=biegnie w oddaleniu 1,5–3,5 mm
+D: mutacja=średnica | kotwica=grubszy drut sugeruje większą sztywność | granica=źródło podaje 0,9 mm
+E: mutacja=kontakt | kotwica=izolacja od śluzówki brzmi higienicznie | granica=płytka pozostaje w kontakcie z podniebieniem
+
+---
+
+ID: ORT06-224
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Aparat do dystalizacji zębów trzonowych w szczęce znany pod nazwą Jones-Jig wykorzystuje siłę dystalizującą pochodzącą z:
+
+A. sprężyny NiTi otwartej
+B. sprężyny stalowej zamkniętej
+C. rozkręcanej śruby Fischera
+D. gumowego wyciągu międzyszczękowego
+E. łuku wargowego aktywnego
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Siłę dystalizującą zęby trzonowe w aparacie Jones-Jig uzyskuje się z aktywacji **otwartej niklowo-tytanowej sprężyny**; przeciwna siła jest odprowadzana do mechanizmu zakotwionego na zębach przedtrzonowych za pomocą łuku Nance. Sprężyna ślizga się po **łuku policzkowym**, którego koniec wprowadza się do rurek dla **Headgeara**, a mezjalny, zakończony pętlą, leży na wysokości **1/3–1/2 szerokości kła**. Dodatkowy łuk podniebienny od strony zębów siecznych ma jedynie **wzmocnić stabilizację**, nie stanowi źródła siły dystalizującej.
+
+PROJEKT:
+encja: źródło siły w aparacie Jones-Jig
+dowód: [7.8.5] Siłę dystalizującą zęby trzonowe uzyskuje się z aktywacji otwartej niklowo-tytanowej sprężyny
+A: KLUCZ
+B: mutacja=typ sprężyny | kotwica=sprężyna to realny element aparatu | granica=źródłem jest sprężyna NiTi otwarta
+C: mutacja=element | kotwica=śruby napędzają inne aparaty ekspansyjne | granica=Jones-Jig nie wykorzystuje śruby
+D: mutacja=źródło siły | kotwica=wyciągi gumowe stosuje się w ortodoncji | granica=siłę daje sprężyna, nie guma
+E: mutacja=element | kotwica=łuk wargowy stabilizuje sieczne | granica=nie jest źródłem siły dystalizującej
+
+---
+
+ID: ORT06-225
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aparatu Lip-bumper:
+
+1) stosowany jest głównie w żuchwie
+2) wykonany jest z drutu o grubości 1,1 mm
+3) jest aparatem wyłącznie mechanicznym, bez elementu czynnościowego
+4) poziom I wg Greenfielda daje wychylenie zębów siecznych dolnych
+5) pozwala leczyć stłoczenia z niedoborem miejsca powyżej 8 mm
+
+A. 1, 2 i 4
+B. 3 i 5
+C. tylko 2
+D. 1, 2, 3 i 4
+E. 2, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Lip-bumper stosowany jest głównie w **żuchwie**, wykonany z drutu o grubości **1,1 mm**, a przy przebiegu na **poziomie I** według Greenfielda daje **wychylenie zębów siecznych dolnych** oraz ekstruzję i prostowanie zębów trzonowych. Fałszywe są dwie pozycje: aparat jest **częściowo czynnościowy** — zmienia równowagę między wargami, policzkami a językiem, wywołując efekt podobny do pelot Fränkla — a nie wyłącznie mechaniczny. Pozwala leczyć stłoczenia **małe i średnie, z niedoborem miejsca do 4 mm**, a nie powyżej 8 mm, co znacznie przekracza jego możliwości.
+
+PROJEKT:
+encja: aparat Lip-bumper
+prawda: 1, 2, 4
+fałsz: 3 — Lip-bumper jest częściowo aparatem czynnościowym; 5 — leczy stłoczenia z niedoborem miejsca do 4 mm, nie powyżej 8 mm
+dowód: [7.8.6] Aparat ten jest częściowo aparatem czynnościowym, bo zmienia równowagę między wargami, policzkami a językiem
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=obie pozycje brzmią jak realne cechy | granica=obie są przekłamane
+C: mutacja=usunięcie pozycji 1, 4 | kotwica=grubość drutu jest prawdziwa | granica=pomija lokalizację i efekt poziomu I
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=aparat jest częściowo czynnościowy
+E: mutacja=podmiana pozycji 1 na 3, 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-226
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 10 lat, korzenie drugich zębów trzonowych stałych rozwinięte w ponad połowie, planowane leczenie aparatem Lip-bumper na poziomie III według Greenfielda. Spodziewanym efektem jest:
+
+A. wychylenie zębów siecznych dolnych
+B. intruzja pierwszych zębów trzonowych
+C. silny efekt na wysokości zębów przedtrzonowych
+D. ekstruzja i prostowanie zębów trzonowych
+E. dystalizacja zębów trzonowych bez efektu pionowego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Na **poziomie III** łuk Lip-bumpera przebiega głębiej w przedsionku, na wysokości **dziąsła przyczepionego**, dając **intruzję pierwszych zębów trzonowych**, ale słabszy efekt na wysokości zębów przedtrzonowych i siecznych — brak tam działania odsuwającego tkanki miękkie, więc wariant o silnym efekcie na przedtrzonowcach jest odwrócony. Wychylenie siecznych oraz ekstruzja i prostowanie trzonowców cechują **poziom I**. Rozwinięcie korzeni drugich trzonowców w ponad połowie to zresztą, według Greenfielda, **najkorzystniejszy moment** rozpoczęcia leczenia tym aparatem, niezależnie od wybranego poziomu.
+
+PROJEKT:
+encja: efekt poziomu III łuku Lip-bumpera
+dowód: [7.8.6] uzyskuje się intruzję pierwszych zębów trzonowych, ale słabszy efekt na wysokości zębów przedtrzonowych i siecznych
+A: mutacja=poziom | kotwica=prawdziwy efekt, ale poziomu I | granica=poziom III daje intruzję, nie wychylenie
+B: KLUCZ
+C: mutacja=zakres efektu | kotwica=lustrzane odwrócenie klucza | granica=efekt na przedtrzonowcach jest słabszy
+D: mutacja=poziom | kotwica=prawdziwy efekt, ale poziomu I | granica=to skutek działania na poziomie I
+E: mutacja=ruch | kotwica=dystalizacja to realny efekt aparatów grubołukowych | granica=Lip-bumper daje efekt intruzyjny
+
+---
+
+ID: ORT06-227
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną głównego wskazania do łuku językowego jest stwierdzenie, że:
+
+A. służy do poszerzania łuku dolnego
+B. utrzymuje przestrzeń po utracie mlecznych zębów trzonowych
+C. jest stosowany głównie w łuku górnym
+D. wymusza doprzedni ruch zębów przednich
+E. służy do rotacji zębów trzonowych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Głównym wskazaniem do łuku językowego jest **utrzymanie przestrzeni** po utracie mlecznych zębów trzonowych — zapobiega przy tym pochylaniu się zębów trzonowych, hamuje ich **doprzedni ruch** i **dotylny ruch zębów przednich**, a więc odwrotnie do jednego z wariantów. Łuk językowy stosowany jest głównie w łuku **dolnym**, rzadko w górnym; w szczęce ważnym przeciwwskazaniem jest sytuacja, w której zęby sieczne dolne kontaktowałyby się z łukiem na podniebiennej powierzchni zębów siecznych górnych — wtedy stosuje się aparat **Nance**. Nie jest przeznaczony do poszerzania łuku ani rotacji zębów trzonowych.
+
+PROJEKT:
+encja: wskazanie do łuku językowego
+dowód: [7.8.7] utrzymanie przestrzeni po utracie mlecznych zębów trzonowych
+A: mutacja=funkcja | kotwica=aparaty grubołukowe bywają poszerzające | granica=łuk językowy utrzymuje przestrzeń, nie poszerza
+B: KLUCZ
+C: mutacja=łuk | kotwica=aparat teoretycznie mógłby działać w szczęce | granica=stosowany jest głównie w łuku dolnym
+D: mutacja=kierunek działania | kotwica=lustrzane odwrócenie klucza | granica=hamuje dotylny ruch zębów przednich
+E: mutacja=funkcja | kotwica=rotacja to realna funkcja innych aparatów grubołukowych | granica=łuk EK, nie językowy, umożliwia rotacje
+
+---
+
+ID: ORT06-228
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Łuk EK wzorowany jest na łuku:
+
+A. E według Angle'a
+B. Goshgariana
+C. Nance
+D. Ricketts W
+E. Quad-Helix
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Łuk EK wzorowany jest na łuku **E według Angle'a**, wykonany z okrągłego sprężysto-twardego drutu o średnicy **1,1 mm** i dogięty jak wewnętrzny łuk **Headgeara**. Stosuje się go w łuku górnym i dolnym w celu poprzecznej ekspansji lub kompresji łuku zębowego, a odpowiednie korekty zagięcia typu bajonet pozwalają na niewielkie rotacje zębów trzonowych. **Hasund w 1975 roku** zmodyfikował łuk EK, wykonując go z drutu o średnicy 0,9 mm i dodając duże okrągłe pętle stop ułatwiające rotację. Pozostałe wymienione aparaty — Goshgariana, Nance, W i Quad-Helix — pochodzą z tego samego rozdziału, ale mają inne wzorce konstrukcyjne.
+
+PROJEKT:
+encja: pochodzenie łuku EK
+dowód: [7.8.8] Łuk EK, wzorowany na łuku E według Angle'a
+A: KLUCZ
+B: mutacja=wzorzec | kotwica=aparat z tego samego rozdziału | granica=łuk EK wzorowany jest na łuku E Angle'a
+C: mutacja=wzorzec | kotwica=aparat z tego samego rozdziału | granica=łuk EK wzorowany jest na łuku E Angle'a
+D: mutacja=wzorzec | kotwica=nazwa zbliżona literowo | granica=łuk EK wzorowany jest na łuku E Angle'a
+E: mutacja=wzorzec | kotwica=aparat z tego samego rozdziału | granica=łuk EK wzorowany jest na łuku E Angle'a
+
+---
+
+ID: ORT06-229
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących metod rozsuwania szwu podniebiennego:
+
+1) metoda RPE pozwala aktywować aparat 0,5–1 mm dziennie
+2) w metodzie RPE aktywne leczenie trwa 2–3 tygodnie
+3) w metodzie SPE aktywne leczenie trwa około 3 miesięcy
+4) metoda SPE pozwala aktywować aparat 1 mm dziennie
+5) tempo otwierania szwu w metodzie SPE jest bardziej fizjologiczne
+
+A. wszystkie wymienione
+B. 1, 2, 3 i 5
+C. 4 i 5
+D. tylko 1
+E. 1, 2 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Metoda **RPE** pozwala aktywować aparat **0,5–1 mm dziennie**, a aktywne leczenie trwa **2–3 tygodnie** — tempo tak szybkie, że zęby „nie mają czasu" się przesunąć i siła przenoszona jest bezpośrednio na szew. Metoda **SPE** trwa około **3 miesięcy**, a jej tempo otwierania szwu uważane jest za **bardziej fizjologiczne**, zbliżone do tempa tworzenia nowej kości. Fałszywa jest wartość aktywacji w SPE: aparat aktywuje się o **1 mm na tydzień**, a nie dziennie — codzienna aktywacja o 1 mm odpowiadałaby niemal tempu metody RPE, co przeczyłoby idei metody powolnej.
+
+PROJEKT:
+encja: metody RPE i SPE rozsuwania szwu podniebiennego
+prawda: 1, 2, 3, 5
+fałsz: 4 — metoda SPE pozwala aktywować aparat 1 mm na tydzień, nie dziennie
+dowód: [7.8.10] Metoda SPE pozwala aktywować aparat 1 mm na tydzień, aktywne leczenie trwa około 3 miesięcy
+A: mutacja=dodanie pozycji 4 | kotwica=komplet parametrów brzmi wiarygodnie | granica=SPE aktywuje się tygodniowo, nie dziennie
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=obie pozycje dotyczą tempa aktywacji | granica=SPE aktywuje się tygodniowo
+D: mutacja=usunięcie pozycji 2, 3, 5 | kotwica=wartość dzienna RPE jest prawdziwa | granica=pomija trzy prawdziwe pozycje
+E: mutacja=podmiana pozycji 3, 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=SPE aktywuje się tygodniowo, nie dziennie
+
+---
+
+ID: ORT06-230
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka 13 lat, metoda RPE, planowane poszerzenie szczęki o 10 mm. Spodziewany podział zmian szkieletowych i zębowych bezpośrednio po aktywnym poszerzeniu wynosi:
+
+A. 5 mm szkieletowych i 5 mm zębowych
+B. 8 mm szkieletowych i 2 mm zębowych
+C. 2 mm szkieletowych i 8 mm zębowych
+D. 10 mm wyłącznie szkieletowych
+E. 10 mm wyłącznie zębowych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Proffit podaje, że przy **10 mm** poszerzenia szczęki metodą RPE **8 mm** przypada na zmiany **szkieletowe**, a **2 mm** na **zębowe** — to skutek szybkiego tempa aktywacji, przez które siła przenoszona jest głównie na szew, a nie na przesunięcie zębów. Po **4 miesiącach** rozdział zmian szkieletowych i zębowych wyrównuje się do **1:1** — proces przebudowy stopniowo przenosi część efektu na komponent zębowy. Wariant zakładający wyłącznie jeden typ zmian pomija istotę metody: nawet przy szybkiej aktywacji część efektu jest zawsze zębowa.
+
+PROJEKT:
+encja: podział zmian szkieletowych i zębowych w RPE
+dowód: [7.8.10] na 10 mm poszerzenia szczęki 8 mm przypada na zmiany szkieletowe, a 2 mm na zębowe
+A: mutacja=proporcja | kotwica=równy podział brzmi neutralnie | granica=źródło podaje proporcję 8 do 2
+B: KLUCZ
+C: mutacja=proporcja | kotwica=odwrócenie klucza | granica=przewagę mają zmiany szkieletowe
+D: mutacja=zakres | kotwica=metoda działa głównie na szew | granica=zawsze towarzyszy jej komponent zębowy
+E: mutacja=zakres | kotwica=zęby faktycznie się przesuwają | granica=większość efektu jest szkieletowa

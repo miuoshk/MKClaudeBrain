@@ -1,0 +1,16 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-10-14T20:40:00Z"},
+  "title": "DentIT – konspekt dla Dziekan",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 794, "h": 1123, "title": "Wersja jasna (A4)", "paper": "a4"},
+    "Ciemny.dc.html": {"x": 874, "y": 0, "w": 794, "h": 1123, "title": "Wersja ciemna (A4)", "paper": "a4"}
+  },
+  "order": ["Main.dc.html", "Ciemny.dc.html"],
+  "notes": {},
+  "designSystems": [
+    {"title": "Kurs na LDEK", "namespace": "kurs-na-ldek", "artifact": "https://claude.ai/artifact/88fehjM845vW114RJwz3nJ", "version": "1791928916-3dea", "copiedAt": "2026-10-14T20:40:00Z"}
+  ]
+}

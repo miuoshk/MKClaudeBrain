@@ -1,0 +1,196 @@
+-- ============================================================
+-- HISLEK-e2017-1a | Q772–Q795 | 24 pytania | Part A/4
+-- source: 'LDEK 2017 sesja 1'
+-- ============================================================
+
+-- Q772 → HIST-08-017 (T8=Kości)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-08-017','HIST-08','Kanały odżywcze Volkmanna są elementem budowy:',
+'[{"id":"a","text":"chrząstki włóknistej"},{"id":"b","text":"nabłonka wielowarstwowego płaskiego"},{"id":"c","text":"kości zbitej"},{"id":"d","text":"chrząstki szklistej"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'c',
+$E$**Kanały Volkmanna** (kanały odżywcze poprzeczne) to przebiegające **poprzecznie lub skośnie** kanały w **kości zbitej**, łączące sąsiadujące kanały Haversa. Stanowią drogę dla naczyń krwionośnych i włókien nerwowych docierających z **okostnej** i **śródkostnej** do wnętrza kości. W przeciwieństwie do kanałów Haversa, kanały Volkmanna **nie są otoczone koncentrycznymi blaszkami kostnymi** — przebijają osteony „na skróty". Razem z kanałami Haversa tworzą system umożliwiający odżywianie głęboko położonych osteocytów (uwięzionych w jamkach kostnych, komunikujących się ze sobą wypustkami w kanalikach). Chrząstka **nie zawiera naczyń krwionośnych** ani kanałów Volkmanna — odżywiana jest przez dyfuzję z ochrzęstnej.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-772','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q773 → HIST-09-039 (T9=Nerwowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-039','HIST-09','Komórki nerwowe piramidalne występują:',
+'[{"id":"a","text":"w zwojach czuciowych"},{"id":"b","text":"w korze mózgowej"},{"id":"c","text":"w substancji szarej rdzenia kręgowego"},{"id":"d","text":"w zwojach układu autonomicznego"},{"id":"e","text":"w korze móżdżku"}]'::jsonb,'b',
+$E$**Komórki piramidalne** (neurony piramidowe) to charakterystyczne neurony **kory mózgowej**, stanowiące ~75–80% wszystkich neuronów kory. Mają trójkątne ciało z **jedną dużą dendrytem szczytową** biegnącą ku powierzchni kory oraz licznymi dendrytami podstawnymi. Akson odchodzi z podstawy i biegnie ku istocie białej. Są **głównymi neuronami wyjściowymi** kory — z nich pochodzą drogi piramidowe (korowo-rdzeniowa i korowo-jądrowa). Największe — **komórki Betza** w warstwie V pola ruchowego. Występują w **warstwach III i V** kory. W korze móżdżku są **komórki gruszkowate Purkinjego** (nie piramidalne). W zwojach — komórki rzekomojednobiegunowe lub wielobiegunowe.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-773','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q774 → HIST-18-079 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-079','HIST-18','Endorfiny produkowane są przez komórki:',
+'[{"id":"a","text":"kortykotropowe"},{"id":"b","text":"somatotropowe"},{"id":"c","text":"tyreotropowe"},{"id":"d","text":"laktotropowe"},{"id":"e","text":"gonadotropowe"}]'::jsonb,'a',
+$E$**Komórki kortykotropowe** części przedniej przysadki produkują **POMC (pro-opiomelanokortynę)** — duży prohormon, z którego w procesie cięcia proteolitycznego powstają: **ACTH**, **MSH**, **LPH (lipotropina)** oraz **endorfiny** (β-endorfina, γ-endorfina). **Endorfiny** to endogenne opioidy działające przeciwbólowo i euforycznie przez **receptory opioidowe** (μ, δ, κ). Komórki kortykotropowe stanowią ~15–20% komórek części gruczołowej przysadki, są **bazofilne**, PAS-dodatnie. Komórki somatotropowe produkują GH, tyreotropowe — TSH, laktotropowe — prolaktynę, gonadotropowe — FSH/LH. POMC produkowane też przez **część pośrednią przysadki** (źródło MSH). Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-774','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q775 → HIST-13-051 (T13=Limf./odpornościowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-13-051','HIST-13','W odporności nieswoistej nie uczestniczą / nie uczestniczy:',
+'[{"id":"a","text":"neutrofile"},{"id":"b","text":"lizozym"},{"id":"c","text":"makrofagi"},{"id":"d","text":"komórki NK"},{"id":"e","text":"komórki plazmatyczne"}]'::jsonb,'e',
+$E$**Komórki plazmatyczne** to terminalnie zróżnicowane limfocyty B produkujące **przeciwciała (immunoglobuliny)** — są kluczowym efektorem **odporności swoistej (humoralnej)**. Pozostałe elementy należą do **odporności nieswoistej (wrodzonej)**: **neutrofile** — pierwsza linia obrony przy zakażeniach bakteryjnych (fagocytoza, NETs); **lizozym** — enzym rozkładający peptydoglikan ściany bakteryjnej, obecny w łzach, ślinie, granulocytach; **makrofagi** — fagocytoza, prezentacja antygenu (na pograniczu obu typów); **komórki NK** — cytotoksyczne wobec komórek zakażonych wirusem i nowotworowych, **bez restrykcji MHC**, bez TCR. Klasyczne rozróżnienie odporności wrodzonej vs nabytej. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-775','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q776 → HIST-09-040 (T9=Nerwowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-040','HIST-09','Z mezenchymy wywodzą się:',
+'[{"id":"a","text":"astrocyty protoplazmatyczne"},{"id":"b","text":"komórki mikrogleju"},{"id":"c","text":"komórki gruszkowate Purkinjego"},{"id":"d","text":"tanocyty"},{"id":"e","text":"komórki okołobiegunowe"}]'::jsonb,'b',
+$E$**Komórki mikrogleju** to wyjątkowe komórki tkanki nerwowej — **jako jedyne wywodzą się z mezodermy** (linii **monocytarno-makrofagowej** szpiku, przez prekursory z pęcherzyka żółtkowego). Pozostała glej oraz wszystkie neurony pochodzą z **neuroektodermy** (cewy nerwowej). Mikroglej pełni funkcje **fagocytarne i immunologiczne** w OUN — to „makrofagi mózgu". W stanie spoczynkowym ma morfologię rozgałęzioną, po aktywacji (zakażenie, uszkodzenie) zmienia kształt na **amebowaty** i fagocytuje resztki komórkowe, prezentuje antygeny limfocytom T. **Astrocyty** — neuroektoderma, istota szara. **Komórki Purkinjego** — neuroektoderma, kora móżdżku. **Tanocyty** — specjalna forma ependymy (neuroektoderma). Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-776','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q777 → HIST-20-042 (T20=Zmysły)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-20-042','HIST-20','Stereocilia występują:',
+'[{"id":"a","text":"w nabłonku jelita cienkiego"},{"id":"b","text":"w nabłonku dróg oddechowych"},{"id":"c","text":"w uchu wewnętrznym"},{"id":"d","text":"w macicy"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'c',
+$E$**Stereocilia** to długie, **nieruchome wypustki cytoplazmatyczne** zbudowane z **wiązek aktyny** (nie z mikrotubuli jak prawdziwe rzęski). W **uchu wewnętrznym** stereocilia komórek słuchowych **narządu Cortiego** i komórek zmysłowych łagiewki, woreczka i grzebieni bańkowych pełnią funkcję **mechanoreceptorów** — ich wychylenie otwiera kanały kationowe TRP, generując potencjał receptorowy. W **nabłonku najądrza i przewodu odprowadzającego** też są struktury zwane stereocilia — histologicznie wydłużone mikrokosmki, nie rzęski. W **jelicie cienkim** — mikrokosmki (krótkie, gęste), w **drogach oddechowych** — rzęski (kinocilia, ruchome z mikrotubulami). Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-777','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q778 → HIST-10-021 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-021','HIST-10','Włókna mięśniowe czerwone w stosunku do włókien mięśniowych białych posiadają więcej:',
+'[{"id":"a","text":"mioglobiny"},{"id":"b","text":"mitochondriów"},{"id":"c","text":"miofibryli"},{"id":"d","text":"A i B"},{"id":"e","text":"B i C"}]'::jsonb,'d',
+$E$**Włókna mięśniowe czerwone (typ I, wolnokurczliwe, oksydacyjne)** mają **wysoką zawartość mioglobiny** (stąd czerwona barwa), **liczne mitochondria** oraz gęstą sieć naczyń włosowatych. Metabolizm **tlenowy (oksydacyjny)** — ATP z fosforylacji oksydacyjnej. Kurczą się **wolno, ale nie męczą się szybko** (mięśnie posturalne, m. płaszczkowaty). **Włókna białe (typ II, szybkokurczliwe, glikolityczne)** mają **mniej mioglobiny i mitochondriów**, ale **więcej miofibryli i glikogenu** — kurczą się szybko i silnie, szybko się męczą (metabolizm beztlenowy). Klucz D (A i B): czerwone mają więcej **mioglobiny** i **mitochondriów**. Więcej miofibryli — to cecha włókien białych, nie czerwonych.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-778','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q779 → HIST-17-042 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-042','HIST-17','Elementem budowy ściany moczowodu nie są / nie jest:',
+'[{"id":"a","text":"włókna kolagenowe"},{"id":"b","text":"włókna sprężyste"},{"id":"c","text":"fibroblasty"},{"id":"d","text":"gruczoły śluzowe"},{"id":"e","text":"przydanka"}]'::jsonb,'d',
+$E$**Ściana moczowodu** składa się z trzech warstw: (1) **błona śluzowa** — nabłonek przejściowy (urotelium) + blaszka właściwa z **włóknami kolagenowymi**, **sprężystymi** i **fibroblastami**; (2) **błona mięśniowa** — dwie warstwy mięśniówki gładkiej (w dolnej 1/3 trzecia warstwa podłużna); (3) **przydanka** — tk. łączna wiotka z naczyniami i nerwami. **Gruczoły śluzowe NIE występują** w ścianie moczowodu — światło pokrywa **urotelium**, nieprzepuszczalne dla moczu (połączenia ścisłe + plaki uroplakinowe). Pojedyncze gruczoły są w cewce moczowej (gruczoły Littrégo, gruczoły Cowpera), ale **nie w moczowodzie**. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-779','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q780 → HIST-05-027 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-027','HIST-05','Laminina:',
+'[{"id":"a","text":"jest głównym białkiem tkanki łącznej i wiąże ze sobą włókna kolagenowe w pęczki"},{"id":"b","text":"jest głównym składnikiem błon podstawnych i wiąże komórki z kolagenem typu IV"},{"id":"c","text":"jest składnikiem glikozaminoglikanów i odpowiada za wiązanie wody"},{"id":"d","text":"jest składnikiem włókien sprężystych i odpowiada za ich odkształcenie"},{"id":"e","text":"jest składnikiem ziarnistości komórek tucznych i bierze udział w reakcjach anafilaktycznych"}]'::jsonb,'b',
+$E$**Laminina** to duża glikoproteina (~900 kDa) o krzyżowym kształcie, **główny składnik blaszki jasnej (lamina lucida) i ciemnej (lamina densa) błony podstawnej**. Wiąże komórki nabłonkowe (przez **integryny** i dystroglikan) z **kolagenem typu IV** — kluczowy składnik strukturalny błony podstawnej. Inne składniki: nidogen/entaktyna (łącznik), perlekan (siarczan heparanu). Lamininy mają >15 izoform — np. laminina-332 w hemidesmosomach skóry; jej mutacje → epidermolysis bullosa. **Główne białko tkanki łącznej** to **kolagen** (A — błąd). **Glikozaminoglikany** to np. siarczan heparanu, hialuronian (C — błąd). Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-780','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q781 → HIST-12-047 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-047','HIST-12','Głównym miejscem lokalizacji komórek macierzystych jest:',
+'[{"id":"a","text":"zrąb grasicy"},{"id":"b","text":"część rdzenna węzłów chłonnych"},{"id":"c","text":"światło naczyń włosowatych zatokowych"},{"id":"d","text":"miąższ szpiku kostnego"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'d',
+$E$**Hematopoetyczne komórki macierzyste (HSC)** zlokalizowane są w **miąższu szpiku kostnego czerwonego** (nasady kości długich, kości płaskie: mostek, miednica, kręgi, żebra). HSC zamieszkują **niszę hematopoetyczną** — mikrośrodowisko z komórek podścieliska szpiku (komórki siateczki, osteoblasty, komórki śródbłonka zatok, adipocyty). Nisze: **endostalna** (przy beleczkach — spoczynek HSC) i **naczyniowa** (przy zatokach — różnicowanie, wyjście do krążenia). HSC są **CD34+, CD45+, Lin–**, wieloczynnościowe. Grasica i węzły chłonne zawierają **progenitory linii limfocytarnej**, ale nie HSC właściwych. Naczynia zatokowe to droga wyjścia dojrzałych komórek, nie rezydencji macierzystych. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-781','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q782 → HIST-03-027 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-027','HIST-03','Filamenty aktynowe:',
+'[{"id":"a","text":"tworzą centriole centrosomu"},{"id":"b","text":"uczestniczą w migracji komórek"},{"id":"c","text":"budują wrzeciono kariokinetyczne"},{"id":"d","text":"stabilizują strukturę desmosomów"},{"id":"e","text":"uczestniczą w łączeniu komórek z macierzą pozakomórkową"}]'::jsonb,'b',
+$E$**Filamenty aktynowe (mikrofilamenty, F-aktyna)** ø ~7 nm uczestniczą w **migracji komórek** — tworzą **lamellipodia** i **filopodia** na krawędzi wiodącej, generując siłę naprzód przez polimeryzację aktyny (mechanizm „treadmilling"). Aktyna z miozyną II tworzy też kurczliwe włókna naprężeniowe. Opcja E jest też strukturalnie poprawna — filamenty aktynowe uczestniczą w **adhezjach ogniskowych** (focal adhesions) z integrynami wiążącymi ECM. Klucz autora B — bardziej klasyczna funkcja. **Centriole** — mikrotubule (9 trójek) (A błąd). **Wrzeciono kariokinetyczne** — mikrotubule (C błąd). **Desmosomy** — filamenty pośrednie (cytokeratyny), nie aktyna (D błąd). Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-782','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q783 → HIST-05-028 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-028','HIST-05','Tkanka galaretowata dojrzała:',
+'[{"id":"a","text":"tworzy zrąb pępowiny"},{"id":"b","text":"buduje błony podśluzowe"},{"id":"c","text":"tworzy zrąb wątroby"},{"id":"d","text":"buduje błony surowicze"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'a',
+$E$**Tkanka galaretowata dojrzała (galareta Whartona)** tworzy **zrąb pępowiny** — wypełnia ją między naczyniami (2 tętnice + 1 żyła pępowinowa). Składa się z **bezpostaciowej substancji bogatej w kwas hialuronowy** (silnie wiąże wodę — stąd galaretowata konsystencja), pojedynczych włókien kolagenowych i nielicznych fibroblastów pierwotnych (źródło MSC — komórek macierzystych z galarety Whartona). Funkcja: **mechaniczna** — chroni naczynia pępowinowe przed uciskiem, zapewnia ciągły przepływ krwi płodowo-łożyskowej. **Tkanka galaretowata niedojrzała** (mezenchymalna) — prekursor tkanek łącznych zarodka. **Błony podśluzowe** — tk. łączna wiotka (B błąd). **Zrąb wątroby** — tk. siateczkowata (C błąd). Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-783','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q784 → HIST-17-043 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-043','HIST-17','Komórki mioidalne aparatu przykłębkowego:',
+'[{"id":"a","text":"uczestniczą w produkcji erytropoetyny"},{"id":"b","text":"uczestniczą w produkcji reniny"},{"id":"c","text":"pełnią funkcję osmoreceptorów"},{"id":"d","text":"pośredniczą w przekazywaniu informacji między osmoreceptorami i komórkami mioidalnymi"},{"id":"e","text":"uczestniczą w syntezie aldosteronu"}]'::jsonb,'b',
+$E$**Aparat przykłębkowy (JGA)** składa się z: (1) **komórek mioidalnych (juxtaglomerularnych, JG)** — zmodyfikowane miocyty gładkie ściany **tętniczki doprowadzającej**, produkują **reninę**; (2) **plamki gęstej (macula densa)** — komórki kanalika dystalnego, sensor stężenia Na+ (chemoreceptor); (3) **komórek mezangium pozakłębuszkowego (Goormaghtigha)** — łącznik komunikacyjny między plamką gęstą a JG. **Renina** zapoczątkowuje kaskadę **RAA** → angiotensyna I → (ACE) → angiotensyna II → aldosteron + skurcz naczyń. **Erytropoetyna** — fibroblasty śródmiąższowe **kory nerki** (nie JGA). **Aldosteron** — kora nadnerczy. Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-784','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q785 → HIST-04-006 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-006','HIST-04','Klasyfikacja nabłonków nie opiera się na:',
+'[{"id":"a","text":"kształcie komórek"},{"id":"b","text":"ilości warstw komórek"},{"id":"c","text":"ilości substancji międzykomórkowej"},{"id":"d","text":"ułożeniu jąder komórkowych"},{"id":"e","text":"kształcie jąder komórkowych"}]'::jsonb,'c',
+$E$**Klasyfikacja nabłonków** opiera się na: (1) **liczbie warstw komórek** — jednowarstwowe, wielowarstwowe, wielorzędowe (pseudostratified); (2) **kształcie komórek warstwy powierzchniowej** — płaskie, sześcienne, walcowate; (3) **specjalizacjach powierzchniowych** (mikrokosmki, rzęski). Cechą definicyjną nabłonka jest **minimalna ilość substancji międzykomórkowej** — komórki ściśle obok siebie na **błonie podstawnej**. Zatem **„ilość substancji międzykomórkowej" NIE jest kryterium klasyfikacji** — bo każdy nabłonek ma jej minimalnie. Kształt i ułożenie jąder (D, E) służą jako wskazówka pomocnicza (np. w nabłonku wielorzędowym jądra na różnych poziomach), ale nie są głównym kryterium. Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-785','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q786 → HIST-11-038 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-038','HIST-11','W skład warstwy środkowej naczyń krwionośnych nie wchodzą:',
+'[{"id":"a","text":"włókna sprężyste"},{"id":"b","text":"włókna kolagenowe"},{"id":"c","text":"włókna retykulinowe"},{"id":"d","text":"komórki mięśniowe gładkie"},{"id":"e","text":"endoteliocyty"}]'::jsonb,'e',
+$E$**Warstwa środkowa (tunica media)** ściany naczynia zbudowana jest z: **komórek mięśniowych gładkich** (głównie), **włókien sprężystych** (elastyna — dominują w tętnicach sprężystych), **włókien kolagenowych** (kolagen III i I) i **włókien retykulinowych** (kolagen III). **Endoteliocyty (komórki śródbłonka)** wyściełają **wnętrze naczynia** i wchodzą w skład **warstwy wewnętrznej (tunica intima)** — leżą na błonie podstawnej, otoczone podśródbłonkową warstwą tk. łącznej. Intima zawiera też **błonę sprężystą wewnętrzną** (granica intima/media). **Tunica adventitia** — tk. łączna włóknista z fibroblastami, vasa vasorum, nervi vasorum. Klucz: endoteliocyty = intima, nie media = E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-786','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q787 → HIST-10-022 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-022','HIST-10','Wspólną cechą wszystkich tkanek mięśniowych jest:',
+'[{"id":"a","text":"mezodermalne pochodzenie"},{"id":"b","text":"obecność w komórkach licznych mitochondriów"},{"id":"c","text":"obecność w komórkach sarkolemmy"},{"id":"d","text":"obecność w komórkach licznych lizosomów"},{"id":"e","text":"A, B i C"}]'::jsonb,'e',
+$E$Klucz autora **E (A, B, C)** — z zastrzeżeniami. (A) **Pochodzenie mezodermalne** — większość tkanek mięśniowych: szkieletowa z miotomów somitów, sercowa z mezodermy trzewnej, gładka z mezenchymy. Wyjątki: mięśniówka tęczówki i ciała rzęskowego — neuroektoderma; mięśnie mioepitelialne — ektoderma. Podręcznikowo: mezoderma = tak. (B) **Liczne mitochondria** — w mięśniach typu I (czerwone, oksydacyjne) tak, w białych (typ II) mniej; w sercowym i gładkim — dużo. Uproszczenie, ale podręcznikowo przyjęte. (C) **Sarkolemma** — błona komórkowa komórki mięśniowej, **obecna we wszystkich** typach. Lizosomy (D) — nie jest cechą wyróżniającą. Klucz: E — podręcznikowe ujęcie trzech cech łącznie.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-787','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q788 → HIST-01-014 (T1=Cytologia/techniki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-01-014','HIST-01','Wskaż poprawne zestawienie organelli komórkowych z ich funkcją:',
+'[{"id":"a","text":"lizosomy — detoksykacja"},{"id":"b","text":"aparat Golgiego — katabolizm lipidów"},{"id":"c","text":"siateczka śródplazmatyczna gładka — synteza sterydów"},{"id":"d","text":"peroksysomy — degradacja białek proteolitycznych"},{"id":"e","text":"mitochondria — reakcje glikolizy"}]'::jsonb,'c',
+$E$**Siateczka śródplazmatyczna gładka (SER)** to organelle błoniaste **bez rybosomów**, kluczowe dla **syntezy lipidów i steroidów**. Zawiera enzymy steroidogenezy (CYP P450) — szczególnie obfita w **komórkach Leydiga** (testosteron), **korze nadnerczy** (kortyzol, aldosteron), **ciałku żółtym** (progesteron/estrogeny). SER pełni też funkcje: **detoksykacja** ksenobiotyków (hepatocyty — CYP P450), **magazynowanie Ca²⁺** (siateczka sarkoplazmatyczna). Pozostałe: **lizosomy** — degradacja (nie detoksykacja = SER) (A); **Golgi** — modyfikacja i sortowanie białek/lipidów, nie katabolizm (B); **peroksysomy** — degradacja **długich kwasów tłuszczowych**, neutralizacja H₂O₂ (D błąd — nie białek); **mitochondria** — cykl Krebsa, OXPHOS, glikoliza jest w cytozolu (E błąd). Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-788','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q789 → HIST-18-080 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-080','HIST-18','Wskaż błędne zdanie dotyczące funkcji hormonów przedniego płata przysadki mózgowej:',
+'[{"id":"a","text":"hormony stymulują wzrost pęcherzyków jajnikowych"},{"id":"b","text":"hormony stymulują wytwarzanie testosteronu"},{"id":"c","text":"hormony stymulują wzrost organizmu"},{"id":"d","text":"hormony wpływają na skurcze mięśni gładkich macicy"},{"id":"e","text":"hormony wpływają na czynność endokrynową kory nadnerczy"}]'::jsonb,'d',
+$E$**Przedni płat przysadki (adenohypophysis)** produkuje: **FSH** (wzrost pęcherzyków jajnikowych — A poprawne), **LH** (testosteron w komórkach Leydiga — B poprawne), **GH** (wzrost organizmu — C poprawne), **ACTH** (kora nadnerczy — E poprawne), **TSH, PRL, MSH**. **Skurcze mięśni gładkich macicy** są wywoływane przez **OKSYTOCYNĘ** — neurohormon **tylnego płata przysadki (neurohypophysis)**, produkowany w **jądrach przykomorowych i nadwzrokowych podwzgórza**, transportowany aksonalnie do tylnego płata, magazynowany w **ciałkach Herringa**. Oksytocyna powoduje też wyrzut mleka (mioepithelium gruczołu sutkowego). Klucz: D = funkcja tylnego płata, nie przedniego.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-789','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q790 → HIST-05-029 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-029','HIST-05','Zdolność kurczenia się posiadają:',
+'[{"id":"a","text":"perycyty"},{"id":"b","text":"miofibroblasty"},{"id":"c","text":"komórki mioepitelialne"},{"id":"d","text":"B i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'e',
+$E$Wszystkie trzy typy wykazują **zdolność kurczenia się** dzięki **aktynie i miozynie**. (1) **Perycyty** — owijają się wokół **kapilar i wenul**, dzielą błonę podstawną, zawierają α-SMA, kurczą się regulując przepływ. Pełnią też funkcję progenitorową. (2) **Miofibroblasty** — fibroblasty z α-SMA, pojawiają się w **gojeniu ran** (skurcz blizny), torebkach narządów. (3) **Komórki mioepitelialne** — między błoną podstawną a komórkami wydzielniczymi gruczołów (ślinianki, sutek, gruczoły potowe, łzowe, prostata) — skurcz wyciska wydzielinę. Pochodzenie ektodermalne, właściwości mięśniowe. Klucz E — wszystkie trzy się kurczą.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-790','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q791 → HIST-11-039 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-039','HIST-11','Naczynia włosowate o ścianie ciągłej występują:',
+'[{"id":"a","text":"w grasicy"},{"id":"b","text":"w śledzionie"},{"id":"c","text":"w gruczołach dokrewnych"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'a',
+$E$**Naczynia włosowate ciągłe (continuous capillaries)** — nieprzerwalny śródbłonek, ciągła błona podstawna, tight junctions. Wymagana bariera selektywna: **OUN** (bariera krew-mózg), **grasica** (bariera krew-grasica chroniąca tymocyty — klucz A), **mięśnie, płuca, skóra, gonady**. **Śledziona** (B) — **kapilary nieciągłe (zatokowe)** z dużymi szczelinami, umożliwiają swobodne przechodzenie komórek (filtracja erytrocytów). **Gruczoły dokrewne** (C) — **kapilary fenestrowane** z licznymi porami, umożliwiają szybki transport hormonów. Klucz: tylko grasica = A. Fenestrowane: nerki, gruczoły dokrewne, jelito. Nieciągłe (zatokowe): wątroba, śledziona, szpik.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-791','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q792 → HIST-12-048 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-048','HIST-12','W powstawaniu elementów morfotycznych krwi w okresie płodowym uczestniczy / uczestniczą:',
+'[{"id":"a","text":"śledziona"},{"id":"b","text":"grasica"},{"id":"c","text":"węzły chłonne"},{"id":"d","text":"grudki limfatyczne nieotorbione"},{"id":"e","text":"migdałki"}]'::jsonb,'a',
+$E$**Hematopoeza płodowa** przebiega sekwencyjnie: (1) **mezoblastyczna** (3.–6. tydzień) — pęcherzyk żółtkowy, erytrocyty jądrzaste; (2) **wątrobowa** (5. tydzień–7. miesiąc) — wątroba głównym narządem hematopoezy; (3) **śledzionowa** (od ~12. tygodnia) — **śledziona** produkuje erytrocyty, granulocyty, limfocyty; (4) **szpikowa** (od 4.–5. miesiąca) — szpik przejmuje funkcję główną. **Grasica** (B) uczestniczy w hematopoezie (limfopoeza T), co też jest poprawne — klucz autora A wskazuje na śledzionę jako odpowiedź. U dorosłego śledziona traci funkcję krwiotwórczą (może odzyskać w hematopoezie pozaszpikowej np. w mielofibrozie). Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-792','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q793 → HIST-09-041 (T9=Nerwowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-041','HIST-09','W tkance nerwowej właściwości fagocytarne wykazują:',
+'[{"id":"a","text":"oligodendrocyty"},{"id":"b","text":"komórki mikrogleju"},{"id":"c","text":"tanocyty"},{"id":"d","text":"komórki gwiaździste"},{"id":"e","text":"komórki różnokształtne"}]'::jsonb,'b',
+$E$**Komórki mikrogleju** to **rezydentne makrofagi OUN** — wywodzą się z linii **monocytarno-makrofagowej** (mezoderma, prekursory z pęcherzyka żółtkowego), nie z neuroektodermy. W stanie spoczynkowym morfologia **rozgałęziona** (ciągłe skanowanie otoczenia). Po aktywacji — **amebowata**, pełne właściwości makrofagów: **fagocytoza** resztek komórkowych, mieliny, ciał obcych; **prezentacja antygenu** na MHC II limfocytom T; **wydzielanie cytokin prozapalnych** (IL-1, TNF-α). Przewlekła aktywacja mikrogleju w chorobie Alzheimera — składnik neurodegeneracji. **Oligodendrocyty** — mielinizacja OUN. **Astrocyty** — podpora, bariera krew-mózg, regulacja środowiska. **Tanocyty** — specjalna ependyma. Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-793','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q794 → HIST-17-044 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-044','HIST-17','W cewce moczowej męskiej występuje / występują:',
+'[{"id":"a","text":"tkanka łączna wiotka"},{"id":"b","text":"gruczoły cewkowo-pęcherzykowe"},{"id":"c","text":"nabłonek jednowarstwowy płaski"},{"id":"d","text":"stereocilia"},{"id":"e","text":"A i B"}]'::jsonb,'e',
+$E$**Cewka moczowa męska** (~20 cm): (1) **część sterczowa** — urotelium, otoczona miąższem prostaty; (2) **część błoniasta** — nabłonek wielorzędowy walcowaty + zwieracz zewnętrzny; (3) **część gąbczasta** — najdłuższa, nabłonek wielorzędowy walcowaty (przy ujściu zewnętrznym — wielowarstwowy płaski nierogowaciejący). W całej ścianie: **tk. łączna wiotka** (blaszka właściwa). W części gąbczastej: **gruczoły Littrégo** — **śluzowe, cewkowo-pęcherzykowe** (A i B). W części błoniastej/opuszce: **gruczoły opuszkowo-cewkowe Cowpera** (śluzowe, cewkowo-pęcherzykowe). **Stereocilia** (D) — najądrze i przewód odprowadzający, nie cewka. Nabłonek jednowarstwowy płaski (C) — w cewce brak. Klucz: E (A i B).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-794','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q795 → HIST-03-028 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-028','HIST-03','Elementem budowy macierzy pozakomórkowej nie jest:',
+'[{"id":"a","text":"tubulina"},{"id":"b","text":"kolagen typu VII"},{"id":"c","text":"elastyna"},{"id":"d","text":"fibronektyna"},{"id":"e","text":"tenascyna"}]'::jsonb,'a',
+$E$**Macierz pozakomórkowa (ECM)** zawiera: białka strukturalne — **kolagen** (VII tworzy włókna kotwiczące błony podstawnej naskórka; B w ECM), **elastyna** (włókna sprężyste, aorta; C w ECM); białka adhezyjne — **fibronektyna** (łączy komórki przez integryny z kolagenem, fibryną; D w ECM), **tenascyna** (w rozwoju, gojeniu, nowotworach; E w ECM), laminina, vitronektyna. **Tubulina** to białko **cytoszkieletu** (mikrotubule, ø 25 nm, α- i β-tubulina) — **wewnątrzkomórkowe**, nie należy do ECM. Klasyczne rozróżnienie cytoszkielet vs ECM. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-795','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;

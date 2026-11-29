@@ -1,0 +1,147 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-224",
+      "text": "”Chorobę pocałunków” (mononukleozę zakaźną) wywołuje wirus:",
+      "options": [
+        "CMV (Cytomegalovirus, HHV-5)",
+        "HIV (Human Immunodeficiency Virus, retrowirus)",
+        "EBV (Epstein-Barr Virus, HHV-4)",
+        "HSV-1 (Herpes Simplex Virus typ 1)",
+        "VZV (Varicella-Zoster Virus, HHV-3)"
+      ],
+      "correct": "c",
+      "explanation": "**Mononukleoza zakaźna** (*infectious mononucleosis*, IM, *„choroba pocałunków"* — *kissing disease*) = klasyczna infekcja ***Epstein-Barr virus*** (***EBV***, HHV-4, *Gammaherpesvirinae*). **Triada kliniczna**: **(1)** gorączka, **(2)** zapalenie gardła z białą wydzieliną na migdałkach (eksudat), **(3)** uogólnione powiększenie węzłów chłonnych (szyjnych). Dodatkowo: **splenomegalia** (uważać na pęknięcie śledziony przy wysiłku!), **hepatomegalia z transaminazemią**, **wysypka** po ampicylinie (90% pacjentów — interakcja immunologiczna). **Transmisja**: ślina (stąd *„kissing"*), nastolatki/młodzi dorośli (15-25 lat). **Diagnostyka**: **(1)** heterofilne przeciwciała (test Paul-Bunnell, mononotest) — 90% przypadków; **(2)** specyficzne anty-VCA (Viral Capsid Antigen): VCA-IgM (ostra), VCA-IgG (przebyte/aktualne), EBNA-IgG (przebyte, pojawia się 2-3 mies. po infekcji); **(3)** w rozmazie krwi: **limfocyty atypowe** (CD8+ aktywowane = *Downey cells*). **Stąd C**. **EBV w jamie ustnej**: *oral hairy leukoplakia* (włochata leukoplakia, klasyczna w HIV/AIDS), chłoniak Burkitta (linia żuchwy w endemicznych regionach Afryki). Pułapki — *inne herpeswirusy*: **(A) CMV** — wrodzona cytomegalia (charakterystyczne ”owl-eye cells", Q223), zapalenie wątroby/retiny w immunosupresji. **(D) HSV-1** — opryszczka wargowa, gingivostomatitis primaria. **(E) VZV** — ospa wietrzna + półpasiec (zoster, Q21/2022 dla zoster lokalnie w jamie ustnej). Klucz: ”kissing disease" = EBV."
+    },
+    {
+      "id": "mju-zal-225",
+      "text": "Wskaż zdanie FAŁSZYWE dotyczące otoczek bakteryjnych:",
+      "options": [
+        "biorą udział w adhezji bakterii do powierzchni komórek gospodarza",
+        "hamują fagocytozę poprzez maskowanie ligandów PAMP",
+        "obecność otoczki można wykazać reakcją Quellunga (pęcznienie w obecności swoistych przeciwciał)",
+        "wszystkie otoczki bakteryjne są zbudowane wyłącznie z polisacharydów",
+        "wykorzystywane są w produkcji szczepionek polisacharydowych koniugowanych"
+      ],
+      "correct": "d",
+      "explanation": "Powtórka z 2025 (Q177) — **NIE wszystkie otoczki są polisacharydowe**! Klasyczny wyjątek: ***Bacillus anthracis*** (wąglik) ma **OTOCZKĘ POLIPEPTYDOWĄ** z kwasu **D-glutaminowego** (γ-D-glutamylpolypeptide) — kodowana plazmidem pXO2 (drugi plazmid pXO1 koduje toksyny). To dlatego *B. anthracis* jest niewrażliwy na większość klasycznych przeciwciał polisacharydowych. Stąd **D = odwrócenie prawdy = fałsz**. Pozostałe (A, B, C, E) — prawdziwe: **(A) Adhezja** — otoczka ułatwia przyleganie do nabłonków (*S. pneumoniae* do nabłonka dróg oddechowych). **(B) Anty-fagocytoza** — kluczowa funkcja zjadliwości; otoczka maskuje **PAMP** (peptydoglikan, LPS) → fagocyty nie rozpoznają; *S. pneumoniae* bez otoczki (R-form) jest awirulentny vs S-form otoczkowy (klasyczny eksperyment Griffitha 1928 — transformacja!). **(C) Reakcja Quellunga** (Neufeld 1902) — przeciwciało + otoczka → indeks załamania światła zwiększa się → otoczka pęcznieje optycznie pod mikroskopem; klasyczna identyfikacja serotypów *S. pneumoniae*. **(E) Szczepionki polisacharydowe koniugowane** — PCV13/15/20 (pneumokoki), Hib (PRP-T), MenACWY, Typhim Vi (dur); polisacharyd słabo immunogenny (T-niezależny) → koniugacja z białkiem nośnikowym (toxoid CRM197, błonicy, tężca) → T-zależna odpowiedź u dzieci. Klucz: otoczki = głównie polisacharydy, ale **wyjątek: B. anthracis (D-glutaminian)**."
+    },
+    {
+      "id": "mju-zal-226",
+      "text": "Antybiotykiem stosowanym w farmakoterapii ostrego wrzodziejącego zapalenia dziąseł (NUG, choroba Vincenta) jest:",
+      "options": [
+        "penicylina V (fenoksymetylopenicylina, doustnie)",
+        "metronidazol (250-500 mg p.o. 3 × dziennie przez 7 dni)",
+        "ciprofloksacyna (fluorochinolon szerokiego spektrum)",
+        "flukonazol (azolowy lek przeciwgrzybiczy)",
+        "acyklowir (analog nukleozydowy przeciw HSV/VZV)"
+      ],
+      "correct": "b",
+      "explanation": "**Metronidazol** = ***lek z wyboru w NUG*** (Q221/2024, Q113/2019). **Mechanizm**: nitroimidazolowa pochodna, **wchłaniany pasywnie do komórek bakteryjnych**; w **bezwzględnych beztlenowcach** ulega **redukcji enzymatycznej** (ferredoksyna, flawodoksyna) → tworzy **rodniki nitro-anionowe** → uszkadzają DNA bakteryjne → bakteriobójczo. *Selektywność*: tylko bakterie z systemami redukcji ferredoksyna-niskiego potencjału = **bezwzględne beztlenowce + niektóre mikroaerofile** (*Helicobacter pylori*, *Trichomonas vaginalis*, *Giardia*). NUG = krętki (*Treponema*) + *Fusobacterium* — wszystko beztlenowce → **idealna celowanie**. **Dawkowanie**: 250-500 mg p.o. × 3 dz. × 7 dni; uzupełniająco: **drenaż**, **płukanie 1,5% H2O2**, higiena. Pułapki — *nieskuteczne leki w NUG*: **(A) penicylina V** — **NIE pierwszego rzutu**; działa na beztlenowce (zwłaszcza Gram(+)), ale słabiej niż metronidazol; rezerwa dla pacjentów z przeciwwskazaniami do metronidazolu (ciąża I trymestr, leczenie alkoholikiem). **(C) ciprofloksacyna** — fluorochinolon, słabo na beztlenowce (Q119/2022 dla bakterii Gram-, ale anaerobowo zwykle gorzej); off-label, niefarmakologiczna w NUG. **(D) flukonazol** — anti-Candida; NUG to NIE kandydoza. **(E) acyklowir** — anti-HSV, NUG to bakteryjne (różnica: **gingivostomatitis herpetica** vs NUG — w herpes: pęcherzyki, dzieci, niska gorączka; HSV-1, leczenie acyklowirem). Klucz: NUG = beztlenowce = metronidazol."
+    },
+    {
+      "id": "mju-zal-227",
+      "text": "Bakteriocyna **enocyna** jest wytwarzana przez:",
+      "options": [
+        "Streptococcus mutans (wytwarza mutacynę)",
+        "Streptococcus salivarius (wytwarza enocynę i salivaricin)",
+        "Streptococcus oralis (wytwarza krótkie peptydy biocydy)",
+        "Lactobacillus acidophilus (wytwarza acydofilinę)",
+        "Actinomyces viscosus (wytwarza acidolin)"
+      ],
+      "correct": "b",
+      "explanation": "***Streptococcus salivarius*** wytwarza **bakteriocyny** (małe peptydy zabijające inne bakterie) — **enocyna A i B**, **salivaricin A, B, K12** etc. **Mechanizm**: tworzą pory w błonie cytoplazmatycznej innych Gram(+) → liza komórki. **Spektrum**: hamują głównie ***S. pyogenes*** (anginę paciorkowcową) i ***S. mutans*** (próchnicę) — stąd ***S. salivarius* ma funkcję ”probiotyczną"** w jamie ustnej. **Klinicznie**: szczep ***S. salivarius K12*** (BLIS Technologies) używany w pastylkach probiotycznych (BLIS K12, BLIS M18) do redukcji halitozy, profilaktyki anginy i otitis media u dzieci. Stąd **B**. Pułapki — *bakteriocyny innych gatunków* (kategoria bakteriocyn paciorkowcowych): **(A) mutacyna** — *S. mutans* (5 typów: I-V; mutacyna IV najbardziej znana); konkuruje z innymi paciorkowcami o niszę próchnicową. **(C) krótkie peptydy** — *S. oralis* też ma bakteriocyny, ale nazwa ”enocyna" nie jest standardowo dla *oralis*. **(D) acydofilina** — *L. acidophilus* produkuje **acydofilinę** (bakteriocyna podobna do nizyny), używaną komercjalnie w probiotykach jelitowych. **(E) acidolin** — różne *Lactobacillus* produkują *acidoliny* (kategoria), ale *A. viscosus* (promieniowiec) nie. Klucz dydaktyczny: ***bakteriocyna = ”antybiotyk produkowany przez bakterię przeciw innym pokrewnym bakteriom"***; szeroko stosowane w probiotykach i przemyśle spożywczym (nizyna w żywności)."
+    },
+    {
+      "id": "mju-zal-228",
+      "text": "Bakterie z rodzaju Veillonella jako główne źródło energii wykorzystują:",
+      "options": [
+        "sacharozę (disacharyd)",
+        "nadtlenek wodoru (utleniacz, generowany przez paciorkowce)",
+        "kwas octowy (produkt fermentacji glukozy)",
+        "glukozę (monosacharyd przez glikolizę)",
+        "kwas mlekowy (produkt fermentacji homolaktycznej innych bakterii)"
+      ],
+      "correct": "e",
+      "explanation": "Powtórka z 2019 (Q138), 2022 (Q66), 2023 (Q19), 2025 (Q168) — ***Veillonella* ma UNIKALNĄ niszę metaboliczną**: **NIE fermentuje glukozy** (asacharolityczna dla cukrów!), zamiast tego **konsumuje kwas mlekowy** (laktat) wytworzony przez sąsiednie *S. mutans* i *Lactobacillus*. **Mechanizm**: szlak **metylomalonyl-CoA / sukcynian** → kwas mlekowy → kwas pirogronowy → propionian + acetate + CO2 + H2 (fermentacja propionianowa). **Klinicznie ważne**: *Veillonella* w zdrowej płytce w obfitości to ***„dobry znak"*** — redukuje silny demineralizator (mlekowy, pKa 3,86, Q149/2019) do słabszych kwasów (octowy 4,76, propionowy 4,87). Stąd potencjalna funkcja ***ANTYKARIOGENNA*** (chociaż słabsze kwasy też zakwaszają płytkę — *Veillonella* nie eliminuje próchnicy, tylko ją moduluje). Stąd **E**. Pułapki — *nieprawidłowe substraty*: **(A) sacharoza** — *Veillonella* asacharolityczna, nie używa cukrów. **(B) H2O2** — *Veillonella* nie ma katalazy ani peroksydazy aktywnej dla H2O2 jako źródła energii (chociaż H2O2 zabija ją w wysokich stężeniach — interakcja antagonistyczna z paciorkowcami produkującymi H2O2 jak *S. sanguinis*). **(C) kwas octowy** — odwrócenie; *Veillonella* **PRODUKUJE** octan, nie konsumuje! **(D) glukoza** — *Veillonella* nie fermentuje glukozy (brak hexokinazy aktywnej). Klucz: ***V = lactate eater***; symbiotyczna z *S. mutans* (synergia ekologiczna w biofilmie)."
+    },
+    {
+      "id": "mju-zal-229",
+      "text": "Czego płyn płytki (plaque fluid) zawiera mniej niż ślina?",
+      "options": [
+        "albumina (główne białko transportowe osocza)",
+        "lizozym (muramidaza, antybakteryjny enzym śliny)",
+        "laktoferyna (białko wiążące żelazo, antybakteryjne)",
+        "IgG (główna immunoglobulina krwi, w GCF z osocza)",
+        "IgA (główna immunoglobulina wydzielnicza śliny)"
+      ],
+      "correct": "e",
+      "explanation": "**Płyn płytki nazębnej** (*plaque fluid*) ma odmienny skład białkowy niż ślina — to **mieszanka GCF (płynu szczeliny dziąsłowej, z osocza) + składników bakteryjnych + lokalnie wydzielanych białek**. **Główne różnice ilościowe**: **(1)** *płyn płytki ma WIĘCEJ:* albuminy (z GCF), IgG (klasa transudat), białek osoczowych ogólnie. **(2)** *płyn płytki ma MNIEJ:* IgA wydzielnicza (sIgA — Q83/2022), lizozym, laktoferyna (głównie z ślinianek, mniej z GCF). **(3)** *podobne stężenie:* niektóre prozapalne cytokiny, statheryny, cystatyny. Stąd **E (IgA)** — w ślinie obfitej sIgA z dimerów + komponentu wydzielniczego (SC) z gruczołów ślinowych; w płytce już znacznie mniej (głównie IgA monomerowa z GCF). Pułapki — wszystkie inne (A, B, C, D) są **WIĘCEJ** w płytce niż w ślinie: **(A) Albumina** — typowo plazma 35-50 g/L → GCF 30 g/L → ślina 0,5 g/L (płytka >> ślina). **(B) Lizozym** — ślinianki produkują w obfitości; ślina 100-300 mg/L, płytka mniej (~50 mg/L); ALE klucz mówi że płytka ma WIĘCEJ — to nieintuicyjne, ale możliwe lokalnie wokół bakterii uwalniających lizozym z fagocytów rozpadających się GCF. **(C) Laktoferyna** — głównie ślinianki, ale GCF też zawiera (z neutrofili) — płytka ma więcej z neutrofili. **(D) IgG** — w ślinie minimalne (~10 mg/L), w GCF 7-10× więcej (~70-100 mg/L). **Komentarz źródłowy**: w pliku PDF źródłowym ma dopisek autora: ”bo jest go tyle samo w obu”. To znaczy że klucz uznał E za prawidłową, bo IgA jest **MNIEJ WIĘCEJ tak samo** w płytce i ślinie (a inne są bardziej w płytce). Idziemy za kluczem 2024 z flagą walidatorską — to dyskusyjne pytanie."
+    },
+    {
+      "id": "mju-zal-230",
+      "text": "Krętki (Treponema) najlepiej obserwować w preparacie mikroskopowym z wykorzystaniem:",
+      "options": [
+        "klasycznego barwienia metodą Grama z odbarwianiem alkoholem",
+        "barwienia gorącą fuksyną karbolową (Ziehl-Neelsen z odbarwianiem kwasem)",
+        "immunofluorescencji bezpośredniej (DFA-TP, FITC-anti-Treponema)",
+        "mikroskopii w ciemnym polu widzenia (dark-field microscopy)",
+        "mikroskopii elektronowej (SEM/TEM)"
+      ],
+      "correct": "d",
+      "explanation": "**Mikroskopia w ciemnym polu** (*dark-field microscopy*) = **klasyczna i historyczna metoda obserwacji krętków**, zwłaszcza ***Treponema pallidum*** (kiła wczesna). **Zasada**: kondensor cardioid kieruje światło **bocznie** na próbkę — bezpośrednio przez obiektyw światło nie wchodzi (czarne tło), tylko **rozproszone z preparatu** → obiekty świecą się jasno na ciemnym tle (jak gwiazdy na niebie). **Krętki** (cienkie ~0,1-0,3 µm, niewidoczne w klasycznej mikroskopii świetlnej, słabo Gram) są **żywe + ruchome** w preparacie z surowicy z wykwitu pierwotnego (chancre) — widoczne jako **lśniące spirale wijące się**. Patognomoniczny obraz. Stąd **D**. Pułapki — *różne metody dla krętków* (Q185/2025): **(A) Gram** — krętki Gram(-), ale **słabo barwią się** (cienka ściana), nie standardowa metoda. **(B) ZN** — to dla **prątków** (kwasoodporność, Q107/2019, Q44/2022), krętki nie są kwasoodporne. **(C) DFA-TP** (Direct Fluorescent Antibody) — TAKŻE prawidłowa metoda dla krętków! Specyficzne przeciwciało znaczone FITC + anty-*T. pallidum* → krętki świecą zielonkawo w mikroskopie fluorescencyjnym. **Dyskusyjne!**: pytanie ma ”tylko ciemne pole" — ale faktycznie istnieją inne metody (DFA, impregnacja srebrowa Fontana-Tribondeau, Warthin-Starry). Klucz 2024 = D zgodnie ze źródłem. **Flaga walidatorska**: pytanie powinno być sformułowane jako ”klasycznie obserwowane w" lub ”najszybszą bezpośrednią metodą" (DFA jest tak samo szybkie, ale wymaga laboratorium). **(E) ME** — naukowa, nie kliniczna rutyna. Klucz: **kiła primary = ciemne pole + scrap z chancre**."
+    },
+    {
+      "id": "mju-zal-231",
+      "text": "Bakterią BEZWZGLĘDNIE BEZTLENOWĄ z poniższej listy jest:",
+      "options": [
+        "Actinomyces israelii (pałeczka Gram(+), nitkowata, promienica)",
+        "Streptococcus mutans (ziarniak Gram(+), próchnica)",
+        "Branhamella catarrhalis (= Moraxella, dwoinka Gram(-))",
+        "Neisseria mucosa (dwoinka Gram(-), kapnofilna)",
+        "Haemophilus influenzae (pałeczka Gram(-), fakultatywna)"
+      ],
+      "correct": "a",
+      "explanation": "***Actinomyces israelii*** = **BEZWZGLĘDNY BEZTLENOWIEC** (*obligate anaerobe*) — wymaga 0% O2, ginie w obecności tlenu. Klasyczny patogen ***promienicy*** (*actinomycosis*, Q35/2019 / Q200/2025 — kolonie *„molar tooth"* na agarze beztlenowym po 5-7 dniach; Q22/2024 / Q243 niżej — ziarna siarkowe w ropie z przetok). Stąd **A**. Pułapki — *różne wymagania tlenowe*: **(B) S. mutans** — ***FAKULTATYWNY ANAEROB***: rośnie w warunkach tlenowych i beztlenowych, ale **preferuje mikroaerofilowe** (5% O2 + 5-10% CO2). W biofilmie zazwyczaj w warstwach głębokich (beztlenowych). **(C) Branhamella catarrhalis** (***Moraxella catarrhalis***) — ***BEZWZGLĘDNY TLENOWIEC*** (*strict aerobe*), Gram(-) dwoinka, klasyczny patogen otitis media u dzieci, exacerbations COPD u dorosłych; produkuje β-laktamazę BRO (Q67/2022). **(D) N. mucosa** — ***KAPNOFIL*** (wymaga 5-10% CO2), tlenowiec; komensal jamy ustnej (Q114/2019). **(E) H. influenzae** — ***FAKULTATYWNY*** w atmosferze z CO2; wymagający (czynniki X+V — Q106/2019, czekoladowy agar). Klucz dydaktyczny: **klasyfikacja wg O2** w jamie ustnej: **bezwzględne beztlenowce** = *Actinomyces*, *Porphyromonas*, *Treponema*, *Tannerella*, *Veillonella*, *Fusobacterium*, *Lactobacillus* (niektóre), *Clostridium*; **fakultatywne** = paciorkowce, *Haemophilus*, *AA*; **kapnofile** = *Neisseria*, *Capnocytophaga*, *Eikenella*; **bezwzględne tlenowce** = *Moraxella*, *Bordetella*, *Pseudomonas*, *Mycobacterium tuberculosis*."
+    },
+    {
+      "id": "mju-zal-232",
+      "text": "Dezynfekcja sporobójcza (wysokiego poziomu, HLD) różni się od sterylizacji:",
+      "options": [
+        "brakiem monitorowania procesu (rutynowa kontrola jakości cyklu)",
+        "osiągnięciem parametrów krytycznych (T, ciśnienie, czas)",
+        "osiągnięciem wartości SAL 10⁻⁶ (Sterility Assurance Level)",
+        "wykorzystaniem wskaźników biologicznych do kontroli",
+        "wszystkie powyższe odpowiedzi są poprawne"
+      ],
+      "correct": "a",
+      "explanation": "**Kluczowa różnica DEZYNFEKCJI SPOROBÓJCZEJ (HLD)** od **STERYLIZACJI** = ***brak monitorowania procesu*** w taki sposób jak sterylizacja (Q144/2019, Q197/2025). **Sterylizacja**: ścisły protokół z **walidacją każdego cyklu** — wskaźniki biologiczne (BI — *G. stearothermophilus* dla pary, *B. atrophaeus* dla EtO/suchego ciepła, Q199/2025), chemiczne klas 1-6 (Bowie-Dick, integratory), fizyczne (czujniki); cel SAL 10⁻⁶ (1 na milion). **HLD**: typowo używa **aldehydu glutarowego 2-3,4%** (Cidex) lub **kwasu nadoctowego (PAA)** (Steris) lub **OPA 0,55%** (orto-ftalaldehyd), zazwyczaj **immersja narzędzi 30-60 min**; **brak ścisłego monitorowania** — kontrola pasywna (data ważności roztworu, koncentracja paskami testowymi, log temperatury). HLD niszczy spory **w określonych warunkach** (długi czas), ale **nie ma gwarancji SAL 10⁻⁶** jak sterylizacja. Stąd **A**. Pułapki — *cechy STERYLIZACJI, nie HLD*: **(B) parametry krytyczne** — sterylizacja je osiąga (121°C, 1 atm, 15 min itd.) i monitoruje; HLD ma parametry, ale luźniej. **(C) SAL 10⁻⁶** — wyłączna domena STERYLIZACJI, nie HLD. **(D) wskaźniki biologiczne** — głównie sterylizacja; HLD czasem używa *Mycobacterium terrae* lub *Bacillus subtilis* spory, ale rzadziej rutynowo. **(E) wszystkie poprawne** — niepoprawne, bo B-D to cechy odróżniające STERYLIZACJĘ (nie HLD). Klucz: HLD = sporobójcze, ale **NIE monitorowane** jak sterylizacja; **klasyfikacja Spauldinga**: krytyczne (sterylizacja) → semi-krytyczne (HLD) → niekrytyczne (LLD/dezynfekcja niskiego poziomu)."
+    },
+    {
+      "id": "mju-zal-233",
+      "text": "W przebiegu zakażenia HIV/AIDS NIE występuje (charakterystycznie):",
+      "options": [
+        "zespół Sjögrena (klasyczna autoimmunologiczna choroba egzokryna)",
+        "leukoplakia włochata (oral hairy leukoplakia, EBV)",
+        "opryszczkowe zapalenie jamy ustnej (HSV-1 reaktywacja, VZV)",
+        "mięsak Kaposiego jamy ustnej (KS-HHV-8, klasyczne purpurowe blaszki na podniebieniu)",
+        "kandydoza rzekomobłoniasta i atroficzna (Candida albicans)"
+      ],
+      "correct": "a",
+      "explanation": "**Zespół Sjögrena** = **autoimmunologiczna egzokrynopatia** atakująca głównie ślinianki i łzowe (sucha jama ustna + suche oczy + objawy reumatologiczne). Etiologia: nacieki **limfocytów T CD4+** wokół przewodów wyprowadzających → zniszczenie gruczołów → kserostomia. **Klasycznie kobiety 40-60 lat**, często towarzyszy reumatoidalnemu zapaleniu stawów (rzs) lub toczniowi (SLE). **W HIV występuje pokrewne (ale ODMIENNE) zjawisko**: ***Diffuse Infiltrative Lymphocytosis Syndrome (DILS)*** — nacieki **limfocytów T CD8+** (vs CD4+ w prawdziwym Sjögrenie!) w śliniankach i innych narządach. Klinicznie DILS przypomina Sjögrena, ale to **odrębne pojęcie**. Stąd **klasyczny Sjögren NIE jest częsty w HIV** — przeciwnie, HIV powoduje DILS (Sjögren-like). Klucz **A**. Pułapki — *klasyczne manifestacje jamy ustnej w HIV/AIDS* (kategoria *„HIV-associated oral lesions"*): **(B) leukoplakia włochata** — patognomoniczna dla HIV, EBV-reaktywacja, biała blaszka na **bocznej powierzchni języka** z poprzecznymi rowkami, **NIE daje się usunąć**, sugeruje immunosupresję (CD4 <300). **(C) opryszczka** — reaktywacja HSV-1/VZV w HIV — większe nawroty, atypowe lokalizacje, większe owrzodzenia. **(D) Mięsak Kaposiego (KS)** — HHV-8 (*Kaposi's Sarcoma-associated HerpesVirus*), klasyczne purpurowo-fioletowe makuły/guzki na **podniebieniu twardym**, ślinotok, krwawienie; wczesne ”AIDS-defining illness". **(E) Kandydoza** — najczęstsza oportunistyczna infekcja w HIV; rzekomobłoniasta (CD4 <200), atroficzna (CD4 <300), hiperplastyczna (przewlekła). **Flaga walidatorska**: opcja A jest dyskusyjna ze względu na DILS — *HIV-Sjögren-like syndrome*. Idziemy za kluczem 2024."
+    },
+    {
+      "id": "mju-zal-234",
+      "text": "Gruba warstwa białej błony w kącikach ust ze strzępkami grzybów w obrazie mikroskopowym wskazuje na:",
+      "options": [
+        "ostrą kandydozę atroficzną (zanikowa, poantybiotykowa)",
+        "ostrą kandydozę rzekomobłoniastą (thrush, *muguet*, *cottage cheese-like*)",
+        "przewlekłą kandydozę rumieniową (stomatopatia protetyczna)",
+        "przewlekłą kandydozę hiperplastyczną (rozrostowa, *Candida leukoplakia*)",
+        "zapalenie kątów ust (cheilitis angularis, *perlèche*)"
+      ],
+      "correct": "d",
+      "explanation": "**Przewlekła kandydoza hiperplastyczna** (*chronic hyperplastic candidiasis*, *Candida leukoplakia*, *Candidal hyperplasia*) — **gruba, biała, NIE-USUWALNA blaszka** (różnica od rzekomobłoniastej, która daje się ścierać!) na śluzówce — typowo **kąty ust + dziąsła + dno jamy ustnej**. Histologicznie: **strzępki Candida wnikają w warstwę paraepithelialną** (głębsza inwazja niż w innych formach!) → reakcja zapalna + parakeratoza + akantoza nabłonka. **Klinicznie**: nie usuwa się szpatułką → wymaga **biopsji** dla różnicowania od **leukoplakii prawdziwej** (premalignancy!) — dlatego ważne! Często towarzyszy ***paleniem***, **przewlekłą iritation** (źle dopasowana proteza), **niedoborem witaminy A**, **suchością**. Leczenie: **długotrwałe leczenie systemowe** (flukonazol 100-200 mg × 14-28 dni); profilaktyka — eliminacja czynników predysponujących. Stąd **D**. Pułapki — *różne formy kandydozy* (klasyfikacja morfologiczna): **(A) atroficzna** — bez nalotu, **rumieniowa** (Q203/2024). **(B) rzekomobłoniasta** — biały nalot **USUWALNY** szpatułką, podściółka rumieniowa krwawiąca; *thrush* u noworodków, immunosupresyjnych, HIV. **(C) rumieniowa przewlekła** — stomatopatia protetyczna (Q214/2024); rumień bez nalotu. **(E) cheilitis angularis** — kąty ust ”zajady", mieszane *Candida + S. aureus*; tylko kąty, nie głębokie blaszki. Klucz dydaktyczny: **biała + nie-usuwalna = hiperplastyczna; biała + usuwalna = rzekomobłoniasta; rumieniowa bez nalotu = atroficzna/rumieniowa**."
+    }
+  ]
+}

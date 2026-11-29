@@ -1,0 +1,188 @@
+-- ============================================================
+-- HISLEK-e2017-1b | Q796–Q818 | 23 pytania | Part B/4
+-- source: 'LDEK 2017 sesja 1'
+-- ============================================================
+
+-- Q796 → HIST-18-081 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-081','HIST-18','Obniżony poziom wapnia we krwi jest bodźcem do wydzielania:',
+'[{"id":"a","text":"dezoksykortykosteronu"},{"id":"b","text":"kortyzolu"},{"id":"c","text":"tyroksyny"},{"id":"d","text":"kalcytoniny"},{"id":"e","text":"parathormonu"}]'::jsonb,'e',
+$E$**Parathormon (PTH)** produkowany przez **komórki główne przytarczyc** jest hormonem **hiperkalcemizującym** — odpowiada na **hipokalcemię**. Wykrywanie: **receptor wapniowy CaSR** na komórkach głównych — przy niskim Ca²⁺ „nieaktywny" → uwolnienie PTH. Działanie: (1) **kości** — pobudza osteoklasty (przez RANKL z osteoblastów) → resorpcja → uwalnianie Ca²⁺; (2) **nerki** — reabsorpcja Ca²⁺ w kanaliku dystalnym, wydalanie fosforanów, aktywacja 1α-hydroksylazy → kalcitriol (aktywna witamina D3); (3) **jelito** — pośrednio przez wit. D3 → wchłanianie Ca²⁺. **Kalcytonina** (D) — hipokalcemizująco, z komórek C tarczycy w odpowiedzi na **wysoki** Ca²⁺. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-796','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q797 → HIST-11-040 (T11=Krążenie)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-11-040','HIST-11','Mięśnie brodawkowate są uwypukleniami:',
+'[{"id":"a","text":"zastawek przedsionkowo-komorowych"},{"id":"b","text":"śródsierdzia"},{"id":"c","text":"wsierdzia"},{"id":"d","text":"zastawek półksiężycowatych"},{"id":"e","text":"nasierdzia"}]'::jsonb,'c',
+$E$**Mięśnie brodawkowate (mm. papillares)** to stożkowate uwypuklenia wewnętrznej ściany komór, do których przyczepione są **struny ścięgniste (chordae tendineae)** zastawek przedsionkowo-komorowych. Ich skurcz napina struny i zapobiega wynicowaniu się zastawek do przedsionków. Budowa: rdzeń to **mięśniówka sercowa (myocardium)**, pokryta od strony jamy komory **wsierdziem (endocardium)**. Klucz autora C odnosi się do pokrycia powierzchniowego wsierdziem — choć bardziej precyzyjnie mięsień brodawkowaty jest uwypukleniem **myocardium** pokrytym wsierdziem. Pytanie terminologicznie niejednoznaczne — klucz C przyjęty egzaminacyjnie jako pokrycie powierzchni (wsierdzie). Klinika: przy wypadaniu zastawki mitralnej dochodzi do patologicznego rozciągania strun ścięgnistych.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-797','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q798 → HIST-03-029 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-029','HIST-03','Mitochondria nie uczestniczą:',
+'[{"id":"a","text":"w procesie apoptozy"},{"id":"b","text":"w cyklu Krebsa"},{"id":"c","text":"w beta-oksydacji kwasów tłuszczowych"},{"id":"d","text":"w wytwarzaniu acetylo-CoA"},{"id":"e","text":"w syntezie fosfolipidów błon komórkowych"}]'::jsonb,'e',
+$E$**Mitochondria** pełnią wiele funkcji: (A) **apoptoza** — uwalniają cytochrom c → kaskada kaspaz (szlak wewnątrzpochodny); (B) **cykl Krebsa (TCA)** — przebiega w macierzy; (C) **β-oksydacja KT** — w macierzy (długołańcuchowe) i peroksysomach (VLCFA); (D) **acetylo-CoA** — z pirogronianu (kompleks PDH w macierzy), z β-oksydacji. Klucz autora **E** — główna synteza fosfolipidów błon komórkowych zachodzi w **siateczce śródplazmatycznej gładkiej (SER)**. Mitochondria uczestniczą częściowo w syntezie **kardiolipiny** (unikalna dla wewnętrznej błony mitochondrialnej) i fosfatydyloetanolaminy — stąd pytanie jest uproszczone. Na poziomie podręcznikowym E jest „najmniej prawdziwym" twierdzeniem — klucz E jest zasadny.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-798','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q799 → HIST-10-023 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-023','HIST-10','W skład struktur kurczliwych komórek mięśniowych nie wchodzi:',
+'[{"id":"a","text":"aktyna"},{"id":"b","text":"titina"},{"id":"c","text":"miozyna"},{"id":"d","text":"nebulina"},{"id":"e","text":"elastyna"}]'::jsonb,'e',
+$E$**Struktury kurczliwe (sarkomer)** zawierają: **aktynę** (filament cienki) (A), **miozynę** (filament gruby, izoforma II) (C), **titinę (konnektynę)** — ~3 MDa, łączy linię Z z linią M, „molekularna sprężyna" (B); **nebulinę** — biegnie wzdłuż filamentu cienkiego od linii Z, reguluje długość filamentów aktynowych (D); **tropomiozyna, troponina** (C, T, I — regulacja Ca²⁺), **α-aktinina** (linia Z), **miomezyna** (linia M), **desmina** (filamenty pośrednie). **Elastyna** (E) — białko **macierzy pozakomórkowej**, składnik włókien sprężystych w skórze, naczyniach, więzadłach. Mięśnie zawierają elastynę w endomysium/perimysium/epimysium jako ECM, ale NIE jako składnik aparatu kurczliwego. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-799','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q800 → HIST-17-045 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-045','HIST-17','Elementem budowy kłębuszka nerkowego nie są / nie jest:',
+'[{"id":"a","text":"podocyty"},{"id":"b","text":"pituicyty"},{"id":"c","text":"mezangium"},{"id":"d","text":"komórki śródbłonka"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'b',
+$E$**Kłębuszek nerkowy (glomerulus)** to splot kapilar zawarty w torebce Bowmana, składający się z: (1) **kapilar fenestrowanych** z **komórkami śródbłonka** (D w kłębuszku); (2) **podocytów** — komórki nabłonka trzewnego torebki Bowmana z wypustkami stopowatymi tworzącymi **szczeliny filtracyjne** z bramkami szczelinowymi (nefryna, podocyna) (A w kłębuszku); (3) **mezangium śródkłębuszkowego** — komórki mezangialne + macierz, podpora i fagocytoza złogów (C w kłębuszku). **Błona podstawna kłębuszka (GBM)** — kolagen IV, laminina, perlekan. **Pituicyty** (B) — astrocytopodobne komórki **tylnego płata przysadki (neurohypofizy)**, wspierają zakończenia aksonów z oksytocyną i wazopresyną. W kłębuszku nie ma pituicytów. Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-800','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q801 → HIST-18-082 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-082','HIST-18','Wskaż błędne zestawienie komórek z gruczołami wewnątrzwydzielniczymi, w których występują:',
+'[{"id":"a","text":"komórki alfa — trzustka"},{"id":"b","text":"pinealocyty — szyszynka"},{"id":"c","text":"komórki D — trzustka"},{"id":"d","text":"komórki kortykotropowe — przysadka"},{"id":"e","text":"komórki okołopęcherzykowe — przytarczyce"}]'::jsonb,'e',
+$E$**Komórki okołopęcherzykowe (parafolikularne, komórki C)** występują w **TARCZYCY** — między pęcherzykami lub między tyreocytami a błoną podstawną, **nigdy w świetle pęcherzyka**. Produkują **kalcytoninę** (hormon hipokalcemizujący). Pochodzą z **grzebienia nerwowego** (APUD/DNES) — nie z endodermy jak tyreocyty. **Przytarczyce** zawierają: **komórki główne** (PTH) i **komórki oksyfilowe**. Błąd w E: komórki C są w tarczycy, nie przytarczycach. Pozostałe zestawienia poprawne: (A) komórki alfa — glukagon, trzustka; (B) pinealocyty — melatonina, szyszynka; (C) komórki D — somatostatyna, trzustka; (D) kortykotropowe — ACTH/POMC/endorfiny, przysadka. Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-801','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q802 → HIST-05-030 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-030','HIST-05','Tkanka łączna siateczkowata nie występuje:',
+'[{"id":"a","text":"w śledzionie"},{"id":"b","text":"w miazdze zęba"},{"id":"c","text":"w błonie śluzowej jelit"},{"id":"d","text":"A i B"},{"id":"e","text":"B i C"}]'::jsonb,'e',
+$E$**Tkanka łączna siateczkowata (retikularna)** — komórki siateczki + włókna retikulinowe (kolagen III) tworzące trójwymiarową sieć. Lokalizacja: **śledziona** (A — obecna), **szpik kostny** (zrąb), **węzły chłonne** (zrąb), **grasica** (rdzeń). Klucz autora **E (miazga zęba + błona śluzowa jelit)** jako nieobecne. **Miazga zęba** — specyficzna **tk. galaretowata** bogata w kwas hialuronowy, z odontoblastami; nie klasyczna siateczkowata. **Błona śluzowa jelit** — blaszka właściwa to **tk. łączna luźna** z naciekami MALT/GALT, choć włókna retikulinowe obecne. Klucz E: miazga i błona śluzowa jelit nie mają tk. siateczkowatej w klasycznym sensie.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-802','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q803 → HIST-13-052 (T13=Limf./odpornościowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-13-052','HIST-13','Strefa grasiczozależna występuje:',
+'[{"id":"a","text":"w szpiku kostnym"},{"id":"b","text":"w grudkach limfatycznych skupionych"},{"id":"c","text":"w migdałkach podniebiennych"},{"id":"d","text":"w śledzionie"},{"id":"e","text":"w węzłach chłonnych"}]'::jsonb,'e',
+$E$**Strefa grasiczozależna (thymus-dependent area)** to obszar narządu limfatycznego zasiedlany głównie przez **limfocyty T**. W **węzłach chłonnych** to **strefa przykorowa (paracortex)** — między korą zewnętrzną (grudki B-zależne) a sznurami rdzennymi; zawiera limfocyty T (CD4+, CD8+), komórki dendrytyczne interdigitujące, **żyłki HEV** (droga wejścia limfocytów). W **śledzionie** strefa T-zależna to **PALS** (osłonka limfatyczna okołotętnicza). Klucz autora wskazuje E (węzły chłonne) jako „właściwszą" odpowiedź. Śledziona (D) też ma strefę T-zależną — pytanie niejednoznaczne. **Szpik** — produkcja, nie strefa T. **Grudki skupione i migdałki** — głównie B-zależne (grudki z centrami rozmnażania). Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-803','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q804 → HIST-18-083 (T18=Endokrynne)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-18-083','HIST-18','Komórki wysp trzustkowych nie produkują:',
+'[{"id":"a","text":"somatostatyny"},{"id":"b","text":"serotoniny"},{"id":"c","text":"substancji P"},{"id":"d","text":"motyliny"},{"id":"e","text":"somatomedyny"}]'::jsonb,'e',
+$E$**Wyspy Langerhansa** zawierają komórki: **α** (~20%) — glukagon; **β** (~70%) — insulina; **δ** (~5%) — **somatostatyna** (A — w wyspach); **PP** — polipeptyd trzustkowy; **EC (enterochromafinowe)** — **serotonina** (B — w wyspach); komórki APUD produkujące **substancję P** (C — w wyspach). **Motylina** (D) — głównie komórki M dwunastnicy/jelita czczego, dyskusyjnie w wyspach. **Somatomedyny (IGF-1, IGF-2)** — czynniki wzrostu syntetyzowane głównie w **WĄTROBIE** pod wpływem GH; działają jako pośrednicy efektów wzrostowych. Trzustka NIE jest źródłem somatomedyn. Klucz: E — somatomedyna.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-804','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q805 → HIST-09-042 (T9=Nerwowa) [DO WERYFIKACJI → klucz 'a']
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-09-042','HIST-09','Komórki ependymy:',
+'[{"id":"a","text":"na powierzchni szczytowej wytwarzają rzęski"},{"id":"b","text":"nie leżą na błonie podstawnej"},{"id":"c","text":"posiadają mikrokosmki"},{"id":"d","text":"mogą być kształtu sześciennego lub walcowatego"},{"id":"e","text":"pochodzą z ektodermy"}]'::jsonb,'a',
+$E$**Ependymocyty** to komórki wyściółkowe jamy komór mózgu i kanału środkowego rdzenia kręgowego. Wszystkie wymienione cechy są poprawne — klucz autora „DO WERYFIKACJI". Jako odpowiedź klasyczną przyjęto A: (A) **Rzęski na powierzchni szczytowej** — kierują przepływem PMR, kluczowa i najbardziej rozpoznawalna cecha ependymy. (B) **Brak klasycznej błony podstawnej** — leżą bezpośrednio na wypustkach astrocytów (glia limitans), nie na typowej BL. (C) **Mikrokosmki** — między rzęskami, zwiększają powierzchnię absorpcji PMR. (D) **Kształt sześcienny lub walcowaty** — w komorach mózgu sześcienny, w kanale rdzenia niskosześcienny. (E) **Neuroektoderma** — wywodzą się z cewy nerwowej (ektoderma w szerokim sensie). Klucz przyjęty: A (rzęski — cecha klasyczna i klinicznie ważna w pierwotnej dyskinezie rzęsek).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-805','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q806 → HIST-17-046 (T17=Moczowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-17-046','HIST-17','Kanaliki nerkowe kręte I rzędu:',
+'[{"id":"a","text":"stanowią większą część masy kory narządu"},{"id":"b","text":"są najkrótszą częścią nefronu"},{"id":"c","text":"wysłane są nabłonkiem jednowarstwowym płaskim"},{"id":"d","text":"zbudowane są m.in. z podocytów"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'a',
+$E$**Kanaliki kręte I rzędu (PCT, proximal convoluted tubules)** stanowią **dominującą część masy kory nerki** — są **najdłuższym i najgrubszym** odcinkiem nefronu (~14 mm długości, ø ~60 µm), o krętym przebiegu. Wysłane **nabłonkiem jednowarstwowym sześciennym** (nie płaskim! — C błąd) z gęstym **brzeżkiem szczoteczkowym**, licznymi mitochondriami, inwaginacjami błony podstawnobocznej (pompy Na/K-ATPazy). PCT reabsorbuje ~65–70% przesączu: **całość glukozy, aminokwasów, witamin**, większość jonów i wody. **Podocyty** (D) — w kłębuszku (kapsuła Bowmana), nie w PCT. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-806','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q807 → HIST-10-024 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-024','HIST-10','Włókna Purkyniego w mięśniu sercowym połączone są ze sobą za pośrednictwem:',
+'[{"id":"a","text":"hemidesmosomów"},{"id":"b","text":"desmosomów"},{"id":"c","text":"połączeń typu nexus"},{"id":"d","text":"B i C"},{"id":"e","text":"A, B i C"}]'::jsonb,'d',
+$E$**Włókna Purkyniego** to wyspecjalizowane kardiomiocyty przewodzące układu bodźco-przewodzącego (warstwy podwsierdziowe komór). Większe od zwykłych kardiomiocytów, jasne (bogaty glikogen, mniej miofibryli), szybkie przewodzenie (~2–4 m/s). Łączą się przez **WSTAWKI (intercalated discs)**: (1) **desmosomy (macula adherens)** — mechaniczne zakotwiczenie, łączą filamenty pośrednie desminowe (B); (2) **fascia adherens** — zakotwiczenie aktyny sarkomeru; (3) **nexus (gap junctions, koneksyna 43)** — elektryczne sprzężenie, synchroniczne skurcze syncytium funkcjonalnego (C). **Hemidesmosomy** (A) — zakotwiczenie nabłonka do błony podstawnej (integryny α6β4, laminina) — NIE w sercu. Klucz: D (B i C).$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-807','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q808 → HIST-03-030 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-030','HIST-03','Białko B23 występuje na terenie:',
+'[{"id":"a","text":"rybosomów"},{"id":"b","text":"jąderka"},{"id":"c","text":"siateczki śródplazmatycznej gładkiej"},{"id":"d","text":"błony komórkowej"},{"id":"e","text":"lizosomów"}]'::jsonb,'b',
+$E$**Białko B23 (nukleofosmina, NPM1)** to białko **jąderkowe** — kluczowe dla **biogenezy rybosomów**. Zlokalizowane głównie w **części ziarnistej (GC) jąderka**, uczestniczy w: (1) **transporcie i obróbce pre-rRNA** (28S, 18S, 5.8S); (2) **składaniu podjednostek rybosomalnych** (przyłączanie białek rybosomalnych do rRNA); (3) **transporcie podjednostek z jądra do cytoplazmy**; (4) **regulacji stabilności p53** (B23 wiąże MDM2). **NPM1** jest jednym z **najczęściej mutowanych genów w ostrej białaczce szpikowej (AML)** — mutacje powodują przemieszczenie B23 z jąderka do cytoplazmy (NPMc+), niezależny czynnik prognostyczny w WHO AML. Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-808','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q809 → HIST-03-031 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-031','HIST-03','W błonie wewnętrznej mitochondriów nie występuje:',
+'[{"id":"a","text":"oksydaza cytochromowa"},{"id":"b","text":"koenzym Q"},{"id":"c","text":"katalaza"},{"id":"d","text":"dehydrogenaza kwasu bursztynowego"},{"id":"e","text":"syntetaza ATP"}]'::jsonb,'c',
+$E$**Wewnętrzna błona mitochondrium** (z grzebieniami) zawiera kompleksy łańcucha oddechowego: (A) **Kompleks IV — oksydaza cytochromowa** — redukuje O₂ do H₂O; (B) **Koenzym Q (ubichinon)** — mobilny przenośnik elektronów między kompleksami I/II a III; (D) **Dehydrogenaza bursztynianowa (SDH, kompleks II)** — łączy cykl Krebsa z łańcuchem, utlenia bursztynian; (E) **Syntetaza ATP (kompleks V, F₁F₀-ATPaza)** — synteza ATP z gradientu protonowego. **KATALAZA** (C) to enzym **PEROKSYSOMÓW** — rozkłada H₂O₂ (2 H₂O₂ → 2 H₂O + O₂). Mitochondria mają inne antyoksydanty: **SOD2 (manganowa)**, **peroksydaza glutationowa (GPx)** — ale NIE katalazę. Klinika: niedobór katalazy (acatalasemia — rzadka). Klucz: C.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-809','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q810 → HIST-05-031 (T5=Tk. łączna)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-05-031','HIST-05','Tkanka tłuszczowa brunatna:',
+'[{"id":"a","text":"wydziela ACTH"},{"id":"b","text":"uczestniczy w termoregulacji"},{"id":"c","text":"występuje wyłącznie u noworodków"},{"id":"d","text":"A i B"},{"id":"e","text":"B i C"}]'::jsonb,'b',
+$E$**Tkanka tłuszczowa brunatna (BAT)** specjalizuje się w **termogenezie bezdrżeniowej**. Adipocyty brunatne: **liczne mitochondria** (brunatna barwa — cytochromy), **UCP-1 (uncoupling protein-1, termogenina)** w błonie wewnętrznej mitochondrium — odprzęga oksydację od fosforylacji → energia rozprasza się jako **ciepło**. Pobudzenie: noradrenalina (β3-adrenergiczne) → lipoliza → β-oksydacja → ciepło. U noworodków: między łopatkami, wokół nerek, szyi. **U dorosłych BAT NIE zanika całkowicie** — potwierdzono w okolicach szyi, nadobojczykowo, śródpiersia, okołonerkowo (PET-CT). Opcja C „wyłącznie u noworodków" — BŁĘDNA. **ACTH** — hormon przysadki (A błąd). Klucz: B.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-810','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q811 → HIST-10-025 (T10=Mięśniowa)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-10-025','HIST-10','W cysternach brzeżnych kanalików T jony wapniowe wiążą się:',
+'[{"id":"a","text":"z kalsekwestryną"},{"id":"b","text":"z aktyną"},{"id":"c","text":"z elastyną"},{"id":"d","text":"z kolagenem typu VII"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'a',
+$E$**Kalsekwestryna (calsequestrin)** to białko **wiążące Ca²⁺** w świetle **siateczki sarkoplazmatycznej (SR)** — głównie w **cysternach brzeżnych (terminal cisternae)** sąsiadujących z **kanalikami T**. Z kanalikiem T i dwiema cysternami brzeżnymi tworzy **TRIADĘ** (mięsień szkieletowy). Mechanizm sprzężenia elektromechanicznego: depolaryzacja sarkolemy → kanalik T → **DHPR** → **RyR1** → wyrzut Ca²⁺ z SR (oderwanie od kalsekwestryny) → wiązanie z troponiną C → skurcz. Ca²⁺ pompowany z powrotem do SR przez **SERCA** (pompa Ca-ATPaza SR). Kalsekwestryna ma **niskie powinowactwo, ale dużą pojemność** (~50 jonów/cząsteczkę) — magazynuje duże ilości Ca²⁺. W **sercu**: diada (kanalik T + 1 cysterna), kanaliki T na poziomie linii Z. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-811','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q812 → HIST-04-007 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-007','HIST-04','Nabłonek wielorzędowy jest odmianą nabłonka:',
+'[{"id":"a","text":"jednowarstwowego walcowatego"},{"id":"b","text":"wielowarstwowego płaskiego"},{"id":"c","text":"przejściowego"},{"id":"d","text":"wielowarstwowego walcowatego"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'a',
+$E$**Nabłonek wielorzędowy (pseudostratified)** jest histologicznie **JEDNOWARSTWOWY** (wszystkie komórki dotykają błony podstawnej), ale **wygląda jak wielowarstwowy** — komórki różnej wysokości mają jądra na różnych poziomach. Komórki różnej wysokości: **wysokie walcowate** sięgają powierzchni, **niskie** leżą między nimi (komórki podstawne — macierzyste). Klasyczna odmiana: **nabłonek wielorzędowy walcowaty migawkowy** (drogi oddechowe: tchawica, oskrzela, jama nosowa) — z rzęskami i komórkami kubkowymi. Inne: **przewody odprowadzające najądrza** (ze stereocilia), trąbka Eustachiusza, przewody ślinianek. **Strukturalnie jest odmianą nabłonka jednowarstwowego walcowatego** — klucz A. Nabłonek przejściowy (C) — wielowarstwowy w drogach moczowych. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-812','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q813 → HIST-03-032 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-032','HIST-03','Laminy jądrowe należą do:',
+'[{"id":"a","text":"mikrofilamentów"},{"id":"b","text":"filamentów cytokeratynowych"},{"id":"c","text":"mikrotubuli"},{"id":"d","text":"filamentów wimentynowych"},{"id":"e","text":"brak poprawnej odpowiedzi"}]'::jsonb,'e',
+$E$**Laminy jądrowe (lamina nuclearis)** to **filamenty pośrednie TYPU V**, leżące na **wewnętrznej powierzchni błony jądrowej**. Zbudowane z **lamin A, B i C** (gen LMNA → laminy A i C; geny LMNB1 i LMNB2 → laminy B). Tworzą siatkę stabilizującą kształt jądra, regulują organizację chromatyny, uczestniczą w **rozkładzie i odbudowie błony jądrowej w mitozie** (fosforylacja przez CDK1 → depolimeryzacja). Klucz autora **E (brak poprawnej odpowiedzi)**: (A) mikrofilamenty = aktyna ø7 nm, cytoplazmatyczne; (B) cytokeratyny = filamenty pośrednie **typu I i II** (komórki nabłonkowe); (C) mikrotubule = tubulina ø25 nm, cytoplazmatyczne; (D) wimentyna = filament **typu III** (fibroblasty, mezenchyma). Laminy A/B/C są **typu V** — odrębnym typem. Klinika: mutacje LMNA → **laminopatie** (dystrofie mięśniowe, **progeria Hutchinsona-Gilforda**). Klucz: E.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-813','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q814 → HIST-03-033 (T3=Bio komórki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-03-033','HIST-03','Enzym występujący w peroksysomach to:',
+'[{"id":"a","text":"katalaza"},{"id":"b","text":"oksydaza monoaminowa"},{"id":"c","text":"oksydaza moczanowa"},{"id":"d","text":"A i B"},{"id":"e","text":"wszystkie wymienione"}]'::jsonb,'a',
+$E$Klucz autora **A (katalaza)** — odpowiedź podręcznikowa. **Peroksysomy** zawierają >50 enzymów oksydacyjnych: (A) **KATALAZA** — markerowy enzym peroksysomów, rozkłada H₂O₂ do H₂O i O₂ (POPRAWNE); (C) **OKSYDAZA MOCZANOWA (urikaza)** — w peroksysomach wątroby (u ludzi gen pseudogen — nieaktywna; u gryzoni utlenia kwas moczowy do alantoiny; POPRAWNE funkcjonalnie, ale klinicznie nieaktywna u człowieka); inne: oksydaza acylo-CoA (β-oksydacja VLCFA), oksydaza D-aminokwasów, DHAPAT. **Oksydaza monoaminowa (MAO)** (B) — w **zewnętrznej błonie mitochondriów**, deaminuje aminy biogenne (serotonina, dopamina, noradrenalina) — NIE w peroksysomach. D (A i B) — błędne z powodu B. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-814','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q815 → HIST-04-008 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-008','HIST-04','Nabłonek pokrywający pochewki ścięgien to:',
+'[{"id":"a","text":"jednowarstwowy płaski"},{"id":"b","text":"jednowarstwowy sześcienny"},{"id":"c","text":"jednowarstwowy walcowaty"},{"id":"d","text":"jednowarstwowy wielorzędowy"},{"id":"e","text":"wielowarstwowy płaski"}]'::jsonb,'a',
+$E$Klucz autora **A** odnosi się do **pochewek maziowych ścięgien (vagina synovialis)**. Pochewka maziowa: dwie warstwy (trzewna + ścienna) między którymi jest maź stawowa. Wyściółkę stanowią **synoviocyty** — komórki mezenchymalne, nie klasyczny nabłonek (brak błony podstawnej): **typ A (makrofagopodobne)** i **typ B (fibroblastopodobne)**, układające się jak **nabłonek jednowarstwowy PŁASKI lub sześcienny**. Podręcznikowo opisywane jako „jednowarstwowy płaski" — klucz A. Zastrzeżenie: synoviocyty to pseudonabłonek (brak BL, mezenchymalne), a nie prawdziwy nabłonek epitelialny. Na poziomie egzaminacyjnym klucz A przyjęty. Klinika: reumatoidalne zapalenie stawów (RZS) — stan zapalny błony maziowej.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-815','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q816 → HIST-04-009 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-009','HIST-04','Wybierz nieprawidłowe zestawienie:',
+'[{"id":"a","text":"nabłonek jednowarstwowy sześcienny — przewód najądrza"},{"id":"b","text":"nabłonek jednowarstwowy walcowaty — pęcherzyk żółciowy"},{"id":"c","text":"nabłonek jednowarstwowy płaski — torebka stawowa"},{"id":"d","text":"nabłonek przejściowy — moczowód"},{"id":"e","text":"nabłonek wielowarstwowy walcowaty — spojówka"}]'::jsonb,'a',
+$E$Klucz A — **przewód najądrza (ductus epididymidis)** wysłany jest **NABŁONKIEM WIELORZĘDOWYM WALCOWATYM ZE STEREOCILIA** — wysokie komórki główne z długimi mikrokosmkami (stereocilia, nieruchome), komórki podstawne, jasne. Funkcja: resorpcja płynów, koncentracja i dojrzewanie plemników. NIE jest jednowarstwowy sześcienny. Pozostałe zestawienia prawidłowe: (B) **pęcherzyk żółciowy** — jednowarstwowy walcowaty z mikrokosmkami, koncentracja żółci; (C) **torebka stawowa** — synoviocyty jako „płaski jednowarstwowy"; (D) **moczowód** — nabłonek przejściowy (urotelium) z plakami uroplakinowymi; (E) **spojówka** — w okolicy fornix wielowarstwowy walcowaty lub sześcienno-walcowaty. Klucz: A.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-816','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q817 → HIST-01-015 (T1=Cytologia/techniki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-01-015','HIST-01','Za ruch rzęsek odpowiada:',
+'[{"id":"a","text":"kalmodulina"},{"id":"b","text":"miozyna"},{"id":"c","text":"aktyna"},{"id":"d","text":"dyneina"},{"id":"e","text":"neksyna"}]'::jsonb,'d',
+$E$**Dyneina aksonemalna** to **silnik molekularny rzęsek i wici** — ATP-zależne ślizganie sąsiadujących dubletów mikrotubul w **aksonemie** o strukturze **9+2** (9 dubletów obwodowych + 1 dublet centralny). **Ramiona dyneinowe** (zewnętrzne i wewnętrzne) przyczepione do mikrotubuli A sięgają do mikrotubuli B sąsiedniego dubletu; zmiana konformacji po hydrolizie ATP → ślizg → wygięcie rzęski. **Neksyna** (E) — białko NEC łączące sąsiadujące dublety, ogranicza ślizg i przekształca go w wygięcie. Defekty dyneiny → **pierwotna dyskineza rzęsek (PCD)**, **zespół Kartagenera** (situs inversus + bezpłodność + przewlekłe zapalenia dróg oddechowych). **Miozyna** (B) — mięśnie, transport pęcherzyków. **Aktyna** (C) — mikrokosmki, lamellipodia. **Kalmodulina** (A) — białko Ca-wiążące. Klucz: D.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-817','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q818 → HIST-15-052 (T15=Oddechowy) [DO WERYFIKACJI → klucz 'e']
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-052','HIST-15','W części oddechowej nosa występują:',
+'[{"id":"a","text":"gruczoły jednokomórkowe wewnątrznabłonkowe"},{"id":"b","text":"gruczoły wielokomórkowe wewnątrznabłonkowe"},{"id":"c","text":"gruczoły wielokomórkowe pozanabłonkowe"},{"id":"d","text":"A i B"},{"id":"e","text":"A, B i C"}]'::jsonb,'e',
+$E$**Część oddechowa nosa** wysłana **nabłonkiem wielorzędowym walcowatym migawkowym** zawiera: (A) **Komórki kubkowe** — klasyczne **gruczoły jednokomórkowe wewnątrznabłonkowe**, produkują śluz nawilżający. POPRAWNE. (B) **Gruczoły wielokomórkowe wewnątrznabłonkowe** — drobne skupiska komórek wydzielniczych w nabłonku; opisywane w niektórych źródłach. (C) **Gruczoły wielokomórkowe pozanabłonkowe** — obfite **gruczoły mieszane (surowiczo-śluzowe) w blaszce właściwej i podśluzowej**, wydzielają wydzielinę nawilżającą i oczyszczającą powietrze. POPRAWNE. Klucz autora „DO WERYFIKACJI" ze względu na niejednoznaczność terminologii; przyjęto E jako najpełniejszą odpowiedź obejmującą wszystkie trzy typy obecnych gruczołów. Klinika: nieżyt nosa (rhinitis) — nadprodukcja śluzu przez komórki kubkowe i gruczoły pozanabłonkowe.$E$,
+'LDEK 2017 sesja 1','HISLEK-e2017-1-818','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;

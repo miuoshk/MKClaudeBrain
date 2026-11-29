@@ -1,0 +1,43 @@
+indexname,tablename,indexdef
+achievements_pkey,achievements,CREATE UNIQUE INDEX achievements_pkey ON public.achievements USING btree (id)
+daily_challenges_pkey,daily_challenges,CREATE UNIQUE INDEX daily_challenges_pkey ON public.daily_challenges USING btree (id)
+idx_le_type,learning_events,"CREATE INDEX idx_le_type ON public.learning_events USING btree (event_type, created_at DESC)"
+idx_le_user_time,learning_events,"CREATE INDEX idx_le_user_time ON public.learning_events USING btree (user_id, created_at DESC)"
+learning_events_pkey,learning_events,CREATE UNIQUE INDEX learning_events_pkey ON public.learning_events USING btree (id)
+opg_atlas_images_atlas_id_key,opg_atlas_images,CREATE UNIQUE INDEX opg_atlas_images_atlas_id_key ON public.opg_atlas_images USING btree (atlas_id)
+opg_atlas_images_pkey,opg_atlas_images,CREATE UNIQUE INDEX opg_atlas_images_pkey ON public.opg_atlas_images USING btree (id)
+idx_opg_atlas_number,opg_structures,"CREATE UNIQUE INDEX idx_opg_atlas_number ON public.opg_structures USING btree (atlas_id, structure_number)"
+opg_structures_pkey,opg_structures,CREATE UNIQUE INDEX opg_structures_pkey ON public.opg_structures USING btree (id)
+idx_osce_sim_user,osce_simulations,CREATE INDEX idx_osce_sim_user ON public.osce_simulations USING btree (user_id)
+osce_simulations_pkey,osce_simulations,CREATE UNIQUE INDEX osce_simulations_pkey ON public.osce_simulations USING btree (id)
+idx_osce_results_sim,osce_station_results,CREATE INDEX idx_osce_results_sim ON public.osce_station_results USING btree (simulation_id)
+osce_station_results_pkey,osce_station_results,CREATE UNIQUE INDEX osce_station_results_pkey ON public.osce_station_results USING btree (id)
+profiles_pkey,profiles,CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)
+question_discussions_pkey,question_discussions,CREATE UNIQUE INDEX question_discussions_pkey ON public.question_discussions USING btree (id)
+idx_questions_difficulty,questions,CREATE INDEX idx_questions_difficulty ON public.questions USING btree (difficulty)
+idx_questions_learning_outcome,questions,CREATE INDEX idx_questions_learning_outcome ON public.questions USING btree (learning_outcome)
+idx_questions_topic,questions,CREATE INDEX idx_questions_topic ON public.questions USING btree (topic_id)
+idx_questions_type,questions,CREATE INDEX idx_questions_type ON public.questions USING btree (question_type)
+questions_pkey,questions,CREATE UNIQUE INDEX questions_pkey ON public.questions USING btree (id)
+idx_session_answers_session,session_answers,CREATE INDEX idx_session_answers_session ON public.session_answers USING btree (session_id)
+session_answers_pkey,session_answers,CREATE UNIQUE INDEX session_answers_pkey ON public.session_answers USING btree (id)
+session_answers_session_question_unique,session_answers,"CREATE UNIQUE INDEX session_answers_session_question_unique ON public.session_answers USING btree (session_id, question_id)"
+study_sessions_pkey,study_sessions,CREATE UNIQUE INDEX study_sessions_pkey ON public.study_sessions USING btree (id)
+idx_subjects_exam_day,subjects,CREATE INDEX idx_subjects_exam_day ON public.subjects USING btree (exam_day)
+idx_subjects_product,subjects,CREATE INDEX idx_subjects_product ON public.subjects USING btree (product)
+subjects_pkey,subjects,CREATE UNIQUE INDEX subjects_pkey ON public.subjects USING btree (id)
+idx_tmc_user,topic_mastery_cache,CREATE INDEX idx_tmc_user ON public.topic_mastery_cache USING btree (user_id)
+idx_tmc_weakness,topic_mastery_cache,"CREATE INDEX idx_tmc_weakness ON public.topic_mastery_cache USING btree (user_id, mastery_score)"
+topic_mastery_cache_pkey,topic_mastery_cache,CREATE UNIQUE INDEX topic_mastery_cache_pkey ON public.topic_mastery_cache USING btree (id)
+topic_mastery_cache_user_id_topic_id_key,topic_mastery_cache,"CREATE UNIQUE INDEX topic_mastery_cache_user_id_topic_id_key ON public.topic_mastery_cache USING btree (user_id, topic_id)"
+idx_topics_subject,topics,CREATE INDEX idx_topics_subject ON public.topics USING btree (subject_id)
+topics_pkey,topics,CREATE UNIQUE INDEX topics_pkey ON public.topics USING btree (id)
+user_achievements_pkey,user_achievements,CREATE UNIQUE INDEX user_achievements_pkey ON public.user_achievements USING btree (id)
+user_achievements_user_id_achievement_id_key,user_achievements,"CREATE UNIQUE INDEX user_achievements_user_id_achievement_id_key ON public.user_achievements USING btree (user_id, achievement_id)"
+user_challenge_progress_pkey,user_challenge_progress,CREATE UNIQUE INDEX user_challenge_progress_pkey ON public.user_challenge_progress USING btree (id)
+user_challenge_progress_user_id_challenge_id_key,user_challenge_progress,"CREATE UNIQUE INDEX user_challenge_progress_user_id_challenge_id_key ON public.user_challenge_progress USING btree (user_id, challenge_id)"
+idx_uqp_leech,user_question_progress,"CREATE INDEX idx_uqp_leech ON public.user_question_progress USING btree (user_id, is_leech) WHERE (is_leech = true)"
+idx_uqp_next_review,user_question_progress,"CREATE INDEX idx_uqp_next_review ON public.user_question_progress USING btree (user_id, next_review)"
+idx_uqp_state,user_question_progress,"CREATE INDEX idx_uqp_state ON public.user_question_progress USING btree (user_id, state)"
+user_question_progress_pkey,user_question_progress,CREATE UNIQUE INDEX user_question_progress_pkey ON public.user_question_progress USING btree (id)
+user_question_progress_user_id_question_id_key,user_question_progress,"CREATE UNIQUE INDEX user_question_progress_user_id_question_id_key ON public.user_question_progress USING btree (user_id, question_id)"

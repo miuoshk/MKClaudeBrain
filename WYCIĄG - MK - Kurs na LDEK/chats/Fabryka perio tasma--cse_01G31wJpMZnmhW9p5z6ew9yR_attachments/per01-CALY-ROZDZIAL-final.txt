@@ -1,0 +1,775 @@
+# BATCH: PER-01 · ldew-periodontologia · Podstawy anatomii i fizjologii przyzębia
+# ŹRÓDŁO: Górska R. (red.), Periodontologia. Podręcznik dla studentów i do LDEK, wyd. 3.1, rozdz. 1, s. 1-7
+# PLAN: plan_batch.py 30 --seed 20260819 · ZEST: zest_builder.py 10 --seed 20260819 --masks (wymuszone 2-4 prawdziwe wg KARTA-TURY)
+# ZAMIANY FORMY WOBEC PLANU (klucze bez zmian):
+#   q3  otwarcie przyczynowe -> urwany trzon (materiał liczbowy nie unosi formy przyczynowej)
+#   q8  flaga "negatywne" nie użyta -> trzon pozytywny (negacja przeniesiona na q15)
+ID: PER01-001
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: podstawowy
+PYTANIE:
+Zespół tkanek określanych mianem przyzębia obejmuje:
+A. dziąsło, zębinę korzeniową, ozębną i kość wyrostka zębodołowego
+B. dziąsło, cement korzeniowy, miazgę i kość wyrostka zębodołowego
+C. dziąsło, cement korzeniowy, ozębną i kość wyrostka zębodołowego
+D. dziąsło, cement korzeniowy, ozębną, kość wyrostka zębodołowego oraz błonę śluzową pokrywającą przedsionek jamy ustnej
+E. błonę śluzową wyrostka zębodołowego, cement korzeniowy, ozębną i kość wyrostka zębodołowego
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przyzębie tworzą **cztery struktury** wywodzące się rozwojowo z woreczka zębowego i nabłonka jamy ustnej: dziąsło, cement korzeniowy, ozębna i kość wyrostka zębodołowego. Wspólną funkcją tego zespołu jest utrzymanie **zęba w zębodole**, dlatego kryterium przynależności jest udział w aparacie zawieszeniowym, a nie sąsiedztwo topograficzne. Zębina i miazga budują sam ząb, mimo że cement pozostaje z zębiną strukturalnie połączony. Błona śluzowa jamy ustnej graniczy z przyzębiem wzdłuż linii śluzówkowo-dziąsłowej, lecz nie wchodzi w jego skład — z tkanek pokrywających wyrostek do przyzębia zalicza się dziąsło.
+PROJEKT:
+dowód: [s.1] W skład przyzębia wchodzą następujące struktury
+A: mutacja=tkanka | kotwica=czteroelementowy zbiór struktur przyzębia | granica=cement korzeniowy należy do przyzębia, zębina do tkanek zęba
+B: mutacja=tkanka | kotwica=czteroelementowy zbiór struktur przyzębia | granica=miazga nie uczestniczy w utrzymaniu zęba w zębodole, ozębna tak
+C: KLUCZ
+D: mutacja=zakres | kotwica=czteroelementowy zbiór struktur przyzębia | granica=błona śluzowa sąsiaduje z przyzębiem przez linię śluzówkowo-dziąsłową, nie jest jego składową
+E: mutacja=tkanka | kotwica=czteroelementowy zbiór struktur przyzębia | granica=dziąsło jest częścią przyzębia, błona śluzowa wyrostka już nie
+---
+ID: PER01-002
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: podstawowy
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących budowy dziąsła:
+
+1) Groszkowanie jest cechą powierzchni dziąsła wolnego.
+2) Bruzda dziąsłowa stanowi granicę między dziąsłem wolnym a dziąsłem właściwym.
+3) Linia śluzówkowo-dziąsłowa jest dobrze widoczna od strony podniebiennej zębów szczęki.
+4) Dziąsło jest jedyną strukturą przyzębia pozbawioną tkanki nabłonkowej.
+5) Przebieg bruzdy dziąsłowej w przybliżeniu odzwierciedla przebieg szczytu wyrostka zębodołowego.
+A. 2, 4 i 5
+B. 2 i 5
+C. 2 i 3
+D. tylko 2
+E. 1 i 3
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Bruzda dziąsłowa** oddziela dziąsło wolne od właściwego, a ponieważ dziąsło właściwe przylega ściśle do kości, jej przebieg odwzorowuje szczyt wyrostka zębodołowego i w przybliżeniu linię połączenia szkliwno-cementowego kolejnych zębów. **Groszkowanie** dotyczy **dziąsła właściwego** i wynika z punktowego wpuklenia nabłonka przez więzadła tkanki łącznej biegnące między soplami nabłonkowymi, podczas gdy powierzchnia dziąsła wolnego pozostaje gładka. Linia śluzówkowo-dziąsłowa przebiega wzdłuż całego dziąsła z wyjątkiem strony podniebiennej zębów szczęki, gdzie dziąsło właściwe płynnie przechodzi w równie ściśle związaną z kością błonę śluzową podniebienia twardego. Dziąsło jest natomiast jedyną strukturą przyzębia, która zawiera tkankę nabłonkową — pozostałe zbudowane są wyłącznie z tkanki łącznej.
+PROJEKT:
+prawda: 2, 5
+dowód: [s.1] pomiędzy dziąsłem wolnym a właściwym jest bruzda dziąsłowa
+fałsz: 1 — [s.1] Widoczne bywa jednak tzw. groszkowanie dziąsła właściwego; 3 — [s.1] poza zębami górnymi od strony podniebiennej; 4 — [s.1] Dziąsło jest spośród wymienionych powyżej jedyną strukturą zbudowaną z tkanki nabłonkowej i łącznej
+A: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2 i 5 | granica=dodanie pozycji 4 wymaga odwrócenia składu tkankowego dziąsła
+B: KLUCZ
+C: mutacja=lokalizacja | kotwica=zbiór stwierdzeń prawdziwych 2 i 5 | granica=podmiana pozycji 5 na 3 przenosi twierdzenie na stronę podniebienną
+D: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2 i 5 | granica=usunięcie pozycji 5 pomija związek bruzdy ze szczytem wyrostka
+E: mutacja=lokalizacja | kotwica=zbiór stwierdzeń prawdziwych 2 i 5 | granica=zamiana obu pozycji na 1 i 3 przenosi groszkowanie na dziąsło wolne
+---
+ID: PER01-003
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: podstawowy
+PYTANIE:
+Komórka nabłonkowa dziąsła powstaje w warstwie podstawnej nabłonka zewnętrznego, dojrzewa, migruje ku powierzchni i złuszcza się w warstwie rogowej. Pełny cykl tej odnowy trwa około:
+A. 24 godzin
+B. 3 dni
+C. 5 dni
+D. 7 dni
+E. 21 dni
+KLUCZ: d
+
+WYJAŚNIENIE:
+Czas przekształcenia i migracji komórki nabłonkowej z warstwy podstawnej do szczytu warstwy rogowej nabłonka zewnętrznego dziąsła wynosi **około 7 dni**. Wartość ta odnosi się do nabłonka rogowaciejącego pokrywającego dziąsło od strony jamy ustnej i tłumaczy szybkie ustępowanie powierzchownych uszkodzeń błony śluzowej. Nie należy jej mylić z czasem odnowy nabłonka łączącego, który u naczelnych wynosi **około 5 dni** i czyni tę tkankę jedną z najszybciej regenerujących się w organizmie. Różnica tempa przekłada się na odmienne konsekwencje kliniczne: uszkodzenie nabłonka łączącego goi się szybciej niż powierzchowny ubytek nabłonka zewnętrznego.
+PROJEKT:
+dowód: [s.2] a więc czas przekształcenia i migracji komórki nabłonkowej z warstwy podstawnej do szczytu warstwy rogowej
+A: mutacja=czas | kotwica=cykl odnowy nabłonka zewnętrznego | granica=doba to czas podziału pojedynczej komórki, nie pełnej wędrówki przez cztery warstwy
+B: mutacja=czas | kotwica=cykl odnowy nabłonka zewnętrznego | granica=3 dni to wartość poniżej tempa nawet najszybciej odnawiającego się nabłonka przyzębia
+C: mutacja=czas | kotwica=cykl odnowy nabłonka zewnętrznego | granica=5 dni dotyczy nabłonka łączącego u naczelnych, nie nabłonka zewnętrznego
+D: KLUCZ
+E: mutacja=czas | kotwica=cykl odnowy nabłonka zewnętrznego | granica=21 dni odpowiada tempu naskórka skóry, nie nabłonka dziąsła
+---
+ID: PER01-004
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: podstawowy
+PYTANIE:
+Nabłonek łączący różni się budową od pozostałych typów nabłonka jamy ustnej, ponieważ tworzą go:
+A. dwie warstwy — podstawna i nadpodstawna
+B. dwie warstwy — podstawna i kolczysta
+C. trzy warstwy — podstawna, kolczysta i ziarnista
+D. cztery warstwy dojrzewające ku powierzchni — podstawna, kolczysta, ziarnista i rogowa
+E. dwie warstwy — nadpodstawna i rogowa
+KLUCZ: a
+
+WYJAŚNIENIE:
+Nabłonek łączący zbudowany jest z **dwóch warstw**: **podstawnej**, spoczywającej na błonie podstawnej oddzielającej go od tkanki łącznej właściwej, oraz **nadpodstawnej**. Brak warstw kolczystej, ziarnistej i rogowej oznacza, że tkanka ta nie rogowacieje i nie tworzy bariery mechanicznej typowej dla nabłonka pokrywającego. Redukcja warstw idzie w parze z szerokimi przestrzeniami międzykomórkowymi i bardzo wysoką aktywnością proliferacyjną, co czyni nabłonek łączący strukturą przepuszczalną dla płynu dziąsłowego i komórek obronnych. Czterowarstwowy układ dojrzewania jest natomiast cechą nabłonka zewnętrznego dziąsła.
+PROJEKT:
+dowód: [s.2] nabłonek łączący składa się z dwóch warstw
+A: KLUCZ
+B: mutacja=tkanka | kotwica=dwuwarstwowa budowa nabłonka łączącego | granica=warstwa kolczysta należy do nabłonka rogowaciejącego, nadpodstawna do łączącego
+C: mutacja=zakres | kotwica=dwuwarstwowa budowa nabłonka łączącego | granica=trzy warstwy opisują nabłonek pozbawiony warstwy rogowej, nie nabłonek łączący
+D: mutacja=tkanka | kotwica=dwuwarstwowa budowa nabłonka łączącego | granica=czterowarstwowy układ dojrzewania to nabłonek zewnętrzny dziąsła
+E: mutacja=tkanka | kotwica=dwuwarstwowa budowa nabłonka łączącego | granica=nabłonek łączący nie wytwarza warstwy rogowej
+---
+ID: PER01-005
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących nabłonka łączącego i przyczepu nabłonkowego:
+
+1) Przyczep nabłonkowy tworzą hemidesmosomy i wewnętrzna blaszka podstawna.
+2) Szerokie przestrzenie międzykomórkowe nabłonka łączącego wynikają z mniejszej liczby desmosomów niż w nabłonku jamy ustnej.
+3) Komórki plazmatyczne gromadzą się w obrębie nabłonka łączącego.
+4) Komórki uczestniczące w obronie immunologicznej docierają do nabłonka łączącego drogą naczyń krwionośnych dziąsła.
+5) W przekroju nabłonek łączący ma kształt klina zwróconego podstawą dowierzchołkowo.
+A. 2, 3 i 4
+B. żadne z wymienionych
+C. 1, 2 i 4
+D. tylko 4
+E. 1, 2 i 5
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przyczep nabłonkowy to połączenie między szkliwem a tkanką łączną dziąsła, na które składają się **hemidesmosomy** oraz **wewnętrzna blaszka podstawna** wytwarzana przez komórki nabłonka na powierzchni szkliwa. Mniejsza liczba desmosomów niż w nabłonku jamy ustnej przekłada się na szerokie przestrzenie międzykomórkowe, umożliwiające dwukierunkowy transport antygenów bakteryjnych do wnętrza tkanek i płynu dziąsłowego w kierunku przeciwnym. Komórki immunokompetentne napływają **naczyniami dziąsła**, a nie ozębnej, dlatego ich nagromadzenie jest największe w części dokoronowej i środkowej, a maleje dowierzchołkowo. Komórki plazmatyczne pozostają natomiast podnabłonkowo, w tkance łącznej właściwej, a sam klin nabłonka łączącego zwrócony jest podstawą do szczeliny dziąsłowej i zwęża się dowierzchołkowo.
+PROJEKT:
+prawda: 1, 2, 4
+dowód: [s.2] Składają się na nie hemidesmosomy i wewnętrzna blaszka podstawna
+fałsz: 3 — [s.3] Komórki plazmatyczne są zlokalizowane podnabłonkowo; 5 — [s.2] podstawą zwróconego do szczeliny dziąsłowej
+A: mutacja=lokalizacja | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 4 | granica=podmiana pozycji 1 na 3 przenosi komórki plazmatyczne do wnętrza nabłonka
+B: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 4 | granica=odrzucenie wszystkich pozycji przeczy potwierdzonej budowie przyczepu nabłonkowego
+C: KLUCZ
+D: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 4 | granica=usunięcie pozycji 1 i 2 pomija budowę przyczepu i mechanizm przepuszczalności
+E: mutacja=kierunek | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 4 | granica=podmiana pozycji 4 na 5 odwraca orientację klina nabłonka łączącego
+---
+ID: PER01-006
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: średni
+PYTANIE:
+Pacjentka zgłasza się trzy miesiące po zacementowaniu korony protetycznej na zębie 21; granicę preparacji umieszczono głęboko poddziąsłowo. Dziąsło brzeżne wokół korony jest zaczerwienione, obrzmiałe i krwawi przy sondowaniu. Higiena jamy ustnej jest bardzo dobra, na powierzchni korony nie stwierdza się złogów nazębnych. Bezpośrednią przyczyną utrzymującego się stanu zapalnego jest:
+A. mechaniczne uszkodzenie nabłonka łączącego podczas cementowania korony
+B. reakcja alergiczna na stop metali użyty w podbudowie korony, ujawniająca się po kilku tygodniach kontaktu z dziąsłem
+C. przeciążenie zgryzowe zęba, prowadzące do poszerzenia szpary ozębnej
+D. zanik blaszki zbitej wyrostka zębodołowego po opracowaniu zęba
+E. trwałe naruszenie przyczepu nadzębodołowego przez poddziąsłową granicę uzupełnienia
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Przyczep nadzębodołowy**, złożony z przyczepu łącznotkankowego i nabłonkowego, tworzy **strefę buforową** utrzymującą proces zapalny w oddaleniu od kości. Poddziąsłowo zacementowana korona narusza tę strefę w sposób trwały, co uruchamia reakcję obronną zmierzającą do jej odtworzenia i — zależnie od biotypu dziąsła — kończy się recesją albo przewlekłym stanem zapalnym. Dobra higiena i brak złogów wykluczają banalne zapalenie dziąseł wywołane biofilmem i kierują rozpoznanie na przyczynę jatrogenną. Sam nabłonek łączący odnawia się w ciągu kilku dni, więc jego uszkodzenie w trakcie zabiegu nie tłumaczy objawów utrzymujących się przez trzy miesiące.
+PROJEKT:
+dowód: [s.4] W przypadku, kiedy uszkodzenie ma charakter trwały
+A: mutacja=czas | kotwica=trwałe naruszenie przyczepu nadzębodołowego | granica=uszkodzenie nabłonka łączącego goi się w kilka dni, objawy trwają trzy miesiące
+B: mutacja=mechanizm | kotwica=trwałe naruszenie przyczepu nadzębodołowego | granica=reakcja alergiczna nie jest ograniczona do granicy preparacji ani od niej zależna
+C: mutacja=mechanizm | kotwica=trwałe naruszenie przyczepu nadzębodołowego | granica=przeciążenie zgryzowe zmienia szparę ozębnej, nie wywołuje zapalenia dziąsła brzeżnego
+D: mutacja=tkanka | kotwica=trwałe naruszenie przyczepu nadzębodołowego | granica=blaszka zbita zanika po utracie zęba, nie po jego opracowaniu
+E: KLUCZ
+---
+ID: PER01-007
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących cementu korzeniowego:
+
+1) Cement korzeniowy jest unerwiony, co odpowiada za dolegliwości bólowe przy obnażeniu korzenia.
+2) Bezkomórkowy cement obcowłóknisty (AEFC) pokrywa przywierzchołkową jedną trzecią korzenia.
+3) Komórkowy cement własnowłóknisty (CIFC) jest słabiej zmineralizowany niż AEFC, ale tworzy się szybciej.
+4) Cement korzeniowy nie ulega przebudowie, lecz ciągłemu nawarstwianiu.
+5) Włókna Sharpeya zakotwiczone w AEFC są wytwarzane przez cementoblasty.
+A. 3, 4 i 5
+B. 1, 2, 4 i 5
+C. 3 i 5
+D. 4 i 5
+E. 3 i 4
+KLUCZ: e
+
+WYJAŚNIENIE:
+**CIFC** odkłada się szybciej niż **AEFC**, lecz kosztem mineralizacji, i lokalizuje się w przywierzchołkowej jednej trzeciej korzenia oraz w okolicy furkacji, pojawiając się także jako tkanka naprawcza. **Brak przebudowy** przy zachowanej zdolności do nawarstwiania odróżnia cement od kości o zbliżonym składzie biochemicznym i tłumaczy hipercementozę obserwowaną u osób starszych. AEFC pokrywa dokoronowe około dwie trzecie długości korzenia i stanowi miejsce zakotwiczenia włókien Sharpeya, które produkowane są przez fibroblasty ozębnej — stąd określenie cementu jako obcowłóknistego. Cement pozostaje przy tym tkanką nieunaczynioną i nieunerwioną, więc nadwrażliwość obnażonego korzenia wynika z odsłonięcia zębiny, a nie z unerwienia samego cementu.
+PROJEKT:
+prawda: 3, 4
+dowód: [s.5] CIFC jest słabiej zmineralizowany niż AEFC, ale tworzy się szybciej
+fałsz: 1 — [s.5] Cement korzeniowy nie jest unaczyniony ani unerwiony; 2 — [s.5] Pokrywa dokoronową część korzenia, najczęściej na około 2/3 jego długości; 5 — [s.5] Włókna te produkowane są przez fibroblasty ozębnej
+A: mutacja=mechanizm | kotwica=zbiór stwierdzeń prawdziwych 3 i 4 | granica=dodanie pozycji 5 przypisuje produkcję włókien Sharpeya cementoblastom zamiast fibroblastom ozębnej
+B: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 3 i 4 | granica=zestaw pomija pozycję 3 i włącza trzy stwierdzenia fałszywe
+C: mutacja=mechanizm | kotwica=zbiór stwierdzeń prawdziwych 3 i 4 | granica=podmiana pozycji 4 na 5 zamienia brak przebudowy na fałszywe źródło włókien
+D: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 3 i 4 | granica=podmiana pozycji 3 na 5 usuwa jedyne stwierdzenie o mineralizacji CIFC
+E: KLUCZ
+---
+ID: PER01-008
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: podstawowy
+PYTANIE:
+Cechą, której stwierdzenie pozwala odróżnić zapalenie przyzębia od zapalenia dziąseł, jest:
+A. krwawienie dziąsła przy sondowaniu szczeliny
+B. obrzmienie brodawki międzyzębowej wskutek degradacji włókien kolagenowych dziąsła
+C. uszkodzenie przyczepu łącznotkankowego na połączeniu szkliwno-cementowym
+D. obecność biofilmu w szczelinie dziąsłowej
+E. zaczerwienienie i obrzmienie brzegu dziąsłowego
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Przyczep łącznotkankowy** to pasmo tkanki łącznej o grubości około 1 mm, przyczepione do zęba na wysokości połączenia szkliwno-cementowego, i to jego uszkodzenie stanowi **cechę podstawową** odróżniającą zapalenie przyzębia od zapalenia dziąseł. Krwawienie przy sondowaniu, zaczerwienienie i obrzmienie brzegu dziąsłowego towarzyszą obu jednostkom, ponieważ wynikają z tego samego procesu zapalnego w obrębie dziąsła. Obrzmienie brodawki międzyzębowej powstaje wskutek degradacji tkanki łącznej włóknistej nadającej dziąsłu wolnemu spoistość i również nie rozstrzyga o utracie przyczepu. Biofilm bytujący w szczelinie dziąsłowej jest czynnikiem etiologicznym obu chorób, a nie kryterium ich rozróżnienia.
+PROJEKT:
+dowód: [s.3] Jego uszkodzenie uznaje się za cechę podstawową
+A: mutacja=zakres | kotwica=utrata przyczepu łącznotkankowego jako kryterium różnicujące | granica=krwawienie występuje w obu jednostkach chorobowych
+B: mutacja=tkanka | kotwica=utrata przyczepu łącznotkankowego jako kryterium różnicujące | granica=degradacja włókien dziąsła wolnego nie oznacza utraty przyczepu na wysokości połączenia szkliwno-cementowego
+C: KLUCZ
+D: mutacja=mechanizm | kotwica=utrata przyczepu łącznotkankowego jako kryterium różnicujące | granica=biofilm jest wspólną przyczyną obu chorób, nie cechą różnicującą
+E: mutacja=zakres | kotwica=utrata przyczepu łącznotkankowego jako kryterium różnicujące | granica=objawy zapalne dziąsła brzeżnego są wspólne dla obu jednostek
+---
+ID: PER01-009
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: podstawowy
+PYTANIE:
+Wskaż prawdziwe stwierdzenie dotyczące przyczepów wędzidełka wargi górnej w podziale Plačka:
+A. przyczep brodawkowy uznaje się za fizjologiczny
+B. przyczep śluzówkowy uznaje się za fizjologiczny
+C. przyczep penetrujący nie wymaga korekty chirurgicznej
+D. dodatni wynik testu pociągania świadczy o prawidłowym przyczepie wędzidełka
+E. przyczep dziąsłowy sięga poprzez przestrzeń międzyzębową do brodawki przysiecznej
+KLUCZ: b
+
+WYJAŚNIENIE:
+Plaček wyróżnił cztery przyczepy wędzidełka wargi górnej zależnie od miejsca przyczepienia: **śluzówkowy**, dziąsłowy, brodawkowy i penetrujący. Za fizjologiczny uznaje się wyłącznie przyczep śluzówkowy, kończący się w obrębie błony śluzowej. Przyczepy brodawkowy i penetrujący mają charakter **patologiczny** i wymagają korekty chirurgicznej, a nieleczone mogą poszerzać szparę między siekaczami przyśrodkowymi. Przyczep penetrujący definiuje się przez przejście poprzez przestrzeń międzyzębową aż do brodawki przysiecznej, natomiast dodatni test pociągania — ruchomość dziąsła brzeżnego lub anemizacja brodawki po napięciu wędzidełka — przemawia właśnie za przyczepem patologicznym.
+PROJEKT:
+dowód: [s.4] Uznaje się, że przyczep śluzówkowy jest przyczepem fizjologicznym
+A: mutacja=lokalizacja | kotwica=przyczep śluzówkowy jako jedyny fizjologiczny | granica=przyczep brodawkowy kończy się w brodawce międzyzębowej i jest patologiczny
+B: KLUCZ
+C: mutacja=wskazanie | kotwica=przyczep śluzówkowy jako jedyny fizjologiczny | granica=przyczep penetrujący jest bezwzględnym wskazaniem do korekty
+D: mutacja=kierunek | kotwica=przyczep śluzówkowy jako jedyny fizjologiczny | granica=dodatni test pociągania świadczy o patologii, nie o normie
+E: mutacja=lokalizacja | kotwica=przyczep śluzówkowy jako jedyny fizjologiczny | granica=zasięg do brodawki przysiecznej definiuje przyczep penetrujący, nie dziąsłowy
+---
+ID: PER01-010
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: średni
+PYTANIE:
+Do gabinetu zgłasza się 10-letni chłopiec z szeroką szparą między zębami 11 i 21. Wędzidełko wargi górnej jest krótkie i grube. Po pociągnięciu za wargę i napięciu wędzidełka obserwuje się zblednięcie brodawki międzyzębowej między siekaczami przyśrodkowymi. Wynik badania należy zinterpretować jako:
+A. test ujemny, przyczep fizjologiczny — postępowanie zachowawcze
+B. test ujemny, przyczep dziąsłowy — obserwacja do zakończenia wyrzynania kłów stałych
+C. test dodatni, przyczep śluzówkowy — brak wskazań do korekty
+D. test dodatni, przyczep patologiczny — wskazana korekta chirurgiczna
+E. test dodatni, przyczep dziąsłowy fizjologiczny — wystarczy kontrola za rok
+KLUCZ: d
+
+WYJAŚNIENIE:
+Test pociągania polega na napięciu wędzidełka przez odciągnięcie wargi i ocenie reakcji tkanek przyzębia. Ruchomość dziąsła brzeżnego lub **anemizacja brodawki** oznaczają wynik **dodatni**, a więc przyczep patologiczny wymagający korekty chirurgicznej. O patologii decydują cechy samego wędzidełka: krótsze i grubsze częściej odpowiada za powstanie diastemy, co potwierdza obraz kliniczny w tym przypadku. Pozostawienie takiego przyczepu bez leczenia sprzyja dalszemu poszerzaniu się szpary między siekaczami przyśrodkowymi.
+PROJEKT:
+dowód: [s.4] stwierdza się ruchomość dziąsła brzeżnego lub anemizację brodawki
+A: mutacja=kierunek | kotwica=anemizacja brodawki jako dodatni wynik testu | granica=zblednięcie brodawki wyklucza wynik ujemny
+B: mutacja=kierunek | kotwica=anemizacja brodawki jako dodatni wynik testu | granica=odroczenie postępowania opiera się na błędnym odczytaniu testu jako ujemnego
+C: mutacja=wskazanie | kotwica=anemizacja brodawki jako dodatni wynik testu | granica=przyczep śluzówkowy nie daje dodatniego testu pociągania
+D: KLUCZ
+E: mutacja=wskazanie | kotwica=anemizacja brodawki jako dodatni wynik testu | granica=dodatni test wyklucza uznanie przyczepu za fizjologiczny
+---
+ID: PER01-011
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ozębnej:
+
+1) Szerokość szczeliny ozębnej mieści się w przedziale 0,1–0,4 mm, a z wiekiem wykazuje tendencję do zwężania się.
+2) Dominującym elementem komórkowym ozębnej są osteoblasty.
+3) Włókna elastyczne ozębnej to niemal wyłącznie włókna Sharpeya.
+4) Komórki Malasseza są pozostałością listewki zębowej.
+5) Macierz ozębnej w ponad 70% składa się z wody i tworzy poduszkę hydrauliczną amortyzującą obciążenia zgryzowe.
+A. 1 i 2
+B. tylko 5
+C. 1, 2, 3 i 4
+D. 2 i 5
+E. 1 i 5
+KLUCZ: e
+
+WYJAŚNIENIE:
+Ozębna wypełnia wąską szczelinę o szerokości **0,1–0,4 mm** między cementem korzeniowym a ścianą zębodołu; jest ona najwęższa w środkowej części korzenia i z wiekiem ulega dalszemu zwężeniu. Ponad 70% macierzy stanowi woda, co tworzy **poduszkę hydrauliczną** przenoszącą i rozpraszającą siły zgryzowe, a jej przyrost w urazie lub stanie zapalnym objawia się radiologicznym poszerzeniem szpary ozębnej. Dominującym elementem komórkowym są **fibroblasty**, odpowiadające za intensywną produkcję kolagenu więzadła ozębnej, natomiast osteoblasty, osteoklasty i cementoblasty stanowią jedynie część puli komórkowej. Włóknami elastycznymi przyzębia są niemal wyłącznie włókna oksytalanowe, a komórki Malasseza pozostają reliktem pochewki nabłonkowej Hertwiga, nie listewki zębowej.
+PROJEKT:
+prawda: 1, 5
+dowód: [s.5] z wiekiem przejawia tendencję do zwężania się
+fałsz: 2 — [s.5] Elementem komórkowym dominującym w ozębnej są fibroblasty; 3 — [s.6] W przyzębiu są to niemal wyłącznie włókna oksytalanowe; 4 — [s.6] będące pozostałością pochewki nabłonkowej Hertwiga
+A: mutacja=tkanka | kotwica=zbiór stwierdzeń prawdziwych 1 i 5 | granica=podmiana pozycji 5 na 2 zamienia fibroblasty na osteoblasty
+B: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1 i 5 | granica=usunięcie pozycji 1 pomija wymiary szczeliny ozębnej
+C: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1 i 5 | granica=zestaw włącza trzy stwierdzenia fałszywe i pomija pozycję 5
+D: mutacja=tkanka | kotwica=zbiór stwierdzeń prawdziwych 1 i 5 | granica=podmiana pozycji 1 na 2 opiera zestaw na błędnym elemencie komórkowym
+E: KLUCZ
+---
+ID: PER01-012
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: średni
+PYTANIE:
+Zachowanie choćby fragmentu ozębnej warunkuje powodzenie zabiegu periodontologicznej chirurgii odtwórczej, ponieważ ozębna:
+A. jest bogato unaczyniona i unerwiona
+B. zawiera komórki Malasseza, czyli pozostałość pochewki nabłonkowej Hertwiga, gromadzącą się zwykle w okolicy furkacji
+C. stanowi rezerwuar osteoklastów uczestniczących w przebudowie kości
+D. zawiera komórki macierzyste odtwarzające kość i cement
+E. wytwarza macierz o zawartości wody przekraczającej 70%
+KLUCZ: d
+
+WYJAŚNIENIE:
+W ozębnej obecne są niezróżnicowane **komórki progenitorowe**, zdolne do odtworzenia każdej linii komórkowej tkanki łącznej, a więc również cementoblastów, fibroblastów ozębnej i osteoblastów. Oznacza to, że ubytek tkanek przyzębia może zostać odbudowany tylko wtedy, gdy zachowany jest choćby fragment tej tkanki — przy jej całkowitym braku **rokowanie jest niepomyślne**. Na tym mechanizmie opiera się działanie preparatów amelogeninowych stosowanych w chirurgii periodontologicznej, które inicjują różnicowanie komórek macierzystych w linie blastyczne. Pozostałe wymienione cechy ozębnej są prawdziwe, ale dotyczą jej unaczynienia, składu lub reliktów rozwojowych i nie tłumaczą zdolności odtwórczej.
+PROJEKT:
+dowód: [s.6] Są one zdolne do odtworzenia każdej linii komórkowej tkanki łącznej
+A: mutacja=mechanizm | kotwica=komórki macierzyste ozębnej jako źródło regeneracji | granica=unaczynienie wspiera gojenie, ale nie odtwarza linii komórkowych
+B: mutacja=mechanizm | kotwica=komórki macierzyste ozębnej jako źródło regeneracji | granica=komórkom Malasseza przypisuje się udział w procesach odtwórczych, lecz nie zdolność różnicowania w każdą linię
+C: mutacja=tkanka | kotwica=komórki macierzyste ozębnej jako źródło regeneracji | granica=osteoklasty resorbują kość, nie odbudowują jej
+D: KLUCZ
+E: mutacja=mechanizm | kotwica=komórki macierzyste ozębnej jako źródło regeneracji | granica=uwodniona macierz amortyzuje obciążenia, nie uczestniczy w regeneracji
+---
+ID: PER01-013
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: średni
+PYTANIE:
+Wskaż rodzaj cementu korzeniowego, który jest wytwarzany przez komórkowy cement własnowłóknisty i wykazuje naprzemienny układ warstw:
+A. AEFC — bezkomórkowy cement obcowłóknisty
+B. AAC — bezkomórkowy cement bezwłóknisty
+C. CIFC — komórkowy cement własnowłóknisty
+D. CMSC — komórkowy cement warstwowy mieszany
+E. AEFC odkładany ogniskowo w miejscu kontaktu tkanki łącznej ze szkliwem
+KLUCZ: d
+
+WYJAŚNIENIE:
+**CMSC** to komórkowy cement warstwowy mieszany, wytwarzany przez CIFC i lokalizujący się — podobnie jak on — w przywierzchołkowej jednej trzeciej części korzenia. Jego cechą rozpoznawczą są **naprzemienne warstwy CIFC i AEFC**: komponenta komórkowa powstaje w odpowiedzi na bodźce zgryzowe, a odkładany następnie AEFC umożliwia zakotwiczenie zęba w zębodole. CIFC jest tkanką macierzystą tego procesu, a nie jego produktem, dlatego nie może być odpowiedzią na pytanie o cement przez niego wytwarzany. AAC występuje natomiast ogniskowo w miejscu kontaktu tkanki łącznej ze szkliwem po wykształceniu korony i nie ma znanej funkcji.
+PROJEKT:
+dowód: [s.5] Charakteryzuje się naprzemiennymi warstwami CIFC i AEFC
+A: mutacja=materiał | kotwica=CMSC jako produkt CIFC o warstwowej budowie | granica=AEFC jest komponentą CMSC, ale sam nie ma budowy naprzemiennej
+B: mutacja=materiał | kotwica=CMSC jako produkt CIFC o warstwowej budowie | granica=AAC jest bezwłóknisty i nie powstaje z CIFC
+C: mutacja=mechanizm | kotwica=CMSC jako produkt CIFC o warstwowej budowie | granica=CIFC jest wytwórcą, nie wytworem
+D: KLUCZ
+E: mutacja=lokalizacja | kotwica=CMSC jako produkt CIFC o warstwowej budowie | granica=opisana lokalizacja przy szkliwie odpowiada AAC, nie AEFC
+---
+ID: PER01-014
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: średni
+PYTANIE:
+Podczas odsłonięcia płata w okolicy zęba 41 stwierdzono owalny ubytek blaszki przedsionkowej odsłaniający środkową część korzenia. Brzeg kostny powyżej ubytku pozostaje zachowany i ciągły. Opisana zmiana to:
+A. dehiscencja blaszki przedsionkowej
+B. ubytek śródkostny jednościenny
+C. resorpcja zewnętrzna korzenia
+D. kieszonka kostna po utracie blaszki zbitej
+E. fenestracja blaszki przedsionkowej
+KLUCZ: e
+
+WYJAŚNIENIE:
+Niewielka grubość kości w okolicy siekaczy sprzyja obnażeniu powierzchni korzenia, które przyjmuje jedną z dwóch postaci. **Fenestracja** to okienko w kości z zachowanym brzegiem kostnym powyżej ubytku, natomiast **dehiscencja** ma postać szczeliny sięgającej od brzegu wyrostka dowierzchołkowo. Rozstrzyga zatem ciągłość brzegu kostnego, a nie sam fakt odsłonięcia korzenia. Sytuacja, w której korzeń siekacza nie jest od strony przedsionka pokryty kością, nie należy do rzadkości i nie wiąże się z udokumentowaną predyspozycją do choroby przyzębia ani utraty zęba.
+PROJEKT:
+dowód: [s.6] Obnażenie to może mieć postać okienka w kości (fenestracja) lub szczeliny (dehiscencja)
+A: mutacja=lokalizacja | kotwica=zachowany brzeg kostny nad ubytkiem | granica=dehiscencja sięga od brzegu wyrostka, więc brzeg nie jest zachowany
+B: mutacja=tkanka | kotwica=zachowany brzeg kostny nad ubytkiem | granica=ubytek śródkostny dotyczy kieszonki przyzębnej, nie blaszki przedsionkowej
+C: mutacja=mechanizm | kotwica=zachowany brzeg kostny nad ubytkiem | granica=resorpcja dotyczy tkanek zęba, opisany ubytek dotyczy kości
+D: mutacja=tkanka | kotwica=zachowany brzeg kostny nad ubytkiem | granica=blaszka zbita wyściela zębodół, nie tworzy blaszki przedsionkowej
+E: KLUCZ
+---
+ID: PER01-015
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: średni
+PYTANIE:
+Cechą blaszki zbitej wyrostka zębodołowego nie jest:
+A. kotwiczenie w niej włókien Sharpeya ozębnej
+B. przyleganie do ozębnej w obrębie zębodołu
+C. wolniejsza przebudowa niż w kości korowej
+D. zanik następujący po usunięciu lub utracie zęba
+E. zlewanie się z warstwą korową przy zębach przednich
+KLUCZ: c
+
+WYJAŚNIENIE:
+Blaszka zbita to warstwa kości wyściełająca zębodół i przylegająca do ozębnej, w której kotwiczą **włókna Sharpeya**. Jej dwiema cechami wyróżniającymi są **szybsze tempo przebudowy niż w kości korowej** oraz zanik następujący po usunięciu lub utracie zęba, co ma bezpośrednie znaczenie przy planowaniu implantacji. W okolicy zębów przednich blaszka zbita zlewa się z warstwą korową i kość gąbczasta w tym miejscu nie występuje. Twierdzenie o wolniejszej przebudowie odwraca zatem rzeczywistą relację tempa obu warstw.
+PROJEKT:
+dowód: [s.6] wykazuje szybsze tempo przebudowy niż kość korowa
+A: mutacja=tkanka | kotwica=szybsza przebudowa blaszki zbitej niż kości korowej | granica=kotwiczenie włókien Sharpeya jest cechą prawdziwą blaszki zbitej
+B: mutacja=lokalizacja | kotwica=szybsza przebudowa blaszki zbitej niż kości korowej | granica=przyleganie do ozębnej jest cechą prawdziwą blaszki zbitej
+C: KLUCZ
+D: mutacja=czas | kotwica=szybsza przebudowa blaszki zbitej niż kości korowej | granica=zanik po utracie zęba jest cechą prawdziwą blaszki zbitej
+E: mutacja=lokalizacja | kotwica=szybsza przebudowa blaszki zbitej niż kości korowej | granica=zlewanie się z warstwą korową przy zębach przednich jest cechą prawdziwą
+---
+ID: PER01-016
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących unaczynienia przyzębia:
+
+1) Najbogatszą z sieci naczyniowych przyzębia jest sieć dziąsłowa.
+2) Tętnice podjęzykowe zaopatrujące przyzębie żuchwy są gałęziami tętnicy językowej.
+3) Usunięcie zęba eliminuje sieć ozębnową, co przy niewielkiej grubości wyrostka może prowadzić do zaniku kości.
+4) Liczne zespolenia tętniczo-żylne sprawiają, że uszkodzenie pojedynczego naczynia rzadko powoduje martwicę zaopatrywanych tkanek.
+5) Tętnice twarzowe zaopatrujące przyzębie żuchwy odchodzą od tętnicy szczękowej.
+A. 2, 3 i 4
+B. 1, 2, 3 i 4
+C. tylko 4
+D. 2, 4 i 5
+E. 1, 2 i 3
+KLUCZ: a
+
+WYJAŚNIENIE:
+Przyzębie zaopatrują trzy przeplatające się sieci naczyniowe — dziąsłowa, kostna i **ozębnowa**, przy czym najbogatsza jest ta ostatnia. Konsekwencją kliniczną jest ryzyko zaniku kości po ekstrakcji: usunięcie zęba likwiduje sieć ozębnową, więc przy cienkim wyrostku implant należy pozycjonować nieco bardziej podniebiennie lub językowo. Bogaty układ **zespoleń tętniczo-żylnych** sprawia, że przecięcie pojedynczego naczynia podczas zabiegu rzadko skutkuje martwicą zaopatrywanych tkanek. Tętnice podjęzykowe odchodzą od tętnicy językowej, natomiast tętnice twarzowe biegną bezpośrednio od tętnicy szyjnej zewnętrznej, a nie od szczękowej.
+PROJEKT:
+prawda: 2, 3, 4
+dowód: [s.7] podjęzykowe (od tętnicy językowej) i twarzowe
+fałsz: 1 — [s.7] kostną oraz – najbogatszą spośród wymienionych – sieć ozębnową; 5 — [s.7] twarzowe (bezpośrednio od tętnicy szyjnej zewnętrznej)
+A: KLUCZ
+B: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2, 3 i 4 | granica=dodanie pozycji 1 przypisuje pierwszeństwo sieci dziąsłowej zamiast ozębnowej
+C: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2, 3 i 4 | granica=usunięcie pozycji 2 i 3 pomija pochodzenie tętnic i skutki ekstrakcji
+D: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2, 3 i 4 | granica=podmiana pozycji 3 na 5 przenosi tętnice twarzowe pod tętnicę szczękową
+E: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2, 3 i 4 | granica=podmiana pozycji 4 na 1 odwraca hierarchię sieci naczyniowych
+---
+ID: PER01-017
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących szczeliny dziąsłowej i wyścielających ją nabłonków:
+
+1) Nabłonek wewnętrzny tworzy dziąsłową ścianę szczeliny dziąsłowej.
+2) W klinicznie zdrowym przyzębiu w nabłonku wewnętrznym występują sople nabłonkowe.
+3) W warunkach fizjologicznych w szczelinie dziąsłowej toczy się nieustanny podkliniczny stan zapalny.
+4) Nabłonek wewnętrzny ma silniej rozwiniętą warstwę rogową niż nabłonek zewnętrzny.
+5) Dno szczeliny dziąsłowej stanowi nabłonek łączący.
+A. tylko 1
+B. 1 i 3
+C. 2, 3 i 4
+D. 3, 4 i 5
+E. 1, 3 i 5
+KLUCZ: e
+
+WYJAŚNIENIE:
+Szczelina dziąsłowa jest przestrzenią między dziąsłem a szkliwem, położoną dokoronowo od przyczepu nabłonkowego, i to w niej rozpoczynają się wszystkie stany chorobowe przyzębia. Jej dno tworzy **nabłonek łączący**, ścianę dziąsłową — **nabłonek wewnętrzny**, a pozostałe tkanki pokrywa nabłonek zewnętrzny. Kołnierz dziąsła wokół korony sprzyja kolonizacji biofilmu, dlatego fizjologicznie toczy się tu nieustanny podkliniczny stan zapalny, mogący przy nadmiernej podaży bakterii przejść w proces klinicznie uchwytny. Nabłonek wewnętrzny ma słabiej rozwiniętą warstwę rogową i nie rogowacieje, a w klinicznie zdrowym przyzębiu nie tworzy sopli nabłonkowych, które są cechą nabłonka zewnętrznego.
+PROJEKT:
+prawda: 1, 3, 5
+dowód: [s.2] Tak zwany nabłonek łączący stanowi dno szczeliny dziąsłowej
+fałsz: 2 — [s.2] W klinicznie zdrowym przyzębiu w nabłonku wewnętrznym nie występują sople nabłonkowe; 4 — [s.2] nabłonek wewnętrzny ma słabiej rozwiniętą warstwę rogową i nie rogowacieje
+A: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 3 i 5 | granica=usunięcie pozycji 3 i 5 pomija stan zapalny i dno szczeliny
+B: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 3 i 5 | granica=usunięcie pozycji 5 pomija nabłonek łączący jako dno szczeliny
+C: mutacja=tkanka | kotwica=zbiór stwierdzeń prawdziwych 1, 3 i 5 | granica=podmiana pozycji 1 i 5 na 2 i 4 przypisuje nabłonkowi wewnętrznemu cechy zewnętrznego
+D: mutacja=tkanka | kotwica=zbiór stwierdzeń prawdziwych 1, 3 i 5 | granica=podmiana pozycji 1 na 4 odwraca stopień rogowacenia obu nabłonków
+E: KLUCZ
+---
+ID: PER01-018
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: podstawowy
+PYTANIE:
+Wskaż prawidłową kolejność warstw nabłonka zewnętrznego dziąsła, licząc od błony podstawnej w kierunku powierzchni:
+A. podstawna, kolczysta, ziarnista, rogowa
+B. podstawna, ziarnista, kolczysta, rogowa
+C. kolczysta, podstawna, ziarnista, rogowa
+D. podstawna, kolczysta, rogowa, ziarnista
+E. podstawna, nadpodstawna, ziarnista, rogowa
+KLUCZ: a
+
+WYJAŚNIENIE:
+Komórki nabłonka zewnętrznego dojrzewają i migrują w stronę warstw zewnętrznych, kolejno zmieniając kształt i funkcję. Warstwa **podstawna** to pojedynczy pokład komórek walcowatych o dużej aktywności proliferacyjnej; w warstwie **kolczystej** komórki zmieniają kształt i rozpoczynają produkcję białek warstwy rogowej. W warstwie **ziarnistej** gromadzi się keratohialina wydzielana na zewnątrz i tworząca nieprzeźroczystą barierę, a w **rogowej** komórki tracą struktury wewnątrzkomórkowe, obumierają, spłaszczają się i złuszczają. Warstwa nadpodstawna nie należy do tego układu — jest drugą warstwą nabłonka łączącego.
+PROJEKT:
+dowód: [s.2] w których komórki nabłonkowe dojrzewają i migrują w stronę warstw zewnętrznych
+A: KLUCZ
+B: mutacja=kolejność | kotwica=sekwencja dojrzewania od warstwy podstawnej ku powierzchni | granica=keratohialina powstaje po zmianie kształtu komórek, nie przed nią
+C: mutacja=kolejność | kotwica=sekwencja dojrzewania od warstwy podstawnej ku powierzchni | granica=warstwa podstawna spoczywa na błonie podstawnej i nie może być drugą w kolejności
+D: mutacja=kolejność | kotwica=sekwencja dojrzewania od warstwy podstawnej ku powierzchni | granica=złuszczanie kończy cykl, więc warstwa rogowa jest ostatnia
+E: mutacja=tkanka | kotwica=sekwencja dojrzewania od warstwy podstawnej ku powierzchni | granica=warstwa nadpodstawna należy do nabłonka łączącego, nie zewnętrznego
+---
+ID: PER01-019
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: średni
+PYTANIE:
+Nieprawdziwe jest stwierdzenie dotyczące tkanki łącznej dziąsła i jej połączeń z zębem lub wszczepem:
+A. więzadła dziąsła zbudowane są głównie z kolagenu typu I
+B. wokół wszczepu śródkostnego wytwarza się więzadło okrężne
+C. przyczep łącznotkankowy ma około 1 mm grubości
+D. przy wszczepie śródkostnym wytwarza się przyczep łącznotkankowy
+E. degradacja włókien dziąsła powoduje obrzmienie brodawki międzyzębowej
+KLUCZ: d
+
+WYJAŚNIENIE:
+Pęczki włókien tkanki łącznej dziąsła zbiegają się w kierunku zęba i tworzą pasmo o grubości około 1 mm, przyczepione na wysokości połączenia szkliwno-cementowego — **przyczep łącznotkankowy**. Struktura ta powstaje wyłącznie przy zębie; **przy wszczepie śródkostnym nie wytwarza się**, co ma zasadnicze znaczenie dla odporności tkanek okołowszczepowych na zapalenie. Wokół implantu powstaje natomiast więzadło okrężne, podobnie jak wokół zęba naturalnego, ponieważ włókna okrężne nie wymagają przyczepu do powierzchni korzenia. Włókna te, zbudowane głównie z kolagenu typu I, nadają dziąsłu spoistość, a ich degradacja w przebiegu zapalenia odpowiada za obrzmienie brodawki międzyzębowej.
+PROJEKT:
+dowód: [s.3] Przyczep łącznotkankowy nie wytwarza się przy wszczepie śródkostnym
+A: mutacja=materiał | kotwica=brak przyczepu łącznotkankowego przy wszczepie | granica=skład kolagenowy więzadeł dziąsła jest opisany prawidłowo
+B: mutacja=lokalizacja | kotwica=brak przyczepu łącznotkankowego przy wszczepie | granica=więzadło okrężne powstaje również wokół implantu
+C: mutacja=próg | kotwica=brak przyczepu łącznotkankowego przy wszczepie | granica=grubość około 1 mm jest wartością prawidłową
+D: KLUCZ
+E: mutacja=mechanizm | kotwica=brak przyczepu łącznotkankowego przy wszczepie | granica=obrzmienie brodawki wynika z degradacji włókien i jest opisane prawidłowo
+---
+ID: PER01-020
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kości wyrostka zębodołowego:
+
+1) Warstwa korowa kości jest cieńsza w szczęce niż w żuchwie.
+2) Kość gąbczasta zawiera beleczki kostne formowane z osteonów.
+3) W okolicy zębów przednich między blaszką zbitą a warstwą korową znajduje się warstwa kości gąbczastej.
+4) Usunięcie okostnej może skutkować częściową utratą leżącej pod nią tkanki kostnej.
+5) Warstwa korowa jest najgrubsza w żuchwie, w okolicy zębów bocznych, od strony przedsionka.
+A. 1, 2, 4 i 5
+B. 2, 3, 4 i 5
+C. 1 i 2
+D. 1, 4 i 5
+E. 1, 2, 3 i 5
+KLUCZ: a
+
+WYJAŚNIENIE:
+Warstwa korowa otacza wyrostek od strony policzka, języka i podniebienia, jest cieńsza w szczęce, a najgrubsza w żuchwie w okolicy zębów bocznych od strony przedsionka. Wnętrze wyrostka wypełnia **kość gąbczasta** z beleczkami kostnymi formowanymi — podobnie jak kość zbita — z osteonów. Okostna pokrywająca warstwę korową jest bogato unaczyniona i unerwiona, a jej naczynia wnikają w kość, dlatego jej usunięcie prowadzi do częściowej utraty ukrwienia i unerwienia, a niekiedy do utraty samej kości. W okolicy zębów przednich **blaszka zbita i warstwa korowa zlewają się** ze sobą i kość gąbczasta w tym miejscu nie występuje.
+PROJEKT:
+prawda: 1, 2, 4, 5
+dowód: [s.6] Warstwa korowa jest cieńsza w szczęce, najgrubsza w żuchwie
+fałsz: 3 — [s.6] blaszka zbita i warstwa korowa zlewają się ze sobą i nie ma tam kości gąbczastej
+A: KLUCZ
+B: mutacja=lokalizacja | kotwica=zbiór stwierdzeń prawdziwych 1, 2, 4 i 5 | granica=podmiana pozycji 1 na 3 wprowadza kość gąbczastą w odcinku przednim
+C: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 2, 4 i 5 | granica=usunięcie pozycji 4 i 5 pomija rolę okostnej i grubość warstwy korowej
+D: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 2, 4 i 5 | granica=usunięcie pozycji 2 pomija budowę beleczek kości gąbczastej
+E: mutacja=lokalizacja | kotwica=zbiór stwierdzeń prawdziwych 1, 2, 4 i 5 | granica=podmiana pozycji 4 na 3 zastępuje rolę okostnej fałszywym opisem odcinka przedniego
+---
+ID: PER01-021
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: podstawowy
+PYTANIE:
+Triadę Parmy, opisywaną w radiologicznym obrazie starzejącego się przyzębia, tworzą:
+A. hipercementoza, poszerzenie szpary ozębnej i zwiększenie liczby beleczek kostnych
+B. hipercementoza, zwężenie szpary ozębnej i zmniejszenie liczby beleczek kostnych
+C. resorpcja korzenia, zwężenie szpary ozębnej i zmniejszenie liczby beleczek kostnych
+D. hipercementoza, zwężenie szpary ozębnej i pogłębienie kieszonek przyzębnych
+E. hipercementoza, zwężenie szpary ozębnej i zanik blaszki zbitej wyrostka zębodołowego
+KLUCZ: b
+
+WYJAŚNIENIE:
+Starcze zmiany przyzębia polegają na równomiernej dowierzchołkowej migracji tkanek z postępującym obnażaniem korzenia, bez pogłębienia kieszonek, krwawienia, ruchomości zęba czy nadwrażliwości. W obrazie radiologicznym odpowiada im **triada Parmy**: nasilone odkładanie cementu korzeniowego, zwężenie szpary ozębnej oraz zmniejszenie liczby beleczek w kości gąbczastej. Kierunek każdej z trzech zmian jest istotny — szpara ozębnej się **zwęża**, a nie poszerza, i beleczek **ubywa**, a nie przybywa. Pogłębienie kieszonek przemawiałoby za procesem chorobowym, a nie za fizjologicznym starzeniem przyzębia.
+PROJEKT:
+dowód: [s.7] hipercementoza (nasilenie odkładania się cementu korzeniowego), zwężenie szpary ozębnej
+A: mutacja=kierunek | kotwica=triada Parmy jako zestaw trzech zmian inwolucyjnych | granica=szpara ozębnej się zwęża, a beleczek ubywa
+B: KLUCZ
+C: mutacja=mechanizm | kotwica=triada Parmy jako zestaw trzech zmian inwolucyjnych | granica=cement się nawarstwia, korzeń nie ulega resorpcji
+D: mutacja=wyjątek | kotwica=triada Parmy jako zestaw trzech zmian inwolucyjnych | granica=starczemu zanikowi nie towarzyszy pogłębienie kieszonek
+E: mutacja=tkanka | kotwica=triada Parmy jako zestaw trzech zmian inwolucyjnych | granica=zanik blaszki zbitej następuje po utracie zęba, nie w starzeniu przyzębia
+---
+ID: PER01-022
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: średni
+PYTANIE:
+Zabieg periodontologiczny obejmujący cały obwód dziąsła wymaga znieczulenia zarówno od strony przedsionka, jak i od jamy ustnej właściwej, ponieważ:
+A. mechanoreceptory ozębnej wykazują bardzo dużą wrażliwość na bodźce obciążeniowe
+B. włókna nocyceptywne przyzębia mają stosunkowo niską wrażliwość na bodźce
+C. dziąsło od strony podniebiennej i językowej unerwiają inne zakończenia nerwowe niż od strony przedsionkowej
+D. przyzębie zębów szczęki unerwia nerw szczękowy, a przyzębie zębów żuchwy nerw żuchwowy
+E. gałęzie nerwu trójdzielnego zaopatrujące przyzębie tworzą liczne zespolenia z gałęziami nerwu twarzowego, co znosi działanie środka znieczulającego
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przyzębie jest unerwione czuciowo przez gałęzie **nerwu trójdzielnego**, ale zakończenia nerwowe zaopatrujące dziąsło od strony podniebiennej i językowej są odmienne od tych po stronie przedsionkowej. Znieczulenie podane wyłącznie z jednej strony pozostawia zatem część obwodu dziąsła bez blokady przewodnictwa. Podział na nerw szczękowy i żuchwowy dotyczy natomiast łuku zębowego, a nie obwodu pojedynczego zęba, więc nie tłumaczy konieczności dwóch wkłuć. Wysoka wrażliwość mechanoreceptorów i niska wrażliwość włókien nocyceptywnych opisują właściwości aparatu zawieszeniowego, lecz nie mają związku z zasięgiem znieczulenia dziąsła.
+PROJEKT:
+dowód: [s.7] konieczne jest znieczulenie zarówno od przedsionka, jak i od jamy ustnej właściwej
+A: mutacja=mechanizm | kotwica=odmienne unerwienie dziąsła po stronie przedsionkowej i podniebiennej | granica=wrażliwość mechanoreceptorów nie warunkuje zasięgu znieczulenia
+B: mutacja=mechanizm | kotwica=odmienne unerwienie dziąsła po stronie przedsionkowej i podniebiennej | granica=niska wrażliwość włókien bólowych ułatwiałaby zabieg, a nie wymuszała drugie wkłucie
+C: KLUCZ
+D: mutacja=zakres | kotwica=odmienne unerwienie dziąsła po stronie przedsionkowej i podniebiennej | granica=podział na nerw szczękowy i żuchwowy dotyczy łuku, nie obwodu zęba
+E: mutacja=mechanizm | kotwica=odmienne unerwienie dziąsła po stronie przedsionkowej i podniebiennej | granica=nerw twarzowy jest nerwem ruchowym dla mięśni mimicznych i nie unerwia czuciowo przyzębia
+---
+ID: PER01-023
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących nabłonka łączącego i łęku międzyzębowego:
+
+1) Łęk międzyzębowy tworzy głównie nabłonek zewnętrzny jamy ustnej.
+2) Przy braku kontaktu sąsiadujących zębów łęk międzyzębowy się nie wytwarza.
+3) Pod względem czynnościowym nabłonek łączący porównywany jest do nabłonka jelitowego.
+4) Nagromadzenie komórek obronnych w nabłonku łączącym jest największe w części dokoronowej i środkowej.
+5) Nabłonek łączący wywodzi się z listewki zębowej.
+A. 4 i 5
+B. 1, 2 i 4
+C. 1, 2, 4 i 5
+D. 3 i 5
+E. 2 i 4
+KLUCZ: e
+
+WYJAŚNIENIE:
+Przy zębach bocznych brodawka międzyzębowa rozdwaja się na część przedsionkową i językową, połączone **łękiem międzyzębowym** zbudowanym głównie z nabłonka łączącego. Gdy sąsiadujące zęby nie mają kontaktu, a brodawka jest szeroka w wymiarze mezjalno-dystalnym, łęk się nie wytwarza i powierzchnię wyściela nabłonek zewnętrzny jamy ustnej. Komórki immunokompetentne napływają do nabłonka łączącego naczyniami dziąsła, dlatego ich zagęszczenie jest największe **dokoronowo i w części środkowej**, a maleje dowierzchołkowo. Nabłonek ten wywodzi się ze zredukowanego nabłonka szkliwnego, a czynnościowo porównywany jest do nabłonka krypt migdałkowych, uczestniczącego we wstępnej obronie immunologicznej.
+PROJEKT:
+prawda: 2, 4
+dowód: [s.3] wówczas łęk zębodołowy się nie wytwarza
+fałsz: 1 — [s.3] utworzonym głównie z nabłonka łączącego; 3 — [s.3] porównywany jest do nabłonka krypt migdałkowych; 5 — [s.2] Nabłonek łączący wywodzi się ze zredukowanego nabłonka szkliwnego
+A: mutacja=mechanizm | kotwica=zbiór stwierdzeń prawdziwych 2 i 4 | granica=podmiana pozycji 2 na 5 przenosi pochodzenie nabłonka na listewkę zębową
+B: mutacja=tkanka | kotwica=zbiór stwierdzeń prawdziwych 2 i 4 | granica=dodanie pozycji 1 przypisuje budowę łęku nabłonkowi zewnętrznemu
+C: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 2 i 4 | granica=zestaw włącza dwa stwierdzenia fałszywe o budowie i pochodzeniu
+D: mutacja=mechanizm | kotwica=zbiór stwierdzeń prawdziwych 2 i 4 | granica=obie pozycje są fałszywe, w tym analogia do nabłonka jelitowego
+E: KLUCZ
+---
+ID: PER01-024
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących składu i przebudowy cementu korzeniowego:
+
+1) Cement korzeniowy w około połowie zbudowany jest z substancji nieorganicznej, głównie hydroksyapatytu.
+2) Hipercementoza obserwowana u osób starszych jest następstwem ciągłego nawarstwiania cementu.
+3) Dokoronową granicę cementu stanowi połączenie szkliwno-cementowe.
+4) Bezkomórkowy cement bezwłóknisty stanowi miejsce zakotwiczenia włókien Sharpeya.
+5) Cement korzeniowy podlega przebudowie w tempie zbliżonym do kości wyrostka zębodołowego.
+A. 1, 2 i 3
+B. 1, 4 i 5
+C. 1, 3 i 4
+D. 1, 2, 3 i 5
+E. 2 i 3
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cement korzeniowy przypomina kość składem biochemicznym: około połowę stanowi substancja nieorganiczna, głównie hydroksyapatyt, a drugą połowę organiczna, głównie kolagen typu I. Zasadnicza różnica dotyczy dynamiki — cement **nie ulega przebudowie**, lecz ciągłemu nawarstwianiu, czego następstwem jest **hipercementoza** u osób starszych. Dokoronowo granicę cementu wyznacza połączenie szkliwno-cementowe, czyli miejsce, w którym z zębem łączy się przyczep łącznotkankowy. Włókna Sharpeya kotwiczą się natomiast w AEFC, a nie w cemencie bezwłóknistym, którego funkcja pozostaje nieznana.
+PROJEKT:
+prawda: 1, 2, 3
+dowód: [s.5] W połowie utworzony jest z substancji nieorganicznej
+fałsz: 4 — [s.5] AEFC stanowi miejsce zakotwiczenia włókien kolagenowych ozębnej; 5 — [s.5] W odróżnieniu od kości nie ulega jednak przebudowie
+A: KLUCZ
+B: mutacja=materiał | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 3 | granica=podmiana pozycji 2 i 3 na 4 i 5 przenosi kotwiczenie włókien na cement bezwłóknisty
+C: mutacja=materiał | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 3 | granica=podmiana pozycji 2 na 4 zastępuje nawarstwianie fałszywym opisem AAC
+D: mutacja=mechanizm | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 3 | granica=dodanie pozycji 5 przypisuje cementowi przebudowę właściwą kości
+E: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 1, 2 i 3 | granica=usunięcie pozycji 1 pomija skład biochemiczny cementu
+---
+ID: PER01-025
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: średni
+PYTANIE:
+Wskaż prawdziwe stwierdzenie dotyczące szerokości dziąsła właściwego:
+A. definiuje ją odległość między bruzdą dziąsłową a linią śluzówkowo-dziąsłową
+B. definiuje ją odległość między brzegiem dziąsłowym a bruzdą dziąsłową
+C. wartość poniżej 2 mm jest udowodnionym czynnikiem ryzyka recesji dziąsła
+D. od strony podniebiennej zębów szczęki nie można jej wyznaczyć, ponieważ dziąsło właściwe w tej okolicy nie występuje
+E. jej pomiar obejmuje także głębokość szczeliny dziąsłowej
+KLUCZ: a
+
+WYJAŚNIENIE:
+Szerokość dziąsła właściwego to odległość między **bruzdą dziąsłową** a **linią śluzówkowo-dziąsłową**, czyli wymiar powierzchni zajętej przez dziąsło przyczepione. Odległość między brzegiem dziąsłowym a bruzdą wyznacza natomiast dziąsło wolne, a szczelina dziąsłowa jest przestrzenią między dziąsłem a szkliwem i nie wchodzi do tego pomiaru. Dawny pogląd, że co najmniej 2 mm dziąsła właściwego chroni przed recesją, **nie znalazł potwierdzenia w badaniach** — obecnie każdy przypadek ocenia się indywidualnie, a w szczególnych warunkach anatomicznych mniejsza szerokość nie zwiększa ryzyka. Od strony podniebiennej dziąsło właściwe występuje, lecz płynnie przechodzi w błonę śluzową podniebienia twardego, więc niewyznaczalna jest tam granica, a nie sama tkanka.
+PROJEKT:
+dowód: [s.1] Odległość pomiędzy bruzdą dziąsłową a linią śluzówkowo-dziąsłową
+A: KLUCZ
+B: mutacja=lokalizacja | kotwica=odcinek od bruzdy dziąsłowej do linii śluzówkowo-dziąsłowej | granica=odcinek od brzegu do bruzdy wyznacza dziąsło wolne
+C: mutacja=próg | kotwica=odcinek od bruzdy dziąsłowej do linii śluzówkowo-dziąsłowej | granica=próg 2 mm został obalony, ocena jest indywidualna
+D: mutacja=wyjątek | kotwica=odcinek od bruzdy dziąsłowej do linii śluzówkowo-dziąsłowej | granica=podniebiennie brakuje linii granicznej, a nie dziąsła właściwego
+E: mutacja=zakres | kotwica=odcinek od bruzdy dziąsłowej do linii śluzówkowo-dziąsłowej | granica=szczelina dziąsłowa leży dokoronowo i nie wchodzi do pomiaru
+---
+ID: PER01-026
+TEMAT: PER-01
+TYP: T-OCEN
+POZIOM: średni
+PYTANIE:
+Chłonka z przyzębia zębów przednich zbierana jest do węzłów chłonnych zaliczanych do:
+A. poziomu IB, wraz z węzłami podżuchwowymi
+B. poziomu IA — węzłów podbródkowych w trójkącie podbródkowym
+C. poziomu II, wraz z węzłami szyjnymi głębokimi górnymi
+D. poziomu IB — węzłów podżuchwowych i wewnątrzśliniankowych ślinianki podżuchwowej
+E. poziomu I bez dalszego podziału, ponieważ obecnie odchodzi się od rozdzielania węzłów podbródkowych i podżuchwowych
+KLUCZ: b
+
+WYJAŚNIENIE:
+Chłonka z przyzębia spływa naczyniami położonymi nadokostnowo do węzłów **podbródkowych** w okolicy zębów przednich i **podżuchwowych** w okolicy zębów bocznych. W obowiązującym podziale na poziomy, stosowanym w chirurgii onkologicznej, oba zbiory należą do poziomu I: podbródkowe do **IA**, a podżuchwowe — wraz z węzłami wewnątrzśliniankowymi ślinianki podżuchwowej i węzłami wzdłuż naczyń twarzowych — do **IB**. Węzły podbródkowe leżą w trójkącie podbródkowym nad kością gnykową, między brzuścami przednimi mięśni dwubrzuścowych. Odejście od podziału według zakresu zbierania chłonki nie oznacza rezygnacji z rozróżnienia IA i IB, lecz zastąpienie starego kryterium podziałem na siedem poziomów.
+PROJEKT:
+dowód: [s.7] węzły podbródkowe są w poziomie IA
+A: mutacja=lokalizacja | kotwica=węzły podbródkowe w poziomie IA dla zębów przednich | granica=poziom IB obejmuje węzły podżuchwowe, drenujące zęby boczne
+B: KLUCZ
+C: mutacja=lokalizacja | kotwica=węzły podbródkowe w poziomie IA dla zębów przednich | granica=poziom II leży poza pierwszym piętrem spływu chłonki z przyzębia
+D: mutacja=lokalizacja | kotwica=węzły podbródkowe w poziomie IA dla zębów przednich | granica=węzły wewnątrzśliniankowe zaliczono do IB, nie do IA
+E: mutacja=zakres | kotwica=węzły podbródkowe w poziomie IA dla zębów przednich | granica=zniesiono podział według zakresu drenażu, a nie rozróżnienie IA i IB
+---
+ID: PER01-027
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: średni
+PYTANIE:
+Na zdjęciu zębowym zęba 46, leczonego endodontycznie przed tygodniem, stwierdzono symetryczne poszerzenie szpary ozębnej wzdłuż obu korzeni. Ząb jest tkliwy na nagryzanie, nie wykazuje ruchomości patologicznej, a głębokość kieszonek nie przekracza 3 mm. Obraz radiologiczny odpowiada:
+A. resorpcji blaszki zbitej w następstwie przewlekłego przeciążenia zgryzowego
+B. zwiększeniu ilości macierzy ozębnej w urazie lub zapaleniu
+C. utracie przyczepu łącznotkankowego na wysokości połączenia szkliwno-cementowego
+D. hipercementozie w przywierzchołkowej jednej trzeciej części korzenia zęba
+E. przerostowi włókien oksytalanowych oplatających korzeń, powstałemu wskutek zmiany obciążeń zgryzowych
+KLUCZ: b
+
+WYJAŚNIENIE:
+Macierz ozębnej w ponad 70% składa się z wody i tworzy poduszkę hydrauliczną kompensującą obciążenia zgryzowe. **Jej ilość zwiększa się w urazie i w stanie zapalnym**, co uwidacznia się na zdjęciu jako poszerzenie szpary ozębnej — obraz typowy dla świeżo leczonego endodontycznie zęba z tkliwością na nagryzanie. Prawidłowa głębokość kieszonek i brak ruchomości patologicznej przemawiają przeciw utracie przyczepu łącznotkankowego, która jest zjawiskiem przewlekłym. Hipercementoza daje natomiast obraz odwrotny: pogrubieniu cementu towarzyszy **zwężenie**, a nie poszerzenie szpary ozębnej.
+PROJEKT:
+dowód: [s.6] Jej ilość się zwiększa w przypadku urazu lub stanu zapalnego
+A: mutacja=tkanka | kotwica=przyrost uwodnionej macierzy ozębnej | granica=poszerzenie dotyczy przestrzeni ozębnej, nie ubytku blaszki zbitej
+B: KLUCZ
+C: mutacja=mechanizm | kotwica=przyrost uwodnionej macierzy ozębnej | granica=utrata przyczepu daje kieszonki przekraczające 3 mm, tu nieobecne
+D: mutacja=kierunek | kotwica=przyrost uwodnionej macierzy ozębnej | granica=hipercementoza zwęża szparę ozębnej, a nie ją poszerza
+E: mutacja=mechanizm | kotwica=przyrost uwodnionej macierzy ozębnej | granica=włókna oksytalanowe regulują przepływ krwi, ich przerost nie poszerza szpary
+---
+ID: PER01-028
+TEMAT: PER-01
+TYP: T-ZEST
+POZIOM: średni
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących składników komórkowych i włóknistych ozębnej:
+
+1) Włókna oksytalanowe biegną prostopadle do powierzchni cementu korzeniowego.
+2) Osteoklasty nie występują w przestrzeni ozębnej.
+3) Amelogeniny zapoczątkowują różnicowanie komórek macierzystych w linie blastyczne tkanek przyzębia.
+4) Włókna Sharpeya przy obciążeniu zwiększają objętość i długość, a szerokość przestrzeni ozębnej może wzrosnąć nawet o połowę.
+5) W ozębnej stwierdza się obecność monocytów, makrofagów i neutrofili.
+A. 1, 3, 4 i 5
+B. tylko 4
+C. 2, 3 i 5
+D. 3, 4 i 5
+E. 1, 2 i 5
+KLUCZ: d
+
+WYJAŚNIENIE:
+Włókna Sharpeya wykazują zdolność adaptacyjną: pod obciążeniem zwiększają objętość i długość, a szerokość przestrzeni ozębnej może wzrosnąć nawet o połowę, natomiast przy braku bodźca zgryzowego więzadło ścieńcza się i szczelina się zwęża. Obecność monocytów, makrofagów i neutrofili czyni ozębną uczestnikiem **obrony immunologicznej** ustroju, a działanie preparatów amelogeninowych opiera się na inicjowaniu różnicowania komórek macierzystych w linie blastyczne tkanek przyzębia. Włókna oksytalanowe, będące w przyzębiu niemal jedyną postacią włókien elastycznych, biegną **równolegle** do powierzchni cementu i tworzą trójwymiarową sieć oplatającą korzeń. W przestrzeni ozębnej stwierdza się natomiast zarówno osteoblasty, jak i **osteoklasty** oraz cementoblasty, co warunkuje zdolność tej tkanki do przebudowy.
+PROJEKT:
+prawda: 3, 4, 5
+dowód: [s.6] zapoczątkowaniu różnicowania komórek macierzystych w linie blastyczne tkanek przyzębia
+fałsz: 1 — [s.6] biegnących równolegle do powierzchni cementu; 2 — [s.5] stwierdza się obecność osteoblastów, osteoklastów
+A: mutacja=kierunek | kotwica=zbiór stwierdzeń prawdziwych 3, 4 i 5 | granica=dodanie pozycji 1 odwraca przebieg włókien oksytalanowych
+B: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 3, 4 i 5 | granica=usunięcie pozycji 3 i 5 pomija amelogeniny i komórki obronne
+C: mutacja=tkanka | kotwica=zbiór stwierdzeń prawdziwych 3, 4 i 5 | granica=podmiana pozycji 4 na 2 wyklucza osteoklasty obecne w ozębnej
+D: KLUCZ
+E: mutacja=zakres | kotwica=zbiór stwierdzeń prawdziwych 3, 4 i 5 | granica=zestaw opiera się na dwóch stwierdzeniach fałszywych o włóknach i osteoklastach
+---
+ID: PER01-029
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: podstawowy
+PYTANIE:
+Bariera oddzielająca środowisko zewnętrzne od wnętrza organizmu, którą współtworzy dziąsło, obejmuje ponadto:
+A. skórę, opłucną i błonę maziową stawów
+B. skórę, nabłonek dróg oddechowych i wsierdzie
+C. skórę, nabłonek dróg oddechowych i spojówkę
+D. skórę, osierdzie i nabłonek dróg oddechowych
+E. skórę, spojówkę i błonę śluzową zatok obocznych nosa
+KLUCZ: c
+
+WYJAŚNIENIE:
+Główną funkcją dziąsła jest ochrona i pokrycie tkanek głębiej położonych, a wraz ze **skórą**, **nabłonkiem dróg oddechowych** i pokarmowym, błoną śluzową jamy ustnej oraz narządów moczowo-płciowych i **spojówką** tworzy ono barierę między środowiskiem zewnętrznym a wnętrzem organizmu. Wspólną cechą tych struktur jest bezpośredni kontakt z otoczeniem i obecność nabłonka pokrywającego. Błony surowicze — opłucna, osierdzie, wsierdzie — oraz błona maziowa stawów wyściełają natomiast jamy zamknięte wewnątrz ustroju i do bariery zewnętrznej nie należą. Dziąsło jest przy tym jedyną strukturą przyzębia zawierającą tkankę nabłonkową, co warunkuje pełnienie tej funkcji.
+PROJEKT:
+dowód: [s.1] błoną śluzową narządów moczowo-płciowych i spojówką
+A: mutacja=tkanka | kotwica=struktury graniczące ze środowiskiem zewnętrznym | granica=opłucna i błona maziowa wyściełają jamy zamknięte
+B: mutacja=tkanka | kotwica=struktury graniczące ze środowiskiem zewnętrznym | granica=wsierdzie wyściela jamy serca i nie kontaktuje się ze środowiskiem
+C: KLUCZ
+D: mutacja=tkanka | kotwica=struktury graniczące ze środowiskiem zewnętrznym | granica=osierdzie jest błoną surowiczą jamy zamkniętej
+E: mutacja=zakres | kotwica=struktury graniczące ze środowiskiem zewnętrznym | granica=zatoki oboczne nosa mieszczą się w obrębie dróg oddechowych i nie są wymieniane osobno
+---
+ID: PER01-030
+TEMAT: PER-01
+TYP: T-UZUP
+POZIOM: podstawowy
+PYTANIE:
+W przekroju nabłonek łączący ma kształt wydłużonego klina, zwężającego się dowierzchołkowo do szerokości kilku komórek. Długość tego klina wynosi około:
+A. 0,5 mm
+B. 2 mm
+C. 4 mm
+D. 6 mm
+E. 10 mm
+KLUCZ: b
+
+WYJAŚNIENIE:
+Nabłonek łączący ma w przekroju kształt klina o długości **około 2 mm**, zwróconego podstawą do szczeliny dziąsłowej i zwężającego się dowierzchołkowo aż do szerokości kilku komórek w pobliżu połączenia szkliwno-cementowego. Wymiar ten wyznacza pionowy zasięg przyczepu nabłonkowego i wspólnie z przyczepem łącznotkankowym o grubości około 1 mm składa się na przyczep nadzębodołowy. Znajomość tej wartości ma znaczenie praktyczne przy planowaniu granicy preparacji uzupełnień protetycznych oraz przy interpretacji głębokości sondowania. Wartości rzędu kilku milimetrów odpowiadałyby już głębokości kieszonki patologicznej, a nie wymiarowi zdrowej tkanki.
+PROJEKT:
+dowód: [s.2] ma kształt wydłużonego klina o długości około 2 milimetrów
+A: mutacja=próg | kotwica=długość klina nabłonka łączącego około 2 mm | granica=0,5 mm odpowiada rzędowi wielkości szerokości szczeliny ozębnej, nie długości klina
+B: KLUCZ
+C: mutacja=próg | kotwica=długość klina nabłonka łączącego około 2 mm | granica=4 mm mieści się już w zakresie głębokości kieszonki patologicznej
+D: mutacja=próg | kotwica=długość klina nabłonka łączącego około 2 mm | granica=6 mm przekracza wymiar przyczepu nadzębodołowego wraz z przyczepem łącznotkankowym
+E: mutacja=próg | kotwica=długość klina nabłonka łączącego około 2 mm | granica=10 mm przekracza wysokość korony klinicznej większości zębów

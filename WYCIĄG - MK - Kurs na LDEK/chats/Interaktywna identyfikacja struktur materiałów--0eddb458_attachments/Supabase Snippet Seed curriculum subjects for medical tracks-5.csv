@@ -1,0 +1,47 @@
+schemaname,tablename,policyname,permissive,roles,cmd,qual,with_check
+public,achievements,Authenticated can read achievements,PERMISSIVE,{authenticated},SELECT,true,null
+public,daily_challenges,Authenticated can read challenges,PERMISSIVE,{authenticated},SELECT,true,null
+public,learning_events,le_own,PERMISSIVE,{public},ALL,(auth.uid() = user_id),null
+public,opg_atlas_images,opg_atlas_select,PERMISSIVE,{authenticated},SELECT,true,null
+public,opg_structures,opg_structures_select,PERMISSIVE,{authenticated},SELECT,true,null
+public,osce_simulations,Users own simulations INSERT,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,osce_simulations,Users own simulations SELECT,PERMISSIVE,{public},SELECT,(auth.uid() = user_id),null
+public,osce_simulations,Users own simulations UPDATE,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null
+public,osce_station_results,Users own station results INSERT,PERMISSIVE,{public},INSERT,null,"(simulation_id IN ( SELECT osce_simulations.id
+   FROM osce_simulations
+  WHERE (osce_simulations.user_id = auth.uid())))"
+public,osce_station_results,Users own station results SELECT,PERMISSIVE,{public},SELECT,"(simulation_id IN ( SELECT osce_simulations.id
+   FROM osce_simulations
+  WHERE (osce_simulations.user_id = auth.uid())))",null
+public,profiles,Users can update own profile,PERMISSIVE,{public},UPDATE,(auth.uid() = id),null
+public,profiles,Users can view own profile,PERMISSIVE,{public},SELECT,(auth.uid() = id),null
+public,question_discussions,Authenticated can read discussions,PERMISSIVE,{authenticated},SELECT,true,null
+public,question_discussions,Users can create discussions,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,question_discussions,Users can update own discussions,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null
+public,questions,Authenticated can read questions,PERMISSIVE,{authenticated},SELECT,true,null
+public,session_answers,Users own session_answers INSERT,PERMISSIVE,{public},INSERT,null,"(session_id IN ( SELECT study_sessions.id
+   FROM study_sessions
+  WHERE (study_sessions.user_id = auth.uid())))"
+public,session_answers,Users own session_answers SELECT,PERMISSIVE,{public},SELECT,"(session_id IN ( SELECT study_sessions.id
+   FROM study_sessions
+  WHERE (study_sessions.user_id = auth.uid())))",null
+public,session_answers,Users own session_answers UPDATE,PERMISSIVE,{public},UPDATE,"(session_id IN ( SELECT study_sessions.id
+   FROM study_sessions
+  WHERE (study_sessions.user_id = auth.uid())))",null
+public,study_sessions,Users own sessions INSERT,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,study_sessions,Users own sessions SELECT,PERMISSIVE,{public},SELECT,(auth.uid() = user_id),null
+public,study_sessions,Users own sessions UPDATE,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null
+public,subjects,Authenticated can read subjects,PERMISSIVE,{authenticated},SELECT,true,null
+public,topic_mastery_cache,tmc_insert,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,topic_mastery_cache,tmc_select,PERMISSIVE,{public},SELECT,(auth.uid() = user_id),null
+public,topic_mastery_cache,tmc_update,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null
+public,topics,Authenticated can read topics,PERMISSIVE,{authenticated},SELECT,true,null
+public,user_achievements,Users own achievements INSERT,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,user_achievements,Users own achievements SELECT,PERMISSIVE,{public},SELECT,(auth.uid() = user_id),null
+public,user_achievements,Users own achievements UPDATE,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null
+public,user_challenge_progress,Users own challenge_progress INSERT,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,user_challenge_progress,Users own challenge_progress SELECT,PERMISSIVE,{public},SELECT,(auth.uid() = user_id),null
+public,user_challenge_progress,Users own challenge_progress UPDATE,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null
+public,user_question_progress,Users own progress INSERT,PERMISSIVE,{public},INSERT,null,(auth.uid() = user_id)
+public,user_question_progress,Users own progress SELECT,PERMISSIVE,{public},SELECT,(auth.uid() = user_id),null
+public,user_question_progress,Users own progress UPDATE,PERMISSIVE,{public},UPDATE,(auth.uid() = user_id),null

@@ -1,0 +1,400 @@
+UWAGA OPERATORA: pytanie 3 — plan przydzielił rodzinę „sasiad_numeryczny", ale
+materiał ma tylko pojedyncze wartości liczbowe bez rodziny w tej samej skali
+(1987, 1993, 90%, 5 tys., 13 godzin, 20 μm — każda występuje raz, bez sąsiadów).
+Zgodnie z zasadą „jeśli w źródle nie ma sąsiada, nie rób pytania numerycznego
+z tego twierdzenia" zamieniono rodzinę na bliski_minimalny_sasiad (prawdziwe
+nazwy systemów z materiału, przypisane do złej kategorii). Klucz i typ bez zmian.
+
+---
+
+ID: ZAC03-001
+TEMAT: ZAC-03
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który moduł programu do całościowej obsługi praktyki stomatologicznej odpowiada za obliczanie dawek leków i drukowanie recept?
+
+A. moduł finansowy
+B. moduł statystyczny
+C. baza leków
+D. karta leczenia
+E. moduł zdjęciowy
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Za obliczanie dawek leków i drukowanie recept odpowiada moduł **baza leków**, zawierający obszerną informację o dostępnych na rynku lekach. Moduł finansowy zajmuje się rachunkowością i rozliczeniami, a moduł statystyczny generuje zestawienia, np. liczby wykonanych koron. Karta leczenia zawiera plan leczenia i diagram zabiegów, a moduł zdjęciowy obsługuje źródła obrazu cyfrowego — żaden z nich nie odpowiada za dawkowanie leków.
+
+PROJEKT:
+encja: moduły programu do całościowej obsługi praktyki stomatologicznej i ich funkcje
+dowód: [3.2] "Baza leków – zawiera obszerną informację o dostępnych na rynku lekach, oblicza dawki i drukuje recepty."
+A: mutacja=moduł | kotwica=moduł finansowy kojarzy się z każdą operacją mającą wymiar kosztowy | granica=materiał przypisuje mu rachunkowość i rozliczenia, nie dawkowanie leków
+B: mutacja=moduł | kotwica=moduł statystyczny kojarzy się z przetwarzaniem dowolnych danych liczbowych | granica=materiał przypisuje mu zestawienia typu liczba koron, nie dawki leków
+C: KLUCZ
+D: mutacja=moduł | kotwica=karta leczenia zawiera plan leczenia, co może kojarzyć się z przepisywaniem leków | granica=materiał przypisuje jej plan leczenia i diagram zabiegów, nie bazę leków
+E: mutacja=moduł | kotwica=moduł zdjęciowy jest wymieniony blisko innych modułów klinicznych | granica=materiał przypisuje mu obsługę obrazu cyfrowego, nie dawkowanie leków
+
+---
+
+ID: ZAC03-002
+TEMAT: ZAC-03
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Prawidłowa kolejność etapów powstawania obrazu w systemie bezpośrednim radiografii cyfrowej to:
+
+A. czujnik CCD → scyntylator → promienie X → impulsy elektryczne → obraz cyfrowy
+B. promienie X → czujnik CCD → scyntylator → fotony → obraz cyfrowy
+C. fotony → promienie X → scyntylator → czujnik CCD → obraz cyfrowy
+D. scyntylator → promienie X → fotony → czujnik CCD → obraz cyfrowy
+E. promienie X → scyntylator → fotony → czujnik CCD → obraz cyfrowy
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+W systemie bezpośrednim **promienie X przechodzą przez scyntylator** i są zamieniane na **fotony**, które z kolei generują impulsy elektryczne w **czujniku CCD**, dając w efekcie obraz cyfrowy. Każda zamiana kolejności tych czterech etapów jest niezgodna z opisanym w materiale mechanizmem działania systemu. Zapamiętanie tej sekwencji ułatwia porównanie z systemem pośrednim, w którym rolę scyntylatora pełni płytka z fosforem magazynującym.
+
+PROJEKT:
+encja: sekwencja etapów powstawania obrazu w systemie bezpośrednim radiografii cyfrowej
+dowód: [3.4.1] "promienie X przechodzące przez scyntylator zamieniane są na fotony, które generują impulsy elektryczne w czujniku CCD, dając obraz cyfrowy"
+A: mutacja=kolejność | kotwica=czujnik CCD jest końcowym elementem systemu, więc może kusić jako punkt startowy | granica=materiał wprost umieszcza promienie X na początku sekwencji, nie czujnik CCD
+B: mutacja=kolejność | kotwica=zamienia miejscami dwa środkowe etapy, które łatwo pomylić | granica=materiał umieszcza scyntylator zaraz po promieniach X, przed czujnikiem CCD
+C: mutacja=kolejność | kotwica=fotony bywają kojarzone jako pierwotne źródło sygnału | granica=materiał wskazuje promienie X, nie fotony, jako pierwszy etap sekwencji
+D: mutacja=kolejność | kotwica=scyntylator jako nazwa brzmi na element inicjujący proces | granica=materiał umieszcza promienie X przed scyntylatorem, nie odwrotnie
+E: KLUCZ
+
+---
+
+ID: ZAC03-003
+TEMAT: ZAC-03
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który system radiografii cyfrowej wykorzystuje jako detektor promieniowania RTG płytkę z fosforem magazynującym, gwarantującą wykonanie 5 tysięcy ekspozycji?
+
+A. Sens-A-Rey
+B. Sidexis
+C. Visualix
+D. RSV
+E. Digora
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Digora** należy do systemu pośredniego, w którym detektorem jest płytka z fosforem magazynującym energię promieni X, gwarantująca wykonanie 5 tysięcy ekspozycji na płytkę. Sens-A-Rey, Sidexis, Visualix i RSV to natomiast realne nazwy systemów wymienione w materiale, ale należące do **systemu bezpośredniego**, opartego na kamerze z czujnikiem CCD umieszczanej w jamie ustnej pacjenta. Rozróżnienie tych dwóch systemów decyduje m.in. o ryzyku finansowym związanym z uszkodzeniem detektora.
+
+PROJEKT:
+encja: przyporządkowanie nazw systemów radiografii cyfrowej do systemu bezpośredniego i pośredniego
+dowód: [3.4.1] "energia promieni X magazynowana jest w płytkach (każda gwarantuje wykonanie 5 tys. ekspozycji), a następnie przetwarzana przy użyciu skanera laserowego i fotodetektora na sygnał cyfrowy... (Digora, DenOpitx, DigiDent)"
+A: mutacja=system | kotwica=prawdziwa nazwa systemu radiografii cyfrowej wymieniona w tym samym akapicie | granica=materiał przypisuje Sens-A-Rey do systemu bezpośredniego z czujnikiem CCD, nie do płytki fosforowej
+B: mutacja=system | kotwica=prawdziwa nazwa systemu z tej samej listy przykładów | granica=materiał przypisuje Sidexis do systemu bezpośredniego, nie pośredniego
+C: mutacja=system | kotwica=prawdziwa nazwa systemu z tej samej listy przykładów | granica=materiał przypisuje Visualix do systemu bezpośredniego, nie pośredniego
+D: mutacja=system | kotwica=RSV pojawia się w materiale bezpośrednio przy opisie detektora, co może sugerować związek z płytką | granica=materiał przypisuje RSV do systemu bezpośredniego, opartego na kamerze z czujnikiem CCD
+E: KLUCZ
+
+---
+
+ID: ZAC03-004
+TEMAT: ZAC-03
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wymiany informacji za pośrednictwem internetu w stomatologii:
+
+1) Poczta elektroniczna jest najwolniejszą formą komunikacji pośredniej dostępnej w internecie.
+2) Grupy dyskusyjne wymagają zgody wszystkich pozostałych członków grupy na dołączenie nowego uczestnika.
+3) Moderator grupy dyskusyjnej może ograniczyć członka grupy wyłącznie do biernego przysłuchiwania się dyskusji.
+4) Uczestnictwo w grupach dyskusyjnych stanowi wirtualną alternatywę dla czasochłonnych konferencji i spotkań.
+5) System WWW powstał wyłącznie w celach komercyjnych, bez założeń edukacyjnych czy informacyjnych.
+
+A. tylko 4
+B. 3 i 4
+C. 3 i 5
+D. 1, 2, 3 i 5
+E. 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Moderator grupy dyskusyjnej może przyznać członkowi **bierny mandat**, ograniczający go wyłącznie do przysłuchiwania się dyskusji, a samo uczestnictwo w grupach dyskusyjnych stanowi **wirtualną alternatywę dla czasochłonnych konferencji i spotkań**. Poczta elektroniczna jest w materiale opisana jako najszybsza, a nie najwolniejsza forma komunikacji niebezpośredniej. Dołączenie do grupy dyskusyjnej wymaga wpisania na listę nadzorowaną przez moderatora, a nie zgody wszystkich pozostałych członków, a system WWW powstał w celu globalnej wymiany i udostępnienia informacji, nie wyłącznie w celach komercyjnych.
+
+PROJEKT:
+encja: zasady działania poczty elektronicznej, grup dyskusyjnych i systemu WWW w internecie stomatologicznym
+prawda: 3, 4
+fałsz: 1 — [3.7.1] "najszybsza forma komunikacji niebezpośredniej (przesłanie informacji trwa kilka sekund)"; 2 — [3.7.1] "Uczestnictwo w każdej grupie dyskusyjnej wiąże się z wpisaniem na listę nadzorowaną przez moderatora grupy."; 5 — [3.7.1] "której celem powstania była globalna wymiana i udostępnienie informacji za pośrednictwem stron internetowych"
+dowód: [3.7.1] "Grupy dyskusyjne są swoistym forum wygłaszania opinii, dającym możliwość ciągłej kontroli postępu w danej dziedzinie stomatologii. Uczestnictwo w grupach dyskusyjnych stanowi więc wirtualną alternatywę dla czasochłonnych konferencji i spotkań."
+A: mutacja=usunięcie pozycji 3 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o konferencjach | granica=pomija fakt, że moderator może ograniczyć członka grupy do biernego mandatu
+B: KLUCZ
+C: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje jedną prawdziwą pozycję o mandacie przy jednej fałszywej o WWW | granica=WWW powstało dla globalnej wymiany informacji, nie wyłącznie w celach komercyjnych
+D: mutacja=podmiana pozycji 4 na 1, 2, 5 | kotwica=zestawia trzy fałszywe stwierdzenia z jedną prawdziwą pozycją usuniętą z zestawu | granica=poczta elektroniczna jest najszybsza, dołączenie do grupy nie wymaga zgody wszystkich, a WWW nie powstało wyłącznie komercyjnie
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje jedną prawdziwą pozycję o konferencjach przy jednej fałszywej o WWW | granica=WWW powstało dla globalnej wymiany informacji, nie wyłącznie w celach komercyjnych
+
+---
+
+ID: ZAC03-005
+TEMAT: ZAC-03
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Współczesna kamera wewnątrzustna, zgodnie z wymaganiami ergonomicznymi opisanymi w materiale, nie musi:
+
+A. oferować wysokiej rozdzielczości obrazu
+B. być obsługiwana wyłącznie oburącz w celu zapewnienia stabilności obrazu podczas rejestracji pola zabiegowego u leżącego pacjenta
+C. automatycznie ustawiać ostrość i parametry oświetlenia
+D. oferować szerokiego kąta widzenia
+E. mieć funkcji zoom i stop-klatki
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Ze względów ergonomicznych materiał wymaga, by kamerę wewnątrzustną **można było obsługiwać tylko jedną ręką** — obsługa oburącz nie jest wymogiem, lecz jego przeciwieństwem. Pozostałe cechy — wysoka rozdzielczość, automatyczne ustawianie ostrości i parametrów oświetlenia, szeroki kąt widzenia oraz funkcje zoom i stop-klatki — są wprost wymienione jako oczekiwane od współczesnej kamery. Wymóg obsługi jedną ręką wynika z konieczności swobodnego operowania kamerą przy jednoczesnym wykonywaniu innych czynności w jamie ustnej pacjenta.
+
+PROJEKT:
+encja: wymagania ergonomiczne stawiane współczesnej kamerze wewnątrzustnej
+dowód: [3.4.4] "Ze względów ergonomicznych wymaga się, by można było obsługiwać ją tylko jedną ręką."
+A: mutacja=slot cechy | kotwica=wysoka rozdzielczość to intuicyjnie oczywisty wymóg każdego nowoczesnego urządzenia obrazującego | granica=materiał wprost wymienia ten wymóg, więc nie może być kluczem pytania negatywnego
+B: KLUCZ
+C: mutacja=slot cechy | kotwica=automatyczne ustawianie ostrości brzmi jak zaawansowana, niekonieczna funkcja dodatkowa | granica=materiał wprost wymienia ten wymóg jako cechę współczesnej kamery
+D: mutacja=slot cechy | kotwica=szeroki kąt widzenia kojarzy się bardziej z komfortem niż koniecznością | granica=materiał wprost wymienia szeroki kąt widzenia (kwadrant) jako oczekiwaną cechę kamery
+E: mutacja=slot cechy | kotwica=zoom i stop-klatka brzmią jak funkcje opcjonalne, nie podstawowe | granica=materiał wprost wymienia obie funkcje jako standardowe wyposażenie współczesnej kamery
+
+---
+
+ID: ZAC03-006
+TEMAT: ZAC-03
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących urządzeń wykorzystywanych w komputerowej analizie sygnału w stomatologii:
+
+1) Diagnodent jest przykładem urządzenia wykorzystywanego w diagnostyce próchnicy.
+2) Periotest służy do pomiaru głębokości kieszonek dziąsłowych.
+3) Wszystkie urządzenia stosowane w cyfrowej analizie sygnału w stomatologii mają możliwość przechowywania danych i typowy interfejs komputera.
+4) VITA Easyshade służy do dynamicznego pomiaru ruchomości zębów.
+5) T-scan jest przykładem urządzenia wykorzystywanego w analizie warunków zgryzowych.
+
+A. 1 i 5
+B. żadne z wymienionych
+C. 1 i 2
+D. 3, 4 i 5
+E. 2 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Diagnodent** jest wprost wymieniony jako przykład urządzenia do diagnostyki próchnicy, a **T-scan** — jako urządzenie do analizy warunków zgryzowych. Periotest służy w rzeczywistości do dynamicznego pomiaru ruchomości zębów, nie do pomiaru głębokości kieszonek — tę funkcję pełnią Florida, Peri-Probe i Jeffcoat. VITA Easyshade to urządzenie do automatycznej rejestracji koloru zębów, a nie do pomiaru ruchomości. Materiał wprost zastrzega też, że proste urządzenia tego typu nie mają możliwości przechowywania danych ani typowego interfejsu komputera — nie jest to więc cecha uniwersalna.
+
+PROJEKT:
+encja: przyporządkowanie nazw urządzeń do ich funkcji w cyfrowej analizie sygnału stomatologicznego
+prawda: 1, 5
+fałsz: 2 — [3.3] "dynamiczny pomiar ruchomości zębów (Periotest)"; 3 — [3.3] "Proste urządzenia tego typu stosowane w diagnostyce stomatologicznej nie mają możliwości przechowywania danych i pozbawione są typowego interfejsu komputera"; 4 — [3.3] "automatyczna rejestracja koloru zębów (VITA Easyshade)"
+dowód: [3.3] "diagnostyka próchnicy (Diagnodent)"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 5 | kotwica=„żadne z wymienionych” kusi, gdy student nie kojarzy żadnej z nazw urządzeń | granica=Diagnodent i T-scan są wprost przypisane w materiale do wymienionych funkcji
+C: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje jedną prawdziwą pozycję o próchnicy przy jednej fałszywej o kieszonkach | granica=Periotest służy do pomiaru ruchomości zębów, nie głębokości kieszonek
+D: mutacja=podmiana pozycji 1 na 3, 4 | kotwica=zestawia trzy fałszywe stwierdzenia o uniwersalności sprzętu i błędnym przypisaniu urządzeń | granica=nie wszystkie urządzenia mają interfejs komputera, a VITA Easyshade nie mierzy ruchomości zębów
+E: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje jedną prawdziwą pozycję o zgryzie przy jednej fałszywej o kieszonkach | granica=Periotest nie służy do pomiaru głębokości kieszonek dziąsłowych
+
+---
+
+ID: ZAC03-007
+TEMAT: ZAC-03
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących korzyści z rejestracji obrazu w praktyce stomatologicznej:
+
+1) Tworzenie dokumentacji fotograficznej obejmuje rejestrację stanu początkowego, etapów leczenia oraz osiągniętych wyników.
+2) Zdjęcia fotograficzne nie mają żadnego znaczenia w przypadku sporów prawnych.
+3) Zdjęcia stanowią nieocenioną pomoc w kontaktach z NFZ i towarzystwami ubezpieczeniowymi.
+4) Zdjęcia ułatwiają komunikację z laboratorium stomatologicznym poprzez rejestrację sytuacji w jamie ustnej pacjenta.
+5) Analiza zdjęć własnych przypadków pozwala na monitorowanie umiejętności i jakości pracy lekarza.
+
+A. 1, 2, 3 i 5
+B. 1, 3, 4 i 5
+C. 2, 3, 4 i 5
+D. tylko 2
+E. 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Materiał wprost wymienia wśród korzyści rejestracji obrazu **tworzenie dokumentacji fotograficznej** obejmującej stan początkowy i etapy leczenia, pomoc zdjęć w kontaktach z **NFZ i towarzystwami ubezpieczeniowymi**, ułatwienie komunikacji z **laboratorium stomatologicznym** oraz możliwość **monitorowania umiejętności** lekarza przez analizę własnych przypadków. Jedynym fałszywym stwierdzeniem jest to o braku znaczenia zdjęć w sporach prawnych — materiał podaje wprost przeciwną informację, że zdjęcia są w takich sytuacjach niezwykle przydatne.
+
+PROJEKT:
+encja: powody rejestrowania obrazu w praktyce stomatologicznej wymienione w materiale
+prawda: 1, 3, 4, 5
+fałsz: 2 — [3.4.2] "Zdjęcia fotograficzne są niezwykle przydatne w przypadku sporów prawnych."
+dowód: [3.4.2] "Tworzenie dokumentacji fotograficznej – obejmuje rejestrację stanu początkowego, stanów podlegających obserwacji, poszczególnych etapów leczenia oraz osiągniętych wyników leczenia."
+A: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o sporach prawnych | granica=zdjęcia są opisane jako niezwykle przydatne w sporach prawnych, nie pozbawione znaczenia
+B: KLUCZ
+C: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o sporach prawnych | granica=zdjęcia mają udokumentowane znaczenie w sporach prawnych, wbrew treści stwierdzenia
+D: mutacja=podmiana pozycji 1, 3, 4, 5 na 2 | kotwica=izoluje jedyne fałszywe stwierdzenie jako całość zestawu | granica=materiał przeczy wprost tezie o braku znaczenia zdjęć w sporach prawnych
+E: mutacja=usunięcie pozycji 1 | kotwica=ogranicza prawdziwy zestaw do trzech węższych pozycji | granica=pomija fakt, że dokumentacja fotograficzna obejmuje też stan początkowy i etapy leczenia
+
+---
+
+ID: ZAC03-008
+TEMAT: ZAC-03
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który system CAD/CAM wykorzystuje odwzorowanie mechaniczne pola zabiegowego za pomocą stalowego próbnika, możliwe wyłącznie na modelach?
+
+A. Cerec
+B. Sopha
+C. DentiCAD
+D. Syrinx, system wykorzystywany w ortodoncji do wytwarzania elementów aparatów stałych w postaci indywidualnie dogiętych w trzech płaszczyznach łuków ortodontycznych, całkowicie odrębny od systemów opartych na odwzorowaniu pola zabiegowego metodą optyczną lub mechaniczną
+E. Cicero
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**DentiCAD**, obok Digitalizing Computers System, wykorzystuje odwzorowanie mechaniczne wykonywane stalowym próbnikiem — dokładniejsze od optycznego, ale możliwe tylko na modelach, nie bezpośrednio w jamie ustnej. Cerec, Sopha i Cicero to natomiast systemy oparte na odwzorowaniu **optycznym**, wykorzystujące kamerę CCD i laserową triangulację. Syrinx w ogóle nie należy do tej kategorii systemów — służy do zupełnie innego celu, czyli wytwarzania łuków ortodontycznych.
+
+PROJEKT:
+encja: przyporządkowanie systemów CAD/CAM do metody odwzorowania pola zabiegowego (optyczne vs mechaniczne)
+dowód: [3.4.6] "Odwzorowanie mechaniczne wykonywane stalowym próbnikiem, choć dokładniejsze od optycznego, możliwe jest tylko na modelach (DentiCAD i Digitalizing Computers System [DCS])."
+A: mutacja=system | kotwica=prawdziwa nazwa systemu CAD/CAM wymieniona w tym samym akapicie | granica=materiał przypisuje Cerec do odwzorowania optycznego, nie mechanicznego
+B: mutacja=system | kotwica=prawdziwa nazwa systemu z tej samej listy przykładów odwzorowania optycznego | granica=materiał przypisuje Sopha do odwzorowania optycznego, nie mechanicznego
+C: KLUCZ
+D: mutacja=kategoria | kotwica=Syrinx jest prawdziwym systemem CAD/CAM wymienionym w tym samym akapicie materiału | granica=materiał opisuje Syrinx jako system o zupełnie innym zastosowaniu — wytwarzaniu łuków ortodontycznych, nie odwzorowaniu pola zabiegowego
+E: mutacja=system | kotwica=prawdziwa nazwa systemu z tej samej listy przykładów odwzorowania optycznego | granica=materiał przypisuje Cicero do odwzorowania optycznego, nie mechanicznego
+
+---
+
+ID: ZAC03-009
+TEMAT: ZAC-03
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który termin, zgodnie z materiałem, opisuje usługę internetową pozwalającą na skopiowanie programów medycznych zgromadzonych w bazach oprogramowania na całym świecie w celu ich instalacji na własnym komputerze?
+
+A. ftp (file transfer protocol)
+B. WWW (World Wide Web)
+C. e-mail (electronic mail)
+D. usenet news
+E. teleradiologia, usługa umożliwiająca przesyłanie i konsultowanie wyników badań radiologicznych w formie obrazów cyfrowych między specjalistami, szczególnie przydatna lekarzom pracującym z dala od ośrodków akademickich
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Kopiowanie programów medycznych zgromadzonych w bazach oprogramowania na całym świecie, w celu ich instalacji na własnym komputerze, umożliwia usługa **ftp**. WWW służy w materiale do pozyskiwania informacji za pośrednictwem stron internetowych, e-mail do wymiany informacji z pojedynczymi użytkownikami, a usenet news do wymiany informacji z grupą osób. Teleradiologia to z kolei usługa konsultacji medycznych związana z przesyłaniem wyników badań radiologicznych, niezwiązana z kopiowaniem oprogramowania.
+
+PROJEKT:
+encja: przyporządkowanie usług internetowych do ich funkcji w materiale
+dowód: [3.7.1] "programy medyczne zgromadzone w bazach oprogramowania na całym świecie, które dzięki usłudze ftp (file transfer protocol) można skopiować, a po zainstalowaniu użytkować na własnym komputerze"
+A: KLUCZ
+B: mutacja=usługa | kotwica=WWW jest opisane w tym samym fragmencie materiału co bazy oprogramowania | granica=materiał przypisuje WWW funkcję pozyskiwania informacji ze stron internetowych, nie kopiowania programów
+C: mutacja=usługa | kotwica=e-mail jest najczęściej używaną usługą internetową, co może kusić jako odpowiedź uniwersalna | granica=materiał przypisuje e-mailowi wymianę informacji z pojedynczymi użytkownikami, nie transfer programów
+D: mutacja=usługa | kotwica=usenet news jest realną usługą internetową wymienioną w tej samej części materiału | granica=materiał przypisuje usenet news wymianę informacji z grupą osób, nie kopiowanie oprogramowania
+E: mutacja=kategoria | kotwica=teleradiologia jest realną usługą internetową opisaną w materiale jako związana z przesyłaniem danych | granica=materiał przypisuje teleradiologię do konsultacji medycznych, nie do transferu i instalacji programów
+
+---
+
+ID: ZAC03-010
+TEMAT: ZAC-03
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących korzyści radiografii cyfrowej wymienionych w materiale:
+
+1) Radiografia cyfrowa wymaga tradycyjnej obróbki chemicznej filmu RTG w celu uzyskania ostatecznego obrazu.
+2) Radiografia cyfrowa umożliwia natychmiastowy dynamiczny obraz na ekranie monitora.
+3) Radiografia cyfrowa pozwala na obniżenie dawki promieniowania w porównaniu z tradycyjną metodą.
+4) Radiografia cyfrowa umożliwia łatwe i szybkie przesyłanie obrazu do różnych miejsc dzięki teleradiologii.
+5) Radiografia cyfrowa umożliwia komputerową analizę obrazu, w tym wzmocnienie kontrastu i pomiary gęstości optycznej.
+
+A. 1, 3, 4 i 5
+B. 1, 2, 4 i 5
+C. 2 i 4
+D. 2, 3, 4 i 5
+E. 2, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Radiografia cyfrowa oferuje wprost wymienione w materiale korzyści: **natychmiastowy dynamiczny obraz** na ekranie monitora, **obniżenie dawki promieniowania**, łatwe przesyłanie obrazu dzięki teleradiologii oraz szerokie możliwości **komputerowej analizy obrazu**, w tym wzmocnienie kontrastu i pomiary gęstości optycznej. Jedynym fałszywym stwierdzeniem jest to o konieczności tradycyjnej obróbki chemicznej filmu — materiał wprost wymienia **eliminację tradycyjnego filmu RTG i związanej z nim obróbki chemicznej** jako jedną z korzyści tej metody.
+
+PROJEKT:
+encja: korzyści radiografii cyfrowej w porównaniu z tradycyjną metodą RTG
+prawda: 2, 3, 4, 5
+fałsz: 1 — [3.4.1] "eliminacja tradycyjnego filmu RTG i związanej z nim obróbki chemicznej"
+dowód: [3.4.1] "natychmiastowy dynamiczny obraz na ekranie monitora, znacznie większe wymiary obrazu, obniżenie dawki promieniowania o ok. 90%"
+A: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o obróbce chemicznej | granica=radiografia cyfrowa eliminuje, a nie wymaga, tradycyjnej obróbki chemicznej filmu
+B: mutacja=podmiana pozycji 3 na 1 | kotwica=zachowuje trzy prawdziwe pozycje przy jednej fałszywej o obróbce chemicznej | granica=eliminacja filmu i obróbki chemicznej jest wprost wymieniona jako korzyść, nie wymóg tej metody
+C: mutacja=usunięcie pozycji 3, 5 | kotwica=ogranicza prawdziwy zestaw do dwóch węższych pozycji | granica=pomija obniżenie dawki promieniowania oraz możliwości komputerowej analizy obrazu
+D: KLUCZ
+E: mutacja=usunięcie pozycji 4 | kotwica=ogranicza prawdziwy zestaw, pomijając jedną z czterech prawdziwych pozycji | granica=pomija fakt, że radiografia cyfrowa umożliwia łatwe przesyłanie obrazu dzięki teleradiologii
+
+---
+
+ID: ZAC03-011
+TEMAT: ZAC-03
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz chce podczas wizyty natychmiast pokazać pacjentowi na monitorze dynamiczny obraz pola zabiegowego, w tym rozmieszczenie ujść kanałów w dnie komory zębowej, zatrzymując obraz w wybranym momencie zabiegu. Najodpowiedniejszym narzędziem do tego celu jest:
+
+A. kamera wewnątrzustna wykorzystująca funkcję stop-klatki
+B. aparat cyfrowy wyposażony w czujnik CCD i elektroniczną kartę pamięci
+C. radiowizjografia wykorzystująca system pośredni z płytką fosforową
+D. program typu CAD wykorzystywany do projektowania uzupełnień protetycznych
+E. system Syrinx wykorzystywany do wytwarzania łuków ortodontycznych, wymagający wcześniejszego trójwymiarowego zaprojektowania kształtu na podstawie zeskanowanego modelu pacjenta, a następnie komputerowo sterowanego dogięcia drutu w trzech płaszczyznach przestrzennych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Funkcja **stop-klatki** kamery wewnątrzustnej umożliwia zatrzymanie na monitorze obrazu pola zabiegowego, np. rozmieszczenia ujść kanałów w dnie komory zębowej, tworząc przewodnik w dalszym leczeniu — to jedyne narzędzie spełniające wszystkie warunki opisane w winietce. Aparat cyfrowy rejestruje obraz statyczny, a nie dynamiczny obraz zabiegu w czasie rzeczywistym. Radiowizjografia dostarcza obrazu rentgenowskiego struktur wewnętrznych, nie bieżącego podglądu pola zabiegowego, a program CAD i system Syrinx służą do projektowania i wytwarzania uzupełnień, nie do rejestracji obrazu podczas zabiegu.
+
+PROJEKT:
+encja: dobór narzędzia do rejestracji dynamicznego obrazu pola zabiegowego z możliwością zatrzymania klatki
+dowód: [3.4.4] "Kamera dzięki funkcji stop-klatki umożliwia zatrzymanie na monitorze obrazu pola zabiegowego (np. rozmieszczenia ujść kanałów w dnie komory zębowej), tworząc tym samym swoisty przewodnik w dalszym procesie leczenia."
+A: KLUCZ
+B: mutacja=typ obrazu | kotwica=aparat cyfrowy również rejestruje obraz cyfrowy pola zabiegowego | granica=aparat cyfrowy rejestruje obraz statyczny, a winietka wymaga dynamicznego obrazu z możliwością zatrzymania w wybranym momencie
+C: mutacja=rodzaj obrazowania | kotwica=radiowizjografia dotyczy tego samego pola zabiegowego w jamie ustnej | granica=radiowizjografia dostarcza obrazu rentgenowskiego, nie bieżącego podglądu optycznego zabiegu
+D: mutacja=zastosowanie | kotwica=CAD kojarzy się z komputerowym przetwarzaniem obrazu stomatologicznego | granica=program CAD służy do projektowania uzupełnień, nie do rejestracji obrazu podczas zabiegu
+E: mutacja=zastosowanie | kotwica=Syrinx to realny, rozbudowanie opisany w materiale system komputerowy stosowany w stomatologii | granica=Syrinx wytwarza łuki ortodontyczne i nie ma żadnego związku z rejestracją obrazu pola zabiegowego
+
+---
+
+ID: ZAC03-012
+TEMAT: ZAC-03
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz planuje wykonanie uzupełnienia protetycznego metodą CAD/CAM i chce zeskanować pole zabiegowe bezpośrednio w jamie ustnej pacjenta, bez pobierania wycisku i bez przenoszenia pracy na model. Zgodnie z materiałem, warunek ten spełnia:
+
+A. odwzorowanie mechaniczne stalowym próbnikiem, możliwe tylko na modelach
+B. system DentiCAD, wykorzystujący odwzorowanie mechaniczne
+C. system Digitalizing Computers System, dokładniejszy od metod optycznych, ale ograniczony do pracy na modelach gipsowych
+D. odwzorowanie optyczne za pomocą kamery CCD i laserowej triangulacji, umożliwiające dzięki skróceniu czasu naświetlania wewnątrzustne skanowanie pola zabiegowego
+E. system Syrinx, służący do wytwarzania indywidualnie dogiętych łuków ortodontycznych
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wśród metod CAD/CAM tylko **odwzorowanie optyczne** za pomocą kamery CCD i laserowej triangulacji umożliwia, dzięki skróceniu czasu naświetlania, **wewnątrzustne skanowanie pola zabiegowego** — bez pobierania wycisku i pracy na modelu. Odwzorowanie mechaniczne stalowym próbnikiem, w tym systemy DentiCAD i DCS, jest z kolei możliwe wyłącznie na modelach, co wprost przeczy warunkowi z winietki. System Syrinx nie dotyczy w ogóle odwzorowania pola zabiegowego dla uzupełnień protetycznych — służy do wytwarzania łuków ortodontycznych.
+
+PROJEKT:
+encja: dobór metody CAD/CAM umożliwiającej wewnątrzustne skanowanie pola zabiegowego bez wycisku i modelu
+dowód: [3.4.6] "Sposób ten dzięki skróceniu czasu naświetlania umożliwia również wewnątrzustne skanowanie pola zabiegowego (Cerec)."
+A: mutacja=metoda | kotwica=odwzorowanie mechaniczne jest opisane w materiale jako dokładniejsze od optycznego | granica=materiał wprost zastrzega, że ta metoda jest możliwa tylko na modelach, nie wewnątrzustnie
+B: mutacja=system | kotwica=DentiCAD jest realnym systemem CAD/CAM wymienionym w tym samym akapicie | granica=DentiCAD wykorzystuje odwzorowanie mechaniczne, ograniczone wyłącznie do modeli
+C: mutacja=system | kotwica=DCS jest opisany jako dokładniejszy, co może sugerować lepsze dopasowanie do wymagań precyzji | granica=DCS wprost ograniczony w materiale do pracy na modelach, nie w jamie ustnej
+D: KLUCZ
+E: mutacja=zastosowanie | kotwica=Syrinx jest realnym systemem CAD/CAM opisanym w tym samym rozdziale materiału | granica=Syrinx służy do wytwarzania łuków ortodontycznych, nie do skanowania pola zabiegowego dla uzupełnień protetycznych
+
+---

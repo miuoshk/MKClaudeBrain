@@ -1,0 +1,198 @@
+table_name,column_name,data_type,udt_name,is_nullable,column_default,character_maximum_length
+achievements,id,text,text,NO,null,null
+achievements,name,text,text,NO,null,null
+achievements,description,text,text,NO,null,null
+achievements,icon_name,text,text,YES,'award'::text,null
+achievements,category,text,text,YES,null,null
+achievements,target_value,integer,int4,YES,1,null
+achievements,xp_reward,integer,int4,YES,0,null
+daily_challenges,id,uuid,uuid,NO,gen_random_uuid(),null
+daily_challenges,challenge_date,date,date,NO,null,null
+daily_challenges,subject_id,text,text,YES,null,null
+daily_challenges,description,text,text,NO,null,null
+daily_challenges,target_questions,integer,int4,YES,15,null
+daily_challenges,target_accuracy,double precision,float8,YES,0.7,null
+daily_challenges,xp_reward,integer,int4,YES,50,null
+daily_challenges,challenge_type,text,text,YES,'daily'::text,null
+learning_events,id,uuid,uuid,NO,gen_random_uuid(),null
+learning_events,user_id,uuid,uuid,YES,null,null
+learning_events,event_type,text,text,NO,null,null
+learning_events,payload,jsonb,jsonb,YES,'{}'::jsonb,null
+learning_events,created_at,timestamp with time zone,timestamptz,YES,now(),null
+opg_atlas_images,id,uuid,uuid,NO,gen_random_uuid(),null
+opg_atlas_images,atlas_id,text,text,NO,null,null
+opg_atlas_images,image_url,text,text,NO,null,null
+opg_atlas_images,source_attribution,text,text,YES,null,null
+opg_atlas_images,width_px,integer,int4,YES,null,null
+opg_atlas_images,height_px,integer,int4,YES,null,null
+opg_atlas_images,created_at,timestamp with time zone,timestamptz,YES,now(),null
+opg_structures,id,uuid,uuid,NO,gen_random_uuid(),null
+opg_structures,atlas_id,text,text,NO,null,null
+opg_structures,structure_number,integer,int4,NO,null,null
+opg_structures,name_pl,text,text,NO,null,null
+opg_structures,name_pl_normalized,text,text,NO,null,null
+opg_structures,accepted_aliases,ARRAY,_text,YES,'{}'::text[],null
+opg_structures,pos_x_pct,numeric,numeric,NO,null,null
+opg_structures,pos_y_pct,numeric,numeric,NO,null,null
+opg_structures,region,text,text,YES,null,null
+opg_structures,created_at,timestamp with time zone,timestamptz,YES,now(),null
+osce_simulations,id,uuid,uuid,NO,gen_random_uuid(),null
+osce_simulations,user_id,uuid,uuid,NO,null,null
+osce_simulations,exam_day,integer,int4,NO,null,null
+osce_simulations,started_at,timestamp with time zone,timestamptz,YES,now(),null
+osce_simulations,completed_at,timestamp with time zone,timestamptz,YES,null,null
+osce_simulations,total_score_percent,numeric,numeric,YES,null,null
+osce_simulations,passed,boolean,bool,YES,null,null
+osce_simulations,created_at,timestamp with time zone,timestamptz,YES,now(),null
+osce_station_results,id,uuid,uuid,NO,gen_random_uuid(),null
+osce_station_results,simulation_id,uuid,uuid,NO,null,null
+osce_station_results,subject_id,text,text,NO,null,null
+osce_station_results,score_percent,numeric,numeric,YES,null,null
+osce_station_results,passed,boolean,bool,YES,null,null
+osce_station_results,time_spent_seconds,integer,int4,YES,null,null
+osce_station_results,answers,jsonb,jsonb,YES,null,null
+osce_station_results,created_at,timestamp with time zone,timestamptz,YES,now(),null
+profiles,id,uuid,uuid,NO,null,null
+profiles,display_name,text,text,NO,null,null
+profiles,avatar_initials,text,text,YES,null,null
+profiles,current_year,integer,int4,YES,1,null
+profiles,current_track,text,text,YES,'stomatologia'::text,null
+profiles,current_product,text,text,YES,'knnp'::text,null
+profiles,daily_goal,integer,int4,YES,25,null
+profiles,xp,integer,int4,YES,0,null
+profiles,current_streak,integer,int4,YES,0,null
+profiles,longest_streak,integer,int4,YES,0,null
+profiles,last_active_date,date,date,YES,null,null
+profiles,rank_tier,text,text,YES,'praktykant'::text,null
+profiles,notifications_reviews,boolean,bool,YES,true,null
+profiles,notifications_weekly,boolean,bool,YES,false,null
+profiles,theme,text,text,YES,'dark'::text,null
+profiles,stripe_customer_id,text,text,YES,null,null
+profiles,subscription_status,text,text,YES,'inactive'::text,null
+profiles,subscription_ends_at,timestamp with time zone,timestamptz,YES,null,null
+profiles,created_at,timestamp with time zone,timestamptz,YES,now(),null
+profiles,updated_at,timestamp with time zone,timestamptz,YES,now(),null
+profiles,exam_date,date,date,YES,null,null
+profiles,exam_readiness_score,double precision,float8,YES,0,null
+profiles,preferred_session_length,integer,int4,YES,25,null
+profiles,avg_session_hour,double precision,float8,YES,null,null
+profiles,learning_velocity,double precision,float8,YES,1.0,null
+question_discussions,id,uuid,uuid,NO,gen_random_uuid(),null
+question_discussions,question_id,text,text,YES,null,null
+question_discussions,user_id,uuid,uuid,YES,null,null
+question_discussions,content,text,text,NO,null,null
+question_discussions,upvotes,integer,int4,YES,0,null
+question_discussions,created_at,timestamp with time zone,timestamptz,YES,now(),null
+question_discussions,is_deleted,boolean,bool,YES,false,null
+questions,id,text,text,NO,null,null
+questions,topic_id,text,text,YES,null,null
+questions,text,text,text,NO,null,null
+questions,options,jsonb,jsonb,NO,null,null
+questions,correct_option_id,text,text,NO,null,null
+questions,explanation,text,text,NO,null,null
+questions,difficulty,text,text,YES,'srednie'::text,null
+questions,source_exam,text,text,YES,null,null
+questions,source_code,text,text,YES,null,null
+questions,image_url,text,text,YES,null,null
+questions,is_active,boolean,bool,YES,true,null
+questions,created_at,timestamp with time zone,timestamptz,YES,now(),null
+questions,question_type,text,text,YES,'single_choice'::text,null
+questions,timer_seconds,integer,int4,YES,null,null
+questions,learning_outcome,text,text,YES,null,null
+questions,correct_order,jsonb,jsonb,YES,null,null
+questions,hotspots,jsonb,jsonb,YES,null,null
+questions,drill_questions,jsonb,jsonb,YES,null,null
+questions,identify_mode,text,text,YES,null,null
+session_answers,id,uuid,uuid,NO,gen_random_uuid(),null
+session_answers,session_id,uuid,uuid,YES,null,null
+session_answers,question_id,text,text,YES,null,null
+session_answers,selected_option_id,text,text,NO,null,null
+session_answers,is_correct,boolean,bool,NO,null,null
+session_answers,confidence,text,text,YES,null,null
+session_answers,time_spent_seconds,integer,int4,YES,null,null
+session_answers,question_order,integer,int4,YES,null,null
+session_answers,answered_at,timestamp with time zone,timestamptz,YES,now(),null
+session_answers,is_first_exposure,boolean,bool,YES,true,null
+study_sessions,id,uuid,uuid,NO,gen_random_uuid(),null
+study_sessions,user_id,uuid,uuid,YES,null,null
+study_sessions,subject_id,text,text,YES,null,null
+study_sessions,mode,text,text,NO,null,null
+study_sessions,total_questions,integer,int4,NO,null,null
+study_sessions,correct_answers,integer,int4,YES,0,null
+study_sessions,accuracy,double precision,float8,YES,null,null
+study_sessions,duration_seconds,integer,int4,YES,null,null
+study_sessions,xp_earned,integer,int4,YES,0,null
+study_sessions,started_at,timestamp with time zone,timestamptz,YES,now(),null
+study_sessions,completed_at,timestamp with time zone,timestamptz,YES,null,null
+study_sessions,is_completed,boolean,bool,YES,false,null
+study_sessions,question_ids,jsonb,jsonb,YES,'[]'::jsonb,null
+study_sessions,antares_insights,jsonb,jsonb,YES,null,null
+subjects,id,text,text,NO,null,null
+subjects,name,text,text,NO,null,null
+subjects,short_name,text,text,NO,null,null
+subjects,icon_name,text,text,YES,'book-open'::text,null
+subjects,year,integer,int4,NO,null,null
+subjects,track,text,text,NO,'stomatologia'::text,null
+subjects,product,text,text,NO,'knnp'::text,null
+subjects,display_order,integer,int4,YES,0,null
+subjects,created_at,timestamp with time zone,timestamptz,YES,now(),null
+subjects,exam_tasks,jsonb,jsonb,YES,null,null
+subjects,exam_day,integer,int4,YES,null,null
+topic_mastery_cache,id,uuid,uuid,NO,gen_random_uuid(),null
+topic_mastery_cache,user_id,uuid,uuid,YES,null,null
+topic_mastery_cache,topic_id,text,text,YES,null,null
+topic_mastery_cache,total_questions,integer,int4,YES,0,null
+topic_mastery_cache,seen_questions,integer,int4,YES,0,null
+topic_mastery_cache,coverage_ratio,double precision,float8,YES,0,null
+topic_mastery_cache,total_answers,integer,int4,YES,0,null
+topic_mastery_cache,correct_answers,integer,int4,YES,0,null
+topic_mastery_cache,accuracy,double precision,float8,YES,0,null
+topic_mastery_cache,avg_retrievability,double precision,float8,YES,1.0,null
+topic_mastery_cache,mastery_score,double precision,float8,YES,0,null
+topic_mastery_cache,weakness_rank,integer,int4,YES,null,null
+topic_mastery_cache,questions_last_7d,integer,int4,YES,0,null
+topic_mastery_cache,accuracy_last_7d,double precision,float8,YES,null,null
+topic_mastery_cache,trend,text,text,YES,'stable'::text,null
+topic_mastery_cache,leech_count,integer,int4,YES,0,null
+topic_mastery_cache,calculated_at,timestamp with time zone,timestamptz,YES,now(),null
+topics,id,text,text,NO,null,null
+topics,subject_id,text,text,YES,null,null
+topics,name,text,text,NO,null,null
+topics,display_order,integer,int4,YES,0,null
+topics,question_count,integer,int4,YES,0,null
+topics,created_at,timestamp with time zone,timestamptz,YES,now(),null
+topics,knowledge_card,jsonb,jsonb,YES,null,null
+user_achievements,id,uuid,uuid,NO,gen_random_uuid(),null
+user_achievements,user_id,uuid,uuid,YES,null,null
+user_achievements,achievement_id,text,text,YES,null,null
+user_achievements,progress,integer,int4,YES,0,null
+user_achievements,unlocked,boolean,bool,YES,false,null
+user_achievements,unlocked_at,timestamp with time zone,timestamptz,YES,null,null
+user_challenge_progress,id,uuid,uuid,NO,gen_random_uuid(),null
+user_challenge_progress,user_id,uuid,uuid,YES,null,null
+user_challenge_progress,challenge_id,uuid,uuid,YES,null,null
+user_challenge_progress,questions_answered,integer,int4,YES,0,null
+user_challenge_progress,accuracy,double precision,float8,YES,null,null
+user_challenge_progress,completed,boolean,bool,YES,false,null
+user_challenge_progress,completed_at,timestamp with time zone,timestamptz,YES,null,null
+user_question_progress,id,uuid,uuid,NO,gen_random_uuid(),null
+user_question_progress,user_id,uuid,uuid,YES,null,null
+user_question_progress,question_id,text,text,YES,null,null
+user_question_progress,stability,double precision,float8,YES,0,null
+user_question_progress,difficulty_rating,double precision,float8,YES,0.3,null
+user_question_progress,elapsed_days,integer,int4,YES,0,null
+user_question_progress,scheduled_days,integer,int4,YES,0,null
+user_question_progress,reps,integer,int4,YES,0,null
+user_question_progress,lapses,integer,int4,YES,0,null
+user_question_progress,state,text,text,YES,'new'::text,null
+user_question_progress,next_review,timestamp with time zone,timestamptz,YES,null,null
+user_question_progress,times_answered,integer,int4,YES,0,null
+user_question_progress,times_correct,integer,int4,YES,0,null
+user_question_progress,last_answered_at,timestamp with time zone,timestamptz,YES,null,null
+user_question_progress,last_confidence,text,text,YES,null,null
+user_question_progress,correct_streak,integer,int4,YES,0,null
+user_question_progress,wrong_streak,integer,int4,YES,0,null
+user_question_progress,is_leech,boolean,bool,YES,false,null
+user_question_progress,leech_count,integer,int4,YES,0,null
+user_question_progress,avg_time_seconds,double precision,float8,YES,null,null
+user_question_progress,last_rating,text,text,YES,null,null

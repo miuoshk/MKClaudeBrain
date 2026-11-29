@@ -1,0 +1,403 @@
+
+<div style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; position: relative">
+
+<header style="min-height: 64px; flex-shrink: 0; background: {{c.header}}; border-bottom: 1px solid {{c.line}}; padding: 12px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; position: relative; z-index: 20">
+<nav aria-label="Ścieżka nawigacji" style="display: flex; align-items: center; gap: 6px; font-size: 13px; min-width: 0; flex-wrap: wrap"><span style="color: {{c.muted}}; font-weight: 500">LDEK</span><span style="color: {{c.muted2}}">›</span><span style="color: {{c.muted}}; font-weight: 500">Chirurgia stomatologiczna</span><span style="color: {{c.muted2}}">›</span><button type="button" onClick="{{goStart}}" style="background: none; border: 0; padding: 0; cursor: pointer; font-size: 13px; color: {{c.ink}}; font-weight: 600">Podręcznik</button><sc-if value="{{crumb}}" hint-placeholder-val="{{ false }}"><span style="color: {{c.muted2}}">›</span><span style="color: {{c.ink}}; font-weight: 600">{{crumb}}</span></sc-if></nav>
+
+<div style="position: relative; flex: 0 1 480px; min-width: 260px">
+<label style="display: flex; align-items: center; gap: 10px; height: 42px; padding: 0 10px 0 14px; border-radius: 999px; border: 2px solid {{searchBorder}}; background: {{c.input}}; box-sizing: border-box">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{c.muted}}" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<input type="search" ref="{{inputRef}}" aria-label="Szukaj w podręczniku" placeholder="Szukaj: hasło, objaw, „X czy Y”, dawka…" value="{{q}}" onChange="{{onQuery}}" onKeyDown="{{onKey}}" onFocus="{{onFocus}}" style="flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: transparent; font-size: 15px; font-weight: 600; color: {{c.ink}}; font-family: inherit">
+<span style="font-size: 11px; font-weight: 700; color: {{c.muted}}; border: 1px solid {{c.line}}; border-radius: 6px; padding: 2px 6px; white-space: nowrap">Ctrl K</span>
+</label>
+<sc-if value="{{dropOpen}}" hint-placeholder-val="{{ false }}">
+<div role="listbox" style="position: absolute; top: 50px; left: 0; right: 0; background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 18px; box-shadow: 0 18px 40px rgba(23,58,42,0.18); padding: 8px; display: flex; flex-direction: column; gap: 2px; z-index: 30">
+<sc-if value="{{cmpHint}}" hint-placeholder-val="{{ false }}"><p style="margin: 6px 10px 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #B7791F">Wykryto porównanie</p></sc-if>
+<sc-for list="{{sugg}}" as="g" hint-placeholder-count="4">
+<button type="button" onClick="{{g.open}}" style="{{g.style}}"><span style="{{g.tagStyle}}">{{g.type}}</span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0; text-align: left"><span style="font-size: 14.5px; font-weight: 700; color: {{c.ink}}">{{g.title}}</span><span style="font-size: 12.5px; color: {{c.muted}}">{{g.sub}}</span></span><span style="margin-left: auto; font-size: 12px; color: {{c.muted2}}; white-space: nowrap">{{g.ms}}</span></button>
+</sc-for>
+<sc-if value="{{noSugg}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{submit}}" style="text-align: left; padding: 12px; border-radius: 12px; border: 0; background: {{c.soft}}; color: {{c.ink}}; font-size: 14px; cursor: pointer">Nie ma tego w podręczniku. Naciśnij Enter, a zapiszemy zapytanie do uzupełnienia.</button></sc-if>
+<p style="margin: 6px 10px 2px; font-size: 11.5px; color: {{c.muted2}}">↑↓ wybór · Enter otwiera · wyniki tylko z treści podręcznika</p>
+</div>
+</sc-if>
+</div>
+
+<div style="display: flex; gap: 8px; align-items: center">
+<button type="button" onClick="{{toggleFocus}}" style="{{focusBtn}}">{{focusLabel}}</button>
+</div>
+</header>
+
+<div style="padding: 14px 32px 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+<div role="tablist" aria-label="Widok podręcznika" style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.surface}}">
+<button type="button" role="tab" onClick="{{goStart}}" style="{{tabStart}}">Szukaj</button>
+<button type="button" role="tab" onClick="{{goSpis}}" style="{{tabSpis}}">Spis treści</button>
+<button type="button" role="tab" onClick="{{goRozdzial}}" style="{{tabRozdz}}">Rozdział</button>
+</div>
+<span style="font-size: 12.5px; color: {{c.muted2}}">Makieta interaktywna · treść przykładowa, dawki do weryfikacji wg ChPL</span>
+</div>
+
+<main style="padding: 20px 32px 80px; box-sizing: border-box">
+
+<!-- ===================== START ===================== -->
+<sc-if value="{{isStart}}" hint-placeholder-val="{{ true }}">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<section style="background: {{c.hero}}; border-radius: 28px; padding: 44px 48px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{c.heroText}}">Podręcznik · chirurgia stomatologiczna</p>
+<h1 style="margin: 0; font-size: 40px; line-height: 46px; font-weight: 800; letter-spacing: -0.03em; color: #EFE4C6; max-width: 760px">Wpisz, czego nie rozumiesz. Odpowiedź dostaniesz w sekundę, z linkiem do rozdziału i pytaniem na sprawdzenie.</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{presets}}" as="p" hint-placeholder-count="5">
+<button type="button" onClick="{{p.go}}" style="height: 38px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(239,228,198,0.35); background: rgba(239,228,198,0.08); color: #EFE4C6; font-size: 14px; font-weight: 600; cursor: pointer">{{p.label}}</button>
+</sc-for>
+</div>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+<button type="button" onClick="{{goRozdzial}}" style="text-align: left; cursor: pointer; background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Kontynuuj czytanie</span>
+<span style="font-size: 19px; line-height: 25px; font-weight: 800; color: {{c.ink}}">§ 3. Blokada nerwu zębodołowego dolnego</span>
+<span style="font-size: 13.5px; color: {{c.muted}}">Znieczulenie miejscowe · zostało 9 min</span>
+<span style="height: 6px; border-radius: 999px; background: {{c.track}}; display: block"><span style="display: block; width: 60%; height: 100%; border-radius: 999px; background: #E9A53A"></span></span>
+</button>
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Twoje słabe miejsca w chirurgii</span>
+<sc-for list="{{weak}}" as="w" hint-placeholder-count="3">
+<button type="button" onClick="{{w.go}}" style="display: flex; flex-direction: column; gap: 5px; background: none; border: 0; padding: 4px 0; cursor: pointer; text-align: left"><span style="display: flex; justify-content: space-between; gap: 10px; font-size: 14px; font-weight: 600; color: {{c.ink}}"><span>{{w.name}}</span><span style="color: {{c.bad}}; font-variant-numeric: tabular-nums">{{w.pct}}</span></span><span style="height: 5px; border-radius: 999px; background: {{c.track}}; display: block"><span style="{{w.bar}}"></span></span></button>
+</sc-for>
+</div>
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Najczęściej na egzaminie</span>
+<sc-for list="{{topCem}}" as="t" hint-placeholder-count="4">
+<button type="button" onClick="{{t.go}}" style="display: flex; justify-content: space-between; gap: 10px; background: none; border: 0; border-bottom: 1px solid {{c.line}}; padding: 8px 0; cursor: pointer; text-align: left; font-size: 14px; color: {{c.ink}}"><span style="font-weight: 600">{{t.name}}</span><span style="color: #B7791F; font-weight: 700; white-space: nowrap">{{t.n}}</span></button>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ===================== KARTA ODPOWIEDZI ===================== -->
+<sc-if value="{{isKarta}}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<article style="flex: 999 1 560px; min-width: 0; background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 26px; padding: 32px 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.muted}}; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">{{card.kind}}</span>
+<span style="height: 26px; padding: 0 10px; border-radius: 999px; background: #F6E7C4; color: #7A4E0E; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">{{card.weight}}</span>
+<span style="font-size: 12.5px; color: {{c.muted2}}">{{card.where}}</span>
+</div>
+<h1 style="margin: 0; font-size: 32px; line-height: 38px; font-weight: 800; letter-spacing: -0.025em; color: {{c.ink}}">{{card.title}}</h1>
+<div style="background: {{c.hero}}; border-radius: 18px; padding: 18px 22px"><p style="margin: 0; font-size: 18px; line-height: 27px; font-weight: 700; color: #EFE4C6">{{card.one}}</p></div>
+
+<div style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; width: fit-content">
+<button type="button" onClick="{{setNormal}}" style="{{normalBtn}}">Fachowo</button>
+<button type="button" onClick="{{setSimple}}" style="{{simpleBtn}}">Wytłumacz prościej</button>
+</div>
+<sc-if value="{{simpler}}" hint-placeholder-val="{{ false }}">
+<div style="border-left: 4px solid #E9A53A; background: {{c.soft}}; border-radius: 0 16px 16px 0; padding: 16px 20px"><p style="margin: 0; font-size: 16px; line-height: 26px; color: {{c.ink}}">{{card.simple}}</p></div>
+</sc-if>
+<sc-if value="{{notSimpler}}" hint-placeholder-val="{{ true }}">
+<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{card.points}}" as="pt" hint-placeholder-count="4"><li style="font-size: 16px; line-height: 25px; color: {{c.ink}}">{{pt}}</li></sc-for>
+</ul>
+</sc-if>
+
+<sc-if value="{{card.hasCalc}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1px solid {{c.line}}; border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; background: {{c.soft}}">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Kalkulator dawki maksymalnej</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{drugs}}" as="d" hint-placeholder-count="3"><button type="button" onClick="{{d.pick}}" style="{{d.style}}">{{d.name}}</button></sc-for></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: {{c.ink}}; font-weight: 600">Masa ciała: {{weight}} kg<input type="range" min="10" max="120" step="1" value="{{weight}}" onChange="{{onWeight}}" style="width: 100%; accent-color: #2F5A33"></label>
+<label style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: {{c.ink}}"><input type="checkbox" checked="{{child}}" onChange="{{toggleChild}}">Dziecko poniżej 4. roku życia</label>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div style="background: {{c.surface}}; border-radius: 14px; padding: 12px 14px"><span style="display: block; font-size: 12px; color: {{c.muted}}">Dawka maks.</span><span style="font-size: 24px; font-weight: 800; color: {{c.ink}}; font-variant-numeric: tabular-nums">{{calc.mg}}</span></div>
+<div style="background: {{c.surface}}; border-radius: 14px; padding: 12px 14px"><span style="display: block; font-size: 12px; color: {{c.muted}}">Ampułek</span><span style="font-size: 24px; font-weight: 800; color: {{c.ink}}; font-variant-numeric: tabular-nums">{{calc.amp}}</span></div>
+<div style="background: {{c.surface}}; border-radius: 14px; padding: 12px 14px"><span style="display: block; font-size: 12px; color: {{c.muted}}">Wzór</span><span style="font-size: 13px; font-weight: 600; color: {{c.ink}}">{{calc.rule}}</span></div>
+</div>
+<sc-if value="{{calc.warn}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 10px 14px; border-radius: 12px; background: {{c.badBg}}; color: {{c.bad}}; font-size: 14px; font-weight: 600">{{calc.warn}}</p></sc-if>
+</div>
+</sc-if>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Łańcuch przyczynowy</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
+<sc-for list="{{card.chainItems}}" as="ch" hint-placeholder-count="4"><span style="{{ch.style}}">{{ch.t}}</span><sc-if value="{{ch.arrow}}" hint-placeholder-val="{{ true }}"><span style="color: #E9A53A; font-weight: 800">→</span></sc-if></sc-for>
+</div>
+</div>
+
+<div style="border: 1px solid {{c.line}}; border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Sprawdź się od razu</p>
+<p style="margin: 0; font-size: 16.5px; line-height: 25px; font-weight: 700; color: {{c.ink}}">{{card.check.q}}</p>
+<sc-for list="{{checkOpts}}" as="o" hint-placeholder-count="5"><button type="button" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.badge}}">{{o.letter}}</span>{{o.text}}</button></sc-for>
+<sc-if value="{{checkDone}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 15px; line-height: 23px; color: {{c.ink}}"><strong style="color: {{checkColor}}">{{checkVerdict}}</strong> {{card.check.why}}</p></sc-if>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" onClick="{{goRozdzial}}" style="height: 42px; padding: 0 18px; border-radius: 999px; border: 0; background: {{c.primary}}; color: #EFE4C6; font-size: 14px; font-weight: 700; cursor: pointer">Czytaj w rozdziale: {{card.sec}}</button>
+<button type="button" onClick="{{toastQs}}" style="height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid {{c.line}}; background: transparent; color: {{c.ink}}; font-size: 14px; font-weight: 600; cursor: pointer">{{card.qs}} pytań z tego tematu</button>
+<button type="button" onClick="{{toastCards}}" style="height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid {{c.line}}; background: transparent; color: {{c.ink}}; font-size: 14px; font-weight: 600; cursor: pointer">{{card.cards}} karty do powtórek</button>
+</div>
+</article>
+
+<aside style="flex: 1 1 300px; max-width: 360px; display: flex; flex-direction: column; gap: 16px">
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Powiązane</span>
+<sc-for list="{{card.relatedItems}}" as="r" hint-placeholder-count="3"><button type="button" onClick="{{r.go}}" style="text-align: left; padding: 10px 12px; border-radius: 14px; border: 1px solid {{c.line}}; background: {{c.soft}}; color: {{c.ink}}; font-size: 14px; font-weight: 600; cursor: pointer">{{r.t}}</button></sc-for>
+</div>
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Źródło</span>
+<span style="font-size: 14px; line-height: 21px; color: {{c.ink}}">{{card.src}}</span>
+<button type="button" onClick="{{toastBug}}" style="align-self: flex-start; background: none; border: 0; padding: 0; color: {{c.muted}}; font-size: 13px; text-decoration: underline; cursor: pointer">Zgłoś błąd w tej karcie</button>
+</div>
+</aside>
+</div>
+</sc-if>
+
+<!-- ===================== POROWNANIE ===================== -->
+<sc-if value="{{isCmp}}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 26px; padding: 32px 36px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.muted}}; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">Porównanie</span><span style="height: 26px; padding: 0 10px; border-radius: 999px; background: #F6E7C4; color: #7A4E0E; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">Często na egzaminie</span></div>
+<h1 style="margin: 0; font-size: 32px; line-height: 38px; font-weight: 800; letter-spacing: -0.025em; color: {{c.ink}}">Artykaina czy lidokaina?</h1>
+<div style="background: {{c.hero}}; border-radius: 18px; padding: 18px 22px"><p style="margin: 0; font-size: 18px; line-height: 27px; font-weight: 700; color: #EFE4C6">Obie to amidy. Artykaina ma dodatkowo wiązanie estrowe, więc rozkładają ją esterazy osocza: działa szybciej, lepiej przenika kość i krócej zostaje w organizmie.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 13px; color: {{c.muted}}; font-weight: 600">Pokaż:</span><sc-for list="{{cmpFilters}}" as="f" hint-placeholder-count="3"><button type="button" onClick="{{f.pick}}" style="{{f.style}}">{{f.t}}</button></sc-for></div>
+<div style="overflow-x: auto; border: 1px solid {{c.line}}; border-radius: 18px">
+<table style="width: 100%; border-collapse: collapse; font-size: 15px; line-height: 22px">
+<thead><tr style="background: {{c.soft}}"><th style="text-align: left; padding: 12px 16px; color: {{c.muted}}; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; width: 24%">Cecha</th><th style="text-align: left; padding: 12px 16px; color: {{c.ink}}; width: 38%">Artykaina 4%</th><th style="text-align: left; padding: 12px 16px; color: {{c.ink}}; width: 38%">Lidokaina 2%</th></tr></thead>
+<tbody><sc-for list="{{cmpRows}}" as="row" hint-placeholder-count="8"><tr style="{{row.style}}"><td style="padding: 12px 16px; font-weight: 700; color: {{c.ink}}; vertical-align: top">{{row.k}}<sc-if value="{{row.exam}}" hint-placeholder-val="{{ false }}"><span style="display: block; margin-top: 4px; font-size: 11px; font-weight: 700; color: #B7791F; letter-spacing: 0.06em; text-transform: uppercase">pytają o to</span></sc-if></td><td style="padding: 12px 16px; color: {{c.ink}}; vertical-align: top">{{row.a}}</td><td style="padding: 12px 16px; color: {{c.ink}}; vertical-align: top">{{row.b}}</td></tr></sc-for></tbody>
+</table>
+</div>
+<div style="border-left: 4px solid {{c.bad}}; background: {{c.badBg}}; border-radius: 0 16px 16px 0; padding: 14px 18px"><p style="margin: 0 0 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.bad}}">Pułapka</p><p style="margin: 0; font-size: 15px; line-height: 23px; color: {{c.ink}}">Wiązanie estrowe nie robi z artykainy estru. Pacjent uczulony na prokainę (ester) może dostać artykainę, bo nadal jest amidem. Dystraktor „artykaina należy do estrów” pojawia się regularnie.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" onClick="{{openArt}}" style="height: 42px; padding: 0 18px; border-radius: 999px; border: 0; background: {{c.primary}}; color: #EFE4C6; font-size: 14px; font-weight: 700; cursor: pointer">Kalkulator dawki</button><button type="button" onClick="{{goRozdzial}}" style="height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid {{c.line}}; background: transparent; color: {{c.ink}}; font-size: 14px; font-weight: 600; cursor: pointer">§ 1. Farmakologia środków znieczulających</button></div>
+</div>
+</div>
+</sc-if>
+
+<!-- ===================== BRAK ===================== -->
+<sc-if value="{{isBrak}}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 760px; margin: 40px auto; background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 26px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Brak w podręczniku</p>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px; font-weight: 800; color: {{c.ink}}">„{{lastQ}}”</h1>
+<p style="margin: 0; font-size: 16px; line-height: 25px; color: {{c.ink}}">Nie wymyślamy odpowiedzi. Zapisaliśmy zapytanie: jeśli wraca u wielu osób, dopisujemy hasło albo alias. Spróbuj prościej albo wybierz jeden z tematów obok.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{presets}}" as="p" hint-placeholder-count="4"><button type="button" onClick="{{p.go}}" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.soft}}; color: {{c.ink}}; font-size: 13.5px; font-weight: 600; cursor: pointer">{{p.label}}</button></sc-for></div>
+</div>
+</sc-if>
+
+<!-- ===================== SPIS ===================== -->
+<sc-if value="{{isSpis}}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Chirurgia stomatologiczna · 25 pytań na LDEK</p><h1 style="margin: 0; font-size: 32px; font-weight: 800; letter-spacing: -0.025em; color: {{c.ink}}">Spis treści i mapa opanowania</h1></div>
+<div style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.surface}}"><sc-for list="{{spisFilters}}" as="f" hint-placeholder-count="3"><button type="button" onClick="{{f.pick}}" style="{{f.style}}">{{f.t}}</button></sc-for></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: {{c.muted}}; align-items: center"><span>Waga na egzaminie: <span style="color: #E9A53A; font-weight: 800">●●●</span> wysoka · <span style="color: #E9A53A; font-weight: 800">●●</span> średnia · <span style="color: #E9A53A; font-weight: 800">●</span> niska</span><span>Kolor paska = Twoja skuteczność w pytaniach z rozdziału</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<sc-for list="{{chapters}}" as="ch" hint-placeholder-count="10">
+<button type="button" onClick="{{ch.go}}" style="text-align: left; cursor: pointer; background: {{c.surface}}; border: 1px solid {{ch.border}}; border-radius: 20px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<span style="display: flex; justify-content: space-between; gap: 10px; align-items: baseline"><span style="font-size: 16.5px; font-weight: 800; color: {{c.ink}}">{{ch.n}}. {{ch.t}}</span><span style="color: #E9A53A; font-weight: 800; letter-spacing: 2px; white-space: nowrap">{{ch.dots}}</span></span>
+<span style="display: flex; gap: 3px">
+<sc-for list="{{ch.secs}}" as="s" hint-placeholder-count="6"><span title="{{s.t}}" style="{{s.style}}"></span></sc-for>
+</span>
+<span style="display: flex; justify-content: space-between; font-size: 12.5px; color: {{c.muted}}"><span>{{ch.meta}}</span><span style="font-weight: 700; color: {{ch.pctColor}}">{{ch.pct}}</span></span>
+</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<!-- ===================== ROZDZIAL ===================== -->
+<sc-if value="{{isRozdz}}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<sc-if value="{{notFocus}}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Spis rozdziału" style="flex: 1 1 230px; max-width: 260px; background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 18px 12px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0 10px 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Znieczulenie miejscowe</p>
+<sc-for list="{{toc}}" as="t" hint-placeholder-count="8"><button type="button" onClick="{{t.go}}" style="{{t.style}}"><span style="{{t.dot}}"></span><span style="flex: 1">{{t.title}}</span><span style="font-size: 11.5px; font-weight: 700; color: {{t.pctColor}}">{{t.pct}}</span></button></sc-for>
+<p style="margin: 10px 10px 0; font-size: 12px; line-height: 17px; color: {{c.muted2}}">Kropka = skuteczność w pytaniach z sekcji. Czerwona to Twoje słabe miejsce.</p>
+</nav>
+</sc-if>
+
+<article style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Rozdział 3 · Znieczulenie miejscowe w chirurgii stomatologicznej</p>
+<h1 style="margin: 0; font-size: 34px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em; color: {{c.ink}}">§ 3. Blokada nerwu zębodołowego dolnego (IANB)</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+<div style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.surface}}"><sc-for list="{{depths}}" as="d" hint-placeholder-count="3"><button type="button" onClick="{{d.pick}}" style="{{d.style}}">{{d.t}}</button></sc-for></div>
+<span style="font-size: 13px; color: {{c.muted}}">{{depthInfo}}</span>
+</div>
+<span style="height: 6px; border-radius: 999px; background: {{c.track}}; display: block"><span style="display: block; width: 60%; height: 100%; border-radius: 999px; background: #E9A53A"></span></span>
+</div>
+
+<!-- pretest -->
+<sc-if value="{{notEsencja}}" hint-placeholder-val="{{ true }}">
+<section style="background: {{c.soft}}; border: 1px dashed {{c.line}}; border-radius: 22px; padding: 22px 26px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Zanim przeczytasz · 2 pytania na rozgrzewkę</p>
+<p style="margin: 0; font-size: 14px; line-height: 21px; color: {{c.muted}}">Zgadywanie przed lekturą poprawia zapamiętywanie, nawet gdy odpowiesz źle. Wynik nie liczy się do statystyk.</p>
+<sc-for list="{{pre}}" as="pq" hint-placeholder-count="2">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 15.5px; font-weight: 700; color: {{c.ink}}">{{pq.q}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{pq.opts}}" as="po" hint-placeholder-count="3"><button type="button" onClick="{{po.pick}}" style="{{po.style}}">{{po.t}}</button></sc-for></div>
+<sc-if value="{{pq.done}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 13.5px; color: {{c.muted}}">{{pq.note}}</p></sc-if>
+</div>
+</sc-for>
+</section>
+</sc-if>
+
+<section style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 28px 32px; display: flex; flex-direction: column; gap: 18px">
+
+<div style="background: {{c.hero}}; border-radius: 18px; padding: 18px 22px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.heroText}}">Zapamiętaj</p>
+<p style="margin: 0; font-size: 17px; line-height: 26px; font-weight: 700; color: #EFE4C6">Celujesz w przestrzeń skrzydłowo-żuchwową tuż nad języczkiem żuchwy: ok. 1 cm nad płaszczyzną zgryzu, bocznie od fałdu skrzydłowo-żuchwowego, strzykawka nad przedtrzonowcami strony przeciwnej. Kontakt z kością, cofnij 1 mm, aspiracja, dopiero potem podajesz.</p>
+</div>
+
+<sc-if value="{{isEsencja}}" hint-placeholder-val="{{ false }}">
+<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 25px; color: {{c.ink}}">
+<li>Znieczula n. zębodołowy dolny i bródkowy, prawie zawsze także językowy.</li>
+<li><strong>Nie</strong> obejmuje n. policzkowego: dziąsło przedsionkowe trzonowców znieczulasz osobno.</li>
+<li>Drętwienie wargi dolnej potwierdza blokadę nerwu, ale nie gwarantuje znieczulenia miazgi.</li>
+<li>Igła za dotylnie trafia do ślinianki przyusznej i daje przemijający niedowład n. VII.</li>
+<li>U dzieci otwór żuchwy leży niżej, więc wkłuwasz się niżej niż u dorosłych.</li>
+</ul>
+</sc-if>
+
+<sc-if value="{{notEsencja}}" hint-placeholder-val="{{ true }}">
+<div style="{{p1style}}">
+<p style="margin: 0; font-size: 16px; line-height: 27px; color: {{c.ink}}">Nerw zębodołowy dolny wchodzi do kanału żuchwy przez otwór żuchwy na przyśrodkowej powierzchni gałęzi. Od przodu otwór przykrywa <button type="button" onClick="{{tLingula}}" style="{{termStyle}}">języczek żuchwy</button>. Nie wkłuwasz się do otworu, tylko deponujesz roztwór w <button type="button" onClick="{{tSpace}}" style="{{termStyle}}">przestrzeni skrzydłowo-żuchwowej</button> przed nim, a środek sam przenika do nerwu. Tuż przed i przyśrodkowo biegnie <button type="button" onClick="{{tLingual}}" style="{{termStyle}}">nerw językowy</button>, dlatego zwykle znieczulasz go przy okazji.</p>
+<button type="button" onClick="{{hl1}}" style="{{hlBtn1}}">{{hlLabel1}}</button>
+</div>
+<div style="{{p2style}}">
+<p style="margin: 0; font-size: 16px; line-height: 27px; color: {{c.ink}}">Punkt wkłucia wyznaczasz kciukiem na trójkącie zatrzonowcowym: ok. 1 cm nad płaszczyzną zgryzu, bocznie od <button type="button" onClick="{{tFold}}" style="{{termStyle}}">fałdu skrzydłowo-żuchwowego</button>. Igłę prowadzisz ze strony przeciwnej, znad przedtrzonowców, na głębokość ok. 20–25 mm, do kontaktu z kością. Cofasz 1 mm, robisz aspirację i podajesz ok. 1,5 ml powoli, przez co najmniej minutę. <button type="button" onClick="{{tBuccal}}" style="{{termStyle}}">Nerw policzkowy</button> przechodzi przez przedni brzeg gałęzi wyżej i bardziej z przodu, więc tej blokadzie umyka.</p>
+<button type="button" onClick="{{hl2}}" style="{{hlBtn2}}">{{hlLabel2}}</button>
+</div>
+<sc-if value="{{wytOpen}}" hint-placeholder-val="{{ false }}"><div style="border-left: 4px solid #E9A53A; background: {{c.soft}}; border-radius: 0 16px 16px 0; padding: 14px 18px"><p style="margin: 0; font-size: 15.5px; line-height: 25px; color: {{c.ink}}">Prościej: nerw wchodzi do żuchwy przez „dziurkę od klucza” na wewnętrznej stronie gałęzi. Nie trafiasz w dziurkę, tylko zostawiasz lek tuż przed nią, a on sam wsiąka do nerwu. Języczek to drzwiczki przed dziurką, a kciuk na trójkącie zatrzonowcowym mówi, na jakiej wysokości ich szukać.</p></div></sc-if>
+<button type="button" onClick="{{toggleWyt}}" style="align-self: flex-start; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid #E9A53A; background: transparent; color: {{c.ink}}; font-size: 13.5px; font-weight: 700; cursor: pointer">{{wytLabel}}</button>
+</sc-if>
+
+<!-- figure -->
+<figure style="margin: 0; border: 1px solid {{c.line}}; border-radius: 20px; padding: 16px 18px 14px; display: flex; flex-direction: column; gap: 12px; background: {{c.figBg}}">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center">
+<div style="display: inline-flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid {{c.line}}; background: {{c.surface}}"><sc-for list="{{figModes}}" as="m" hint-placeholder-count="3"><button type="button" onClick="{{m.pick}}" style="{{m.style}}">{{m.t}}</button></sc-for></div>
+<div style="display: inline-flex; gap: 6px; align-items: center; flex-wrap: wrap"><span style="font-size: 12.5px; color: {{c.muted}}; font-weight: 600">Tor igły:</span><sc-for list="{{needles}}" as="nd" hint-placeholder-count="3"><button type="button" onClick="{{nd.pick}}" style="{{nd.style}}">{{nd.t}}</button></sc-for></div>
+</div>
+<sc-if value="{{quizOn}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 10px 14px; border-radius: 12px; background: {{c.hero}}; color: #EFE4C6; font-size: 15px; font-weight: 700">{{quizPrompt}}</p></sc-if>
+
+<div style="position: relative; width: 100%; aspect-ratio: 640 / 400; border-radius: 14px; overflow: hidden; background: #FBF8F0">
+<svg viewBox="0 0 640 400" aria-label="Schemat: przyśrodkowa powierzchnia prawej żuchwy z przebiegiem nerwów" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<path d="M560 150 Q610 160 612 215 Q610 280 565 300 Q535 300 528 260 L530 170 Q540 150 560 150 Z" fill="#F6E7C4" stroke="#C9A96A" stroke-width="1.5"></path>
+<path d="M548 190 q14 8 30 4 M550 225 q18 6 34 0 M548 258 q14 -2 26 -10" fill="none" stroke="#B7791F" stroke-width="1.6" stroke-dasharray="3 3"></path>
+<path d="M40 268 Q42 252 60 250 L362 250 L366 92 Q368 58 378 52 L392 54 Q404 70 410 98 Q430 118 456 110 Q476 98 488 64 Q494 46 512 46 Q530 48 530 66 L522 132 L514 320 Q508 360 474 372 L80 372 Q46 368 40 340 Z" fill="#EFE6D2" stroke="#173A2A" stroke-width="2.2" stroke-linejoin="round"></path>
+<g fill="#FFFFFF" stroke="#173A2A" stroke-width="1.6"><rect x="62" y="214" width="40" height="40" rx="10"></rect><rect x="106" y="212" width="42" height="42" rx="10"></rect><rect x="152" y="210" width="50" height="44" rx="12"></rect><rect x="206" y="208" width="54" height="46" rx="12"></rect><rect x="264" y="208" width="56" height="46" rx="12"></rect></g>
+<line x1="30" y1="208" x2="540" y2="208" stroke="#4A6E52" stroke-width="1.4" stroke-dasharray="6 5"></line>
+<ellipse cx="434" cy="205" rx="40" ry="66" fill="#2F5A33" fill-opacity="0.07" stroke="#2F5A33" stroke-opacity="0.25" stroke-dasharray="4 4"></ellipse>
+<ellipse cx="444" cy="236" rx="11" ry="15" fill="#173A2A"></ellipse>
+<path d="M420 236 L436 214 L440 238 Z" fill="#D9CBA8" stroke="#173A2A" stroke-width="1.5" stroke-linejoin="round"></path>
+<path d="M470 20 Q462 120 446 228" fill="none" stroke="#E9A53A" stroke-width="4" stroke-linecap="round"></path>
+<path d="M444 244 Q420 300 300 318 Q180 330 110 324" fill="none" stroke="#E9A53A" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"></path>
+<path d="M490 20 Q470 110 420 150 Q370 200 330 290" fill="none" stroke="#2F5A33" stroke-width="3.4" stroke-linecap="round"></path>
+<path d="M436 20 Q420 120 374 182 Q340 214 296 230" fill="none" stroke="#8F2F22" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 0"></path>
+<text x="626" y="392" text-anchor="end" font-family="Hanken Grotesk, Arial, sans-serif" font-size="11" font-weight="700" fill="#173A2A" fill-opacity="0.35">© Kurs na LDEK · rycina własna</text>
+</svg>
+<sc-if value="{{needleOk}}" hint-placeholder-val="{{ true }}"><svg viewBox="0 0 640 400" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"><line x1="40" y1="120" x2="424" y2="200" stroke="#173A2A" stroke-width="3" stroke-linecap="round"></line><circle cx="424" cy="200" r="7" fill="#E9A53A" stroke="#173A2A" stroke-width="2"></circle></svg></sc-if>
+<sc-if value="{{needleBack}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 640 400" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"><line x1="40" y1="120" x2="556" y2="214" stroke="#8F2F22" stroke-width="3" stroke-linecap="round"></line><circle cx="556" cy="214" r="9" fill="#F3D9D2" stroke="#8F2F22" stroke-width="2.4"></circle></svg></sc-if>
+<sc-if value="{{needleLow}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 640 400" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"><line x1="40" y1="190" x2="424" y2="276" stroke="#8F2F22" stroke-width="3" stroke-linecap="round"></line><circle cx="424" cy="276" r="9" fill="#F3D9D2" stroke="#8F2F22" stroke-width="2.4"></circle></svg></sc-if>
+<sc-for list="{{hotspots}}" as="h" hint-placeholder-count="7">
+<button type="button" aria-label="{{h.aria}}" onClick="{{h.pick}}" style="{{h.dotStyle}}">{{h.num}}</button>
+<sc-if value="{{h.showLabel}}" hint-placeholder-val="{{ true }}"><span style="{{h.labelStyle}}">{{h.label}}</span></sc-if>
+</sc-for>
+</div>
+<figcaption style="display: flex; flex-direction: column; gap: 6px">
+<sc-if value="{{figInfo}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 12px 14px; border-radius: 12px; background: {{c.soft}}; font-size: 15px; line-height: 23px; color: {{c.ink}}"><strong>{{figInfo.t}}.</strong> {{figInfo.d}}</p></sc-if>
+<p style="margin: 0; padding: 12px 14px; border-radius: 12px; background: {{needleBg}}; font-size: 15px; line-height: 23px; color: {{c.ink}}"><strong>{{needleHead}}</strong> {{needleText}}</p>
+<p style="margin: 0; font-size: 12.5px; color: {{c.muted2}}">Ryc. 3.2. Przyśrodkowa powierzchnia prawej żuchwy. Żółty: n. zębodołowy dolny, zielony: n. językowy, czerwony: n. policzkowy. Etykiety to warstwa tekstowa nad obrazem: można je ukryć i ćwiczyć.</p>
+</figcaption>
+</figure>
+
+<!-- chain -->
+<sc-if value="{{notEsencja}}" hint-placeholder-val="{{ true }}">
+<div style="border: 1px solid {{c.line}}; border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Łańcuch · co się dzieje, gdy igła pójdzie za dotylnie</p><span style="font-size: 12.5px; color: {{c.muted2}}">krok {{chainStep}} z 6</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{chainView}}" as="cv" hint-placeholder-count="3"><div style="{{cv.style}}"><span style="{{cv.badge}}">{{cv.n}}</span><span style="font-size: 15.5px; line-height: 23px; color: {{c.ink}}">{{cv.t}}</span></div></sc-for>
+</div>
+<div style="display: flex; gap: 8px"><button type="button" onClick="{{chainBack}}" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid {{c.line}}; background: transparent; color: {{c.ink}}; font-size: 13.5px; font-weight: 600; cursor: pointer">Wstecz</button><button type="button" onClick="{{chainNext}}" style="height: 36px; padding: 0 16px; border-radius: 999px; border: 0; background: {{c.primary}}; color: #EFE4C6; font-size: 13.5px; font-weight: 700; cursor: pointer">{{chainNextLabel}}</button></div>
+</div>
+
+<!-- pułapka -->
+<div style="border-left: 4px solid {{c.bad}}; background: {{c.badBg}}; border-radius: 0 16px 16px 0; padding: 14px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.bad}}">Pułapka · 3 pytania w bazie</p><p style="margin: 0; font-size: 15px; line-height: 23px; color: {{c.ink}}">„Który nerw NIE jest znieczulany przez klasyczną blokadę IANB?” Odpowiedź: n. policzkowy. Dystraktorem bywa n. bródkowy, ale on jest przedłużeniem n. zębodołowego dolnego, więc drętwieje razem z nim.</p></div>
+
+<!-- algorithm -->
+<div style="border: 1px solid {{c.line}}; border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; background: {{c.soft}}">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Algorytm kliniczny · znieczulenie nie działa</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 12.5px; color: {{c.muted}}"><sc-for list="{{algoPath}}" as="ap" hint-placeholder-count="2"><span style="padding: 2px 10px; border-radius: 999px; background: {{c.surface}}; border: 1px solid {{c.line}}">{{ap}}</span></sc-for></div>
+<sc-if value="{{algoIsQ}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 17px; line-height: 26px; font-weight: 700; color: {{c.ink}}">{{algoNode.q}}</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><sc-for list="{{algoAns}}" as="aa" hint-placeholder-count="2"><button type="button" onClick="{{aa.go}}" style="min-width: 120px; height: 44px; padding: 0 20px; border-radius: 14px; border: 1px solid {{c.line}}; background: {{c.surface}}; color: {{c.ink}}; font-size: 15px; font-weight: 700; cursor: pointer">{{aa.t}}</button></sc-for></div>
+</sc-if>
+<sc-if value="{{algoIsEnd}}" hint-placeholder-val="{{ false }}">
+<div style="background: {{c.surface}}; border: 2px solid {{c.primary}}; border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 17px; font-weight: 800; color: {{c.ink}}">{{algoNode.title}}</p><p style="margin: 0; font-size: 15px; line-height: 23px; color: {{c.ink}}">{{algoNode.text}}</p></div>
+<button type="button" onClick="{{algoReset}}" style="align-self: flex-start; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid {{c.line}}; background: transparent; color: {{c.ink}}; font-size: 13.5px; font-weight: 600; cursor: pointer">Od początku</button>
+</sc-if>
+</div>
+</sc-if>
+
+<!-- pogłębienie -->
+<sc-if value="{{isDeep}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1px solid {{c.line}}; border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 8px; align-items: center"><span style="height: 24px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.muted}}; font-size: 11.5px; font-weight: 700; display: inline-flex; align-items: center">Rozszerzenie</span><span style="font-size: 15px; font-weight: 800; color: {{c.ink}}">Dlaczego IANB zawodzi częściej niż inne techniki</span></div>
+<ul style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 23px; color: {{c.ink}}">
+<li><strong>Anatomia:</strong> zmienna wysokość otworu żuchwy, rzadziej podwójny kanał żuchwy.</li>
+<li><strong>Dodatkowe unerwienie:</strong> n. żuchwowo-gnykowy do korzeni trzonowców, włókna z drugiej strony do siekaczy.</li>
+<li><strong>Stan zapalny:</strong> niższe pH tkanki oznacza więcej zjonizowanej formy leku, która gorzej przechodzi przez osłonkę nerwu.</li>
+</ul>
+<div style="display: flex; gap: 8px; align-items: center; margin-top: 4px"><span style="height: 24px; padding: 0 10px; border-radius: 999px; background: #F6E7C4; color: #7A4E0E; font-size: 11.5px; font-weight: 700; display: inline-flex; align-items: center">Aktualizacja</span><span style="font-size: 14.5px; line-height: 22px; color: {{c.ink}}">Artykaina 4% podana nasiękowo od strony przedsionka jest dziś typowym uzupełnieniem nieudanej blokady przy trzonowcach żuchwy.</span></div>
+</div>
+</sc-if>
+
+<!-- inline question -->
+<sc-if value="{{notEsencja}}" hint-placeholder-val="{{ true }}">
+<div style="border: 1px solid {{c.line}}; border-radius: 20px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Pytanie po sekcji · trafia do Twoich powtórek</p>
+<p style="margin: 0; font-size: 16.5px; line-height: 25px; font-weight: 700; color: {{c.ink}}">U 7-letniego dziecka wykonujesz blokadę nerwu zębodołowego dolnego. W porównaniu z dorosłym punkt wkłucia powinien być:</p>
+<sc-for list="{{inlineOpts}}" as="o" hint-placeholder-count="5"><button type="button" onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.badge}}">{{o.letter}}</span>{{o.text}}</button></sc-for>
+<sc-if value="{{inlineDone}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 15px; line-height: 23px; color: {{c.ink}}"><strong style="color: {{inlineColor}}">{{inlineVerdict}}</strong> U dziecka gałąź żuchwy jest niższa, a otwór żuchwy leży na wysokości płaszczyzny zgryzu albo poniżej. Wkłucie na wysokości dorosłego trafi powyżej otworu. Następna powtórka: za 3 dni.</p></sc-if>
+</div>
+</sc-if>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center">
+<button type="button" onClick="{{toastClosing}}" style="height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: {{c.primary}}; color: #EFE4C6; font-size: 14.5px; font-weight: 700; cursor: pointer">Test zamykający § 3 · 4 pytania</button>
+<button type="button" onClick="{{toastBug}}" style="background: none; border: 0; padding: 0; color: {{c.muted}}; font-size: 13px; text-decoration: underline; cursor: pointer">Zgłoś błąd w tej sekcji</button>
+</div>
+</section>
+</article>
+
+<sc-if value="{{notFocus}}" hint-placeholder-val="{{ true }}">
+<aside style="flex: 1 1 280px; max-width: 330px; display: flex; flex-direction: column; gap: 16px">
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Hasło</span>
+<span style="font-size: 19px; line-height: 24px; font-weight: 800; color: {{c.ink}}">{{term.name}}</span>
+<span style="font-size: 14.5px; line-height: 22px; color: {{c.ink}}">{{term.d}}</span>
+<span style="font-size: 12.5px; color: {{c.muted}}">Też: {{term.aka}}</span>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span style="height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">{{term.qs}} pytań</span><span style="height: 26px; padding: 0 10px; border-radius: 999px; background: {{c.chip}}; color: {{c.ink}}; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">{{term.cards}} karty</span><span style="height: 26px; padding: 0 10px; border-radius: 999px; background: #F6E7C4; color: #7A4E0E; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center">{{term.cem}}</span></div>
+<span style="font-size: 12px; color: {{c.muted2}}">Kliknij podkreślony termin w tekście, żeby go tu otworzyć.</span>
+</div>
+
+<div style="background: {{c.surface}}; border: 1px solid {{c.line}}; border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.muted}}">Twoje zakreślenia · {{hlCount}}</span>
+<sc-if value="{{noHl}}" hint-placeholder-val="{{ true }}"><span style="font-size: 13.5px; color: {{c.muted}}">Zakreśl akapit, a jednym kliknięciem zrobisz z niego fiszkę.</span></sc-if>
+<sc-for list="{{hlList}}" as="hh" hint-placeholder-count="1"><div style="display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: #F6E7C4"><span style="font-size: 13.5px; line-height: 19px; color: #173A2A">{{hh.t}}</span><button type="button" onClick="{{hh.flash}}" style="align-self: flex-start; height: 28px; padding: 0 12px; border-radius: 999px; border: 0; background: {{hh.btnBg}}; color: #EFE4C6; font-size: 12px; font-weight: 700; cursor: pointer">{{hh.btn}}</button></div></sc-for>
+</div>
+
+<div style="background: {{c.hero}}; border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{c.heroText}}">Zapytaj podręcznik · wersja 2</span>
+<div style="display: flex; gap: 6px"><input type="text" value="{{ask}}" onChange="{{onAsk}}" onKeyDown="{{onAskKey}}" placeholder="Np. czemu IANB nie działa przy zapaleniu miazgi?" style="flex: 1; min-width: 0; height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(239,228,198,0.3); background: rgba(239,228,198,0.08); color: #EFE4C6; font-size: 13px; font-family: inherit; outline: none"><button type="button" onClick="{{askGo}}" style="height: 38px; padding: 0 14px; border-radius: 999px; border: 0; background: #E9A53A; color: #173A2A; font-size: 13px; font-weight: 800; cursor: pointer">Zapytaj</button></div>
+<sc-if value="{{askShown}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 14px; line-height: 21px; color: #EFE4C6">W stanie zapalnym tkanka jest kwaśna, więc więcej cząsteczek leku pozostaje w formie zjonizowanej, która słabo przechodzi przez osłonkę nerwu <span style="color: #E9A53A; font-weight: 700">[§ 3, Rozszerzenie]</span>. Dlatego uzupełniasz znieczuleniem śródwięzadłowym albo artykainą nasiękowo <span style="color: #E9A53A; font-weight: 700">[§ 3, Algorytm]</span>.</p><span style="font-size: 11.5px; color: {{c.heroText}}">Odpowiedź złożona tylko z treści podręcznika. Bez źródła nie odpowiada.</span></sc-if>
+</div>
+</aside>
+</sc-if>
+</div>
+</sc-if>
+
+</main>
+
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: #173A2A; color: #EFE4C6; padding: 14px 22px; border-radius: 999px; font-size: 14.5px; font-weight: 600; box-shadow: 0 12px 30px rgba(0,0,0,0.25); z-index: 50; max-width: 90%">{{toast}}</div>
+</sc-if>
+</div>
+</div>
+</x-dc>

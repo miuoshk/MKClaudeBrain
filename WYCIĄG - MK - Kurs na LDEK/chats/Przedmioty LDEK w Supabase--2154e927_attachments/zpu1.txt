@@ -1,0 +1,569 @@
+ID: CEM-ZPU1-001
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Maxwell opisał 6 wymiarów jakości opieki: dostępność, trafność (adekwatność do potrzeb), efektywność, równość, akceptowalność i wydajność.
+WYJAŚNIENIE:
+Dostępność jest jednym z **sześciu wymiarów jakości** Maxwella (1984). Pozostałe pięć to efektywność, wydajność, równość, akceptowanie i trafność (adekwatność do potrzeb) — dokładnie ten pełny zestaw zawiera opcja z pięcioma wymiarami bez akredytacji.
+
+Model Maxwella ocenia jakość z perspektywy całego systemu: czy świadczenie działa (efektywność), ile kosztuje (wydajność), czy jest dostępne i sprawiedliwie rozdzielone (dostępność, równość), czy odpowiada potrzebom populacji (trafność) i czy pacjenci je akceptują.
+PIVOT: c | brak trafności (relevance to need) — szósty wymiar Maxwella
+DLACZEGO-NIE:
+a: Efektywność i wydajność to tylko dwa z pięciu pozostałych wymiarów; brakuje równości, akceptowania i trafności.
+b: Lista bez akceptowania i trafności jest niepełna — Maxwell wymienia sześć wymiarów łącznie z dostępnością.
+c: Brakuje trafności, czyli adekwatności opieki do potrzeb populacji, która jest odrębnym wymiarem modelu.
+e: Akredytacja to narzędzie zewnętrznej oceny jakości placówek, a nie wymiar jakości w modelu Maxwella.
+PUŁAPKA: Opcje rosną kumulatywnie; najdłuższa lista kusi kompletnością, ale akredytacja jest metodą zapewnienia jakości, nie jej wymiarem.
+PROJEKT:
+dowód-www: [https://dx.doi.org/10.1136/qhc.13.4.248] „effectiveness, efficiency, equity, acceptability, appropriateness, and accessibility”
+pewność: 3
+---
+ID: CEM-ZPU1-002
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: e
+ZASADA: WHO współpracuje z agendami systemu ONZ (FAO, UNESCO, UNICEF); Światowa Organizacja Handlu (WTO) nie należy do systemu ONZ.
+WYJAŚNIENIE:
+Pytanie z przeczeniem szuka podmiotu spoza systemu ONZ. **WTO** (Światowa Organizacja Handlu) nie jest wyspecjalizowaną agendą ONZ ani częścią systemu Narodów Zjednoczonych — ma z nim tylko porozumienia o współpracy.
+
+WHO jest wyspecjalizowaną agendą ONZ i z mocy swojej Konstytucji współdziała z ONZ oraz innymi organizacjami systemu: FAO (żywienie), UNESCO (edukacja), UNICEF (zdrowie dzieci).
+PIVOT: c | UNICEF to fundusz ONZ, nie agenda wyspecjalizowana, ale należy do systemu ONZ
+DLACZEGO-NIE:
+a: Należy: FAO współpracuje z WHO m.in. w zakresie bezpieczeństwa żywności (Codex Alimentarius).
+b: Należy: UNESCO jest wyspecjalizowaną agendą ONZ i współdziała z WHO w edukacji zdrowotnej.
+c: Należy: UNICEF realizuje z WHO programy szczepień i zdrowia matki i dziecka.
+d: Należy: WHO działa w ramach systemu ONZ i ściśle współpracuje z samą Organizacją Narodów Zjednoczonych.
+PROJEKT:
+dowód-www: [https://ungeneva.org/en/faqs/why-world-trade-organization-wto-list-united-nations-entities] „WTO is not a United Nations specialized agency and it is not part of the United Nations system,”
+pewność: 2
+spór-klucza: [siła: niska] skrót WTO bywa też używany dla Światowej Organizacji Turystyki (od 2003 r. agenda ONZ, obecnie UN Tourism); w kontekście pytania chodzi o Światową Organizację Handlu.
+---
+ID: CEM-ZPU1-003
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: W zapobieganiu urazom w pracy najskuteczniejsze są interwencje technologiczne (inżynieryjne), bo chronią bez udziału zachowania pracownika.
+WYJAŚNIENIE:
+Najskuteczniejsza jest **interwencja technologiczna** — osłony maszyn, blokady, eliminacja lub zamiana zagrożenia. Działa biernie, niezależnie od uwagi i nawyków pracownika.
+
+W hierarchii środków kontroli zagrożeń eliminacja, substytucja i rozwiązania inżynieryjne stoją wyżej niż środki organizacyjne i ochrony osobiste, bo nie wymagają stałego przestrzegania zasad przez człowieka. Prawo i bodźce ekonomiczne działają pośrednio — wymuszają lub nagradzają wdrażanie rozwiązań technicznych.
+PIVOT: d | legislacja działa pośrednio, przez egzekwowanie norm technicznych
+DLACZEGO-NIE:
+a: Interwencja behawioralna wymaga stałej zmiany zachowania pracownika i daje najsłabszy, nietrwały efekt.
+b: Bodźce ekonomiczne tylko zachęcają pracodawcę do działań; same nie usuwają zagrożenia ze stanowiska pracy.
+d: Przepisy BHP są ważne, ale chronią dopiero przez wymuszone nimi rozwiązania techniczne i ich egzekwowanie.
+e: Pierwsza pomoc ogranicza skutki urazu, który już nastąpił; nie zapobiega jego powstaniu.
+PROJEKT:
+dowód-www: [https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html] „Elimination, substitution, and engineering controls are more effective”
+pewność: 2
+spór-klucza: [siła: niska] przegląd systematyczny (Scand J Work Environ Health 2019;45:103–113) wskazuje najmocniejsze dowody dla legislacji i inspekcji; klasyczne ujęcie zdrowia publicznego (pasywna ochrona, hierarchia środków kontroli) — interwencja technologiczna.
+---
+ID: CEM-ZPU1-004
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: a
+ZASADA: Ogólny współczynnik umieralności = liczba wszystkich zgonów w okresie / średnia liczba ludności × 1000.
+WYJAŚNIENIE:
+**Ogólny (surowy) współczynnik umieralności** ma w liczniku liczbę wszystkich zgonów z dowolnej przyczyny w danym okresie (zwykle roku), a w mianowniku średnią liczbę ludności w tym okresie; wynik wyraża się na 1000 osób.
+
+Ograniczenie zgonów do jednej choroby daje współczynnik umieralności swoistej, a nowe zachorowania służą do liczenia zapadalności.
+PIVOT: d | średnia liczba ludności to mianownik, nie licznik
+DLACZEGO-NIE:
+b: Zgony na określoną chorobę tworzą licznik współczynnika umieralności swoistej, nie ogólnej.
+c: Nowe przypadki zachorowań to licznik współczynnika zapadalności.
+d: Przeciętna liczba osób w populacji stanowi mianownik współczynnika umieralności.
+e: Populacja objęta ryzykiem to mianownik miar zapadalności i ryzyka, nie licznik umieralności.
+PROJEKT:
+wiedza-ogólna: konstrukcja ogólnego współczynnika umieralności (definicja GUS/epidemiologii opisowej)
+pewność: 3
+---
+ID: CEM-ZPU1-005
+TEMAT: ZPU-04
+TYP: T-OCEN
+KLUCZ: b
+ZASADA: Promocja zdrowia opiera się na dwóch filarach: edukacji zdrowotnej i prozdrowotnej polityce społecznej.
+WYJAŚNIENIE: Promocja zdrowia = edukacja zdrowotna × prozdrowotna polityka (Tones); profilaktyka i leczenie to odrębne obszary działań.
+STWIERDZENIA:
+1 | P | Edukacja zdrowotna | Kształtuje wiedzę, umiejętności i postawy jednostek; pierwszy filar promocji zdrowia.
+2 | F | Medycyna kuratywna | Leczenie dotyczy osób już chorych i należy do opieki medycznej, nie do promocji zdrowia. | Medycyna kuratywna jest obszarem leczenia, nie filarem promocji zdrowia.
+3 | P | Prozdrowotna polityka społeczna | Tworzy warunki środowiskowe, prawne i ekonomiczne sprzyjające zdrowiu; drugi filar promocji zdrowia.
+4 | F | Lokalna polityka zdrowotna | To jeden z poziomów realizacji prozdrowotnej polityki społecznej, a nie odrębny filar. | Lokalna polityka zdrowotna mieści się w filarze prozdrowotnej polityki społecznej.
+5 | F | Medycyna profilaktyczna | Profilaktyka chorób to obszar pokrewny, ale odrębny od promocji zdrowia, ukierunkowany na konkretne choroby. | Medycyna profilaktyczna jest odrębnym obszarem, nie filarem promocji zdrowia.
+PIVOT: 5 | profilaktyka chorób ≠ promocja zdrowia (pozytywny potencjał zdrowia)
+PUŁAPKA: Profilaktyka i promocja zdrowia często występują razem, ale promocja dotyczy wzmacniania zdrowia całej populacji, a profilaktyka zapobiegania konkretnym chorobom.
+PROJEKT:
+dowód-www: [https://healthknowledge.org.uk/public-health-textbook/disease-causation-diagnostic/2h-principles-health-promotion/frameworks] „health promotion = Health education X healthy public policy”
+pewność: 1
+spór-klucza: [siła: średnia] nie znaleziono pierwotnego źródła listy filarów w tym brzmieniu; część opracowań traktuje lokalną politykę zdrowotną i medycynę profilaktyczną jako składowe promocji zdrowia (wtedy 1, 3, 4 i 5). Klucz oparty na dwuskładnikowym modelu Tonesa.
+---
+ID: CEM-ZPU1-006
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: e
+ZASADA: W ranach przewlekłych stosuje się nowoczesne antyseptyki (oktenidyna, poliheksanid, chlorheksydyna); etanol, H2O2, rtęć i nitrofural są niezalecane.
+WYJAŚNIENIE:
+Spośród wymienionych tylko **chlorheksydyna** należy do antyseptyków stosowanych w leczeniu ran przewlekłych — działa szerokospektralnie przy względnie małej toksyczności dla tkanek.
+
+Antyseptyk do rany przewlekłej musi niszczyć drobnoustroje i biofilm, nie uszkadzając ziarniny. Etanol i nadtlenek wodoru są cytotoksyczne i hamują gojenie, związki rtęci są toksyczne, a nitrofural ma wąskie spektrum i działa uczulająco.
+PIVOT: b | nadtlenek wodoru jest cytotoksyczny dla ziarniny mimo popularności
+DLACZEGO-NIE:
+a: Etanol jest cytotoksyczny, bolesny i wysusza ranę; nie stosuje się go na otwarte rany.
+b: Nadtlenek wodoru uszkadza fibroblasty i ziarninę, a jego działanie przeciwbakteryjne jest krótkie.
+c: Związki rtęciowe są toksyczne ogólnoustrojowo i wycofane z leczenia ran.
+d: Nitrofural ma wąskie spektrum, często uczula i nie jest zalecany w nowoczesnym leczeniu ran.
+PROJEKT:
+dowód-www: [https://servmed.net/file/12012024_5.Postepowanie z raną.pdf] „octenidyna, chlorhexidyna, polihexanidyna, preparaty srebra”
+pewność: 2
+uwaga: Część aktualnych zaleceń (PTLR 2020) stawia oktenidynę i poliheksanid przed chlorheksydyną; wśród podanych opcji chlorheksydyna pozostaje jedynym antyseptykiem akceptowanym w ranach.
+---
+ID: CEM-ZPU1-007
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Winslow (1920): zdrowie publiczne to nauka i sztuka zapobiegania chorobom, wydłużania życia i promowania zdrowia przez zorganizowany wysiłek społeczności.
+WYJAŚNIENIE:
+Definicja **Winslowa** (1920) zaczyna się od nauki i sztuki zapobiegania chorobie, wydłużania życia oraz promowania zdrowia i wydajności, a potem wylicza zadania: higienizację środowiska, kontrolę chorób zakaźnych, edukację w zakresie higieny osobistej i organizację usług medycznych i pielęgniarskich.
+
+Krótsza wersja bez wyliczenia zadań to definicja Achesona (1988). Pozostałe sformułowania o zorganizowanym wysiłku społeczeństwa pochodzą z późniejszych definicji WHO i Last.
+PIVOT: e | wersja skrócona bez wyliczenia zadań = Acheson 1988
+DLACZEGO-NIE:
+b: Zorganizowany wysiłek na rzecz ochrony, promowania i przywracania zdrowia to definicja Last (Słownik epidemiologii), nie Winslowa.
+c: Akcent na instytucje publiczne i wspólne działanie to definicja WHO (Biuro Regionalne dla Europy), nie Winslowa.
+d: Zbiorowe działania dla trwałej poprawy zdrowia populacji to współczesna definicja (Beaglehole), nie Winslowa.
+e: Skrócona formuła bez wyliczenia zadań to definicja Achesona z 1988 r.
+PUŁAPKA: Definicje Winslowa i Achesona mają ten sam początek; Winslowa rozpoznaje się po wyliczeniu konkretnych zadań (higiena środowiska, choroby zakaźne, usługi medyczne).
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Charles-Edward_Amory_Winslow] „the science and the art of preventing disease, prolonging life, and promoting physical health and efficiency”
+pewność: 3
+---
+ID: CEM-ZPU1-008
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: c
+ZASADA: Promocja zdrowia (Green i Kreuter) to połączenie działań edukacyjnych i wsparcia środowiskowego sprzyjających zdrowiu.
+WYJAŚNIENIE:
+Definicja łącząca **działania edukacyjne** ze wsparciem środowiskowym, społecznym, politycznym, ekonomicznym i prawnym to definicja **promocji zdrowia** wg Greena i Kreutera.
+
+Sama edukacja zdrowotna obejmuje tylko pierwszy składnik; promocja dodaje drugi — zmianę warunków życia, które ułatwiają zdrowe wybory.
+PIVOT: e | edukacja zdrowotna to tylko część definicji, bez wsparcia środowiskowego
+DLACZEGO-NIE:
+a: Polityka zdrowotna to działania państwa i samorządów kształtujące system ochrony zdrowia, nie połączenie edukacji ze wsparciem.
+b: Zdrowie publiczne to szersza dziedzina — nauka i zorganizowane działania społeczeństwa na rzecz zdrowia populacji.
+d: Profilaktyka to zapobieganie konkretnym chorobom i ich skutkom, a nie ogólne wsparcie zachowań prozdrowotnych.
+e: Edukacja zdrowotna to tylko komponent edukacyjny; definicja wymaga też wsparcia środowiskowego i politycznego.
+PROJEKT:
+dowód-www: [https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/health-promotion-and-education] „any combination of educational and environmental supports for actions and conditions of living conducive to health”
+pewność: 3
+---
+ID: CEM-ZPU1-009
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: e
+ZASADA: Rekomendacja Prezesa AOTMiT w sprawie usunięcia świadczenia z koszyka wynika z oceny technologii medycznej (HTA) obejmującej wszystkie analizy.
+WYJAŚNIENIE:
+Usunięcie świadczenia z wykazu świadczeń gwarantowanych następuje po **rekomendacji Prezesa AOTMiT**, wydanej na podstawie raportu w sprawie oceny świadczenia — to zastosowanie **oceny technologii medycznej** (HTA).
+
+HTA jest procesem nadrzędnym: raport obejmuje analizę kliniczną (skuteczność i bezpieczeństwo), ekonomiczną, wpływu na budżet i finansowania w innych krajach. Pojedyncze analizy z pozostałych opcji są tylko jego elementami.
+PIVOT: c | analiza ekonomiczna to tylko jeden składnik raportu HTA
+DLACZEGO-NIE:
+a: Analiza bezpieczeństwa jest częścią analizy klinicznej w HTA, a nie samodzielną podstawą rekomendacji.
+b: Efektywność kliniczna to jeden element raportu; rekomendacja uwzględnia też koszty i skutki finansowe.
+c: Analiza ekonomiczna wchodzi w skład raportu HTA, ale rekomendacja opiera się na całej ocenie.
+d: Analiza rozwiązań alternatywnych (komparatorów) jest elementem HTA, nie samodzielnym narzędziem decyzji.
+KONTRAST:
+| Pojęcie | Zakres |
+|---|---|
+| Ocena technologii medycznej (HTA) | proces całościowy: klinika, ekonomia, budżet, etyka |
+| Analiza ekonomiczna | tylko koszty w relacji do efektów zdrowotnych |
+| Analiza kliniczna | skuteczność i bezpieczeństwo |
+PROJEKT:
+dowód: [swiadczenia_nfz__2023 art. 31e ust. 1a] „Usunięcie danego świadczenia opieki zdrowotnej z wykazu świadczeń gwarantowanych, dokonanie zmiany poziomu lub sposobu finansowania świadczeń gwarantowanych oraz zmiana technologii medycznej następuje po uzyskaniu rekomendacji Prezesa Agencji.”
+dowód: [raport_hta_rozp__2014 § 4] „Raport pełny przygotowuje się, dokonując: 1) analizy klinicznej danego świadczenia opieki zdrowotnej,”
+pewność: 2
+---
+ID: CEM-ZPU1-010
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Rozwój choroby zakaźnej opisuje triada epidemiologiczna: czynnik chorobotwórczy, gospodarz i środowisko.
+WYJAŚNIENIE:
+**Triada epidemiologiczna** wyjaśnia powstanie choroby zakaźnej jako wynik interakcji trzech elementów: czynnika chorobotwórczego, podatnego gospodarza i środowiska umożliwiającego ich kontakt.
+
+Zaburzenie równowagi któregokolwiek elementu (zjadliwy patogen, osłabiona odporność, sprzyjające warunki) prowadzi do zachorowania; przerwanie jednego ogniwa jest punktem uchwytu działań zapobiegawczych.
+PIVOT: a | transformacja epidemiologiczna opisuje zmianę struktury przyczyn zgonów w populacji
+DLACZEGO-NIE:
+a: Transformacja epidemiologiczna opisuje przejście od chorób zakaźnych do przewlekłych jako głównych przyczyn zgonów.
+c: Transformacja demograficzna opisuje zmiany współczynników urodzeń i zgonów w rozwoju społeczeństw.
+d: Mandala zdrowia to ekologiczny model determinant zdrowia człowieka w jego otoczeniu, nie mechanizm zakażenia.
+e: Model Lalonde’a dzieli determinanty zdrowia na styl życia, środowisko, biologię i opiekę zdrowotną.
+PROJEKT:
+wiedza-ogólna: triada epidemiologiczna (agent–host–environment) w epidemiologii chorób zakaźnych
+pewność: 3
+---
+ID: CEM-ZPU1-011
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Wirus Zika przenoszą komary z rodzaju Aedes (głównie Aedes aegypti), te same co dengę i chikungunyę.
+WYJAŚNIENIE:
+Wirus Zika jest przenoszony głównie przez **komary Aedes** (Aedes aegypti, Aedes albopictus).
+
+Możliwe jest też zakażenie drogą płciową, wertykalną (matka → płód, ryzyko małogłowia) i przez przetoczenie krwi, ale wektorem są wyłącznie komary.
+PIVOT: e | kleszcze przenoszą inne flawiwirusy (KZM), nie Zika
+DLACZEGO-NIE:
+b: Muchy nie są wektorem wirusa Zika; przenoszą mechanicznie m.in. bakterie jelitowe.
+c: Pchły przenoszą m.in. dżumę i dur endemiczny, nie wirusa Zika.
+d: Bąki (ślepaki) mogą przenosić tularemię, ale nie wirusa Zika.
+e: Kleszcze przenoszą m.in. wirusa kleszczowego zapalenia mózgu i boreliozę, nie wirusa Zika.
+PROJEKT:
+dowód-www: [https://www.who.int/news-room/fact-sheets/detail/zika-virus] „Zika virus is primarily transmitted by infected mosquitoes of the Aedes (Stegomyia) genus”
+pewność: 3
+---
+ID: CEM-ZPU1-012
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Zakażenie prątkiem gruźlicy przechodzi w chorobę u ok. 5–10% osób w ciągu życia; większość pozostaje w stanie zakażenia utajonego.
+WYJAŚNIENIE:
+Ryzyko zachorowania po zakażeniu prątkiem gruźlicy w ciągu życia wynosi około **10%** (5–10%), najwięcej w pierwszych 2 latach po zakażeniu.
+
+U pozostałych odporność komórkowa ogranicza prątki do zakażenia utajonego. Ryzyko rośnie znacznie przy zaburzeniach odporności (HIV, leczenie immunosupresyjne, cukrzyca, niedożywienie).
+PIVOT: b | 30% to przybliżony odsetek osób zakażonych po bliskim kontakcie, nie zachorowań
+DLACZEGO-NIE:
+b: Około 30% to raczej odsetek zakażonych wśród bliskich kontaktów, nie ryzyko zachorowania po zakażeniu.
+c: Gdyby połowa zakażonych chorowała, zakażenie utajone nie dotyczyłoby ok. ¼ populacji świata.
+d: Tak wysokie ryzyko nie dotyczy nawet osób z HIV bez leczenia w skali życia.
+e: Zakażenie nie oznacza zachorowania; większość zakażonych pozostaje bez objawów.
+PROJEKT:
+dowód-www: [https://www.who.int/news-room/fact-sheets/detail/tuberculosis] „About 5–10% of people infected with TB will eventually get symptoms and develop TB disease.”
+pewność: 3
+---
+ID: CEM-ZPU1-013
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Najsilniejsze dowody skuteczności interwencji daje badanie eksperymentalne, zwłaszcza randomizowane badanie kliniczne.
+WYJAŚNIENIE:
+Ocena skuteczności interwencji (płukanie Listerine) wymaga **badania eksperymentalnego** — badacz przydziela interwencję, najlepiej losowo, i porównuje wyniki z grupą kontrolną.
+
+Randomizacja równoważy czynniki zakłócające, więc różnicę w częstości zakażeń można przypisać interwencji. Badania obserwacyjne (kliniczno-kontrolne, kohortowe) wykazują jedynie związek, a in vitro nie odtwarza warunków w organizmie.
+PIVOT: c | kohorta obserwuje ekspozycję, ale jej nie przydziela
+DLACZEGO-NIE:
+a: Badanie in vitro pokazuje działanie na bakterie w hodowli, nie skuteczność kliniczną u ludzi.
+b: Badanie kliniczno-kontrolne jest obserwacyjne i retrospektywne; daje słabsze dowody niż eksperyment.
+c: W badaniu kohortowym badacz nie przydziela interwencji, więc nie kontroluje czynników zakłócających.
+d: Badania analityczne obejmują m.in. kohortowe i kliniczno-kontrolne — to szersza grupa badań obserwacyjnych.
+PROJEKT:
+wiedza-ogólna: hierarchia dowodów naukowych — badanie eksperymentalne (RCT) powyżej badań obserwacyjnych
+pewność: 3
+---
+ID: CEM-ZPU1-014
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Badanie przekrojowe ocenia ekspozycję i stan zdrowia jednocześnie, w jednym punkcie czasu.
+WYJAŚNIENIE:
+Badacze jednorazowo, na obozie, zebrali dane o ekspozycji (żucie tytoniu, palenie, alkohol) i jednocześnie ocenili błonę śluzową — to **badanie przekrojowe**.
+
+Pomiar ekspozycji i skutku w tym samym czasie pozwala oszacować chorobowość i związek, ale nie ustala kolejności zdarzeń. Brak doboru według choroby wyklucza kliniczno-kontrolne, a brak obserwacji w czasie — kohortowe.
+PIVOT: a | dobór uczestników nie zależał od obecności zapalenia błony śluzowej
+DLACZEGO-NIE:
+a: Badanie kliniczno-kontrolne dobiera chorych i zdrowych, a tu badano całą grupę zawodników bez doboru wg choroby.
+b: Badanie kliniczne oznacza przydział interwencji, a badacze jedynie obserwowali zawodników.
+c: Kohorta retrospektywna wymaga historycznych danych o ekspozycji i późniejszym wyniku, czego tu nie było.
+d: Kohorta prospektywna wymaga obserwacji w czasie, a ocena odbyła się jednorazowo.
+PROJEKT:
+wiedza-ogólna: klasyfikacja badań epidemiologicznych — badanie przekrojowe
+pewność: 3
+---
+ID: CEM-ZPU1-015
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Stanowisko Rady Przejrzystości w sprawie zakwalifikowania świadczenia do koszyka jest elementem oceny technologii medycznej (HTA).
+WYJAŚNIENIE:
+Kwalifikacja świadczenia jako gwarantowanego wymaga **stanowiska Rady Przejrzystości** i rekomendacji Prezesa AOTMiT opartych na kryteriach ustawowych — to proces **oceny technologii medycznej**.
+
+Kryteria obejmują wpływ na zdrowie, skuteczność kliniczną i bezpieczeństwo, stosunek kosztów do efektów i skutki finansowe dla systemu. Ocena łączy więc wszystkie analizy z pozostałych opcji.
+PIVOT: d | koszt-efektywność to tylko jedno z kryteriów art. 31a
+DLACZEGO-NIE:
+b: Bezpieczeństwo jest jednym z kryteriów; stanowisko opiera się na całej ocenie technologii.
+c: Efektywność kliniczna to tylko składnik raportu, obok kryteriów ekonomicznych i finansowych.
+d: Stosunek kosztów do efektów to jedno z kryteriów, a nie cały proces kwalifikacji.
+e: Porównanie z technologiami alternatywnymi jest elementem HTA, nie odrębną podstawą stanowiska.
+PROJEKT:
+dowód: [swiadczenia_nfz__2023 art. 31c ust. 6] „Rada Przejrzystości przedstawia stanowisko w sprawie: 1) zakwalifikowania danego świadczenia opieki zdrowotnej jako świadczenia gwarantowanego”
+dowód: [swiadczenia_nfz__2023 art. 31a ust. 1] „Podstawą zakwalifikowania świadczenia opieki zdrowotnej jako świadczenia gwarantowanego w zakresie,”
+pewność: 2
+---
+ID: CEM-ZPU1-016
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Indeks coli to liczba bakterii grupy coli w 1 dm3 wody; miano coli to najmniejsza objętość wody zawierająca 1 bakterię coli.
+WYJAŚNIENIE:
+**Indeks coli** wyraża liczbę pałeczek okrężnicy (bakterii grupy coli) w **1 dm3** badanej wody — im wyższy, tym większe zanieczyszczenie kałowe.
+
+Odwrotną miarą jest **miano coli**: najmniejsza objętość wody (cm3), w której wykrywa się co najmniej jedną bakterię coli. Obie miary służą ocenie skażenia wody odchodami.
+PIVOT: a | najmniejsza objętość z 1 bakterią to miano coli, nie indeks
+DLACZEGO-NIE:
+a: Najmniejsza objętość wody z co najmniej 1 bakterią coli to miano coli, odwrotność indeksu.
+c: Ogólna liczba bakterii psychrofilnych (22 °C) ocenia ogólne zanieczyszczenie wody, nie skażenie kałowe.
+d: Ogólna liczba bakterii mezofilnych (37 °C) to odrębny wskaźnik sanitarny, nie indeks coli.
+e: Stosunek bakterii psychrofilnych do mezofilnych ocenia charakter zanieczyszczenia, nie jest indeksem coli.
+PROJEKT:
+wiedza-ogólna: definicje indeksu coli i miana coli w higienie wody
+pewność: 3
+uwaga: Ściśle indeks coli dotyczy bakterii grupy coli, nie tylko gatunku Escherichia coli; opcja używa skrótu tradycyjnego dla higieny.
+---
+ID: CEM-ZPU1-017
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: ASPHER zrzesza szkoły zdrowia publicznego regionu europejskiego i dba o jakość kształcenia kadr zdrowia publicznego.
+WYJAŚNIENIE:
+Kształcenie profesjonalistów zdrowia publicznego dla praktyki i badań oraz jakość tego kształcenia to misja **ASPHER** — stowarzyszenia szkół zdrowia publicznego Regionu Europejskiego WHO.
+
+EUPHA zrzesza towarzystwa zdrowia publicznego i skupia się na badaniach i praktyce, nie na szkołach i programach kształcenia.
+PIVOT: a | EUPHA to stowarzyszenie towarzystw, nie szkół kształcących kadry
+DLACZEGO-NIE:
+a: EUPHA zrzesza krajowe towarzystwa zdrowia publicznego i wspiera badania oraz praktykę, a nie kształcenie w szkołach.
+b: Traktat z Maastricht wprowadził kompetencję UE w zdrowiu publicznym, ale nie zajmuje się kształceniem kadr.
+d: Karta Ottawska to dokument WHO o strategiach promocji zdrowia, nie organizacja edukacyjna.
+e: WHO działa globalnie na rzecz zdrowia; kształcenie kadr zdrowia publicznego w Europie to domena ASPHER.
+PROJEKT:
+dowód-www: [https://aspher.org/aspher-mission-functions-objectives.html] „strengthening education and training of public health professionals for both practice and research”
+pewność: 3
+---
+ID: CEM-ZPU1-018
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Prawo do zabezpieczenia społecznego wynika z Konstytucji RP (art. 67), aktów Rady Europy i ustaw o systemie ubezpieczeń społecznych.
+WYJAŚNIENIE:
+Prawo obywatela do zabezpieczenia społecznego ma **źródło konstytucyjne** (art. 67 Konstytucji RP), jest potwierdzone w aktach Rady Europy (Europejska Karta Społeczna, Europejski Kodeks Zabezpieczenia Społecznego), a zakres i formy określają ustawy.
+
+Zakres i formy zabezpieczenia określają ustawy, w tym ustawa o systemie ubezpieczeń społecznych — dlatego poprawny jest zestaw łączący wszystkie trzy poziomy.
+PIVOT: d | prawa człowieka to idea; podstawą roszczeń w Polsce jest Konstytucja i ustawy
+DLACZEGO-NIE:
+b: Prawo konstytucyjne przysługuje obywatelowi niezależnie od przystąpienia do systemu; ustawa jedynie konkretyzuje świadczenia.
+c: Ustawa o ubezpieczeniu zdrowotnym dotyczy świadczeń zdrowotnych, nie całości zabezpieczenia społecznego.
+d: Powszechne prawa człowieka są ideą, ale w Polsce prawo wynika z Konstytucji, umów i ustaw.
+e: Pomoc społeczna to tylko jeden, uzupełniający element zabezpieczenia społecznego.
+PROJEKT:
+dowód: [konstytucja__aktualny art. 67 ust. 1] „Obywatel ma prawo do zabezpieczenia społecznego w razie niezdolności do pracy ze względu na chorobę lub inwalidztwo oraz po osiągnięciu wieku emerytalnego.”
+pewność: 2
+---
+ID: CEM-ZPU1-019
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Art. 2 ustawy o zdrowiu publicznym: monitorowanie, edukacja, promocja, profilaktyka, zagrożenia środowiskowe, analiza świadczeń, badania i współpraca.
+WYJAŚNIENIE:
+Art. 2 ustawy o zdrowiu publicznym wymienia m.in. monitorowanie stanu zdrowia, **edukację zdrowotną**, promocję zdrowia, profilaktykę, działania wobec zagrożeń w środowisku, analizę adekwatności świadczeń i badania naukowe ze współpracą międzynarodową — to pozycje 1, 3, 4, 5, 6, 8 i 10.
+
+Nadzór nad zoonozami, polityka wyżywienia i udostępnianie żywności nie są wymienione w art. 2 — należą do zadań Inspekcji Sanitarnej i Weterynaryjnej.
+PIVOT: c | budowanie polityki wyżywienia nie jest zadaniem z art. 2
+DLACZEGO-NIE:
+a: Zestaw zawiera nadzór nad chorobami odzwierzęcymi i politykę wyżywienia, których art. 2 nie wymienia.
+c: Zestaw zawiera budowanie polityki wyżywienia i pomija profilaktykę chorób, wymienioną w art. 2.
+d: Nadzór nad zoonozami, polityka wyżywienia i udostępnianie żywności nie należą do zadań z art. 2.
+e: Większość wymienionych pozycji to zadania z art. 2, więc nie można odrzucić wszystkich.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 6] „analizę adekwatności i efektywności udzielanych świadczeń opieki zdrowotnej w odniesieniu do rozpoznanych potrzeb zdrowotnych społeczeństwa”
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 5] „działania w celu rozpoznawania, eliminowania lub ograniczania zagrożeń i szkód dla zdrowia fizycznego i psychicznego w środowisku zamieszkania, nauki, pracy i rekreacji”
+pewność: 3
+uwaga: Tekst z 2023 r. zawiera dodatkowo pkt 3a, 3b i 8–10 (od 2022 r.), które nie zmieniają oceny wymienionych pozycji.
+---
+ID: CEM-ZPU1-020
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: b
+ZASADA: W Polsce ze środków publicznych (NFZ) pokrywa się tylko ok. 15% wydatków na leczenie stomatologiczne; resztę płacą pacjenci.
+WYJAŚNIENIE:
+Ze środków NFZ pokrywa się około **15%** wydatków na świadczenia stomatologiczne; około 85% stanowią prywatne wydatki pacjentów.
+
+Przyczyną jest ograniczony koszyk świadczeń gwarantowanych i niski udział stomatologii w planie finansowym NFZ (ok. 2%), przy dominacji praktyk prywatnych.
+PIVOT: c | 25% przecenia udział publiczny w stomatologii
+DLACZEGO-NIE:
+a: Około 5% to szacunek odsetka usług finansowanych przez państwo w niektórych wypowiedziach, nie udział w wydatkach.
+c: Około 25% przecenia publiczny udział; większość leczenia stomatologicznego Polacy finansują sami.
+d: Około 35% to wartość znacznie wyższa niż faktyczne finansowanie publiczne stomatologii.
+e: Połowa wydatków ze środków publicznych dotyczyłaby systemu z szerokim koszykiem stomatologicznym, czego w Polsce nie ma.
+PROJEKT:
+wiedza-ogólna: szacunki udziału NFZ w wydatkach na stomatologię (ok. 15–20%); brak jednoznacznego źródła pierwotnego
+pewność: 1
+spór-klucza: [siła: średnia] dane o prywatnych wydatkach stomatologicznych nie są w Polsce systematycznie zbierane (Br Dent J 2016); szacunki wahają się od ok. 5–7% usług (PTS) do ok. 20% wydatków — wybrano wartość najczęściej podawaną w opracowaniach.
+---
+ID: CEM-ZPU1-021
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: d
+ZASADA: W rozkładzie normalnym poniżej średniej minus 1 SD znajduje się ok. 16% obserwacji (68% mieści się w ±1 SD).
+WYJAŚNIENIE:
+49,5 kg to średnia minus jedno odchylenie standardowe (55 − 5,5). W rozkładzie normalnym w przedziale **±1 SD** mieści się ok. 68% obserwacji, więc poza nim 32%, po połowie z każdej strony — poniżej 49,5 kg jest ok. **16%** kobiet.
+
+Reguła 68–95–99,7 wynika z symetrii krzywej Gaussa.
+PIVOT: e | 32% to oba ogony łącznie, a pytanie dotyczy jednego
+DLACZEGO-NIE:
+a: Około 5% leży poza ±2 SD łącznie (2,5% w jednym ogonie), a tu granica to 1 SD.
+b: Wartość 10% nie odpowiada żadnej wielokrotności SD w regule 68–95–99,7.
+c: 15% to przybliżenie bez uzasadnienia; dokładny odsetek dla −1 SD to ok. 15,9%, czyli 16%.
+e: 32% to suma obu ogonów poza ±1 SD; poniżej średniej minus 1 SD leży tylko połowa.
+PROJEKT:
+wiedza-ogólna: reguła 68–95–99,7 rozkładu normalnego
+pewność: 3
+---
+ID: CEM-ZPU1-022
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: d
+ZASADA: Promocja zdrowia to proces umożliwiający ludziom zwiększenie kontroli nad zdrowiem i jego uwarunkowaniami (Karta Ottawska, Karta Bangkocka).
+WYJAŚNIENIE:
+Wg WHO promocja zdrowia to **proces umożliwiający** jednostkom i społecznościom **zwiększenie kontroli** nad własnym zdrowiem i czynnikami, które je warunkują (Karta Ottawska 1986, Karta Bangkocka 2005).
+
+Termin ukształtował się w latach 70.–80. XX w. (raport Lalonde’a 1974, Karta Ottawska 1986). Promocja zdrowia jest szersza od profilaktyki — wzmacnia potencjał zdrowia, a nie tylko zapobiega chorobom.
+PIVOT: e | oddziaływanie na zachowania grupy docelowej to edukacja/profilaktyka, nie definicja promocji
+DLACZEGO-NIE:
+a: Termin ukształtował się w latach 70. i 80. XX w. (Lalonde 1974, Karta Ottawska 1986), nie w latach 90.
+b: Promocja zdrowia nie jest synonimem profilaktyki; profilaktyka zapobiega chorobom, promocja wzmacnia zdrowie.
+c: Koncepcja ochrony zdrowia realizowana przez system instytucji i norm to polityka zdrowotna.
+e: Zmiana zachowań ryzykownych grupy docelowej to cel profilaktyki i edukacji, a nie definicja promocji zdrowia.
+PROJEKT:
+wiedza-ogólna: definicja promocji zdrowia WHO (Karta Ottawska 1986; Karta Bangkocka 2005: „process of enabling people to increase control over their health and its determinants”)
+pewność: 3
+---
+ID: CEM-ZPU1-023
+TEMAT: ZPU-04
+TYP: T-OCEN
+KLUCZ: e
+ZASADA: Profilaktyka stomatologiczna I i II fazy obejmuje edukację, badania przeglądowe, fluoryzację i wczesne wykrywanie chorób przyzębia.
+WYJAŚNIENIE: Profilaktyka pierwszej fazy zapobiega chorobie, a drugiej fazy wykrywa ją wcześnie i leczy — wszystkie pięć działań mieści się w tych fazach.
+STWIERDZENIA:
+1 | P | Promocja zdrowia jamy ustnej u ciężarnych i matek | Działanie pierwszej fazy: kształtuje nawyki matki i zapobiega wczesnej próchnicy u dziecka.
+2 | P | Badania przeglądowe ciężarnych z leczeniem | Wczesne wykrycie i leczenie zmian to profilaktyka drugiej fazy.
+3 | P | Edukacja dzieci i młodzieży o higienie i żywieniu | Kształtowanie nawyków higienicznych i żywieniowych to profilaktyka pierwszej fazy.
+4 | P | Badania jamy ustnej dzieci i fluorkowanie | Fluorki zapobiegają próchnicy (I faza), a systematyczne badania wykrywają ją wcześnie (II faza).
+5 | P | Edukacja o chorobach przyzębia i ich wczesne wykrywanie | Łączy zapobieganie (I faza) z wczesnym rozpoznaniem (II faza).
+PIVOT: 2 | leczenie wcześnie wykrytych zmian to wciąż profilaktyka II fazy
+PUŁAPKA: Udział zabiegów leczniczych nie wyklucza profilaktyki — wczesne wykrycie i leczenie to definicja profilaktyki drugiej fazy.
+PROJEKT:
+wiedza-ogólna: fazy profilaktyki w stomatologii (I faza — zapobieganie, II faza — wczesne wykrywanie i leczenie)
+pewność: 2
+---
+ID: CEM-ZPU1-024
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: b
+ZASADA: Ryzyko względne = ryzyko u eksponowanych / ryzyko u nieeksponowanych = [a/(a+b)] : [c/(c+d)].
+WYJAŚNIENIE:
+**Ryzyko względne** (RR) to iloraz częstości choroby u eksponowanych i nieeksponowanych: (100 : 1000) : (20 : 500) = 0,10 : 0,04 = **2,5**. Palacze mają 2,5-krotnie większe ryzyko chorób przyzębia.
+
+RR liczy się w badaniach prospektywnych (kohortowych), bo znane są całe grupy narażonych i nienarażonych, więc można wyznaczyć zapadalność.
+PIVOT: c | stosunek chorych do zdrowych to szansa, a nie ryzyko → iloraz szans
+DLACZEGO-NIE:
+a: 100 : 1000 to tylko ryzyko bezwzględne u palaczy, bez porównania z niepalącymi.
+c: Dzielenie chorych przez zdrowych daje szanse, więc całe wyrażenie to iloraz szans (OR), nie RR.
+d: To również iloraz szans zapisany inaczej (ad/bc), a nie ryzyko względne.
+e: Mianownikami są sumy kolumn, co nie odpowiada ryzyku w grupie eksponowanej ani nieeksponowanej.
+PROJEKT:
+wiedza-ogólna: wzór na ryzyko względne w tabeli 2×2
+pewność: 3
+---
+ID: CEM-ZPU1-025
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: e
+ZASADA: Współczynnik umieralności niemowląt na 1000 urodzeń żywych jest czułym wskaźnikiem stanu zdrowia oraz sytuacji sanitarnej i ekonomicznej.
+WYJAŚNIENIE:
+**Współczynnik umieralności niemowląt** (zgony dzieci przed 1. rokiem życia na 1000 urodzeń żywych) szybko reaguje na warunki życia: higienę, żywienie, dostęp do opieki okołoporodowej i poziom zamożności.
+
+Dlatego służy WHO i GUS do porównań stanu zdrowia i rozwoju społeczno-ekonomicznego między krajami i w czasie.
+PIVOT: d | śmiertelność dotyczy chorych, umieralność całej populacji niemowląt
+DLACZEGO-NIE:
+a: Zachorowalność opisuje częstość konkretnych chorób, nie syntetyczny obraz warunków sanitarnych i ekonomicznych.
+b: Chorobowość opisuje rozpowszechnienie choroby w danym momencie, nie warunki życia populacji.
+c: Śmiertelność to odsetek zgonów wśród chorych na daną chorobę, czyli miara ciężkości choroby.
+d: Śmiertelność dotyczy chorych; wskaźnikiem populacyjnym jest umieralność niemowląt na 1000 urodzeń żywych.
+PUŁAPKA: Śmiertelność (case fatality) i umieralność (mortality) to różne miary; w języku potocznym bywają mylone.
+PROJEKT:
+wiedza-ogólna: współczynnik umieralności niemowląt jako wskaźnik stanu zdrowia i rozwoju społeczno-ekonomicznego
+pewność: 3
+---
+ID: CEM-ZPU1-026
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Dystans społeczny przecina drogi szerzenia się zakażenia; izolacja i kwarantanna są odrębnymi środkami.
+WYJAŚNIENIE:
+Zachowanie odległości i ograniczenie kontaktów z osobami o nieznanym statusie działa na **drogi transmisji** — utrudnia przeniesienie kropelkowe i kontaktowe, nie zmieniając źródła ani odporności.
+
+Ustawa o chorobach zakaźnych grupuje działania przeciwepidemiczne wg ogniw łańcucha epidemicznego: źródło zakażenia, drogi szerzenia, osoby podatne.
+PIVOT: e | kwarantanna dotyczy osób narażonych, a dystans — całej populacji
+DLACZEGO-NIE:
+a: Unieszkodliwienie źródła wymaga leczenia lub izolacji chorych, a dystans dotyczy wszystkich osób.
+c: Uodpornienie osób wrażliwych zapewniają szczepienia lub przebycie zakażenia, nie dystans.
+d: Izolacja to odosobnienie chorych lub podejrzanych o zakażenie, a nie zasada dla ogółu.
+e: Kwarantanna to odosobnienie osób zdrowych narażonych na zakażenie, a nie zalecenie dla całej populacji.
+PROJEKT:
+dowód: [choroby_zakazne__2023 art. 1 pkt 1] „w celu unieszkodliwienia źródeł zakażenia, przecięcia dróg szerzenia się zakażeń i chorób zakaźnych oraz uodpornienia osób podatnych na zakażenie”
+pewność: 3
+treść: w trzonie „w latach 2019-2020” i „SARS-CoV” | propozycja: „w latach 2020–2022” oraz „SARS-CoV-2”
+---
+ID: CEM-ZPU1-027
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Dekontaminacja przecinająca drogi szerzenia zakażenia jest działaniem przeciwepidemicznym; nadzór i dochodzenie służą rozpoznaniu sytuacji.
+WYJAŚNIENIE:
+**Dekontaminacja** to proces niszczenia biologicznych czynników chorobotwórczych przez mycie, dezynfekcję i sterylizację. Podjęta w celu przecięcia dróg szerzenia się zakażenia jest **działaniem przeciwepidemicznym**.
+
+Dochodzenie epidemiologiczne i nadzór (indywidualny, ogólny) zbierają i analizują informacje o zakażeniach — nie unieszkodliwiają czynników chorobotwórczych.
+PIVOT: b | dochodzenie wykrywa źródło i mechanizm szerzenia, ale go nie przerywa
+DLACZEGO-NIE:
+b: Dochodzenie epidemiologiczne wykrywa zachorowania i ustala źródła oraz mechanizmy szerzenia, a nie niszczy drobnoustroje.
+c: Nadzór epidemiologiczny to obserwacja zakażonych i gromadzenie informacji, nie dekontaminacja.
+d: Nadzór indywidualny to obserwacja i badania konkretnej osoby zakażonej lub podejrzanej o zakażenie.
+e: Nadzór ogólny to systematyczne gromadzenie i analiza danych o zachorowaniach w populacji.
+PROJEKT:
+dowód: [choroby_zakazne__2023 art. 2 pkt 6] „dekontaminacja – proces niszczenia biologicznych czynników chorobotwórczych przez mycie, dezynfekcję i sterylizację”
+dowód: [choroby_zakazne__2023 art. 2 pkt 8] „dochodzenie epidemiologiczne – wykrywanie zachorowań, czynnika etiologicznego oraz określanie przyczyn, źródeł, rezerwuarów i mechanizmów szerzenia się choroby zakaźnej lub zakażenia”
+pewność: 3
+---
+ID: CEM-ZPU1-028
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: b
+ZASADA: Rak płuca jest w Polsce najczęstszą przyczyną zgonów nowotworowych u mężczyzn i u kobiet.
+WYJAŚNIENIE:
+**Rak płuca** jest w Polsce pierwszą przyczyną zgonów z powodu nowotworów złośliwych zarówno u mężczyzn, jak i u kobiet (ok. 1/5 wszystkich zgonów nowotworowych).
+
+Wynika to z dużej zachorowalności związanej z paleniem tytoniu i z późnego rozpoznawania, przy niskim odsetku 5-letnich przeżyć.
+PIVOT: a | rak jelita grubego to druga przyczyna zgonów nowotworowych
+DLACZEGO-NIE:
+a: Rak jelita grubego jest drugą, a nie pierwszą przyczyną zgonów nowotworowych w Polsce.
+c: Rak trzustki ma bardzo złe rokowanie, ale ze względu na mniejszą zachorowalność powoduje mniej zgonów niż rak płuca.
+d: Umieralność z powodu raka żołądka w Polsce od dekad maleje i jest wyraźnie niższa niż z powodu raka płuca.
+e: Rak nerki odpowiada za niewielki odsetek zgonów nowotworowych.
+PROJEKT:
+dowód-www: [https://pacjent.gov.pl/print/pdf/node/6473] „płuca – 13,7% zachorowań, najczęstsza przyczyna zgonów w wyniku nowotworu”
+pewność: 3
+---
+ID: CEM-ZPU1-029
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Koszty niewymierne to ból, cierpienie i straty psychiczne pacjenta; trudno je wycenić w pieniądzu.
+WYJAŚNIENIE:
+Straty fizyczne i psychiczne wynikające z bezzębia (ból, cierpienie, obniżenie jakości życia i samooceny) to **koszty niewymierne**.
+
+W analizie ekonomicznej wyróżnia się koszty bezpośrednie (medyczne i niemedyczne — zasoby zużyte na leczenie), pośrednie (utrata produktywności) i niewymierne, których nie da się wprost wyrazić w pieniądzu.
+PIVOT: c | koszty pośrednie to utrata produktywności, nie cierpienie
+DLACZEGO-NIE:
+a: Koszty niemedyczne to bezpośrednie wydatki poza leczeniem, np. dojazd i opieka, nie straty psychiczne.
+c: Koszty pośrednie to utracona produktywność wskutek choroby (absencja, przedwczesny zgon), nie cierpienie.
+d: Koszty bezpośrednie to zasoby zużyte na diagnostykę, leczenie i opiekę, nie ból i cierpienie.
+e: Koszty medyczne to wydatki na świadczenia zdrowotne, np. protezy, a nie straty psychiczne.
+PROJEKT:
+dowód-www: [https://pmc.ncbi.nlm.nih.gov/articles/PMC7856133/] „Intangible costs are a more conceptual cost compound trying to input a cost on pain, suffering”
+pewność: 3

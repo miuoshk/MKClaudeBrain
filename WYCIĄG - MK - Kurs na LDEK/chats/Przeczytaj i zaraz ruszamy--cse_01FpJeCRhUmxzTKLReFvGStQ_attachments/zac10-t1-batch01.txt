@@ -1,0 +1,364 @@
+ID: ZAC10-001
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Wskaż zestaw czynników, których jednoczesne, odpowiednio długotrwałe współwystępowanie warunkuje rozwój zmiany próchnicowej:
+
+A. obecność płytki nazębnej, podaż odpowiednich węglowodanów, obniżone wydzielanie śliny oraz odpowiednio długi czas współdziałania tych czynników
+B. obecność płytki nazębnej, podaż odpowiednich węglowodanów, podatność powierzchni zęba oraz wysoka aktywność enzymów proteolitycznych śliny
+C. niedobór fluoru w diecie, podaż odpowiednich węglowodanów, podatność powierzchni zęba oraz odpowiednio długi czas współdziałania tych czynników
+D. obecność płytki nazębnej, podaż odpowiednich węglowodanów, podatność powierzchni zęba oraz odpowiednio długi czas współdziałania tych czynników
+E. obecność płytki nazębnej, wysokie pH śliny, podatność powierzchni zęba oraz odpowiednio długi czas współdziałania tych czynników
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Rozwój zmiany próchnicowej wymaga jednoczesnego współdziałania czterech czynników: **obecności płytki nazębnej**, **podaży odpowiednich węglowodanów** (głównie sacharozy), **podatności powierzchni zęba** oraz odpowiednio **długiego czasu**, w którym te trzy czynniki współwystępują. Zastąpienie któregokolwiek z nich innym mechanizmem — obniżonym wydzielaniem śliny, aktywnością enzymów proteolitycznych, niedoborem fluoru czy wysokim pH śliny — nie oddaje istoty klasycznego mechanizmu kariogenezy. Brak choćby jednego z czterech oryginalnych elementów przerywa łańcuch prowadzący do demineralizacji szkliwa, dlatego próchnica rozwinie się tylko wtedy, gdy działają one łącznie.
+
+PROJEKT:
+encja: cztery klasyczne czynniki warunkujące rozwój próchnicy (płytka, węglowodany, podatność powierzchni, czas)
+dowód: [10.1] "rozwój zmiany próchnicowej warunkuje współwystępowanie następujących czynników: 1) obecność płytki nazębnej (dental plaque), 2) podaż odpowiednich węglowodanów (głównie sacharozy), 3) podatność (wrażliwość) powierzchni zęba,"
+A: mutacja=podmiana pozycji "podatność powierzchni zęba" na "obniżone wydzielanie śliny" | kotwica=obniżone wydzielanie śliny brzmi jak realny czynnik ryzyka próchnicy | granica=[10.1] "podatność (wrażliwość) powierzchni zęba" — to trzeci z czterech oryginalnych czynników, nie wydzielanie śliny
+B: mutacja=podmiana pozycji "czas" na "aktywność enzymów proteolitycznych śliny" | kotwica=enzymy proteolityczne śliny to realny element opisany w rozdziale o ślinie | granica=[10.1] "odpowiednio długi czas, w którym współwystępują trzy powyższe czynniki" — czwartym czynnikiem jest czas, nie aktywność enzymatyczna
+C: mutacja=podmiana pozycji "płytka nazębna" na "niedobór fluoru w diecie" | kotwica=niedobór fluoru brzmi jak wiarygodny czynnik ryzyka próchnicy | granica=[10.1] "obecność płytki nazębnej (dental plaque)" — to pierwszy z czterech czynników, fluor nie jest jednym z nich
+D: KLUCZ
+E: mutacja=podmiana pozycji "węglowodany" na "wysokie pH śliny" | kotwica=pH śliny jest realnym parametrem opisywanym w kontekście próchnicy | granica=[10.1] "podaż odpowiednich węglowodanów (głównie sacharozy)" — drugim czynnikiem są węglowodany, a wysokie pH działałoby wręcz ochronnie
+
+---
+
+ID: ZAC10-002
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym dwuetapowej teorii kwasowej próchnicy sformułowanej przez Millera w 1890 roku jest to, że:
+
+A. pierwszy i drugi etap teorii Millera to w istocie dwie nazwy tego samego zjawiska — bakteryjnego rozkładu substancji organicznych szkliwa
+B. pierwszym etapem miał być bakteryjny atak kwasów na powierzchnię szkliwa, określany jako demineralizacja
+C. drugim etapem było rozpuszczenie substancji organicznych szkliwa, określane jako proteoliza
+D. teoria Millera zakładała dwustopniowy przebieg próchnicy, w którym po etapie demineralizacji następował etap proteolizy
+E. eksperymentalne potwierdzenie niezbędności bakterii dla rozwoju próchnicy uzyskano dopiero znacznie później, w badaniach Orlando (1950) i Keyesa (1960)
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Teoria Millera z 1890 roku opisywała **dwa odrębne, następujące po sobie etapy** próchnicy: najpierw **bakteryjny atak kwasów** na szkliwo, czyli demineralizację, a dopiero potem **rozpuszczenie substancji organicznych**, czyli proteolizę. Traktowanie tych dwóch etapów jako dwóch nazw tego samego zjawiska jest błędne — demineralizacja i proteoliza to odmienne procesy chemiczne, dotyczące różnych składników szkliwa i zachodzące w innej kolejności. Dopiero kilkadziesiąt lat później, w eksperymentach na zwierzętach gnotobiotycznych, udowodniono, że obecność bakterii jest rzeczywiście niezbędna do powstania zmiany próchnicowej.
+
+PROJEKT:
+encja: dwuetapowa teoria kwasowa próchnicy Millera (1890)
+dowód: [10.1] "Już w 1890 roku Miller w swojej kwasowej teorii powstawania próchnicy postulował dwustopniowy jej przebieg. Pierwszym etapem miał być „bakteryjny atak kwasów na powierzchnię szkliwa”, czyli demineralizacja, a drugim – „rozpuszczenie substancji organicznych”, czyli proteoliza."
+A: KLUCZ (fałszywa tożsamość — nieprawidłowe, bo etapy są odrębne, nie tożsame)
+B: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis pierwszego etapu | granica=[10.1] "Pierwszym etapem miał być „bakteryjny atak kwasów na powierzchnię szkliwa”, czyli demineralizacja"
+C: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis drugiego etapu | granica=[10.1] "a drugim – „rozpuszczenie substancji organicznych”, czyli proteoliza"
+D: mutacja=brak, stwierdzenie prawdziwe | kotwica=poprawnie oddaje kolejność dwóch etapów | granica=[10.1] "postulował dwustopniowy jej przebieg. Pierwszym etapem miał być... a drugim..."
+E: mutacja=brak, stwierdzenie prawdziwe | kotwica=poprawnie oddaje chronologię potwierdzenia eksperymentalnego | granica=[10.1] "Jednak dopiero znacznie później (Orlando, 1950, Keyes, 1960) w eksperymentach na zwierzętach udowodniono, że obecność bakterii jest niezbędna do powstania zmiany próchnicowej."
+
+---
+
+ID: ZAC10-003
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących dowodów na bakteryjną i zakaźną etiologię próchnicy:
+
+1) U gryzoni z jałową (germ-free) jamą ustną, karmionych dietą próchnicotwórczą, nie stwierdzono rozwoju próchnicy.
+2) Eksperymenty Millera z 1890 roku, przeprowadzone na zwierzętach gnotobiotycznych, jako pierwsze udowodniły bakteryjną etiologię próchnicy.
+3) Zwierzęta z uprzednio jałową jamą ustną, zakażone znanymi szczepami streptokoków, nie przenosiły podatności na próchnicę na zwierzęta niezakażone.
+4) U małp wolnych od próchnicy, zakażonych bakteriami pobranymi z ludzkich ubytków próchnicowych i karmionych dietą wysokosacharozową, wykazano rozwój próchnicy oraz przenoszenie bakterii z matki na potomstwo przez kontakt oralny.
+5) Za główne bakterie próchnicotwórcze uznaje się obecnie wyłącznie promieniowce z rodzaju Actinomyces.
+
+A. 1 i 4
+B. tylko 4
+C. wszystkie wymienione
+D. 3 i 4
+E. 1 i 2
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Dowodem na bakteryjną etiologię próchnicy były eksperymenty na **gryzoniach z jałową jamą ustną**, karmionych dietą próchnicotwórczą — u tych zwierząt próchnica **nie rozwinęła się**, mimo obecności kariogennej diety. Dowodem na **zakaźny charakter** choroby był z kolei eksperyment na małpach: zakażenie bakteriami z ludzkich ubytków próchnicowych, przy diecie wysokosacharozowej, wywołało próchnicę oraz przeniesienie bakterii z matki na potomstwo. Nieprawdą jest natomiast, że to Miller w 1890 roku jako pierwszy udowodnił to eksperymentalnie na zwierzętach gnotobiotycznych — jego teoria była koncepcją in vitro, a dowód eksperymentalny na zwierzętach uzyskano dopiero dekady później. Fałszywe jest też twierdzenie, że zakażone zwierzęta nie przenosiły podatności na inne osobniki — przenosiły ją, co właśnie potwierdziło zakaźny charakter choroby, oraz że jedynymi uznanymi bakteriami próchnicotwórczymi są wyłącznie promieniowce Actinomyces — głównymi bakteriami próchnicotwórczymi są S. mutans i pałeczki kwasu mlekowego.
+
+PROJEKT:
+encja: eksperymentalne dowody na bakteryjną i zakaźną etiologię próchnicy
+dowód: [10.1] "U gryzoni z jałową jamą ustną karmionych dietą próchnicotwórczą nie wykazano próchnicy. Natomiast próchnica pojawiła się u zwierząt z jamą ustną zainfekowaną bakteriami."
+prawda: 1, 4
+fałsz: 2 — [10.1] "dopiero znacznie później (Orlando, 1950, Keyes, 1960) w eksperymentach na zwierzętach udowodniono, że obecność bakterii jest niezbędna do powstania zmiany próchnicowej"; 3 — [10.1] "zwierzęta z uprzednio jałową jamą ustną zakażone znanymi szczepami streptokoków zainfekowały niezakażone zwierzęta, które stały się podatne na próchnicę"; 5 — [10.1] "Obecnie za bakterie próchnicotwórcze uważa się paciorkowce zmienne (Streptococcus mutans) i pałeczki kwasu mlekowego (Lactobacillus acidophilus)"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1 | kotwica=stwierdzenie 4 samo w sobie jest prawdziwe | granica=stwierdzenie 1 jest również prawdziwe, więc pominięcie go zaniża wynik
+C: mutacja=dodanie pozycji 2, 3, 5 | kotwica=wszystkie trzy dodatkowe stwierdzenia dotyczą tego samego wątku eksperymentalnego | granica=stwierdzenia 2, 3 i 5 są fałszywe co do treści
+D: mutacja=podmiana pozycji 1 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie przez podobieństwo do prawdziwego eksperymentu | granica=[10.1] "zakażone niezakażone zwierzęta... stały się podatne na próchnicę" — zakażenie WYWOŁAŁO podatność, więc stwierdzenie 3 jest fałszywe
+E: mutacja=podmiana pozycji 4 na 2 | kotwica=stwierdzenie 2 brzmi wiarygodnie, bo poprawnie przywołuje nazwisko Millera i rok 1890 | granica=[10.1] "Już w 1890 roku Miller w swojej kwasowej teorii powstawania próchnicy postulował" — to była teoria in vitro, nie eksperyment na zwierzętach gnotobiotycznych
+długości opcji: [3, 2, 5, 3, 3]
+
+---
+
+ID: ZAC10-004
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Zależność między czasem spadku pH płytki nazębnej poniżej 5 a czasem powrotu pH do wartości wyjściowej po ekspozycji na węglowodany polega na tym, że:
+
+A. spadek pH następuje wolno, w ciągu 30–60 minut, natomiast powrót do wartości wyjściowej jest szybki i trwa ok. 5 minut
+B. oba procesy — spadek i powrót pH — przebiegają w zbliżonym tempie, trwając po ok. 5 minut każdy
+C. spadek pH zależy wyłącznie od higieny jamy ustnej, a powrót do wartości wyjściowej wyłącznie od rodzaju spożywanego pokarmu
+D. oba procesy trwają jednakowo długo, po ok. 30–60 minut każdy
+E. spadek pH następuje szybko, w ciągu ok. 5 minut, natomiast powrót do wartości wyjściowej jest wyraźnie wolniejszy i trwa 30–60 minut
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Po ekspozycji płytki na węglowodany pH spada **szybko**, poniżej wartości 5, w ciągu zaledwie **ok. 5 minut** — to efekt gwałtownej fermentacji bakteryjnej. Powrót do wartości wyjściowej (ok. 7) jest natomiast wyraźnie **wolniejszy** i trwa **30–60 minut**, ponieważ wymaga rozcieńczenia i zneutralizowania nagromadzonych kwasów przez ślinę. Odwrócenie tej zależności, zrównanie obu czasów, czy sprowadzenie ich wyłącznie do higieny lub rodzaju pokarmu, nie oddaje rzeczywistej dynamiki opisanej krzywą Stephana.
+
+PROJEKT:
+encja: dynamika zmian pH płytki nazębnej po ekspozycji na węglowodany (krzywa Stephana)
+dowód: [10.1] "tworząc kwasy, które powodują spadek pH poniżej 5 w ciągu ok. 5 minut. Zakwaszenie płytki utrzymuje się przez pewien czas (30–60 minut), zanim powróci do normalnych wartości, ok. 7."
+A: mutacja=kierunek, odwrócenie szybkości obu procesów | kotwica=liczby 5 i 30–60 minut pochodzą z materiału | granica=[10.1] "spadek pH poniżej 5 w ciągu ok. 5 minut" — to spadek jest szybki, nie powrót
+B: mutacja=kierunek, zrównanie czasów na wartości szybkiej | kotwica=5 minut to realna wartość z materiału | granica=[10.1] "Zakwaszenie płytki utrzymuje się przez pewien czas (30–60 minut)" — powrót trwa dłużej niż spadek, nie tyle samo
+C: mutacja=kryterium, fałszywe uzależnienie od niepowiązanych czynników | kotwica=higiena i dieta to realne czynniki modyfikujące próchnicę | granica=[10.1] opisuje czasy jako właściwość samego procesu chemicznego, nie funkcję wyłącznie higieny czy rodzaju pokarmu
+D: mutacja=kierunek, zrównanie czasów na wartości wolnej | kotwica=30–60 minut to realna wartość z materiału | granica=[10.1] "spadek pH poniżej 5 w ciągu ok. 5 minut" — spadek jest wyraźnie krótszy niż 30–60 minut
+E: KLUCZ
+
+---
+
+ID: ZAC10-005
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Dwuletnie dziecko zgłasza się z rodzicami na wizytę kontrolną; wyrzynanie pierwszych zębów mlecznych zakończyło się niedawno. Okresem szczególnie intensywnej kolonizacji jamy ustnej bakteriami próchnicotwórczymi, w którym znajduje się obecnie to dziecko, jest:
+
+A. pierwsze „okno infekcyjności”, obejmujące okres między 16. a 31. miesiącem życia, w którym przeciętnie dochodzi do kolonizacji w 26. miesiącu życia
+B. drugie „okno infekcyjności”, przypadające na okres wymiany uzębienia między 6. a 12. rokiem życia
+C. jedyne opisane „okno infekcyjności”, trwające nieprzerwanie od urodzenia aż do zakończenia wyrzynania zębów stałych
+D. okres, w którym intensywność kolonizacji jamy ustnej jest najniższa w całym życiu dziecka
+E. okres poprzedzający pierwsze „okno infekcyjności”, w którym jama ustna pozostaje wolna od jakiejkolwiek kolonizacji bakteryjnej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Dwuletnie dziecko po niedawnym wyrznięciu pierwszych zębów mlecznych znajduje się w **pierwszym „oknie infekcyjności”**, obejmującym okres między **16. a 31. miesiącem życia**, z przeciętnym szczytem kolonizacji w **26. miesiącu**. Drugie okno dotyczy zupełnie innego etapu — wymiany uzębienia między 6. a 12. rokiem życia, więc nie pasuje do opisanego wieku. Opisywane są dokładnie dwa, a nie jedno ciągłe okno, a intensywność kolonizacji w tym okresie jest wysoka, a nie najniższa czy zerowa.
+
+PROJEKT:
+encja: pierwsze „okno infekcyjności” kolonizacji bakteryjnej jamy ustnej
+dowód: [10.2] "Pierwsze „okno” obejmuje okres wyrzynania się pierwszych zębów mlecznych, tj. okres między 16. a 31. miesiącem życia (przeciętnie następuje ono w 26. miesiącu życia) (first window of infectivity)"
+A: KLUCZ
+B: mutacja=granica, podmiana pierwszego okna na drugie | kotwica=drugie okno to realny, opisany w materiale fakt | granica=[10.2] "drugie – okres wymiany uzębienia, która najczęściej następuje między 6. a 12. rokiem życia" — to dotyczy dzieci starszych, nie dwulatka
+C: mutacja=kryterium, fałszywe scalenie dwóch okien w jedno ciągłe | kotwica=oba okna rzeczywiście dotyczą kolonizacji bakteryjnej | granica=[10.2] materiał opisuje dwa odrębne okna, rozdzielone okresem względnej stabilności, nie jedno ciągłe
+D: mutacja=kierunek, odwrócenie intensywności kolonizacji | kotwica=intensywność kolonizacji rzeczywiście się zmienia w czasie | granica=[10.2] "w dwóch okresach życia występuje szczególnie intensywna kolonizacja jamy ustnej" — to okresy najwyższej, nie najniższej intensywności
+E: mutacja=granica, przesunięcie w czasie przed okno zamiast w jego trakcie | kotwica=kolonizacja rzeczywiście zaczyna się przed wyrznięciem zębów | granica=[10.2] "Drobnoustroje rozpoczynają kolonizację jamy ustnej dziecka już podczas porodu" — jama ustna nie jest wolna od kolonizacji bakteryjnej na żadnym etapie
+
+---
+
+ID: ZAC10-006
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zewnątrzkomórkowe polisacharydy syntetyzowane przez bakterie próchnicotwórcze z cukrów dietetycznych sprzyjają rozwojowi próchnicy, ponieważ:
+
+A. rozpuszczają się natychmiast w ślinie, uwalniając duże ilości jonów wapnia bezpośrednio do szkliwa
+B. hamują wzrost bakterii kwasotwórczych, zmniejszając tym samym produkcję kwasów w płytce nazębnej
+C. obniżają lepkość płytki nazębnej, ułatwiając jej mechaniczne usuwanie podczas szczotkowania
+D. wiążą jony fluorkowe i wapniowe uwolnione z odwapnionego szkliwa, przekształcając je w nierozpuszczalny fluorek wapnia odkładający się trwale w głębi zmiany próchnicowej, co przyspiesza remineralizację uszkodzonych pryzmatów
+E. nadają matrycy płytki żelową konsystencję, sprzyjając zlepianiu się bakterii i ich przyleganiu do zęba, a pogrubiając matrycę — chronią wytwarzane w niej kwasy przed rozcieńczającym i neutralizującym działaniem śliny
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Zewnątrzkomórkowe polisacharydy, będące głównie polimerami glukozy, nadają matrycy płytki **żelową konsystencję**, co sprzyja **zlepianiu się bakterii** i ich przyleganiu do powierzchni zęba. Dodatkowo, przez pogrubianie matrycy płytki, **chronią wytwarzane w niej kwasy** przed rozcieńczającym i neutralizującym działaniem śliny, wydłużając czas ich kontaktu ze szkliwem. Nie chodzi tu o rozpuszczanie się w ślinie, hamowanie bakterii kwasotwórczych, obniżanie lepkości płytki ani o wiązanie fluoru w formie fluorku wapnia — te mechanizmy albo są sprzeczne z opisanym działaniem, albo w ogóle nie dotyczą polisacharydów zewnątrzkomórkowych.
+
+PROJEKT:
+encja: rola zewnątrzkomórkowych polisacharydów bakteryjnych w rozwoju próchnicy
+dowód: [10.1] "Te polisacharydy, będące głównie polimerami glukozy, nadają matrycy płytki żelową konsystencję, a przez to sprzyjają zlepianiu się bakterii i ich przyleganiu do zęba. Ponadto, przez pogrubianie matrycy płytki, chronią kwasy powstające w płytce przed rozcieńczającym i neutralizującym działaniem śliny."
+A: mutacja=kierunek, fałszywy mechanizm uwalniania wapnia do szkliwa | kotwica=jony wapnia i szkliwo to realne elementy tematyczne rozdziału | granica=[10.1] materiał nie opisuje rozpuszczania polisacharydów w ślinie ani uwalniania wapnia do szkliwa jako ich funkcji
+B: mutacja=kierunek, odwrócenie efektu na hamowanie zamiast sprzyjania | kotwica=hamowanie bakterii kwasotwórczych brzmi jak zjawisko ochronne opisywane gdzie indziej w materiale | granica=[10.1] polisacharydy sprzyjają adherencji i namnażaniu bakterii, a nie hamują ich wzrost
+C: mutacja=kierunek, odwrócenie wpływu na lepkość płytki | kotwica=lepkość płytki to realna cecha opisana w materiale | granica=[10.1] "nadają matrycy płytki żelową konsystencję" — to zwiększa, a nie obniża lepkość i utrudnia usuwanie płytki
+D: mutacja=fabrykacja, wiarygodnie brzmiący, ale nieopisany mechanizm z fluorkiem wapnia (długa pułapka) | kotwica=fluorek wapnia i remineralizacja to realne pojęcia z dalszej części rozdziału o fluorze | granica=[10.1] fragment o polisacharydach zewnątrzkomórkowych nie wspomina o wiązaniu fluoru ani o fluorku wapnia — to mechanizm z zupełnie innej części materiału
+E: KLUCZ
+
+---
+
+ID: ZAC10-007
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Dotychczas bezzębna pacjentka otrzymuje protezę całkowitą górną i dolną. Zgodnie z opisanym mechanizmem kolonizacji jamy ustnej, użytkowanie protezy spowoduje przede wszystkim:
+
+A. całkowite i trwałe wyeliminowanie Streptococcus mutans z jamy ustnej, niezależnie od dalszego użytkowania protezy
+B. ponowny wzrost liczby bakterii preferujących twarde powierzchnie, takich jak Streptococcus mutans, które wcześniej ustąpiły miejsca innym gatunkom po utracie wszystkich zębów
+C. brak jakiegokolwiek wpływu na skład flory bakteryjnej jamy ustnej, ponieważ akrylowa powierzchnia protezy nie nadaje się do kolonizacji
+D. zwiększenie złożoności flory bakteryjnej wyłącznie w obrębie błony śluzowej podniebienia, bez wpływu na powierzchnię samej protezy, ze względu na stały kontakt śliny z tkankami miękkimi i utrzymującą się fizjologiczną wymianę złuszczonych komórek nabłonkowych
+E. przyspieszoną kolonizację przez gatunki pionierskie, takie jak S. mitis i S. oralis, charakterystyczne dla pierwszych tygodni życia niemowlęcia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Utrata wszystkich zębów prowadzi do zaniku bakterii preferujących twarde podłoże, np. **S. mutans**, ponieważ tracą one swoją preferowaną powierzchnię — zęby. Używanie protezy **na nowo dostarcza twardej powierzchni** do kolonizacji, co sprzyja **ponownemu wzrostowi** tej grupy bakterii. Nie dochodzi więc do trwałej eliminacji S. mutans ani do braku wpływu na florę — proteza jest realną powierzchnią kolonizowaną przez bakterie, w przeciwieństwie do błony śluzowej, która stale się odnawia. Gatunki pionierskie typowe dla niemowlęctwa nie mają związku z tą sytuacją kliniczną.
+
+PROJEKT:
+encja: wpływ użytkowania protezy na skład flory bakteryjnej jamy ustnej
+dowód: [10.2] "Utrata wszystkich zębów przyczynia się do zmniejszenia złożoności flory bakteryjnej jamy ustnej, m.in. zanika S. mutans, który do swego wzrostu preferuje twarde podłoże – powierzchnie zębów. (...) Z kolei używanie protez sprzyja na nowo wzrostowi bakterii preferujących twarde powierzchnie."
+A: mutacja=kierunek, fałszywa trwała eliminacja zamiast ponownego wzrostu | kotwica=zanik S. mutans po utracie zębów jest realnym faktem z materiału | granica=[10.2] "używanie protez sprzyja na nowo wzrostowi bakterii preferujących twarde powierzchnie" — proteza odwraca zanik, a nie utrwala go
+C: mutacja=kryterium, fałszywe zaprzeczenie kolonizowalności protezy | kotwica=akryl protezy jako powierzchnia sztuczna brzmi wiarygodnie jako niekolonizowalna | granica=[10.2] proteza pełni funkcję twardej powierzchni analogiczną do zęba, więc jest zasiedlana przez bakterie preferujące twarde podłoże
+D: mutacja=fabrykacja, wiarygodnie brzmiące ograniczenie efektu do błony śluzowej (długa pułapka) | kotwica=odnawianie błony śluzowej to realny fakt z materiału | granica=[10.2] to właśnie stała odnowa błony śluzowej czyni ją gorszym siedliskiem — efekt protezy dotyczy jej własnej twardej powierzchni, nie podniebienia
+E: mutacja=granica, podmiana etapu życia z dorosłego na niemowlęcy | kotwica=S. mitis i S. oralis to realne gatunki pionierskie opisane w materiale | granica=[10.2] gatunki pionierskie kolonizują jamę ustną w pierwszych tygodniach życia niemowlęcia, nie po założeniu protezy u dorosłego pacjenta
+
+---
+
+ID: ZAC10-008
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która z poniższych ocen zależności między błoną śluzową a powierzchnią zęba jako miejscami kolonizacji bakteryjnej jest prawidłowa?
+
+A. Błona śluzowa stanowi lepszą powierzchnię do kolonizacji niż zęby, ponieważ to powierzchnie zębów podlegają stałemu złuszczaniu i odnowie komórek
+B. Obie powierzchnie — błona śluzowa i zęby — są kolonizowane w identycznym stopniu, niezależnie od stałości czy odnawialności powierzchni
+C. Zęby stanowią lepszą powierzchnię do kolonizacji niż błona śluzowa, ponieważ błona śluzowa jest stale odnawiana wskutek złuszczania skolonizowanych komórek nabłonkowych
+D. Błona śluzowa i zęby są kolonizowane wyłącznie przez identyczne gatunki bakterii pionierskich, niezależnie od wieku pacjenta i etapu wyrzynania zębów
+E. Zęby są gorszą powierzchnią do kolonizacji niż błona śluzowa z powodu stałego mechanicznego oczyszczania podczas żucia, obejmującego również powierzchnie styczne i bruzdy
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Zęby stanowią lepszą powierzchnię do kolonizacji** niż błona śluzowa, ponieważ błona śluzowa jest **stale odnawiana** — złuszczone, skolonizowane komórki nabłonkowe są sukcesywnie usuwane, co utrudnia trwałe osiedlenie bakterii. Odwrócenie tej zależności jest błędne — to zęby, a nie błona śluzowa, podlegają odnowie w tym kontekście. Fałszywe jest też twierdzenie o identycznym stopniu kolonizacji obu powierzchni czy o wyłącznie identycznych gatunkach pionierskich niezależnie od wieku. Nieprawdą jest wreszcie, że zęby są gorszą powierzchnią z powodu żucia — powierzchnie styczne i bruzdy właśnie dzięki żuciu pozostają niezakłócone i sprzyjają akumulacji bakterii.
+
+PROJEKT:
+encja: porównanie błony śluzowej i powierzchni zęba jako miejsc kolonizacji bakteryjnej
+dowód: [10.2] "Zęby są lepszą powierzchnią dla kolonizacji i wzrostu bakterii niż błona śluzowej, która jest stale odnawiana po złuszczaniu skolonizowanych komórek nabłonkowych."
+A: mutacja=kierunek, odwrócenie relacji lepszej powierzchni | kotwica=złuszczanie i odnowa komórek to realny mechanizm opisany w materiale | granica=[10.2] to błona śluzowa, nie zęby, podlega złuszczaniu i odnowie komórek nabłonkowych
+B: mutacja=kryterium, fałszywe zaprzeczenie różnicy między powierzchniami | kotwica=obie powierzchnie są realnie wymienione jako miejsca kolonizacji | granica=[10.2] materiał wprost różnicuje obie powierzchnie pod względem podatności na kolonizację
+C: KLUCZ
+D: mutacja=fabrykacja, wiarygodnie brzmiące uogólnienie o identycznych gatunkach pionierskich (długa pułapka) | kotwica=gatunki pionierskie to realny element materiału | granica=[10.2] wyrznięcie zębów dostarcza nowego typu powierzchni zasiedlanej przez inne bakterie niż pionierskie gatunki błony śluzowej
+E: mutacja=kierunek, fałszywe uzasadnienie przez mechanizm żucia | kotwica=powierzchnie styczne, bruzdy i żucie to realne elementy z materiału | granica=[10.2] "powierzchnie styczne i bruzdy zębów umożliwiają akumulację bakterii niezakłóconą czynnością żucia" — żucie NIE zakłóca kolonizacji tych miejsc, więc nie czyni zębów gorszą powierzchnią
+
+---
+
+ID: ZAC10-009
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kolonizacji bakteryjnej jamy ustnej dziecka:
+
+1) Najwcześniej, w pierwszych tygodniach życia, z jamy ustnej dziecka izoluje się S. mitis, S. oralis i S. salivarius, określane jako gatunki pionierskie.
+2) Bezpośrednim źródłem bakterii kolonizujących jamę ustną dziecka jest głównie jego matka.
+3) W ciągu kilku kolejnych miesięcy życia flora bakteryjna dziecka staje się bardziej złożona wraz z pojawieniem się bakterii beztlenowych, takich jak Veillonella spp.
+4) Wyrznięcie pierwszych zębów mlecznych nie wpływa na skład flory bakteryjnej jamy ustnej, ponieważ nowe powierzchnie zęba są kolonizowane przez te same gatunki, które wcześniej zasiedlały błonę śluzową.
+5) Względna stabilność flory bakteryjnej jamy ustnej zostaje osiągnięta już w pierwszych tygodniach życia niemowlęcia.
+
+A. 1, 3 i 4
+B. 3 i 4
+C. tylko 1
+D. 1, 2 i 3
+E. 1, 2 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W pierwszych tygodniach życia jamę ustną dziecka kolonizują **gatunki pionierskie** — S. mitis, S. oralis i S. salivarius, których bezpośrednim źródłem jest głównie **matka**. W kolejnych miesiącach flora staje się bardziej złożona wraz z pojawieniem się bakterii **beztlenowych**, takich jak Veillonella spp. Nieprawdą jest natomiast, że wyrznięcie pierwszych zębów mlecznych nie zmienia składu flory — dostarcza ono nowego typu powierzchni, zasiedlanej zwłaszcza przez bakterie adherujące do zęba, takie jak S. mutans, różne od pionierskich gatunków błony śluzowej. Fałszywe jest też twierdzenie o osiągnięciu względnej stabilności już w pierwszych tygodniach życia — stabilność ta pojawia się dopiero u młodych osób dorosłych.
+
+PROJEKT:
+encja: etapy kolonizacji bakteryjnej jamy ustnej dziecka
+dowód: [10.2] "Najwcześniej, bo w pierwszych tygodniach życia, wyizolowano z jamy ustnej dziecka S. mitis, S. oralis i S. salivarius (gatunki pionierskie). Bezpośrednim źródłem tych bakterii jest otoczenie dziecka, głównie matka"
+prawda: 1, 2, 3
+fałsz: 4 — [10.2] "Wyrznięcie zębów dostarcza nowego typu powierzchni do zasiedlania, zwłaszcza dla bakterii adherujących do powierzchni zęba – S. mutans, S. sobrinus, S. sanguis i Actinomyces oraz innych bakterii beztlenowych"; 5 — [10.2] "Z czasem flora bakteryjna staje się bardziej złożona. Względną stabilność osiąga u młodych osób dorosłych."
+A: mutacja=podmiana pozycji 2 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo poprawnie opisuje wyrznięcie zębów jako fakt | granica=[10.2] wyrznięcie zębów WPROWADZA nowy typ powierzchni i nowe gatunki, więc stwierdzenie 4 jest fałszywe
+B: mutacja=podmiana pozycji 1, 2 na 4 | kotwica=stwierdzenia 3 i 4 dotyczą kolejnych etapów rozwoju flory | granica=stwierdzenie 4 jest fałszywe, więc kombinacja 3 i 4 nie może być poprawna
+C: mutacja=usunięcie pozycji 2, 3 | kotwica=stwierdzenie 1 samo w sobie jest prawdziwe | granica=stwierdzenia 2 i 3 są również prawdziwe, więc ograniczenie do samego 1 zaniża wynik
+D: KLUCZ
+E: mutacja=podmiana pozycji 3 na 5 | kotwica=stwierdzenie 5 brzmi wiarygodnie, bo poprawnie przywołuje pojęcie stabilności flory | granica=[10.2] stabilność flory osiągana jest u młodych dorosłych, nie w pierwszych tygodniach życia
+długości opcji: [3, 2, 3, 3, 3]
+
+---
+
+ID: ZAC10-010
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących związku Streptococcus mutans z próchnicą zębów:
+
+1) U dzieci z bardzo wysoką intensywnością próchnicy (PUW = 8,9) Streptococcus mutans wyhodowano z płytki nazębnej w 80% przypadków.
+2) U dzieci z bardzo niską intensywnością próchnicy (PUW = 0,4) Streptococcus mutans wyhodowano w około 20% przypadków.
+3) Streptococcus mutans jest jedyną bakterią, jaką kiedykolwiek wyhodowano z płytki nazębnej u ludzi.
+4) Zdolność bakterii próchnicotwórczych do wytwarzania kwasu mlekowego nie ma związku z ich zdolnością do bytowania w środowisku o niskim pH.
+5) U osób z wrodzoną nietolerancją fruktozy (fruktozemią), które przez całe życie nie spożywają produktów zawierających sacharozę, Streptococcus mutans z zasady nie występuje w płytce nazębnej.
+
+A. 1, 3, 4 i 5
+B. 1 i 5
+C. 1 i 2
+D. tylko 5
+E. 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Korelacja między obecnością **S. mutans** a nasileniem próchnicy jest dobrze udokumentowana: przy bardzo wysokiej intensywności próchnicy (PUW = 8,9) bakterię tę wyhodowano w **80% przypadków**, natomiast u osób z **wrodzoną nietolerancją fruktozy**, niespożywających sacharozy przez całe życie, S. mutans **z zasady nie występuje**. Nieprawdą jest, że przy bardzo niskiej intensywności próchnicy (PUW = 0,4) bakterię tę wyhodowano w 20% przypadków — w tej grupie nie wyhodowano jej wcale, a 20% dotyczyło grupy o średniej intensywności. Fałszywe jest też twierdzenie, że S. mutans to jedyna bakteria hodowana z płytki nazębnej, oraz że zdolność do wytwarzania kwasów nie wiąże się ze zdolnością do przeżycia w niskim pH — te dwie cechy są ze sobą ściśle powiązane u bakterii kwasotwórczych i kwasoodpornych.
+
+PROJEKT:
+encja: związek Streptococcus mutans z intensywnością próchnicy
+dowód: [10.1] "U dzieci z bardzo wysoką intensywnością próchnicy (PUW = 8,9) Streptococcus mutans wyhodowano w 80% przypadków, u dzieci ze średnią intensywnością (PUW = 3,9) tylko w 20%, a u dzieci z bardzo niską intensywnością (PUW = 0,4) nie wyhodowano go wcale."
+prawda: 1, 5
+fałsz: 2 — [10.1] "u dzieci z bardzo niską intensywnością (PUW = 0,4) nie wyhodowano go wcale"; 3 — [10.1] materiał opisuje wiele innych bakterii (Lactobacillus, Actinomyces, paciorkowce), więc S. mutans nie jest jedyną hodowaną bakterią; 4 — [10.1] "ponieważ szybko produkują kwasy z ulegających fermentacji węglowodanów (są kwasotwórcze), mogą bytować w zakwaszonym środowisku (są kwasoodporne)"
+A: mutacja=dodanie pozycji 3, 4 | kotwica=oba dodatkowe stwierdzenia dotyczą realnych cech bakterii próchnicotwórczych | granica=stwierdzenia 3 i 4 są fałszywe co do treści
+B: KLUCZ
+C: mutacja=podmiana pozycji 5 na 2 | kotwica=stwierdzenie 2 brzmi wiarygodnie, bo poprawnie przywołuje wartość PUW = 0,4 | granica=[10.1] "u dzieci z bardzo niską intensywnością (PUW = 0,4) nie wyhodowano go wcale" — to 0%, nie 20%
+D: mutacja=usunięcie pozycji 1 | kotwica=stwierdzenie 5 samo w sobie jest prawdziwe | granica=stwierdzenie 1 jest również prawdziwe, więc ograniczenie do samego 5 zaniża wynik
+E: mutacja=podmiana pozycji 1 na 3 | kotwica=stwierdzenie 3 brzmi jak uogólnienie prawdziwego faktu o znaczeniu S. mutans | granica=[10.1] materiał wymienia też Lactobacillus i Actinomyces jako hodowane bakterie próchnicotwórcze, więc S. mutans nie jest jedyną
+długości opcji: [4, 2, 2, 1, 2]
+
+---
+
+ID: ZAC10-011
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kolonizacji i adaptacji bakterii jamy ustnej:
+
+1) Adhezja bakterii do powierzchni jamy ustnej zachodzi wyłącznie dzięki mechanizmom immunologicznym gospodarza, bez udziału sił fizykochemicznych.
+2) Genetyczne zróżnicowanie w obrębie populacji bakterii nie ma znaczenia dla przeżycia poszczególnych szczepów w zmieniającym się środowisku jamy ustnej.
+3) Do istotnych aspektów interakcji, wzrostu i przeżycia bakterii w środowisku jamy ustnej należy zdolność do wytwarzania lepiej przystosowanych mutantów.
+4) Streptococcus mutans adaptuje się do środowisk o wysokich stężeniach fluoru, podczas gdy inne paciorkowce przystosowują się do środowiska kwaśnego.
+5) Drugie „okno infekcyjności”, związane z okresem wymiany uzębienia, przypada najczęściej między 6. a 12. rokiem życia.
+
+A. 3 i 4
+B. 2 i 4
+C. 3 i 5
+D. tylko 3
+E. 1, 3 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Do istotnych aspektów przeżycia bakterii w jamie ustnej należy zdolność do **wytwarzania lepiej przystosowanych mutantów**, a drugie „okno infekcyjności”, związane z wymianą uzębienia, przypada najczęściej między **6. a 12. rokiem życia**. Nieprawdą jest, że adhezja bakterii zachodzi wyłącznie dzięki mechanizmom immunologicznym — kluczową rolę odgrywają siły fizykochemiczne, takie jak siły van der Waalsa i siły elektrostatyczne. Fałszywe jest też, że genetyczne zróżnicowanie populacji bakterii nie ma znaczenia dla przeżycia — jest wręcz jednym z istotnych czynników adaptacyjnych. Odwrócona jest wreszcie zależność między S. mutans a fluorem: to S. mutans przystosowuje się do środowiska **kwaśnego**, a inne paciorkowce adaptują się do wysokich stężeń **fluoru**.
+
+PROJEKT:
+encja: mechanizmy adaptacji i kolonizacji bakterii jamy ustnej
+dowód: [10.2] "Istotnymi aspektami interakcji, wzrostu i przeżycia w środowisku są: 1) zdolność adaptacji do zmian środowiskowych, 2) genetyczne zróżnicowanie w obrębie populacji bakterii zapewniające przeżycie niektórym szczepom oraz 3) wytwarzanie lepiej przystosowanych mutantów."
+prawda: 3, 5
+fałsz: 1 — [10.2] "następnym etapem kolonizacji jest adhezja (dzięki procesom fizykochemicznym, takim jak siły van der Waalsa i siły elektrostatyczne)"; 2 — [10.2] "genetyczne zróżnicowanie w obrębie populacji bakterii zapewniające przeżycie niektórym szczepom"; 4 — [10.2] "S. mutans przystosowuje się do kwaśnego środowiska, co powoduje zmniejszenie liczby lub eliminację innych paciorkowców, a inne streptokoki adaptują się do wysokich stężeń fluoru"
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo poprawnie przywołuje S. mutans i fluor jako powiązane pojęcia | granica=[10.2] relacja jest odwrócona — to inne paciorkowce, nie S. mutans, adaptują się do fluoru
+B: mutacja=podmiana pozycji 3, 5 na 2, 4 | kotwica=stwierdzenia 2 i 4 dotyczą realnych pojęć z tego fragmentu | granica=stwierdzenia 2 i 4 są fałszywe co do treści
+C: KLUCZ
+D: mutacja=usunięcie pozycji 5 | kotwica=stwierdzenie 3 samo w sobie jest prawdziwe | granica=stwierdzenie 5 jest również prawdziwe, więc ograniczenie do samego 3 zaniża wynik
+E: mutacja=dodanie pozycji 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie, bo adhezja jest realnym etapem kolonizacji | granica=[10.2] adhezja zachodzi dzięki siłom fizykochemicznym, a nie mechanizmom immunologicznym, więc stwierdzenie 1 jest fałszywe
+długości opcji: [2, 2, 2, 1, 3]
+
+---

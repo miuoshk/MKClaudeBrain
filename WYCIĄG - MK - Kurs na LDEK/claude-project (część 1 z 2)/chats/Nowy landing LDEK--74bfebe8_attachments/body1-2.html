@@ -1,0 +1,113 @@
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="Kurs na LDEK, strona główna">
+      <span class="nav-logo"><img class="on-dark" src="img/kurs-na-ldek-poziomy-na-ciemne.svg" alt="Kurs na LDEK" height="40" width="107"><img class="on-light" src="img/kurs-na-ldek-poziomy-na-jasne.svg" alt="Kurs na LDEK" height="40" width="107"></span>
+    </a>
+    <nav aria-label="Główna">
+      <ul>
+        <li><a href="#odpowiedz">Pytania</a></li>
+        <li><a href="#hasla">Podręcznik</a></li>
+        <li><a href="#przedmioty">Przedmioty</a></li>
+        <li><a href="#statystyki">Statystyki</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-link login" href="#zaloguj">Zaloguj się</a>
+      <a class="btn btn-nav" href="#zaloz">Załóż konto</a>
+    </div>
+  </div>
+</header>
+
+<main id="tresc">
+
+<!-- ============ KSIĘGA ============ -->
+<section class="stage" id="top" data-scene="book" aria-labelledby="h1">
+  <div class="stage-pin">
+    <div class="stage-bg" id="stageBg"></div>
+
+    <div class="hero-copy" id="heroCopy">
+      <p class="label">Kurs na LDEK · LDEK · LDEW · studia</p>
+      <h1 class="h-display" id="h1">Nauka zaczyna się od dobrego pytania</h1>
+      <p class="lead">Każdy przedmiot ma dwie części: pytania i podręcznik. Wyjaśnienie pytania prowadzi przez hasło do rozdziału, który tłumaczy zasadę.</p>
+      <div class="hero-cta">
+        <a class="btn btn-krem" href="#zaloz">Załóż konto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-link" href="#odpowiedz">Zobacz, jak to działa</a>
+      </div>
+    </div>
+
+    <div class="scene3d" id="scene">
+      <div class="book" id="book">
+
+        <!-- prawa połowa: tylna okładka, blok kartek, strona podręcznika, zakładka -->
+        <div class="side-r" id="sideR">
+          <div class="board-r" aria-hidden="true"></div>
+          <div class="block" aria-hidden="true"></div>
+          <article class="page page-r" aria-label="Strona podręcznika: Chirurgia stomatologiczna, rozdział 7">
+            <div class="pg">
+              <div class="pg-head"><span><b>Podręcznik</b> · Chirurgia</span><span>Rozdz. 7</span></div>
+              <p class="chap">Implantologia stomatologiczna</p>
+              <h2 class="tb-h">Podniesienie dna zatoki szczękowej</h2>
+              <div class="zap"><b>Zapamiętaj</b>Unosisz błonę Schneidera bez przerwania ciągłości i wprowadzasz pod nią materiał lub skrzep. Przy kości rezydualnej poniżej 5&nbsp;mm wybierasz metodę otwartą z&nbsp;okna bocznego.</div>
+              <div class="tb-row">
+                <table class="needles" aria-label="Porównanie metod podniesienia dna zatoki">
+                  <thead><tr><th></th><th>Zamknięta</th><th>Otwarta</th></tr></thead>
+                  <tbody>
+                    <tr><td>Kość</td><td>większa</td><td class="num">poniżej 5&nbsp;mm</td></tr>
+                    <tr><td>Dostęp</td><td>przez łoże implantu</td><td>okno boczne</td></tr>
+                    <tr><td>Implant</td><td>jednoczasowo</td><td>w drugim etapie</td></tr>
+                  </tbody>
+                </table>
+                <figure class="tb-fig">
+                  <div class="ryc" role="img" aria-label="Zatoki szczękowe w przekroju czołowym" style="-webkit-mask-image:url(img/chir-zatoka-szczekowa.svg);mask-image:url(img/chir-zatoka-szczekowa.svg)"></div>
+                  <figcaption><b>Ryc.</b> Zatoki szczękowe i korzenie przy ich dnie.</figcaption>
+                </figure>
+              </div>
+              <div class="trap-mini"><b>Pułapka</b>Niewielką perforację przy dobrym dostępie zaopatrujesz i kontynuujesz augmentację.</div>
+              <div class="pg-foot"><span>Hasło w akapicie</span><span class="hasla"><span>Podniesienie dna zatoki</span></span></div>
+            </div>
+            <div class="cast" id="castR" aria-hidden="true"></div>
+          </article>
+          <div class="ribbon" aria-hidden="true"></div>
+          <div class="spread-label r" id="labR"><b class="num">179</b><span>rozdziałów podręcznika</span></div>
+        </div>
+
+        <!-- okładka; jej wewnętrzna strona to lewa karta: Pytania -->
+        <div class="cover" id="cover">
+          <div class="cover-front" aria-hidden="true">
+            <div class="joint"></div>
+            <div class="cover-frame"></div>
+            <p class="cover-label">Pytania · Podręcznik</p>
+            <div class="medal"><div class="cover-sun"></div><div class="cover-tooth ryc" style="-webkit-mask-image:url(img/stoma-trzonowiec.svg);mask-image:url(img/stoma-trzonowiec.svg)"></div></div>
+            <div class="cover-title"><img src="img/kurs-na-ldek-poziomy-na-ciemne.svg" alt="" width="176" height="66"><span>Stomatologia kliniczna</span></div>
+            <div class="shade" id="shadeF"></div>
+            <div class="sheen" id="sheen"></div>
+          </div>
+          <div class="cover-back">
+            <article class="page page-l" aria-label="Strona z pytaniem: Chirurgia, LDEK 2026">
+              <div class="pg">
+                <div class="pg-head"><span><b>Pytania</b> · Chirurgia</span><span class="num">7 / 20</span></div>
+                <span class="tag" style="margin-top:14px">LDEK 2026, sesja wiosenna · pyt. 79</span>
+                <p class="q-stem">Podczas podniesienia dna zatoki szczękowej dochodzi do niewielkiej perforacji błony Schneidera. Jakie postępowanie jest najbardziej właściwe?</p>
+                <ol class="opts" aria-label="Odpowiedzi">
+                  <li class="opt"><span class="k">A</span><span class="t">materiał kościozastępczy bez zabezpieczenia perforacji</span></li>
+                  <li class="opt"><span class="k">B</span><span class="t">natychmiastowe wprowadzenie implantu</span></li>
+                  <li class="opt ok"><span class="k">C</span><span class="t">zaopatrzenie perforacji błoną kolagenową i kontynuacja augmentacji</span><span class="v">Twoja</span></li>
+                  <li class="opt"><span class="k">D</span><span class="t">zakończenie zabiegu, implantacja za 6 miesięcy</span></li>
+                  <li class="opt"><span class="k">E</span><span class="t">antybiotykoterapia bez augmentacji</span></li>
+                </ol>
+                <div class="rule"><b>Zasada</b>Niewielka perforacja przy dobrym dostępie: zaopatrujesz ją i kontynuujesz augmentację.</div>
+                <div class="pg-foot"><span>Na egzaminie poprawnie: 84% zdających</span><span>Wraca za 9 dni</span></div>
+              </div>
+            </article>
+            <div class="shade" id="shadeB"></div>
+          </div>
+          <div class="spread-label l" id="labL"><b class="num">25 657</b><span>pytań oficjalnych i autorskich</span></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

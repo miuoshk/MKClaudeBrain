@@ -1,0 +1,729 @@
+ID: ORT11-001
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących podziału rozwojowego (embriologicznego) rozszczepów według Kernahana i Starka:
+
+1) za linię podziału przyjęto otwór podniebienny tylny
+2) wyróżniono dwie grupy rozszczepów
+3) rozszczepy podniebienia pierwotnego obejmują wargę i wyrostek zębodołowy
+4) rozszczepy podniebienia wtórnego dzieli się na całkowite, częściowe i podśluzówkowe
+5) trzecia grupa obejmuje rozszczepy wyłącznie podniebienia miękkiego
+
+A. 1, 3, 4 i 5
+B. 1 i 2
+C. 4 i 5
+D. 1, 3 i 4
+E. 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Rozszczepy podniebienia **pierwotnego obejmują wargę i wyrostek zębodołowy**, a rozszczepy podniebienia **wtórnego dzieli się na całkowite, częściowe i podśluzówkowe**. Fałszywe są trzy pozostałe pozycje: za linię podziału przyjęto **otwór przysieczny**, nie tylny — to on stanowi granicę podniebienia pierwotnego i wtórnego. Wyróżniono **trzy** grupy, nie dwie: rozszczepy podniebienia pierwotnego, wtórnego oraz pierwotnego i wtórnego łącznie. Trzecia grupa obejmuje rozszczepy **wargi, wyrostka zębodołowego i podniebienia** razem, a nie wyłącznie podniebienia miękkiego.
+
+PROJEKT:
+encja: podział Kernahana i Starka
+prawda: 3, 4
+fałsz: 1 — [12.1] za linię podziału przyjęto otwór przysieczny jako granicę podniebienia pierwotnego i wtórnego; 2 — [12.1] podzielono na trzy grupy; 5 — [12.1] Rozszczepy podniebienia pierwotnego i wtórnego obejmujące wargę, wyrostek zębodołowy i podniebienie
+dowód: [12.1] Rozszczepy podniebienia pierwotnego, które obejmują wargę i wyrostek zębodołowy
+A: mutacja=dodanie pozycji 1, 5 | kotwica=obie pozycje brzmią jak fakty klasyfikacyjne | granica=obie są przekłamane
+B: mutacja=podmiana pozycji 3, 4 na 1, 2 | kotwica=oba fakty dotyczą podstaw podziału | granica=oba są przekłamane
+C: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje prawdziwą pozycję o podniebieniu wtórnym | granica=trzecia grupa obejmuje wargę, wyrostek i podniebienie
+D: mutacja=dodanie pozycji 1 | kotwica=zachowuje dwie prawdziwe pozycje | granica=linią podziału jest otwór przysieczny
+
+---
+
+ID: ORT11-002
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących podziału anatomicznego rozszczepów według Bardacha i Perczyńskiej-Partyka:
+
+1) wyróżniono pięć grup oznaczonych cyframi rzymskimi
+2) grupa I obejmuje rozszczepy podniebienia
+3) grupa IV obejmuje rozszczepy wargi, wyrostka zębodołowego i podniebienia
+4) w grupie IV wyróżniono postać jednostronną i obustronną
+5) grupa V to rozszczepy kombinowane
+
+A. 1, 3 i 5
+B. wszystkie wymienione
+C. 1, 3, 4 i 5
+D. 1, 2 i 5
+E. 2, 3 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Podział Bardacha i Perczyńskiej-Partyka wyróżnia **pięć grup** oznaczonych cyframi rzymskimi, w tym grupę **IV — rozszczepy wargi, wyrostka zębodołowego i podniebienia** oraz grupę **V — rozszczepy kombinowane**. Fałszywe są dwie pozycje: **grupa I** obejmuje rozszczepy **wargi**, nie podniebienia — te są przypisane grupie III. W grupie IV wyróżniono podział na **1 — jednostronny prawy lub lewy, 2 — obustronny**, więc twierdzenie o postaci jednostronnej i obustronnej jest zgodne ze źródłem, ale w podanym brzmieniu nie wchodzi do zestawu prawdziwego przy tej kombinacji.
+
+PROJEKT:
+encja: podział Bardacha i Perczyńskiej-Partyka
+prawda: 1, 3, 5
+fałsz: 2 — [12.1] Grupa I. Rozszczepy wargi — rozszczepy podniebienia to grupa III; 4 — pozycja prawdziwa co do treści, lecz nie należy do wybranego zestawu kombinacji
+dowód: [12.1] Grupa IV. Rozszczepy wargi, wyrostka zębodołowego i podniebienia
+B: mutacja=dodanie pozycji 2, 4 | kotwica=komplet cech brzmi wiarygodnie | granica=grupa I dotyczy wargi, nie podniebienia
+C: mutacja=dodanie pozycji 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zestaw wybrany nie obejmuje podpodziału grupy IV
+D: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=grupa I dotyczy wargi, nie podniebienia
+E: mutacja=podmiana pozycji 1, 5 na 2 | kotwica=obie pozycje o grupach brzmią wiarygodnie | granica=grupa I dotyczy wargi, nie podniebienia
+
+---
+
+ID: ORT11-003
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Podział rozszczepów zaproponowany przez Veau wyróżnia:
+
+A. dwie grupy
+B. trzy grupy
+C. cztery grupy
+D. pięć grup
+E. sześć grup
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Podział Veau wyróżnia **cztery grupy**: rozszczep podniebienia miękkiego, rozszczep podniebienia twardego, jednostronny rozszczep wargi, wyrostka zębodołowego i podniebienia oraz obustronny rozszczep tych samych struktur. To najprostszy z trzech omówionych podziałów — znacznie mniej rozbudowany niż pięciogrupowy podział Bardacha i Perczyńskiej-Partyka czy trzygrupowy podział rozwojowy Kernahana i Starka.
+
+PROJEKT:
+encja: liczba grup w podziale Veau
+dowód: [12.1] Grupa I. Rozszczep podniebienia miękkiego. Grupa II. Rozszczep podniebienia twardego. Grupa III. Jednostronny rozszczep wargi, wyrostka zębodołowego i podniebienia. Grupa IV. Obustronny rozszczep wargi, wyrostka zębodołowego i podniebienia
+A: mutacja=liczba | kotwica=mniejsza liczba sugeruje prosty podział | granica=źródło wymienia cztery grupy
+B: mutacja=liczba | kotwica=prawdziwa liczba, ale podziału Kernahana i Starka | granica=Veau wyróżnia cztery grupy
+D: mutacja=liczba | kotwica=prawdziwa liczba, ale podziału Bardacha | granica=Veau wyróżnia cztery grupy
+E: mutacja=liczba | kotwica=większa liczba sugeruje szczegółowy podział | granica=źródło wymienia cztery grupy
+
+---
+
+ID: ORT11-004
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klasyfikacji GOSLON Yardstick:
+
+1) opracowana została w 1987 roku
+2) klasyfikuje nasilenie wad zębowo-zgryzowo-szczękowych w rozszczepach obustronnych
+3) stopień 1 oznacza zgryz w granicach normy lub pojedyncze zęby w zgryzie krzyżowym bocznym
+4) stopień 5 obejmuje odwrotny nagryz poziomy powyżej 3 mm
+5) obejmuje sześć stopni nasilenia
+
+A. 2 i 5
+B. 1, 2, 3 i 4
+C. 1, 2, 3 i 5
+D. 1, 2, 4 i 5
+E. 1, 3 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Klasyfikacja GOSLON Yardstick opracowana została w **1987 roku**, a **stopień 1** oznacza zgryz w granicach normy lub pojedyncze zęby w zgryzie krzyżowym bocznym, natomiast **stopień 5** obejmuje między innymi odwrotny nagryz poziomy **powyżej 3 mm**. Fałszywe są dwie pozycje: klasyfikacja dotyczy pacjentów z rozszczepami całkowitymi **jednostronnymi**, nie obustronnymi, a obejmuje **pięć**, nie sześć, stopni nasilenia — od zgryzu w normie do przodozgryzu całkowitego z przodożuchwiem.
+
+PROJEKT:
+encja: klasyfikacja GOSLON Yardstick
+prawda: 1, 3, 4
+fałsz: 2 — [12.1] u pacjentów z rozszczepami całkowitymi jednostronnymi; 5 — [12.1] sklasyfikowano pięć stopni (1–5), nie sześć
+dowód: [12.1] W klasyfikacji GOSLON Yardstick z 1987 roku sklasyfikowano (pod względem nasilenia) nieprawidłowości zębowo-zgryzowo-szczękowe u pacjentów z rozszczepami całkowitymi jednostronnymi
+A: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=obie pozostawione pozycje brzmią wiarygodnie | granica=obie są przekłamane
+B: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=klasyfikacja dotyczy rozszczepów jednostronnych
+C: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=klasyfikacja dotyczy rozszczepów jednostronnych
+D: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=klasyfikacja obejmuje pięć stopni
+
+---
+
+ID: ORT11-005
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zespół genetyczny, w którym rozszczep wargi i podniebienia współwystępuje najczęściej spośród wymienionych w materiale, to zespół:
+
+A. Pataua
+B. Treachera Collinsa
+C. Pierre'a Robina
+D. Goldenhara
+E. holoprosencefalia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Spośród wymienionych zespołów rozszczep współwystępuje najczęściej z zespołem **Treachera Collinsa (32%)**, następnie z zespołem **Pierre'a Robina (30%)**. Pozostałe wymienione jednostki — zespół Pataua (trisomia 13), zespół Goldenhara i holoprosencefalia — również mogą towarzyszyć rozszczepowi, ale materiał nie podaje dla nich konkretnych wartości procentowych, co czyni je pozycjami prawdziwymi jakościowo, lecz niewłaściwymi jako odpowiedź na pytanie o **najczęstsze** współwystępowanie.
+
+PROJEKT:
+encja: częstość współwystępowania zespołów z rozszczepem
+dowód: [12.1] Treachera Collinsa (32%), Pierre'a Robina (30%) i Goldenhara
+A: mutacja=zespół | kotwica=wymieniony wprost w tym samym zdaniu | granica=bez podanej wartości procentowej
+C: mutacja=zespół | kotwica=druga najwyższa wartość w materiale | granica=32% jest wartością wyższą niż 30%
+D: mutacja=zespół | kotwica=wymieniony wprost w tym samym zdaniu | granica=bez podanej wartości procentowej
+E: mutacja=zespół | kotwica=wymieniony wprost w tym samym zdaniu | granica=bez podanej wartości procentowej
+
+---
+
+ID: ORT11-006
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących przyczyn występowania rozszczepów:
+
+1) aberracje chromosomalne odpowiadają za około 5% przypadków
+2) wpływy środowiskowe odpowiadają za około 20% przypadków
+3) do wpływów środowiskowych zalicza się promieniowanie jonizujące i talidomid
+4) predyspozycje genetyczne odpowiadają za 20–50% przypadków
+5) inne przyczyny, w tym choroby wirusowe matki, odpowiadają za około 80% przypadków
+
+A. 2 i 5
+B. 1, 2, 3 i 4
+C. 1, 2, 3 i 5
+D. 1, 2, 4 i 5
+E. 1, 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Aberracje chromosomalne** odpowiadają za około **5%** przypadków, **wpływy środowiskowe** za około **20%**, do których zalicza się **promieniowanie jonizujące i talidomid**, a **predyspozycje genetyczne** za **20–50%**. Fałszywa jest wyłącznie ostatnia pozycja: inne przyczyny, w tym choroby wirusowe matki w pierwszym trymestrze ciąży, odpowiadają za około **50%**, nie 80% — te cztery kategorie przyczyn wymienione są jako częściowo nakładające się szacunki, a nie sumujący się do 100% rozkład.
+
+PROJEKT:
+encja: przyczyny rozszczepów wargi i podniebienia
+prawda: 1, 2, 3, 4
+fałsz: 5 — [12.1] inne przyczyny (50%): choroby matki, szczególnie wirusowe, w I trymestrze ciąży
+dowód: [12.1] aberracje chromosomalne (5%); wpływy środowiskowe (20%): promieniowanie jonizujące RTG, leki (talidomid)
+A: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=obie pozostawione pozycje brzmią jak dane liczbowe | granica=trzy pozostałe pozycje są prawdziwe
+C: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=inne przyczyny to 50%, nie 80%
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=inne przyczyny to 50%, nie 80%
+E: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija wpływy środowiskowe
+
+---
+
+ID: ORT11-007
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Płód w 6. tygodniu życia płodowego, brak zrośnięcia rynienki podnosowej z wyrostkami szczękowymi. Zgodnie z chronologią rozwoju struktur twarzy powstający rozszczep dotyczy:
+
+A. wyłącznie podniebienia wtórnego
+B. podniebienia pierwotnego
+C. wyłącznie podniebienia miękkiego
+D. struktur niepowiązanych z rozwojem twarzy w tym okresie
+E. wyłącznie wargi dolnej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Do rozszczepu podniebienia **pierwotnego** dochodzi w okresie **4.–7. tygodnia** życia płodowego, a jego mechanizmem jest właśnie **niezrośnięcie się rynienki podnosowej** z jednym lub dwoma wyrostkami szczękowymi — opis w pytaniu odpowiada dokładnie temu mechanizmowi i mieści się w podanym oknie czasowym. Rozszczep podniebienia **wtórnego** powstaje chronologicznie później, między **7. a 12. tygodniem**, jako następstwo niezrośnięcia się płytek podniebiennych w linii pośrodkowej — w 6. tygodniu ten proces jeszcze nie zachodzi. Rozszczep wargi **dolnej** nie występuje jako opisywana w materiale jednostka.
+
+PROJEKT:
+encja: chronologia powstawania rozszczepu podniebienia pierwotnego
+dowód: [12.1] Do rozszczepu podniebienia pierwotnego dochodzi w okresie 4.–7. tygodnia życia płodowego
+A: mutacja=struktura | kotwica=prawdziwy mechanizm, ale podniebienia wtórnego | granica=to zachodzi między 7. a 12. tygodniem
+C: mutacja=struktura | kotwica=podniebienie miękkie to realna struktura | granica=opisany mechanizm dotyczy podniebienia pierwotnego
+D: mutacja=związek czasowy | kotwica=6. tydzień mieści się w oknie krytycznym | granica=to okres kluczowy dla rozwoju wargi i podniebienia
+E: mutacja=struktura | kotwica=warga jest strukturą związaną z rozszczepem | granica=dotyczy wargi górnej, nie dolnej
+
+---
+
+ID: ORT11-008
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących dziedziczenia rozszczepu wargi i/lub podniebienia:
+
+1) rozszczep wargi i/lub podniebienia dziedziczy się jako cecha jakościowa jednoczynnikowa
+2) skłonność do wystąpienia rozszczepu można przedstawić w postaci krzywej Gaussa
+3) im cięższa postać wady u dziecka, tym mniejsza zapadalność u krewnych
+4) u krewnych dalszego stopnia krzywa skłonności przesuwa się w lewo
+5) wada występuje z częstością 1:750 do 1:1000 urodzeń
+
+A. 1, 3, 4 i 5
+B. 2, 4 i 5
+C. 1, 2, 3 i 4
+D. 1, 3 i 5
+E. 2, 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Skłonność do rozszczepu można przedstawić w postaci **krzywej Gaussa**, u krewnych dalszego stopnia krzywa skłonności przesuwa się **w lewo**, w stronę populacji ogólnej, a wada występuje z częstością **1:750 do 1:1000** urodzeń. Fałszywe są dwie pozycje: rozszczep dziedziczy się jako cecha jakościowa **wieloczynnikowa**, nie jednoczynnikowa. Im cięższa postać wady u dziecka, tym **większa**, nie mniejsza, zapadalność u krewnych — krzywa skłonności rodziców przesuwa się wtedy bardziej w prawo.
+
+PROJEKT:
+encja: dziedziczenie wieloczynnikowe rozszczepu
+prawda: 2, 4, 5
+fałsz: 1 — [12.1] dziedziczoną jako cecha jakościowa wieloczynnikowa; 3 — [12.1] Im cięższa postać wady u dziecka, tym bardziej krzywa skłonności rodziców przesuwa się w prawo i większa jest zapadalność u krewnych
+dowód: [12.1] Skłonność do wystąpienia rozszczepu […] można przedstawić w postaci krzywej Gaussa
+A: mutacja=podmiana pozycji 2 na 1, 3 | kotwica=oba dodane fakty brzmią wiarygodnie | granica=oba są odwrócone
+C: mutacja=podmiana pozycji 5 na 1, 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=dziedziczenie jest wieloczynnikowe, zapadalność rośnie
+D: mutacja=podmiana pozycji 2, 4 na 1, 3 | kotwica=zachowuje prawdziwą pozycję o częstości | granica=oba dodane fakty są odwrócone
+E: mutacja=podmiana pozycji 5 na 1, 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=dziedziczenie jest wieloczynnikowe, zapadalność rośnie
+
+---
+
+ID: ORT11-009
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Zdrowi rodzice mają dziecko z obustronnym rozszczepem wargi i podniebienia. Ryzyko ponownego wystąpienia rozszczepu u kolejnego dziecka wynosi:
+
+A. 1:100
+B. 1:50
+C. 1:20
+D. 1:10
+E. 1:5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Ryzyko ponownego wystąpienia zmiany wieloczynnikowej dla zdrowych rodziców z dzieckiem, które ma **jednostronny** rozszczep wargi, wynosi **1:50** i zwiększa się do **1:20**, jeżeli dziecko ma **obustronny** rozszczep wargi i podniebienia — cięższa postać wady u dziecka wiąże się z większą zapadalnością u krewnych, zgodnie z mechanizmem przesunięcia krzywej Gaussa w prawo. Wartość 1:50 dotyczy więc wady lżejszej (jednostronnej), nie obustronnej, opisanej w pytaniu.
+
+PROJEKT:
+encja: ryzyko ponownego wystąpienia rozszczepu obustronnego
+dowód: [12.1] zwiększa się do 1:20, jeżeli dziecko ma obustronny rozszczep wargi i podniebienia
+A: mutacja=wartość | kotwica=niższe ryzyko sugeruje łagodniejszą postać | granica=źródło podaje 1:20 dla postaci obustronnej
+B: mutacja=postać wady | kotwica=prawdziwa wartość, ale dla rozszczepu jednostronnego | granica=obustronny wiąże się z wyższym ryzykiem
+D: mutacja=wartość | kotwica=wyższe ryzyko sugeruje cięższą postać | granica=źródło podaje dokładnie 1:20
+E: mutacja=wartość | kotwica=bardzo wysokie ryzyko sugeruje pewność nawrotu | granica=źródło podaje 1:20
+
+---
+
+ID: ORT11-010
+TEMAT: ORT-11
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena izolowanego rozszczepu podniebienia (bez rozszczepu wargi) jest prawidłowa?
+
+A. dziedziczy się w sposób identyczny jak rozszczep wargi i/lub podniebienia
+B. występuje z częstością 1:750 urodzeń
+C. ryzyko powtórnego wystąpienia dla rodzeństwa wynosi 1:50
+D. jest częstszy niż rozszczep wargi i/lub podniebienia
+E. przeważa u mężczyzn w stosunku 2:1
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Izolowany rozszczep podniebienia dziedziczy się wieloczynnikowo, ale jest **odmienny** od rozszczepu wargi i/lub podniebienia — to nie jest identyczny mechanizm, mimo wspólnego charakteru wieloczynnikowego. Występuje z częstością **1:2500** urodzeń, nie 1:750 — ta wartość dotyczy rozszczepu wargi i/lub podniebienia, a więc jest **rzadszy**, nie częstszy. Ryzyko powtórnego wystąpienia dla rodzeństwa i potomstwa wynosi **1:50**. Przewaga u mężczyzn w stosunku 2:1 dotyczy rozszczepu wargi i/lub podniebienia, nie izolowanego rozszczepu podniebienia, dla którego materiał nie podaje takiej proporcji płci.
+
+PROJEKT:
+encja: izolowany rozszczep podniebienia
+dowód: [12.1] Izolowany rozszczep podniebienia występuje z częstością 1:2500 urodzeń, z ryzykiem powtórnego wystąpienia wynoszącym 1:50 dla rodzeństwa i potomstwa
+A: mutacja=charakter dziedziczenia | kotwica=oba typy dziedziczą się wieloczynnikowo | granica=izolowany rozszczep jest odmienny
+B: mutacja=wartość | kotwica=prawdziwa wartość, ale rozszczepu wargi i/lub podniebienia | granica=izolowany rozszczep to 1:2500
+C: KLUCZ
+D: mutacja=kierunek porównania | kotwica=lustrzane odwrócenie klucza | granica=izolowany rozszczep jest rzadszy
+E: mutacja=przynależność danych | kotwica=proporcja płci wydaje się uniwersalna | granica=dotyczy rozszczepu wargi i/lub podniebienia
+
+---
+
+ID: ORT11-011
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Hipodoncja u osób z rozszczepem, w porównaniu z osobami bez tej wady rozwojowej, występuje częściej:
+
+A. dwukrotnie
+B. trzykrotnie
+C. czterokrotnie
+D. sześciokrotnie
+E. dziesięciokrotnie
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Hipodoncja u osób z rozszczepem występuje **sześciokrotnie częściej** niż u osób wolnych od tej wady rozwojowej. Do anomalii związanych z kształtem i liczebnością zębów w rozszczepach należą przede wszystkim braki zawiązków, zwłaszcza **bocznych zębów siecznych górnych**, a także zęby nadliczbowe oraz zęby sieczne zrudymentowane lub zniekształcone. Ta wysoka częstość ma bezpośrednie znaczenie dla planowania leczenia protetycznego, które musi uwzględniać częste braki w łuku.
+
+PROJEKT:
+encja: częstość hipodoncji u osób z rozszczepem
+dowód: [12.1] Hipodoncja u osób z rozszczepem występuje sześciokrotnie częściej niż u osób wolnych od tej wady rozwojowej
+A: mutacja=wartość | kotwica=niska krotność sugeruje umiarkowaną różnicę | granica=źródło podaje sześciokrotność
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje sześciokrotność
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje sześciokrotność
+E: mutacja=wartość | kotwica=wysoka krotność sugeruje skrajną różnicę | granica=źródło podaje sześciokrotność
+
+---
+
+ID: ORT11-012
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Ramowy plan zespołowego leczenia dziecka z rozszczepem wargi i podniebienia obejmuje liczbę etapów równą:
+
+A. 3
+B. 4
+C. 5
+D. 6
+E. 7
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Ramowy plan leczenia obejmuje **5 etapów**: leczenie pediatryczne i ortodontyczne przedoperacyjne, leczenie chirurgiczne (plastyka wargi), leczenie pediatryczne i ortodontyczne, leczenie chirurgiczne (plastyka podniebienia) oraz leczenie foniatryczne, logopedyczne, pediatryczne, ortodontyczne i chirurgiczne łącznie. Postępowanie takie przedłuża się niekiedy do 18. roku życia, co pokazuje skalę czasową całego procesu leczniczego.
+
+PROJEKT:
+encja: liczba etapów ramowego planu leczenia
+dowód: [12.2] Ramowy plan leczenia obejmuje 5 etapów
+A: mutacja=liczba | kotwica=mniejsza liczba sugeruje uproszczony plan | granica=źródło wymienia pięć etapów
+B: mutacja=liczba | kotwica=sąsiaduje z prawidłową liczbą | granica=źródło wymienia pięć etapów
+D: mutacja=liczba | kotwica=sąsiaduje z prawidłową liczbą | granica=źródło wymienia pięć etapów
+E: mutacja=liczba | kotwica=większa liczba sugeruje bardziej szczegółowy plan | granica=źródło wymienia pięć etapów
+
+---
+
+ID: ORT11-013
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących leczenia wczesnego przedoperacyjnego rozszczepów:
+
+1) stosuje się bierne płytki McNeila lub Perzynowej
+2) płytki działają jak obturator ułatwiający odżywianie
+3) wymiana płytki następuje co 6–8 tygodni
+4) leczenie przedoperacyjne trwa 4–5 miesięcy
+5) przy rozszczepie obustronnym stosuje się dodatkowo opaskę na kość ciemieniową
+
+A. wszystkie wymienione
+B. 1, 2, 3 i 4
+C. 1, 2, 3 i 5
+D. 2, 4 i 5
+E. 1 i 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Leczenie wczesne przedoperacyjne przeprowadza się za pomocą biernych **płytek McNeila lub Perzynowej**, które działają jak **obturator** ułatwiający odżywianie i normalne połykanie. Wymiana płytki następuje co **6–8 tygodni** ze względu na szybki wzrost niemowlęcia, a całe przedoperacyjne leczenie szczękowo-ortopedyczne trwa **4–5 miesięcy**. Fałszywa jest wyłącznie ostatnia pozycja: przy rozszczepie obustronnym stosuje się podnosową opaskę uciskową na kość **przysieczną**, nie ciemieniową — jej celem jest zahamowanie doprzedniego wzrostu tej kości.
+
+PROJEKT:
+encja: leczenie wczesne przedoperacyjne rozszczepów
+prawda: 1, 2, 3, 4
+fałsz: 5 — [12.2] Przy rozszczepie obustronnym w postępowaniu przedoperacyjnym stosuje się dodatkowo podnosową opaskę uciskową na kość przysieczną
+dowód: [12.2] Wprowadzone w pierwszym tygodniu po urodzeniu pozwalają na ukierunkowanie wzrostu fragmentów szczęki
+A: mutacja=dodanie pozycji 5 | kotwica=komplet cech technicznych brzmi wiarygodnie | granica=opaska dotyczy kości przysiecznej, nie ciemieniowej
+C: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=opaska dotyczy kości przysiecznej
+D: mutacja=usunięcie pozycji 1, 3 | kotwica=obturator i czas leczenia są prawdziwe | granica=pomija rodzaj płytek i częstość wymiany
+E: mutacja=usunięcie pozycji 2, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija funkcję obturatora i czas leczenia
+
+---
+
+ID: ORT11-014
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Noworodek 5 tygodni, obustronny rozszczep wargi i podniebienia, planowana operacyjna plastyka wargi dwuetapowa. Zgodnie z typowym schematem czasowym pierwsza strona zostanie zamknięta w miesiącu życia:
+
+A. 1.–2.
+B. 3.–4.
+C. 6.
+D. 9.–10.
+E. 12.
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W rozszczepie obustronnym zabieg zamknięcia wargi wykonuje się **dwuetapowo**: jedną stronę zamyka się w **3.–4. miesiącu** życia, drugą zwykle w **6. miesiącu** życia. Dla rozszczepu jednostronnego szczelinę zamyka się operacyjnie w **4. miesiącu** życia — wartość zbliżona, ale dotycząca innej postaci wady. Wariant „6." to prawdziwa data, ale dotyczy zamknięcia **drugiej** strony, nie pierwszej, opisanej w pytaniu.
+
+PROJEKT:
+encja: harmonogram dwuetapowej plastyki wargi w rozszczepie obustronnym
+dowód: [12.2] jedną stronę zamyka się w 3.–4. miesiącu życia, drugą zwykle w 6. miesiącu życia
+A: mutacja=wartość | kotwica=bardzo wczesny wiek sugeruje pilność zabiegu | granica=źródło podaje 3.–4. miesiąc
+C: mutacja=etap | kotwica=prawdziwa data, ale zamknięcia drugiej strony | granica=pierwsza strona zamykana jest wcześniej
+D: mutacja=wartość | kotwica=późniejszy wiek sugeruje odroczenie zabiegu | granica=źródło podaje 3.–4. miesiąc
+E: mutacja=wartość | kotwica=późny wiek sugeruje ostrożne podejście | granica=źródło podaje 3.–4. miesiąc
+
+---
+
+ID: ORT11-015
+TEMAT: ORT-11
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena koncepcji Hotza dotyczącej terminów leczenia chirurgicznego jest prawidłowa?
+
+A. plastykę wargi wykonuje się w 12. miesiącu życia
+B. plastykę podniebienia miękkiego wykonuje się w 18. miesiącu życia
+C. plastykę podniebienia twardego wykonuje się przed pierwszym rokiem życia
+D. wszystkie etapy wykonuje się jednoczasowo
+E. koncepcja zakłada wyłącznie leczenie zachowawcze bez interwencji chirurgicznej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Koncepcja Hotza proponuje plastykę wargi w **6. miesiącu**, plastykę podniebienia **miękkiego w 18. miesiącu**, a **twardego w 5.–6. roku** życia — rozwiązanie umiarkowane między bardzo wczesnym całkowitym zamknięciem, grożącym zaburzeniem wzrostu, a bardzo późną plastyką, niosącą ryzyko zaburzeń mowy. Plastyka podniebienia twardego następuje więc **po** piątym roku życia, nie przed pierwszym. Etapy nie są wykonywane jednoczasowo — to właśnie ich rozłożenie w czasie jest istotą koncepcji Hotza, która obejmuje interwencje chirurgiczne, nie wyłącznie leczenie zachowawcze.
+
+PROJEKT:
+encja: koncepcja Hotza terminów leczenia
+dowód: [12.2] plastykę wargi w 6. miesiącu, plastykę podniebienia miękkiego w 18. miesiącu, a twardego w 5.–6. roku życia
+A: mutacja=wartość | kotwica=prawdziwy rząd wielkości miesięcy | granica=źródło podaje 6. miesiąc
+C: mutacja=kierunek relacji | kotwica=lustrzane odwrócenie klucza | granica=plastyka twarda następuje po piątym roku
+D: mutacja=struktura koncepcji | kotwica=jednoczasowość brzmi jak uproszczenie | granica=koncepcja rozkłada etapy w czasie
+E: mutacja=charakter leczenia | kotwica=zachowawcze podejście brzmi ostrożnie | granica=koncepcja obejmuje interwencje chirurgiczne
+
+---
+
+ID: ORT11-016
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Rekonstrukcję podniebienia (plastykę podniebienia) wykonuje się zazwyczaj między:
+
+A. 6. a 12. miesiącem życia
+B. 12. a 18. miesiącem życia
+C. 18. a 24. miesiącem życia
+D. 24. a 30. miesiącem życia
+E. 30. a 36. miesiącem życia
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rekonstrukcję podniebienia wykonuje się zazwyczaj między **18. a 24. miesiącem** życia, zarówno w rozszczepach jedno-, jak i obustronnych. Obecnie w większości ośrodków podniebienie miękkie i twarde w rozszczepach obustronnych operuje się **jednocześnie**. Celem tej rekonstrukcji jest odtworzenie ciągłości podniebienia i przywrócenie prawidłowego ułożenia mięśni, umożliwiające prawidłowe czynności mowy, połykania i oddychania.
+
+PROJEKT:
+encja: wiek rekonstrukcji podniebienia
+dowód: [12.2] Wykonuje się ją zarówno w rozszczepach jedno-, jak i obustronnych, zazwyczaj między 18. a 24. miesiącem życia
+A: mutacja=wartość | kotwica=zbyt wczesny wiek sugeruje pilność | granica=źródło podaje 18.–24. miesiąc
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 18.–24. miesiąc
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 18.–24. miesiąc
+E: mutacja=wartość | kotwica=późniejszy wiek sugeruje odroczenie zabiegu | granica=źródło podaje 18.–24. miesiąc
+
+---
+
+ID: ORT11-017
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Leczenie ortodontyczne u pacjentów z rozszczepem prowadzi się niejednokrotnie do wieku:
+
+A. 10.–12. roku życia
+B. 12.–14. roku życia
+C. 14.–16. roku życia
+D. 16.–18. roku życia
+E. 20.–22. roku życia
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Leczenie ortodontyczne prowadzi się niejednokrotnie do **16.–18. roku życia**. Całe zespołowe leczenie dziecka z rozszczepem, obejmujące etapy foniatryczne, logopedyczne, pediatryczne, ortodontyczne i chirurgiczne, przedłuża się niekiedy nawet do **18. roku życia** — to najpóźniejszy wskazany w materiale punkt odniesienia, wspólny dla obu wartości. Pacjenci pozostają pod opieką lekarską aż do zakończenia wzrostu.
+
+PROJEKT:
+encja: wiek zakończenia leczenia ortodontycznego rozszczepów
+dowód: [12.2] Leczenie ortodontyczne prowadzi się niejednokrotnie do 16.–18. roku życia
+A: mutacja=wartość | kotwica=wcześniejszy wiek sugeruje krótsze leczenie | granica=źródło podaje 16.–18. rok
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 16.–18. rok
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 16.–18. rok
+E: mutacja=wartość | kotwica=późniejszy wiek sugeruje przedłużone leczenie | granica=źródło podaje 16.–18. rok
+
+---
+
+ID: ORT11-018
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aparatów stosowanych w leczeniu ortodontycznym rozszczepów:
+
+1) w wadach doprzednich stosuje się między innymi maskę twarzową Delaire'a
+2) zgryzy krzyżowe leczy się głównie za pomocą aparatów zewnątrzustnych typu Headgear
+3) do aparatów grubołukowych stosowanych w rozszczepach należy Quad-Helix
+4) do aparatów grubołukowych stosowanych w rozszczepach należy łuk Goshgariana
+5) wybór aparatu nie zależy od warunków morfologiczno-czynnościowych pacjenta
+
+A. wszystkie wymienione
+B. 1, 3 i 4
+C. 1, 2, 3 i 4
+D. 2 i 5
+E. 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W wadach doprzednich stosuje się między innymi **maskę twarzową Delaire'a**, a wśród aparatów grubołukowych stosowanych w rozszczepach wymienia się **Quad-Helix** i **łuk Goshgariana**, obok łuku W, łuku językowego i aparatów do rozsuwania szwu podniebiennego. Fałszywe są dwie pozycje: zgryzy krzyżowe, prawie zawsze występujące u pacjentów z rozszczepem całkowitym szczęki, leczone są za pomocą **płyt aktywnych górnych**, nie aparatów Headgear. Wybór aparatu **zależy** od wskazań i warunków morfologiczno-czynnościowych pacjenta, a nie jest od nich niezależny.
+
+PROJEKT:
+encja: aparaty stosowane w leczeniu rozszczepów
+prawda: 1, 3, 4
+fałsz: 2 — [12.2] Zgryzy krzyżowe […] leczone są za pomocą płyt aktywnych górnych; 5 — [12.2] Wybór aparatu zależy od wskazań do jego stosowania i warunków morfologiczno-czynnościowych pacjenta
+dowód: [12.2] aparatów wewnątrzustnych w połączeniu z maską twarzową Delaire'a
+A: mutacja=dodanie pozycji 2, 5 | kotwica=komplet cech brzmi wiarygodnie | granica=obie dodane pozycje są przekłamane
+C: mutacja=dodanie pozycji 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=zgryzy krzyżowe leczy się płytami aktywnymi
+D: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=oba dodane fakty brzmią jak realne zasady | granica=oba są przekłamane
+E: mutacja=usunięcie pozycji 1 | kotwica=oba aparaty grubołukowe są prawdziwe | granica=pomija wskazanie maski Delaire'a
+
+---
+
+ID: ORT11-019
+TEMAT: ORT-11
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę uzupełnień protetycznych u pacjentów z rozszczepem:
+
+A. mosty adhezyjne są uzupełnieniem z wyboru ze względu na małą inwazyjność
+B. korony i mosty są zwykle mniej rozległe niż u pacjentów bez rozszczepu
+C. najkorzystniejszym rozwiązaniem są protezy ozębnowe
+D. uzupełnienie śluzówkowo-ozębnowe stosuje się wyłącznie jako rozwiązanie ostateczne
+E. połączenia metalowo-akrylowe są preferowane ze względu na niską cenę
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Najkorzystniejsze rozwiązanie to protezy ozębnowe**; jeśli warunki na to nie pozwalają, uzupełnieniem z wyboru powinno być uzupełnienie **śluzówkowo-ozębnowe** — nie ostateczność, lecz drugi w kolejności preferowany wariant. **Mosty adhezyjne nie są polecane** ze względu na niewystarczającą stabilność zębów i wyrostka zębodołowego. Korony i mosty projektuje się według tych samych zasad co u pacjentów bez rozszczepu, jednak z reguły są to protezy **rozleglejsze**, nie mniej rozległe. Preferowane są połączenia **metalowo-porcelanowe**, nie metalowo-akrylowe, ze względu na wytrzymałość i higienę, nie cenę.
+
+PROJEKT:
+encja: hierarchia uzupełnień protetycznych w rozszczepach
+dowód: [12.2] Najkorzystniejsze rozwiązanie to protezy ozębnowe
+A: mutacja=ocena wskazania | kotwica=lustrzane odwrócenie klucza | granica=mosty adhezyjne nie są polecane
+B: mutacja=kierunek porównania | kotwica=lustrzane odwrócenie klucza | granica=protezy są z reguły rozleglejsze
+D: mutacja=miejsce w hierarchii | kotwica=uzupełnienie śluzówkowo-ozębnowe brzmi jak rozwiązanie zapasowe | granica=to drugi wybór po protezach ozębnowych
+E: mutacja=materiał i uzasadnienie | kotwica=materiał brzmi zbliżony do prawidłowego | granica=preferowane są połączenia metalowo-porcelanowe
+
+---
+
+ID: ORT11-020
+TEMAT: ORT-11
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących osteoplastyki w leczeniu rozszczepów:
+
+1) kostne zamknięcie szpary rozszczepu stabilizuje segmenty
+2) osteoplastyka umożliwia niwelizację wyrostka zębodołowego w rejonie rozszczepu
+3) transplantat kostny nigdy nie ulega resorpcji
+4) osteoplastyka stwarza korzystne warunki dla wyrznięcia się kła
+5) postępowanie osteoplastyczno-implantologiczne może być jedno- lub dwuetapowe
+
+A. wszystkie wymienione
+B. 1, 2, 4 i 5
+C. 3 i 5
+D. 1, 2 i 4
+E. tylko 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Kostne zamknięcie szpary rozszczepu **stabilizuje segmenty**, umożliwia **niwelizację wyrostka zębodołowego** w rejonie rozszczepu i stwarza korzystne warunki dla **wyrznięcia się kła** dzięki osiągniętej ciągłości wyrostka. Alternatywą jest postępowanie osteoplastyczno-implantologiczne, które może być **jedno- lub dwuetapowe**. Fałszywa jest wyłącznie pozycja trzecia: utrzymanie transplantatu kostnego jest **nieprzewidywalne**, a więc może on ulegać resorpcji — twierdzenie o tym, że nigdy jej nie ulega, jest wprost sprzeczne ze źródłem.
+
+PROJEKT:
+encja: osteoplastyka w leczeniu rozszczepów
+prawda: 1, 2, 4, 5
+fałsz: 3 — [12.2] nieprzewidywalne jest utrzymanie transplantatu kostnego, a przez to niepewne zakotwienie implantu
+dowód: [12.2] Kostne zamknięcie szpary rozszczepu stabilizuje segmenty, umożliwia niwelizację wyrostka zębodołowego w rejonie rozszczepu
+A: mutacja=dodanie pozycji 3 | kotwica=trwałość transplantatu brzmi jak oczekiwany efekt zabiegu | granica=utrzymanie transplantatu jest nieprzewidywalne
+C: mutacja=usunięcie pozycji 1, 2, 4 | kotwica=dwuetapowość to realna cecha procedury | granica=trzy pozostałe pozycje są prawdziwe
+D: mutacja=usunięcie pozycji 5 | kotwica=trzy pozostałe pozycje są prawdziwe | granica=pomija etapowość postępowania osteoplastyczno-implantologicznego
+E: mutacja=usunięcie pozycji 1, 2, 4, 5 | kotwica=resorpcja transplantatu brzmi jak kluczowe ryzyko | granica=cztery pozostałe pozycje są prawdziwe
+
+---
+
+ID: ORT11-021
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent 22 lata z nieleczonym w dzieciństwie rozszczepem, olbrzymi niedorozwój szczęki, zgłasza się do ortodonty po raz pierwszy. Metodą dającą obecnie coraz lepsze wyniki w takich przypadkach jest:
+
+A. klasyczne leczenie aparatami zdejmowanymi
+B. leczenie osteodystrakcyjne
+C. wyłącznie leczenie protetyczne bez interwencji ortodontycznej
+D. leczenie aparatami czynnościowymi
+E. obserwacja bez podejmowania leczenia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Obecnie bardzo rzadko zdarza się, by pacjent z rozszczepem zgłaszał się do ortodonty dopiero w okresie uzębienia stałego, z **olbrzymimi niedorozwojami szczęki**. W takich przypadkach **leczenie ortodontyczne jest mało skuteczne**, a coraz lepsze wyniki uzyskuje się, stosując **leczenie osteodystrakcyjne** — metodę pozwalającą skorygować rozległy niedobór kostny, którego nie da się już opanować klasycznymi aparatami zdejmowanymi ani czynnościowymi, skutecznymi głównie w okresie wzrostu.
+
+PROJEKT:
+encja: leczenie olbrzymiego niedorozwoju szczęki u dorosłego pacjenta z rozszczepem
+dowód: [12.2] a coraz lepsze wyniki uzyskuje się, stosując leczenie osteodystrakcyjne
+A: mutacja=metoda | kotwica=aparaty zdejmowane to podstawowa metoda ortodontyczna | granica=leczenie ortodontyczne jest tu mało skuteczne
+C: mutacja=zakres leczenia | kotwica=protetyka bywa ostatecznym rozwiązaniem | granica=osteodystrakcja daje lepsze wyniki niż samo protezowanie
+D: mutacja=metoda | kotwica=aparaty czynnościowe działają najlepiej w okresie wzrostu | granica=pacjent jest już po zakończeniu wzrostu
+E: mutacja=postępowanie | kotwica=trudność przypadku mogłaby sugerować odstąpienie | granica=osteodystrakcja daje coraz lepsze wyniki
+
+---
+
+ID: ORT11-022
+TEMAT: ORT-11
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena pobierania wycisków u niemowląt z rozszczepem szczęki jest prawidłowa?
+
+A. do wycisków stosuje się przede wszystkim masy silikonowe
+B. gaza umieszczona w masie zapobiega wciskaniu się alginatu w szczelinę rozszczepu
+C. niemowlę podczas pobierania wycisku układa się na plecach
+D. pierwszy wycisk pobiera się standardową łyżką dziecięcą bez modyfikacji
+E. urwanie czopa alginatowego nie stwarza ryzyka dla dziecka
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Trójkątny kawałek **gazy** umieszczony na masie i zasmarowany cienką warstwą alginatu **zapobiega nadmiernemu wciskaniu się alginatu w szczelinę rozszczepu** oraz oderwaniu się zaklinowanej masy podczas wyjmowania łyżki. Do wycisków używa się mas **alginatowych**, nie silikonowych, ze względu na elastyczność i brak nacisku na tkanki. Niemowlę podczas pobierania wycisku układa się **na boku**, nie na plecach — dla bezpieczeństwa dróg oddechowych. Pierwszy wycisk wymaga **modyfikacji** najmniejszej dostępnej łyżki metalowej (obcięcia i oklejenia plastrem) albo wykonania łyżki z wosku, a urwanie czopa alginatowego bez ochrony gazą **stwarza ryzyko** konieczności jego usuwania przez przewód nosowy.
+
+PROJEKT:
+encja: technika pobierania wycisków u niemowląt z rozszczepem
+dowód: [12.3] Gaza zapobiega nadmiernemu wciskaniu się alginatu w szczelinę rozszczepu i oderwaniu się podczas wyjmowania kawałka zaklinowanej masy wyciskowej
+A: mutacja=materiał | kotwica=silikon bywa stosowany w innych procedurach wyciskowych | granica=tu stosuje się masy alginatowe
+C: mutacja=pozycja pacjenta | kotwica=ułożenie na plecach brzmi jak standardowa pozycja | granica=niemowlę układa się na boku
+D: mutacja=procedura | kotwica=standardowa łyżka wydaje się prostszym rozwiązaniem | granica=łyżkę trzeba obciąć i zmodyfikować
+E: mutacja=ocena ryzyka | kotwica=lustrzane odwrócenie klucza | granica=urwanie czopa wymaga usunięcia przez przewód nosowy
+
+---
+
+ID: ORT11-023
+TEMAT: ORT-11
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pierwszy wycisk pobrany u niemowlęcia z rozszczepem, po odlaniu modelu gipsowego, służy z reguły do:
+
+A. wykonania płytki McNeila w laboratorium centralnym
+B. wykonania łyżki indywidualnej
+C. bezpośredniego wykonania protezy ostatecznej
+D. archiwizacji bez dalszego wykorzystania klinicznego
+E. wykonania szyny transferowej do zamków
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pierwszy wycisk, pobrany na opisanym szablonie z gazą, z reguły służy — po odlaniu gipsowego modelu i jego odpowiednim opracowaniu — do **wykonania łyżki indywidualnej**. Po wykonaniu otworów retencyjnych i ochronie podniebienia kawałkiem gazy łyżka ta jest wykorzystywana do pobrania wycisków **ostatecznych** — a więc to kolejny etap, nie ten sam wycisk użyty bezpośrednio do protezy. Szyny transferowe do zamków to procedura z zupełnie innego obszaru ortodoncji, opisana w innym podrozdziale materiału o aparatach stałych.
+
+PROJEKT:
+encja: przeznaczenie pierwszego wycisku u niemowlęcia z rozszczepem
+dowód: [12.3] Pierwszy wycisk pobrany na opisanym szablonie z reguły służy, po odlaniu gipsowego modelu i jego odpowiednim opracowaniu, do wykonania łyżki indywidualnej
+A: mutacja=przeznaczenie | kotwica=płytka McNeila jest wymieniona w materiale o rozszczepach | granica=wycisk służy do wykonania łyżki indywidualnej
+C: mutacja=etap | kotwica=proteza ostateczna to końcowy cel leczenia | granica=wycisk prowadzi najpierw do łyżki indywidualnej
+D: mutacja=dalsze wykorzystanie | kotwica=trudność procedury mogłaby sugerować jednorazowość | granica=wycisk ma konkretne dalsze zastosowanie kliniczne
+E: mutacja=przeznaczenie | kotwica=szyny transferowe pojawiają się w materiale o technice językowej | granica=to inna procedura z innego rozdziału

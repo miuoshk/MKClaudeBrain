@@ -1,0 +1,201 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER13-001
+
+Rozpoczęcie fazy podtrzymującej wymaga jednoczesnego spełnienia kryterium wskaźnika krwawienia przy zgłębnikowaniu oraz głębokości kieszonek, które wynoszą odpowiednio:
+
+A. poniżej 10% oraz do 5 mm przy braku krwawienia w danym miejscu
+B. poniżej 15% oraz do 3 mm lub 4 mm bez krwawienia w danym miejscu
+C. poniżej 20% oraz do 4 mm niezależnie od krwawienia w danym miejscu
+D. poniżej 10% oraz do 3 mm, a obecność kieszonek 4 mm wyklucza rozpoczęcie fazy podtrzymującej
+E. poniżej 10% oraz do 3 mm lub 4 mm bez krwawienia w danym miejscu
+
+### PER13-002
+
+Pacjent zgłasza się na wizytę kontrolną w fazie podtrzymującej. Przy zębie 24 głębokość kieszonki wynosi 2 mm, nie stwierdza się krwawienia przy zgłębnikowaniu, obecny jest niewielki złóg naddziąsłowy. W tym miejscu należy:
+
+A. wykonać mechanoterapię poddziąsłową w celu wygładzenia powierzchni korzenia
+B. usunąć złóg naddziąsłowy i dodatkowo opracować dno kieszonki
+C. usunąć profesjonalnie złóg naddziąsłowy i odstąpić od instrumentacji poddziąsłowej
+D. odstąpić od zabiegów i skrócić odstęp między kolejnymi wizytami kontrolnymi
+E. rozpocząć ponownie leczenie przyczynowe w obrębie całego uzębienia
+
+### PER13-003
+
+Oceń poprawność stwierdzeń dotyczących podtrzymującego leczenia periodontologicznego:
+
+1) Podtrzymujące leczenie periodontologiczne ogranicza się do procedur prewencyjnych powtarzanych w odpowiednich odstępach czasu.
+2) Uaktualnienie wywiadu obejmuje pytania o nowo rozpoznane choroby, nowo włączone leki oraz zmianę nawyku palenia tytoniu.
+3) Odstęp między wizytami kontrolnymi ustala się na podstawie stadium choroby, pomijając czynniki ryzyka takie jak palenie i cukrzyca.
+4) Fazę podtrzymującą kończy się z chwilą stwierdzenia u pacjenta wygojenia przyzębia.
+5) Stwierdzenie nawrotu choroby przyzębia na wizycie kontrolnej jest wskazaniem do ponownego leczenia przyczynowego.
+
+A. żadne z wymienionych
+B. 2 i 5
+C. 3 i 4
+D. 1, 2, 4 i 5
+E. 2 i 4
+
+### PER13-004
+
+Wzrost ryzyka utraty przyczepu w miejscu, w którym w fazie podtrzymującej stwierdza się krwawienie podczas zgłębnikowania, wynosi:
+
+A. mniej niż 1,5 raza
+B. około 1,5 raza
+C. 2 do 3 razy
+D. od 4 do 6 razy
+E. ponad 10 razy
+
+### PER13-005
+
+Oceń poprawność stwierdzeń dotyczących doksycykliny w małej dawce stosowanej w fazie podtrzymującej:
+
+1) Lek podaje się w dawce 20 mg dwa razy dziennie przez okres 3 miesięcy.
+2) Efekt terapeutyczny wynika z bakteriobójczego wyjałowienia kieszonki przyzębnej z periopatogenów.
+3) Skuteczność potwierdzono głównie w leczeniu kieszonek o głębokości przekraczającej 7 mm.
+4) Uzyskiwana poprawa położenia przyczepu łącznotkankowego mieści się w przedziale od 0,4 do 0,45 mm.
+5) Europejska Federacja Periodontologiczna rekomendowała stosowanie modulatorów w oparciu o metaanalizy badań.
+
+A. 1, 3 i 4
+B. 1, 4 i 5
+C. 1, 3 i 5
+D. tylko 3
+E. 2 i 3
+
+### PER13-006
+
+Oceń poprawność stwierdzeń dotyczących leków przeciwzapalnych i kwasów omega-3 w fazie podtrzymującej:
+
+1) Niesteroidowe leki przeciwzapalne zwiększają wytwarzanie prostaglandyny PGE2 w tkankach przyzębia.
+2) Niesteroidowe leki przeciwzapalne w tym wskazaniu przeznaczone są do stosowania przewlekłego.
+3) Do działań niepożądanych niesteroidowych leków przeciwzapalnych należą problemy gastryczne i upośledzenie hemopoezy.
+4) Kwasy tłuszczowe omega-3 łączy się z kwasem acetylosalicylowym w małej dawce 75 mg.
+5) Kwasy tłuszczowe omega-3 działają przez zwiększenie stężenia eikozanoidów i reaktywnych form tlenu.
+
+A. 1 i 3
+B. żadne z wymienionych
+C. 3 i 4
+D. 2 i 3
+E. 1, 2, 3 i 5
+
+### PER13-007
+
+Oceń poprawność stwierdzeń dotyczących witamin C i D w leczeniu podtrzymującym:
+
+1) Niedobór witaminy C w osoczu wiąże się ze zwiększonym ryzykiem rozwoju zapalenia przyzębia.
+2) Witamina C jest silnym antyoksydantem zmniejszającym stężenie wolnych rodników tlenowych.
+3) Witamina D nasila wydzielanie cytokin prozapalnych IL-1 i TNF-alfa oraz obniża ekspresję IL-10.
+4) Witamina D wpływa na metabolizm wapnia oraz na wzrost i mineralizację kości.
+5) Suplementacja witaminy C w diecie zmniejsza głębokość kieszonek i wskaźnik krwawienia.
+
+A. tylko 1
+B. 1, 2, 4 i 5
+C. 1, 2, 3 i 4
+D. 2 i 4
+E. 1, 3, 4 i 5
+
+### PER13-008
+
+Berneński model heksagonalny stosowany w fazie podtrzymującej służy do:
+
+A. graficznego przedstawienia ryzyka nawrotu i wyliczenia terminu kolejnej kontroli
+B. oceny stopnia zaawansowania utraty przyczepu na podstawie pomiaru w sześciu punktach
+C. klasyfikowania zapaleń przyzębia według stadium i stopnia progresji choroby
+D. oceny skuteczności higieny domowej na podstawie wskaźnika płytki w sześciu sektorach
+E. ustalania wskazań do antybiotykoterapii ogólnej u pacjentów z zapaleniem przyzębia
+
+### PER13-009
+
+Ryzyko utraty zęba u pacjenta nieprzystępującego do leczenia podtrzymującego w porównaniu z pacjentem utrzymującym współpracę z periodontologiem:
+
+A. pozostaje na zbliżonym poziomie
+B. wzrasta około dwukrotnie
+C. wzrasta około trzykrotnie
+D. wzrasta ponad pięciokrotnie
+E. wzrasta ponad dwudziestokrotnie
+
+### PER13-010
+
+Zastosowanie probiotyków zawierających Streptococcus salivarius lub Lactobacillus reuteri w fazie podtrzymującej opiera się na koncepcji:
+
+A. wyjałowienia kieszonki przyzębnej z bakterii tlenowych i beztlenowych
+B. trwałego obniżenia pH biofilmu poddziąsłowego przez bakterie wytwarzające kwas mlekowy
+C. wytwarzania przez bakterie probiotyczne antybiotyku hamującego kolagenazę tkankową
+D. zastąpienia szczepów probiotycznych przez fizjologiczną florę jamy ustnej
+E. przywrócenia eubiozy przez zastąpienie bakterii patologicznych szczepami korzystnymi
+
+### PER13-011
+
+U pacjentki w fazie podtrzymującej przy zębie 36 stwierdzono kieszonkę o głębokości 5 mm z krwawieniem podczas zgłębnikowania i wyczuwalnym złogiem poddziąsłowym. Postępowaniem właściwym w tym miejscu jest:
+
+A. odstąpienie od instrumentacji do czasu ponownej oceny za 3 miesiące
+B. polerowanie powierzchni naddziąsłowych aparatem powietrzno-proszkowym bez instrumentacji poddziąsłowej
+C. wygładzanie powierzchni korzenia dopiero po przekroczeniu głębokości 7 mm
+D. mechanoterapia poddziąsłowa prowadząca do uzyskania kieszonki nieaktywnej
+E. ponowne leczenie przyczynowe obejmujące całe uzębienie pacjentki
+
+### PER13-012
+
+Oceń poprawność stwierdzeń dotyczących przebiegu i uzasadnienia fazy podtrzymującej:
+
+1) Leczenie podtrzymujące trwa tak długo, jak długo pacjent ma zęby lub wszczepy śródkostne.
+2) Brak krwawienia podczas zgłębnikowania w fazie podtrzymującej wskazuje na czynną utratę przyczepu.
+3) Kliniczne wygojenie przyzębia oznacza odbudowę struktur utraconych w przebiegu zapalenia przyzębia.
+4) Zapalenie dziąseł u tych pacjentów przebiega na zredukowanym przyzębiu, co sprzyja szybkiemu nawrotowi zapalenia przyzębia.
+5) Nieregularne zgłaszanie się na wizyty kontrolne pozostaje bez wpływu na progresję choroby przyzębia.
+
+A. 1 i 4
+B. 2 i 3
+C. 1 i 5
+D. 1, 2, 3 i 4
+E. 1, 2 i 4
+
+### PER13-013
+
+Planując wizyty kontrolne w fazie podtrzymującej, nie jest uzasadnione:
+
+A. przeznaczenie na wizytę kontrolną od 45 do 60 minut
+B. wyznaczenie stałego odstępu 12 miesięcy niezależnie od stanu klinicznego
+C. planowanie od 2 do 4 wizyt kontrolnych w ciągu roku
+D. skrócenie odstępu do 3 miesięcy u pacjenta palącego z cukrzycą
+E. uwzględnienie podatności genetycznej przy ustalaniu terminu kolejnej kontroli
+
+### PER13-014
+
+Wskaż prawdziwe stwierdzenie dotyczące profesjonalnego mechanicznego usuwania płytki w fazie podtrzymującej:
+
+A. zastępuje domowe zabiegi higieniczne u pacjentów po leczeniu przyczynowym
+B. jego regularne wykonywanie zwiększa ryzyko utraty przyczepu łącznotkankowego
+C. ogranicza się je do pacjentów z kieszonkami głębszymi niż 4 mm
+D. wykonywane z zaplanowaną częstością zmniejsza ryzyko utraty zębów
+E. obejmuje instrumentację poddziąsłową miejsc o głębokości kieszonki 2 mm

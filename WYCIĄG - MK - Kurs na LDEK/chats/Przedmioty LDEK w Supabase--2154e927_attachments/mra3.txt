@@ -1,0 +1,283 @@
+ID: CEM-MRA1-061
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: W ciężkiej anafilaksji lekiem pierwszego rzutu jest adrenalina domięśniowo, podana jak najszybciej.
+WYJAŚNIENIE:
+Ciężka reakcja anafilaktyczna to zagrażający życiu problem dróg oddechowych, oddychania lub krążenia. Lekiem pierwszego rzutu jest **adrenalina domięśniowo** (u dorosłego 0,5 mg), podana od razu po rozpoznaniu.
+
+Adrenalina przez receptory α1 obkurcza naczynia i zmniejsza obrzęk, przez β1 podnosi rzut serca, a przez β2 rozszerza oskrzela i hamuje uwalnianie mediatorów z komórek tucznych. Glikokortykosteroidy i leki przeciwhistaminowe działają za wolno i nie odwracają wstrząsu.
+PIVOT: a | lek ratujący życie w minutach vs lek wspomagający o opóźnionym działaniu
+DLACZEGO-NIE:
+a: Hydrokortyzon działa po kilku godzinach, nie odwraca wstrząsu ani obrzęku krtani i nie jest lekiem pierwszego rzutu.
+b: Cetyryzyna łagodzi wyłącznie objawy skórne, nie wpływa na skurcz oskrzeli ani hipotensję.
+d: Nalokson jest odtrutką w zatruciu opioidami i nie ma zastosowania w anafilaksji.
+e: Aspiryna nie działa w anafilaksji, a jako NLPZ sama bywa jej wyzwalaczem.
+PUŁAPKA: Hydrokortyzon kojarzy się z leczeniem alergii, lecz jest lekiem drugiego rzutu o działaniu opóźnionym o kilka godzin.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 18] „Podawanie produktów leczniczych drogą dożylną, domięśniową, podskórną, doustną, podjęzykową, wziewną”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Sytuacje-szczegolne.pdf] „Gdy podejrzewa się anafilaksję, należy jak najszybciej podać pacjentowi domięśniowo (im) adrenalinę (0,5 mg”
+dowód-www: [https://core.ac.uk/download/437482164.pdf] „We suggest against the routine use of corticosteroids to treat anaphylaxis”
+pewność: 3
+uwaga: Dowód lokalny jedynie kontekstowy (drogi podania leków w medycznych czynnościach ratunkowych); klucz opiera się na wytycznych ERC 2021.
+---
+ID: CEM-MRA1-062
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Rękoczyn Esmarcha to wysunięcie żuchwy – bezprzyrządowa metoda udrażniania dróg oddechowych u poszkodowanego urazowego.
+WYJAŚNIENIE:
+Manewr Esmarcha (wysunięcie żuchwy, jaw thrust) przesuwa żuchwę ku przodowi bez odginania głowy. To metoda **bezprzyrządowa**, stosowana zwłaszcza przy **podejrzeniu urazu kręgosłupa szyjnego**.
+
+Nasada języka i nagłośnia są związane z żuchwą, więc jej wysunięcie odsuwa je od tylnej ściany gardła i otwiera drogi oddechowe. Brak odgięcia głowy ogranicza ruch w odcinku szyjnym, dlatego u pacjenta urazowego ten rękoczyn zastępuje odgięcie głowy i uniesienie żuchwy.
+PIVOT: c | sam rękoczyn wysunięcia żuchwy bez odgięcia głowy vs pełny potrójny rękoczyn
+DLACZEGO-NIE:
+b: Wysunięcie żuchwy wykonuje się rękami, bez sprzętu, więc nie jest to przyrządowa metoda udrażniania dróg oddechowych.
+c: U pacjenta urazowego wysunięcie żuchwy wykonuje się bez odginania głowy, aby nie poruszać kręgosłupa szyjnego.
+d: Przy zachłyśnięciu ciałem obcym stosuje się kaszel, uderzenia w okolicę międzyłopatkową i uciśnięcia nadbrzusza, nie wysunięcie żuchwy.
+e: Zestaw zawiera stwierdzenie o zachłyśnięciu, które jest fałszywe, więc nie może być prawdziwy w całości.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 6] „udrożnienia dróg oddechowych za pomocą rękoczynów udrażniających, – udrożnienia z zastosowaniem rurki ustno-gardłowej”
+dowód-www: [https://asa2.silverchair.com/anesthesiology/article/99/6/1463/40814/Who-Invented-the-Jaw-Thrust] „Esmarch is generally regarded as the maneuver's inventor”
+dowód-www: [https://servmed.net/file/13022024_3.Udrażnianie dróg oddechowych.pdf] „Rękoczyn ten stosuje się u pacjentów u których podejrzewany urazu kręgosłupa szyjnego”
+pewność: 2
+spór-klucza: [siła: średnia] W części polskich podręczników „rękoczyn Esmarcha” oznacza potrójny rękoczyn (odgięcie głowy, wysunięcie żuchwy, otwarcie ust), co czyni obronnym stwierdzenie o odgięciu głowy i wysunięciu żuchwy; konstrukcja opcji (para bez-/przyrządowe, zestaw z pierwszym stwierdzeniem) wskazuje jednak na wysunięcie żuchwy u pacjenta urazowego.
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-MRA1-063
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: e
+ZASADA: Defibrylacja VF u dorosłych: pierwsze wyładowanie co najmniej 150 J (dwufazowo), kolejne o tej samej lub większej energii, do 360 J.
+WYJAŚNIENIE:
+Wytyczne ERC 2015 zalecały dla fali dwufazowej **pierwsze wyładowanie co najmniej 150 J**, a kolejne z tą samą lub wyższą energią (150–360 J); przy niepewności co do ustawień – najwyższą energię. Schemat **200–200–360 J** jako jedyny mieści się w tych granicach.
+
+Energia poniżej ok. 150 J często nie depolaryzuje krytycznej masy mięśnia komór, więc nie przerywa migotania. Wzrost energii przy kolejnych próbach zwiększa szansę skutecznej defibrylacji opornego VF.
+PIVOT: c | najmniejsza energia pierwszego wyładowania u dorosłego co najmniej 150 J
+DLACZEGO-NIE:
+a: Energie 20–30 J są właściwe dla defibrylacji wewnętrznej lub małych dzieci, a u dorosłego nie przerywają migotania komór.
+b: Wyładowania 50–100 J są za słabe dla dorosłego, ponieważ pierwsze ma mieć co najmniej 150 J.
+c: Pierwsze wyładowanie 50 J i drugie 100 J leżą poniżej minimalnych 150 J, mimo zachowanej eskalacji.
+d: Stałe 100 J jest poniżej progu 150 J dla dorosłego, więc żadne z wyładowań nie spełnia zaleceń.
+PUŁAPKA: Schemat narastającej energii od małych wartości przypomina dawkowanie u dzieci (4 J/kg); u dorosłego już pierwsze wyładowanie ma co najmniej 150 J.
+PROJEKT:
+dowód: [prm__2023 art. 14 pkt 1] „resuscytację krążeniowo-oddechową, bezprzyrządową i przyrządową, z podaniem tlenu oraz zastosowaniem według wskazań defibrylatora zautomatyzowanego”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/02/rozdz1.pdf] „dla fali dwufazowej rektalinearnej i ściętej wykładniczo wynosi co najmniej 150 J dla pierwszego wyładowania”
+pewność: 2
+uwaga: Cytat pochodzi z wytycznych 2021, które w zakresie energii defibrylacji powtarzają zalecenie ERC 2015 (≥150 J, eskalacja do 360 J); dowód lokalny kontekstowy.
+---
+ID: CEM-MRA1-064
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: d
+ZASADA: Saturacja 88–92% to docelowy zakres u chorego z POChP, a nie wskazanie do natychmiastowej intubacji.
+WYJAŚNIENIE:
+U chorego z **zaostrzeniem POChP** SatO2 90% mieści się w docelowym zakresie **88–92%**, więc nie jest wskazaniem do natychmiastowej intubacji. Leczy się go kontrolowaną tlenoterapią, lekami rozszerzającymi oskrzela i w razie potrzeby wentylacją nieinwazyjną.
+
+Pozostałe stany odbierają choremu zdolność do samodzielnego oddychania lub ochrony dróg oddechowych: NZK, GCS < 9 z utratą odruchów obronnych, niestabilna klatka piersiowa z oddechem paradoksalnym, zatrucie środkiem porażającym mięśnie oddechowe.
+PIVOT: c | niewydolność mechaniki oddychania vs akceptowalna saturacja w POChP
+DLACZEGO-NIE:
+a: Należy: w nagłym zatrzymaniu krążenia zabezpiecza się drogi oddechowe i prowadzi wentylację kontrolowaną.
+b: Należy: GCS < 9 oznacza utratę odruchów obronnych i zagrożenie aspiracją, co jest wskazaniem do intubacji.
+c: Należy: niestabilna klatka piersiowa daje oddech paradoksalny i niewydolność oddechową wymagającą wentylacji kontrolowanej.
+e: Należy: porażenie mięśni oddechowych znosi spontaniczną wentylację, więc konieczna jest intubacja i oddech kontrolowany.
+PUŁAPKA: Wartość SatO2 90% wydaje się niska, lecz u chorego z POChP jest celem tlenoterapii, a nie progiem intubacji.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 8] „8. Wykonanie intubacji dotchawiczej w nagłym zatrzymaniu krążenia.”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Sytuacje-szczegolne.pdf] „88–92% dla chorych z przewlekłą obturacyjną chorobą płuc [POChP]”
+pewność: 3
+---
+ID: CEM-MRA1-065
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Wielomocz, pragnienie, odwodnienie, zapach acetonu i oddech Kussmaula to obraz hiperglikemii z kwasicą ketonową.
+WYJAŚNIENIE:
+Pragnienie, wielomocz, suchość skóry, hipotonia, **zapach acetonu** i **oddech Kussmaula** z bólem brzucha i wymiotami to typowy obraz **kwasicy ketonowej w hiperglikemii**. Wstępne rozpoznanie to hiperglikemia.
+
+Niedobór insuliny podnosi glikemię, a glukozuria wywołuje diurezę osmotyczną, odwodnienie i hipotonię. Lipoliza daje ciała ketonowe: aceton czuć w oddechu, kwasica metaboliczna wymusza głęboki oddech Kussmaula i podrażnia otrzewną, co daje ból brzucha i wymioty.
+PIVOT: a | zapach acetonu i oddech Kussmaula wraz z wielomoczem vs poty, drżenie i splątanie
+DLACZEGO-NIE:
+a: Hipoglikemia daje poty, drżenie, głód i zaburzenia świadomości, bez wielomoczu, acetonu i oddechu Kussmaula.
+b: Ostra niewydolność nerek przebiega zwykle ze skąpomoczem, nie z wielomoczem i zapachem acetonu.
+c: Hipokaliemia daje osłabienie mięśni i zaburzenia rytmu, bez odwodnienia z wielomoczem i ketozy.
+e: Ostre zapalenie trzustki daje silny ból w nadbrzuszu, ale nie wywołuje wielomoczu, pragnienia ani zapachu acetonu.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 9] „Ogólne informacje dotyczące objawów padaczki, cukrzycy, zawału mięśnia sercowego, udaru mózgu, zatruć.”
+dowód-www: [https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka] „may breathe rapidly and deeply to compensate for acidemia (Kussmaul respirations)”
+dowód-www: [https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-disorders-of-carbohydrate-metabolism/diabetic-ketoacidosis-dka] „They may also have fruity breath due to exhaled acetone.”
+pewność: 3
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-MRA1-066
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: b
+ZASADA: Silny, wędrujący ból w klatce piersiowej oporny na opioidy z asymetrią tętna i ciśnienia na kończynach sugeruje rozwarstwienie aorty.
+WYJAŚNIENIE:
+Nagły, bardzo silny ból w klatce piersiowej, **niereagujący na opioidy**, promieniujący w różnych kierunkach, z **asymetrią tętna i ciśnienia** na kończynach wskazuje na rozwarstwienie aorty.
+
+Krew wnika w błonę środkową aorty i tworzy fałszywy kanał, który przesuwa się wzdłuż naczynia, dlatego ból wędruje. Płat rozwarstwienia zamyka ujścia odgałęzień łuku aorty i tętnic kończyn, co daje różnicę tętna i ciśnienia między stronami.
+PIVOT: a | asymetria tętna i ciśnienia na kończynach vs ból zamostkowy bez różnic między stronami
+DLACZEGO-NIE:
+a: Ból w zawale STEMI zwykle zmniejsza się po opioidach i nie daje asymetrii tętna ani ciśnienia na kończynach.
+c: Zator tętnicy płucnej daje duszność, ból opłucnowy i tachykardię, bez różnicy tętna między kończynami.
+d: Ból w zapaleniu osierdzia zależy od pozycji i oddechu, a tętno na kończynach pozostaje symetryczne.
+e: Ostre zapalenie pęcherzyka żółciowego daje ból w prawym podżebrzu z gorączką, bez asymetrii tętna.
+PROJEKT:
+dowód: [prm__2023 art. 3 pkt 8] „stan polegający na nagłym lub przewidywanym w krótkim czasie pojawieniu się objawów pogarszania zdrowia”
+dowód-www: [https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection] „Limb blood pressures may differ, sometimes by > 30 mm Hg; this finding suggests a poor prognosis.”
+dowód-www: [https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection] „The pain frequently migrates from the original location as the dissection extends along the aorta.”
+pewność: 3
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-MRA1-067
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: d
+ZASADA: W NZK u ciężarnej w III trymestrze nie układa się jej płasko z uniesionymi nogami; macicę przemieszcza się ręcznie w lewo.
+WYJAŚNIENIE:
+Ułożenie ciężarnej **płasko na plecach z uniesionymi kończynami** nie należy do postępowania, bo nasila **ucisk aortalno-żylny** przez ciężarną macicę. RKO prowadzi się na twardym podłożu z **ręcznym przemieszczeniem macicy w lewo**.
+
+Od ok. 20. tygodnia macica uciska żyłę główną dolną i aortę, co zmniejsza powrót żylny i skuteczność uciśnięć. Pozostałe elementy BLS i ALS (wezwanie ZRM, uciśnięcia, AED z energią jak u dorosłych) wykonuje się bez zmian.
+PIVOT: a | defibrylacja u ciężarnej wykonywana bez zmian vs ułożenie nasilające ucisk aortalno-żylny
+DLACZEGO-NIE:
+a: Należy: defibrylację u ciężarnej wykonuje się według standardowych zasad, a wyładowanie nie szkodzi płodowi.
+b: Należy: uciskanie klatki piersiowej jest podstawą RKO także u kobiety w ciąży.
+c: Należy: ręczne przemieszczenie macicy w lewo zmniejsza ucisk żyły głównej dolnej i poprawia powrót żylny.
+e: Należy: niezwłoczne wezwanie ZRM umożliwia ALS i szybki transport do ewentualnego cięcia cesarskiego ratującego życie.
+PUŁAPKA: Uniesienie kończyn kojarzy się z pozycją przeciwwstrząsową, lecz u ciężarnej w III trymestrze ułożenie na plecach bez przemieszczenia macicy pogarsza krążenie.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 6] „prowadzenia postępowania w ramach resuscytacji krążeniowo-oddechowej u dorosłych, w tym u kobiet ciężarnych”
+dowód-www: [https://cgo.mod.uk/clinical-guidelines-for-operations/resuscitation-guidelines/resuscitation-in-pregnancy/] „Aortocaval compression can be relieved by manual left uterine displacement or left lateral tilt”
+dowód-www: [https://cgo.mod.uk/clinical-guidelines-for-operations/resuscitation-guidelines/resuscitation-in-pregnancy/] „No change to standard ALS”
+pewność: 3
+---
+ID: CEM-MRA1-068
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: b
+ZASADA: Przy łagodnej niedrożności dróg oddechowych ciałem obcym (skuteczny kaszel) pierwszym krokiem jest zachęcanie do kaszlu.
+WYJAŚNIENIE:
+Łagodna niedrożność oznacza, że chory mówi, oddycha i **kaszle skutecznie**. Pierwszym krokiem jest **zachęcanie do kaszlu** i obserwacja.
+
+Kaszel wytwarza wyższe ciśnienie w drogach oddechowych niż jakikolwiek rękoczyn ratownika. Uderzenia w plecy i uciśnięcia nadbrzusza stosuje się dopiero przy ciężkiej niedrożności (kaszel nieskuteczny), bo same niosą ryzyko urazu i mogą przemieścić ciało obce.
+PIVOT: a | skuteczny kaszel vs kaszel nieskuteczny jako próg do uderzeń w plecy
+DLACZEGO-NIE:
+a: Uderzenia w okolicę międzyłopatkową stosuje się dopiero wtedy, gdy kaszel staje się nieskuteczny.
+c: Uciśnięcia nadbrzusza wykonuje się po 5 nieskutecznych uderzeniach w plecy przy ciężkiej niedrożności.
+d: Uciskanie klatki piersiowej podejmuje się dopiero, gdy chory z niedrożnością traci przytomność.
+e: Pochylenie głową w dół nie jest pierwszym krokiem i nie zastępuje własnego, skutecznego kaszlu chorego.
+PUŁAPKA: Uderzenia w plecy są pierwszym rękoczynem przy ciężkiej niedrożności, nie przy łagodnej ze skutecznym kaszlem.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 6] „usunięcia ciała obcego – stałego z dróg oddechowych, ucisku nadbrzusza lub masażu zewnętrznego serca”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/02/rozdz1.pdf] „Należy zachęcać poszkodowanego do kaszlu.”
+pewność: 3
+---
+ID: CEM-MRA1-069
+TEMAT: MRA-03
+TYP: T-OCEN
+KLUCZ: b
+ZASADA: Anafilaksja po znieczuleniu: przerwać zabieg, wezwać pomoc, adrenalina 0,5 mg im, tlen, a przy skurczu oskrzeli salbutamol.
+WYJAŚNIENIE: Chrypka i uczucie przeszkody w drogach oddechowych z wysypką i tachykardią to anafilaksja zagrażająca życiu, w której liczą się adrenalina domięśniowo i leczenie objawowe.
+STWIERDZENIA:
+1 | F | Dokończenie zabiegu | Objawy ze strony dróg oddechowych i krążenia oznaczają anafilaksję zagrażającą życiu, więc zabieg przerywa się natychmiast. | Należy przerwać zabieg, wezwać pomoc i rozpocząć leczenie anafilaksji.
+2 | P | Adrenalina 0,5 mg im i wezwanie pomocy | Adrenalina 0,5 mg domięśniowo jest lekiem pierwszego rzutu w anafilaksji u dorosłego, podawanym bez zwłoki.
+3 | P | Salbutamol w nebulizacji i tlen | Tlen w wysokim przepływie i salbutamol przy skurczu oskrzeli są leczeniem wspomagającym po adrenalinie.
+4 | F | Adrenalina 1 mg iv natychmiast | Bolus 1 mg iv to dawka w zatrzymaniu krążenia; u chorego z zachowanym krążeniem grozi groźnymi arytmiami i nadciśnieniem. | Adrenalinę podaje się domięśniowo 0,5 mg; dożylnie tylko w małych, miareczkowanych dawkach.
+5 | F | Fenazolina im jako leczenie | Lek przeciwhistaminowy działa wolno, nie odwraca obrzęku krtani ani wstrząsu i nie zastępuje adrenaliny. | Lek przeciwhistaminowy jest co najwyżej leczeniem uzupełniającym po adrenalinie.
+PIVOT: 4 | dawka i droga adrenaliny w anafilaksji vs w zatrzymaniu krążenia
+PUŁAPKA: Dawka 1 mg dożylnie pochodzi z algorytmu NZK; u chorego z tętnem adrenalinę podaje się domięśniowo.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 18] „Podawanie produktów leczniczych drogą dożylną, domięśniową, podskórną, doustną, podjęzykową, wziewną”
+dowód: [uzlek__2023 art. 30] „Lekarz ma obowiązek udzielać pomocy lekarskiej w każdym przypadku, gdy zwłoka w jej udzieleniu mogłaby spowodować niebezpieczeństwo utraty życia”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/03/Sytuacje-szczegolne.pdf] „Gdy podejrzewa się anafilaksję, należy jak najszybciej podać pacjentowi domięśniowo (im) adrenalinę (0,5 mg”
+dowód-www: [https://core.ac.uk/download/437482164.pdf] „Beta-2 agonists (such as salbutamol) may be useful as an adjunct treatment for lower respiratory symptoms”
+dowód-www: [https://core.ac.uk/download/437482164.pdf] „We suggest that antihistamines are not used as part of the initial emergency treatment for anaphylaxis”
+pewność: 3
+---
+ID: CEM-MRA1-070
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Świadek bez przeszkolenia medycznego zaczyna uciśnięcia, gdy poszkodowany nie reaguje i nie oddycha prawidłowo – bez badania tętna.
+WYJAŚNIENIE:
+Nieprofesjonalny świadek rozpoznaje zatrzymanie krążenia po dwóch cechach: poszkodowany **nie reaguje** i **nie oddycha prawidłowo**. Wtedy wzywa pomoc i zaczyna uciśnięcia klatki piersiowej.
+
+Badanie tętna przez osoby bez przeszkolenia jest niewiarygodne i opóźnia RKO, dlatego wytyczne go nie wymagają. Oddech agonalny traktuje się jak brak oddechu.
+PIVOT: a | brak prawidłowego oddechu vs badanie tętna niewiarygodne u laika
+DLACZEGO-NIE:
+a: Badanie tętna na tętnicy szyjnej jest u laika niewiarygodne i opóźnia rozpoczęcie uciśnięć.
+b: Tętno na tętnicy udowej jest jeszcze trudniejsze do oceny i nie należy do algorytmu BLS dla świadka.
+d: Szerokość źrenic nie jest kryterium rozpoznania NZK i pojawia się z opóźnieniem.
+e: Pomiar ciśnienia nie należy do BLS, a chory z zawałem i ciśnieniem 70 mmHg ma zachowane krążenie.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 6] „oceny oddychania – algorytm postępowania u osoby oddychającej i nieoddychającej”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/02/rozdz1.pdf] „RKO należy rozpocząć u każdej osoby, która nie reaguje i nie oddycha lub oddycha nieprawidłowo.”
+pewność: 3
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-MRA1-071
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: b
+ZASADA: Utrata przytomności jest groźna głównie przez osłabienie odruchów obronnych: zapadanie języka i ryzyko aspiracji.
+WYJAŚNIENIE:
+Utrata przytomności jest niebezpieczna, bo **osłabia lub znosi odruchy obronne** (kaszlowy, połykowy) i napięcie mięśni gardła.
+
+U nieprzytomnego leżącego na plecach język i nagłośnia opadają i zamykają drogi oddechowe, a treść żołądkowa lub krew mogą zostać zaaspirowane. Dlatego priorytetem jest **udrożnienie dróg oddechowych** i, przy zachowanym oddechu, pozycja boczna bezpieczna.
+PIVOT: c | ryzyko niedrożności i aspiracji vs nieuchronne zatrzymanie krążenia
+DLACZEGO-NIE:
+a: Ocenę ABCDE przeprowadza się także u nieprzytomnego, więc utrudnienie badania nie jest źródłem zagrożenia życia.
+c: Utrata przytomności nie prowadzi nieuchronnie do NZK, choć niedrożność dróg oddechowych może je wywołać.
+d: Utrudniony kontakt z chorym przeszkadza w wywiadzie, ale sam nie zagraża życiu.
+e: Zagrożenie istnieje, bo utrata przytomności znosi odruchy obronne i grozi niedrożnością dróg oddechowych.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 5] „Niebezpieczeństwa wynikające z utraty przytomności u poszkodowanego oraz znaczenie zachowania drożności dróg oddechowych”
+dowód-www: [https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/airway-establishment-and-control] „Deep coma, when the tongue relaxes to occlude the glottis”
+wiedza-ogólna: osłabienie odruchów kaszlowego i połykowego u nieprzytomnego
+pewność: 2
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-MRA1-072
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: c
+ZASADA: AED włącza się i podłącza najszybciej, jak to możliwe, nie przerywając uciśnięć do czasu analizy rytmu.
+WYJAŚNIENIE:
+AED należy użyć **najszybciej, jak to możliwe** – gdy tylko dotrze na miejsce. Szansa przeżycia VF maleje z każdą minutą zwłoki.
+
+Wczesna defibrylacja jest jedyną skuteczną metodą przerwania migotania komór. Uciśnięcia prowadzi się do momentu analizy rytmu i wznawia natychmiast po wyładowaniu, więc AED uzupełnia RKO, a nie ją zastępuje.
+PIVOT: d | wszczepiony ICD wymaga odsunięcia elektrod, nie rezygnacji z AED
+DLACZEGO-NIE:
+a: Odkładanie defibrylacji o 5 minut obniża przeżywalność; AED podłącza się od razu po jego dostarczeniu.
+b: AED nie zastępuje uciśnięć – prowadzi się je do analizy rytmu i wznawia natychmiast po wyładowaniu.
+d: U chorego z ICD także używa się AED, odsuwając elektrodę od miejsca wszczepienia urządzenia.
+e: AED stosuje się również u dzieci, najlepiej z elektrodami lub trybem pediatrycznym.
+PROJEKT:
+dowód: [kpp_rozp__2023 zał. pkt 7] „wykonania, w przypadku zatrzymania krążenia, defibrylacji przy użyciu defibrylatora zautomatyzowanego”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/02/rozdz1.pdf] „Gdy tylko dociera AED lub dostępne jest od razu na miejscu zatrzymania krążenia, należy je włączyć.”
+pewność: 3
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-MRA1-073
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: c
+ZASADA: W NZK u dorosłego jednorazowa dawka adrenaliny to 1 mg iv/io; w VF/pVT podaje się ją po trzeciej defibrylacji.
+WYJAŚNIENIE:
+Jednorazowa dawka adrenaliny w NZK u dorosłego wynosi **1 mg iv lub io**. W VF/pVT podaje się ją **po trzeciej defibrylacji**, a potem co 3–5 minut.
+
+Adrenalina przez receptory α zwiększa opór obwodowy i ciśnienie rozkurczowe w aorcie, co poprawia przepływ wieńcowy i mózgowy podczas uciśnięć. Mniejsze dawki są za słabe, a większe nie poprawiają przeżycia i nasilają uszkodzenie mięśnia sercowego po ROSC.
+PIVOT: b | dawka NZK 1 mg vs dawki ułamkowe stosowane we wstrząsie lub u dzieci
+DLACZEGO-NIE:
+a: Dawka 0,01 mg to wartość na kilogram masy ciała u dziecka, nie dawka jednorazowa dla dorosłego.
+b: Dawka 0,1 mg jest dziesięciokrotnie za mała, by podnieść ciśnienie perfuzji wieńcowej w NZK.
+d: Dawka 2 mg przekracza zalecaną jednorazową dawkę i nie poprawia przeżycia.
+e: Dawka 3 mg to dawka atropiny z dawnych algorytmów, nie jednorazowa dawka adrenaliny.
+PROJEKT:
+dowód: [mcr_rozp__2023 zał. 1 pkt 3] „Podjęcie i prowadzenie podstawowej i zaawansowanej resuscytacji krążeniowo-oddechowej zgodnie z aktualną wiedzą medyczną.”
+dowód-www: [https://www.prc.krakow.pl/wp-content/uploads/2025/02/rozdz1.pdf] „należy podać 1 mg adrenaliny iv (io) po trzeciej defibrylacji.”
+pewność: 3
+uwaga: Pułapka pominięta — wymuszona.
+---

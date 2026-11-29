@@ -1,0 +1,307 @@
+ID: CEM-ZPU1-059
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: c
+ZASADA: Licznik współczynnika zapadalności to wyłącznie nowe przypadki choroby, które wystąpiły w badanym okresie.
+WYJAŚNIENIE:
+**Zapadalność** mierzy, jak często choroba pojawia się w populacji. W liczniku jest **liczba nowych przypadków zachorowań w danym okresie**, w mianowniku populacja narażona na zachorowanie w tym samym okresie.
+
+Licznik obejmuje tylko osoby, u których choroba zaczęła się w przyjętym przedziale czasu. Osoby chorujące wcześniej i nadal chore należą do chorobowości, a zgony do umieralności.
+PIVOT: a | wszyscy chorujący (stare i nowe przypadki) to licznik chorobowości
+DLACZEGO-NIE:
+a: Liczba wszystkich osób chorujących, łącznie z dawnymi przypadkami, to licznik chorobowości, nie zapadalności.
+b: Znane przypadki nie są ograniczone do nowych zachorowań ani do okresu obserwacji, więc mieszają chorobowość z zapadalnością.
+d: Przypadki asymptomatyczne to tylko część zachorowań; licznik zapadalności obejmuje wszystkie nowe przypadki niezależnie od objawów.
+e: Zgony z powodu choroby w danym okresie to licznik współczynnika umieralności, a nie zapadalności.
+PUŁAPKA: „Liczba osób chorujących” brzmi jak definicja zapadalności, ale opisuje stan w danej chwili, czyli chorobowość.
+KONTRAST:
+| Cecha | Zapadalność | Chorobowość |
+|---|---|---|
+| Licznik | nowe przypadki w okresie | wszystkie istniejące przypadki |
+| Co mierzy | ryzyko zachorowania | rozpowszechnienie choroby |
+PROJEKT:
+dowód: [nso_strategia__2020 rozdz. 1] „Skalę problemu chorób nowotworowych w polskim społeczeństwie określa liczba nowych zachorowań na nowotwory, liczba zgonów wywołanych tymi chorobami, a także liczba osób żyjących z chorobą nowotworową”
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html] „The numerator of an incidence proportion or rate consists only of persons whose illness began during the specified interval.”
+pewność: 3
+---
+ID: CEM-ZPU1-060
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Niski status społeczno-ekonomiczny jest przyczyną nierówności w zdrowiu, także w zakresie próchnicy u dzieci.
+WYJAŚNIENIE:
+Ubóstwo i małe kompetencje zdrowotne opiekuna to wyznaczniki niskiego **statusu społeczno-ekonomicznego**. Systematyczne różnice w stanie zdrowia między grupami o różnym SSE to **nierówności w zdrowiu**.
+
+Niski SSE ogranicza dostęp do wiedzy, profilaktyki i leczenia, więc grupy uboższe chorują częściej i ciężej. Ustawa o zdrowiu publicznym wymienia ograniczanie nierówności w zdrowiu wynikających z uwarunkowań społeczno-ekonomicznych jako zadanie zdrowia publicznego.
+PIVOT: b | transformacja epidemiologiczna to zmiana struktury chorób w populacji, nie skutek ubóstwa jednostek
+DLACZEGO-NIE:
+a: Transformacja demograficzna to przejście od wysokiej do niskiej rozrodczości i umieralności; nie wynika z niskiego SSE rodzin.
+b: Transformacja epidemiologiczna to zmiana dominujących przyczyn chorób i zgonów z zakaźnych na przewlekłe; to proces populacyjny, nie skutek SSE.
+d: Globalizacja to proces gospodarczo-społeczny o zasięgu światowym; niski SSE nie jest jej przyczyną.
+e: Postęp techniczny nie wynika z ubóstwa ani małych kompetencji zdrowotnych, raczej sprzyja poprawie zdrowia.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 18 pkt 3] „identyfikacji przyczyn nierówności w zdrowiu wynikających z uwarunkowań społeczno-ekonomicznych”
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 9] „ograniczanie nierówności w zdrowiu wynikających z uwarunkowań społeczno-ekonomicznych”
+pewność: 3
+uwaga: Pułapka pominięta — brak dystraktora bliskiego kluczowi.
+---
+ID: CEM-ZPU1-061
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: c
+ZASADA: Artefakty w badaniu ankietowym powstają m.in. wtedy, gdy kafeteria odpowiedzi pomija warianty pasujące do sytuacji respondentów.
+WYJAŚNIENIE:
+**Artefakt** to wynik, który powstaje z wadliwego narzędzia badawczego, a nie z rzeczywistych poglądów respondentów. **Pominięcie wariantów odpowiedzi adekwatnych do sytuacji respondentów** zmusza ich do wyboru odpowiedzi nietrafnej albo do jej pominięcia.
+
+Pozostałe działania z listy służą ograniczaniu błędów: pilotaż wykrywa wadliwe pytania, a weryfikacja wewnętrzna i zewnętrzna sprawdza zgodność deklaracji z zachowaniem.
+PIVOT: b | pytania sprawdzające to kontrola rzetelności odpowiedzi, a nie źródło artefaktu
+DLACZEGO-NIE:
+a: Pilotaż kwestionariusza wykrywa niejasne pytania i brakujące odpowiedzi przed badaniem właściwym, więc zapobiega artefaktom.
+b: Dodatkowe pytania sprawdzające to weryfikacja wewnętrzna spójności odpowiedzi; ogranicza artefakty, a ich nie wywołuje.
+d: Obserwacja mycia rąk to weryfikacja zewnętrzna deklaracji respondentów; wykrywa rozbieżności, a ich nie tworzy.
+e: Precyzyjne założenia badania (cel, hipotezy, dobór próby) zmniejszają ryzyko błędów pomiaru, a nie są ich przyczyną.
+PUŁAPKA: Dystraktory opisują poprawne etapy metodologii; artefakt wywołuje tylko wada narzędzia, czyli niepełna kafeteria odpowiedzi.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 1] „monitorowanie i ocenę stanu zdrowia społeczeństwa, zagrożeń zdrowia oraz jakości życia związanej ze zdrowiem społeczeństwa”
+wiedza-ogólna: metodologia badań sondażowych — artefakt jako błąd wywołany konstrukcją kwestionariusza (niewyczerpująca kafeteria), pilotaż i weryfikacja jako metody kontroli
+uwaga: dowód lokalny ma charakter kontekstowy (badanie stanu zdrowia i postaw jako zadanie zdrowia publicznego); klucz opiera się na wiedzy ogólnej z metodologii badań ankietowych.
+pewność: 2
+---
+ID: CEM-ZPU1-062
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Chorobowość zależy od zapadalności i czasu trwania choroby: krótki czas trwania obniża chorobowość.
+WYJAŚNIENIE:
+**Chorobowość** to liczba wszystkich istniejących przypadków w populacji. Zależy od zapadalności i **czasu trwania choroby** (P ≈ I × D). Choroba o krótkim przebiegu szybko opuszcza pulę chorych przez wyzdrowienie lub zgon, więc chorobowość jest niska.
+
+Pozostałe sytuacje z listy zwiększają liczbę istniejących przypadków: długi czas trwania, wydłużenie życia chorych bez wyleczenia, napływ chorych i pełniejsza rejestracja.
+PIVOT: c | wydłużenie życia chorych bez wyleczenia utrzymuje ich w puli przypadków, więc chorobowość rośnie
+DLACZEGO-NIE:
+b: Długi okres trwania choroby wydłuża przebywanie chorych w populacji, więc chorobowość rośnie.
+c: Wydłużenie czasu życia chorych bez wyleczenia zwiększa liczbę osób żyjących z chorobą, więc chorobowość rośnie.
+d: Imigracja chorych dodaje przypadki do populacji, więc chorobowość rośnie.
+e: Raportowanie wszystkich przypadków poprawia wykrywalność i podnosi obserwowaną chorobowość, a nie ją obniża.
+PUŁAPKA: Lepsze leczenie przedłużające życie bez wyleczenia paradoksalnie podnosi chorobowość, bo przybywa osób żyjących z chorobą.
+KONTRAST:
+| Czynnik | Chorobowość rośnie | Chorobowość maleje |
+|---|---|---|
+| Czas trwania | długi przebieg | krótki przebieg |
+| Migracje | napływ chorych, odpływ zdrowych | odpływ chorych, napływ zdrowych |
+| Wynik choroby | przeżycie bez wyleczenia | szybki zgon lub wyleczenie |
+PROJEKT:
+dowód: [nso_strategia__2020 rozdz. 1] „Skalę problemu chorób nowotworowych w polskim społeczeństwie określa liczba nowych zachorowań na nowotwory, liczba zgonów wywołanych tymi chorobami, a także liczba osób żyjących z chorobą nowotworową”
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html] „Conversely, low prevalence might indicate low incidence, a rapidly fatal process, or rapid recovery.”
+pewność: 3
+---
+ID: CEM-ZPU1-063
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Profilaktyka pierwotna w stomatologii działa przed powstaniem choroby, np. ksylitol, fluor, lakowanie, higiena i dieta.
+WYJAŚNIENIE:
+**Profilaktyka pierwotna** (I fazy) eliminuje lub ogranicza czynniki ryzyka u osób jeszcze zdrowych. **Ksylitol** w produktach spożywczych zastępuje cukry fermentowalne i hamuje metabolizm bakterii próchnicotwórczych, więc zapobiega powstaniu próchnicy.
+
+Opatrunek leczniczy, odbudowa ubytku i czasowe wypełnienie kanału to leczenie istniejącej choroby (profilaktyka II fazy), a proteza częściowa uzupełnia skutki choroby (III faza).
+PIVOT: c | opracowanie i odbudowa ubytku leczy już istniejącą próchnicę
+DLACZEGO-NIE:
+b: Opatrunek leczniczy na zębie mlecznym to leczenie rozwiniętej próchnicy lub jej powikłań, czyli profilaktyka II fazy.
+c: Opracowanie i odbudowa ubytku to leczenie wykrytej próchnicy, które zapobiega jej powikłaniom, czyli profilaktyka II fazy.
+d: Czasowe wypełnienie kanału to element leczenia endodontycznego istniejącej choroby miazgi, a nie zapobieganie jej powstaniu.
+e: Proteza częściowa przywraca funkcję po utracie zębów, czyli ogranicza skutki choroby: profilaktyka III fazy.
+KONTRAST:
+| Faza profilaktyki | Cel | Przykład w stomatologii |
+|---|---|---|
+| I (pierwotna) | zapobieganie powstaniu choroby | ksylitol, fluor, lakowanie, higiena |
+| II (wtórna) | wczesne wykrycie i leczenie | badanie, wypełnienie ubytku |
+| III | ograniczenie skutków choroby | protetyka, rehabilitacja |
+PROJEKT:
+dowód: [nso_strategia__2020 rozdz. 2] „Profilaktyka pierwotna nowotworów złośliwych ma na celu ograniczenie lub eliminację czynników ryzyka chorób nowotworowych”
+wiedza-ogólna: działanie ksylitolu jako niefermentowalnego zamiennika cukru; podział faz profilaktyki w stomatologii
+uwaga: dowód lokalny potwierdza definicję profilaktyki pierwotnej (na przykładzie onkologii); przyporządkowanie przykładów stomatologicznych z wiedzy ogólnej. Pułapka pominięta — wymuszona.
+pewność: 2
+---
+ID: CEM-ZPU1-064
+TEMAT: ZPU-03
+TYP: SBA
+KLUCZ: c
+ZASADA: MDR-TB to gruźlica wielolekooporna: oporność co najmniej na izoniazyd i ryfampicynę; XDR-TB to oporność rozszerzona.
+WYJAŚNIENIE:
+Skrót **MDR-TB** (multidrug-resistant tuberculosis) oznacza **gruźlicę wielolekooporną**, czyli wywołaną prątkami opornymi co najmniej na izoniazyd i ryfampicynę, dwa podstawowe leki przeciwprątkowe.
+
+Taki rozwój oporności wymaga długiego leczenia lekami drugiego rzutu. Rozporządzenie Ministra Zdrowia z 2022 r. o programie pilotażowym leczenia ambulatoryjnego posługuje się skrótem MDR-TB w tym znaczeniu.
+PIVOT: b | szeroka (rozszerzona) lekooporność to XDR-TB, nie MDR-TB
+DLACZEGO-NIE:
+a: MDR nie oznacza metody diagnostycznej; skrót opisuje typ oporności prątków, a nie technikę badania.
+b: Szeroka lekooporność (extensively drug-resistant) to XDR-TB, czyli MDR-TB z dodatkową opornością na leki drugiego rzutu.
+d: Skrót nie dotyczy izolacji prątków w hodowli; opisuje profil lekooporności szczepu.
+e: Mapowanie genetyczne prątków to genotypowanie; MDR odnosi się do oporności na leki, a nie do metody badania DNA.
+PUŁAPKA: „Multidrug” tłumaczy się jako „wielolekowa”, a „extensively” jako „szeroka”; MDR i XDR łatwo zamienić.
+PROJEKT:
+dowód: [mdr_tb_rozp__2022 § 1 i § 2 pkt 3] „Rozporządzenie określa program pilotażowy leczenia gruźlicy wielolekoopornej w warunkach ambulatoryjnych … MDR-TB – gruźlicę wielolekooporną”
+wiedza-ogólna: definicja WHO MDR-TB (oporność co najmniej na izoniazyd i ryfampicynę) i XDR-TB
+pewność: 3
+---
+ID: CEM-ZPU1-065
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: a
+ZASADA: Prewencja wtórna to wczesne wykrycie choroby (badania przesiewowe) i powstrzymanie jej rozwoju.
+WYJAŚNIENIE:
+**Prewencja wtórna** działa, gdy proces chorobowy już się zaczął, często bezobjawowo. Jej celem jest **powstrzymanie rozwoju choroby przez wczesne wykrycie**, np. w badaniach przesiewowych, i szybkie leczenie.
+
+Zapobieganie skutkom przebytej choroby i nawrotom to prewencja III fazy, a przeciwdziałanie szkodliwym warunkom przed zachorowaniem to prewencja pierwotna.
+PIVOT: b | zapobieganie skutkom przebytej choroby i nawrotom to prewencja III fazy
+DLACZEGO-NIE:
+b: Zapobieganie skutkom przebytej choroby, nawrotom i ponownej hospitalizacji to prewencja III fazy (trzeciorzędowa).
+c: Przeciwdziałanie szkodliwym warunkom, zanim wywołają chorobę, to prewencja pierwotna.
+d: Wzmacnianie pozytywnego potencjału zdrowia to promocja zdrowia, a nie prewencja wtórna.
+e: Współkształtowanie zdrowia i środowiska życia to zadanie promocji zdrowia i polityki zdrowotnej, a nie wczesne wykrywanie choroby.
+PUŁAPKA: W potocznym ujęciu „wtórna” kojarzy się z zapobieganiem nawrotom; w klasyfikacji faz to zadanie prewencji III fazy.
+PROJEKT:
+dowód: [nso_strategia__2020 rozdz. „Cele”] „prewencja wtórna – Poprawa skuteczności profilaktyki wtórnej. Wskazane działania służą podniesieniu skuteczności badań przesiewowych”
+pewność: 3
+---
+ID: CEM-ZPU1-066
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Preferencje, opinie i postawy społeczności rozpoznaje się badaniami sondażowymi; rejestry i statystyki opisują stan zdrowia.
+WYJAŚNIENIE:
+Preferencje społeczności to opinie, oczekiwania i postawy ludzi, więc trzeba o nie zapytać samych zainteresowanych. Służą do tego **badania sondażowe** (ankiety, wywiady, badania opinii publicznej).
+
+Rejestry medyczne, chorobowość szpitalna, statystyki zgonów GUS i sprawozdania NFZ to dane obiektywne o stanie zdrowia i działaniu systemu. Pokazują potrzeby zdrowotne, ale nie mówią, czego społeczność oczekuje.
+PIVOT: b | sprawozdania NFZ opisują realizację świadczeń, nie oczekiwania mieszkańców
+DLACZEGO-NIE:
+a: Rejestry medyczne gromadzą dane o rozpoznaniach i leczeniu, czyli o potrzebach zdrowotnych, a nie o preferencjach mieszkańców.
+b: Sprawozdania z działalności NFZ opisują finansowanie i liczbę świadczeń, a nie oczekiwania i opinie społeczności.
+d: Chorobowość szpitalna opisuje strukturę hospitalizacji, a nie poglądy i preferencje ludności.
+e: Statystyki GUS o zgonach mierzą umieralność, a nie preferencje społeczności.
+PROJEKT:
+dowód: [polityka_seniorzy__2018 rozdz. II.4] „Większość badań opinii publicznej prowadzonych w ostatnich latach wskazuje na deklarowany wysoki szacunek wobec osób”
+wiedza-ogólna: badania sondażowe jako metoda rozpoznawania preferencji społeczności w zdrowiu publicznym opartym na dowodach
+uwaga: dowód lokalny ilustruje, że sondaż mierzy deklaracje i postawy. Pułapka pominięta — wymuszona.
+pewność: 2
+---
+ID: CEM-ZPU1-067
+TEMAT: ZPU-02
+TYP: T-OCEN
+KLUCZ: d
+ZASADA: Chorobowość rośnie, gdy chorzy pozostają w populacji lub ubywa zdrowych; zgony, wyzdrowienia i odpływ chorych ją obniżają.
+WYJAŚNIENIE: Chorobowość to odsetek osób żyjących z chorobą; rośnie, gdy rośnie licznik lub maleje mianownik bez utraty chorych.
+STWIERDZENIA:
+1 | F | Duża śmiertelność chorych | Zgon usuwa chorego z puli istniejących przypadków, więc wysoka śmiertelność chorobowość obniża. | Wysoka liczba zgonów wśród chorych zmniejsza chorobowość.
+2 | F | Emigracja chorych | Wyjazd chorych zmniejsza licznik, czyli liczbę istniejących przypadków w populacji. | Emigracja chorych zmniejsza chorobowość.
+3 | P | Emigracja zdrowych | Wyjazd osób zdrowych zmniejsza mianownik przy niezmienionej liczbie chorych, więc odsetek chorych rośnie.
+4 | F | Wzrost odsetka wyzdrowień | Wyleczeni przestają być przypadkami; częstsze wyzdrowienia skracają czas trwania choroby i obniżają chorobowość. | Zwiększenie wskaźnika wyzdrowień zmniejsza chorobowość.
+PIVOT: 3 | odpływ zdrowych zmniejsza mianownik, więc odsetek chorych rośnie
+PUŁAPKA: Emigracja chorych i emigracja zdrowych działają przeciwnie: odpływ chorych obniża chorobowość, odpływ zdrowych ją podnosi.
+PROJEKT:
+dowód: [nso_strategia__2020 rozdz. 1] „Skalę problemu chorób nowotworowych w polskim społeczeństwie określa liczba nowych zachorowań na nowotwory, liczba zgonów wywołanych tymi chorobami, a także liczba osób żyjących z chorobą nowotworową”
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html] „Conversely, low prevalence might indicate low incidence, a rapidly fatal process, or rapid recovery.”
+wiedza-ogólna: wpływ migracji chorych i zdrowych na chorobowość (klasyczny schemat czynników zwiększających i zmniejszających chorobowość, WHO Basic Epidemiology)
+pewność: 3
+---
+ID: CEM-ZPU1-068
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: b
+ZASADA: Starzenie się społeczeństwa zwiększa liczbę osób korzystających z opieki medycznej i obciążenie systemu ochrony zdrowia.
+WYJAŚNIENIE:
+Osoby starsze częściej chorują przewlekle i mają wielochorobowość, więc **starzenie się społeczeństwa** zwiększa **liczbę osób korzystających z opieki medycznej** i koszty świadczeń w ryzyku choroby.
+
+Jednocześnie rośnie współczynnik obciążenia demograficznego osobami starszymi, a liczba osób w wieku produkcyjnym finansujących system maleje.
+PIVOT: a | obciążenie demograficzne osobami starszymi przy starzeniu rośnie, a nie maleje
+DLACZEGO-NIE:
+a: Przy starzeniu się ludności współczynnik obciążenia demograficznego osobami starszymi rośnie, a nie maleje.
+c: Starzenie się społeczeństwa wynika m.in. z niskiej dzietności; nie zwiększa współczynnika dzietności.
+d: Powszechność i równość dostępu to zasada organizacji systemu, a nie skutek starzenia się, które dostęp raczej utrudnia.
+e: Starzenie się społeczeństwa towarzyszy wydłużaniu, a nie skracaniu przeciętnego dalszego trwania życia.
+PROJEKT:
+dowód: [polityka_seniorzy__2018 rozdz. IV] „Dane te jednoznacznie wskazują na zwiększające się potrzeby w zakresie profilaktyki i ochrony zdrowia”
+dowód: [strategia_demograficzna__2022 rozdz. 1] „Współczynnik obciążenia demograficznego osobami starszymi – stosunek liczby osób w wieku poprodukcyjnym do liczby osób w wieku produkcyjnym”
+pewność: 3
+uwaga: Pułapka pominięta — wymuszona.
+---
+ID: CEM-ZPU1-069
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: b
+ZASADA: Profilaktyka III fazy w stomatologii ogranicza skutki przebytej choroby, przede wszystkim przez leczenie protetyczne.
+WYJAŚNIENIE:
+**Profilaktyka III fazy** zapobiega następstwom i powikłaniom choroby, która już spowodowała uszkodzenie. Po utracie zębów **protetyka** odtwarza funkcję żucia, mowy i estetykę oraz chroni przed wtórnymi zaburzeniami narządu żucia.
+
+Higiena, dieta i fluorowanie wody to profilaktyka pierwotna, a badanie stanu jamy ustnej służy wczesnemu wykryciu choroby, czyli profilaktyce wtórnej.
+PIVOT: a | badanie jamy ustnej to wczesne wykrycie choroby, czyli II faza
+DLACZEGO-NIE:
+a: Badanie stanu jamy ustnej służy wczesnemu wykryciu próchnicy i innych chorób, czyli profilaktyce II fazy.
+c: Higiena jamy ustnej zapobiega powstaniu próchnicy i chorób przyzębia, więc to profilaktyka pierwotna.
+d: Dbałość o dietę ogranicza czynnik ryzyka próchnicy przed zachorowaniem, czyli profilaktyka pierwotna.
+e: Fluorowanie wody to populacyjna metoda profilaktyki pierwotnej, działająca przed powstaniem próchnicy.
+PROJEKT:
+dowód: [polityka_seniorzy__2018 rozdz. IV] „Kompleksowa rehabilitacja zapobiega skutkom wynikającym z uszkodzenia poszczególnych struktur naszego ciała i zwiększa możliwości funkcjonalne”
+wiedza-ogólna: przyporządkowanie protetyki do profilaktyki III fazy w stomatologii
+uwaga: dowód lokalny potwierdza istotę profilaktyki III fazy (zapobieganie skutkom uszkodzenia, przywracanie funkcji). Pułapka pominięta — wymuszona.
+pewność: 2
+---
+ID: CEM-ZPU1-070
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: W koncepcji pól zdrowia Lalonde’a styl życia odpowiada za ok. 50% zdrowia, środowisko za ok. 20%, geny za ok. 16–20%, opieka za ok. 10%.
+WYJAŚNIENIE:
+Według koncepcji pól zdrowia **M. Lalonde’a** (1974) **styl życia** determinuje zdrowie w **ok. 50–53%**. Jest to największy z czterech czynników.
+
+Dalej plasują się środowisko (ok. 20–21%), czynniki biologiczne (ok. 16–20%) i opieka zdrowotna (ok. 7–10%). Wniosek praktyczny: największe efekty daje promocja zdrowia i zmiana zachowań.
+PIVOT: b | ok. 20–25% to udział środowiska, nie stylu życia
+DLACZEGO-NIE:
+a: Do 15% to rząd udziału opieki zdrowotnej (7–10%), najmniejszego z pól zdrowia, a nie stylu życia.
+b: Około 20–25% odpowiada udziałowi środowiska; styl życia ma ok. dwukrotnie większy wpływ.
+d: Około 70% przekracza udział stylu życia, który wynosi ok. 50–53%.
+e: Ponad 80% nie odpowiada żadnemu z pól zdrowia; styl życia to ok. połowa uwarunkowań.
+PUŁAPKA: Często myli się udział stylu życia z udziałem środowiska; kolejność: styl życia, środowisko, geny, opieka zdrowotna.
+PROJEKT:
+dowód: [polityka_seniorzy__2018 rozdz. IV] „Zgodnie z koncepcją Marca Lalonda styl życia determinuje stan zdrowia aż w 50–53%, środowisko – w 20–21%, czynniki genetyczne – w 16–20% i opieka zdrowotna – 7–10%”
+pewność: 3
+---
+ID: CEM-ZPU1-071
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: a
+ZASADA: W koncepcji Lalonde’a najmniejszy wpływ na zdrowie ma system opieki zdrowotnej (ok. 10%).
+WYJAŚNIENIE:
+W koncepcji pól zdrowia **M. Lalonde’a** udział czynników jest nierówny. Najmniejszy wpływ ma **system opieki zdrowotnej – ok. 7–10%**.
+
+Styl życia odpowiada za ok. 50–53%, środowisko za ok. 20–21%, a czynniki biologiczne za ok. 16–20%. Stąd wniosek, że inwestycje wyłącznie w leczenie dają mniejszy zysk zdrowotny niż promocja zdrowia.
+PIVOT: b | czynniki biologiczne (16–20%) są trzecie, ale wciąż przed opieką zdrowotną
+DLACZEGO-NIE:
+b: Czynniki biologiczne odpowiadają za ok. 16–20%, czyli wyraźnie więcej niż opieka zdrowotna.
+c: Styl życia ma największy wpływ na zdrowie, ok. 50–53%.
+d: Środowisko odpowiada za ok. 20–21%, czyli jest drugim co do wagi polem zdrowia.
+e: Wpływ pól zdrowia jest zróżnicowany: od ok. 50% (styl życia) do ok. 10% (opieka zdrowotna).
+PUŁAPKA: Intuicyjnie leczenie wydaje się najważniejsze dla zdrowia, a w modelu Lalonde’a ma najmniejszy udział.
+PROJEKT:
+dowód: [polityka_seniorzy__2018 rozdz. IV] „Zgodnie z koncepcją Marca Lalonda styl życia determinuje stan zdrowia aż w 50–53%, środowisko – w 20–21%, czynniki genetyczne – w 16–20% i opieka zdrowotna – 7–10%”
+pewność: 3
+---
+ID: CEM-ZPU1-072
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: b
+ZASADA: Chorobowość jest wysoka, gdy choroba trwa długo, a chorzy żyją z nią latami bez wyleczenia.
+WYJAŚNIENIE:
+**Chorobowość** zależy od zapadalności i **czasu trwania choroby**. Choroba o **długim okresie trwania** (np. przewlekła) kumuluje przypadki w populacji, więc przy tej samej zapadalności daje wyższą chorobowość.
+
+Ciężki przebieg z licznymi zgonami, mała liczba nowych przypadków i odpływ chorych zmniejszają liczbę istniejących przypadków.
+PIVOT: c | zgony usuwają chorych z puli przypadków, więc ciężki przebieg chorobowość obniża
+DLACZEGO-NIE:
+a: Krótki okres trwania choroby szybko usuwa chorych z puli przypadków, więc chorobowość maleje.
+c: Ciężki przebieg z dużą liczbą zgonów skraca czas trwania choroby i zmniejsza chorobowość.
+d: Mała liczba nowych przypadków to niska zapadalność, która obniża chorobowość.
+e: Emigracja chorych zmniejsza liczbę istniejących przypadków w populacji, więc chorobowość maleje.
+PUŁAPKA: Ciężka choroba wydaje się zwiększać obciążenie, ale wysoka śmiertelność skraca czas trwania i obniża chorobowość.
+PROJEKT:
+dowód: [nso_strategia__2020 rozdz. 1] „Skalę problemu chorób nowotworowych w polskim społeczeństwie określa liczba nowych zachorowań na nowotwory, liczba zgonów wywołanych tymi chorobami, a także liczba osób żyjących z chorobą nowotworową”
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html] „High prevalence of a disease within a population might reflect high incidence or prolonged survival without cure or both.”
+pewność: 3
+---

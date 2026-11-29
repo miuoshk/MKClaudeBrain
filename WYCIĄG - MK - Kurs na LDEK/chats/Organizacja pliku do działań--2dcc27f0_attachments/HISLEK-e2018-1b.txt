@@ -1,0 +1,182 @@
+-- ============================================================
+-- HISLEK-e2018-1b | Q736–Q753 | 18 pytań | Part B/3
+-- source: 'LDEK 2018 sesja 1'
+-- ============================================================
+-- ⚠ PRZED URUCHOMIENIEM:
+-- ============================================================
+
+-- Q736 → HIST-12-045 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-045','HIST-12',
+'Granulopoeza — wskaż zdanie fałszywe.',
+'[{"id":"a","text":"Z mielocytu powstaje metamielocyt"},{"id":"b","text":"Na etapie mielocytu komórki różnicują się w granulocyty"},{"id":"c","text":"Promielocyt zawiera ziarnistości pierwotne (azurofilne)"},{"id":"d","text":"Mieloblast jest pierwszą komórką szeregu rozpoznawalną morfologicznie"},{"id":"e","text":"Erytroblast bazofilny należy do tego szeregu"}]'::jsonb,
+'e',
+$E$[FLAGA MERYTORYCZNA] Klucz autora (rekonstrukcja opcji C–E). **Granulopoeza** — etapy: **mieloblast** (brak ziarnistości, jąderka) → **promielocyt** (ziarnistości **pierwotne/azurofilne** — lizosomy z mieloperoksydazą, lizozymem, defensynami; C prawda) → **mielocyt** (pierwsze **ziarnistości wtórne/swoiste** dla danej linii — różnicowanie końcowe; B prawda) → **metamielocyt** (jądro nerkowate; A prawda) → **bandocyt** (jądro w kształcie pałeczki) → **granulocyt segmentowany** (jądro 3–5 segmentów). **Mieloblast** — morfologicznie rozpoznawalny jako pierwsza komórka szeregu (D prawda). **Erytroblast bazofilny** należy do **erytropoezy** (szereg czerwonokrwinkowy), NIE granulocytarnego — stąd E jest fałszywe. Klucz E logiczny. Flaga: rekonstrukcja opcji C–E; brak pewności co do oryginalnych brzmień.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-736','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q737 → HIST-21-011 (T21=Wątroba)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-21-011','HIST-21',
+'Gronko wątrobowe — wskaż zdanie fałszywe.',
+'[{"id":"a","text":"Komórki trzeciej strefy wykazują najwyższą aktywność metaboliczną"},{"id":"b","text":"Żyła okołozrazikowa stanowi środek gronka wątrobowego"},{"id":"c","text":"Strefa pierwsza (peryportalna) jest najlepiej zaopatrzona w tlen"},{"id":"d","text":"Strefa trzecia (perycentralna) jest najbardziej podatna na uszkodzenia niedokrwienne"},{"id":"e","text":"Komórki strefy drugiej mają cechy pośrednie między 1 a 3"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] Klucz autora A (rekonstrukcja opcji C–E). **Gronko wątrobowe Rappaporta (acinus)** — funkcjonalna jednostka wątroby, romboidalna; **żyły centralne** na krótkich osiach, **żyły okołozrazikowe (portalne)** na długich osiach — środek gronka. Trzy strefy metaboliczne wokół osi długiej: **strefa 1 (peryportalna)** — wokół żyły portralnej, **najlepiej utlenowana**, najwyższa aktywność metaboliczna (β-oksydacja, glukoneogeneza, synteza białek), najmniej podatna na niedokrwienie; **strefa 2 (pośrednia)** — cechy pośrednie (E prawda); **strefa 3 (perycentralna, centrolobularna)** — wokół żyły centralnej, **najgorsze utlenowanie**, glikoliza, lipogeneza, detoksykacja (CYP450); **najbardziej podatna na uszkodzenia niedokrwienne** (D prawda) — martwica centrolobularna: wstrząs, niewydolność serca, paracetamol. Stwierdzenie A — komórki strefy 3 mają NAJNIŻSZĄ aktywność metaboliczną (najmniej tlenu) — A FAŁSZYWE. Klucz A poprawnie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-737','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q738 → HIST-04-004 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-004','HIST-04',
+'Który gruczoł jest heterokrynowy?',
+'[{"id":"a","text":"Gruczoł potowy"},{"id":"b","text":"Gruczoł łojowy"},{"id":"c","text":"Gruczoł mlekowy"},{"id":"d","text":"Gruczoł śluzowy podniebienia"},{"id":"e","text":"Gruczoł krokowy"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] Klucz autora A (opcje B–E rekonstruowane). **Gruczoł heterokrynowy** to taki, którego komórki stosują **różne mechanizmy wydzielania** w tym samym gruczole. Klasyczne przykłady: **gruczoły potowe apokrynowe** (pachowe, okołoodbytowe) — wydzielają apokrynowo (utrata fragmentu cytoplazmy) i merokrynowo (egzocytoza); **gruczoł mlekowy** — białka mleka merokrynowo, lipidy mleka apokrynowo (też klasyczny heterokrynowy). **Gruczoł potowy ekrynowy (mały)** — czysto **merokrynowy** (egzocytoza wody i elektrolitów). **Gruczoł łojowy** — czysto **holokrynowy** (cała komórka ginie → sebum). **Gruczoły śluzowe i krokowy** — merokrynowe. Klucz A dyskusyjny — dotyczy potowego APOKRYNOWEGO, nie ekrynowego; opcja C (mlekowy) byłaby równie dobrą odpowiedzią. Flaga merytoryczna — klucz autora zachowany. „Potowy" bez doprecyzowania = niejednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-738','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q739 → HIST-19-088 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-088','HIST-19',
+'Nabłonek części pochwowej szyjki macicy to:',
+'[{"id":"a","text":"Wielowarstwowy płaski nierogowaciejący"},{"id":"b","text":"Jednowarstwowy walcowaty"},{"id":"c","text":"Wielowarstwowy płaski rogowaciejący"},{"id":"d","text":"Nabłonek przejściowy"},{"id":"e","text":"Wielorzędowy walcowaty migawkowy"}]'::jsonb,
+'a',
+$E$**Szyjka macicy (cervix uteri)** ma dwie części z różnym nabłonkiem: **część pochwowa (ectocervix, portio vaginalis)** — wystaje do pochwy, narażona na środowisko mechaniczne i pH kwaśne — wyścielona **nabłonkiem wielowarstwowym płaskim nierogowaciejącym** (jak pochwa, srom, jama ustna). **Kanał szyjki (endocervix)** — wyścielony **nabłonkiem jednowarstwowym walcowatym śluzotwórczym** (komórki śluzowe; gruczoły Naboth'a → torbiele Naboth'a). **Strefa przejściowa (SCJ, squamo-columnar junction)** — granica między nabłonkami, miejsce predylekcji **dysplazji i raka szyjki macicy** (HPV 16/18 → inaktywacja p53, Rb). Badanie cytologiczne Pap — wymaz z SCJ. Klucz A jednoznaczny. Klinika: szczepienia HPV (Cervarix, Gardasil) — profilaktyka raka szyjki.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-739','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-003','HIST-02',
+'Triada Gregga jest wywoływana przez:',
+'[{"id":"a","text":"Wirus różyczki"},{"id":"b","text":"Toksoplazmozę"},{"id":"c","text":"Wirus cytomegalii"},{"id":"d","text":"Listerię monocytogenes"},{"id":"e","text":"Wirus opryszczki HSV"}]'::jsonb,
+'a',
+$E$Klucz autora A (opcje B–E rekonstruowane jako inne patogeny TORCH). **Triada Gregga** to zespół wad wrodzonych wywołanych **zakażeniem matki wirusem różyczki (Rubivirus)** w I trymestrze (krytyczny okres 1–12 tydzień, najbardziej destrukcyjny do 8. tygodnia organogenezy). Klasyczna triada: **1) wady oka** — najczęściej **zaćma wrodzona (cataracta congenita)**, też mikroftalmia, jaskra wrodzona, retinopatia „sól i pieprz"; **2) głuchota czuciowo-nerwowa** — najczęstsza pojedyncza wada przy zakażeniu w 2. trymestrze; **3) wady serca** — przetrwały przewód tętniczy (PDA), zwężenie pnia płucnego, ASD/VSD. Inne: hepatosplenomegalia, plamica (blueberry muffin), IUGR, małogłowie. **TORCH**: Toxoplasma, Other, Rubella, CMV, HSV. Profilaktyka: szczepienie MMR przed ciążą. Klucz A jednoznaczny. Triada Gregga (różyczka) vs Sabina-Pinkertona (toksoplazmoza) — patrz Q740–Q741.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-740','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-004','HIST-02',
+'Triada Sabina-Pinkertona obejmuje:',
+'[{"id":"a","text":"Zwapnienia śródczaszkowe, małogłowie/wodogłowie, zapalenie siatkówki"},{"id":"b","text":"Zaćmę, głuchotę, wady serca"},{"id":"c","text":"Mikrocefalię, hepatomegalię, niedosłuch"},{"id":"d","text":"Małopłytkowość, hepatosplenomegalię, anemię"},{"id":"e","text":"Hipotonię, drgawki, niewydolność oddechową"}]'::jsonb,
+'a',
+$E$Klucz autora A (opcje B–E rekonstruowane). **Triada Sabina-Pinkertona (toksoplazmoza wrodzona)** — klasyczny zespół u płodu/noworodka zakażonego **Toxoplasma gondii** przezłożyskowo (matka zakaża się od kotów — toksoplazmoza pierwotna w ciąży): **1) zwapnienia śródczaszkowe** — korowe i podkorowe, widoczne w TK/USG; **2) wodogłowie lub małogłowie** — niedrożność wodociągu mózgu → wodogłowie; **3) zapalenie siatkówki i naczyniówki (chorioretinitis)** — często obuoczne, blizny pigmentowe okołoplamkowe. Dodatkowo: drgawki, opóźnienie psychomotoryczne, hepatosplenomegalia. Profilaktyka: unikanie kocich odchodów, surowego mięsa w ciąży; leczenie matki spiramycyną (I trymestr), pyrymetaminą + sulfadiazyną (II/III trymestr). Diagnostyka: IgM/IgG awidność, PCR z płynu owodniowego. Opcja B = Triada Gregga (różyczka). Klucz A poprawnie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-741','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q742 → HIST-12-046 (T12=Krew)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-12-046','HIST-12',
+'Ziarnistości bazofili zawierają:',
+'[{"id":"a","text":"Histaminę, heparynę i serotoninę"},{"id":"b","text":"Lizozym i inne składniki typowe dla neutrofili"},{"id":"c","text":"Histaminazę i inne składniki typowe dla eozynofili"},{"id":"d","text":"Wszystkie prawidłowe"},{"id":"e","text":"Tylko histaminę"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] **Bazofile** — granulocyty <1% leukocytów krwi, krewniacze **mastocytów** (oba mają FcεRI, oba degranulują w alergii typu I). Grube, ciemnoniebieskie (bazochłonne) ziarnistości często maskujące jądro. Zawartość ziarnistości: **histamina** (rozszerza naczynia, zwiększa przepuszczalność, kurczy oskrzela), **heparyna** (siarczan glikozaminoglikanu — antykoagulant), **serotonina** (u ludzi w bazofilach w mniejszych ilościach niż u gryzoni; bardziej istotna w płytkach krwi — stąd flaga), **enzymy proteolityczne** (tryptaza, chymaza), **leukotrieny C4/D4** de novo, **cytokiny** (IL-4, IL-13 — odpowiedź Th2). Klucz A zgodny ze standardowym podręcznikiem. Flaga: serotonina w ludzkich bazofilach sporna — opcja A uznana za nieco nadmiernie inkluzyjną. Klinika: reakcje anafilaktyczne, alergie, mastocytoza. Eozynofile (opcja C) mają histaminazę i major basic protein — działają przeciwalergicznie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-742','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q743 → HIST-01-012 (T1=Cytologia/techniki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-01-012','HIST-01',
+'Co to jest immunohistochemia?',
+'[{"id":"a","text":"Barwienie z wykorzystaniem przeciwciał w celu wykrywania antygenów w preparacie"},{"id":"b","text":"Barwienie z wykorzystaniem soli srebra"},{"id":"c","text":"Barwienie błon podstawnych metodą PAS"},{"id":"d","text":"Barwienie lipidów barwnikami tłuszczowymi"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Immunohistochemia (IHC)** to technika histologiczna wykorzystująca **swoiste przeciwciała** (mono- lub poliklonalne) do **wykrywania konkretnych antygenów (białek)** w skrawkach tkankowych. Mechanizm: przeciwciało pierwotne wiąże antygen → wizualizacja przez znacznik (fluorochrom — IF, enzym — peroksydaza HRP → DAB brązowe barwienie, złoto koloidalne — ME). **Metoda pośrednia** z przeciwciałem wtórnym sprzężonym z HRP — najczęstsza. Wymaga antigen retrieval (bufor cytrynianowy, gotowanie). Zastosowania: diagnostyka onkologiczna (CK dla nabłonka, vimentin dla mezenchymy, CD20/CD3 dla limfocytów, Ki67 dla proliferacji, ER/PR/HER2 dla raka piersi), różnicowanie nowotworów, identyfikacja patogenów. **Barwienie srebrem** — włókna retikulinowe, neurony. **PAS** — glikokoniugaty, błony podstawne. **Sudan** — lipidy. Klucz A jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-743','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q744 → HIST-01-013 (T1=Cytologia/techniki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-01-013','HIST-01',
+'Metoda histochemicznego barwienia błony podstawnej to:',
+'[{"id":"a","text":"Metoda PAS"},{"id":"b","text":"Metoda Ziehla-Neelsena"},{"id":"c","text":"Barwienie hematoksyliną i eozyną"},{"id":"d","text":"Barwienie Sudanem"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Metoda PAS (Periodic Acid-Schiff)** — barwienie histochemiczne wykrywające **glikokoniugaty** zawierające **wicynalne grupy hydroksylowe (1,2-diole)**. Mechanizm: kwas nadjodowy utlenia diole do aldehydów → odczynnik Schiffa → **fioletowo-różowe (magenta) wybarwienie**. PAS barwi: **błony podstawne** (laminina, kolagen IV — glikoproteiny; diagnostyka nefropatii), **glikogen** (trawienie diastazą znosi PAS → PAS-D dla różnicowania), **śluz** w gruczołach, **glikoproteiny** membranowe. Klinika: diagnostyka **chorób kłębuszkowych nerek** (pogrubienie błony podstawnej w cukrzycy), **choroba Whipple'a** (PAS+ makrofagi w jelicie), **glikogenozy** (PAS+ złogi w hepatocytach). **Ziehl-Neelsen** — prątki kwasooporne (gruźlica; barwnik karbolfuksyna, odbarwianie HCl-alkoholem, kontrastowanie błękitem metylenowym). **H&E** — rutynowe. **Sudan** — lipidy w mrożonych skrawkach. Klucz A jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-744','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q745 → HIST-04-005 (T4=Nabłonki)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-04-005','HIST-04',
+'Jaki typ kolagenu występuje w błonach podstawnych?',
+'[{"id":"a","text":"IV"},{"id":"b","text":"VII"},{"id":"c","text":"XII"},{"id":"d","text":"III"},{"id":"e","text":"Brak w PDF"}]'::jsonb,
+'a',
+$E$**Błona podstawna (lamina basalis)** — specjalistyczna struktura ECM pod nabłonkami, komórkami mięśniowymi, tłuszczowymi i nerwami. Składa się z lamina lucida + lamina densa + lamina reticularis. Główne składniki: **kolagen typu IV** (siatka w lamina densa — kluczowy strukturalny element; 6 łańcuchów α; mutacje α5 → **zespół Alporta** — krwiomocz, niedosłuch, wady oczu); **laminina** (glikoproteiny, lamina lucida, wiążą integryny); **nidogen/entaktyna** (mostek kolagen IV–laminina); **perlecan** (siarczan heparanu — bariera filtracyjna w kłębuszkach); **agryna**. **Kolagen VII** — kotwiczące fibryle pod lamina densa (skóra, błony śluzowe); mutacje → dystroficzne pęcherzowe oddzielanie naskórka (DEB). **Kolagen III** — włókna retikulinowe (wątroba, szpik, węzły chłonne). **Kolagen XII** — FACIT, towarzyszący kolagenowi I. Klucz A. Klinika: diagnostyka kłębuszkowychzapaleń nerek (IF kolagenu IV).$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-745','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q746 → HIST-20-040 (T20=Zmysły)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-20-040','HIST-20',
+'Funkcja narządu lemieszowego to:',
+'[{"id":"a","text":"Receptorowa — odbiór sygnałów zapachowych/feromonowych"},{"id":"b","text":"Produkcja płynu rozpuszczającego substancje zapachowe"},{"id":"c","text":"Brak funkcji"},{"id":"d","text":"Brak prawidłowej odpowiedzi"},{"id":"e","text":"Brak w PDF"}]'::jsonb,
+'a',
+$E$**Narząd lemieszowo-nosowy (organum vomeronasale, VNO, organ Jacobsona)** — para małych woreczkowatych struktur w przedniej części przegrody nosa. U zwierząt (gryzonie, koty, psy) kluczowa rola w **odbiorze feromonów** (komunikacja chemiczna wewnątrzgatunkowa). **U człowieka** narząd jest **szczątkowy** — obecny anatomicznie, ale funkcjonalność kontrowersyjna: nerw lemieszowo-nosowy zanika w okresie płodowym, brak wyraźnych połączeń z OUN, receptory V1R/V2R wyciszone. Niektóre badania sugerują śladową aktywność receptorową. W polskim podręczniku histologii (Sawicki/Malejczyk) opisany jako szczątkowa struktura z hipotetyczną funkcją feromonową. Klucz autora A — zgodnie z formalną definicją narządu. Opcja C (brak funkcji) byłaby do obrony dla człowieka — klucz A przyjęty egzaminacyjnie. Opcja B (produkcja płynu) — to funkcja gruczołów Bowmana w okolicy węchowej, nie VNO.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-746','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q747 → HIST-08-016 (T8=Kości)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-08-016','HIST-08',
+'Blaszki podstawowe wewnętrzne kości:',
+'[{"id":"a","text":"Pokrywają kość od strony jamy szpikowej, pod śródkostną"},{"id":"b","text":"Budują osteon"},{"id":"c","text":"Pokrywają kość od strony zewnętrznej, pod okostną"},{"id":"d","text":"Występują między osteonami"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$**Kość zbita** ma cztery typy blaszek kostnych: **1) blaszki podstawowe zewnętrzne (lamellae circumferentiales externae)** — powierzchnia zewnętrzna, **pod okostną**; **2) blaszki podstawowe wewnętrzne (lamellae circumferentiales internae)** — pokrywają kość od strony **jamy szpikowej, pod śródkostną**; **3) blaszki osteonalne (Haversa)** — koncentryczne wokół kanału Haversa — budują **osteon**; **4) blaszki międzyosteonalne (interstitiales)** — między osteonami, fragmenty przebudowanych osteonów. **Okostna (periosteum)** — zewnętrzna otoczka, dwuwarstwowa (włóknista i chondrogenna/osteogenna). **Śródkostna (endosteum)** — wyściółka jamy szpikowej, kanałów Haversa i Volkmanna; komórki wyściółkowe, osteoblasty, osteoklasty. Klucz A poprawnie dla blaszek wewnętrznych. Wzrost opozycyjny kości przez osteoblasty śródkostnej i okostnej.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-747','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-07-014','HIST-07',
+'Jaką tkanką łączną zbudowana jest ochrzęstna?',
+'[{"id":"a","text":"Chrząstką szklistą"},{"id":"b","text":"Chrząstką sprężystą"},{"id":"c","text":"Chrząstką włóknistą"},{"id":"d","text":"Tkanką łączną wiotką"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'e',
+$E$**Ochrzęstna (perichondrium)** to **łącznotkankowa otoczka chrząstki** (szklistej i sprężystej; chrząstka włóknista NIE ma ochrzęstnej). Zbudowana z **tkanki łącznej włóknistej zbitej** o utkaniu nieregularnym — kolagen typu I, włókna sprężyste, fibroblasty. Dwie warstwy: **zewnętrzna włóknista (fibrosa)** — gęsta tkanka łączna z naczyniami; **wewnętrzna chondrogenna (chondrogenica)** — komórki prekursorowe → chondroblasty → chondrocyty (wzrost opozycyjny chrząstki). Pełni funkcje: **odżywczą** (chrząstka beznaczyniowa — dyfuzja przez ochrzęstną) i **wzrost opozycyjny (appozycyjny)** — od zewnątrz. Klucz autora **E (brak prawidłowej odpowiedzi)** — żadna z opcji A–D nie pasuje: A–C to typy chrząstki (NIE ochrzęstna), D to tkanka łączna wiotka (za słaba). Ochrzęstna = tkanka łączna **włóknista zbita** — poprawna odpowiedź nieobecna wśród opcji. Klucz E poprawny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-748','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q749 → HIST-15-048 (T15=Oddechowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-15-048','HIST-15',
+'Stadium woreczków końcowych rozwoju płuc charakteryzuje się tym, że:',
+'[{"id":"a","text":"Płuca przypominają utkanie gruczołowe"},{"id":"b","text":"Pojawiają się pneumocyty I i II rzędu"},{"id":"c","text":"Liczba pęcherzyków płucnych zwiększa się od 50 do 300 mln"},{"id":"d","text":"Trwa od 17 do 25 tygodnia"},{"id":"e","text":"Od tego momentu oskrzela i oskrzeliki posiadają światło"}]'::jsonb,
+'b',
+$E$[FLAGA MERYTORYCZNA] **Rozwój płuc — 5 etapów**: 1) **embrionalny** (4–7 tydz.) — uchyłek krtaniowo-tchawiczy; 2) **pseudogruczołowy** (5–17 tydz.) — rozgałęzianie do oskrzelików, **utkanie gruczołowe** (opcja A); 3) **kanalikowy** (16–25 tydz.) — oskrzeliki oddechowe, **pierwsze pneumocyty I i II rzędu**, początek surfaktantu, wymiana gazowa od ~24 tygodnia; 4) **woreczków końcowych/sakularny** (24–36 tydz.) — formowanie woreczków (sacculi), **pełne różnicowanie pneumocytów I i II rzędu**, intensywna produkcja surfaktantu; 5) **pęcherzykowy** (36 tydz.–8 r.ż.) — pęcherzyki płucne z woreczków, **liczba rośnie od ~50 mln do 300–500 mln** (opcja C). Klucz autora B — pneumocyty pojawiają się już w stadium kanalikowym, pełne różnicowanie w sakularnym. Flaga: formalnie B pasuje lepiej do stadium kanalikowego; „pojawiają się" w kanalikowym, „dojrzewają" w sakularnym — klucz B zachowany egzaminacyjnie.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-749','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-02-005','HIST-02',
+'Zaburzenia różnicowania się komórek w tkanki to:',
+'[{"id":"a","text":"Dysplazje"},{"id":"b","text":"Malformacje"},{"id":"c","text":"Deformacje"},{"id":"d","text":"Dysrupcje"},{"id":"e","text":"Brak prawidłowej odpowiedzi"}]'::jsonb,
+'a',
+$E$[FLAGA MERYTORYCZNA] Terminologia wad rozwojowych: **DYSPLAZJA (dysplasia)** — zaburzenie organizacji komórek w prawidłową tkankę, czyli **zaburzenie różnicowania** (dysplazja oskrzelowo-płucna BPD, dysplazja włóknista kości, dysplazja nabłonkowa szyjki; w onkologii — atypowy rozrost preneoplastyczny). **MALFORMACJA** — pierwotna wada strukturalna narządu z błędnego programu organogenezy (wady serca, rozszczep podniebienia). **DEFORMACJA** — wtórne zniekształcenie prawidłowo wykształconego narządu przez **czynniki mechaniczne** (wady stóp z ułożenia). **DYSRUPCJA** — zniszczenie prawidłowo rozwijającej się struktury przez czynnik zewnętrzny destrukcyjny (taśmy owodniowe, teratogeny, niedokrwienie). **SEKWENCJA** — kaskada wad z jednej pierwotnej przyczyny (Sekwencja Pottera: agenezja nerek → małowodzie → hipoplazja płuc). Klucz A. Flaga: „dysplazja" ma też znaczenie onkologiczne — w kontekście embriologicznym klucz A jednoznaczny.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-750','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q751 → HIST-16-033 (T16=Górny PK/jama ust. → HIST-16)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-16-033','HIST-16',
+'Jakich komórek nie ma w ozębnej?',
+'[{"id":"a","text":"Fibroblastów"},{"id":"b","text":"Odontoblastów"},{"id":"c","text":"Osteoblastów"},{"id":"d","text":"Limfocytów"},{"id":"e","text":"Brak w PDF"}]'::jsonb,
+'b',
+$E$**Ozębna (periodontium, PDL)** to **tkanka łączna włóknista** w szczelinie ozębnej (między cementem korzenia a kością zębodołu). Główny element: **włókna Sharpey'a** — pęczki kolagenu I od cementu do kości. Komórki ozębnej: **fibroblasty** (najliczniejsze — remodelują kolagen), **cementoblasty** (wzdłuż cementu), **osteoblasty** (wzdłuż kości), **osteoklasty** (resorpcja — kluczowe w ortodoncji), **resztki Malasseza** (nabłonkowe — źródło torbieli korzeniowych), **komórki odpornościowe** (makrofagi, **limfocyty** — zapalenie przyzębia). **Odontoblasty** — komórki **miazgi zęba (pulpa)**, na granicy zębina/miazga, produkują prazębinę i zębinę; **NIE WYSTĘPUJĄ W OZĘBNEJ**. Klucz B jednoznaczny. Klinika: periodontitis — utrata przyczepu ozębnej; ortodoncja wykorzystuje osteoblasty/osteoklasty ozębnej do przemieszczania zębów.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-751','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q752 → HIST-13-050 (T13=Limf./odpornościowy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-13-050','HIST-13',
+'Komórki dendrytyczne:',
+'[{"id":"a","text":"Dojrzałe są zdolne do fagocytozy"},{"id":"b","text":"Dojrzałe prezentują antygen limfocytom"},{"id":"c","text":"Niedojrzałe (tkankowe) intensywnie endocytują antygeny ze środowiska"},{"id":"d","text":"Po aktywacji migrują do węzłów chłonnych przez naczynia limfatyczne"},{"id":"e","text":"Wyrażają na powierzchni MHC klasy I i II oraz cząsteczki kostymulujące"}]'::jsonb,
+'b',
+$E$Klucz autora B (opcje C–E rekonstruowane jako prawdziwe twierdzenia). **Komórki dendrytyczne (DC)** — **profesjonalne APC**, łączące odporność wrodzoną i nabytą. **Niedojrzałe DC w tkankach** (komórki Langerhansa w naskórku) — **intensywnie fagocytują/endocytują/makropinocytują antygeny** (C), słabo prezentują. Po napotkaniu PAMPs (TLR) **migrują przez naczynia limfatyczne** do węzła chłonnego (D), **dojrzewają**: tracą zdolność do fagocytozy (A — FAŁSZ dla dojrzałych), wzrost ekspresji **MHC I, MHC II, CD80/B7-1, CD86/B7-2, CD40** (E). **Dojrzała DC w parakorteksie węzła** prezentuje peptyd na **MHC II naiwnym limfocytom T CD4+** (sygnał 1: TCR/MHC-peptyd; sygnał 2: CD28/B7; sygnał 3: cytokiny). Klucz B — prezentacja antygenu — kluczowa funkcja dojrzałych DC. Klinika: szczepionki na bazie DC w terapii nowotworów (sipuleucel-T).$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-752','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;
+
+-- Q753 → HIST-19-089 (T19=Rozrodczy)
+INSERT INTO questions (id,topic_id,text,options,correct_option_id,explanation,source_exam,source_code,question_type,is_active) VALUES (
+'HIST-19-089','HIST-19',
+'W błonie śluzowej jajowodu komórki urzęsione:',
+'[{"id":"a","text":"W fazie folikularnej ulegają wydłużeniu i zwiększa się ilość rzęsek"},{"id":"b","text":"W fazie lutealnej ulegają skróceniu i zmniejsza się ilość rzęsek"},{"id":"c","text":"A i B"},{"id":"d","text":"Są niezależne od stanu hormonalnego"},{"id":"e","text":"Nie występują w bańce jajowodu"}]'::jsonb,
+'c',
+$E$Klucz autora C (D–E rekonstruowane jako fałszywe). **Błona śluzowa jajowodu** — nabłonek jednowarstwowy walcowaty z dwoma typami: **komórki urzęsione** (rzęski biją w kierunku macicy — transport komórki jajowej/zarodka) i **wydzielnicze/peg cells** (płyn jajowodowy odżywiający gamety/zarodek). Komórki urzęsione najliczniejsze w **bańce** (tu najczęściej dochodzi do zapłodnienia — E FAŁSZ). **Regulacja hormonalna**: **estrogeny (faza folikularna)** stymulują wzrost komórek urzęsionych — **wydłużenie, wzrost liczby i długości rzęsek** (A prawda); **progesteron (faza lutealna)** → regresja — **skracanie, deciliacja, zmniejszenie liczby rzęsek** (B prawda). Klucz C (A+B). Klinika: ciąża pozamaciczna (najczęściej bańka jajowodu) — uszkodzenie rzęsek przez PID lub endometriozę upośledza transport.$E$,
+'LDEK 2018 sesja 1','HISLEK-e2018-1-753','single_choice',true)
+ON CONFLICT (id) DO UPDATE SET text=EXCLUDED.text,options=EXCLUDED.options,correct_option_id=EXCLUDED.correct_option_id,explanation=EXCLUDED.explanation,source_exam=EXCLUDED.source_exam,source_code=EXCLUDED.source_code;

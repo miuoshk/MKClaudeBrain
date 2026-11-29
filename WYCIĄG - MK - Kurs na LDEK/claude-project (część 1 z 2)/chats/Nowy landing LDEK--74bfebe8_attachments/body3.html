@@ -1,0 +1,237 @@
+
+<!-- ============ SPIS TREŚCI ============ -->
+<section class="sec" id="przedmioty" aria-labelledby="h-toc" style="background:var(--surface);padding-top:24px">
+  <div class="wrap">
+    <div class="rule-top label"><span>III · Przedmioty</span><span class="num">Stan na 16 listopada 2026</span></div>
+    <div class="sec-head">
+      <h2 class="h-sec" id="h-toc">Spis treści</h2>
+      <p class="lead">Osiem przedmiotów klinicznych, wspólnych dla LDEK i LDEW. Każdy ma bank pytań, rozdziały podręcznika i hasła. Liczby pochodzą prosto z bazy kursu.</p>
+    </div>
+
+    <div class="toc">
+      <ol id="tocList"></ol>
+      <aside class="toc-aside" aria-hidden="true">
+        <figure class="toc-plate">
+          <div class="stack" id="tocStack"></div>
+          <figcaption id="tocCap"></figcaption>
+        </figure>
+      </aside>
+    </div>
+
+    <div class="toc-more">
+      <div class="box">
+        <h3>Przedmioty ogólne LDEK</h3>
+        <ul class="num">
+          <li><span>Medycyna ratunkowa</span><b>302 pytania</b></li>
+          <li><span>Bioetyka i prawo medyczne</span><b>281 pytań</b></li>
+          <li><span>Zdrowie publiczne</span><b>227 pytań</b></li>
+          <li><span>Orzecznictwo</span><b>149 pytań</b></li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Przedmioty ze studiów</h3>
+        <ul class="num">
+          <li><span>Farmakologia, z podręcznikiem w 18 rozdziałach</span><b>2 423 pytania</b></li>
+          <li><span>Anatomia</span><b>1 451 pytań</b></li>
+          <li><span>Histologia i embriologia</span><b>1 184 pytania</b></li>
+          <li><span>10 kolejnych przedmiotów</span><b>6 411 pytań</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOC: POWTÓRKI ============ -->
+<section class="sec night" id="powtorki" aria-labelledby="h-night">
+  <div class="wrap">
+    <div class="rule-top label"><span>IV · Powtórki</span><span>Łuk opanowania</span></div>
+    <div class="arch-wrap">
+      <div>
+        <h2 class="h-sec" id="h-night">Szesnaście kuleczek, jeden temat</h2>
+        <p class="lead" style="margin-top:24px">Temat w kursie wygląda jak łuk zębowy szczęki. Każda kuleczka to opanowane pytanie. Kiedy zapełni się ostatnia, nad łukiem wschodzi słońce: temat jest w zenicie i wraca już rzadko.</p>
+        <div class="big-nums">
+          <div><b class="num">3,16 mln</b><span>odpowiedzi w kursie, każda przesunęła termin powtórki</span></div>
+          <div><b class="num">674</b><span>osoby z płatnym dostępem w 2026 roku</span></div>
+        </div>
+      </div>
+      <div class="arch-card" data-scene="arch">
+        <div class="label" style="display:flex;justify-content:space-between"><span>Periodontologia</span><span>Kompleksy bakteryjne wg Socransky’ego</span></div>
+        <svg class="arch-svg" id="archSvg" viewBox="0 0 400 300" role="img" aria-label="Łuk opanowania tematu"></svg>
+        <div class="label" style="margin-top:8px">Kalendarz powtórek, najbliższe 14 dni</div>
+        <div class="cal14 num" id="cal14" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="sky">
+      <figure>
+        <div class="ryc" role="img" aria-label="Mapa nieba północnego z gwiazdozbiorami" style="-webkit-mask-image:url(img/sky-cellarius-full.svg);mask-image:url(img/sky-cellarius-full.svg)"></div>
+      </figure>
+      <div>
+        <p class="lead">Nazwa marki pochodzi z astronomii. Zenit to punkt nieba dokładnie nad głową obserwatora, a kurs prowadzi do niego temat po temacie.</p>
+        <p class="caption" style="margin-top:20px"><b>Tabl.</b> Półkula północna nieba. Andreas Cellarius, <i lang="la">Harmonia Macrocosmica</i>, wyd. 1708.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CEM ============ -->
+<section class="sec" id="cem" aria-labelledby="h-cem">
+  <div class="wrap">
+    <div class="rule-top label"><span>V · Arkusze</span><span>Tryb egzaminu</span></div>
+    <div class="cem">
+      <div>
+        <h2 class="h-sec" id="h-cem">33 sesje CEM z lat 2008–2026</h2>
+        <p class="lead" style="margin-top:24px">6 956 pytań z jawnej bazy CEM, wszystkie z wyjaśnieniem. Cały arkusz rozwiązujesz z zegarem i mapą pytań, w tym samym czasie co na egzaminie.</p>
+        <p class="lead" style="margin-top:18px">Projekt ustawy zakłada egzamin złożony wyłącznie z pytań niejawnych. Dlatego wyjaśnienia uczą zasad, które sprawdzają się na pytaniu widzianym pierwszy raz.</p>
+        <div style="margin-top:40px" data-scene="sessions">
+          <div class="sessions" id="sessions" aria-hidden="true"></div>
+          <div class="sessions-axis num"><span>2008</span><span>2026</span></div>
+        </div>
+      </div>
+      <div class="exam rise" aria-label="Podgląd arkusza w trybie egzaminu">
+        <div class="exam-top">
+          <div><span class="label">Arkusz</span><div class="h-3" style="margin-top:4px">LDEK 2025, sesja jesienna</div></div>
+          <div style="text-align:right"><span class="label">Zostało</span><div class="timer num" id="timer">2:41:09</div></div>
+        </div>
+        <div class="grid-q num" id="gridq"></div>
+        <div class="legend"><span><i style="background:var(--zielen)"></i>z odpowiedzią</span><span><i style="background:var(--tile);box-shadow:inset 0 0 0 1px #C9B37F"></i>do powrotu</span><span><i style="background:var(--sunken)"></i>bez odpowiedzi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ŚCIEŻKI ============ -->
+<section class="sec" id="sciezki" aria-labelledby="h-paths" style="background:var(--sunken)">
+  <div class="wrap">
+    <div class="rule-top label"><span>VI · Ścieżki</span><span>Wybierasz po założeniu konta</span></div>
+    <div class="sec-head">
+      <h2 class="h-sec" id="h-paths">Jeden kurs, trzy egzaminy</h2>
+      <p class="lead">Ścieżka decyduje o banku pytań i o arkuszach. Podręcznik, hasła i plan powtórek działają tak samo na każdej.</p>
+    </div>
+    <div class="paths">
+      <article class="path rise">
+        <div class="plate"><div class="ryc" role="img" aria-label="Łuk zębowy szczęki" style="-webkit-mask-image:url(img/stoma-luk-staly.svg);mask-image:url(img/stoma-luk-staly.svg)"></div></div>
+        <div class="body">
+          <h3 class="h-3">LDEK</h3>
+          <p>Lekarsko-Dentystyczny Egzamin Końcowy, po studiach w Polsce.</p>
+          <dl class="num"><dt>13 229</dt><dd>pytań klinicznych</dd><dt>6 956</dt><dd>pytań z sesji CEM</dd><dt>959</dt><dd>pytań z przedmiotów ogólnych</dd></dl>
+        </div>
+        <figcaption>Łuk stały szczęki. J. Hunter, 1771.</figcaption>
+      </article>
+      <article class="path rise">
+        <div class="plate"><div class="ryc" role="img" aria-label="Przekrój przyzębia" style="-webkit-mask-image:url(img/perio-przyzebie-przekroj.svg);mask-image:url(img/perio-przyzebie-przekroj.svg)"></div></div>
+        <div class="body">
+          <h3 class="h-3">LDEW</h3>
+          <p>Lekarsko-Dentystyczny Egzamin Weryfikacyjny dla dyplomów spoza Unii Europejskiej. Pytania LDEW nie są publikowane.</p>
+          <dl class="num"><dt>13 229</dt><dd>pytań klinicznych</dd><dt>161</dt><dd>rozdziałów podręcznika</dd><dt>3 937</dt><dd>haseł</dd></dl>
+        </div>
+        <figcaption>Przyzębie w przekroju. G. V. Black, 1915.</figcaption>
+      </article>
+      <article class="path rise">
+        <div class="plate"><div class="ryc" role="img" aria-label="Czaszka z profilu" style="-webkit-mask-image:url(img/stoma-czaszka-profil.svg);mask-image:url(img/stoma-czaszka-profil.svg)"></div></div>
+        <div class="body">
+          <h3 class="h-3">Studia</h3>
+          <p>Kolokwia i egzaminy na kierunku lekarsko-dentystycznym i lekarskim, rok po roku.</p>
+          <dl class="num"><dt>11 469</dt><dd>pytań</dd><dt>13</dt><dd>przedmiotów</dd><dt>45</dt><dd>dni dostępu za 49,99 zł</dd></dl>
+        </div>
+        <figcaption>Czaszka, widok boczny. H. Gray, 1918.</figcaption>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CENNIK ============ -->
+<section class="sec" id="cennik" aria-labelledby="h-price">
+  <div class="wrap">
+    <div class="rule-top label"><span>VII · Cennik</span><span>LDEK i LDEW w tej samej cenie</span></div>
+    <div class="sec-head">
+      <h2 class="h-sec" id="h-price">Płacisz raz, za wybrany okres</h2>
+      <p class="lead">Dostęp nie odnawia się sam. Po jego końcu postęp i historia odpowiedzi zostają na koncie.</p>
+    </div>
+    <div class="prices">
+      <div class="price rise">
+        <span class="per">30 dni</span>
+        <span class="amt num">299<small>zł</small></span>
+        <span class="day num">9,97 zł dziennie</span>
+        <a class="btn btn-ghost" href="#zaloz">Wybierz 30 dni</a>
+      </div>
+      <div class="price hi rise">
+        <span class="note">Na cały semestr nauki</span>
+        <span class="per">180 dni</span>
+        <span class="amt num">1 499<small>zł</small></span>
+        <span class="day num">8,33 zł dziennie</span>
+        <a class="btn btn-krem" href="#zaloz">Wybierz 180 dni</a>
+      </div>
+      <div class="price rise">
+        <span class="per">365 dni</span>
+        <span class="amt num">2 699<small>zł</small></span>
+        <span class="day num">7,39 zł dziennie</span>
+        <a class="btn btn-ghost" href="#zaloz">Wybierz 365 dni</a>
+      </div>
+    </div>
+    <div class="studia">
+      <div><b>Studia</b><p style="color:var(--text-2);margin-top:4px">Przedmioty jednego roku, kierunek lekarsko-dentystyczny albo lekarski.</p></div>
+      <div style="display:flex;align-items:center;gap:20px"><span class="num" style="font-size:28px;font-weight:800;letter-spacing:-.03em">49,99 zł <span style="font-size:16px;font-weight:600;color:var(--muted)">za 45 dni</span></span><a class="btn btn-primary" href="#zaloz">Wybierz rok</a></div>
+    </div>
+    <div class="price-foot"><span>Ceny brutto. Płatność jednorazowa przez Stripe.</span><span>Pełne warunki w <a href="#regulamin">Regulaminie</a>.</span></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="rule-top label"><span>VIII · Pytania o kurs</span><span></span></div>
+    <h2 class="h-sec" id="h-faq" style="margin-bottom:40px">Najczęstsze pytania</h2>
+    <div class="faq">
+      <details><summary>Czym kurs różni się od bazy CEM w plikach PDF<i aria-hidden="true"></i></summary><div class="a">Baza CEM ma pytania i klucz odpowiedzi. W kursie każde z 6 956 pytań CEM ma wyjaśnienie z zasadą i omówieniem błędnych odpowiedzi, wraca w planie powtórek i prowadzi do haseł oraz rozdziałów podręcznika.</div></details>
+      <details><summary>Skąd pochodzi treść podręcznika<i aria-hidden="true"></i></summary><div class="a">Z polskich podręczników akademickich stomatologii. Lista książek jest na końcu każdego rozdziału. Ryciny pochodzą z atlasów w domenie publicznej, a źródło każdej ryciny podajemy pod nią.</div></details>
+      <details><summary>Jak działa plan powtórek<i aria-hidden="true"></i></summary><div class="a">Po każdej odpowiedzi kurs szacuje, jak szybko zapomnisz dane pytanie, i ustala datę kolejnej powtórki. Zaznaczona pewność skraca albo wydłuża ten termin. Codziennie na pulpicie czeka lista pytań, których termin właśnie minął.</div></details>
+      <details><summary>Na jakich urządzeniach mogę się uczyć<i aria-hidden="true"></i></summary><div class="a">W przeglądarce na iPadzie, komputerze i telefonie. Postęp zapisuje się po każdej odpowiedzi, więc sesję zaczętą na iPadzie kończysz na telefonie.</div></details>
+      <details><summary>Czy dostęp odnawia się automatycznie<i aria-hidden="true"></i></summary><div class="a">Nie. Płacisz raz za 30, 180 albo 365 dni. Przed końcem okresu dostajesz przypomnienie mailem i sam decydujesz o przedłużeniu.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ZAKOŃCZENIE ============ -->
+<section class="end" id="zaloz" aria-labelledby="h-end" data-scene="end">
+  <div class="wrap">
+    <div class="end-grid">
+      <div>
+        <h2 class="h-display" id="h-end" style="font-size:clamp(42px,5.6vw,80px)">Pierwsze pytanie już czeka</h2>
+        <p class="lead">Zakładasz konto, wybierasz ścieżkę i rok. Pierwsza sesja ma 20 pytań z przedmiotu, który wskażesz.</p>
+        <div class="hero-cta" style="justify-content:flex-start">
+          <a class="btn btn-krem" href="#zaloz">Załóż konto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-link" id="zaloguj" href="#zaloguj" style="color:var(--krem)">Mam już konto</a>
+        </div>
+      </div>
+      <div class="end-book" id="endBook" aria-hidden="true">
+        <div class="cover-frame"></div>
+        <div class="sun"></div>
+        <div class="tooth ryc" style="-webkit-mask-image:url(img/stoma-trzonowiec.svg);mask-image:url(img/stoma-trzonowiec.svg)"></div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <img src="img/kurs-na-ldek-poziomy-na-ciemne.svg" alt="Kurs na LDEK" height="36" width="96" style="height:36px;width:auto">
+      <nav aria-label="Stopka"><a href="#regulamin" id="regulamin">Regulamin</a><a href="#prywatnosc">Polityka prywatności</a><a href="#cennik">Cennik</a></nav>
+      <span>© 2026 ZENIT LABS</span>
+    </footer>
+    <details class="sources">
+      <summary>Źródła rycin</summary>
+      <ul>
+        <li>G. V. Black, <i lang="en">Descriptive Anatomy of the Human Teeth</i>, 1890, fig. 56 i 117b</li>
+        <li>G. V. Black, <i lang="en">Descriptive Anatomy of the Human Teeth</i>, 1902, fig. 94–105</li>
+        <li>G. V. Black, <i lang="en">A Work on Operative Dentistry</i>, t. 2, 1908, fig. 6</li>
+        <li>G. V. Black, <i lang="en">Special Dental Pathology</i>, 1915, fig. 4 i 7</li>
+        <li>J. Hunter, <i lang="en">The Natural History of the Human Teeth</i>, 1771, tabl. IV fig. 1 i tabl. VI fig. 1</li>
+        <li>J. Sobotta, <i lang="en">Atlas and Text-book of Human Anatomy</i>, 1906, tabl. 351</li>
+        <li>J. Tomes, <i lang="en">A System of Dental Surgery</i>, 1873, ryc. 245–247</li>
+        <li>H. Gray, <i lang="en">Anatomy of the Human Body</i>, 1918, fig. 188</li>
+        <li>A. Cellarius, <i lang="la">Harmonia Macrocosmica</i>, wyd. 1708</li>
+        <li>F. E. Köhler, <i lang="de">Köhler’s Medizinal-Pflanzen</i>, 1887–1898</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+</main>

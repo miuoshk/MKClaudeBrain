@@ -1,0 +1,156 @@
+ID: ZAC10-055
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Prawidłowa kolejność etapów usuwania węglowodanów z jamy ustnej po posiłku obejmuje:
+
+A. szybkie usuwanie w pierwszych minutach dzięki odruchowi połykania wywołanemu nagromadzoną śliną, a następnie wolniejsze usuwanie zależne od szybkości wydzielania śliny spoczynkowej
+B. wolne usuwanie zależne od śliny spoczynkowej w pierwszych minutach, a następnie szybkie usuwanie dzięki odruchowi połykania
+C. jednoetapowe, stałe tempo usuwania niezależne od fazy posiłku
+D. szybkie usuwanie zależne wyłącznie od stymulowanego wydzielania śliny przez cały czas obecności cukru w jamie ustnej
+E. usuwanie zależne wyłącznie od połykania śliny spoczynkowej, bez udziału wydzielania stymulowanego
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Usuwanie węglowodanów z jamy ustnej przebiega dwuetapowo: w pierwszych minutach po spożyciu jest **szybkie**, napędzane odruchem połykania wywołanym nagromadzoną śliną stymulowaną smakiem cukru. Gdy stężenie cukru i intensywność smaku spadają, stymulacja wygasa i tempo usuwania **zwalnia**, zależąc dalej od szybkości **spoczynkowego** wydzielania śliny. Błędne jest odwrócenie tej kolejności, przyjęcie jednego stałego tempa przez cały czas czy ograniczenie mechanizmu wyłącznie do jednego rodzaju wydzielania.
+
+PROJEKT:
+encja: dwuetapowy mechanizm usuwania węglowodanów z jamy ustnej po posiłku
+dowód: [10.6] "Usuwanie węglowodanów z jamy ustnej jest dwuetapowe: szybkie w ciągu pierwszych kilku minut i wolniejsze w okresie późniejszym."
+A: KLUCZ
+B: mutacja=kierunek, odwrócenie kolejności etapów | kotwica=oba etapy (szybki, wolny) są realnie opisane w materiale | granica=[10.6] etap szybki następuje jako pierwszy, zależny od odruchu połykania, a wolny jako drugi, nie odwrotnie
+C: mutacja=kryterium, fałszywe zaprzeczenie dwuetapowości | kotwica=proces usuwania cukru jest realnie opisanym mechanizmem | granica=[10.6] "Usuwanie węglowodanów z jamy ustnej jest dwuetapowe" — nie jest to proces jednoetapowy
+D: mutacja=kryterium, fałszywe ograniczenie do stymulowanego wydzielania przez cały czas | kotwica=wydzielanie stymulowane jest realnym mechanizmem opisanym w materiale | granica=[10.6] po wygaśnięciu stymulacji tempo usuwania zależy od wydzielania spoczynkowego, nie stymulowanego przez cały czas
+E: mutacja=kryterium, fałszywe pominięcie fazy stymulowanej | kotwica=połykanie śliny spoczynkowej jest realnym elementem mechanizmu | granica=[10.6] pierwszy etap zależy od odruchu połykania wywołanego śliną stymulowaną smakiem cukru, nie tylko spoczynkową
+
+---
+
+ID: ZAC10-056
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do nieimmunologicznych (wrodzonych) czynników antybakteryjnych śliny NIE należy:
+
+A. immunoglobulina IgM
+B. lizozym
+C. laktoferryna
+D. mucyny
+E. fibronektyna
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Do czynników nieimmunologicznych (wrodzonych) należą m.in. **lizozym**, **laktoferryna**, system ślinowej peroksydazy, aglutyniny, **mucyny**, cystatyny, białka bogate w prolinę i histydynę oraz **fibronektyna**. Immunoglobulina **IgM**, podobnie jak IgG, należy natomiast do czynników **immunologicznych** (nabytych), nie nieimmunologicznych — to odrębna kategoria obrony antybakteryjnej jamy ustnej.
+
+PROJEKT:
+encja: klasyfikacja czynników antybakteryjnych śliny na nieimmunologiczne i immunologiczne
+dowód: [10.6] "Czynniki antybakteryjne zazwyczaj są dzielone na nieimmunologiczne – wrodzone i immunologiczne – nabyte. Do czynników nieimmunologicznych zalicza się: lizozym, laktoferrynę, system ślinowej peroksydazy, system mieloperoksydazy, aglutyniny, mucyny, cystatyny, wydzielniczą IgA (sIgA), białka bogate w prolinę, białka bogate w histydynę (histatyny), fibronektynę, beta2-mikroglobulinę i glikoproteiny. Natomiast do czynników immunologicznych zalicza się immunoglobuliny sIgA, IgM i IgG."
+A: KLUCZ
+B: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie lizozymu jako czynnika nieimmunologicznego | granica=[10.6] "Do czynników nieimmunologicznych zalicza się: lizozym"
+C: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie laktoferryny jako czynnika nieimmunologicznego | granica=[10.6] laktoferryna jest wymieniona wśród czynników nieimmunologicznych
+D: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie mucyn jako czynnika nieimmunologicznego | granica=[10.6] mucyny są wymienione wśród czynników nieimmunologicznych
+E: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierne przywołanie fibronektyny jako czynnika nieimmunologicznego | granica=[10.6] fibronektyna jest wymieniona wśród czynników nieimmunologicznych
+
+---
+
+ID: ZAC10-057
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących funkcji śliny i odpowiadających im składników:
+
+1) Mucyny bogate w prolinę oraz woda odpowiadają za funkcję lubrykacyjną śliny.
+2) Lizozym, laktoferryna i wydzielnicza IgA należą do składników odpowiedzialnych za funkcję antybakteryjną śliny.
+3) Za funkcję buforowania śliny odpowiadają wyłącznie mucyny i elektrolity.
+4) Wapń i fosforany nie mają żadnego znaczenia dla funkcji remineralizacyjnej śliny.
+5) Amylazy, lipaza i proteazy zawarte w ślinie uczestniczą w trawieniu pokarmu.
+
+A. 1, 2 i 5
+B. 1, 2, 4 i 5
+C. tylko 3
+D. 1, 2 i 4
+E. 1, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Mucyny** bogate w prolinę oraz woda odpowiadają za funkcję **lubrykacyjną**, a **lizozym, laktoferryna i sIgA** za funkcję **antybakteryjną** śliny. Prawdą jest też, że **amylazy, lipaza i proteazy** uczestniczą w trawieniu pokarmu. Nieprawdą jest natomiast, że za buforowanie odpowiadają wyłącznie mucyny i elektrolity — czynią to jony **dwuwęglanowe i fosforanowe** — ani że wapń i fosforany nie mają znaczenia dla remineralizacji, skoro to właśnie one, wraz ze stateryną, ją warunkują.
+
+PROJEKT:
+encja: funkcje śliny i odpowiadające im składniki (tabela 10.1)
+dowód: [10.6] "Lubrykacyjna | Mucyny, bogate w prolinę glikoproteiny, woda"
+prawda: 1, 2, 5
+fałsz: 3 — [10.6] "Buforowanie | Jony dwuwęglanowe i fosforanowe"; 4 — [10.6] "Remineralizacja | Wapń, fosforany, stateryna, białka anionowe bogate w prolinę"
+A: KLUCZ
+B: mutacja=dodanie pozycji 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo dotyczy realnej funkcji remineralizacyjnej | granica=[10.6] wapń i fosforany mają znaczenie dla remineralizacji, więc stwierdzenie 4 jest fałszywe
+C: mutacja=podmiana pozycji 1, 2, 5 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo dotyczy realnej funkcji buforującej | granica=[10.6] za buforowanie odpowiadają jony dwuwęglanowe i fosforanowe, nie mucyny i elektrolity, więc stwierdzenie 3 jest fałszywe
+D: mutacja=podmiana pozycji 5 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie przez podobieństwo tematyczne do mineralizacji | granica=stwierdzenie 4 jest fałszywe co do treści
+E: mutacja=podmiana pozycji 2 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo dotyczy realnego składnika śliny | granica=stwierdzenie 4 jest fałszywe co do treści
+długości opcji: [1, 3, 3, 3, 4]
+
+---
+
+ID: ZAC10-058
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie różnicuje gruczoł podżuchwowy od gruczoła podjęzykowego?
+
+A. gruczoł podżuchwowy wytwarza wydzielinę mieszaną z przewagą surowiczej i uchodzi przewodem Whartona, natomiast gruczoł podjęzykowy wytwarza wydzielinę mieszaną z przewagą śluzowej i uchodzi przewodem Bartholina
+B. oba gruczoły są chemicznie identyczne i różnią się wyłącznie lokalizacją anatomiczną
+C. gruczoł podżuchwowy wytwarza wyłącznie wydzielinę śluzową, a podjęzykowy wyłącznie surowiczą
+D. oba gruczoły uchodzą tym samym przewodem Stensena
+E. gruczoł podżuchwowy jest największym gruczołem ślinowym, większym niż przyusznica
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Gruczoł **podżuchwowy** wytwarza wydzielinę mieszaną z przewagą **surowiczej** i uchodzi przewodem **Whartona**, natomiast gruczoł **podjęzykowy** wytwarza wydzielinę mieszaną z przewagą **śluzowej** i uchodzi przewodem **Bartholina** — to dwa odrębne gruczoły o różnym charakterze wydzieliny i różnych przewodach wyprowadzających. Traktowanie ich jako identycznych, przypisanie każdemu wyłącznie jednego typu wydzieliny czy wspólnego przewodu Stensena jest błędem — przewód Stensena należy do przyusznicy. Nieprawdą jest też, że gruczoł podżuchwowy jest największym gruczołem ślinowym — tę rolę pełni przyusznica.
+
+PROJEKT:
+encja: różnicowanie gruczołu podżuchwowego i podjęzykowego
+dowód: [10.6] "Główny przewód wydzielniczy gruczołu podżuchwowego (zwany przewodem Whartona) otwiera się na szczycie brodawki podjęzykowej leżącej bocznie od wędzidełka języka. Wydzielina gruczołu jest mieszana, z przewagą surowiczej. Gruczoł podjęzykowy składa się z kilku mniejszych gruczołów, których główny przewód (zwany przewodem Bartholina) otwiera się blisko ujścia gruczołu podżuchwowego. Produkuje wydzielinę mieszaną z przewagą śluzowej."
+A: KLUCZ
+B: mutacja=kryterium, fałszywe utożsamienie obu gruczołów | kotwica=oba gruczoły są realnie opisane w materiale | granica=[10.6] gruczoły różnią się typem wydzieliny i przewodem wyprowadzającym, nie są identyczne
+C: mutacja=kierunek, fałszywe przypisanie wyłącznie jednego typu wydzieliny każdemu gruczołowi | kotwica=oba typy wydzieliny (surowicza, śluzowa) są realnie opisane w materiale | granica=[10.6] oba gruczoły wytwarzają wydzielinę mieszaną, tylko z inną przewagą, nie wydzielinę wyłącznie jednego typu
+D: mutacja=fabrykacja, fałszywe przypisanie wspólnego przewodu Stensena | kotwica=przewód Stensena jest realnym przewodem opisanym w materiale, ale przyusznicy | granica=[10.6] przewód Stensena należy do przyusznicy, nie do gruczołu podżuchwowego ani podjęzykowego
+E: mutacja=fabrykacja, fałszywe porównanie wielkości gruczołów | kotwica=przyusznica jest realnie opisana jako gruczoł ślinowy | granica=[10.6] to przyusznica jest największym gruczołem ślinowym, nie gruczoł podżuchwowy
+
+---
+
+ID: ZAC10-059
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pacjent po napromieniowaniu okolicy głowy i szyi zgłasza się z licznymi, szybko postępującymi ubytkami próchnicowymi. Mechanizm tego zjawiska związany jest z:
+
+A. uszkodzeniem funkcji gruczołów ślinowych i wynikającym z tego znacznym zmniejszeniem ilości śliny
+B. bezpośrednim działaniem promieniowania na szkliwo, niezależnym od funkcji gruczołów ślinowych
+C. zwiększeniem wydzielania śliny jako reakcją obronną organizmu na promieniowanie
+D. selektywnym zniszczeniem wyłącznie bakterii próchnicotwórczych, co paradoksalnie sprzyja rozwojowi innych patogenów
+E. trwałym wzrostem zdolności buforowej śliny kompensującym ubytek jej objętości
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Napromieniowanie okolicy głowy i szyi upośledza funkcję gruczołów ślinowych, prowadząc do znacznego **zmniejszenia ilości śliny** — to klasyczny mechanizm rozwoju tzw. **próchnicy kwitnącej**, czyli gwałtownie postępujących, licznych ubytków. Nieprawdą jest, że promieniowanie działa bezpośrednio na szkliwo z pominięciem gruczołów ślinowych, że zwiększa wydzielanie śliny, że selektywnie niszczy tylko bakterie próchnicotwórcze, czy że zwiększa zdolność buforową śliny — wszystkie te twierdzenia przeczą opisanemu mechanizmowi ochronnej roli śliny.
+
+PROJEKT:
+encja: mechanizm próchnicy kwitnącej po napromieniowaniu głowy i szyi
+dowód: [10.6] "Klasycznym przykładem ochronnej funkcji śliny wobec uzębienia jest rozwój próchnicy kwitnącej w wyniku zmniejszenia ilości śliny w następstwie upośledzenia funkcji gruczołów ślinowych po napromieniowaniu okolicy głowy i szyi."
+A: KLUCZ
+B: mutacja=fabrykacja, fałszywy bezpośredni mechanizm na szkliwie | kotwica=promieniowanie jest realnym czynnikiem opisanym w materiale | granica=[10.6] mechanizm działa przez upośledzenie gruczołów ślinowych i zmniejszenie ilości śliny, nie przez bezpośrednie działanie na szkliwo
+C: mutacja=kierunek, odwrócenie kierunku zmiany wydzielania | kotwica=zmiana ilości śliny jest realnym elementem mechanizmu | granica=[10.6] napromieniowanie powoduje zmniejszenie, nie zwiększenie ilości śliny
+D: mutacja=fabrykacja, fałszywa selektywność działania promieniowania | kotwica=bakterie próchnicotwórcze są realnym elementem tematu | granica=[10.6] materiał nie opisuje selektywnego niszczenia bakterii próchnicotwórczych przez promieniowanie
+E: mutacja=fabrykacja, fałszywy wzrost zdolności buforowej | kotwica=zdolność buforowa śliny jest realnym pojęciem opisanym w innych częściach materiału | granica=[10.6] napromieniowanie pogarsza, nie poprawia funkcję ochronną śliny wskutek zmniejszenia jej ilości

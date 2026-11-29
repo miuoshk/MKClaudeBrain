@@ -1,0 +1,213 @@
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const seg=(p,a,b)=>clamp((p-a)/(b-a));
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const lerp=(a,b,t)=>a+(b-a)*t;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=$('#nav');
+
+/* ---------- KSIĘGA ---------- */
+const stage=$('[data-scene=book]'), book=$('#book'), cover=$('#cover'), bg=$('#stageBg'), copy=$('#heroCopy'), labL=$('#labL'), labR=$('#labR'), scene=$('#scene');
+const W=520,H=700;
+let vw=innerWidth, vh=innerHeight;
+function bookFrame(p){
+  const mob=vw<760;
+  const sClosed=Math.min(vh*(mob?.36:.42)/H, vw*(mob?.62:.5)/W);
+  const sOpen=Math.min(vw*(mob?.96:.9)/(2*W), (vh-(mob?150:190))/H);
+  const r=ease(seg(p,0,.16)), a=ease(seg(p,.13,.5)), z=ease(seg(p,.42,.74)), lab=seg(p,.72,.84);
+  const s=lerp(sClosed,sOpen,z);
+  const startY=mob?.80:.84;
+  const cy=lerp(lerp(startY,.56,r),mob?.52:.55,z)*vh - vh/2;
+  const tx=-W/2*(1-a)*s;
+  const tilt=lerp(22,8,r)*(1-z);
+  book.style.transform=`translate3d(${tx}px,${cy}px,0) rotateX(${tilt}deg) scale(${s})`;
+  cover.style.transform=`translateZ(1px) rotateY(${-180*a}deg)`;
+  bg.style.opacity=ease(seg(p,.2,.48));
+  const co=1-seg(p,.03,.17);
+  copy.style.opacity=co; copy.style.transform=`translateY(${-70*seg(p,0,.2)}px)`;
+  copy.style.visibility=co<=0?'hidden':'visible';
+  labL.style.opacity=labR.style.opacity=lab;
+  labL.style.transform=labR.style.transform=`translateY(${(1-lab)*10}px)`;
+}
+function staticBook(){
+  // ruch ograniczony: książka otwarta, bez przypinania
+  const s=Math.min((vw-40)/(2*W),.62);
+  scene.style.setProperty('--sceneH',(H*s+80)+'px');
+  book.style.transform=`translate3d(0,${H*s/2+40}px,0) scale(${s})`;
+  book.style.left='50%';
+  cover.style.transform='translateZ(1px) rotateY(-180deg)';
+  labL.style.opacity=labR.style.opacity=1; labL.style.color=labR.style.color='var(--krem)';
+}
+
+/* ---------- PO ODPOWIEDZI ---------- */
+const steps=$$('.step'), opts=$$('#qopts .opt');
+const rv={rule:$('#rvRule'),trap:$('#rvTrap'),conf:$('#rvConf'),due:$('#rvDue')};
+let chosen=null, scrollStep=-1, manualStep=-1, conf=2;
+const CORRECT='c';
+function applyFlow(){
+  const st=Math.max(scrollStep,manualStep);
+  steps.forEach((el,i)=>el.classList.toggle('on',i===scrollStep||(scrollStep<0&&i===0)));
+  const pick=st>=1?(chosen||CORRECT):chosen;
+  opts.forEach(o=>{
+    const id=o.dataset.o, v=o.querySelector('.v');
+    o.classList.remove('ok','bad'); v.textContent='';
+    if(!pick) return;
+    if(id===CORRECT){o.classList.add('ok'); v.textContent=pick===CORRECT?'Twoja · poprawna':'Poprawna';}
+    else if(id===pick){o.classList.add('bad'); v.textContent='Twoja';}
+    o.setAttribute('aria-pressed',id===pick);
+  });
+  rv.rule.classList.toggle('on',st>=1&&!!pick);
+  rv.trap.classList.toggle('on',st>=2&&!!pick);
+  rv.conf.classList.toggle('on',st>=3&&!!pick);
+  rv.due.classList.toggle('on',st>=4&&!!pick);
+  updateDue();
+}
+const DAYS=['niedzielę','poniedziałek','wtorek','środę','czwartek','piątek','sobotę'];
+const MON=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+const MS=['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
+function updateDue(){
+  const wrong=chosen&&chosen!==CORRECT;
+  const days=wrong?1:[1,3,9][conf];
+  const others=wrong?31:[31,22,14][conf];
+  const d=new Date(); d.setDate(d.getDate()+days);
+  const wd=d.getDay(), pre=(wd===2||wd===3)?'we':'w';
+  $('#dueM').textContent=MS[d.getMonth()]; $('#dueD').textContent=d.getDate();
+  const when=days===1?'jutro':`za ${days} dni`;
+  $('#dueTxt').innerHTML=`To pytanie wróci ${wd===2?'we':pre} ${DAYS[wd]}, ${d.getDate()} ${MON[d.getMonth()]}<span>${when}, razem z ${others} innymi z endodoncji</span>`;
+}
+opts.forEach(o=>o.addEventListener('click',()=>{chosen=o.dataset.o; manualStep=Math.max(manualStep,1); applyFlow();}));
+$$('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  conf=+b.dataset.c; $$('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b)); manualStep=Math.max(manualStep,4); applyFlow();
+}));
+function flowFrame(){
+  let best=-1, bd=1e9;
+  steps.forEach((el,i)=>{const r=el.getBoundingClientRect(); const c=r.top+r.height/2; const d=Math.abs(c-vh*.5); if(r.top<vh*.75&&r.bottom>vh*.25&&d<bd){bd=d;best=i;}});
+  if(best!==scrollStep){scrollStep=best; applyFlow();}
+}
+
+/* ---------- SPIS TREŚCI ---------- */
+const plural=(n,one,few,many)=>{const a=n%10,b=n%100; if(n===1)return one; if(a>=2&&a<=4&&(b<12||b>14))return few; return many;};
+const fmt=n=>n.toLocaleString('pl-PL').replace(/ |\s/g,' ');
+const SUBJ=[
+ ['I','Stomatologia zachowawcza',2760,23,546,'zach-ubytek-klasa-2','Ubytek klasy II ze stopniem dodziąsłowym. G. V. Black, <i lang="en">A Work on Operative Dentistry</i>, 1908.'],
+ ['II','Endodoncja',1043,24,577,'stoma-zab-przekroj','Przekrój trzonowca szczęki: komora i dwa kanały. G. V. Black, 1890.'],
+ ['III','Periodontologia',649,16,544,'perio-przyzebie-przekroj','Przyzębie w przekroju. G. V. Black, <i lang="en">Special Dental Pathology</i>, 1915.'],
+ ['IV','Choroby błony śluzowej jamy ustnej',531,14,250,'sluz-jezyk','Grzbiet języka. J. Sobotta, <i lang="en">Atlas and Text-book of Human Anatomy</i>, 1906.'],
+ ['V','Stomatologia dziecięca',1996,19,496,'pedo-zeby-mleczne','Zęby mleczne. G. V. Black, <i lang="en">Descriptive Anatomy of the Human Teeth</i>, 1902.'],
+ ['VI','Ortodoncja',1315,12,303,'stoma-luk-staly','Łuk stały szczęki. J. Hunter, <i lang="en">The Natural History of the Human Teeth</i>, 1771.'],
+ ['VII','Protetyka stomatologiczna',1730,28,525,'prot-luki-w-zwarciu','Łuki zębowe w zwarciu. J. Hunter, 1771.'],
+ ['VIII','Chirurgia stomatologiczna i szczękowo-twarzowa',3205,25,696,'chir-kleszcze','Kleszcze do ekstrakcji. J. Tomes, <i lang="en">A System of Dental Surgery</i>, 1873.'],
+];
+const list=$('#tocList'), stack=$('#tocStack'), cap=$('#tocCap');
+SUBJ.forEach((s,i)=>{
+  const li=document.createElement('li');
+  li.innerHTML=`<button type="button" class="toc-row" data-i="${i}" style="width:100%;border:0;background:transparent;text-align:left;cursor:pointer"><span class="rn">${s[0]}</span><span class="nm">${s[1]}</span><span class="st num"><span><b>${fmt(s[2])}</b> ${plural(s[2],'pytanie','pytania','pytań')}</span><span><b>${s[3]}</b> ${plural(s[3],'rozdział','rozdziały','rozdziałów')}</span><span><b>${s[4]}</b> ${plural(s[4],'hasło','hasła','haseł')}</span></span></button>`;
+  list.appendChild(li);
+  const r=document.createElement('div'); r.className='ryc'+(i===0?' on':''); r.style.webkitMaskImage=r.style.maskImage=`url(img/${s[5]}.svg)`; stack.appendChild(r);
+});
+const rows=$$('.toc-row'), plates=[...stack.children];
+function pickSubj(i){rows.forEach((r,j)=>r.classList.toggle('on',j===i)); plates.forEach((p,j)=>p.classList.toggle('on',j===i)); cap.innerHTML=`<b>Tabl. ${SUBJ[i][0]}.</b> ${SUBJ[i][6]}`;}
+rows.forEach(r=>{const i=+r.dataset.i; r.addEventListener('mouseenter',()=>pickSubj(i)); r.addEventListener('focus',()=>pickSubj(i)); r.addEventListener('click',()=>pickSubj(i));});
+pickSubj(0);
+
+/* ---------- ŁUK 16 KULECZEK ---------- */
+const svg=$('#archSvg'), NS='http://www.w3.org/2000/svg';
+(function buildArch(){
+  const A=150,B=225,cx=200,cy=262,n=2.1, w=[8.5,6.5,7.5,7,6.5,10,9,8.5];
+  const order=[...w.slice().reverse(),...w];               // 8→1, 1→8
+  const R=order.map(x=>x*1.18);
+  const pt=t=>{const c=Math.cos(t),s=Math.sin(t);return[cx+A*Math.sign(c)*Math.pow(Math.abs(c),2/n), cy-B*Math.pow(Math.abs(s),2/n)];};
+  const N=2000, P=[], L=[0];
+  for(let k=0;k<=N;k++){P.push(pt(Math.PI-Math.PI*k/N)); if(k){const[a,b]=P[k-1],[c,d]=P[k];L.push(L[k-1]+Math.hypot(c-a,d-b));}}
+  const total=L[N], D=R.reduce((a,b)=>a+2*b,0), gap=(total-D)/15;
+  const at=len=>{let k=L.findIndex(v=>v>=len); if(k<0)k=N; return P[k];};
+  let pos=0;
+  R.forEach((r,i)=>{pos+=r; const[x,y]=at(pos); pos+=r+gap;
+    const c=document.createElementNS(NS,'circle'); c.setAttribute('cx',x.toFixed(1)); c.setAttribute('cy',y.toFixed(1)); c.setAttribute('r',r.toFixed(1)); c.setAttribute('class','t'); svg.appendChild(c);});
+  const sun=document.createElementNS(NS,'circle'); sun.setAttribute('cx',cx); sun.setAttribute('cy',cy-B-26); sun.setAttribute('r',13); sun.setAttribute('class','sun'); svg.appendChild(sun);
+  const t1=document.createElementNS(NS,'text'); t1.setAttribute('x',cx); t1.setAttribute('y',cy-62); t1.setAttribute('text-anchor','middle'); t1.setAttribute('class','arch-num num'); t1.id='archNum'; svg.appendChild(t1);
+  const t2=document.createElementNS(NS,'text'); t2.setAttribute('x',cx); t2.setAttribute('y',cy-30); t2.setAttribute('text-anchor','middle'); t2.setAttribute('class','arch-sub'); t2.id='archSub'; t2.textContent='opanowanych pytań'; svg.appendChild(t2);
+})();
+const teeth=$$('#archSvg .t');
+let lastFill=-1;
+function archFrame(){
+  const r=$('[data-scene=arch]').getBoundingClientRect();
+  const t=clamp((vh*.92-r.top)/(r.height*.95));
+  const f=reduce?16:Math.round(t*16);
+  if(f===lastFill)return; lastFill=f;
+  teeth.forEach((c,i)=>c.classList.toggle('f',i<f));
+  $('#archNum').textContent=`${f}/16`;
+  svg.classList.toggle('full',f===16);
+  $('#archSub').textContent=f===16?'temat w zenicie':'opanowanych pytań';
+  svg.setAttribute('aria-label',`Łuk opanowania tematu: ${f} z 16 pytań`);
+}
+(function cal(){
+  const box=$('#cal14'), heat=[3,1,2,0,2,1,0,4,2,1,0,1,3,0];
+  const d=new Date();
+  for(let i=0;i<14;i++){const x=new Date(d); x.setDate(d.getDate()+i);
+    const el=document.createElement('div'); if(!i)el.className='today';
+    el.innerHTML=`<i class="${heat[i]?'h'+heat[i]:''}"></i>${x.getDate()}`; box.appendChild(el);}
+})();
+
+/* ---------- CEM ---------- */
+const sess=$('#sessions'); for(let i=0;i<33;i++){sess.appendChild(document.createElement('i'));}
+const sdots=[...sess.children]; let lastS=-1;
+function sessFrame(){
+  const r=$('[data-scene=sessions]').getBoundingClientRect();
+  const f=reduce?33:Math.round(clamp((vh*.95-r.top)/(vh*.45))*33);
+  if(f===lastS)return; lastS=f; sdots.forEach((d,i)=>d.classList.toggle('f',i<f));
+}
+(function grid(){
+  const g=$('#gridq'); const mark=new Set([4,11,19,26,33]);
+  for(let i=1;i<=60;i++){const s=document.createElement('span'); s.textContent=i;
+    if(i<37)s.className=mark.has(i)?'m':'a'; if(i===37)s.className='now'; g.appendChild(s);}
+})();
+let secs=2*3600+41*60+9, timerOn=false;
+setInterval(()=>{if(!timerOn||reduce)return; secs--; const h=Math.floor(secs/3600),m=Math.floor(secs%3600/60),s=secs%60; $('#timer').textContent=`${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;},1000);
+
+/* ---------- WEJŚCIA ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  const el=e.target;
+  if(el.matches('[data-scene=bridge]')) startBridge();
+  else if(el.matches('.exam')){el.classList.add('in'); timerOn=true;}
+  else if(el.matches('[data-scene=end]')) $('#endBook').classList.add('up');
+  else el.classList.add('in');
+  io.unobserve(el);
+}),{threshold:.25});
+$$('.rise,[data-scene=bridge],[data-scene=end]').forEach(el=>io.observe(el));
+
+const line=$('#bline'); let lineLen=0;
+if(line){lineLen=line.getTotalLength(); line.style.strokeDashoffset=reduce?0:lineLen; line.style.strokeDasharray=`${lineLen}`;}
+function startBridge(){
+  const cards=$$('.bcard'), word='naocl', out=$('#typed');
+  if(reduce){cards.forEach(c=>c.classList.add('in')); out.textContent=word; return;}
+  let i=0; const tick=()=>{out.textContent=word.slice(0,++i); if(i<word.length)setTimeout(tick,140); else go();};
+  setTimeout(tick,300);
+  function go(){cards.forEach((c,k)=>setTimeout(()=>c.classList.add('in'),k*260));
+    line.style.transition='stroke-dashoffset 1.2s cubic-bezier(.22,.61,.36,1) .2s'; line.style.strokeDashoffset=0;
+    setTimeout(()=>{line.style.strokeDasharray='6 7';},1500);}
+}
+
+/* ---------- PĘTLA ---------- */
+let ticking=false;
+function frame(){
+  ticking=false;
+  const r=stage.getBoundingClientRect();
+  const p=clamp(-r.top/(r.height-vh));
+  if(!reduce) bookFrame(p);
+  nav.classList.toggle('light', reduce? r.bottom<72 : (p>.3||r.bottom<vh));
+  flowFrame(); archFrame(); sessFrame();
+}
+function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(frame);}}
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',()=>{vw=innerWidth;vh=innerHeight; if(reduce)staticBook(); onScroll();});
+if(reduce) staticBook();
+applyFlow(); frame();
+})();
+</script>
+</body>
+</html>

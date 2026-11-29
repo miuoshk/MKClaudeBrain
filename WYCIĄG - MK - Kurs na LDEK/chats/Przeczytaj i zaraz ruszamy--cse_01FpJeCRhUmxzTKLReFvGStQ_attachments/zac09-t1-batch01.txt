@@ -1,0 +1,147 @@
+ID: ZAC09-001
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym narastania złogów nazębnych jest to, że:
+
+A. płytka nazębna może powstać w czasie krótszym niż 24 godziny
+B. kamień nazębny zawiera 70–90% soli mineralnych, głównie w postaci apatytów
+C. w miarę starzenia się kamienia nazębnego zwiększa się odsetek apatytów
+D. składniki organiczne kamienia nazębnego obejmują białka w ilości 36–40%
+E. pierwsze ogniska wapnienia płytki pojawiają się dopiero po 3 dniach
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Pierwsze ogniska wapnienia w dojrzewającej płytce nazębnej pojawiają się już
+po **6 godzinach**, a nie po 3 dniach — ten późniejszy termin dotyczy dopiero
+**wyraźnego**, w pełni widocznego wapnienia płytki. Pozostałe stwierdzenia
+opisują skład chemiczny i dynamikę mineralizacji kamienia nazębnego zgodnie
+z rzeczywistym przebiegiem procesu: rosnący z wiekiem udział apatytów oraz
+stały, kilkudziesięcioprocentowy wkład białek w część organiczną złogu.
+
+PROJEKT:
+encja: mineralizacja płytki nazębnej i skład kamienia nazębnego
+dowód: "Płytka może powstać w czasie krótszym niż 24 godziny."
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: KLUCZ (fałszywe) | mutacja=próg-czasowy, podmiana "6 godzin" (pierwsze ogniska) na "3 dni" (wyraźne wapnienie) | kotwica=obie wartości pochodzą z tego samego akapitu o mineralizacji płytki | granica=[dowód poniżej] "Pierwsze ogniska wapnienia pojawiają się w płytkach już po 6 godzinach; ogniska te powiększają się i zlewają w blaszki. Wyraźne wapnienie płytki obserwuje się zwykle po 3 dniach."
+
+---
+
+ID: ZAC09-002
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent w średnim wieku zgłasza się z rozpoznanymi recesjami dziąseł średniego
+i znacznego stopnia oraz utratą brodawek dziąsłowych. Zalecanym postępowaniem
+higienicznym jest:
+
+A. metoda Stillmana lub Bassa z użyciem wykałaczki i stymulatora dziąsłowego
+B. metoda roll z użyciem miękkiej szczoteczki i płukanki chlorheksydynowej 0,1–0,2%
+C. metoda roll lub Bassa z zastosowaniem szczoteczki elektrycznej pod nadzorem opiekuna
+D. metoda Stillmana lub roll z zastosowaniem szczoteczki jednopęczkowej albo specjalnej międzyzębowej, stymulatora dziąsłowego i hydroterapii
+E. metoda roll lub Stillmana z użyciem miękkiej szczoteczki typu sensitive i past z podwyższoną zawartością fluoru, z chlorkiem strontu lub z hydroksyapatytem
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Przy **recesjach średniego i znacznego stopnia z utratą brodawek** wskazana
+jest metoda **Stillmana lub roll**, uzupełniona szczoteczką **jednopęczkową
+lub specjalną międzyzębową**, stymulatorem dziąsłowym i hydroterapią —
+przestrzenie po utraconych brodawkach wymagają dostępu wąskim narzędziem, a
+nie standardową szczoteczką. Zestaw z wykałaczką i Bassa dotyczy **niewielkich**
+recesji, płukanka chlorheksydynowa jest zarezerwowana dla **silnego stanu
+zapalnego**, elektryczna szczoteczka pod nadzorem — dla **zdrowych dziąseł**
+u niepełnosprawnych dorosłych, a pasty z fluorem/strontem/hydroksyapatytem —
+dla **wrażliwości szyjek zębów**, nie dla samej utraty brodawek.
+
+PROJEKT:
+encja: dobór metody szczotkowania i przyborów wg stanu przyzębia (tab. 9.1)
+dowód: "Recesje dziąseł średniego i znacznego stopnia, utrata brodawek dziąsłowych | Stillmana, roll lub łącznie | Szczoteczka jednopęczkowa lub specjalna międzyzębowa, stymulator dziąsłowy, hydroterapia"
+A: mutacja=lokalizacja/stopień, podmiana "średnie i znaczne" na "niewielkie" | kotwica=Stillmana pojawia się też przy recesjach niewielkich | granica="Recesje dziąseł niewielkiego stopnia | Stillmana, Bassa lub łącznie | Wykałaczka, stymulator dziąsłowy, hydroterapia"
+B: mutacja=wskazanie, podmiana "recesje/utrata brodawek" na "silny stan zapalny" | kotwica=roll pojawia się też przy stanie zapalnym | granica="Silny stan zapalny dziąseł (obrzęk, ból, krwawienie) | Roll – miękka szczoteczka | Płukanka chlorheksydynowa 0,1 lub 0,2% przez kilka dni, hydroterapia"
+C: mutacja=wskazanie, podmiana na "dziąsła zdrowe u niepełnosprawnych" | kotwica=roll/Bassa i szczoteczka elektryczna to realne elementy tabeli | granica="Dziąsła zdrowe – Dorośli (niepełnosprawni) | Roll, Bassa (szczoteczka elektryczna) | Pomoc i nadzór ze strony rodziców, opiekunów, nitka dentystyczna"
+D: KLUCZ
+E: mutacja=wskazanie, podmiana na "wrażliwość szyjek zębów" | kotwica=roll/Stillmana i miękka szczoteczka pasują też tutaj | granica="Wrażliwość szyjek zębów | Roll lub Stillmana, miękka szczoteczka typu sensitive | Pasty z wyższą zawartością fluoru (ponad 0,15%), z chlorkiem strontu lub z hydroksyapatytem"
+
+---
+
+ID: ZAC09-003
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między mechanicznym działaniem strumienia
+wody podczas płukania jamy ustnej a dodatkiem środka o działaniu
+przeciwbakteryjnym, np. chlorheksydyny:
+
+A. działanie mechaniczne samego strumienia wody jest bardzo skuteczne i nie wymaga wzmocnienia chemicznego
+B. dodatek chlorheksydyny osłabia mechaniczne działanie strumienia wody
+C. działanie mechaniczne samego strumienia wody jest niezbyt skuteczne, a dodatek związku chemicznego wzmacnia je działaniem przeciwbakteryjnym
+D. działanie mechaniczne i chemiczne płukania wzajemnie się wykluczają, więc łączenie ich jest niecelowe
+E. działanie mechaniczne samego strumienia wody jest niezbyt skuteczne, a chlorheksydynę można stosować bez ograniczeń czasowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Sam strumień wody działa **mechanicznie i niezbyt skutecznie** — jego
+działanie **wzmacnia** dopiero dodatek składnika chemicznego, np. roztworu
+chlorheksydyny o działaniu przeciwbakteryjnym. Kusząca jest opcja E, bo
+poprawnie opisuje pierwszą część zależności, ale dokłada fałszywy warunek —
+chlorheksydyna ma **ograniczony czas stosowania** (2–3 tygodnie) ze względu
+na ryzyko przebarwień. Odwrócenie kierunku (osłabienie) i wykluczanie się
+obu mechanizmów są sprzeczne z opisanym współdziałaniem.
+
+PROJEKT:
+encja: mechanizm wzmocnienia płukania jamy ustnej dodatkiem chemicznym
+dowód: "Wówczas działanie mechaniczne samego strumienia wody, niezbyt zresztą skuteczne, zostaje wzmocnione działaniem chemicznym, zależnym od dodanego składnika."
+A: mutacja=kierunek, odwrócona ocena skuteczności samej wody | kotwica=woda faktycznie usuwa część resztek pokarmowych | granica=[dowód] "niezbyt zresztą skuteczne"
+B: mutacja=kierunek, odwrócony efekt dodatku chemicznego | kotwica=chlorheksydyna faktycznie zmienia działanie płukania | granica=[dowód] "zostaje wzmocnione działaniem chemicznym"
+C: KLUCZ
+D: mutacja=charakter-relacji, fałszywa alternatywa zamiast synergii | kotwica=oba działania rzeczywiście istnieją osobno | granica=[dowód] "zostaje wzmocnione" — nie "wykluczone"
+E: mutacja=warunek-czasowy, dodany fałszywy brak limitu stosowania | kotwica=pierwsza część zdania jest prawdziwa | granica="płukanki chlorheksydynowe powinny być stosowane nie dłużej niż 2–3 tygodnie, gdyż mogą spowodować przebarwienie zębów i wypełnień"
+
+---
+
+ID: ZAC09-004
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Szczoteczka twarda do zębów ma średnicę włosia wynoszącą:
+
+A. poniżej 0,12 mm, jak szczoteczka przeznaczona do implantów zębowych
+B. od 0,15 do 0,18 mm, jak szczoteczka miękka
+C. od 0,20 do 0,25 mm, jak szczoteczka średnia
+D. ok. 0,30 mm
+E. wartość niedookreśloną, zależną wyłącznie od wyboru producenta
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Klasyfikacja twardości szczoteczek opiera się na **średnicy włosia**:
+twarde mają ok. **0,30 mm**, średnie 0,20–0,25 mm, miękkie 0,15–0,18 mm, a
+najbardziej miękkie, do implantów, poniżej 0,12 mm. Dystraktory A–C
+podstawiają pod „twardą" wartości przypisane innym stopniom twardości, co
+testuje precyzyjne przyporządkowanie liczby do kategorii, a nie samą
+pamięć o istnieniu skali.
+
+PROJEKT:
+encja: klasyfikacja twardości szczoteczek wg średnicy włosia
+dowód: "Szczoteczki twarde mają średnicę włosia wynoszącą ok. 0,30 mm, średnie od 0,20 do 0,25 mm, a miękkie od 0,15 do 0,18 mm."
+A: mutacja=materiał/kategoria, podmiana "twarda" na wartość szczoteczek do implantów | kotwica=to realna wartość ze skali twardości | granica="W ostatnich latach wprowadzono bardzo miękkie szczoteczki o przekroju włosia 0,12 mm i mniej, do oczyszczania implantów zębowych."
+B: mutacja=kategoria, podmiana "twarda" na wartość miękkiej | kotwica=to realna wartość ze skali | granica=[dowód] "miękkie od 0,15 do 0,18 mm"
+C: mutacja=kategoria, podmiana "twarda" na wartość średniej | kotwica=to realna wartość ze skali | granica=[dowód] "średnie od 0,20 do 0,25 mm"
+D: KLUCZ
+E: mutacja=charakter-normy, fałszywy brak standaryzacji | kotwica=produkty różnych producentów faktycznie się różnią | granica=[dowód] — skala 0,12/0,15–0,18/0,20–0,25/0,30 mm jest jednoznacznie określona
+
+---

@@ -1,0 +1,947 @@
+ID: ORT06-401
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących historii techniki językowej aparatów stałych:
+
+1) Kurz rozpoczął modyfikację zamków wargowych w 1976 roku
+2) Kurz przystąpił do korporacji Ormco w 1973 roku
+3) prototyp zamków dla powierzchni językowych wyprodukowano w 1976 roku
+4) Fujita opublikował artykuł o aparacie z zamkami językowymi w 1980 roku
+5) Fujita opisał łuk grzybowaty (mushroom arch)
+
+A. tylko 4
+B. tylko 2
+C. tylko 5
+D. 1, 3 i 5
+E. 2 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwa jest wyłącznie pozycja piąta: **Fujita** w tym samym roku, w którym Ormco wyprodukowało prototyp zamków, opublikował w Japonii artykuł opisujący aparat stały z zamkami językowymi oraz **łuk grzybowaty (mushroom arch)**, stosowany do dziś w tej technice. Pozostałe daty są przesunięte: Kurz rozpoczął modyfikację zamków wargowych w **1973 roku**, nie 1976, a do Ormco przystąpił w **1976**, nie 1973 — obie daty są zamienione miejscami. Prototyp zamków wyprodukowano w **1979 roku**, nie 1976 — to właśnie w tym roku, nie 1980, Fujita opublikował swój artykuł.
+
+PROJEKT:
+encja: chronologia rozwoju techniki językowej
+prawda: 5
+fałsz: 1 — [7.9.9] w 1973 roku rozpoczął próby modyfikacji wargowych zamków Edgewise; 2 — [7.9.9] w 1976 roku Kurz przystąpił do korporacji Ormco; 3 — [7.9.9] w 1979 roku wyprodukowano prototyp zamków Edgewise odpowiednich dla językowych powierzchni zębów; 4 — [7.9.9] W tym samym roku w Japonii Fujita opublikował artykuł — czyli w 1979, nie 1980
+dowód: [7.9.9] Fujita opublikował artykuł opisujący aparat stały z zamkami językowymi oraz formę łuku grzybowatego (mushroom arch)
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=data 1980 brzmi zbliżona do prawdziwej | granica=artykuł opublikowano w 1979 roku
+B: mutacja=podmiana pozycji 5 na 2 | kotwica=data 1973 pojawia się w tekście | granica=to data rozpoczęcia prac, nie przystąpienia do Ormco
+D: mutacja=dodanie pozycji 1, 3 | kotwica=obie daty pochodzą z tego samego akapitu | granica=obie są zamienione miejscami
+E: mutacja=podmiana pozycji 5 na 2, 4 | kotwica=obie daty brzmią wiarygodnie | granica=obie są przesunięte względem źródła
+
+---
+
+ID: ORT06-402
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zamki językowe firmy Ormco w obecnej formie określane są jako generacja:
+
+A. trzecia
+B. piąta
+C. szósta
+D. siódma
+E. dziewiąta
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prototyp zamków Ormco podlegał wielu modyfikacjom i obecna ich forma określana jest jako **siódma generacja** — zamki z poziomym slotem 0,018 lub 0,022 cala oraz powierzchnią nagryzową wbudowaną w zamki na zęby przednie szczęki. Mniejszymi rozmiarami charakteryzują się zamki **STb** (Scuzzo Takemoto brackets), bez powierzchni nagryzowych, a zamki **Incognito** odlewa się indywidualnie ze stopu złota dla każdego pacjenta, z idealnym dopasowaniem do powierzchni podniebiennej.
+
+PROJEKT:
+encja: generacja zamków Ormco w technice językowej
+dowód: [7.9.9] obecna ich forma określana jest jako siódma generacja
+A: mutacja=liczba | kotwica=niska liczba sugeruje wczesny etap rozwoju | granica=źródło podaje siódmą generację
+B: mutacja=liczba | kotwica=sąsiaduje z prawidłową liczbą | granica=źródło podaje siódmą generację
+C: mutacja=liczba | kotwica=sąsiaduje z prawidłową liczbą | granica=źródło podaje siódmą generację
+D: KLUCZ
+E: mutacja=liczba | kotwica=wysoka liczba sugeruje zaawansowaną technologię | granica=źródło podaje siódmą generację
+
+---
+
+ID: ORT06-403
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zalet techniki językowej:
+
+1) niewidoczność aparatu przez cały czas aktywnego leczenia
+2) zwiększone ryzyko powstawania białych plam na powierzchniach wargowych
+3) brak przerostów dziąsła widocznych po stronie wargowej
+4) wolniejsze spłycenie nagryzu w zgryzach głębokich niż w technice wargowej
+5) redukcja bruksizmu
+
+A. 1, 2 i 4
+B. 2, 3 i 4
+C. 1, 2, 4 i 5
+D. 1, 2 i 3
+E. 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwa jest wyłącznie kombinacja pozycji 3 i 4... — nie, przy tej masce {1,3,5} prawdziwe są: przez cały czas aktywnego leczenia aparat jest **niewidoczny**, **brak przerostów dziąsła** widocznych po stronie wargowej i **redukcja bruksizmu**. Fałszywe są dwie pozycje: technika językowa daje **brak ryzyka**, a nie zwiększone ryzyko, powstawania białych plam odwapnionego szkliwa na powierzchniach wargowych — to jedna z wymienionych zalet. Spłycenie nagryzu w zgryzach głębokich następuje **szybciej**, nie wolniej, niż w technice konwencjonalnej.
+
+PROJEKT:
+encja: zalety techniki językowej
+prawda: 1, 3, 5
+fałsz: 2 — [7.9.9] Brak ryzyka powstawania białych plam odwapnionego szkliwa na powierzchniach wargowych; 4 — [7.9.9] Szybkie spłycenie nagryzu w przypadkach zgryzów głębokich
+dowód: [7.9.9] Nie ma przerostów dziąsła widocznych po stronie wargowej
+A: mutacja=podmiana pozycji 3, 5 na 2, 4 | kotwica=obie pozycje brzmią jak realne cechy | granica=obie są przekłamane
+B: mutacja=podmiana pozycji 1, 5 na 2, 4 | kotwica=obie pozycje brzmią jak realne cechy | granica=obie są przekłamane
+D: mutacja=podmiana pozycji 5 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=brak ryzyka białych plam to zaleta
+E: mutacja=podmiana pozycji 1, 5 na 4 | kotwica=zachowuje prawdziwą pozycję o dziąśle | granica=spłycenie nagryzu jest szybsze, nie wolniejsze
+
+---
+
+ID: ORT06-404
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent leczony techniką językową Kurza, ząb sieczny przyśrodkowy górny, wartość torku +68. Zgodnie z tabelą porównawczą oznacza to, że w porównaniu z aparatem wargowym Roth diamond (tork +14) korzeń tego zęba jest ustawiony:
+
+A. bardziej dopoliczkowo
+B. bardziej dojęzykowo
+C. w tej samej pozycji co w aparacie wargowym
+D. bardziej mezjalnie
+E. bardziej dystalnie
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Tork (+) oznacza, że **im większa wartość, tym bardziej dojęzykowo** położony korzeń zęba. Wartość +68 w aparacie językowym Kurza jest znacznie wyższa niż +14 w aparacie wargowym Roth diamond, więc korzeń zęba siecznego przyśrodkowego jest ustawiony **bardziej dojęzykowo**. Warianty o pozycji dopoliczkowej dotyczyłyby toru ujemnego, a mezjalne lub dystalne położenie korzenia opisuje **angulację**, nie tork — to inny parametr tabeli, mierzący inny kierunek nachylenia korzenia.
+
+PROJEKT:
+encja: interpretacja wartości torku w tabeli porównawczej
+dowód: [7.9.9] Tork (+) – im większa wartość, tym bardziej dojęzykowo położony korzeń zęba
+A: mutacja=kierunek toru | kotwica=lustrzane odwrócenie klucza | granica=dodatnia wartość oznacza pozycję dojęzykową
+C: mutacja=interpretacja różnicy | kotwica=obie wartości dotyczą tego samego zęba | granica=różnica wartości wskazuje inną pozycję korzenia
+D: mutacja=parametr | kotwica=prawdziwy opis, ale angulacji | granica=tork opisuje kierunek policzkowo-językowy
+E: mutacja=parametr | kotwica=prawdziwy opis, ale angulacji | granica=tork opisuje kierunek policzkowo-językowy, nie mezjodystalny
+
+---
+
+ID: ORT06-405
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących odmienności biomechaniki w technice językowej:
+
+1) językowy punkt przyłożenia siły leży bliżej centrum oporu przy intruzji
+2) przy retrakcji z intruzją może dochodzić do dojęzykowego przechylenia koron
+3) w technice językowej zaleca się objęcie aparatem także drugich zębów trzonowych
+4) aparaty językowe wykazują tendencję do kompresji łuku w wymiarze poprzecznym
+5) intruzja zębów siecznych sprzyja ekstruzji zębów bocznych
+
+A. 1, 2, 4 i 5
+B. 2 i 5
+C. 1, 2, 3 i 4
+D. 1, 3 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Językowy punkt przyłożenia siły przy **intruzji** leży bliżej centrum oporu, co zapobiega niepożądanemu torkowaniu koron. Przy retrakcji połączonej z intruzją system sił może powodować **dojęzykowe przechylenie koron**, dlatego zaleca się objęcie aparatem także **drugich zębów trzonowych**, co wzmacnia zakotwienie. W wymiarze pionowym intruzja zębów siecznych — poprzez kontakt z płaszczyznami nagryzowymi — sprawia, że zęby boczne pozostają bez kontaktu, co sprzyja ich **ekstruzji**. Fałszywa jest wyłącznie pozycja o kompresji: w wymiarze poprzecznym aparaty językowe wykazują tendencję do **ekspansji** łuku, a nie kompresji.
+
+PROJEKT:
+encja: odmienność biomechaniki w technice językowej
+prawda: 1, 2, 3, 5
+fałsz: 4 — [7.9.9] w wymiarze poprzecznym aparaty językowe wykazują tendencję do ekspansji łuku
+dowód: [7.9.9] zaleca się objęcie aparatem stałym także drugich zębów trzonowych
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=tendencja jest do ekspansji, nie kompresji
+B: mutacja=usunięcie pozycji 1, 3 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija mechanizm intruzji i zakotwienie trzonowców
+C: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=tendencja jest do ekspansji, nie kompresji
+D: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija dojęzykowe przechylenie koron
+E: KLUCZ
+
+---
+
+ID: ORT06-406
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena ograniczeń techniki językowej jest prawidłowa?
+
+A. wysokość powierzchni podniebiennej zębów jest większa niż wargowej
+B. pożądana odległość klejenia zamka od brzegu dziąsła wynosi minimum 1,5 mm
+C. mniejsza zmienność podniebiennych powierzchni zębów ułatwia planowanie
+D. brak konieczności dogięć in-out ze względu na jednolitą grubość zębów
+E. praca odbywa się w lepszym oświetleniu niż w technice wargowej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Znacznie mniejsza wysokość powierzchni podniebiennej zębów (o około 30%) narzuca w wielu przypadkach konieczność klejenia zamków blisko brzegu dziąsła, co sprzyja podrażnieniom — dlatego **pożądana odległość wynosi minimum 1,5 mm**. Wysokość powierzchni podniebiennej jest **mniejsza**, nie większa, niż wargowej. **Duża**, nie mniejsza, zmienność podniebiennych powierzchni zębów (szerokie listwy szkliwne, szczątkowe guzki na kłach) prowadzi czasem do konieczności ich korekty. Szeroki zakres wargowo-językowej grubości zębów **wymusza** dogięcia in-out, a praca odbywa się w **gorszym** oświetleniu i niewygodniejszej pozycji, powodując bóle karku i pleców u lekarza.
+
+PROJEKT:
+encja: ograniczenia geometryczne techniki językowej
+dowód: [7.9.9] pożądana odległość minimum 1,5 mm
+A: mutacja=kierunek relacji | kotwica=lustrzane odwrócenie klucza | granica=wysokość podniebienna jest o 30% mniejsza
+C: mutacja=kierunek oceny | kotwica=mniejsza zmienność brzmiałaby korzystnie | granica=zmienność jest duża i utrudnia planowanie
+D: mutacja=konieczność dogięć | kotwica=jednolita grubość eliminowałaby potrzebę korekt | granica=szeroki zakres grubości wymusza dogięcia
+E: mutacja=warunki pracy | kotwica=lepsze oświetlenie brzmi jak zaleta ergonomiczna | granica=praca odbywa się w gorszym oświetleniu
+
+---
+
+ID: ORT06-407
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pierwszy wyciąg zewnątrzustny (Headgear) wprowadził do praktyki:
+
+A. Angle w 1888 roku
+B. Kingsley w 1866 roku
+C. Farrar w 1870 roku
+D. Ricketts w latach sześćdziesiątych XX wieku
+E. Jarabak w 1963 roku
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Pierwszy wyciąg zewnątrzustny został wprowadzony w drugiej połowie XIX wieku, a jako pierwszego wymienia się **Kingsleya w 1866 roku**, przed **Farrarem (1870)** i **Angle'em (1888)** — trzy nazwiska wymienione chronologicznie. Powszechnie zaczęto go stosować dopiero w latach czterdziestych XX wieku, a badania cefalometryczne z lat pięćdziesiątych umocniły jego pozycję jako aparatu leczniczego. Ricketts i Jarabak to postacie związane z zupełnie innymi technikami, opisanymi w innych częściach rozdziału.
+
+PROJEKT:
+encja: pierwszy wyciąg zewnątrzustny
+dowód: [7.10.1] Pierwszy wyciąg zewnątrzustny został wprowadzony w drugiej połowie XIX wieku (Kingsley, 1866; Farrar, 1870; Angle, 1888)
+A: mutacja=kolejność chronologiczna | kotwica=Angle jest najbardziej znanym z trzech nazwisk | granica=to trzecia, nie pierwsza data w kolejności
+C: mutacja=kolejność chronologiczna | kotwica=Farrar rzeczywiście jest wymieniony | granica=to druga, nie pierwsza data
+D: mutacja=postać i okres | kotwica=Ricketts pojawia się w tym rozdziale | granica=związany z techniką bioprogresywną, nie Headgearem
+E: mutacja=postać i data | kotwica=Jarabak stosował ten aparat w żuchwie | granica=nie był jego twórcą, data dotyczy innego wydarzenia
+
+---
+
+ID: ORT06-408
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących budowy Headgeara:
+
+1) łuk wewnętrzny wykonany jest z drutu o średnicy 1,15 mm
+2) łuk wewnętrzny biegnie w oddaleniu 3–4 mm od powierzchni wargowych
+3) łuk zewnętrzny wykonany jest z drutu o średnicy 1,15 mm
+4) łuki wewnętrzny i zewnętrzny są połączone w linii pośrodkowej
+5) siła jest przyłożona najczęściej bezpośrednio do zęba piątego
+
+A. 1, 2, 4 i 5
+B. 3 i 4
+C. 1, 2, 4 i 5
+D. 1, 2 i 4
+E. 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Łuk wewnętrzny wykonany jest z drutu o średnicy **1,15 mm**, biegnącego w oddaleniu **3–4 mm** od powierzchni wargowych zębów szczęki, i jest połączony z łukiem zewnętrznym **w linii pośrodkowej**. Fałszywe są dwie pozycje: łuk zewnętrzny wykonany jest z grubszego drutu o średnicy **1,5 mm**, nie 1,15 mm — ta wartość dotyczy łuku wewnętrznego. Siła wywiązująca się po rozciągnięciu elementów aparatu najczęściej przyłożona jest bezpośrednio do zęba **szóstego**, nie piątego.
+
+PROJEKT:
+encja: budowa Headgeara
+prawda: 1, 2, 4
+fałsz: 3 — [7.10.1] Łuk zewnętrzny wykonany z drutu o średnicy 1,5 mm — nie 1,15 mm; 5 — [7.10.1] Siła […] najczęściej przyłożona jest bezpośrednio do zęba szóstego
+dowód: [7.10.1] Łuk zewnętrzny […] jest połączony (lutowany lub punktowany laserowo) w linii pośrodkowej z wewnętrznym
+A: mutacja=podmiana pozycji 4 na 3, 5 | kotwica=obie dodane pozycje brzmią jak parametry techniczne | granica=obie są przekłamane
+B: mutacja=usunięcie pozycji 1, 2 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija budowę łuku wewnętrznego
+C: mutacja=podmiana pozycji 4 na 3, 5 | kotwica=komplet parametrów brzmi wiarygodnie | granica=obie dodane pozycje są przekłamane
+E: mutacja=podmiana pozycji 1, 2 na 3, 5 | kotwica=zachowuje prawdziwą pozycję o połączeniu | granica=obie dodane pozycje są przekłamane
+
+---
+
+ID: ORT06-409
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Rzeczywisty czas noszenia Headgeara osiągany w praktyce, przeciętnie, wynosi:
+
+A. 4–6 godzin
+B. 6–8 godzin
+C. 10–12 godzin
+D. 14–16 godzin
+E. 18–20 godzin
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W piśmiennictwie zalecany jest czas noszenia wynoszący **12–16 godzin** na dobę, ale w praktyce trudno to osiągnąć nawet u dobrze współpracujących pacjentów — rzeczywisty okres to przeciętnie **10–12 godzin** na dobę. Rozróżnienie tych dwóch wartości — zalecanej i realnie osiąganej — jest tu istotą pytania: pierwsza wartość to cel teoretyczny, druga to obserwowana praktyka kliniczna.
+
+PROJEKT:
+encja: rzeczywisty czas noszenia Headgeara
+dowód: [7.10.1] Rzeczywisty okres to przeciętnie 10–12 godzin na dobę
+A: mutacja=wartość | kotwica=krótki czas sugeruje słabą współpracę | granica=źródło podaje 10–12 godzin
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 10–12 godzin
+C: KLUCZ
+D: mutacja=wartość | kotwica=to wartość zalecana w piśmiennictwie, nie rzeczywista | granica=rzeczywisty czas jest krótszy
+E: mutacja=wartość | kotwica=bardzo długi czas sugeruje idealną współpracę | granica=źródło podaje 10–12 godzin
+
+---
+
+ID: ORT06-410
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących sił stosowanych w Headgearze:
+
+1) siły o działaniu ortodontycznym wynoszą od 150 do 350 g na stronę
+2) siły o działaniu ortopedycznym wynoszą od 350 do 450 g na stronę
+3) efekt ortopedyczny obserwuje się głównie u pacjentów po zakończeniu wzrostu
+4) siły ortopedyczne wymagają obciążenia większej liczby zębów
+5) siły ortodontyczne mają charakter wyłącznie zębowo-wyrostkowy
+
+A. 1, 3, 4 i 5
+B. 1, 2, 4 i 5
+C. tylko 3
+D. 2, 3 i 4
+E. 1 i 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Siły o działaniu **ortodontycznym** wynoszą od **150 do 350 g** na stronę i mają charakter wyłącznie **zębowo-wyrostkowy**. Siły o działaniu **ortopedycznym** wynoszą od **350 do 450 g** na stronę i, ze względu na swą wielkość, wymagają **obciążenia większej liczby zębów** — na przykład przez połączenie wyciągu z aparatem ruchomym. Fałszywa jest wyłącznie pozycja trzecia: o ortopedycznych efektach mówi się w przypadku pacjentów **w okresie wzrostu**, nie po jego zakończeniu — wtedy siły przenoszone są przez zęby na szwy, hamując wzrost szczęki.
+
+PROJEKT:
+encja: siły ortodontyczne i ortopedyczne w Headgearze
+prawda: 1, 2, 4, 5
+fałsz: 3 — [7.10.1] O ortopedycznych efektach działania aparatu mówi się w przypadku pacjentów w okresie wzrostu
+dowód: [7.10.1] Ze względu na wielkość sił o działaniu ortopedycznym, wynoszących od 350 do 450 g na stronę, konieczne jest obciążenie większej liczby zębów
+A: mutacja=podmiana pozycji 2 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=efekt ortopedyczny dotyczy okresu wzrostu
+C: mutacja=usunięcie pozycji 1, 2, 4, 5 | kotwica=okres wzrostu wydaje się kluczowym warunkiem | granica=cztery pozostałe pozycje są prawdziwe
+D: mutacja=podmiana pozycji 1, 5 na 3 | kotwica=zachowuje dwie prawdziwe pozycje | granica=efekt ortopedyczny dotyczy okresu wzrostu
+E: mutacja=usunięcie pozycji 2, 4, 5 | kotwica=siły ortodontyczne wydają się kluczowe | granica=pomija trzy prawdziwe pozycje
+
+---
+
+ID: ORT06-411
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę wskazań do wyciągu szyjnego (niskiego) i wyciągu wysokiego:
+
+A. wyciąg szyjny stosuje się w posteriorotacji żuchwy
+B. wyciąg szyjny stosuje się w anteriorotacji żuchwy u rosnących pacjentów
+C. zgryz otwarty jest wskazaniem do wyciągu szyjnego
+D. mały overbite jest wskazaniem do wyciągu szyjnego
+E. kontakt zębów siecznych tête-à-tête jest wskazaniem do wyciągu szyjnego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wyciąg szyjny stosuje się w **anteriorotacji żuchwy**, głównie u **rosnących pacjentów**, aby wykorzystać pionową komponentę siły powodującą ekstruzję i spłycenie nagryzu zębów siecznych. Przeciwwskazaniem do wyciągu szyjnego są: **mały overbite**, kontakt zębów siecznych **tête-à-tête**, **zgryz otwarty** oraz **posteriorotacja** — wszystkie cztery pozostałe warianty opisują więc sytuacje, w których wskazany jest wyciąg **wysoki**, a nie szyjny.
+
+PROJEKT:
+encja: wskazania do wyciągu szyjnego
+dowód: [7.10.1] Wyciąg szyjny stosuje się w anteriorotacji żuchwy, głównie u rosnących pacjentów
+A: mutacja=kierunek rotacji | kotwica=lustrzane odwrócenie klucza | granica=to przeciwwskazanie, wskazany jest wyciąg wysoki
+C: mutacja=wskazanie | kotwica=zgryz otwarty bywa leczony wyciągiem | granica=to przeciwwskazanie do wyciągu szyjnego
+D: mutacja=wskazanie | kotwica=mały overbite brzmi jak neutralny parametr | granica=to przeciwwskazanie do wyciągu szyjnego
+E: mutacja=wskazanie | kotwica=kontakt tête-à-tête bywa punktem odniesienia | granica=to przeciwwskazanie do wyciągu szyjnego
+
+---
+
+ID: ORT06-412
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Maskę twarzową (reverse Headgear) do wysuwania szczęki zaprojektował:
+
+A. Delaire
+B. Petit
+C. Grummons
+D. Kingsley
+E. Angle
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Maskę twarzową, rodzaj wyciągu zewnątrzustnego służącego do wysuwania szczęki, zaprojektował **Delaire**. **Petit** udoskonalił maskę przez zastosowanie wodzidła, najczęściej w obrębie podpórki bródkowej, co pozwoliło na lepsze dopasowanie do twarzy i umożliwiło dynamiczny ruch żuchwy. **Grummons** zaprojektował natomiast maskę **suborbitalną**, w której podpórkę bródkową zastąpiono podpórką na łukach jarzmowych, by ograniczyć ryzyko traumatyzacji stawów skroniowo-żuchwowych.
+
+PROJEKT:
+encja: autorstwo maski twarzowej
+dowód: [7.10.2] Zaprojektowana przez Delaire'a tzw. maska twarzowa jest rodzajem wyciągu zewnątrzustnego
+A: KLUCZ
+B: mutacja=autor | kotwica=Petit również modyfikował maskę | granica=to on wprowadził wodzidło, nie pierwotny projekt
+C: mutacja=autor | kotwica=Grummons pracował nad modyfikacją maski | granica=zaprojektował wersję suborbitalną
+D: mutacja=autor | kotwica=Kingsley pojawia się w historii Headgeara | granica=to inny aparat, wcześniejszy o dekady
+E: mutacja=autor | kotwica=Angle pojawia się w historii Headgeara | granica=to inny aparat z innego podrozdziału
+
+---
+
+ID: ORT06-413
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Dziewczynka 9 lat, przodozgryz rzekomy z tendencją do III klasy, planowane leczenie maską twarzową działającą wyłącznie na zęby. Maksymalna zalecana siła wynosi:
+
+A. 200 g na stronę
+B. 400 g na stronę
+C. 600 g na stronę
+D. 800 g na stronę
+E. 1000 g na stronę
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Stosowane siły w masce twarzowej nie powinny przekraczać **400 g na stronę przy działaniu tylko na zęby**, lub do **800 g na stronę** przy naciągu rozłożonym na całą szczękę — to druga wartość dla innego sposobu przyłożenia siły, nie dla działania wyłącznie na zęby. Najkorzystniejsze działanie uzyskuje się w okresie **wczesnego uzębienia mieszanego**, co odpowiada wiekowi opisanej pacjentki, a przodozgryz rzekomy z tendencją do III klasy jest jednym z wprost wymienionych wskazań.
+
+PROJEKT:
+encja: maksymalna siła maski twarzowej działającej na zęby
+dowód: [7.10.2] Stosowane siły nie powinny przekraczać wielkości od 400 g na stronę przy działaniu tylko na zęby
+A: mutacja=wartość | kotwica=mniejsza siła sugeruje ostrożniejsze leczenie | granica=źródło podaje 400 g dla działania na zęby
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 400 g dla działania na zęby
+D: mutacja=sposób przyłożenia | kotwica=prawdziwa wartość, ale dla naciągu na całą szczękę | granica=w opisanej sytuacji siła działa tylko na zęby
+E: mutacja=wartość | kotwica=wysoka siła sugeruje intensywne leczenie | granica=przekracza obie podane granice
+
+---
+
+ID: ORT06-414
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena rozwoju technologii płytek termoformowalnych jest prawidłowa?
+
+A. Dann Schwartz przedstawił pierwszy termoformowalny plastik w 1993 roku
+B. Jack Sheridan opracował metodę leczenia aparatami termoformowalnymi
+C. Keith Hillard rozpoczął działalność w firmie Raintree Essix
+D. kleszcze Hillarda utrudniają aktywację aparatu bez jego wymiany
+E. Sheridan wprowadził specjalne kleszcze do aktywacji aparatu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Jack Sheridan**, współpracujący ze Schwartzem, opracował i przedstawił całościową metodę wykonania i leczenia aparatami termoformowalnymi. **Dann Schwartz** rozpoczął działalność w firmie Raintree Essix w **1993 roku**, a pierwszy plastik przedstawił w **1994**, nie 1993 — data dotyczy rozpoczęcia działalności, nie prezentacji materiału. To **Keith Hillard**, nie Sheridan, wprowadził w 2000 roku specjalne kleszcze, które **ułatwiają**, a nie utrudniają, aktywację aparatu bez konieczności jego wymiany.
+
+PROJEKT:
+encja: historia technologii płytek termoformowalnych
+dowód: [7.10.3] Wkrótce współpracujący z nim Jack Sheridan opracował i przedstawił całościową metodę zarówno wykonania, jak i leczenia aparatami termoformowalnymi
+A: mutacja=data | kotwica=1993 to prawdziwa data z tego akapitu | granica=to rok rozpoczęcia działalności, plastik pokazano w 1994
+C: mutacja=osoba | kotwica=Hillard pojawia się w tym samym akapicie historycznym | granica=to Schwartz rozpoczął działalność w Raintree Essix
+D: mutacja=kierunek oceny | kotwica=lustrzane odwrócenie klucza | granica=kleszcze ograniczają potrzebę wymiany aparatu
+E: mutacja=autor | kotwica=Sheridan jest kluczową postacią tego akapitu | granica=kleszcze wprowadził Hillard
+
+---
+
+ID: ORT06-415
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wykonania płytek termoformowalnych:
+
+1) czas noszenia jednego aparatu wynosi do 6 miesięcy
+2) wyciski pobiera się masami silikonowymi
+3) model nie może być wyższy niż 2 cm
+4) alginatowe wyciski mogą być odlewane po kilku dniach
+5) na modelu likwiduje się wszystkie podcięcia
+
+A. wszystkie wymienione
+B. 2 i 5
+C. tylko 4
+D. 1, 3 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Czas noszenia jednego aparatu wynosi **do 6 miesięcy**, wyciski należy pobierać masami **silikonowymi**, model nie może być wyższy niż **2 cm**, aby plastik nadmiernie się nie rozciągał, a na modelu muszą być zlikwidowane **wszystkie podcięcia**. Fałszywa jest wyłącznie pozycja czwarta: wyciski **alginatowe muszą być natychmiast odlewane**, a nie po kilku dniach — alginat traci dokładność bardzo szybko, w przeciwieństwie do silikonu.
+
+PROJEKT:
+encja: wykonanie płytek termoformowalnych
+prawda: 1, 2, 3, 5
+fałsz: 4 — [7.10.3] Alginatowe wyciski muszą być natychmiast odlewane
+dowód: [7.10.3] Model nie może być wyższy niż 2 cm, aby plastik nadmiernie się nie rozciągał i nie był zbyt cienki
+A: mutacja=dodanie pozycji 4 | kotwica=komplet cech technicznych brzmi wiarygodnie | granica=alginat wymaga natychmiastowego odlania
+B: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=obie pozostawione pozycje są prawdziwe | granica=pomija trzy prawdziwe pozycje
+C: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=czas odlewania wydaje się kluczowy | granica=cztery pozostałe pozycje są prawdziwe
+D: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija materiał wycisku
+
+---
+
+ID: ORT06-416
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+System Invisalign powstał w wyniku połączenia metody stopniowej zmiany pozycji zębów Keslinga z technologiami cyfrowymi w roku:
+
+A. 1964
+B. 1993
+C. 1994
+D. 1997
+E. 2000
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Po raz pierwszy metodę stopniowej zmiany pozycji zębów za pomocą serii termoplastycznych pozycjonerów zastosował w **1964 roku Kesling**. W **1997 roku** firma Align Technology połączyła tę metodę z nowoczesnymi technologiami cyfrowymi, tworząc system **Invisalign**. Rok 1994 dotyczy przedstawienia pierwszego plastiku termoformowalnego przez Schwartza, a 2000 — wprowadzenia kleszczy przez Hillarda; obie daty należą do historii płytek termoformowalnych, ale opisują wcześniejszy, niezależny wątek rozwoju technologii.
+
+PROJEKT:
+encja: rok powstania systemu Invisalign
+dowód: [7.10.3.1] W 1997 roku firma Align Technology połączyła tę metodę z nowoczesnymi technologiami cyfrowymi, tworząc system Invisalign
+A: mutacja=data | kotwica=prawdziwa data, ale metody Keslinga | granica=to data pierwszego zastosowania metody, nie systemu Invisalign
+B: mutacja=data | kotwica=prawdziwa data z tego rozdziału | granica=to rok rozpoczęcia działalności Schwartza w Raintree Essix
+C: mutacja=data | kotwica=prawdziwa data z tego rozdziału | granica=to rok przedstawienia pierwszego plastiku termoformowalnego
+D: KLUCZ
+E: mutacja=data | kotwica=prawdziwa data z tego rozdziału | granica=to rok wprowadzenia kleszczy Hillarda
+
+---
+
+ID: ORT06-417
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę systemu Invisalign na tle innych systemów szyn termoformowalnych:
+
+A. przestawianie zębów odbywa się wyłącznie na modelach gipsowych
+B. zaczepy są projektowane na modelach wirtualnych z uwzględnieniem kształtu zęba
+C. nie wykorzystuje technologii stereolitograficznej
+D. nakładki produkowane są pojedynczo, po każdym kolejnym skanie
+E. korekta osi długiej korzenia jest łatwa do uzyskania
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+W systemie Invisalign **zaczepy są projektowane na modelach wirtualnych** z uwzględnieniem szerokości, osi długiej i kształtu zęba, na podstawie pomiarów z modelu rzeczywistego wyposażonego w czujniki. Przestawianie zębów na modelach **gipsowych** cechuje natomiast system Clear Aligner, nie Invisalign, który opiera się na skanowaniu 3D i modelach cyfrowych. Invisalign wykorzystuje właśnie technologię **stereolitograficzną** do produkcji modeli pośrednich etapów leczenia, a nakładki na **cały przebieg leczenia** produkowane są od razu na podstawie pierwszych skanów, nie pojedynczo po każdym kolejnym. Korekta osi długiej korzenia pozostaje **niemal niemożliwa** nawet przy zastosowaniu zaczepów.
+
+PROJEKT:
+encja: system Invisalign
+dowód: [7.10.3.1] zaczepy są projektowane na modelach wirtualnych z uwzględnieniem szerokości, osi długiej i kształtu zęba
+A: mutacja=typ modeli | kotwica=modele gipsowe to realna technika innego systemu | granica=to cecha systemu Clear Aligner
+C: mutacja=technologia | kotwica=stereolitografia brzmi jak zaawansowana technika | granica=Invisalign wprost ją wykorzystuje
+D: mutacja=sposób produkcji | kotwica=pojedyncza produkcja brzmi jak ostrożne podejście | granica=nakładki produkowane są od razu na cały przebieg
+E: mutacja=trudność korekty | kotwica=zaawansowana technologia sugeruje pełną kontrolę | granica=korekta osi korzenia pozostaje niemal niemożliwa
+
+---
+
+ID: ORT06-418
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Aby leczenie szynami termoformowalnymi było skuteczne, pacjent powinien nosić nakładki dziennie przez:
+
+A. 8–10 godzin
+B. 12–14 godzin
+C. 16–18 godzin
+D. 20–22 godziny
+E. 24 godziny bez wyjątku
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Aby leczenie było skuteczne, pacjent powinien nosić szyny (nakładki) około **22 godzin** w ciągu doby, zdejmując je **tylko do posiłków i do czyszczenia zębów**. Ten reżim odróżnia szyny termoformowalne od klasycznych aparatów zdejmowanych, gdzie typowy czas noszenia jest krótszy (na przykład 14 godzin przy aktywatorze). Wartość 24 godziny bez wyjątku pomija konieczność zdejmowania nakładek na czas jedzenia i higieny, co jest praktycznie niemożliwe do zrealizowania.
+
+PROJEKT:
+encja: czas noszenia szyn termoformowalnych
+dowód: [7.10.3.1] pacjent powinien nosić szyny (nakładki) około 22 godzin w ciągu doby (zdejmować tylko do posiłków i do czyszczenia zębów)
+A: mutacja=wartość | kotwica=krótszy czas sugeruje elastyczność | granica=źródło podaje około 22 godziny
+B: mutacja=wartość | kotwica=typowy czas dla innych aparatów zdejmowanych | granica=źródło podaje około 22 godziny
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje około 22 godziny
+D: KLUCZ
+E: mutacja=zakres | kotwica=pełna doba brzmi jak maksymalna skuteczność | granica=nakładki zdejmuje się do posiłków i higieny
+
+---
+
+ID: ORT06-419
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących retencji wyników leczenia ortodontycznego:
+
+1) czas retencji nie powinien być krótszy niż połowa okresu leczenia aktywnego
+2) okres retencji powinien wynosić 1–2 lata
+3) kolagen włókien więzadeł zębodołowych ulega uporządkowaniu po 20–24 tygodniach
+4) włókna elastyczne mogą być niestabilne do 12 miesięcy po leczeniu
+5) czas retencji jest identyczny niezależnie od wieku pacjenta
+
+A. 1, 2, 3 i 4
+B. 2 i 5
+C. 1, 3 i 4
+D. tylko 5
+E. 1, 2, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Ogólne zasady mówią, że czas retencji **nie może być krótszy niż połowa** okresu aktywnego leczenia, a **okres retencji powinien wynosić 1–2 lata**. Kolagen włókien więzadeł zębodołowych ulega uporządkowaniu po upływie **20–24 tygodni**, a włókna elastyczne mogą być niestabilne aż do **12 miesięcy** po zakończeniu leczenia. Fałszywa jest wyłącznie pozycja piąta: czas trwania retencji jest uzależniony od **rodzaju i nasilenia nieprawidłowości, metody leczniczej, uwarunkowań genetycznych i wieku pacjenta** — a więc nie jest identyczny niezależnie od wieku.
+
+PROJEKT:
+encja: zasady czasu trwania retencji
+prawda: 1, 2, 3, 4
+fałsz: 5 — [7.11] Czas trwania retencji jest uzależniony od rodzaju i nasilenia nieprawidłowości, zastosowanej metody leczniczej, uwarunkowań genetycznych, wieku pacjenta
+dowód: [7.11] czas postępowania retencyjnego nie może być krótszy niż połowa okresu aktywnego leczenia lub że okres retencji powinien wynosić 1–2 lata
+B: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=obie pozostawione pozycje brzmią wiarygodnie | granica=czas retencji zależy od wieku pacjenta
+C: mutacja=usunięcie pozycji 2 | kotwica=trzy pozostawione pozycje są prawdziwe | granica=pomija zalecany okres 1–2 lata
+D: mutacja=usunięcie pozycji 1, 2, 3, 4 | kotwica=stałość czasu brzmi jak uproszczenie procedury | granica=cztery pozostałe pozycje są prawdziwe
+E: mutacja=dodanie pozycji 5 | kotwica=komplet zasad brzmi wiarygodnie | granica=czas retencji zależy od wieku pacjenta
+
+---
+
+ID: ORT06-420
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+W badaniu długoterminowym przeprowadzonym przez asystentów Departamentu Ortodoncji Uniwersytetu Waszyngtona w Seattle, odsetek pacjentów z zadowalającym ustawieniem zębów po 10 latach od zakończenia retencji wyniósł około:
+
+A. 10%
+B. 30%
+C. 50%
+D. 70%
+E. 90%
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+U osób leczonych w ciągu 35 lat przez asystentów Departamentu Ortodoncji Uniwersytetu im. Waszyngtona w Seattle **tylko w około 30%** przypadków badanych po 10 latach od zakończenia fazy retencyjnej utrzymało się zadowalające ustawienie zębów. W pozostałych **70%** przypadków doszło do nawrotów o różnym stopniu nasilenia. Ten wynik ilustruje, dlaczego retencja jest ostatnią, ale często najbardziej problematyczną fazą postępowania ortodontycznego.
+
+PROJEKT:
+encja: odsetek trwałych wyników leczenia w badaniu Seattle
+dowód: [7.11] tylko w około 30% przypadków badanych po 10 latach od zakończenia fazy retencyjnej utrzymało się zadowalające ustawienie zębów
+A: mutacja=wartość | kotwica=niski odsetek sugeruje skrajnie pesymistyczny wynik | granica=źródło podaje 30%
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 30%
+D: mutacja=wartość | kotwica=wysoki odsetek sugeruje skuteczność retencji | granica=źródło podaje 30%
+E: mutacja=wartość | kotwica=bardzo wysoki odsetek sugeruje pełny sukces | granica=źródło podaje 30%
+
+---
+
+ID: ORT06-421
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena szerokości międzykłowej w kontekście nawrotu stłoczeń jest prawidłowa?
+
+A. jej ekspansja podczas leczenia powoduje nawrót po zakończeniu retencji
+B. po 11.–13. roku życia wzrasta wraz z wiekiem pacjenta
+C. w żuchwie wynosi średnio 34–36 mm
+D. jej zmniejszanie się w kolejnych dekadach nie ma związku ze stłoczeniami
+E. najlepiej ją zwiększyć, aby ułatwić ustawienie zębów siecznych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Ekspansja szerokości międzykłowej podczas leczenia **powoduje nawrót** po zakończeniu retencji, dlatego niektórzy klinicyści preferują stosowanie łuków dopasowanych indywidualnie do tej odległości u pacjenta. Odległość międzykłowa po 11.–13. roku życia jest wartością **stałą**, a nie rosnącą, i wynosi w żuchwie średnio **24–26 mm**, nie 34–36 mm. Wykazuje ona tendencję do **zmniejszania się** w kolejnych dekadach życia, co **przyczynia się** do nasilania stłoczeń — nie jest to zjawisko obojętne. Zwiększanie tej odległości byłoby więc dokładnie tym błędem, przed którym ostrzega źródło.
+
+PROJEKT:
+encja: szerokość międzykłowa a nawrót stłoczeń
+dowód: [7.11] Jej ekspansja podczas leczenia powoduje nawrót po zakończeniu retencji
+B: mutacja=kierunek zmiany | kotwica=lustrzane odwrócenie klucza | granica=odległość pozostaje wartością stałą
+C: mutacja=wartość | kotwica=większa wartość sugeruje szeroki łuk | granica=źródło podaje 24–26 mm
+D: mutacja=związek przyczynowy | kotwica=zmniejszanie brzmi jak proces niezależny | granica=przyczynia się do nasilania stłoczeń
+E: mutacja=zalecenie | kotwica=zwiększenie brzmi jak korzystna interwencja | granica=ekspansja prowadzi do nawrotu
+
+---
+
+ID: ORT06-422
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wartość kąta międzysiecznego uznawana za zbliżoną do normy, istotna dla trwałości wyleczenia nadzgryzu, wynosi:
+
+A. 100°
+B. 120°
+C. 140°
+D. 160°
+E. 180°
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Uzyskanie zbliżonej do normy wartości kąta międzysiecznego (**140°**) jest bardzo istotnym czynnikiem retencji po leczeniu przypadków z głębokim nagryzem i retruzją zębów siecznych. Wychylenie przechylonych zębów siecznych, zmniejszenie pionowego nagryzu i osiągnięcie tej wartości kąta jest warunkiem trwałości wyleczenia nadzgryzu — utrzymanie wyniku zależy od odpowiednich wartości torku dla zębów siecznych połączonych z właściwym kątem międzysiecznym.
+
+PROJEKT:
+encja: prawidłowa wartość kąta międzysiecznego
+dowód: [7.11] osiągnięcia odpowiednich wartości torku dla zębów siecznych z jednoczesnym uzyskaniem właściwego kąta międzysiecznego (140°)
+A: mutacja=wartość | kotwica=mniejszy kąt sugeruje wyraźne nachylenie | granica=źródło podaje 140°
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 140°
+C: KLUCZ
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 140°
+E: mutacja=wartość | kotwica=kąt półpełny sugeruje ustawienie w linii prostej | granica=źródło podaje 140°
+
+---
+
+ID: ORT06-423
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kryteriów rozpoczęcia fazy retencyjnej:
+
+1) wymagana jest I klasa kłowa
+2) wymagane jest uzyskanie triad czynnościowych
+3) wymagany jest nieprawidłowy overbite i overjet
+4) wymagana jest zachowana indywidualna szerokość międzykłowa
+5) rotacje zębów mogą pozostać nieskorygowane
+
+A. 1, 2 i 4
+B. 3 i 5
+C. 1, 2, 3 i 4
+D. 1, 2 i 5
+E. tylko 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wśród kryteriów rozpoczęcia retencji wymienia się między innymi **I klasę kłową**, uzyskanie **triad czynnościowych** oraz zachowaną **indywidualną szerokość międzykłową**. Fałszywe są dwie pozycje: wymagany jest **prawidłowy**, nie nieprawidłowy, overbite i overjet — to jeden z dwunastu warunków wymienionych wprost. Rotacje zębów muszą być **skorygowane**, nie mogą pozostać nieskorygowane — zachowane prawidłowe kontakty styczne między zębami obejmują właśnie zamknięcie luk i skorygowanie obrotów jako warunek rozpoczęcia retencji.
+
+PROJEKT:
+encja: kryteria rozpoczęcia fazy retencyjnej
+prawda: 1, 2, 4
+fałsz: 3 — [7.11] prawidłowy overbite i overjet; 5 — [7.11] zachowane prawidłowe kontakty styczne pomiędzy zębami w łuku – zamknięte wszystkie luki i skorygowane obroty zębów
+dowód: [7.11] I klasa kłowa; uzyskanie triad czynnościowych
+B: mutacja=podmiana pozycji 1, 2, 4 na 3, 5 | kotwica=oba warunki brzmią jak realne kryteria | granica=oba są odwrócone
+C: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje trzy prawdziwe pozycje | granica=wymagany jest prawidłowy overbite i overjet
+D: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=rotacje muszą być skorygowane
+E: mutacja=usunięcie pozycji 1, 2 | kotwica=szerokość międzykłowa jest prawdziwym kryterium | granica=pomija dwa prawdziwe kryteria
+
+---
+
+ID: ORT06-424
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zabieg fiberotomii włókien okrężnych ozębnej (CSF) wprowadzony przez Edwardsa wykazuje większą skuteczność w redukcji nawrotu rotacji:
+
+A. w przednim segmencie żuchwy niż szczęki
+B. w przednim segmencie szczęki niż żuchwy
+C. jednakowo w obu łukach zębowych
+D. wyłącznie w odcinku bocznym szczęki
+E. wyłącznie u pacjentów dorosłych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zabieg fiberotomii (CSF — circumferential supracrestal fiberotomy), wprowadzony przez Edwardsa, wykonywany w znieczuleniu miejscowym przy użyciu małego skalpela lub ostrej sondy, wykazuje **większą skuteczność w redukcji nawrotu w przednim segmencie szczęki niż w przednim segmencie żuchwy** — to asymetria między łukami, nie jednakowa skuteczność w obu. Zabieg dotyczy odcinka **przedniego**, nie bocznego, i nie jest ograniczony wyłącznie do pacjentów dorosłych, choć u dorosłych nie można liczyć na pełną reorganizację włókien przyzębia.
+
+PROJEKT:
+encja: skuteczność fiberotomii CSF
+dowód: [7.11] Większą skuteczność tego zabiegu wykazano w redukcji nawrotu w przednim segmencie szczęki niż w przednim segmencie żuchwy
+A: mutacja=kierunek asymetrii | kotwica=lustrzane odwrócenie klucza | granica=skuteczność jest większa w szczęce
+C: mutacja=charakter wyniku | kotwica=jednakowa skuteczność brzmi jak uproszczony wynik | granica=wykazano wyraźną asymetrię między łukami
+D: mutacja=lokalizacja | kotwica=odcinek boczny to realna część łuku | granica=zabieg dotyczy odcinka przedniego
+E: mutacja=grupa pacjentów | kotwica=dorośli mają gorszą reorganizację włókien | granica=zabieg nie jest ograniczony do tej grupy wiekowej
+
+---
+
+ID: ORT06-425
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Zgodnie z zaleceniem Zachrissona dotyczącym wykonania planu leczenia ortodontycznego, prawidłowe jest osiągnięcie wyniku:
+
+A. 9/10
+B. 10/10
+C. 11/10
+D. 8/9
+E. 7/8
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zachrisson podaje, że plan leczenia ortodontycznego powinno się wykonać w **11/10 lub 12/10**, a nigdy nie pozwalać sobie na jego wykonanie tylko w **9/10** — czyli z pewnym nadmiarem korekty ponad nominalny cel, zabezpieczającym przed nieuchronną tendencją do nawrotu w takich nieprawidłowościach jak stłoczenia, obroty zębów czy zaburzenia linii pośrodkowej. Wynik dokładnie na poziomie 10/10, choć brzmi jak pełny sukces, nie daje wystarczającego marginesu bezpieczeństwa wobec przewidywanego nawrotu.
+
+PROJEKT:
+encja: zalecenie Zachrissona dotyczące zakresu korekty
+dowód: [7.11] powinno się wykonać plan leczenia ortodontycznego w 11/10 lub 12/10, a nigdy nie pozwalać sobie na jego wykonanie tylko w 9/10
+A: mutacja=proporcja | kotwica=wartość wprost wymieniona jako zakazana | granica=to wynik, którego Zachrisson zabrania
+B: mutacja=proporcja | kotwica=równość liczb sugeruje idealny wynik | granica=Zachrisson zaleca nadmiar, nie równość
+D: mutacja=proporcja | kotwica=zbliżony zapis do prawidłowej wartości | granica=źródło nie podaje tej proporcji
+E: mutacja=proporcja | kotwica=zbliżony zapis do prawidłowej wartości | granica=źródło nie podaje tej proporcji
+
+---
+
+ID: ORT06-426
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Płyta Hawleya w wersji z klamrami jest zakotwiona na pierwszych zębach trzonowych stałych za pomocą:
+
+A. klamer Adamsa lub klamer protetycznych
+B. sprężyn agrafkowych
+C. klamer kulkowych
+D. łuku wargowego wpuszczonego za kłami
+E. wyłącznie masy akrylowej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Płyta górna Hawleya jest zakotwiona na pierwszych zębach trzonowych stałych za pomocą **klamer Adamsa lub klamer protetycznych**, albo wykonana jest bez klamer w ogóle — stosuje się minimalną ich liczbę, by umożliwić czynnościową adaptację do nowej pozycji zębów. Łuk wargowy o kształcie łuku idealnego wykonany jest z twardego drutu o przekroju 0,8 mm i **lutowany do klamer Adamsa**, a nie wpuszczany w płytę — to cecha odróżniająca płytę Hawleya od płyt retencyjnych Schwarza, gdzie łuk wpuszcza się w płytę za kłami lub bocznymi siecznymi.
+
+PROJEKT:
+encja: zakotwienie płyty Hawleya
+dowód: [7.11.1] Płyta górna jest zakotwiona na pierwszych zębach trzonowych stałych za pomocą klamer Adamsa lub klamer protetycznych
+B: mutacja=element utrzymujący | kotwica=sprężyny są elementem retencyjnym w innym aparacie | granica=to opis modyfikacji Derichsweilera, nie Hawleya
+C: mutacja=element utrzymujący | kotwica=klamry kulkowe stosowane są w innych aparatach | granica=Hawleya zakotwia się klamrami Adamsa
+D: mutacja=element | kotwica=łuk wargowy jest realnym elementem płyty | granica=w Hawleyu łuk jest lutowany do klamer, nie wpuszczany
+E: mutacja=metoda utrzymania | kotwica=płyty akrylowe bywają bezklamrowe | granica=wariant z klamrami wymaga elementów Adamsa
+
+---
+
+ID: ORT06-427
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Maksymalna korekta ustawienia zębów uzyskiwana pozycjonerem dzięki elastyczności tworzywa wynosi:
+
+A. 0,5 mm
+B. 1 mm
+C. 2 mm
+D. 4 mm
+E. 6 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Elastyczność tworzywa silikonowego, z którego wykonany jest pozycjoner, umożliwia nieznaczną, **ostateczną korektę** ustawienia zębów do **2 mm**. Pozycjoner to aparat dwuszczękowy obejmujący oba łuki zębowe od strony językowo-podniebiennej i wargowo-policzkowej wraz z częścią wyrostka zębodołowego, wykonywany na modelach po ustawieniu gipsowych zębów w idealnej pozycji za pomocą wosku. Chętnie stosowany jest w retencji przypadków ze **zgryzem otwartym**.
+
+PROJEKT:
+encja: zakres korekty uzyskiwany pozycjonerem
+dowód: [7.11.1] Elastyczność tworzywa, z którego został wykonany, umożliwia nieznaczną (do 2 mm), ostateczną korektę ustawienia zębów
+A: mutacja=wartość | kotwica=bardzo mała korekta sugeruje delikatne dopasowanie | granica=źródło podaje do 2 mm
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje do 2 mm
+C: KLUCZ
+D: mutacja=wartość | kotwica=większy zakres sugeruje uniwersalne zastosowanie | granica=źródło podaje do 2 mm
+E: mutacja=wartość | kotwica=znaczny zakres wykracza poza opisane możliwości | granica=źródło podaje do 2 mm
+
+---
+
+ID: ORT06-428
+TEMAT: ORT-06
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących retainerów typu FSWR:
+
+1) wykonane są ze spiralnie skręconego drutu plecionego z 3–8 drutów
+2) drut powinien być pokryty kompozytem w przestrzeniach międzyzębowych
+3) w łuku dolnym drut kleji się około 2 mm poniżej brzegu siecznego
+4) w łuku górnym retainer osadza się poza zwarciem
+5) należy dążyć do kontaktu retainera z dziąsłem brzeżnym
+
+A. 1, 3 i 4
+B. 2 i 5
+C. 1, 2, 3 i 4
+D. 1, 3, 4 i 5
+E. 2, 3 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Retainery FSWR (flexible spiral wire retainer) wykonane są ze spiralnie skręconego drutu plecionego z **3–8 drutów** o małej średnicy. W łuku dolnym drut powinien być klejony około **2 mm poniżej** brzegu siecznego, a w łuku górnym retainer osadza się **poza zwarciem**. Fałszywe są dwie pozycje: drut **nie jest pokryty** kompozytem w przestrzeniach międzyzębowych, co zapewnia zębom pewną fizjologiczną ruchomość, a w obu łukach należy **unikać** kontaktu retainera z dziąsłem brzeżnym, nie dążyć do niego.
+
+PROJEKT:
+encja: retainery typu FSWR
+prawda: 1, 3, 4
+fałsz: 2 — [7.11.1] Drut nie jest pokryty kompozytem w przestrzeniach międzyzębowych; 5 — [7.11.1] W obu łukach należy unikać kontaktu retainera z dziąsłem brzeżnym
+dowód: [7.11.1] Wykonane są ze spiralnie skręconego drutu plecionego z 3–8 drutów o małej średnicy
+B: mutacja=podmiana pozycji 1, 3, 4 na 2, 5 | kotwica=obie pozycje brzmią jak zasady kliniczne | granica=obie są odwrócone
+C: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=drut nie jest pokryty kompozytem międzyzębowo
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje trzy prawdziwe pozycje | granica=należy unikać kontaktu z dziąsłem
+E: mutacja=podmiana pozycji 1 na 2 | kotwica=zachowuje trzy prawdziwe pozycje | granica=drut nie jest pokryty kompozytem międzyzębowo
+
+---
+
+ID: ORT06-429
+TEMAT: ORT-06
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę retainerów stałych 3-3 lub 4-4:
+
+A. stosowane są głównie w bocznych odcinkach łuków zębowych
+B. zapobiegają nawrotowi stłoczeń i obrotów zębów
+C. nie znajdują zastosowania po leczeniu diastemy
+D. są przeciwwskazane u pacjentów dorosłych z zanikami przyzębia
+E. wymagają obowiązkowego objęcia wszystkich zębów bocznych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Retainery stałe typu 3-3 lub 4-4 stosowane są do retencji w **przednim** odcinku łuku zębowego dolnego i górnego, gdzie **zapobiegają nawrotowi stłoczeń i obrotów zębów**. Stosowane są również w retencji po leczeniu **diastemy** — czasem w wariancie klejonym tylko na zębach siecznych przyśrodkowych — oraz w retencji po leczeniu pacjentów dorosłych, **zwłaszcza** z zanikami przyzębia, co jest wskazaniem, nie przeciwwskazaniem. Nazwa 3-3 lub 4-4 wskazuje właśnie na ograniczony, przedni zasięg aparatu, nie na obowiązkowe objęcie zębów bocznych.
+
+PROJEKT:
+encja: retainery stałe 3-3 i 4-4
+dowód: [7.11.1] Zapobiegają nawrotowi stłoczeń, obrotów zębów
+A: mutacja=lokalizacja | kotwica=odcinki boczne wymagają stabilizacji | granica=retainery te dotyczą odcinka przedniego
+C: mutacja=wskazanie | kotwica=diastema kojarzy się z odcinkiem przednim | granica=to wprost wymienione wskazanie
+D: mutacja=kierunek wskazania | kotwica=lustrzane odwrócenie klucza | granica=to wskazanie, zwłaszcza przy zanikach przyzębia
+E: mutacja=zasięg | kotwica=pełne objęcie łuku brzmi jak większa stabilność | granica=nazwa wskazuje na ograniczony, przedni zasięg
+
+---
+
+ID: ORT06-430
+TEMAT: ORT-06
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Historyczna wersja retainera stałego cementowana na pierścieniach na kłach wykonana była z drutu o przekroju:
+
+A. 0,3–0,5 mm
+B. 0,7–0,8 mm
+C. 1,0–1,2 mm
+D. 1,5–2,0 mm
+E. 2,0–2,5 mm
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Retainery stałe cementowane na pierścieniach osadzonych na kłach (lub pierwszych zębach przedtrzonowych) wykonane były z drutu o przekroju **0,7–0,8 mm**, dokładnie przylegającego do powierzchni językowej zębów. Drut był lutowany do pierścieni, a cały aparat osadzano na zębach za pomocą cementu. W czasie wizyt kontrolnych, co pół roku do roku, wskazane było zdjęcie retainera i ponowne zacementowanie — dla ochrony pacjenta przed próchnicą pod nieprzylegającym elementem.
+
+PROJEKT:
+encja: przekrój drutu w historycznej wersji retainera stałego
+dowód: [7.11.1] Wykonane były wówczas z drutu o przekroju 0,7–0,8 mm
+A: mutacja=zakres | kotwica=cieńszy drut sugeruje delikatność konstrukcji | granica=źródło podaje 0,7–0,8 mm
+C: mutacja=zakres | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 0,7–0,8 mm
+D: mutacja=zakres | kotwica=grubszy drut sugeruje większą trwałość | granica=źródło podaje 0,7–0,8 mm
+E: mutacja=zakres | kotwica=znaczna grubość wykracza poza opisany zakres | granica=źródło podaje 0,7–0,8 mm

@@ -1,0 +1,526 @@
+ID: ZAC09-074
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących lakowania bruzd zębów trzonowych:
+
+1) Lakowanie bruzd może być wykonywane przez przeszkolony średni personel stomatologiczny.
+2) W Polsce zabieg ten stosuje się od końca 1992 roku u dzieci 7- oraz 6- i 8-letnich.
+3) Skuteczność lakowania bruzd zębów trzonowych jest największa, gdy przeprowadza się je w trakcie ich wyrzynania, ze względu na łatwość utrzymania suchości pola zabiegowego.
+4) Większość bruzd w zębach trzonowych ma w przekroju wąskie wejście i bulwowate rozszerzenie dna, co dotyczy około 90% przypadków.
+5) Po 2 latach od lakowania osiąga się nawet 90% redukcję próchnicy bruzd, a po 5–7 latach jeszcze około 50% redukcję.
+
+A. 1, 2 i 4
+B. 1, 2 i 5
+C. 1, 3 i 5
+D. wszystkie wymienione
+E. 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Lakowanie bruzd może być wykonywane przez **przeszkolony średni personel
+stomatologiczny**, jest stosowane w Polsce od końca **1992 roku** u dzieci
+7- oraz 6- i 8-letnich, a jego skuteczność sięga **90% redukcji** próchnicy
+bruzd po 2 latach i około **50%** po 5–7 latach. Nieprawdą jest natomiast,
+że skuteczność lakowania jest największa w trakcie wyrzynania zęba — w tym
+okresie jest ona niewielka, bo trudno utrzymać suchość pola zabiegowego.
+Nieprawdą jest też, że większość bruzd ma wąskie wejście i bulwowate
+rozszerzenie dna — dotyczy to jedynie około 10% przypadków, podczas gdy
+większość bruzd ma względnie szerokie otwarcie.
+
+PROJEKT:
+encja: zasady i skuteczność lakowania bruzd zębów trzonowych
+dowód: [9.8] "Lakowanie bruzd może być wykonywane przez przeszkolony średni personel stomatologiczny"
+prawda: 1, 2, 5
+fałsz: 3 — [9.8] "Natomiast skuteczność lakowania bruzd zębów trzonowych podczas ich wyrzynania jest niewielka, z powodu niemożności utrzymania suchości w czasie wytrawiania i lakowania bruzd."; 4 — [9.8] "Jednak według Axelssona ok. 10% bruzd ma wąskie wejście i bulwowate rozszerzenie dna bruzdy"
+A: mutacja=podmiana pozycji 5 na 4 | kotwica=stwierdzenie 4 brzmi jak realny fakt liczbowy z tego samego fragmentu | granica=[9.8] "ok. 10% bruzd ma wąskie wejście i bulwowate rozszerzenie dna bruzdy" — to 10%, nie 90%, i dotyczy mniejszości, nie większości
+B: KLUCZ
+C: mutacja=podmiana pozycji 2 na 3 | kotwica=stwierdzenie 3 brzmi jak realny opis mechanizmu skuteczności | granica=[9.8] "skuteczność lakowania bruzd zębów trzonowych podczas ich wyrzynania jest niewielka" — skuteczność w trakcie wyrzynania jest niewielka, nie największa
+D: mutacja=dodanie pozycji 3, 4 | kotwica=oba dodatkowe stwierdzenia odwołują się do realnych faktów z tego samego fragmentu | granica=stwierdzenia 3 i 4 są fałszywe co do treści, mimo że dotyczą realnych zjawisk
+E: mutacja=podmiana pozycji 1, 2 na 3 | kotwica=stwierdzenie 3 wygląda na prawdziwe przez podobieństwo tematyczne | granica=stwierdzenie 3 jest fałszywe, więc kombinacja 3 i 5 nie może być poprawna
+długości opcji: [2, 3, 3, 3, 5]
+
+---
+
+ID: ZAC09-075
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych opisów poprawnie oddaje zależność między czasem
+wyrzynania się zębów trzonowych i przedtrzonowych a częstością próchnicy
+ich bruzd?
+
+A. dłuższy, trwający 1–1,5 roku okres wyrzynania zębów trzonowych sprzyja częstszej próchnicy ich bruzd niż krótki, 1–2-miesięczny okres wyrzynania zębów przedtrzonowych
+B. krótki, 1–2-miesięczny okres wyrzynania zębów trzonowych sprzyja częstszej próchnicy ich bruzd niż długi, 1–1,5-roczny okres wyrzynania zębów przedtrzonowych
+C. okres wyrzynania obu grup zębów jest identyczny i wynosi około roku, co jednakowo sprzyja rozwojowi próchnicy bruzd w obu przypadkach
+D. krótszy, 1–2-miesięczny okres wyrzynania zębów przedtrzonowych sprzyja częstszej próchnicy ich bruzd, ponieważ krótki czas ekspozycji bruzdy na środowisko jamy ustnej utrudnia jej mechaniczne oczyszczanie i sprzyja szybkiemu gromadzeniu się w niej płytki nazębnej
+E. długość okresu wyrzynania zębów trzonowych i przedtrzonowych nie ma żadnego związku z częstością występowania próchnicy ich bruzd
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Rozwój próchnicy bruzd zębów trzonowych ma miejsce w czasie **długiego**
+okresu ich wyrzynania się, wynoszącego **1–1,5 roku**, podczas gdy dla
+zębów przedtrzonowych okres ten wynosi zaledwie **1–2 miesiące**. Tym
+tłumaczy się rzadkie występowanie próchnicy bruzd zębów przedtrzonowych, a
+stosunkowo częstą próchnicę bruzd świeżo wyrzniętych zębów trzonowych.
+Zamiana kierunku tej zależności, twierdzenie o identycznym czasie
+wyrzynania obu grup zębów oraz zaprzeczenie jakiemukolwiek związkowi między
+tymi zmiennymi są niezgodne z opisanym mechanizmem.
+
+PROJEKT:
+encja: zależność między czasem wyrzynania zębów a częstością próchnicy bruzd
+dowód: [9.8] "Z badań Carvalho i wsp. (1989) wynika, że początek i potem rozwój próchnicy bruzd zębów trzonowych ma miejsce w czasie długiego okresu ich wyrzynania się (1–1,5 roku). Okres ten dla zębów przedtrzonowych wynosi zaledwie 1–2 miesiące."
+A: KLUCZ
+B: mutacja=kierunek, odwrócone przypisanie długości okresów | kotwica=obie wartości liczbowe (1–2 miesiące, 1–1,5 roku) są realne z tego samego fragmentu | granica=[9.8] "rozwój próchnicy bruzd zębów trzonowych ma miejsce w czasie długiego okresu ich wyrzynania się (1–1,5 roku)" — to trzonowce mają długi okres, nie przedtrzonowce
+C: mutacja=charakter-relacji, fałszywe zrównanie okresów | kotwica=oba okresy pochodzą z tego samego akapitu | granica=[9.8] "Okres ten dla zębów przedtrzonowych wynosi zaledwie 1–2 miesiące" — okresy są wyraźnie różne, nie identyczne
+D: mutacja=kierunek i mechanizm, odwrócony wniosek z pozornie prawdopodobnym uzasadnieniem | kotwica=mechanizm gromadzenia płytki brzmi klinicznie wiarygodnie | granica=[9.8] "Tym należy według tych autorów tłumaczyć rzadkie występowanie próchnicy bruzd zębów przedtrzonowych" — krótki okres wyrzynania przedtrzonowców wiąże się z rzadszą, nie częstszą próchnicą
+E: mutacja=charakter-relacji, zaprzeczenie związkowi | kotwica=oba zjawiska (czas wyrzynania, częstość próchnicy) są realnymi elementami tego samego fragmentu | granica=[9.8] "Tym należy według tych autorów tłumaczyć rzadkie występowanie próchnicy bruzd zębów przedtrzonowych" — związek między zmiennymi jest opisany wprost, nie jest go brak
+
+---
+
+ID: ZAC09-076
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskazaniem do zastosowania specjalnego uszczelniacza glassjonomerowego Fuji
+Triage Pink do lakowania bruzd jest przede wszystkim:
+
+A. trudność utrzymania suchości pola zabiegowego w bruzdach wyrzynających się zębów
+B. całkowity brak konieczności wytrawiania powierzchni szkliwa przed lakowaniem u wszystkich pacjentów, niezależnie od stopnia wyrznięcia zęba
+C. obecność małego ubytku próchnicowego w obrębie bruzdy, wymagającego wypełnienia kompozytowego
+D. wiek dziecka poniżej 6 lat, przed wyrznięciem pierwszych zębów trzonowych stałych
+E. populacje o niskiej częstości i intensywności występowania próchnicy
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Uszczelniacz **Fuji Triage Pink** zaleca się do lakowania bruzd w
+**wyrzynających się zębach**, gdzie trudno utrzymać suchość pola
+zabiegowego. Sam brak konieczności wytrawiania nie jest wskazaniem
+specyficznym dla tego materiału — to cecha ogólna cementów
+glassjonomerowych. Obecność ubytku próchnicowego wymagającego wypełnienia
+kompozytowego to wskazanie do innego zabiegu, wiek poniżej 6 lat nie
+odpowiada opisanej sytuacji klinicznej, a wczesne lakowanie zaleca się
+właśnie w populacjach o **dużej**, nie niskiej częstości i intensywności
+próchnicy.
+
+PROJEKT:
+encja: wskazanie do zastosowania uszczelniacza glassjonomerowego Fuji Triage Pink
+dowód: [9.8] "Do lakowania bruzd w wyrzynających się zębach, gdzie trudno utrzymać suchość pola zabiegowego, zaleca się stosowanie specjalnego uszczelniacza glassjonomerowego Fuji Triage Pink."
+A: KLUCZ
+B: mutacja=kryterium, fałszywe uogólnienie cechy materiałowej na wskazanie kliniczne | kotwica=brak konieczności wytrawiania cementów glassjonomerowych jest realną cechą opisaną w materiale | granica=[9.8] "Oprócz laków szczelinowych stosuje się do tego celu również cementy glass-jonomerowe bez wytrawiania" — to cecha materiałowa, nie wskazanie do wyboru akurat tego uszczelniacza
+C: mutacja=kryterium, podmiana na wskazanie do innego zabiegu (PRR) | kotwica=mały ubytek próchnicowy w bruzdzie to realne wskazanie opisane w materiale | granica=[9.8] "W przypadku gdy w pewnym miejscu bruzdy występuje mały ubytek próchnicowy stosuje się tzw. wypełnienie zapobiegawcze" — to wskazanie do PRR, nie do uszczelniacza glassjonomerowego
+D: mutacja=kryterium, fałszywy próg wieku | kotwica=wiek 6–8 lat jako moment wyrzynania pierwszych trzonowców jest realną wartością z materiału | granica=[9.8] "lakowanie bruzd powierzchni żujących pierwszych zębów trzonowych stałych, możliwie bezpośrednio po ich wyrznięciu (6–8 lat)" — wskazaniem jest trudność utrzymania suchości, nie sam wiek przed wyrznięciem
+E: mutacja=kierunek, odwrócona częstość i intensywność próchnicy w populacji | kotwica=zalecenie Axelssona dotyczące populacji jest realnym elementem materiału | granica=[9.8] "Axelsson radzi jednak w populacjach o dużej częstości występowania i intensywności próchnicy możliwie najwcześniejsze lakowanie bruzd" — chodzi o dużą, nie niską częstość i intensywność
+
+---
+
+ID: ZAC09-077
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących postępowania profilaktycznego u
+osoby dorosłej z kserostomią prawdziwą:
+
+1) Do rozpoznania kserostomii prawdziwej wystarczy samo zmniejszone wydzielanie śliny stymulowanej poniżej 1 ml/minutę.
+2) W programie profilaktycznym zaleca się jednorazowe w ciągu dnia szczotkowanie zębów pastą fluorkową o standardowej zawartości fluoru.
+3) Wydzielanie śliny spoczynkowej poniżej 0,1 ml/minutę świadczy o kserostomii prawdziwej.
+4) U pacjenta z kserostomią prawdziwą obowiązuje absolutny zakaz spożywania słodyczy między posiłkami.
+5) Żel fluorkowy w tym programie stosuje się raz w miesiącu na łyżce indywidualnej.
+
+A. 2, 3, 4 i 5
+B. 2, 4 i 5
+C. 1 i 3
+D. 3 i 4
+E. 2 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Kserostomię prawdziwą rozpoznaje się przy wydzielaniu śliny **spoczynkowej
+poniżej 0,1 ml/minutę** (a po stymulacji poniżej 0,2–0,5 ml/minutę), a nie
+samej stymulowanej poniżej 1 ml/minutę. U takich pacjentów obowiązuje
+**absolutny zakaz** spożywania słodyczy między posiłkami. Zalecane
+szczotkowanie odbywa się **dwukrotnie** w ciągu dnia pastą o **wyższej**,
+nie standardowej zawartości fluoru, a żel fluorkowy stosuje się co **7–14
+dni**, a nie raz w miesiącu.
+
+PROJEKT:
+encja: kryteria kserostomii prawdziwej i rygorystyczny program profilaktyczny
+dowód: [9.9] "Wydzielanie tzw. śliny spoczynkowej poniżej 0,1 ml/minutę, a po stymulacji poniżej 0,2––0,5 ml/minutę świadczy już zdecydowanie o kserostomii prawdziwej."
+prawda: 3, 4
+fałsz: 1 — [9.9] "Wydzielanie tzw. śliny spoczynkowej poniżej 0,1 ml/minutę, a po stymulacji poniżej 0,2––0,5 ml/minutę świadczy już zdecydowanie o kserostomii prawdziwej."; 2 — [9.9] "2-krotne w ciągu dnia szczotkowanie zębów pastą fluorkową, szczególnie o wyższej zawartości F"; 5 — [9.9] "stosowanie co 7–14 dni żelu fluorkowego (ok. 1%) na łyżce indywidualnej przez 5 minut dziennie"
+A: mutacja=dodanie pozycji 2, 5 | kotwica=oba dodatkowe stwierdzenia odwołują się do realnych elementów programu profilaktycznego | granica=stwierdzenia 2 i 5 są fałszywe co do częstotliwości i rodzaju pasty
+B: mutacja=podmiana pozycji 3 na 2, 5 | kotwica=stwierdzenia 2 i 5 wyglądają jak realne elementy programu | granica=stwierdzenia 2 i 5 podają błędną częstotliwość i rodzaj pasty względem materiału
+C: mutacja=podmiana pozycji 4 na 1 | kotwica=próg 1 ml/minutę wygląda na realną wartość liczbową | granica=[9.9] "Wydzielanie tzw. śliny spoczynkowej poniżej 0,1 ml/minutę... świadczy już zdecydowanie o kserostomii prawdziwej" — kryterium to 0,1 ml/minutę spoczynkowej, nie 1 ml/minutę stymulowanej
+D: KLUCZ
+E: mutacja=podmiana pozycji 3 na 2 | kotwica=stwierdzenie 2 wygląda jak realny element programu domowego | granica=stwierdzenie 2 jest fałszywe co do częstotliwości i rodzaju pasty
+długości opcji: [2, 2, 2, 3, 4]
+
+---
+
+ID: ZAC09-078
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+W jakim wieku powinno się lakować bruzdy powierzchni żujących drugich
+stałych zębów trzonowych?
+
+A. 6–8 lat
+B. 11–13 lat
+C. 9–11 lat
+D. 13–15 lat
+E. 14–16 lat, ponieważ w tym okresie kończy się mineralizacja korzeni drugich zębów trzonowych stałych, co pozwala na pełną ocenę rokowania przed podjęciem decyzji o lakowaniu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Bruzdy powierzchni żujących drugich stałych zębów trzonowych powinno się
+lakować w wieku **11–13 lat**. Zakres 6–8 lat dotyczy natomiast pierwszych
+zębów trzonowych stałych, lakowanych możliwie bezpośrednio po ich
+wyrznięciu. Zakresy 9–11 lat oraz 13–15 lat to jedynie liczbowo bliskie, ale
+nieprawidłowe przybliżenia, a uzasadnienie odwołujące się do mineralizacji
+korzeni jako kryterium czasu lakowania nie odpowiada opisanej zasadzie.
+
+PROJEKT:
+encja: wiek lakowania bruzd drugich stałych zębów trzonowych
+dowód: [9.8] "Powinno się także lakować bruzdy powierzchni żujących drugich stałych zębów trzonowych w wieku 11–13 lat."
+A: mutacja=wiek, podmiana na zakres dla pierwszych trzonowców | kotwica=6–8 lat to realna wartość z tego samego fragmentu, dotycząca innego zęba | granica=[9.8] "lakowanie bruzd powierzchni żujących pierwszych zębów trzonowych stałych, możliwie bezpośrednio po ich wyrznięciu (6–8 lat)" — to wiek dla pierwszych, nie drugich trzonowców
+B: KLUCZ
+C: mutacja=wiek, bliski sąsiad liczbowy poniżej zakresu | kotwica=wartość bliska dolnej granicy brzmi wiarygodnie | granica=[9.8] "w wieku 11–13 lat" — dolna granica to 11, nie 9 lat
+D: mutacja=wiek, bliski sąsiad liczbowy powyżej zakresu | kotwica=wartość bliska górnej granicy brzmi wiarygodnie | granica=[9.8] "w wieku 11–13 lat" — górna granica to 13, nie 15 lat
+E: mutacja=wiek i uzasadnienie, dalszy sąsiad liczbowy z rozbudowanym pozornym uzasadnieniem | kotwica=mineralizacja korzeni jest realnym zjawiskiem stomatologicznym, choć nienależącym do tego fragmentu | granica=[9.8] "w wieku 11–13 lat" — kryterium czasu lakowania nie jest oparte na mineralizacji korzeni, lecz na wieku wyrznięcia zęba
+
+---
+
+ID: ZAC09-079
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U dorosłego pacjenta z kserostomią prawdziwą, po 3 miesiącach stosowania
+podstawowego rygorystycznego programu profilaktycznego (2-krotne
+szczotkowanie pastą o wyższej zawartości F, dodatkowa nitka i szczoteczki
+międzyzębowe, żel fluorkowy co 7–14 dni), miano Streptococcus mutans nadal
+wynosi 10⁶ CFU. Jakie dodatkowe postępowanie należy wówczas zastosować?
+
+A. zwiększenie częstości stosowania żelu fluorkowego do codziennego
+B. zastąpienie żelu fluorkowego lakierem fluorkowym stosowanym 2–4 razy w roku
+C. przerwanie dotychczasowego programu profilaktycznego i skierowanie pacjenta wyłącznie do leczenia zaburzeń wydzielania śliny
+D. zwiększenie stężenia chlorheksydyny w płukaniu domowym do 2%
+E. płukanie w domu 0,2% roztworem chlorheksydyny 2 razy dziennie przez 1 minutę przez 2 tygodnie albo zastosowanie w gabinecie żelu chlorheksydynowego na łyżce indywidualnej
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Jeśli program profilaktyczny nie okaże się skuteczny po 3 miesiącach, a
+miano Streptococcus mutans nadal wynosi 10⁶ CFU, należy dodatkowo
+zastosować **płukanie 0,2% roztworem chlorheksydyny** w domu (2 razy
+dziennie przez 1 minutę przez 2 tygodnie) albo **żel chlorheksydynowy** w
+gabinecie na łyżce indywidualnej. Samo zwiększenie częstości żelu
+fluorkowego czy stężenia chlorheksydyny do 2% nie odpowiada opisanemu
+postępowaniu, zastąpienie żelu lakierem fluorkowym dotyczy innej sytuacji,
+a przerwanie profilaktyki i skierowanie wyłącznie do leczenia zaburzeń
+wydzielania śliny pomija konieczność kontynuacji intensywnej profilaktyki
+przeciwpróchnicowej.
+
+PROJEKT:
+encja: postępowanie po nieskuteczności rygorystycznego programu profilaktycznego u pacjenta z kserostomią prawdziwą
+dowód: [9.9] "Jeśli program ten nie okaże się po 3 miesiącach skuteczny, a miano Streptococcus mutans będzie nadal wynosiło 106 CFU, to należy zastosować dodatkowo: płukanie w domu 0,2% roztworem chlorheksydyny (2 razy dziennie przez 1 minutę przez 2 tygodnie) albo w gabinecie na łyżce indywidualnej żel chlorheksydynowy."
+A: mutacja=środek i częstotliwość, podmiana na zwiększenie częstości fluoru | kotwica=żel fluorkowy jest realnym elementem podstawowego programu z tego samego fragmentu | granica=[9.9] "to należy zastosować dodatkowo: płukanie w domu 0,2% roztworem chlorheksydyny" — dodatkowym środkiem jest chlorheksydyna, nie częstsze stosowanie fluoru
+B: mutacja=środek, podmiana na lakier fluorkowy | kotwica=lakier fluorkowy 2–4 razy w roku jest realną alternatywą opisaną w materiale | granica=[9.9] "Zamiast żelu fluorkowego można również stosować lakier fluorkowy 2–4 razy w roku" — to zamiennik żelu w ogóle, nie dodatkowe postępowanie po niepowodzeniu
+C: mutacja=charakter działania, fałszywe przerwanie profilaktyki | kotwica=leczenie podstawowe zaburzeń wydzielania śliny jest realnym elementem opisanym w materiale | granica=[9.9] "oprócz leczenia podstawowego zaburzeń wydzielania śliny niezbędne jest zastosowanie bardzo rygorystycznego programu profilaktycznego" — leczenie podstawowe uzupełnia program profilaktyczny, nie zastępuje go
+D: mutacja=wartość, zawyżone stężenie chlorheksydyny | kotwica=chlorheksydyna jest realnym, właściwym środkiem z tego samego fragmentu | granica=[9.9] "płukanie w domu 0,2% roztworem chlorheksydyny" — stężenie to 0,2%, nie 2%
+E: KLUCZ
+
+---
+
+ID: ZAC09-080
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Który z poniższych zabiegów NIE należy do profilaktyki profesjonalnej,
+lecz do profilaktyki domowej?
+
+A. diagnostyka ryzyka próchnicy
+B. oczyszczanie profesjonalne zębów przynajmniej 1–2 razy w roku
+C. codzienne, 1–2-krotne płukanie 0,05% roztworem NaF
+D. fluorkowanie kontaktowe (pędzlowanie, lakiery, okłady)
+E. lakierowanie (wypełnianie profilaktyczne) bruzd i zagłębień
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Codzienne płukanie **0,05% roztworem NaF** (1–2 razy dziennie) należy do
+zabiegów profilaktyki **domowej**, wykonywanych samodzielnie przez
+pacjenta. Diagnostyka ryzyka próchnicy, profesjonalne oczyszczanie zębów,
+fluorkowanie kontaktowe oraz lakierowanie bruzd i zagłębień to natomiast
+zabiegi profilaktyki **profesjonalnej**, wykonywane przez lekarza
+stomatologa lub higienistkę.
+
+PROJEKT:
+encja: podział zabiegów profilaktyki próchnicy na domowe i profesjonalne wg Tabeli 9.6
+dowód: [9.9] "Codzienne (1–2 razy) płukanie 0,05% roztworem NaF lub preparatami o złożonym składzie"
+A: mutacja=kategoria, podmiana na realny zabieg profesjonalny | kotwica=diagnostyka ryzyka próchnicy jest realnym elementem listy profesjonalnej | granica=[9.9] "Diagnostyka ryzyka próchnicy" — to pozycja z listy profesjonalnej, nie domowej
+B: mutacja=kategoria, podmiana na realny zabieg profesjonalny | kotwica=oczyszczanie profesjonalne zębów jest realnym elementem listy profesjonalnej | granica=[9.9] "Oczyszczanie profesjonalne zębów (przynajmniej 1–2 razy w roku)" — to pozycja z listy profesjonalnej, nie domowej
+C: KLUCZ
+D: mutacja=kategoria, podmiana na realny zabieg profesjonalny | kotwica=fluorkowanie kontaktowe jest realnym elementem listy profesjonalnej | granica=[9.9] "Fluorkowanie kontaktowe (pędzlowanie, lakiery, okłady)" — to pozycja z listy profesjonalnej, nie domowej
+E: mutacja=kategoria, podmiana na realny zabieg profesjonalny | kotwica=lakierowanie bruzd jest realnym elementem listy profesjonalnej | granica=[9.9] "Lakierowanie (wypełnianie profilaktyczne) bruzd i zagłębień" — to pozycja z listy profesjonalnej, nie domowej
+
+---
+
+ID: ZAC09-081
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wypełnienie zapobiegawcze (preventive resin restoration – PRR) to zabieg
+polegający na:
+
+A. opracowaniu małego ubytku próchnicowego w obrębie bruzdy wiertłem różyczkowym, wypełnieniu go kompozytem i zalakowaniu pozostałych bruzd
+B. otwarciu bruzdy w obrębie jej ścian za pomocą wiertła diamentowego w kształcie płomyka, bez usuwania jakiejkolwiek tkanki próchnicowej
+C. profilaktycznym wypełnieniu bruzd i zagłębień materiałem uwalniającym fluor bez uprzedniego opracowania jakiegokolwiek ubytku
+D. usunięciu całej korony zęba trzonowego dotkniętej próchnicą bruzd i zastąpieniu jej wypełnieniem odbudowującym
+E. zastosowaniu cementu glassjonomerowego bez wytrawiania na całej powierzchni żującej, niezależnie od obecności ubytku
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+PRR polega na opracowaniu **małego ubytku próchnicowego** w obrębie bruzdy
+**wiertłem różyczkowym**, wypełnieniu go **kompozytem**, a następnie
+zalakowaniu pozostałych bruzd. Otwarcie bruzdy wiertłem diamentowym w
+kształcie płomyka bez usuwania próchnicy opisuje natomiast **poszerzone
+lakowanie**, a wypełnienie bez opracowania ubytku — zwykłe lakowanie
+bruzd. Usunięcie całej korony zęba to zabieg nieproporcjonalnie inwazyjny
+wobec małego ubytku, a zastosowanie cementu bez wytrawiania na całej
+powierzchni żującej pomija konieczność opracowania samego ubytku.
+
+PROJEKT:
+encja: definicja wypełnienia zapobiegawczego (PRR)
+dowód: [9.8] "W przypadku gdy w pewnym miejscu bruzdy występuje mały ubytek próchnicowy stosuje się tzw. wypełnienie zapobiegawcze (preventive resin restoration – PRR), wprowadzone w 1976 roku przez Simonsena. Preparuje się ten ubytek małym wiertłem różyczkowym, wypełnia kompozytem, po czym lakuje się pozostałe bruzdy."
+A: KLUCZ
+B: mutacja=procedura, podmiana na opis poszerzonego lakowania | kotwica=wiertło diamentowe w kształcie płomyka jest realnym elementem opisanym w materiale | granica=[9.8] "Polega ono na otwarciu bruzdy w obrębie jej ścian za pomocą wiertła diamentowego w kształcie płomyka" — to opis poszerzonego lakowania, nie PRR
+C: mutacja=procedura, podmiana na opis zwykłego lakowania | kotwica=lakowanie materiałem uwalniającym fluor jest realnym, opisanym zabiegiem | granica=[9.8] "Preparuje się ten ubytek małym wiertłem różyczkowym, wypełnia kompozytem" — PRR wymaga opracowania ubytku, w przeciwieństwie do zwykłego lakowania
+D: mutacja=zakres zabiegu, nieproporcjonalna eskalacja | kotwica=usunięcie tkanek zęba jest realną kategorią zabiegów stomatologicznych | granica=[9.8] "mały ubytek próchnicowy" — dotyczy małego ubytku w bruzdzie, nie usunięcia całej korony
+E: mutacja=procedura, pominięcie opracowania ubytku | kotwica=cement glassjonomerowy bez wytrawiania jest realnym materiałem opisanym w materiale | granica=[9.8] "Preparuje się ten ubytek małym wiertłem różyczkowym" — PRR wymaga opracowania ubytku przed wypełnieniem
+
+---
+
+ID: ZAC09-082
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zabiegów profilaktyki domowej
+próchnicy zębów wg Tabeli 9.6:
+
+1) Podstawowym elementem profilaktyki domowej jest szczotkowanie zębów pastą fluorkową co najmniej raz dziennie.
+2) Okłady z żelu fluorkowego na łyżce indywidualnej w ramach profilaktyki domowej stosuje się codziennie.
+3) Guma do żucia z fluorem lub ksylitolem powinna być żuta do 20 minut po posiłku.
+4) Higiena międzyzębowa przy użyciu nitek i wykałaczek nie jest zaliczana do profilaktyki domowej, lecz wyłącznie do profesjonalnej.
+5) Codzienne płukanie 0,05% roztworem NaF (1–2 razy dziennie) należy do zabiegów profilaktyki domowej.
+
+A. 2, 3 i 4
+B. wszystkie wymienione
+C. 1, 3 i 5
+D. 1, 2 i 5
+E. tylko 1
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Do profilaktyki domowej należy **szczotkowanie** pastą fluorkową co
+najmniej raz dziennie, żucie **gumy** z fluorem lub ksylitolem do 20 minut
+po posiłku oraz codzienne **płukanie** 0,05% roztworem NaF. Okłady z żelu
+fluorkowego na łyżce indywidualnej stosuje się natomiast **4–5 razy w
+roku co 2 tygodnie**, a nie codziennie, a higiena międzyzębowa nitkami i
+wykałaczkami jest elementem profilaktyki **domowej**, nie wyłącznie
+profesjonalnej.
+
+PROJEKT:
+encja: zabiegi profilaktyki domowej próchnicy wg Tabeli 9.6
+dowód: [9.9] "Szczotkowanie zębów z użyciem past fluorkowych (przynajmniej raz dziennie)"
+prawda: 1, 3, 5
+fałsz: 2 — [9.9] "Okłady z żelu fluorkowego lub pianki na łyżce indywidualnej (przynajmniej 4–5 razy w roku co 2 tygodnie)"; 4 — [9.9] "Higiena międzyzębowa (nitki i wykałaczki ew. fluorowane oraz szczoteczki międzyzębowe)"
+A: mutacja=podmiana pozycji 1, 5 na 2, 4 | kotwica=stwierdzenia 2 i 4 wyglądają jak realne fakty tematycznie związane z profilaktyką domową | granica=stwierdzenia 2 i 4 są fałszywe co do częstotliwości i przynależności do listy
+B: mutacja=dodanie pozycji 2, 4 | kotwica=oba dodatkowe stwierdzenia odwołują się do realnych elementów z tego samego fragmentu | granica=stwierdzenia 2 i 4 są fałszywe co do treści
+C: KLUCZ
+D: mutacja=podmiana pozycji 3 na 2 | kotwica=stwierdzenie 2 wygląda jak realny element listy domowej | granica=[9.9] "Okłady z żelu fluorkowego lub pianki na łyżce indywidualnej (przynajmniej 4–5 razy w roku co 2 tygodnie)" — częstotliwość nie jest codzienna
+E: mutacja=usunięcie pozycji 3, 5 | kotwica=stwierdzenie 1 samo w sobie jest prawdziwe | granica=pomija dwie dodatkowe prawdziwe pozycje (3 i 5)
+długości opcji: [1, 3, 3, 3, 5]
+
+---
+
+ID: ZAC09-083
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U 12-letniego dziecka stwierdzono wskaźnik PUW równy 12, roczny przyrost
+próchnicy 1,6 PUW oraz wysokie miano bakterii w testach Dentocult SM i LB.
+Jaki stopień ryzyka próchnicy według klasyfikacji Kidd i Joyston-Bechal
+odpowiada temu obrazowi klinicznemu?
+
+A. C0 – brak ryzyka próchnicy
+B. C1 – niewielkie ryzyko próchnicy
+C. C3 – wysokie ryzyko próchnicy
+D. C2 – średnie ryzyko próchnicy
+E. ryzyka nie można ocenić bez dodatkowych badań mikrobiologicznych śliny, mimo już wykonanych testów Dentocult
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Duża intensywność próchnicy (wysokie PUW), wysoki roczny przyrost próchnicy
+oraz wysokie miano bakterii w testach ślinowych odpowiadają **wysokiemu
+ryzyku próchnicy**, oznaczanemu jako **C3** w klasyfikacji Kidd i
+Joyston-Bechal. Stopnie C0, C1 i C2 opisują kolejno brak, niewielkie i
+średnie ryzyko, więc nie pasują do opisanego obrazu klinicznego. Testy
+Dentocult SM i LB są już wystarczającą podstawą mikrobiologiczną do oceny
+ryzyka, więc twierdzenie o niemożności jego ustalenia jest nieprawdziwe.
+
+PROJEKT:
+encja: klasyfikacja stopnia ryzyka próchnicy wg Kidd i Joyston-Bechal
+dowód: [9.9] "Autorzy ci proponują następujące oznaczenia stopni ryzyka próchnicy: C0 – brak ryzyka, C1 – niewielkie, C2 – średnie, C3 – wysokie."
+A: mutacja=stopień, podmiana na najniższy stopień skali | kotwica=oznaczenie C0 jest realnym elementem tej samej klasyfikacji | granica=[9.9] "u 35,6% dzieci 12-letnich występuje bardzo duża intensywność próchnicy (PUW 4–19), wysoki roczny przyrost próchnicy (1,6 PUW) i wysokie ryzyko próchnicy" — opisany obraz kliniczny odpowiada wysokiemu, nie zerowemu ryzyku
+B: mutacja=stopień, podmiana na sąsiedni niższy stopień skali | kotwica=oznaczenie C1 jest realnym elementem tej samej klasyfikacji | granica=[9.9] "wysoki roczny przyrost próchnicy (1,6 PUW) i wysokie ryzyko próchnicy" — obraz kliniczny odpowiada wysokiemu, nie niewielkiemu ryzyku
+C: KLUCZ
+D: mutacja=stopień, podmiana na sąsiedni stopień skali | kotwica=oznaczenie C2 jest realnym elementem tej samej klasyfikacji | granica=[9.9] "wysokie ryzyko próchnicy, oznaczone mikrobiologicznymi testami ślinowymi" — obraz kliniczny odpowiada wysokiemu, nie średniemu ryzyku
+E: mutacja=charakter-relacji, fałszywe zaprzeczenie możliwości oceny | kotwica=testy Dentocult są realnym, opisanym elementem oceny ryzyka | granica=[9.9] "U 100% tych dzieci stwierdzono wysokie miano bakterii w testach Dentocult SM2–3oraz Dentocult LB2–3" — testy mikrobiologiczne zostały już wykonane i dają jednoznaczny wynik
+
+---
+
+ID: ZAC09-084
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który z poniższych zabiegów w profilaktyce próchnicy bruzd ma charakter
+inwazyjny?
+
+A. standardowe lakowanie bruzd wykonywane przez przeszkolony średni personel stomatologiczny
+B. poszerzone lakowanie, polegające na otwarciu bruzdy w obrębie jej ścian wiertłem diamentowym w kształcie płomyka
+C. profesjonalne oczyszczanie zębów wykonywane przed lakowaniem bruzd
+D. fluorkowanie kontaktowe metodą pędzlowania
+E. stosowanie cementów glassjonomerowych bez wytrawiania powierzchni szkliwa, mimo że wymaga to każdorazowo wcześniejszego opracowania ubytku wiertłem diamentowym w kształcie kulistym
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Poszerzone lakowanie** jest zabiegiem **inwazyjnym** — polega na
+otwarciu bruzdy w obrębie jej ścian za pomocą wiertła diamentowego w
+kształcie płomyka. Standardowe lakowanie bruzd, profesjonalne oczyszczanie
+zębów oraz fluorkowanie kontaktowe metodą pędzlowania nie wymagają
+naruszania tkanek zęba. Stosowanie cementów glassjonomerowych bez
+wytrawiania jest natomiast opisane jako zabieg niewymagający uprzedniego
+opracowania ubytku wiertłem.
+
+PROJEKT:
+encja: inwazyjny charakter poszerzonego lakowania bruzd
+dowód: [9.8] "Potrzebne jest wtedy tzw. poszerzone lakowanie, które jest już zabiegiem inwazyjnym. Polega ono na otwarciu bruzdy w obrębie jej ścian za pomocą wiertła diamentowego w kształcie płomyka o bardzo małym rozmiarze."
+A: mutacja=zabieg, podmiana na standardowe lakowanie | kotwica=przeszkolony personel średni jest realnym elementem opisanym w materiale | granica=[9.8] "Lakowanie bruzd może być wykonywane przez przeszkolony średni personel stomatologiczny" — standardowe lakowanie nie jest opisane jako zabieg inwazyjny
+B: KLUCZ
+C: mutacja=zabieg, podmiana na oczyszczanie profesjonalne | kotwica=profesjonalne oczyszczanie zębów jest realnym, opisanym elementem profilaktyki | granica=[9.9] "Oczyszczanie profesjonalne zębów (przynajmniej 1–2 razy w roku)" — nie jest opisane jako zabieg inwazyjny
+D: mutacja=zabieg, podmiana na fluorkowanie kontaktowe | kotwica=pędzlowanie jest realną, opisaną metodą fluorkowania kontaktowego | granica=[9.9] "Fluorkowanie kontaktowe (pędzlowanie, lakiery, okłady)" — nie jest opisane jako zabieg inwazyjny
+E: mutacja=materiał, fałszywe dodanie wymogu opracowania ubytku | kotwica=cement glassjonomerowy bez wytrawiania jest realnym materiałem z tego samego fragmentu | granica=[9.8] "Oprócz laków szczelinowych stosuje się do tego celu również cementy glass-jonomerowe bez wytrawiania" — materiał ten stosuje się właśnie bez opracowania ubytku wiertłem
+
+---
+
+ID: ZAC09-085
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Jaką redukcję próchnicy bruzd osiąga się po 5–7 latach od prawidłowo
+przeprowadzonego lakowania?
+
+A. 90%
+B. 30%
+C. 70%
+D. 10%, ponieważ skuteczność lakowania systematycznie maleje wraz z upływem czasu na skutek stopniowej utraty materiału uszczelniającego z powierzchni bruzd
+E. 50%
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Po **2 latach** od prawidłowo przeprowadzonego lakowania osiąga się nawet
+90% redukcję próchnicy bruzd, a po **5–7 latach** jeszcze około **50%**
+redukcję. Wartość 90% dotyczy więc innego, wcześniejszego okresu
+obserwacji, a wartości 30% i 70% to jedynie liczbowo bliskie, ale
+nieprawidłowe przybliżenia. Twierdzenie o spadku skuteczności aż do 10% na
+skutek utraty materiału nie odpowiada opisanym danym liczbowym.
+
+PROJEKT:
+encja: skuteczność lakowania bruzd w czasie
+dowód: [9.8] "Po 2 latach osiąga sie nawet 90% redukcję próchnicy bruzd, a po 5–7 latach jeszcze ok. 50% redukcję."
+A: mutacja=wartość, podmiana na wynik z wcześniejszego okresu obserwacji | kotwica=90% jest realną wartością z tego samego zdania, dotyczącą jednak okresu 2 lat | granica=[9.8] "Po 2 latach osiąga sie nawet 90% redukcję próchnicy bruzd" — 90% dotyczy 2 lat, nie 5–7 lat
+B: mutacja=wartość, bliski sąsiad liczbowy poniżej wartości | kotwica=wartość bliska rzeczywistej brzmi wiarygodnie | granica=[9.8] "po 5–7 latach jeszcze ok. 50% redukcję" — wartość to 50%, nie 30%
+C: mutacja=wartość, bliski sąsiad liczbowy powyżej wartości | kotwica=wartość bliska rzeczywistej brzmi wiarygodnie | granica=[9.8] "po 5–7 latach jeszcze ok. 50% redukcję" — wartość to 50%, nie 70%
+D: mutacja=wartość i mechanizm, dalszy sąsiad liczbowy z rozbudowanym pozornym uzasadnieniem | kotwica=stopniowa utrata materiału uszczelniającego jest zjawiskiem klinicznie prawdopodobnym | granica=[9.8] "po 5–7 latach jeszcze ok. 50% redukcję" — rzeczywista wartość po 5–7 latach to 50%, nie 10%
+E: KLUCZ
+
+---
+
+ID: ZAC09-086
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących czynników warunkujących wysokie
+ryzyko próchnicy wg Kidd i Joyston-Bechal:
+
+1) Regularne, częste wizyty kontrolne w gabinecie stomatologicznym są czynnikiem zwiększającym ryzyko próchnicy.
+2) Dieta bogata w węglowodany należy do czynników warunkujących wysokie ryzyko próchnicy.
+3) Zmniejszone wydzielanie śliny oraz niska pojemność buforowa śliny są czynnikami wysokiego ryzyka próchnicy.
+4) Niedobór fluorków, wynikający np. ze stosowania past do zębów bez fluoru, zwiększa ryzyko próchnicy.
+5) Niepełnosprawność fizyczna lub psychiczna pacjenta jest jednym z czynników warunkujących wysokie ryzyko próchnicy.
+
+A. 1, 2, 4 i 5
+B. 1, 2, 3 i 4
+C. 2 i 3
+D. 2, 3, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wg Kidd i Joyston-Bechal wysokie ryzyko próchnicy warunkują m.in. **dieta
+bogata w węglowodany**, **zmniejszone wydzielanie śliny** i niska
+pojemność buforowa śliny, **niedobór fluorków** oraz **niepełnosprawność**
+fizyczna lub psychiczna. Czynnikiem ryzyka jest natomiast **nieregularność**
+wizyt w gabinecie stomatologicznym, a nie ich regularność — częste,
+systematyczne kontrole działają przeciwnie, ograniczając ryzyko próchnicy.
+
+PROJEKT:
+encja: czynniki wysokiego ryzyka próchnicy wg Kidd i Joyston-Bechal
+dowód: [9.9] "Według Kidd i Joyston-Bechal wysokie ryzyko próchnicy warunkują następujące czynniki: niska świadomość społeczna i zdrowotna, nieregularność wizyt w gabinecie stomatologicznym"
+prawda: 2, 3, 4, 5
+fałsz: 1 — [9.9] "nieregularność wizyt w gabinecie stomatologicznym"
+A: mutacja=podmiana pozycji 3 na 1 | kotwica=stwierdzenie 1 wygląda na wiarygodne przez odwołanie do realnego elementu listy (wizyty kontrolne) | granica=[9.9] "nieregularność wizyt w gabinecie stomatologicznym" — czynnikiem ryzyka jest nieregularność, nie regularność wizyt
+B: mutacja=podmiana pozycji 5 na 1 | kotwica=stwierdzenie 1 wygląda na wiarygodne przez odwołanie do realnego elementu listy | granica=[9.9] "nieregularność wizyt w gabinecie stomatologicznym" — czynnikiem ryzyka jest nieregularność, nie regularność wizyt
+C: mutacja=usunięcie pozycji 4, 5 | kotwica=stwierdzenia 2 i 3 same w sobie są prawdziwe | granica=pomija dwie dodatkowe prawdziwe pozycje (4 i 5)
+D: KLUCZ
+E: mutacja=usunięcie pozycji 2 | kotwica=pozycje 3, 4, 5 są prawdziwe | granica=pomija dodatkową prawdziwą pozycję (2)
+długości opcji: [2, 3, 4, 4, 4]
+
+---

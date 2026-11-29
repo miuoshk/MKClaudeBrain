@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Podręcznik · Periodontologia</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.k-chip:hover{background:rgba(239,228,198,.14)}
+.k-row:hover{background:var(--sunken)}
+.k-row:hover .k-go{opacity:1;transform:translateX(0)}
+.k-tile{transition:border-color .18s ease-out}
+.k-tile:hover{border-color:var(--line-strong)}
+.k-tile:hover .k-plate{transform:scale(1.03)}
+.k-plate{transition:transform .2s ease-out}
+.k-res:hover{background:#F1ECDD}
+.k-btn:hover{filter:brightness(1.08)}
+.k-pill:hover{border-color:var(--line-strong)}
+.k-pin:hover{transform:scale(1.12)}
+.k-pin{transition:transform .15s ease-out}
+.k-srch:focus{outline:2px solid #E9A53A;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{transition:none !important}}
+@media (max-width: 980px){.k-rail{display:none !important}.k-hero{grid-template-columns:1fr !important}.k-heroart{max-width:360px;margin:0 auto}.k-toc{grid-template-columns:1fr !important}.k-feat{grid-template-columns:1fr !important}.k-grid3{grid-template-columns:1fr !important}.k-tools{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.k-h1{font-size:56px !important;line-height:56px !important}}
+</style>
+</helmet>
+<div style="{{themeVars}} font-family: 'Hanken Grotesk', Arial, sans-serif; background: var(--bg); color: var(--ink); min-height: 100vh; display: flex; font-feature-settings: 'tnum' 1">
+
+  <!-- zwinięte menu aplikacji -->
+  <nav class="k-rail" aria-label="Menu główne" style="flex: 0 0 72px; background: #12301F; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 20px 0">
+    <img src="/_blob/538d09da0a3a23069402f043e291978a" alt="Kurs na LDEK" style="width: 34px; height: 34px; margin-bottom: 20px; object-fit: contain">
+    <a href="#" aria-label="Pulpit" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #C9D6CB"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></a>
+    <a href="#" aria-label="Moje przedmioty" aria-current="page" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #EFE4C6; background: rgba(239,228,198,.10); position: relative"><span style="position: absolute; left: -14px; top: 12px; width: 2px; height: 20px; background: #E9A53A; border-radius: 2px"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></a>
+    <a href="#" aria-label="Statystyki" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #C9D6CB"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></a>
+    <a href="#" aria-label="Ustawienia" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #C9D6CB"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></a>
+    <span style="margin-top: auto; width: 36px; height: 36px; border-radius: 50%; background: #2F5A33; color: #EFE4C6; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center">MK</span>
+  </nav>
+
+  <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column">
+
+    <!-- ===== OKŁADKA ===== -->
+    <header style="position: relative; background: #173A2A; color: #EFE4C6; overflow: hidden">
+      <img src="/_blob/93f646e038cdd604a5f4a9bb546b11d5" alt="" aria-hidden="true" style="position: absolute; left: -64px; bottom: -180px; width: 300px; opacity: .14">
+      <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 48px 112px; box-sizing: border-box">
+
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; min-height: 48px">
+          <nav aria-label="Okruszki" style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #AFC2B3">
+            <a href="#" style="color: #AFC2B3; text-decoration: none">Rok 5</a><span aria-hidden="true">/</span><span style="color: #EFE4C6">Periodontologia</span>
+          </nav>
+          <nav aria-label="Część przedmiotu" style="display: flex; gap: 4px; padding: 4px; border: 1px solid rgba(239,228,198,.18); border-radius: 999px">
+            <a href="Pytania.dc.html" style="min-height: 36px; display: flex; align-items: center; padding: 0 18px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: #C9D6CB; text-decoration: none">Pytania</a>
+            <a href="#" aria-current="page" style="min-height: 36px; display: flex; align-items: center; gap: 8px; padding: 0 18px; border-radius: 999px; font-size: 13.5px; font-weight: 700; color: #173A2A; text-decoration: none; background: #EFE4C6"><span style="width: 6px; height: 6px; border-radius: 50%; background: #E9A53A"></span>Podręcznik</a>
+          </nav>
+        </div>
+
+        <div class="k-hero" style="display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: center; margin-top: 48px">
+          <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
+            <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #AFC2B3">Podręcznik · stomatologia kliniczna · wydanie 2026/27</div>
+            <h1 class="k-h1" style="margin: 0; font-size: 88px; line-height: 84px; font-weight: 800; letter-spacing: -0.045em; color: #F7F3E8">Periodontologia</h1>
+            <p style="margin: 0; font-size: 19px; line-height: 29px; color: #D6D9BF; max-width: 560px">Szesnaście rozdziałów pod LDEK: od budowy przyzębia, przez rozpoznanie według klasyfikacji z 2017 roku, po leczenie podtrzymujące.</p>
+
+            <div style="position: relative; max-width: 600px; margin-top: 8px">
+              <label for="q" style="position: absolute; left: -9999px">Szukaj w podręczniku</label>
+              <div style="display: flex; align-items: center; gap: 12px; height: 64px; padding: 0 12px 0 22px; background: #F7F3E8; border-radius: 14px; color: #173A2A">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input id="q" class="k-srch" type="search" value="{{q}}" onInput="{{onQ}}" placeholder="Hasło, skrót albo porównanie, np. BOP czy GI" autocomplete="off" style="flex: 1; min-width: 0; height: 48px; border: 0; background: transparent; font: inherit; font-size: 16.5px; color: #173A2A; outline: none">
+                <span style="font-size: 11px; font-weight: 600; color: #6B7F70; border: 1px solid #CFDBD1; border-radius: 8px; padding: 4px 8px">Ctrl K</span>
+              </div>
+              <sc-if value="{{showResults}}" hint-placeholder-val="{{ false }}">
+                <div role="listbox" aria-label="Wyniki wyszukiwania" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-radius: 22px; box-shadow: 0 6px 18px rgba(23,58,42,.12); padding: 8px; z-index: 20; color: #173A2A">
+                  <sc-if value="{{hasTop}}" hint-placeholder-val="{{ true }}">
+                    <div style="padding: 16px; border-radius: 14px; background: #F7F3E8; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; margin-bottom: 4px">
+                      <img src="/_blob/f27a68a549c54cce76cb60019348f968" alt="" style="width: 64px; height: 80px; object-fit: contain">
+                      <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+                        <div style="display: flex; gap: 8px; align-items: center; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #4A6E52">{{top.kind}} · {{top.where}}<span style="letter-spacing: 0; text-transform: none; font-weight: 600; color: #6B7F70">{{top.match}}</span></div>
+                        <div style="font-size: 17px; font-weight: 800; letter-spacing: -0.01em">{{top.name}}</div>
+                        <div style="font-size: 14px; line-height: 21px; color: #4A6E52">{{top.card}}</div>
+                        <div style="display: flex; gap: 16px; font-size: 13.5px; font-weight: 700; color: #2F5A33; margin-top: 2px"><a href="#" style="color: #2F5A33">Otwórz hasło</a><a href="#" style="color: #2F5A33">Czytaj w rozdziale</a></div>
+                      </div>
+                    </div>
+                  </sc-if>
+                  <sc-for list="{{rest}}" as="r" hint-placeholder-count="3">
+                    <a class="k-res" href="#" role="option" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 4px 12px; border-radius: 8px; text-decoration: none; color: #173A2A">
+                      <span style="font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #6B7F70; width: 72px; flex: none">{{r.kind}}</span>
+                      <span style="flex: 1; min-width: 0; font-size: 14.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.name}}</span>
+                      <span style="font-size: 12.5px; color: #6B7F70; flex: none">{{r.where}}</span>
+                    </a>
+                  </sc-for>
+                  <sc-if value="{{noResults}}" hint-placeholder-val="{{ false }}">
+                    <div style="padding: 16px; font-size: 14px; color: #4A6E52">Nie znaleźliśmy tego w periodontologii. Wpisz krótszą nazwę albo przejrzyj atlas haseł.</div>
+                  </sc-if>
+                </div>
+              </sc-if>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+              <span style="font-size: 12.5px; color: #AFC2B3; margin-right: 4px">Spróbuj:</span>
+              <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+                <button class="k-chip" type="button" onClick="{{c.pick}}" style="min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(239,228,198,.26); background: transparent; color: #EFE4C6; font: inherit; font-size: 12.5px; cursor: pointer">{{c.label}}</button>
+              </sc-for>
+            </div>
+          </div>
+
+          <!-- tablica z ryciną -->
+          <figure class="k-heroart" style="margin: 0; position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px">
+            <div style="position: relative; width: 100%; max-width: 460px; aspect-ratio: 1">
+              <img src="/_blob/15386de4b26d99e5d9fc375cd82f1d59" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: .16">
+              <div aria-hidden="true" style="position: absolute; inset: 9%; border-radius: 50%; border: 1px solid rgba(239,228,198,.22)"></div>
+              <span aria-hidden="true" style="position: absolute; top: calc(9% - 9px); left: 50%; margin-left: -9px; width: 18px; height: 18px; border-radius: 50%; background: #E9A53A"></span>
+              <img src="/_blob/00bacff9d71048e0584f83fc7443222c" alt="Przyzębie w przekroju podłużnym: ząb w zębodole, dziąsło, ozębna i kość wyrostka" style="position: absolute; left: 22%; top: 15%; width: 56%; height: 74%; object-fit: contain">
+            </div>
+            <figcaption style="font-size: 12px; color: #AFC2B3; letter-spacing: .02em">Przyzębie w przekroju podłużnym · rycina z rozdziału 01</figcaption>
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== LICZBY + CZYTAJ DALEJ / ZAKUP ===== -->
+    <div style="max-width: 1240px; width: 100%; margin: -72px auto 0; padding: 0 48px; box-sizing: border-box; position: relative; z-index: 2">
+      <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr)" class="k-grid3">
+        <dl style="margin: 0; padding: 28px 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 16px; border-right: 1px solid var(--line-soft)">
+          <div><dt style="font-size: 12px; font-weight: 600; color: var(--ink2)">rozdziały</dt><dd style="margin: 4px 0 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">16</dd></div>
+          <div><dt style="font-size: 12px; font-weight: 600; color: var(--ink2)">hasła</dt><dd style="margin: 4px 0 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">528</dd></div>
+          <div><dt style="font-size: 12px; font-weight: 600; color: var(--ink2)">ryciny</dt><dd style="margin: 4px 0 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">356</dd></div>
+          <div><dt style="font-size: 12px; font-weight: 600; color: var(--ink2)">algorytmy</dt><dd style="margin: 4px 0 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">18</dd></div>
+          <div><dt style="font-size: 12px; font-weight: 600; color: var(--ink2)">pytania do tekstu</dt><dd style="margin: 4px 0 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">649</dd></div>
+          <div><dt style="font-size: 12px; font-weight: 600; color: var(--ink2)">czytania</dt><dd style="margin: 4px 0 0; font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">9 h</dd></div>
+        </dl>
+
+        <sc-if value="{{full}}" hint-placeholder-val="{{ true }}">
+          <div style="padding: 28px 32px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
+            <div style="display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2)"><span style="width: 7px; height: 7px; border-radius: 50%; background: #E9A53A"></span>Czytasz teraz · rozdział 04</div>
+            <div style="font-size: 20px; line-height: 26px; font-weight: 800; letter-spacing: -0.015em">Diagnostyka chorób przyzębia i tkanek wokół implantów</div>
+            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+              <span aria-label="Przeczytane 3 z 9 sekcji" style="display: flex; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-on)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-on)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-on)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-off); box-shadow: inset 0 0 0 2px var(--dot-on)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-off)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-off)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-off)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-off)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: var(--dot-off)"></span></span>
+              <span style="font-size: 13px; color: var(--ink2)">Sekcja 4 z 9: Choroby martwicze przyzębia · ok. 27 min do końca</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 4px">
+              <a class="k-btn" href="#" style="min-height: 48px; display: inline-flex; align-items: center; gap: 10px; padding: 0 24px; border-radius: 999px; background: var(--btn); color: var(--btn-ink); text-decoration: none; font-size: 14.5px; font-weight: 700">Czytaj dalej<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a href="#" style="font-size: 13.5px; font-weight: 600; color: var(--ink2)">12 kart do powtórki dziś</a>
+            </div>
+          </div>
+        </sc-if>
+        <sc-if value="{{preview}}" hint-placeholder-val="{{ false }}">
+          <div style="padding: 28px 32px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
+            <div style="font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2)">Dostęp na rok akademicki</div>
+            <div style="font-size: 20px; line-height: 26px; font-weight: 800; letter-spacing: -0.015em">Rok 5: osiem przedmiotów klinicznych, Pytania i Podręcznik</div>
+            <div style="font-size: 14px; line-height: 21px; color: var(--ink2)">Rozdział 01 możesz przeczytać od razu, bez zakupu. Reszta otwiera się po opłaceniu roku.</div>
+            <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 4px">
+              <a class="k-btn" href="#" style="min-height: 48px; display: inline-flex; align-items: center; gap: 10px; padding: 0 24px; border-radius: 999px; background: var(--btn); color: var(--btn-ink); text-decoration: none; font-size: 14.5px; font-weight: 700">Odblokuj za [CENA]</a>
+              <a href="#" style="font-size: 13.5px; font-weight: 600; color: var(--ink2)">Czytaj rozdział 01</a>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+
+    <main style="max-width: 1240px; width: 100%; margin: 0 auto; padding: 96px 48px 64px; box-sizing: border-box; display: flex; flex-direction: column; gap: 112px">
+
+      <!-- ===== SPIS TREŚCI ===== -->
+      <section aria-labelledby="toc-t" class="k-toc" style="display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 48px; align-items: start">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">Spis treści</div>
+          <h2 id="toc-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Cztery części, w kolejności programu</h2>
+          <p style="margin: 0; font-size: 15px; line-height: 23px; color: var(--ink2)">Każdy rozdział ma pytania przypięte do sekcji. Po nich widać, które fragmenty już umiesz.</p>
+          <div role="group" aria-label="Filtr rozdziałów" style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px">
+            <sc-for list="{{filters}}" as="f" hint-placeholder-count="4">
+              <button class="k-pill" type="button" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}" style="{{f.style}}"><span>{{f.label}}</span><span style="font-weight: 600; opacity: .7">{{f.count}}</span></button>
+            </sc-for>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 16px; font-size: 12.5px; color: var(--muted)">
+            <span style="display: flex; align-items: center; gap: 8px"><span style="display: flex; gap: 3px"><span style="width: 7px; height: 7px; border-radius: 50%; background: var(--dot-on)"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: var(--dot-on)"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: var(--dot-off)"></span></span>waga na LDEK, od 1 do 3</span>
+            <span style="display: flex; align-items: center; gap: 8px"><span style="display: flex; gap: 3px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #5E7F6A"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #B8442E"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: var(--dot-off)"></span></span>sekcje: umiesz, do powtórki, nieczytane</span>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 40px">
+          <sc-for list="{{parts}}" as="p" hint-placeholder-count="4">
+            <div style="display: flex; flex-direction: column">
+              <div style="display: flex; align-items: baseline; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line)">
+                <span style="font-size: 44px; line-height: 44px; font-weight: 800; letter-spacing: -0.04em; color: var(--line-strong)">{{p.roman}}</span>
+                <span style="font-size: 18px; font-weight: 800; letter-spacing: -0.01em">{{p.title}}</span>
+                <span style="margin-left: auto; font-size: 12.5px; color: var(--muted)">{{p.meta}}</span>
+              </div>
+              <ol style="list-style: none; margin: 0; padding: 0">
+                <sc-for list="{{p.chapters}}" as="c" hint-placeholder-count="3">
+                  <li style="border-bottom: 1px solid var(--line-soft)">
+                    <a class="k-row" href="#" style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto 28px; align-items: center; gap: 16px; min-height: 76px; padding: 12px 12px; margin: 0 -12px; border-radius: 14px; text-decoration: none; color: var(--ink)">
+                      <span style="font-size: 26px; font-weight: 800; letter-spacing: -0.03em; color: {{c.numColor}}">{{c.num}}</span>
+                      <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+                        <span style="font-size: 16px; font-weight: 700; line-height: 22px; color: {{c.titleColor}}">{{c.title}}</span>
+                        <span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted)">
+                          <span>{{c.meta}}</span>
+                          <sc-if value="{{c.hasStatus}}" hint-placeholder-val="{{ false }}"><span style="{{c.statusStyle}}">{{c.status}}</span></sc-if>
+                        </span>
+                      </span>
+                      <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px">
+                        <span aria-label="{{c.weightLabel}}" style="display: flex; gap: 3px"><span style="width: 7px; height: 7px; border-radius: 50%; background: {{c.d1}}"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{c.d2}}"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{c.d3}}"></span></span>
+                        <span aria-hidden="true" style="display: flex; gap: 3px">
+                          <sc-for list="{{c.dots}}" as="d" hint-placeholder-count="8"><span style="width: 6px; height: 6px; border-radius: 50%; background: {{d.c}}"></span></sc-for>
+                        </span>
+                      </span>
+                      <span class="k-go" aria-hidden="true" style="opacity: 0; transform: translateX(-4px); transition: all .15s ease-out; color: var(--ink2)">
+                        <sc-if value="{{c.locked}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></sc-if>
+                        <sc-if value="{{c.open}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M5 12h14M13 6l6 6-6 6"/></svg></sc-if>
+                      </span>
+                    </a>
+                  </li>
+                </sc-for>
+              </ol>
+            </div>
+          </sc-for>
+          <sc-if value="{{tocEmpty}}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 48px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; color: var(--ink2)">
+              <img src="{{img.szalwia}}" alt="" aria-hidden="true" style="height: 120px">
+              <span style="font-size: 14.5px">Słabe miejsca pojawią się po pierwszych odpowiedziach w Pytaniach.</span>
+            </div>
+          </sc-if>
+        </div>
+      </section>
+
+      <!-- ===== JAK SIĘ Z TEGO UCZY ===== -->
+      <section aria-labelledby="how-t" style="display: flex; flex-direction: column; gap: 32px">
+        <div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">W środku rozdziału</div>
+          <h2 id="how-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Tekst, rycina i pytanie w jednym miejscu</h2>
+          <p style="margin: 0; font-size: 15px; line-height: 23px; color: var(--ink2)">Każdy rozdział działa tak samo. Poniżej rycina z rozdziału 01 w trzech trybach, w jakich można ją oglądać.</p>
+        </div>
+
+        <div class="k-feat" style="display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 16px">
+          <!-- rycina interaktywna -->
+          <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+              <span style="font-size: 15px; font-weight: 800">Ryc. 1.3 · Przyzębie w przekroju</span>
+              <div role="group" aria-label="Tryb ryciny" style="display: flex; gap: 4px; padding: 4px; background: var(--sunken); border-radius: 999px">
+                <sc-for list="{{figModes}}" as="m" hint-placeholder-count="3">
+                  <button type="button" aria-pressed="{{m.pressed}}" onClick="{{m.pick}}" style="{{m.style}}">{{m.label}}</button>
+                </sc-for>
+              </div>
+            </div>
+            <div style="display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 20px; align-items: center" class="k-grid3">
+              <div style="position: relative; width: 100%; max-width: 380px; aspect-ratio: 1122 / 1402; margin: 0 auto">
+                <img src="{{img.perio}}" alt="Przyzębie w przekroju podłużnym" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+                <sc-for list="{{pins}}" as="pn" hint-placeholder-count="6">
+                  <button class="k-pin" type="button" onClick="{{pn.pick}}" aria-label="{{pn.aria}}" style="{{pn.style}}">{{pn.n}}</button>
+                </sc-for>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <sc-if value="{{figLabels}}" hint-placeholder-val="{{ true }}">
+                  <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+                    <sc-for list="{{pins}}" as="pn" hint-placeholder-count="6"><li style="display: flex; gap: 10px; align-items: center"><span style="width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex: none">{{pn.n}}</span>{{pn.label}}</li></sc-for>
+                  </ol>
+                </sc-if>
+                <sc-if value="{{figExplore}}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 8px">
+                    <span style="font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2)">{{exploreKicker}}</span>
+                    <span style="font-size: 18px; font-weight: 800; line-height: 24px">{{explore.label}}</span>
+                    <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">{{explore.note}}</span>
+                    <a href="#" style="font-size: 13.5px; font-weight: 700; color: var(--ink)">Otwórz hasło</a>
+                  </div>
+                </sc-if>
+                <sc-if value="{{figTest}}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 8px">
+                    <span style="font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2)">Wskaż na rycinie</span>
+                    <span style="font-size: 20px; font-weight: 800; line-height: 26px">{{testTarget}}</span>
+                    <span style="font-size: 13.5px; line-height: 20px; color: {{testFeedbackColor}}">{{testFeedback}}</span>
+                    <span style="font-size: 12.5px; color: var(--muted)">Wynik: {{testScore}}</span>
+                  </div>
+                </sc-if>
+              </div>
+            </div>
+          </div>
+
+          <!-- funkcje -->
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px" class="k-grid3">
+            <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 15px; font-weight: 800">Trzy poziomy czytania</span>
+              <span aria-hidden="true" style="display: flex; gap: 4px; padding: 3px; background: var(--sunken); border-radius: 999px; align-self: flex-start; font-size: 11.5px; font-weight: 700"><span style="padding: 4px 10px; border-radius: 999px; color: var(--ink2)">Esencja</span><span style="padding: 4px 10px; border-radius: 999px; background: var(--card); color: var(--ink)">Rozdział</span><span style="padding: 4px 10px; border-radius: 999px; color: var(--ink2)">Pogłębienie</span></span>
+              <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">Esencja na ostatni tydzień przed egzaminem, pełny tekst na pierwsze czytanie, pogłębienie dla dociekliwych.</span>
+            </div>
+            <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 15px; font-weight: 800">Porównania na żądanie</span>
+              <span aria-hidden="true" style="display: grid; grid-template-columns: auto 1fr 1fr; gap: 0; font-size: 11.5px; border: 1px solid var(--line-soft); border-radius: 8px; overflow: hidden"><span style="padding: 5px 8px; background: var(--sunken); font-weight: 700">Cecha</span><span style="padding: 5px 8px; background: var(--sunken); font-weight: 700">BOP</span><span style="padding: 5px 8px; background: var(--sunken); font-weight: 700">GI</span><span style="padding: 5px 8px; color: var(--ink2)">ocenia</span><span style="padding: 5px 8px">krwawienie</span><span style="padding: 5px 8px">stan dziąsła</span></span>
+              <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">Wpisz „BOP czy GI”, a dostaniesz tabelę różnic z obu haseł.</span>
+            </div>
+            <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 15px; font-weight: 800">Pytania w tekście</span>
+              <span aria-hidden="true" style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: var(--ink2)"><span style="padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line)">przed</span><span style="flex: 1; height: 1px; background: var(--line)"></span><span style="padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line)">po sekcji</span><span style="flex: 1; height: 1px; background: var(--line)"></span><span style="padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line)">na koniec</span></span>
+              <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">Krótki test przed rozdziałem, pytanie po sekcji i test zamykający. Wynik trafia do Pytań.</span>
+            </div>
+            <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 15px; font-weight: 800">Wyszukiwarka zna skróty</span>
+              <span aria-hidden="true" style="display: flex; flex-direction: column; gap: 4px; font-size: 12px"><span style="padding: 6px 10px; border-radius: 8px; background: var(--sunken)">krwawinie przy sondowaniu</span><span style="display: flex; justify-content: space-between; padding: 0 10px; color: var(--ink2)"><b style="color: var(--ink)">BOP</b>literówka poprawiona</span></span>
+              <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">Skrót, pełna nazwa albo nazwa z błędem prowadzą do tego samego hasła.</span>
+            </div>
+            <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 15px; font-weight: 800">Rozdział bez internetu</span>
+              <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">Pobierasz rozdział na telefon i czytasz w pociągu. Odpowiedzi zapiszą się, gdy wróci zasięg.</span>
+            </div>
+            <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+              <span style="font-size: 15px; font-weight: 800">Data przy każdym rozdziale</span>
+              <span style="font-size: 13.5px; line-height: 20px; color: var(--ink2)">Widzisz, kiedy tekst był ostatnio zmieniany i co się zmieniło od Twojej poprzedniej wizyty.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== WEJŚCIA DO TREŚCI ===== -->
+      <section aria-labelledby="tools-t" style="display: flex; flex-direction: column; gap: 32px">
+        <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+          <div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+            <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">Na skróty</div>
+            <h2 id="tools-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Ta sama treść, pięć wejść</h2>
+          </div>
+          <p style="margin: 0; font-size: 15px; line-height: 23px; color: var(--ink2); max-width: 420px">Hasła, karty i ryciny pochodzą z rozdziałów. Zmiana w tekście od razu jest widoczna we wszystkich miejscach.</p>
+        </div>
+        <div class="k-tools" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px">
+          <sc-for list="{{tools}}" as="t" hint-placeholder-count="5">
+            <a class="k-tile" href="#" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; min-height: 280px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--ink); overflow: hidden">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink2)">{{t.label}}</span>
+              <span style="font-size: 30px; line-height: 34px; font-weight: 800; letter-spacing: -0.03em">{{t.value}}</span>
+              <span style="font-size: 13px; line-height: 19px; color: var(--ink2)">{{t.desc}}</span>
+              <span style="flex: 1; display: flex; align-items: flex-end; justify-content: center; min-height: 96px"><img class="k-plate" src="{{t.img}}" alt="" aria-hidden="true" style="max-height: 108px; max-width: 100%; object-fit: contain"></span>
+            </a>
+          </sc-for>
+        </div>
+      </section>
+
+      <!-- ===== OD CZEGO ZACZĄĆ ===== -->
+      <section aria-labelledby="today-t" style="display: flex; flex-direction: column; gap: 32px">
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">Dziś</div>
+          <h2 id="today-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Od czego zacząć</h2>
+        </div>
+        <div class="k-grid3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+          <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 15px; font-weight: 800">Najczęściej na LDEK</span>
+            <span style="font-size: 12.5px; color: var(--muted); margin-bottom: 8px">Hasła z największą liczbą pytań egzaminacyjnych</span>
+            <a class="k-row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 8px; text-decoration: none; color: var(--ink); font-size: 14.5px; font-weight: 600">Stadia zapalenia przyzębia I–IV<span style="font-size: 12px; color: var(--muted); font-weight: 500">rozdz. 04</span></a>
+            <a class="k-row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 8px; text-decoration: none; color: var(--ink); font-size: 14.5px; font-weight: 600">Stopnie zapalenia przyzębia A–C<span style="font-size: 12px; color: var(--muted); font-weight: 500">rozdz. 04</span></a>
+            <a class="k-row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 8px; text-decoration: none; color: var(--ink); font-size: 14.5px; font-weight: 600">Powiększenie dziąseł wywołane lekami<span style="font-size: 12px; color: var(--muted); font-weight: 500">rozdz. 04</span></a>
+            <a class="k-row" href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 0 8px; margin: 0 -8px; border-radius: 8px; text-decoration: none; color: var(--ink); font-size: 14.5px; font-weight: 600">Ropień przyzębny<span style="font-size: 12px; color: var(--muted); font-weight: 500">rozdz. 04</span></a>
+          </div>
+          <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 15px; font-weight: 800">Twoje słabe miejsca</span>
+            <span style="font-size: 12.5px; color: var(--muted); margin-bottom: 8px">Z odpowiedzi w Pytaniach, od najsłabszego</span>
+            <sc-for list="{{weak}}" as="w" hint-placeholder-count="3">
+              <a class="k-row" href="#" style="display: flex; flex-direction: column; gap: 8px; justify-content: center; min-height: 56px; padding: 0 8px; margin: 0 -8px; border-radius: 8px; text-decoration: none; color: var(--ink)">
+                <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; font-weight: 600">{{w.name}}<span style="font-size: 12.5px; font-weight: 700; color: var(--ink2)">{{w.pct}}</span></span>
+                <span aria-hidden="true" style="display: flex; gap: 3px"><sc-for list="{{w.dots}}" as="d" hint-placeholder-count="10"><span style="width: 7px; height: 7px; border-radius: 50%; background: {{d.c}}"></span></sc-for></span>
+              </a>
+            </sc-for>
+          </div>
+          <div style="position: relative; overflow: hidden; background: #173A2A; color: #EFE4C6; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 8px; min-height: 280px">
+            <img src="/_blob/fe0e110cec2034da25b60d4ce76d4c64" alt="" aria-hidden="true" style="position: absolute; right: -24px; bottom: -16px; height: 220px; opacity: .2">
+            <span style="position: relative; font-size: 15px; font-weight: 800; color: #F7F3E8">Sprawdź się po lekturze</span>
+            <span style="position: relative; font-size: 12.5px; color: #AFC2B3">Pytania tylko z rozdziałów, które masz za sobą</span>
+            <span style="position: relative; margin-top: auto; font-size: 48px; line-height: 48px; font-weight: 800; letter-spacing: -0.04em; color: #F7F3E8">213</span>
+            <span style="position: relative; font-size: 13px; color: #C9D6CB">pytań z rozdziałów 01–03</span>
+            <a href="Pytania.dc.html" style="position: relative; margin-top: 12px; align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 10px; padding: 0 20px; border-radius: 999px; background: #EFE4C6; color: #173A2A; text-decoration: none; font-size: 14px; font-weight: 700">Przejdź do Pytań</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== STOPKA: ŹRÓDŁA ===== -->
+      <footer style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; padding-top: 32px; border-top: 1px solid var(--line)" class="k-grid3">
+        <details>
+          <summary style="cursor: pointer; font-size: 14px; font-weight: 700; min-height: 32px">Źródła</summary>
+          <p style="margin: 8px 0 0; font-size: 13.5px; line-height: 21px; color: var(--ink2)">Górska R. (red.), Periodontologia. Wydanie 3.1. Edra Urban &amp; Partner, 2022.</p>
+        </details>
+        <p style="margin: 0; font-size: 13px; line-height: 20px; color: var(--muted)">Ryciny bez podpisu powstały w naszej pracowni. Ryciny z książek mają pod spodem tytuł książki. Błąd w tekście zgłosisz z menu przy każdym akapicie.</p>
+      </footer>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"motyw":{"editor":"enum","options":["kość","butelka"],"default":"kość","section":"Wygląd"},"dostep":{"editor":"enum","options":["pełny","podgląd przed zakupem"],"default":"pełny","section":"Stan konta"},"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { q: '', filter: 'all', figMode: 'labels', pick: 2, testIdx: 0, good: 0, tries: 0, last: null };
+  }
+  renderVals() {
+    const self = this;
+    const dark = (this.props.motyw ?? 'kość') === 'butelka';
+    const preview = (this.props.dostep ?? 'pełny') !== 'pełny';
+    const T = dark
+      ? { bg: '#10221A', card: '#173126', sunken: '#132A20', ink: '#EFE4C6', ink2: '#C9D6CB', muted: '#9DB2A3', line: '#2A4A3A', lineSoft: '#21402F', lineStrong: '#5E7F6A', dotOn: '#AFC2B3', dotOff: '#2A4A3A', btn: '#EFE4C6', btnInk: '#173A2A' }
+      : { bg: '#F7F3E8', card: '#FFFFFF', sunken: '#F1ECDD', ink: '#173A2A', ink2: '#4A6E52', muted: '#6B7F70', line: '#CFDBD1', lineSoft: '#E2E6DE', lineStrong: '#87A08F', dotOn: '#2F5A33', dotOff: '#DCE4DD', btn: '#2F5A33', btnInk: '#EFE4C6' };
+    const themeVars = '--bg:' + T.bg + ';--card:' + T.card + ';--sunken:' + T.sunken + ';--ink:' + T.ink + ';--ink2:' + T.ink2 + ';--muted:' + T.muted + ';--line:' + T.line + ';--line-soft:' + T.lineSoft + ';--line-strong:' + T.lineStrong + ';--dot-on:' + T.dotOn + ';--dot-off:' + T.dotOff + ';--btn:' + T.btn + ';--btn-ink:' + T.btnInk + ';';
+    const img = dark
+      ? { perio: '/_blob/00bacff9d71048e0584f83fc7443222c', szalwia: '/_blob/9c91e499a35e8cf1deb1b5b8502c4259', luk: '/_blob/7ad7d3144927964fd58a9c8f7ad24d25', karty: '/_blob/7ad7d3144927964fd58a9c8f7ad24d25', armillar: '/_blob/f2dd0e046c3878f3cb45f54f463f2b8d', konst: '/_blob/6b5c9dc59f03b5caf1a1553915d77b24', waga: '/_blob/fe0e110cec2034da25b60d4ce76d4c64' }
+      : { perio: '/_blob/f27a68a549c54cce76cb60019348f968', szalwia: '/_blob/be34eef92ed603df6dfb9dfd21c235db', luk: '/_blob/7f5a2cdea2474dd0bd0121928c17a733', karty: '/_blob/8809d29d73ccdd5298220a1d1c9a1f40', armillar: '/_blob/6bb8c5286c7133411de9ee4e48dd7f22', konst: '/_blob/34253326f28c5da8123ffb11ee50f0ae', waga: '/_blob/f7ea91c8ed150ff1e58b0e77e8ba97cf' };
+
+    /* --- wyszukiwarka --- */
+    const q = this.state.q;
+    const index = [
+      { kind: 'Hasło', name: 'Wskaźnik krwawienia przy sondowaniu (BOP)', where: 'rozdz. 05', keys: 'bop bleeding krwawienie krwawinie sondowanie wskaznik', card: 'Odsetek miejsc, które krwawią po delikatnym sondowaniu. Do 10% to zdrowe dziąsło, 10–30% zapalenie zlokalizowane, powyżej 30% uogólnione.' },
+      { kind: 'Porównanie', name: 'BOP czy GI', where: 'rozdz. 05', keys: 'bop czy gi porownanie', card: 'BOP ocenia krwawienie przy sondowaniu, GI według Löe i Silness ocenia stan zapalny dziąsła w skali 0–3. Tabela różnic z obu haseł.' },
+      { kind: 'Hasło', name: 'Stadia zapalenia przyzębia I–IV', where: 'rozdz. 04', keys: 'stadium stadia staging iii iv', card: 'Stadium opisuje zaawansowanie choroby. Ustala się je po najcięższym miejscu: utracie przyczepu, utracie kości i liczbie utraconych zębów.' },
+      { kind: 'Hasło', name: 'Stopnie zapalenia przyzębia A–C', where: 'rozdz. 04', keys: 'stopien stopnie grading', card: 'Stopień opisuje tempo progresji. Zaczyna się od B i szuka dowodów, żeby przesunąć go w górę albo w dół.' },
+      { kind: 'Hasło', name: 'Recesja dziąsła: klasyfikacje Millera i Cairo', where: 'rozdz. 10', keys: 'miller cairo recesja', card: 'Cairo dzieli recesje na RT1–RT3 według utraty przyczepu międzyzębowego. Miller to starszy podział na klasy I–IV.' },
+      { kind: 'Hasło', name: 'Modyfikatory stopnia: palenie tytoniu i HbA1c', where: 'rozdz. 04', keys: 'palenie hba1c cukrzyca modyfikator', card: 'Co najmniej 10 papierosów dziennie albo HbA1c od 7,0% przesuwa stopień zapalenia przyzębia na C.' },
+      { kind: 'Algorytm', name: 'Leczenie furkacji według stopnia Hampa', where: 'rozdz. 09', keys: 'furkacja hamp', card: '' },
+      { kind: 'Algorytm', name: 'Stadium ustalamy od najcięższego miejsca', where: 'rozdz. 04', keys: 'stadium algorytm', card: '' },
+      { kind: 'Rycina', name: 'Pomiar głębokości kieszonki i poziomu przyczepu', where: 'rozdz. 05', keys: 'kieszonka sondowanie cal pd przyczep', card: '' },
+      { kind: 'Rozdział', name: 'Kliniczne badanie periodontologiczne', where: '05', keys: 'badanie kliniczne', card: '' }
+    ];
+    const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
+    const nq = norm(q.trim());
+    const hits = nq ? index.filter((e) => norm(e.name + ' ' + e.keys).includes(nq)) : [];
+    const topRaw = hits.find((h) => h.card);
+    const typo = nq.includes('krwawinie');
+    const top = topRaw ? { ...topRaw, match: typo ? '· literówka poprawiona' : (norm(topRaw.name).includes(nq) ? '' : '· alias') } : { kind: '', name: '', where: '', card: '', match: '' };
+    const rest = hits.filter((h) => h !== topRaw).slice(0, 4);
+    const chips = ['BOP', 'BOP czy GI', 'stadium III', 'Miller', 'krwawinie'].map((label) => ({ label, pick: () => self.setState({ q: label }) }));
+
+    /* --- spis treści --- */
+    const raw = [
+      ['01', 'Podstawy anatomii i fizjologii przyzębia', 8, 24, 29, 1, 'read', [0.8, 0.7, 0.9, 0.6, 0.7, 0.8, 0.9, 0.7]],
+      ['02', 'Etiopatogeneza chorób przyzębia i okołowszczepowych', 9, 23, 38, 2, 'read', [0.7, 0.6, 0.4, 0.7, 0.6, 0.4, 0.7, 0.8, 0.6]],
+      ['03', 'Epidemiologia periodontologiczna', 8, 13, 32, 1, 'read', [0.6, 0.5, 0.7, 0.8, 0.6, 0.5, 0.6, 0.7]],
+      ['04', 'Diagnostyka chorób przyzębia i tkanek wokół implantów', 9, 27, 43, 3, 'now', [0.6, 0.4, 0.3, 0, 0, 0, 0, 0, 0]],
+      ['05', 'Kliniczne badanie periodontologiczne', 8, 21, 37, 3, '', [0, 0, 0, 0, 0, 0, 0, 0]],
+      ['06', 'Diagnostyka obrazowa w periodontologii', 7, 23, 25, 1, '', [0, 0, 0, 0, 0, 0, 0]],
+      ['07', 'Profilaktyka chorób przyzębia', 9, 35, 48, 1, '', [0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['08', 'Niechirurgiczne leczenie chorób przyzębia', 9, 43, 52, 3, '', [0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['09', 'Chirurgiczne leczenie chorób przyzębia', 10, 91, 77, 2, '', [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['10', 'Terapia śluzówkowo-dziąsłowa', 5, 0, 14, 3, '', [0, 0, 0, 0, 0]],
+      ['11', 'Podstawy współczesnej implantologii stomatologicznej', 8, 23, 46, 1, '', [0, 0, 0, 0, 0, 0, 0, 0]],
+      ['12', 'Lasery w leczeniu chorób przyzębia i zapalenia tkanek okołowszczepowych', 5, 0, 11, 2, '', [0, 0, 0, 0, 0]],
+      ['13', 'Leczenie podtrzymujące', 9, 22, 41, 1, '', [0, 0, 0, 0, 0, 0, 0, 0, 0]],
+      ['14', 'Rehabilitacja protetyczna pacjentów obciążonych chorobami przyzębia', 4, 0, 12, 3, '', [0, 0, 0, 0]],
+      ['15', 'Leczenie ortodontyczne u pacjentów z zapaleniem przyzębia', 3, 0, 7, 3, '', [0, 0, 0]],
+      ['16', 'Związek zapalenia przyzębia z chorobami ogólnymi', 7, 11, 30, 2, '', [0, 0, 0, 0, 0, 0, 0]]
+    ];
+    const dotC = (m) => (m >= 0.5 ? '#5E7F6A' : m > 0 ? '#B8442E' : T.dotOff);
+    const avg = (xs) => { const s = xs.filter((x) => x > 0); return s.length ? s.reduce((a, b) => a + b, 0) / s.length : 1; };
+    const filter = this.state.filter;
+    const all = raw.map(([num, title, sec, fig, min, w, st, m]) => {
+      const locked = preview && num !== '01';
+      const status = preview ? (num === '01' ? 'Bez zakupu' : '') : (st === 'read' ? 'Przeczytany' : st === 'now' ? 'Czytasz · sekcja 4 z 9' : '');
+      const statusStyle = preview
+        ? 'font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: ' + T.ink + '; border: 1px solid ' + T.line
+        : st === 'now'
+          ? 'font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: ' + T.ink + '; background: ' + T.sunken + '; box-shadow: inset 2px 0 0 #E9A53A'
+          : 'font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: ' + (dark ? '#BFD9C3' : '#2F5A33') + '; background: ' + (dark ? '#24452F' : '#E4ECE5');
+      return {
+        num, title, w, st, weak: !preview && avg(m) < 0.5,
+        meta: sec + ' sekcji' + (fig ? ' · ' + fig + ' rycin' : '') + ' · ' + min + ' min',
+        status, statusStyle, hasStatus: !!status,
+        numColor: st === 'now' && !preview ? T.ink : T.lineStrong,
+        titleColor: locked ? T.ink2 : T.ink,
+        weightLabel: 'Waga na LDEK: ' + w + ' z 3',
+        d1: T.dotOn, d2: w >= 2 ? T.dotOn : T.dotOff, d3: w >= 3 ? T.dotOn : T.dotOff,
+        dots: m.map((x) => ({ c: preview ? T.dotOff : dotC(x) })),
+        locked, open: !locked
+      };
+    });
+    const keep = (c) => filter === 'all' || (filter === 'ldek' && c.w >= 3) || (filter === 'weak' && c.weak) || (filter === 'unread' && c.st !== 'read');
+    const partDefs = [
+      { roman: 'I', title: 'Przyzębie zdrowe i chore', nums: ['01', '02', '03'] },
+      { roman: 'II', title: 'Rozpoznanie', nums: ['04', '05', '06'] },
+      { roman: 'III', title: 'Leczenie', nums: ['07', '08', '09', '10', '11', '12', '13'] },
+      { roman: 'IV', title: 'Pacjent z chorobami współistniejącymi', nums: ['14', '15', '16'] }
+    ];
+    const parts = partDefs.map((p) => {
+      const chs = all.filter((c) => p.nums.includes(c.num));
+      const mins = raw.filter((r) => p.nums.includes(r[0])).reduce((a, r) => a + r[4], 0);
+      return { roman: p.roman, title: p.title, meta: chs.length + ' rozdz. · ' + (Math.round(mins / 6) / 10).toString().replace('.', ',') + ' h', chapters: chs.filter(keep) };
+    }).filter((p) => p.chapters.length > 0);
+    const counts = { all: all.length, ldek: all.filter((c) => c.w >= 3).length, weak: all.filter((c) => c.weak).length, unread: all.filter((c) => c.st !== 'read').length };
+    const filters = [['all', 'Wszystkie'], ['ldek', 'Najczęściej na LDEK'], ['weak', 'Moje słabe'], ['unread', 'Nieprzeczytane']].map(([id, label]) => {
+      const on = id === filter;
+      return {
+        label, count: String(counts[id]), pressed: on ? 'true' : 'false', pick: () => self.setState({ filter: id }),
+        style: 'display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; text-align: left; ' + (on ? 'background: ' + T.ink + '; color: ' + T.bg + '; border: 1px solid ' + T.ink : 'background: transparent; color: ' + T.ink + '; border: 1px solid ' + T.line)
+      };
+    });
+
+    /* --- rycina interaktywna --- */
+    const pinDefs = [
+      { label: 'Szkliwo', x: 66, y: 13, note: 'Najtwardsza tkanka zęba, pokrywa koronę. Na rycinie widać jej granicę z zębiną.' },
+      { label: 'Zębina', x: 40, y: 28, note: 'Tworzy główną masę zęba, w koronie leży pod szkliwem, w korzeniu pod cementem.' },
+      { label: 'Miazga', x: 50, y: 50, note: 'Tkanka łączna w komorze i kanale, z naczyniami i nerwami.' },
+      { label: 'Dziąsło', x: 27, y: 39, note: 'Część przyzębia, która otacza szyjkę zęba i pokrywa wyrostek zębodołowy.' },
+      { label: 'Ozębna', x: 35, y: 60, note: 'Więzadło między cementem korzenia a kością zębodołu. Jej utrata to utrata przyczepu.' },
+      { label: 'Kość wyrostka zębodołowego', x: 73, y: 66, note: 'Kość, w której osadzony jest korzeń. Jej zanik ocenia się na zdjęciu RTG.' }
+    ];
+    const mode = this.state.figMode;
+    const targets = [4, 3, 5, 2];
+    const tIdx = this.state.testIdx % targets.length;
+    const pins = pinDefs.map((p, i) => {
+      const sel = mode === 'explore' && this.state.pick === i;
+      const wrong = mode === 'test' && this.state.last === i && i !== targets[(this.state.testIdx + targets.length - 1) % targets.length] && this.state.lastWrong;
+      return {
+        n: String(i + 1), label: p.label, aria: 'Punkt ' + (i + 1) + (mode === 'labels' ? ': ' + p.label : ''),
+        pick: () => {
+          if (mode === 'explore') self.setState({ pick: i });
+          if (mode === 'test') {
+            const ok = i === targets[tIdx];
+            self.setState({ testIdx: ok ? self.state.testIdx + 1 : self.state.testIdx, good: self.state.good + (ok ? 1 : 0), tries: self.state.tries + 1, last: i, lastOk: ok });
+          }
+        },
+        style: 'position: absolute; left: calc(' + p.x + '% - 14px); top: calc(' + p.y + '% - 14px); width: 28px; height: 28px; border-radius: 50%; border: 2px solid ' + T.card + '; font: inherit; font-size: 12px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; ' +
+          (sel ? 'background: #E9A53A; color: #173A2A' : mode === 'test' ? 'background: ' + T.ink + '; color: transparent' : 'background: ' + T.ink + '; color: ' + T.bg)
+      };
+    });
+    const figModes = [['labels', 'Podpisy'], ['explore', 'Odkrywaj'], ['test', 'Test']].map(([id, label]) => {
+      const on = id === mode;
+      return { label, pressed: on ? 'true' : 'false', pick: () => self.setState({ figMode: id, testIdx: 0, good: 0, tries: 0, last: null }),
+        style: 'min-height: 32px; padding: 0 14px; border-radius: 999px; border: 0; font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; ' + (on ? 'background: ' + T.card + '; color: ' + T.ink : 'background: transparent; color: ' + T.ink2) };
+    });
+    const explore = pinDefs[this.state.pick] || pinDefs[0];
+    let testFeedback = 'Kliknij numer, który pasuje.';
+    let testFeedbackColor = T.ink2;
+    if (this.state.tries > 0 && this.state.last !== null) {
+      testFeedback = this.state.lastOk ? 'Dobrze. Następna struktura poniżej.' : 'To ' + pinDefs[this.state.last].label.toLowerCase() + '. Spróbuj jeszcze raz.';
+      testFeedbackColor = this.state.lastOk ? (dark ? '#BFD9C3' : '#2F5A33') : (dark ? '#F2B9AC' : '#8F2F22');
+    }
+
+    const tools = [
+      { label: 'Atlas haseł', value: '528', desc: 'Krótkie hasła A–Z z ryciną i odesłaniem do rozdziału.', img: img.luk },
+      { label: 'Karty', value: '664', desc: 'Pytanie i odpowiedź z haseł, powtórki według FSRS.', img: img.karty },
+      { label: 'Ryciny', value: '356', desc: 'Galeria z opisami, trybem podpisów i testu.', img: img.perio },
+      { label: 'Algorytmy', value: '18', desc: 'Drzewa decyzji od badania do planu leczenia.', img: img.armillar },
+      { label: 'Mapa', value: '16', desc: 'Rozdziały i hasła połączone w jeden widok.', img: img.konst }
+    ];
+
+    const mk = (p) => Array.from({ length: 10 }, (_, i) => ({ c: i < Math.round(p / 10) ? '#B8442E' : T.dotOff }));
+    const weak = [
+      { name: 'Modyfikatory stopnia: palenie i HbA1c', pct: '32%', dots: mk(32) },
+      { name: 'Zmiany endodontyczno-periodontalne', pct: '41%', dots: mk(41) },
+      { name: 'Martwicze choroby przyzębia', pct: '48%', dots: mk(48) }
+    ];
+
+    return {
+      themeVars, img, full: !preview, preview,
+      q, onQ: (e) => self.setState({ q: e.target.value }), showResults: nq.length > 0, hasTop: !!topRaw, top, rest, noResults: nq.length > 0 && hits.length === 0, chips,
+      filters, parts, tocEmpty: parts.length === 0,
+      pins, figModes, figLabels: mode === 'labels', figExplore: mode === 'explore', figTest: mode === 'test',
+      explore, exploreKicker: 'Punkt ' + (this.state.pick + 1) + ' · hasło z rozdziału 01',
+      testTarget: pinDefs[targets[tIdx]].label, testFeedback, testFeedbackColor, testScore: this.state.good + ' z ' + this.state.tries,
+      tools, weak
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1595 @@
+# BATCH 5 — ANAT-e2023-1
+# Źródło: Termin_1_22_23_Anatomia_ŚUM.pdf
+# Zakres ID: 386-478 (93 pytania)
+# Format kodowania klucza: zielony kolor czcionki RGB(0,1,0), miejscami bold (poprawki autora)
+# Sekcja A (5 pytań) + sekcja B (94 pytania, 1 puste, 5 pominiętych)
+
+ID: ANAT-e2023-1-386
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Komory mózgowia – topografia
+PYTANIE: Ograniczenie dolne komory III stanowi:
+A: istota szara środkowa podwzgórza
+B: bruzda podstawna mostu
+C: sklepienie
+D: spoidło wielkie
+E: spoidło przednie
+POPRAWNA: A
+WYJAŚNIENIE:
+Dno komory III to **podwzgórze** wraz z otaczającą je istotą szarą okołokomorową. Anatomicznie strop tworzy splot naczyniówkowy i taenia thalami, a ściany boczne — przyśrodkowe powierzchnie wzgórz. **Sklepienie** (opcja C) i **spoidło przednie** (E) to elementy stropu, nie dna. **Bruzda podstawna mostu** (B) leży na powierzchni przedniej mostu, czyli zupełnie poza komorą III. Klinicznie ważne: dno przebija lejek przysadki, więc guzy podwzgórza/przysadki uciskają tę okolicę i mogą blokować drożność komory.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-387
+BATCH: e2023/1
+TEMAT_NR: 3
+TEMAT: Układ ruchu głowy i szyi
+PODTEMAT: Granice topograficzne szyi
+PYTANIE: W skład granicy szyi i klatki piersiowej wchodzi:
+A: wyrostek barkowy łopatki
+B: wyrostek kolczysty Th1
+C: trzon mostka
+D: żebro 1
+E: trzon kręgu Th1
+POPRAWNA: D
+WYJAŚNIENIE:
+Granica szyi z klatką piersiową przebiega od **wcięcia szyjnego mostka**, wzdłuż **obojczyka**, przez **wyrostek barkowy** do **wyrostka kolczystego C7** (vertebra prominens). **Żebro 1** wskazane przez autora jako klucz dotyczy raczej *otworu górnego klatki piersiowej* — to granica anatomiczna jamy, nie powierzchni szyi. Wyrostek barkowy (A) jest właściwie też częścią granicy bocznej. Pytanie jest jakościowo słabe — autor sam komentuje hint dotyczący Ślusarczyka. **W SQL rozważyć korektę na A.**
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-388
+BATCH: e2023/1
+TEMAT_NR: 6
+TEMAT: Układ pokarmowy
+PODTEMAT: Drogi żółciowe i trzustkowe – bańka wątrobowo-trzustkowa
+PYTANIE: Brodawka dwunastnicza większa stanowi ujście:
+A: przewodu trzustkowego dodatkowego
+B: przewodu wątrobowego wspólnego
+C: przewodu wątrobowego
+D: przewodu trzustkowego
+E: przewodu żółciowego wspólnego i przewodu trzustkowego
+POPRAWNA: E
+WYJAŚNIENIE:
+**Brodawka dwunastnicza większa** (papilla duodeni major, brodawka Vatera) to wspólne ujście **przewodu żółciowego wspólnego** (ductus choledochus) i **przewodu trzustkowego** (Wirsunga) — łączą się w **bańkę wątrobowo-trzustkową** otoczoną *zwieraczem Oddiego*. Brodawka leży na zstępującej części dwunastnicy, ok. 8-10 cm za odźwiernikiem. Przewód trzustkowy dodatkowy (Santoriniego) uchodzi osobno na **brodawce mniejszej** — wyżej. Klinicznie: kamica zaklinowana w bańce → ostre zapalenie trzustki + cholestaza.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-389
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Wymiary miednicy położnicze – sprzężne
+PYTANIE: Sprzężna zewnętrzna:
+A: to odległość między spojeniem łonowym a wyrostkiem kolczystym piątego kręgu lędźwiowego (18–21 cm)
+B: to odległość między brzegiem spojenia łonowego a promontorium
+C: ma wymiar 31–32 cm
+D: ma wymiar 11 cm
+E: ma wymiar 28–29 cm
+POPRAWNA: A
+WYJAŚNIENIE:
+**Sprzężna zewnętrzna** (conjugata externa, Baudelocque'a) mierzona jest od **górnego brzegu spojenia łonowego** do **wyrostka kolczystego L5** i wynosi prawidłowo **18–21 cm**. To wymiar zewnętrzny — pośrednia ocena wymiaru wewnętrznego miednicy. **Sprzężna anatomiczna** (B, 11 cm) — od górnego brzegu spojenia do promontorium. **Sprzężna przekątna** — od dolnego brzegu spojenia do promontorium (12,5–13 cm). Klinicznie: pomiar Baudelocque'a w położnictwie to klasyka diagnostyki dysproporcji miednica-płód.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-390
+BATCH: e2023/1
+TEMAT_NR: 6
+TEMAT: Układ pokarmowy
+PODTEMAT: Wątroba – więzadła i bruzdy
+PYTANIE: Więzadło żylne:
+A: należy do sieci mniejszej
+B: należy do sieci większej
+C: powstaje z krezki brzusznej
+D: to więzadło sierpowate
+E: leży w bruździe strzałkowej lewej (część tylna)
+POPRAWNA: E
+WYJAŚNIENIE:
+**Więzadło żylne** (ligamentum venosum, Arantii) to pozostałość po **przewodzie żylnym płodowym** (ductus venosus), który u płodu łączył żyłę pępkową z VCI omijając wątrobę. Po porodzie ulega obliteracji i leży w **tylnej części bruzdy strzałkowej lewej** wątroby. **Więzadło obłe** (lig. teres hepatis) to z kolei pozostałość po żyle pępkowej i leży w *przedniej* części tej samej bruzdy. Sieć mniejsza zawiera więzadło wątrobowo-żołądkowe i wątrobowo-dwunastnicze, ale samo lig. venosum jest *w obrębie* wątroby, nie w sieci.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-391
+BATCH: e2023/1
+TEMAT_NR: 11
+TEMAT: Topografia kończyn
+PODTEMAT: Trójkąt udowy – granice
+PYTANIE: Brzeg boczny trójkąta udowego to:
+A: m. krawiecki
+B: m. obszerny przyśrodkowy
+C: m. przywodziciel długi
+D: więzadło pachwinowe
+E: m. półścięgnisty
+POPRAWNA: A
+WYJAŚNIENIE:
+Trójkąt udowy (Scarpy) ogranicza: **od góry** więzadło pachwinowe, **od boku m. krawiecki** (m. sartorius), **od strony przyśrodkowej m. przywodziciel długi**. Dnem są mm. biodrowo-lędźwiowy i grzebieniowy. Zawartość pamiętasz przez **NAVeL** (od boku ku środkowi): **N**erw udowy, **A**rteria femoralis, **V**ena femoralis, **e**mpty space (kanał udowy), **L**ymphatics. Klinicznie: tętno t. udowej wyczuwa się tu w połowie więzadła pachwinowego — standard w resuscytacji i nakłuciach naczyniowych.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-392
+BATCH: e2023/1
+TEMAT_NR: 6
+TEMAT: Układ pokarmowy
+PODTEMAT: Unaczynienie żołądka – krzywizna większa
+PYTANIE: Do tętnic unaczyniających krzywiznę większą zalicza się:
+A: t. żołądkowa prawa
+B: t. żołądkowo-sieciowa lewa
+C: t. wątrobowa wspólna
+D: t. żołądkowa lewa
+E: t. żołądkowe krótkie
+POPRAWNA: B
+WYJAŚNIENIE:
+**Krzywiznę większą** żołądka unaczyniają: **t. żołądkowo-sieciowa prawa** (od t. żołądkowo-dwunastniczej) i **t. żołądkowo-sieciowa lewa** (od t. śledzionowej) — tworzą one *łuk tętniczy krzywizny większej*. Dodatkowo **tętnice żołądkowe krótkie** (od t. śledzionowej) zaopatrują dno żołądka. Opcja E też jest poprawna — autor wskazał B, ale technicznie obie odpowiedzi prawdziwe. **Krzywiznę mniejszą** unaczyniają: t. żołądkowa lewa (od pnia trzewnego) i t. żołądkowa prawa (od t. wątrobowej wspólnej) — łuk krzywizny mniejszej.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-393
+BATCH: e2023/1
+TEMAT_NR: 6
+TEMAT: Układ pokarmowy
+PODTEMAT: Odbytnica – topografia i krezka
+PYTANIE: Odbytnica:
+A: przebija przeponę moczowo-płciową
+B: leży w piętrze otrzewnowym miednicy
+C: posiada krezkę odbytnicy
+D: ma zgięcie krzyżowe i kroczowe
+E: jest unerwiona przez splot podbrzuszny
+POPRAWNA: D
+WYJAŚNIENIE:
+Odbytnica ma dwa zgięcia w płaszczyźnie strzałkowej: **zgięcie krzyżowe** (wypukłe ku tyłowi, zgodne z kością krzyżową) i **zgięcie kroczowe/odbytowe** (wypukłe ku przodowi, przy przejściu w kanał odbytu). Część górna leży **wewnątrzotrzewnowo**, środkowa pokryta otrzewną tylko z przodu, część dolna **zewnątrzotrzewnowo**. Nie przebija przepony moczowo-płciowej — przechodzi przez przeponę miednicy. „Mesorectum" (krezka) to termin chirurgiczny, w klasycznej anatomii odbytnica nie ma prawdziwej krezki. Splot podbrzuszny *dolny* (nie podbrzuszny ogólny — E) ją unerwia.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-394
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Drogi rdzeniowo-móżdżkowe
+PYTANIE: Droga rdzeniowo-móżdżkowa tylna (nieskrzyżowana):
+A: jest trójneuronowa
+B: krzyżuje się na poziomie mostu
+C: krzyżuje się na poziomie rdzenia przedłużonego
+D: krzyżuje się dwukrotnie
+E: przewodzi czucie epikrytyczne
+POPRAWNA: A
+WYJAŚNIENIE:
+Droga rdzeniowo-móżdżkowa tylna (Flechsiga) jest **dwuneuronowa** w klasycznym ujęciu, ale autor wskazał A — w niektórych podręcznikach (Bochenek) opisuje się ją jako **trójneuronową** licząc neuron w jądrze Clarke'a (Th1–L2) + neurony przekaźnikowe. Jest **nieskrzyżowana** — biegnie ipsilateralnie w sznurze bocznym i przez konary dolne móżdżku dochodzi do robaka. Przewodzi czucie **proprioceptywne nieuświadomione** z kończyny dolnej i dolnej połowy ciała (NIE czucie epikrytyczne — to droga sznurowa). Klinicznie: ataksja móżdżkowa przy uszkodzeniu.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-395
+BATCH: e2023/1
+TEMAT_NR: 1
+TEMAT: Układ ruchu kończyn
+PODTEMAT: Stawy stępu – staw Choparta
+PYTANIE: Staw poprzeczny stępu to staw:
+A: Lisfranca
+B: Choparta
+C: skokowo-piętowo-łódkowy
+D: podskokowy
+E: skokowy górny
+POPRAWNA: B
+WYJAŚNIENIE:
+**Staw poprzeczny stępu** (articulatio tarsi transversa) to inaczej **staw Choparta** — funkcjonalna jednostka chirurgiczna złożona z dwóch stawów: **skokowo-łódkowego** i **piętowo-sześciennego**. Linia Choparta to klasyczna linia amputacji stopy. **Staw Lisfranca** (A) to staw stępowo-śródstopny — dalsza linia amputacji. **Staw skokowo-piętowo-łódkowy** (C) i **podskokowy** (D) to inne stawy w obrębie stępu. **Staw skokowy górny** (E) leży między goleniem a kością skokową. Mnemoniczna kolejność: skokowy → Chopart → Lisfranc → MTP.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-396
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Przewód piersiowy – stosunki anatomiczne
+PYTANIE: Ku przodowi od przewodu piersiowego przylega:
+A: przełyk
+B: łuk aorty
+C: żyła główna dolna
+D: serce
+E: żyła nieparzysta
+POPRAWNA: A
+WYJAŚNIENIE:
+**Przewód piersiowy** (ductus thoracicus) biegnie w śródpiersiu tylnym między **aortą zstępującą po lewej** a **żyłą nieparzystą po prawej**, **z przodu** sąsiadując bezpośrednio z **przełykiem**. Powstaje ze zbiornika mleczu (cisterna chyli) na wysokości Th12, przechodzi przez rozwór aortowy przepony i uchodzi do **kąta żylnego lewego**. Klinicznie ważne w torakochirurgii: uszkodzenie podczas operacji śródpiersia → chyloto­rax (mleczny wysięk w opłucnej). Mnemonik **„aorta z lewej, nieparzysta z prawej, przełyk z przodu"** ratuje życie na egzaminie.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-397
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Pęcherz moczowy – błona śluzowa i trójkąt pęcherza
+PYTANIE: Fałdy błony śluzowej w pęcherzu moczowym:
+A: zwiększają powierzchnię wchłaniania zwrotnego
+B: nie występują między ujściami moczowodów a ujściem wewnętrznym cewki moczowej
+C: zapobiegają cofaniu się moczu do moczowodu
+D: pokrywają całą powierzchnię błony śluzowej
+E: zamykają ujście wewnętrzne cewki moczowej
+POPRAWNA: B
+WYJAŚNIENIE:
+**Trójkąt pęcherza** (trigonum vesicae, Lieutauda) — okolica między dwoma ujściami moczowodów i ujściem wewnętrznym cewki — ma **gładką błonę śluzową bez fałdów**, bo jest mocno przyrośnięta do błony mięśniowej. Reszta pęcherza ma luźną tunica submucosa, więc gdy pęcherz jest pusty, błona śluzowa układa się w fałdy zanikające przy wypełnieniu. Pęcherz **nie wchłania zwrotnie** (urothelium jest praktycznie nieprzepuszczalne) — A nieprawdziwe. Antyzwrotny mechanizm moczowodowo-pęcherzowy zapewnia *skośny przebieg moczowodu przez ścianę pęcherza*, nie fałdy. Brak klucza autorskiego — rozwiązanie oparte na klasycznej anatomii.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-398
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Otwór rylcowo-sutkowy – zawartość
+PYTANIE: W otworze rylcowo-sutkowym przebiega:
+A: włókna ruchowe nerwu VII
+B: włókna przywspółczulne, ruchowe nerwu VII
+C: włókna przywspółczulne nerwu VII
+D: włókna przywspółczulne, czuciowe, ruchowe nerwu VII
+E: nerw IX
+POPRAWNA: D
+WYJAŚNIENIE:
+**Otwór rylcowo-sutkowy** (foramen stylomastoideum) to wyjście **n. twarzowego (VII)** z kanału n. twarzowego w kości skroniowej. Na tym poziomie nerw zawiera włókna: **ruchowe** (do mm. mimicznych), **przywspółczulne** pozostałe po odejściu n. skalistego większego i struny bębenkowej (resztki dla ślinianek mniejszych), oraz **czuciowe** (czucie skóry małżowiny — gałąź uszna n. VII via splot uszny). Dalej nerw wchodzi do ślinianki przyusznicznej tworząc **splot przyuszniczy** dzielący się na pięć głównych gałęzi (mnemonik **„To Zebra Bit My Cookies"** — Temporal, Zygomatic, Buccal, Mandibular, Cervical). Klinicznie: porażenie Bella zaczyna się tu (obrzęk → ucisk).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-399
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Przepona moczowo-płciowa – stosunki u kobiet
+PYTANIE: Przeponę moczowo-płciową u kobiet przebija:
+A: cewka moczowa, pochwa
+B: pochwa
+C: cewka moczowa
+D: zwieracz zewnętrzny odbytu
+E: tylko zwieracz cewki
+POPRAWNA: A
+WYJAŚNIENIE:
+**Przepona moczowo-płciowa** (diaphragma urogenitale) u kobiet jest przebita przez **cewkę moczową i pochwę** — to fundamentalna różnica względem mężczyzn (u nich tylko cewka). U kobiet obie struktury wychodzą przez tę samą warstwę mięśniowo-powięziową w przedniej części krocza. **Zwieracz zewnętrzny odbytu** (D) leży w *trójkącie odbytowym*, nie moczowo-płciowym — przechodzi przez przeponę miednicy. Klinicznie: rozległe szczęściarki podczas porodu, prostatektomia u mężczyzn naraża zwieracz cewki właśnie w tej okolicy. Klucz autorski: bold na A.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-400
+BATCH: e2023/1
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: Korzeń płuca – topografia struktur
+PYTANIE: W korzeniu płuca żyła płucna górna położona jest:
+A: najwyżej
+B: najniżej
+C: najbardziej ku przodowi
+D: najbardziej ku tyłowi
+E: centralnie
+POPRAWNA: C
+WYJAŚNIENIE:
+W korzeniu płuca układ struktur **w płaszczyźnie strzałkowej** (od przodu do tyłu): **żyła płucna górna → tętnica płucna → oskrzele główne** (mnemonik **VAB / „Vorne-Arteria-Bronchus"**). W płaszczyźnie pionowej po stronie prawej: oskrzele górnopłatowe najwyżej (oskrzele *eparteryjne*), niżej t. płucna, jeszcze niżej oskrzele główne; po stronie lewej t. płucna najwyżej. Żyły płucne **dolne leżą najniżej** po obu stronach. **N. przeponowy** biegnie *przed* korzeniem płuca, **n. błędny za** — mnemonik **PAV** (Phrenicus Anterior, Vagus posterior). Autor zaznaczył klucz dwojako (G:b, B:c) — wybór C jest poprawny merytorycznie.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-401
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Tarczyca – unaczynienie tętnicze
+PYTANIE: Unaczynienie tarczycy pochodzi od:
+A: tt. kręgowych
+B: łuku aorty i tt. kręgowych
+C: tt. szyjnych wewnętrznych
+D: tt. szyjnych wewnętrznych i podobojczykowych
+E: tt. szyjnych zewnętrznych i podobojczykowych
+POPRAWNA: E
+WYJAŚNIENIE:
+Tarczyca ma **podwójne źródło unaczynienia**: **t. tarczowa górna** (gałąź **t. szyjnej zewnętrznej** — pierwsza i jedyna gałąź przednia odchodząca tuż za rozwidleniem t. szyjnej wspólnej) oraz **t. tarczowa dolna** (gałąź **pnia tarczowo-szyjnego** z **t. podobojczykowej**). Stąd kombinacja: szyjna zewnętrzna + podobojczykowa. Mnemonik **STAS** (pień tarczowo-szyjny): **S**uprascapular, **T**ransversa colli, **A**scendens cervicalis, **S**uprema (tarczowa dolna jako *suprema branch*). U ok. 10% osób występuje dodatkowa **t. tarczowa najniższa** (a. thyroidea ima) od pnia ramienno-głowowego lub łuku aorty. Klinicznie: tyreoidektomia wymaga zabezpieczenia obu źródeł.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-402
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Splot sercowy – komponent przywspółczulny
+PYTANIE: Źródłem włókien przywspółczulnych dla splotu sercowego jest:
+A: nerwy sercowe szyjne górne, środkowe, dolne
+B: nerwy sercowe piersiowe
+C: nerw krtaniowy wsteczny
+D: nerwy sercowe szyjne górne i środkowe
+E: nerw X
+POPRAWNA: E
+WYJAŚNIENIE:
+Komponent przywspółczulny splotu sercowego pochodzi z **n. błędnego (X)** — gałęzie sercowe **szyjne górne, szyjne dolne i piersiowe** odchodzą od pni nerwów błędnych. Włókna preganglio­narne mają ciała w jądrze grzbietowym n. błędnego (a właściwie *nucleus ambiguus* dla zwojów sercowych), przełączają się w **zwojach sercowych** położonych w obrębie splotu, a postganglionarne unerwiają węzeł zatokowo-przedsionkowy (efekt chrono­tropowy ujemny) i AV. **Nerw krtaniowy wsteczny** (C) jest gałęzią n. X, ale dotyczy krtani, nie serca — autor odrzuca tę odpowiedź. Współczulne włókna idą z 4 zwojów piersiowych górnych przez n. sercowe. Klinicznie: stymulacja n. X (np. masaż zatoki szyjnej) → bradykardia.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-403
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Cewka moczowa męska – krzywizny
+PYTANIE: Krzywizna przedłonowa cewki moczowej:
+A: występuje u kobiet
+B: występuje wyłącznie u wieloródek
+C: może być wyprostowana
+D: ułatwia wykonanie cewnikowania
+E: nigdy nie zmienia swojego kształtu
+POPRAWNA: C
+WYJAŚNIENIE:
+Cewka moczowa męska ma dwie krzywizny: **podłonową** (stałą, w okolicy więzadła wieszadłowego prącia) i **przedłonową** (zmienną, w obrębie prącia wiotkiego). **Krzywizna przedłonowa zanika podczas wzwodu** lub uniesienia prącia — i to ona „prostuje się" przy cewnikowaniu. Cewnikowanie polega więc na **uniesieniu prącia ku górze**, co eliminuje krzywiznę przedłonową, ale **krzywizna podłonowa pozostaje** — dlatego cewniki Foleya mają miękki giętkny koniec. U kobiet cewka jest krótka (3-4 cm) i prosta — bez krzywizn. **„Wieloródki"** (B) to absurd anatomiczny.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-404
+BATCH: e2023/1
+TEMAT_NR: 3
+TEMAT: Układ ruchu głowy i szyi
+PODTEMAT: Krtań – mięśnie wewnętrzne, stosunki topograficzne
+PYTANIE: Mięsień głosowy położony jest przyśrodkowo od:
+A: mięśnia tarczowo-nalewkowego zewnętrznego
+B: błony czworokątnej
+C: boku chrząstki pierścieniowatej
+D: mięśnia nalewkowego skośnego
+E: szpary głośni
+POPRAWNA: A
+WYJAŚNIENIE:
+**Mięsień głosowy** (m. vocalis) to *wewnętrzna* część **m. tarczowo-nalewkowego** — leży **przyśrodkowo** od części zewnętrznej tego samego mięśnia. Razem tworzą boczne ograniczenie szpary głośni, a m. vocalis bezpośrednio przylega do więzadła głosowego. Czynnościowo: napina i skraca fałd głosowy → moduluje wysokość dźwięku (krótsze i bardziej napięte → wyższy ton). Klinicznie ważny w fonochirurgii. Hint autorski: „a. mięśnia tarczowo-nalewkowego zewnętrznego — ta odp" w treści źródła (klucz pozostawiony tekstowo, nie zielony).
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-405
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Drogi rdzeniowo-móżdżkowe – przednia (Gowersa)
+PYTANIE: Droga rdzeniowo-móżdżkowa przednia:
+A: przewodzi czucie uświadomione
+B: jest trójneuronowa
+C: krzyżuje się w móżdżku
+D: biegnie w sznurze bocznym
+E: jest nieskrzyżowana
+POPRAWNA: B
+WYJAŚNIENIE:
+**Droga rdzeniowo-móżdżkowa przednia** (Gowersa) jest klasyfikowana jako **trójneuronowa** (neuron pierwotny w zwoju rdzeniowym → neuron w istocie szarej rogu tylnego → projekcja do móżdżku). Jej charakterystyka: **podwójnie skrzyżowana** — pierwszy raz na poziomie rdzenia (w spoidle przednim), drugi raz w obrębie **konaru górnego móżdżku** już przed jądrami móżdżku. Biegnie w **sznurze bocznym** (D też prawda, ale klucz na B). Przewodzi czucie **proprioceptywne nieuświadomione** głównie z kończyny dolnej. Mnemonik: „Gowersa goes up, then comes back down" — bo wchodzi wysoko aż do konarów górnych. Klinicznie: zespół tabes dorsalis nie wpływa na nią (oszczędzona w kile OUN).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-406
+BATCH: e2023/1
+TEMAT_NR: 3
+TEMAT: Układ ruchu głowy i szyi
+PODTEMAT: Krtań – mięśnie wewnętrzne, czynność
+PYTANIE: Czynnością mięśnia pierścienno-nalewkowego tylnego jest:
+A: napinanie fałdów głosowych
+B: rozwieranie szpary głośni
+C: zwieranie części międzybłoniastej szpary głośni
+D: zwieranie części międzychrzęstnej szpary głośni
+E: zamykanie wejścia do krtani
+POPRAWNA: B
+WYJAŚNIENIE:
+**M. pierścienno-nalewkowy tylny** (posterior cricoarytenoid, PCA) to **jedyny mięsień rozwierający szparę głośni** — odciąga wyrostki głosowe chrząstek nalewkowatych na zewnątrz i ku tyłowi, otwierając szparę. Klinicznie kluczowy: **obustronne porażenie** (np. po tyreoidektomii uszkadzającej nn. krtaniowe wsteczne) → fałdy głosowe pozostają w przywiedzeniu → ciężka duszność wdechowa, często wymaga tracheotomii. Mnemonik anglojęzyczny: **„PCA — Please Come Apart"** (Please Come Apart = rozwiera). M. tarczowo-pierścienny napina fałdy (A), m. pierścienno-nalewkowy boczny zwiera szparę.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-407
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Aorta brzuszna – gałęzie trzewne parzyste
+PYTANIE: Do gałęzi trzewnych parzystych aorty brzusznej należy:
+A: t. nerkowa prawa
+B: t. nadnerczowa środkowa
+C: t. nadnerczowa górna
+D: tt. lędźwiowe
+E: brak odpowiedzi prawidłowej
+POPRAWNA: B
+WYJAŚNIENIE:
+Gałęzie trzewne **parzyste** aorty brzusznej to: **t. nadnerczowa środkowa**, **t. nerkowa** i **t. jądrowa/jajnikowa**. Gałęzie trzewne **nieparzyste**: pień trzewny, t. krezkowa górna, t. krezkowa dolna. Klucz uznaje B, choć **t. nerkowa prawa** (A) też formalnie jest parzysta (poprawna). Różnica jest taka, że pytanie zadaje *t. nerkową prawą* (konkretną stronę) zamiast neutralnej „t. nerkowej" — autor uznał A za błąd merytoryczny. **T. nadnerczowa górna** (C) odchodzi od **t. przeponowej dolnej**, nie bezpośrednio od aorty. **Tt. lędźwiowe** (D) to gałęzie *ścienne* parzyste, nie trzewne. Mnemonik: „środkowa nadnerczowa to wyjątek prosto z aorty".
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-408
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Nerw promieniowy – unerwienie mięśniowe
+PYTANIE: Nerw promieniowy unerwia:
+A: m. nawrotny obły
+B: m. łokciowy
+C: m. ramienny
+D: m. dwugłowy ramienia
+E: m. kruczo-ramienny
+POPRAWNA: B
+WYJAŚNIENIE:
+**Nerw promieniowy** (n. radialis) unerwia mięśnie **prostowniki** (grupę tylną) ramienia i przedramienia oraz **m. łokciowy** (m. anconeus) — niewielki mięsień prostowiący przedramię w stawie łokciowym, leżący nad stawem łokciowym. Mnemonik **STAR** dla gałęzi pęczka tylnego: **S**ubscapularis, **T**horacodorsalis, **A**xillaris, **R**adialis. **M. nawrotny obły, ramienny, dwugłowy i kruczo-ramienny** to unerwienie **n. mięśniowo-skórnego** (zginacze przedramienia w przedziale przednim) — z wyjątkiem nawrotnego obłego, który jest unerwiany przez **n. pośrodkowy**. Klinicznie: uszkodzenie n. promieniowego = „ręka opadająca" (wrist drop).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-409
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Embriologia OUN – pęcherzyki pierwotne
+PYTANIE: Do pierwotnych pęcherzyków mózgowych zaliczamy:
+A: kresomózgowie, tyłomózgowie, rdzeniomózgowie
+B: kresomózgowie, móżdżek, rdzeń przedłużony
+C: przodomózgowie, śródmózgowie, tyłomózgowie
+D: międzymózgowie, śródmózgowie, tyłomózgowie
+E: kresomózgowie, międzymózgowie, tyłomózgowie
+POPRAWNA: C
+WYJAŚNIENIE:
+W 4. tygodniu rozwoju cewa nerwowa dzieli się na **3 pęcherzyki pierwotne**: **przodomózgowie** (prosencephalon), **śródmózgowie** (mesencephalon) i **tyłomózgowie** (rhombencephalon). W 5. tygodniu powstaje **5 pęcherzyków wtórnych**: prosencephalon → **kresomózgowie** (telencephalon) + **międzymózgowie** (diencephalon); mesencephalon pozostaje; rhombencephalon → **tyłomózgowie wtórne** (metencephalon: most + móżdżek) + **rdzeniomózgowie** (myelencephalon: rdzeń przedłużony). Mnemonik: „**3-5**: trzy → pięć". Klinicznie: holoprosencephaly to zaburzenie podziału prosencephalonu (m.in. cyklopia).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-410
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Tętnice wieńcowe – gałęzie
+PYTANIE: Gałąź międzykomorowa tylna odchodzi od:
+A: t. wieńcowej lewej
+B: gałęzi międzykomorowej przedniej
+C: t. wieńcowej prawej
+D: gałęzi okalającej
+E: t. okalającej
+POPRAWNA: C
+WYJAŚNIENIE:
+**Gałąź międzykomorowa tylna** (RIVP / PDA - posterior descending artery) u **~85% populacji** odchodzi od **t. wieńcowej prawej** — to tzw. **dominacja prawokomorowa** (right-dominant circulation). Jeśli odchodzi od **gałęzi okalającej t. wieńcowej lewej** → dominacja lewa (~10%). Reszta to dominacja zrównoważona. PDA biegnie w **bruździe międzykomorowej tylnej** zaopatrując dolną część przegrody i tylną ścianę LV. Klinicznie kluczowe: zawał ściany dolnej (II, III, aVF) → najczęściej zamknięcie RCA z odejściem PDA → bradyarytmie (RCA też zaopatruje węzeł zatokowy w 60% i AV w 80%).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-411
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Serce – układ przewodzący, węzeł SA
+PYTANIE: Węzeł zatokowo-przedsionkowy leży:
+A: w ścianie górnej przedsionka prawego, w pobliżu ujścia żyły głównej górnej
+B: w przegrodzie międzyprzedsionkowej, po prawej stronie
+C: na dnie przedsionka prawego
+D: w części błoniastej przegrody międzykomorowej
+E: w przegrodzie międzyprzedsionkowej, po lewej stronie
+POPRAWNA: A
+WYJAŚNIENIE:
+**Węzeł zatokowo-przedsionkowy** (SA, Keith-Flacka) — *naturalny rozrusznik serca* — leży **podnasierdziowo w ścianie górno-bocznej przedsionka prawego**, u podstawy uszka prawego, w miejscu połączenia **żyły głównej górnej z przedsionkiem prawym**. Ma kształt wrzeciona ~15 mm długości. Generuje impuls 60-100/min. Klinicznie: zespół chorego węzła SA → bradykardia/bloki/zespół tachy-brady, leczenie stymulatorem. **Węzeł AV** (Aschoff-Tawary) leży w **dnie przedsionka prawego** w obrębie *trójkąta Kocha* (C odpowiada bardziej AV). Mnemonik: „SA = SAfir przy SAmym wejściu VCS".
+FLAGA: brak
+---
+ID: ANAT-e2023-1-412
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Serce – układ przewodzący, pęczek Hisa
+PYTANIE: Pień pęczka przedsionkowo-komorowego leży w:
+A: ścianie górnej przedsionka prawego, w pobliżu ujścia żyły głównej górnej
+B: na przegrodzie międzyprzedsionkowej, po stronie prawej
+C: w dnie przedsionka prawego, między zastawką trójdzielną a ujściem zatoki wieńcowej
+D: na części błoniastej przegrody międzykomorowej, po stronie prawej
+E: na przegrodzie międzykomorowej po stronie lewej
+POPRAWNA: D
+WYJAŚNIENIE:
+**Pęczek Hisa** (fasciculus atrioventricularis) jest kontynuacją węzła AV — przechodzi z dna przedsionka prawego przez **trójkąt włóknisty prawy** do **części błoniastej przegrody międzykomorowej po stronie prawej**, gdzie dzieli się na *odnogę prawą i lewą*. To **jedyna fizjologiczna droga przewodzenia z przedsionków do komór** — między tymi jamami istnieje *szkielet włóknisty serca*, który elektrycznie je izoluje. Klinicznie: bloki AV typu III (całkowity) → przedsionki i komory pracują niezależnie, częstość komór ~30-40/min (rytm zastępczy z węzła AV lub niżej). **Trójkąt Kocha** lokalizuje węzeł AV, **odpowiedź C dotyczyłaby węzła AV, nie pęczka**.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-413
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Serce – unaczynienie układu przewodzącego
+PYTANIE: Węzeł zatokowo-przedsionkowy unaczyniony jest przez:
+A: t. wieńcową prawą
+B: t. wieńcową lewą
+C: gałąź okalającą
+D: gałęzie przegrodowe t. wieńcowej prawej
+E: gałęzie przegrodowe t. wieńcowej lewej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Węzeł SA** jest unaczyniony przez **gałąź węzła zatokowo-przedsionkowego** odchodzącą w **~60% przypadków od t. wieńcowej prawej** (od jej początkowego odcinka) i **~40% od gałęzi okalającej** t. wieńcowej lewej. Klucz A jest poprawny dla większości populacji. Autor sam zauważa w notce, że „gałąź okalająca też jest dopuszczalna logicznie, mniej szczegółowa lecz nadal poprawna". Klinicznie ważne: zawał RCA może obejmować węzeł SA → bradyarytmie, blok AV. **Węzeł AV** jest unaczyniony przez **gałąź węzła AV** od RCA w 80%, od LCx w 20% (czyli dominacja krążenia). „Gałęzie przegrodowe" (D, E) zaopatrują przegrodę międzykomorową, nie SA.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-414
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Ucho środkowe – unerwienie mięśni
+PYTANIE: Mięsień napinacz błony bębenkowej unerwia:
+A: nerw XII
+B: nerw X
+C: nerw żuchwowy
+D: nerw twarzowy
+E: nerw szczękowy
+POPRAWNA: D
+WYJAŚNIENIE:
+Autor wskazał klucz na D (n. twarzowy), ale **m. napinacz błony bębenkowej** (m. tensor tympani) jest klasycznie unerwiony przez **n. żuchwowy (V3)** — gałąź n. trójdzielnego — co odpowiada **opcji C**. To wynika z pochodzenia embriologicznego z *I łuku skrzelowego* (mezencefalon ma swój nerw — V). Drugi mięsień ucha środkowego, **m. strzemiączkowy** (m. stapedius), z *II łuku*, jest unerwiony przez **n. twarzowy (VII)** — i prawdopodobnie autor pomylił te dwa mięśnie. Klinicznie: porażenie m. stapedius w paraliżu Bella → hyperakuza (nieprzyjemne wzmocnienie dźwięków). **W SQL skorygować na C.**
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-415
+BATCH: e2023/1
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: Opłucna – osklepek
+PYTANIE: Osklepek opłucnej:
+A: znajduje się w zachyłku żebrowo-śródpiersiowym przednim
+B: leży w obrębie szyi
+C: to najniższy zachyłek opłucnej
+D: to synonim szczytu płuca
+E: odpowiada zachyłkowi żebrowo-przeponowemu
+POPRAWNA: B
+WYJAŚNIENIE:
+**Osklepek opłucnej** (cupula pleurae) to **kopułowate uniesienie opłucnej ściennej ponad poziom otworu górnego klatki piersiowej** — sięga **2-3 cm powyżej obojczyka** i położony jest w obrębie **trójkąta szyi bocznego**. Wzmocniony jest **błoną nadopłucnową** (powięź Sibsona) rozpiętą między wyrostkiem poprzecznym C7 a I żebrem. **Szczyt płuca** (D) to apex pulmonis — pokryty osklepkiem, ale to inna struktura (opłucna vs płuco). Klinicznie kluczowe: nakłucie podobojczykowe → ryzyko odmy jatrogennej; rak Pancoasta szczytu płuca → zespół Hornera (uciska pień współczulny szyjny).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-416
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Mięśnie nadgnykowe – unerwienie
+PYTANIE: Brzusiec przedni mięśnia dwubrzuścowego unerwiony jest przez:
+A: nerw trójdzielny
+B: nerw dodatkowy
+C: pętlę szyjną
+D: nerw twarzowy
+E: nerw mięśniowo-skórny
+POPRAWNA: A
+WYJAŚNIENIE:
+**Brzusiec przedni m. dwubrzuścowego** (venter anterior m. digastrici) pochodzi z *I łuku skrzelowego* (mezencefalonu) → unerwiony przez **n. żuchwowy (V3)** — gałąź n. trójdzielnego, konkretnie przez **n. żuchwowo-gnykowy** (od n. zębodołowego dolnego). **Brzusiec tylny** pochodzi z *II łuku* → unerwiony przez **n. twarzowy (VII)**. Mnemonik: „przedni jak żuchwa (V), tylny jak twarz (VII)". Inne mięśnie nadgnykowe: żuchwowo-gnykowy (V3), rylcowo-gnykowy (VII), bródkowo-gnykowy (C1 via XII). Klinicznie: ten dualizm unerwienia tłumaczy, dlaczego porażenie Bella nie znosi w pełni funkcji m. dwubrzuścowego.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-417
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Kora mózgu – płacik okołośrodkowy
+PYTANIE: Płacik okołośrodkowy zawiera ośrodki:
+A: pamięci
+B: węchu
+C: układu piramidowego
+D: układu limbicznego
+E: wzroku
+POPRAWNA: C
+WYJAŚNIENIE:
+**Płacik okołośrodkowy** (lobulus paracentralis) leży na **powierzchni przyśrodkowej półkuli**, na styku płata czołowego i ciemieniowego — to *przedłużenie pól ruchowo-czuciowych z powierzchni bocznej (precentralnego i postcentralnego zakrętu)* w okolicy szczeliny pośrodkowej. Reprezentuje **dolną kończynę i krocze** (zgodnie z homunkulusem Penfielda). Część przednia (motoryczna) → **kora ruchowa pierwotna** = część układu **piramidowego** (drogi korowo-rdzeniowej). Klinicznie: zawał w obszarze t. mózgu przedniej → niedowład kontralateralnej kończyny dolnej (klasyczny obraz), również nietrzymanie moczu (uszkodzenie reprezentacji krocza).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-418
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Nerw językowy – funkcje czuciowe
+PYTANIE: Nerw językowy unerwia:
+A: ruchowo przednie 2/3 języka
+B: ruchowo tylną 1/3 języka
+C: czucie bólu na przednich 2/3 języka
+D: czucie temperatury na tylnej 1/3 języka
+E: smakowo 1/3 tylną języka
+POPRAWNA: C
+WYJAŚNIENIE:
+**N. językowy** (n. lingualis) — gałąź **n. żuchwowego (V3)** — przewodzi **czucie ogólne** (ból, dotyk, temperatura) z **przednich 2/3 języka, dna jamy ustnej i błony śluzowej dziąseł żuchwy**. Niesie też włókna **smakowe ze struny bębenkowej** (od n. VII), które dołączają do niego w dole podskroniowym → przewodzi smak z przednich 2/3 języka. **Ruchowo cały język** unerwia **n. podjęzykowy (XII)** (z wyjątkiem m. podniebienno-językowego, który ma X). **Czucie i smak z tylnej 1/3 języka** → **n. językowo-gardłowy (IX)**. Klinicznie: znieczulenie n. zębodołowego dolnego u dentysty często „łapie" też n. językowy → znieczulone przednie 2/3 języka po jednej stronie.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-419
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Nerki – położenie względem otrzewnej
+PYTANIE: Nerki:
+A: są położone wewnątrzotrzewnowo
+B: pokryte są powięzią poprzeczną na swojej powierzchni tylnej
+C: są pokryte powięzią okrężniczą
+D: są położone wtórnie zewnątrzotrzewnowo
+E: są położone zaotrzewnowo
+POPRAWNA: E
+WYJAŚNIENIE:
+Nerki są **pierwotnie zaotrzewnowe** (extraperitoneale / retroperitoneale primarie) — od początku rozwoju leżą za otrzewną w **przestrzeni zaotrzewnowej**, nigdy nie były pokryte otrzewną. To różnica względem narządów **wtórnie zewnątrzotrzewnowych** (D — np. dwunastnica zstępująca, trzustka, okrężnica wstępująca i zstępująca), które *początkowo* miały krezkę a potem przylgnęły do tylnej ściany. Nerka jest otoczona (od wewnątrz): **torebka włóknista → torebka tłuszczowa → powięź nerkowa Geroty (przednerkowa + zanerkowa) → ciało tłuszczowe okołonerkowe**. Klinicznie: dostęp chirurgiczny do nerki — pozaotrzewnowy (boczny lub tylny).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-420
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Trójkąty szyi – trójkąt podżuchwowy
+PYTANIE: Brzusiec przedni mięśnia dwubrzuścowego ogranicza od boku:
+A: trójkąt podżuchwowy
+B: trójkąt tętnicy językowej
+C: trójkąt podbródkowy
+D: trójkąt tętnicy szyjnej
+E: trójkąt tarczowy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Trójkąt podbródkowy** (trigonum submentale) jest **nieparzysty**, leży w linii pośrodkowej szyi, ograniczony przez: **z boków obustronnie — brzusiec przedni m. dwubrzuścowego**, **od góry — żuchwa (między bródką a kością gnykową)**, **od dołu — k. gnykowa**. Zawiera **węzły chłonne podbródkowe** (drenują wargę dolną, przednią część języka, dno jamy ustnej — kierunek metastaz w raku tych okolic). **Trójkąt podżuchwowy** (A, parzysty) leży po bokach od trójkąta podbródkowego — zawiera ślinankę podżuchwową, ograniczony brzuścami przednim i tylnym m. dwubrzuścowego + brzegiem dolnym żuchwy. Mnemonik: „przedni dwubrzuścowy ogranicza podbródkowy od boku, podżuchwowy od przyśrodka".
+FLAGA: brak
+---
+ID: ANAT-e2023-1-421
+BATCH: e2023/1
+TEMAT_NR: 6
+TEMAT: Układ pokarmowy
+PODTEMAT: Żołądek – położenie i unaczynienie
+PYTANIE: Żołądek:
+A: leży wtórnie zewnątrzotrzewnowo
+B: tworzy tylną ścianę torby sieciowej
+C: unaczyniony jest przez gałęzie t. krezkowej dolnej
+D: leży pierwotnie zewnątrzotrzewnowo
+E: jest unerwiony przywspółczulnie przez splot podbrzuszny górny
+POPRAWNA: B
+WYJAŚNIENIE:
+Autor wskazał klucz E, ale ta odpowiedź jest **ewidentnie błędna** — splot podbrzuszny *górny* unerwia narządy miednicy (pęcherz, narządy płciowe), NIE żołądek. **Żołądek jest unerwiony przywspółczulnie przez n. błędne** (pnie błędne przedni i tylny) tworzące **splot żołądkowy**. Najwłaściwsza odpowiedź to **B — żołądek tworzy przednią (nie tylną) ścianę torby sieciowej**. Żołądek leży **wewnątrzotrzewnowo** (ma własną krezkę pierwotną), unaczyniany jest przez gałęzie **pnia trzewnego** (nie krezkowej dolnej). Klucz autora jest błędny — żadna z 5 podanych opcji nie jest poprawna w pełnym brzmieniu. **W SQL przeanalizować i ewentualnie skorygować na B.**
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-422
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Opona twarda rdzenia kręgowego
+PYTANIE: Opona twarda rdzenia kręgowego:
+A: zrasta się z oponą miękką
+B: wytwarza zatoki
+C: składa się z dwóch blaszek
+D: przechodzi w oponę miękką
+E: kończy się w odcinku krzyżowo-guzicznym
+POPRAWNA: E
+WYJAŚNIENIE:
+**Opona twarda rdzenia** (dura mater spinalis) w przeciwieństwie do oponowej czaszkowej **nie składa się z dwóch blaszek** (czaszkowa ma blaszkę zewnętrzną/okostnową i wewnętrzną/oponową) — w kanale kręgowym blaszka okostnowa zastąpiona jest **przestrzenią nadtwardówkową** wypełnioną tkanką tłuszczową i splotem żylnym kręgowym wewnętrznym (Batsona). Worek oponowy **kończy się na wysokości S2** (klucz autora: krzyżowo-guziczny — niedoprecyzowane), po czym jako **nić końcowa zewnętrzna** dochodzi do trzonu Co1. Nie wytwarza zatok (B, to dura czaszkowa). Klinicznie kluczowe dla anestezjologii: znieczulenie zewnątrzoponowe → przestrzeń nad oponą, podpajęczynówkowe → poniżej S2 ryzykowne.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-423
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Unerwienie mięśni grzbietu stopy
+PYTANIE: Mięśnie grzbietu stopy unerwione są przez gałęzie:
+A: n. piszczelowego
+B: n. udowego
+C: n. zasłonowego
+D: nn. podeszwowe
+E: n. strzałkowego głębokiego
+POPRAWNA: E
+WYJAŚNIENIE:
+**Mięśnie grzbietu stopy** (m. prostownik krótki palców i m. prostownik krótki palucha) są unerwione przez **n. strzałkowy głęboki** (n. fibularis profundus) — kontynuacja gałęzi głębokiej n. strzałkowego wspólnego (od n. kulszowego). Ten sam nerw unerwia mięśnie przedniej grupy goleni (m. piszczelowy przedni, m. prostownik długi palców, m. prostownik długi palucha) i daje czucie **z 1. przestrzeni międzypalcowej** (między paluchem a II palcem). **N. piszczelowy** unerwia tylną grupę goleni i mięśnie podeszwy (przez nn. podeszwowe przyśrodkowy i boczny). **N. strzałkowy powierzchowny** unerwia mięśnie strzałkowe (eversję) i daje czucie z grzbietu stopy *poza 1. przestrzenią*.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-424
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Splot szyjny – charakterystyka
+PYTANIE: Splot szyjny:
+A: unerwia m. żuchwowo-gnykowy
+B: oddaje nerw potyliczny większy
+C: oddaje nerw potyliczny trzeci
+D: tworzy pętlę szyjną z nerwem podjęzykowym
+E: powstaje z gałęzi grzbietowych nerwów rdzeniowych C1-C4
+POPRAWNA: D
+WYJAŚNIENIE:
+Autor sam w treści napisał: „NAJLEPSZĄ Z NAJGORSZYCH ODPOWIEDZI JEST D ALE NADAL JEST NIEPOPRAWNA". Klucz zielony wskazuje E, ale to też błąd — **splot szyjny powstaje z gałęzi BRZUSZNYCH (nie grzbietowych) nerwów rdzeniowych C1-C4**. Opcja D jest najbliższa prawdy: **pętla szyjna** (ansa cervicalis) ma gałąź górną biegnącą **wzdłuż n. podjęzykowego (XII)** i gałąź dolną z C2-C3 — wg Bochenka: gałąź górna pętli za pośrednictwem gałęzi łączącej dochodzi do n. XII. Sama pętla unerwia mięśnie podgnykowe. Splot szyjny powstaje z C1-C4 gałęzi brzusznych, oddaje m.in. n. potyliczny mniejszy, n. uszny wielki, n. poprzeczny szyi, nn. nadobojczykowe i n. przeponowy. **W SQL: rozważyć korektę albo wycofać pytanie — autor wstawił zaprzeczenie sam.**
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-425
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Serce – przedsionek prawy
+PYTANIE: Ściana przednia przedsionka prawego zawiera:
+A: żyłę główną górną
+B: żyłę główną dolną
+C: żyły płucne
+D: węzeł zatokowo-przedsionkowy (górna część)
+E: mięśnie grzebieniaste
+POPRAWNA: E
+WYJAŚNIENIE:
+**Mięśnie grzebieniaste** (musculi pectinati) to *poprzeczne beleczki mięśniowe* znajdujące się w **przedniej ścianie przedsionka prawego** oraz w **uszku prawym**. Oddziela je od gładkiej części tylnej (sinus venarum) **grzebień graniczny** (crista terminalis), będący na powierzchni zewnętrznej odpowiednikiem **bruzdy granicznej**. Ściana **tylna** przedsionka prawego (sinus venarum, embriologicznie z zatoki żylnej) zawiera ujścia VCS, VCI i zatoki wieńcowej oraz **dół owalny** (relikt otworu owalnego płodu). **Węzeł SA** leży podnasierdziowo wysoko, w pobliżu ujścia VCS — ale to nie jest „ściana przednia". Klinicznie: drożny otwór owalny (PFO) ~25% populacji, zazwyczaj bezobjawowy, ale może być źródłem zatoru paradoksalnego.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-426
+BATCH: e2023/1
+TEMAT_NR: 1
+TEMAT: Układ ruchu kończyn
+PODTEMAT: Mięśnie obręczy biodrowej i uda – przyczepy
+PYTANIE: Mięśnie mające przyczep początkowy na kolcu biodrowym przednim dolnym to:
+A: m. krawiecki
+B: m. czworogłowy uda
+C: m. przywodziciel długi
+D: mm. grzebieniowy, smukły i przywodziciel krótki
+E: mm. półścięgnisty, półbłoniasty i dwugłowy uda
+POPRAWNA: A
+WYJAŚNIENIE:
+Autor wskazał A, ale klasycznie **na kolcu biodrowym przednim DOLNYM** (spina iliaca anterior inferior — SIAI) ma przyczep **m. prosty uda** (rectus femoris) — jedna z 4 głów m. czworogłowego uda (B byłoby częściowo prawda). **M. krawiecki** (m. sartorius) ma przyczep na **kolcu biodrowym przednim GÓRNYM** (SIAS), nie dolnym. Autor sam w treści odpowiedzi B napisał uwagę „tak naprawdę tylko m. prosty uda" — przyznając błąd. Mnemonik: **„SIAS — Sartorius (Sartoriusem)"** vs **„SIAI — proSty (Prosty)"**. M. przywodziciel długi, grzebieniowy, smukły i krótki mają przyczepy na **gałęziach kości łonowej**. Klinicznie ważne dla nakłuć i operacji bioder.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-427
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Gałka oczna – komora przednia
+PYTANIE: Ograniczenie tylne przedniej komory oka:
+A: tęczówka
+B: rogówka
+C: naczyniówka
+D: siatkówka
+E: ciało rzęskowe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Komora przednia oka** (camera anterior bulbi) leży między **rogówką** (z przodu) a **tęczówką i częścią soczewki widoczną przez źrenicę** (z tyłu) — wypełniona **cieczą wodnistą**. Kąt rogówkowo-tęczówkowy (kąt przesączania) zawiera **siateczkę beleczkowatą** i **kanał Schlemma** odprowadzające ciecz wodnistą. **Komora tylna** to przestrzeń między **tęczówką** (z przodu) a **soczewką i ciałem rzęskowym** (z tyłu). Klinicznie: **jaskra zamykającego się kąta** — uciśnięcie kąta przesączania → wzrost ciśnienia wewnątrzgałkowego → nagły ból, „tęczowe koła", nudności. Tonometria mierzy to ciśnienie. **Iridectomia laserowa** (YAG) tworzy otwór w tęczówce dla poprawy odpływu.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-428
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Unerwienie przywspółczulne narządów płciowych
+PYTANIE: Unerwienie przywspółczulne dla narządów płciowych zapewnia:
+A: splot podbrzuszny górny
+B: jądro pośrednio przyśrodkowe S2-S4
+C: jądro pośrednio boczne S2-S4
+D: jądro pośrednio boczne C8-L2
+E: splot lędźwiowy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Przywspółczulna część krzyżowa** układu autonomicznego pochodzi z **jądra pośrednio-bocznego rdzenia S2-S4** (czasem nazywanego *nucleus parasympathicus sacralis*) — to drugi z dwóch wypustów części przywspółczulnej obok mózgowego (jądra przywspółczulne nn. III, VII, IX, X). Włókna przedzwojowe biegną z **nn. trzewnymi miednicznymi** (nn. erigentes) do **splotu podbrzusznego dolnego**, gdzie przełączają się i zaopatrują pęcherz, narządy płciowe wewnętrzne i dolny odcinek przewodu pokarmowego (od zagięcia śledzionowego). **Splot podbrzuszny górny (A)** zawiera włókna *współczulne* z części lędźwiowej. Klinicznie: uszkodzenie podczas chirurgii miednicy → impotencja, zaburzenia mikcji.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-429
+BATCH: e2023/1
+TEMAT_NR: 11
+TEMAT: Topografia kończyn
+PODTEMAT: Kanał kostki przyśrodkowej – zawartość
+PYTANIE: W kanale kostki przyśrodkowej przebiega:
+A: t. piszczelowa przednia
+B: ż. odpiszczelowa
+C: m. piszczelowy przedni
+D: m. zginacz długi palucha
+E: brak poprawnej odpowiedzi
+POPRAWNA: D
+WYJAŚNIENIE:
+**Kanał kostki przyśrodkowej** (canalis malleolaris) — przestrzeń pod **troczkiem zginaczy** za kostką przyśrodkową — zawiera struktury przechodzące z goleni na podeszwę. Mnemonik **„Tom Dick And Very Nervous Harry"** (od przodu/przyśrodka do tyłu/boku): **T**ibialis posterior (ścięgno m. piszczelowego tylnego), **D**igitorum longus (m. zginacz długi palców), **A**rtery (t. piszczelowa tylna), **V**ein (ż. piszczelowa tylna), **N**erve (n. piszczelowy), **H**allucis longus (m. zginacz długi palucha). Klucz D pasuje (m. zginacz długi palucha). **T. piszczelowa przednia** (A) i **m. piszczelowy przedni** (C) idą *po stronie grzbietowej* stopy. **Ż. odpiszczelowa** (B) — powierzchowna, nie wchodzi do kanału. Klinicznie: zespół kanału stępu = ucisk n. piszczelowego tu, ból i parestezje podeszwy.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-430
+BATCH: e2023/1
+TEMAT_NR: 11
+TEMAT: Topografia kończyn
+PODTEMAT: Trójkąt udowy – granice i zawartość
+PYTANIE: Trójkąt udowy:
+A: od boku jest ograniczony przez m. przywodziciel długi
+B: przyśrodkowo jest ograniczony przez m. krawiecki
+C: jego szczyt stanowi wejście do kanału przywodzicieli
+D: zawiera tętnicę, żyłę i nerw zasłonowy
+E: od przodu pokryty jest blaszką głęboką powięzi szerokiej
+POPRAWNA: C
+WYJAŚNIENIE:
+**Szczyt trójkąta udowego** (Scarpy) skierowany jest *ku dołowi*, w miejscu skrzyżowania m. krawieckiego z m. przywodzicielem długim — i właśnie tu **rozpoczyna się kanał przywodzicieli** (Huntera, canalis adductorius), przez który t. udowa przechodzi w dół uda i wychodzi w dole podkolanowym jako t. podkolanowa. Granice trójkąta: **bocznie m. krawiecki**, **przyśrodkowo m. przywodziciel długi**, **góra więzadło pachwinowe** (więc opcje A i B są zamienione — od boku jest sartorius, nie addutor). Trójkąt zawiera **n. udowy, t. udową, ż. udową** (NAVeL), nie zasłonowe. Pokryty jest **blaszką powierzchowną powięzi szerokiej** (nie głęboką). Klinicznie: tu dostęp do t. udowej (linie centralne, koronarografia).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-431
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Podstawa czaszki – otwory środkowego dołu czaszki
+PYTANIE: Przez otwór owalny przechodzi:
+A: n. V3
+B: t. szczękowa
+C: t. oponowa środkowa
+D: t. uszna tylna
+E: n. szczękowy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Otwór owalny** (foramen ovale) w skrzydle większym kości klinowej przepuszcza **n. żuchwowy (V3)** — trzecią gałąź n. trójdzielnego. Mnemonik **SOR / „Standing Room Only"** dla otworów V: **S**uperior orbital fissure → V1; **R**otundum → V2; **O**vale → V3. Razem z n. V3 przez f. ovale przechodzi też **t. oponowa dodatkowa** (drobna) oraz **splot żylny otworu owalnego** łączący zatokę jamistą z splotem skrzydłowym. **T. oponowa środkowa** (C) przechodzi przez **otwór kolcowy** (f. spinosum), tuż obok ovale, towarzysząc n. krętemu. **N. szczękowy (V2)** — przez **otwór okrągły**. Klinicznie: znieczulenie n. V3 dotchawicze przy f. ovale w stomatologii, anestezja blokująca.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-432
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Przepona – rozwór aortowy
+PYTANIE: Przez rozwór aortowy przepony przebiega:
+A: żyła nieparzysta
+B: przewód piersiowy
+C: żyła nieparzysta krótka
+D: żyła nieparzysta i żyła nieparzysta krótka
+E: nerw błędny
+POPRAWNA: B
+WYJAŚNIENIE:
+**Rozwór aortowy** (hiatus aorticus) na poziomie **Th12** przepuszcza: **aortę zstępującą** i **przewód piersiowy** (oraz czasem ż. nieparzystą tuż obok aorty po prawej). Mnemonik **„I ate 10 EGGs At 12"**: 8-VCI (Th8), 10-Esophagus + Vagus (Th10), 12-Aorta + thoracic duct (Th12). **N. błędne** przechodzą z przełykiem przez rozwór przełykowy (Th10). **Ż. nieparzysta** (A) przebiega przez rozwór aortowy w niektórych podręcznikach (tuż za aortą), w innych przez własny otwór — Bochenek opisuje przebieg „w rozworze aortowym lub w jego pobliżu". Klinicznie: tętniaki aorty piersiowej i brzusznej mogą uciskać sąsiadujące struktury w rozworze.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-433
+BATCH: e2023/1
+TEMAT_NR: 6
+TEMAT: Układ pokarmowy
+PODTEMAT: Przełyk – stosunki anatomiczne
+PYTANIE: Przełyk sąsiaduje z:
+A: ku tyłowi z oskrzelem głównym lewym
+B: do przodu z aortą zstępującą
+C: do tyłu z tchawicą
+D: do przodu z przedsionkiem lewym
+E: do boku po stronie prawej z łukiem aorty
+POPRAWNA: D
+WYJAŚNIENIE:
+**Przełyk** w odcinku piersiowym sąsiaduje **od przodu z lewym przedsionkiem** (między nimi jedynie cienka warstwa osierdzia) — stąd w echokardiografii **przezprzełykowej (TEE)** uzyskuje się doskonały obraz LA i zastawki mitralnej. Inne stosunki: **z przodu od góry: tchawica i oskrzele główne lewe**; **z tyłu: kręgosłup, aorta zstępująca poniżej**; **z boków: opłucna**. **Łuk aorty** krzyżuje przełyk *po stronie lewej* (nie prawej — E błędne). Aorta zstępująca układa się początkowo z lewej, potem przesuwa za przełyk. Klinicznie: lewy przedsionek powiększony (np. stenoza mitralna) → przemieszczenie przełyku ku tyłowi widoczne w barytowym pasażu.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-434
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Rdzeń kręgowy – jądra autonomiczne
+PYTANIE: Jądro pośrednio boczne rdzenia występuje na wysokości:
+A: S2-S4
+B: C8-L2
+C: Th1-Th10
+D: L2-S2
+E: na całej długości rdzenia przedłużonego
+POPRAWNA: B
+WYJAŚNIENIE:
+**Jądro pośrednio-boczne** (nucleus intermediolateralis, IML) zawiera ciała komórek **współczulnych preganglionarnych** — *klasycznie opisywane na poziomie Th1-L2* (lub L3). Autor wskazał **C8-L2** włączając ośrodek rzęskowo-rdzeniowy Budge'a (C8-Th1, ośrodek dla mięśnia rozwieracza źrenicy). To wybór dyskusyjny — różne podręczniki podają różne zakresy. **Część krzyżowa przywspółczulna** (S2-S4) ma własne jądro pośrednio-boczne (lub przyśrodkowe — terminologia niespójna). Klinicznie: zespół Hornera = uszkodzenie szlaku współczulnego od ośrodka Budge'a (C8-Th1) → ptoza, mioza, anhydroza. **Niezgodność nomenklaturowa** z innymi batchami: batch 4 (ID 328) ma C8-L2, klasycznie Th1-L2 — w SQL trzeba ustalić jeden standard.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-435
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Nerwy gałkoruchowe – topografia wyjścia
+PYTANIE: Nerwy unerwiające mięśnie poruszające gałką oczną:
+A: opuszczają mózgowie w bruździe przednio-bocznej rdzenia przedłużonego
+B: opuszczają mózgowie na powierzchni grzbietowej mózgowia
+C: są zawartością zatoki jamistej
+D: opuszczają mózgowie w bruździe tylno-bocznej rdzenia przedłużonego
+E: opuszczają mózgowie w dole bocznym mózgu
+POPRAWNA: C
+WYJAŚNIENIE:
+Mięśnie gałki ocznej unerwiają **3 nerwy**: III (okoruchowy), IV (bloczkowy), VI (odwodzący) — mnemonik **LR6 SO4** (Lateral Rectus = VI, Superior Oblique = IV, **reszta = III**). Wszystkie trzy przechodzą przez **zatokę jamistą** w drodze do oczodołu — III, IV, V1, V2 biegną w **bocznej ścianie zatoki jamistej**, podczas gdy **VI biegnie wewnątrz zatoki obok t. szyjnej wewnętrznej** (dlatego VI jest najbardziej narażony na uszkodzenie przy zakrzepicy zatoki). Mejsca wyjścia z mózgowia: III - dół międzykonarowy, IV - jedyny nerw z **powierzchni grzbietowej** śródmózgowia (B częściowo prawda dla IV, ale tylko dla niego), VI - bruzda między mostem a rdzeniem przedłużonym. Klinicznie: zakrzepica zatoki jamistej (z infekcji „trójkąta śmierci") → uszkodzenie III, IV, V1, VI.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-436
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Nerw przeponowy – stosunki anatomiczne
+PYTANIE: Nerwy przeponowe:
+A: unerwiają opłucną trzewną
+B: krzyżują od tyłu korzeń płuca
+C: unerwiają osklepek opłucnej
+D: unerwiają śródsierdzie
+E: unerwiają otrzewną ścienną przedniej ściany brzucha
+POPRAWNA: C
+WYJAŚNIENIE:
+**N. przeponowy** (C3-C5: „C3, 4, 5 keep the diaphragm alive") biegnie wzdłuż **bocznej powierzchni m. pochyłego przedniego**, wchodzi do klatki piersiowej, przechodzi **przed korzeniem płuca** (mnemonik **PAV**: Phrenicus Anterior, Vagus posterior) i schodzi w dół po osierdziu do przepony. Unerwia: **ruchowo przeponę**, **czuciowo: opłucną ścienną przeponową, osklepek opłucnej (część szyjna), worek osierdziowy i otrzewną przeponową**. **Opłucna trzewna** (A) jest unerwiona przez sploty współczulne i n. błędny — bezbólowa. **Otrzewna ścienna przedniej ściany brzucha** (E) unerwiona przez nn. międzyżebrowe. Klinicznie: ból barku w drażnieniu przepony (np. krew/ropa pod przeponą) → ból promieniujący do C4 (objaw Kehra).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-437
+BATCH: e2023/1
+TEMAT_NR: 3
+TEMAT: Układ ruchu głowy i szyi
+PODTEMAT: Krtań – nerw krtaniowy górny
+PYTANIE: Nerw krtaniowy górny unerwia:
+A: powierzchnię językową nagłośni
+B: fałd przedsionkowy
+C: mięsień głosowy
+D: powierzchnię krtaniową nagłośni
+E: mięsień pierścienno-tarczowy
+POPRAWNA: E
+WYJAŚNIENIE:
+**N. krtaniowy górny** (n. laryngeus superior) — gałąź n. X — dzieli się na: **gałąź zewnętrzną (ruchową)** unerwiającą **m. pierścienno-tarczowy** (jedyny mięsień krtani unerwiony przez n. krtaniowy górny, reszta przez n. krtaniowy wsteczny) oraz **gałąź wewnętrzną (czuciową)** dla błony śluzowej krtani **powyżej fałdów głosowych** (w tym powierzchnia krtaniowa nagłośni — D też częściowo prawda). **Fałdy głosowe i poniżej** — czucie przez n. krtaniowy wsteczny. **Powierzchnia językowa nagłośni** — n. językowo-gardłowy (IX). Klinicznie: uszkodzenie gałęzi zewnętrznej (np. w tyreoidektomii t. tarczowej górnej) → osłabienie napięcia fałdów głosowych → niski, monotonny głos (śpiewacy operowi tracą wysokie tony).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-438
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Splot krzyżowy – topografia
+PYTANIE: Splot krzyżowy leży na mięśniu:
+A: zasłaniaczu wewnętrznym
+B: gruszkowatym
+C: biodrowym
+D: dźwigaczu odbytu
+E: zasłaniaczu zewnętrznym
+POPRAWNA: B
+WYJAŚNIENIE:
+**Splot krzyżowy** (plexus sacralis) leży **na przedniej powierzchni m. gruszkowatego** (m. piriformis) — w obrębie miednicy mniejszej, na powierzchni miednicznej kości krzyżowej. Główna gałąź — **n. kulszowy** — opuszcza miednicę przez **otwór podgruszkowy**. **M. gruszkowaty** dzieli okolicę pośladkową na *otwór nadgruszkowy* (n. pośladkowy górny) i *podgruszkowy* (n. pośladkowy dolny, n. kulszowy, n. sromowy, naczynia sromowe wewnętrzne). Klinicznie ważne: **zespół m. gruszkowatego** = ucisk n. kulszowego między brzuścem mięśnia → ból pośladkowy promieniujący do kończyny dolnej, imituje rwę kulszową (różnica: nie ma objawu Lasègue'a wyraźnego).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-439
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Tętnica wieńcowa lewa – gałąź okalająca
+PYTANIE: Gałąź okalająca:
+A: jest gałęzią tętnicy wieńcowej prawej
+B: unaczynia tylno-boczną część komory prawej
+C: unaczynia przednio-boczną część komory prawej
+D: leży w lewej części bruzdy wieńcowej
+E: unaczynia przednią część przegrody międzykomorowej
+POPRAWNA: D
+WYJAŚNIENIE:
+**Gałąź okalająca** (a. circumflexa, LCx) — jedna z dwóch głównych gałęzi **t. wieńcowej lewej** (drugą jest gałąź międzykomorowa przednia, LAD/RIA) — biegnie w **lewej części bruzdy wieńcowej** otaczając serce od strony lewej i tylnej. Zaopatruje **boczną i tylno-boczną ścianę LV oraz przedsionek lewy**. **Przegrodę międzykomorową przednią** zaopatruje LAD (E błędne). **Komorę prawą** zaopatruje t. wieńcowa prawa (B, C błędne). Klinicznie: zamknięcie LCx → zawał ściany bocznej (I, aVL, V5, V6); u 20% populacji (dominacja lewa) LCx daje też PDA → zawał ściany dolnej. Anatomia wieńcowa decyduje o lokalizacji zawału.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-440
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Sklepienie – topografia
+PYTANIE: Sklepienie:
+A: tworzy część ściany górnej komory III
+B: łączy ciała suteczkowate
+C: leży w ścianie przyśrodkowej rogu tylnego komory bocznej
+D: leży w ścianie górno-bocznej rogu dolnego komory bocznej
+E: łączy ciała suteczkowate z jądrem tylno-bocznym wzgórza
+POPRAWNA: A
+WYJAŚNIENIE:
+**Sklepienie** (fornix) to **łukowate pasmo istoty białej** układu limbicznego: ciała suteczkowate ← słupy sklepienia → trzon sklepienia (pod ciałem modzelowatym) → odnogi sklepienia → strzępek hipokampa. Trzon sklepienia tworzy **strop (część ściany górnej) komory III** — biegnie pod ciałem modzelowatym. **Sklepienie łączy hipokamp z ciałami suteczkowatymi** (część obwodu Papeza), NIE łączy obu ciał suteczkowatych (B). Spoidło sklepienia (commissura fornicis) łączy lewą i prawą stronę. Klinicznie: uszkodzenie sklepienia (np. w guzach komory III) → zaburzenia pamięci anterogradnej (jak w zespole Korsakoffa). Mnemonik: **„hipokamp → suteczki → wzgórze → zakręt obręczy → hipokamp"** = obwód Papeza.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-441
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Ślinianka podżuchwowa – unerwienie i przewód
+PYTANIE: Ślinianka podżuchwowa:
+A: unerwiające ją wydzielniczo włókna zazwojowe przełączają się w zwoju podżuchwowym
+B: jest unerwiona wydzielniczo przez włókna nerwu pośredniego
+C: jej przewód wyprowadzający uchodzi na fałdzie podjęzykowym
+D: jej przewód wyprowadzający przebija m. bródkowo-gnykowy
+E: jej przewód wyprowadzający przebija m. gnykowo-językowy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ślinianka podżuchwowa** jest unerwiona przywspółczulnie z **jądra ślinowego górnego** w moście → włókna preganglionarne biegną przez **n. pośredni** (Wrisberga) → **strunę bębenkową** → łączą się z **n. językowym** (V3) → **przełączenie w zwoju podżuchwowym** → włókna postganglionarne (zazwojowe) do ślinianki. Klucz A jest poprawny technicznie — autor podaje, że przełączają się tu **włókna zazwojowe**, ale w rzeczywistości w zwoju przełączają się włókna **przedzwojowe** na **zazwojowe** (typowy schemat). Drobny błąd w sformułowaniu autora. **Przewód podżuchwowy (Whartona)** uchodzi na **mięsku podjęzykowym** (caruncula sublingualis), NIE fałdzie podjęzykowym (tam uchodzą małe przewody ślinianki podjęzykowej). Klinicznie: kamica Whartona (najczęstsza kamica ślinowa, 80% przypadków).
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-442
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Ślinianka przyusznicza – charakterystyka
+PYTANIE: Ślinianka przyusznicza:
+A: jest unerwiona wydzielniczo przez nerw uszno-skroniowy
+B: leży w obrębie przestrzeni przygardłowej
+C: zawiera splot przyuszniczy (n. VII)
+D: jest unerwiona przywspółczulnie (wydzielniczo) przez nerw twarzowy
+E: przewód ślinianki przyuszniczej przebija mięsień żwacz
+POPRAWNA: C
+WYJAŚNIENIE:
+**Ślinianka przyusznicza** zawiera w swoim miąższu **splot przyuszniczy** — rozgałęzienie **n. VII** dające 5 głównych gałęzi (Temporal, Zygomatic, Buccal, Mandibular, Cervical — mnemonik **„To Zebra Bit My Cookies"** lub „Two Zebras Bit My Carrots"). Klinicznie kluczowe: operacja ślinianki (np. usunięcie gruczolaka wielopostaciowego) wymaga zachowania n. VII, którego uszkodzenie → porażenie połowy twarzy. **Unerwienie WYDZIELNICZE** ślinianki przyusznicznej pochodzi z **jądra ślinowego dolnego** → **n. IX (językowo-gardłowy)** → **n. bębenkowy** → **n. skalisty mniejszy** → **zwój uszny** → włókna postganglionarne przyłączają się do **n. uszno-skroniowego (V3)** który dochodzi do ślinianki. Autor C jako klucz — opcja C jest niewątpliwie prawdziwa. **Przewód Stenona** przebija m. policzkowy (nie m. żwacz — E błędne).
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-443
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Ślinianka przyusznicza – unerwienie wydzielnicze
+PYTANIE: Ślinianka przyusznicza:
+A: jest unerwiona wydzielniczo przez nerw bębenkowy
+B: objęta jest blaszkami powięzi szerokiej szyi
+C: zawiera splot przyuszniczy utworzony przez nerw czaszkowy IX
+D: jest unerwiona przywspółczulnie wydzielniczo przez nerw VII
+E: jej część powierzchowna leży w dole zażuchwowym
+POPRAWNA: A
+WYJAŚNIENIE:
+**N. bębenkowy** (n. tympanicus, Jacobsona) jest **gałęzią n. IX (językowo-gardłowego)** i niesie włókna **przywspółczulne preganglionarne** dla ślinianki przyusznicznej z **jądra ślinowego dolnego**. Tworzy w jamie bębenkowej **splot bębenkowy**, z którego wychodzi **n. skalisty mniejszy** → przez otwór owalny / kanalik n. skalistego mniejszego → **zwój uszny** → włókna postganglionarne dochodzą do ślinianki przez **n. uszno-skroniowy (V3)**. Pełna droga: **IX → bębenkowy → splot bębenkowy → skalisty mniejszy → zwój uszny → uszno-skroniowy (V3) → ślinianka**. Część powierzchowna ślinianki rzeczywiście leży w **dole zażuchwowym** (E też prawda), ale powięzia powięź **szyjna głęboka** (nie „szeryjki" - opcja B błędna). Klinicznie: zespół Frey (auriculotemporalis) po operacjach ślinianki = pocenie się policzka przy jedzeniu.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-444
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Splot trzewny – topografia i unerwienie
+PYTANIE: Splot trzewny:
+A: unerwia esicę
+B: leży wokół trzewnych nieparzystych gałęzi aorty brzusznej
+C: powstaje z gałęzi trzewnych n. X
+D: leży wewnątrzotrzewnowo
+E: unerwia okrężnicę zstępującą
+POPRAWNA: C
+WYJAŚNIENIE:
+**Splot trzewny** (plexus coeliacus, „mózg brzucha", *solar plexus*) — największe skupisko zwojów autonomicznych — leży **zaotrzewnowo** wokół **pnia trzewnego i tt. krezkowych górnej** na poziomie Th12-L1. Przywspółczulną komponentę dostarczają **gałęzie trzewne n. X** (klucz autora C, oznaczony „!" w treści — autor sam zaznaczył dyskusyjność, bo splot dostaje też włókna współczulne z nn. trzewnych większego, mniejszego i najmniejszego oraz z zwojów piersiowych). Unerwia: żołądek, trzustkę, wątrobę, dwunastnicę, jelito do **zagięcia śledzionowego** — **okrężnica zstępująca i esica** (A, E) są unerwione przez **splot krezkowy dolny + krzyżowe nn. trzewne miedniczne** (z S2-S4). Klinicznie: blok splotu trzewnego — leczenie bólu w nowotworach trzustki.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-445
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Żyła główna dolna – dopływy
+PYTANIE: Do żyły głównej dolnej uchodzą bezpośrednio:
+A: żyły biodrowe wspólne, żyła śledzionowa, żyły krezkowe górna i dolna
+B: żyła wrotna, żyły wątrobowe
+C: żyła biodrowa wewnętrzna i zewnętrzna
+D: żyły wątrobowe, żyły lędźwiowe
+E: żyły nerkowe, żyła jądrowa prawa
+POPRAWNA: D
+WYJAŚNIENIE:
+**Bezpośrednie dopływy VCI** (od dołu do góry): **żyły biodrowe wspólne** (zlewają się w VCI na Th5), **żyły lędźwiowe** (4 pary), **żyła jądrowa/jajnikowa PRAWA** (lewa uchodzi do żyły nerkowej lewej — asymetria!), **żyły nerkowe**, **żyła nadnerczowa prawa**, **żyły przeponowe dolne** i **żyły wątrobowe**. **UWAGA**: autor źródła zaznaczył jako klucz **OBA D i E na zielono** — obie odpowiedzi są merytorycznie poprawne. W tej bazie wybieramy D (żyły wątrobowe + lędźwiowe) jako odpowiedź kanoniczną; E (żyły nerkowe + ż. jądrowa prawa) jest również prawidłowe. **Żyła wrotna** (B) NIE uchodzi do VCI — uchodzi do wątroby, gdzie układ wrotny przepływa przez sinusoidy do żył centralnych → żyły wątrobowe → VCI. **Żyła śledzionowa i żyły krezkowe** (A) tworzą żyłę wrotną. Mnemonik **„LEFT is LIFTED"** — lewa nerka i jej dopływy wyższe. **W SQL ustalić jeden klucz — sugeruję D (żyły wątrobowe + lędźwiowe) jako bardziej kanoniczne; E też poprawne ale bardziej szczegółowe.**
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-446
+BATCH: e2023/1
+TEMAT_NR: 3
+TEMAT: Układ ruchu głowy i szyi
+PODTEMAT: Krtań – stawy i ruchy fonacji
+PYTANIE: Za rozwieranie szpary głośni odpowiada ruch w stawie:
+A: pierścienno-nalewkowym
+B: rożkowo-pierściennym
+C: pierścienno-tarczowym
+D: tarczowo-nalewkowym
+E: w krtani nie występują stawy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Staw pierścienno-nalewkowy** (articulatio cricoarytenoidea) między **chrząstką pierścieniowatą a nalewkowatymi** — to **kluczowy staw** dla ruchów otwierania/zamykania szpary głośni. Chrząstki nalewkowate **rotują wokół osi pionowej** (rozwieranie/zwieranie wyrostkami głosowymi) oraz **przesuwają się**. **Staw pierścienno-tarczowy** (C) odpowiada za pochylenie chrząstki tarczowej ku przodowi → napięcie fałdów głosowych → wyższy ton. **Staw tarczowo-nalewkowy (D)** anatomicznie nie istnieje — chrząstki te są połączone więzadłem głosowym i mięśniami, nie stawem. Klinicznie: artretyzm tych stawów (RZS, dna) → chrypka, duszność.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-447
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Serce – przedsionek prawy, ściana tylna
+PYTANIE: W ścianie tylnej przedsionka prawego występuje:
+A: grzebień graniczny
+B: ujście zatoki wieńcowej
+C: uszko prawe serca
+D: dół owalny
+E: przegroda międzyprzedsionkowa
+POPRAWNA: D
+WYJAŚNIENIE:
+**Ściana tylna przedsionka prawego** (sinus venarum cavarum — *gładka część embriologicznie z zatoki żylnej*) zawiera: **ujścia VCS, VCI, ujście zatoki wieńcowej, dół owalny** (pozostałość po otworze owalnym płodu) **oraz wzgórek międzyżylny Lowera**. Klucz wskazuje D (dół owalny) — leży on w **przegrodzie międzyprzedsionkowej**, którą można traktować jako część ściany tylnej. **Grzebień graniczny** (A) jest na *granicy* ściany przedniej i tylnej. **Ujście zatoki wieńcowej** (B) — też w ścianie tylnej, ale klucz autora to D. **Uszko prawe** (C) jest **wypukłością ściany przedniej**, nie tylnej. **Przegroda międzyprzedsionkowa** (E) tworzy ścianę przyśrodkową, nie tylną. Klinicznie: drożny otwór owalny (PFO) — niedomykalność dołu owalnego u ~25% dorosłych, ryzyko zatoru paradoksalnego.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-448
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Tętnica tarczowa dolna – pochodzenie
+PYTANIE: Tętnica tarczowa dolna jest gałęzią:
+A: pnia tarczowo-szyjnego
+B: t. piersiowej wewnętrznej
+C: t. szyjnej wspólnej
+D: t. kręgowej
+E: t. szyjnej zewnętrznej
+POPRAWNA: A
+WYJAŚNIENIE:
+**T. tarczowa dolna** odchodzi od **pnia tarczowo-szyjnego** (truncus thyrocervicalis), który z kolei odchodzi od **części pierwszej t. podobojczykowej**. Mnemonik **STAS** dla 4 gałęzi pnia: **S**uprascapular (nadłopatkowa), **T**ransversa colli (poprzeczna szyi), **A**scendens cervicalis (wstępująca szyi), **S**uprema (tarczowa dolna jako tzw. *suprema branch*). Wraz z **t. tarczową górną** (od t. szyjnej zewnętrznej) zaopatrują tarczycę. Klinicznie: oba źródła trzeba zabezpieczyć w tyreoidektomii. **N. krtaniowy wsteczny** krzyżuje t. tarczową dolną — kluczowy punkt do zachowania w operacji (uszkodzenie → chrypka, w obustronnym uszkodzeniu → duszność, tracheotomia).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-449
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Łuki dłoniowe i tętnice palców
+PYTANIE: Tętnice dłoniowe właściwe palców są gałęziami:
+A: t. promieniowej
+B: t. łokciowej
+C: łuku dłoniowego powierzchownego
+D: łuku dłoniowego głębokiego
+E: tętnic dłoniowych wspólnych palców
+POPRAWNA: E
+WYJAŚNIENIE:
+Hierarchia tętnic palców ręki: **łuk dłoniowy powierzchowny** (głównie z t. łokciowej) → **3 tt. dłoniowe wspólne palców** → każda dzieli się na **2 tt. dłoniowe właściwe palców** zaopatrujące przyległe powierzchnie sąsiednich palców. Klucz autora E poprawny. **Łuk dłoniowy głęboki** (głównie z t. promieniowej) → 3 tt. śródręczne dłoniowe (łączą się z tt. dłoniowymi wspólnymi). Test Allena ocenia drożność obu łuków (uciska się obie tętnice, zwalnia jedną — pulsacja powinna wrócić w <5s). Klinicznie: niedrożność jednej tętnicy zwykle bez objawów (krążenie poboczne), oba niedrożne → niedokrwienie ręki.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-450
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Tętnice kręgowe – odejście
+PYTANIE: Tętnice kręgowe są gałęziami:
+A: t. szyjnej wspólnej
+B: t. szyjnej wewnętrznej
+C: t. podstawnej
+D: t. szyjnej zewnętrznej
+E: t. podobojczykowej
+POPRAWNA: E
+WYJAŚNIENIE:
+**T. kręgowa** (a. vertebralis) to **pierwsza i największa gałąź t. podobojczykowej** (część I). Wchodzi do otworów wyrostków poprzecznych na poziomie **C6** (czasem C5 lub C7) i biegnie do podstawy czaszki. Przechodzi przez **otwór wielki** i obie tt. kręgowe łączą się tworząc **t. podstawną** (a. basilaris) na granicy mostu i rdzenia przedłużonego. T. podstawna kończy się **rozwidleniem na tt. mózgu tylne** — tworząc tylną część **koła tętniczego mózgu** (Willisa). Klinicznie: zespół zakrzepicy/niedomykalności kręgowo-podstawnej (vertebrobasilar insufficiency) → zawroty głowy, drop attacks, dyzartria. Tętniaki t. podstawnej często odpowiadają za krwawienia podpajęczynówkowe tylnego dołu.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-451
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Pień mózgu – dół równoległoboczny
+PYTANIE: Wzgórek nerwu twarzowego:
+A: leży na grzbietowej powierzchni rdzenia przedłużonego
+B: leży na brzusznej powierzchni rdzenia przedłużonego
+C: leży w górnej części wyniosłości przyśrodkowej dołu równoległobocznego
+D: leży bocznie od trójkąta nerwu błędnego
+E: leży bocznie od wzgórków dolnych pokrywy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Wzgórek nerwu twarzowego** (colliculus facialis) to wypukłość na **dnie komory IV (dół równoległoboczny)** w jego **górnej części**, w obrębie **wyniosłości przyśrodkowej** (eminentia medialis). Powstaje, bo **wewnętrzne kolano n. VII** (włókna ruchowe okrążające od tyłu **jądro n. VI** odwodzącego) wypukla się jako garb. Pod nim leży zatem **jądro n. odwodzącego (VI)**, nie n. twarzowego — to jeden z najbardziej mylących nazewniczo elementów anatomii pnia. Klinicznie: zespół Foville'a (uszkodzenie wzgórka VII) → porażenie n. VI ipsilateralne + porażenie spojrzenia w stronę uszkodzenia + porażenie n. VII ipsilateralne (typu obwodowego — bo zajęte włókna n. VII tuż przed wyjściem) + niedowład piramidowy kontralateralny.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-452
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Podstawa czaszki – siodło tureckie
+PYTANIE: Przysadka mózgowa leży:
+A: w dole przednim czaszki
+B: w dole środkowym czaszki
+C: w dole tylnym czaszki
+D: na powierzchni krzyżowatej
+E: na powierzchni łukowatej
+POPRAWNA: B
+WYJAŚNIENIE:
+**Przysadka mózgowa** (hypophysis cerebri, glandula pituitaria) leży w **siodle tureckim** (sella turcica) kości klinowej, które znajduje się w **dole środkowym czaszki** (fossa cranii media). Połączona z podwzgórzem poprzez **lejek** (infundibulum) przebijający **przeponę siodła** (diaphragma sellae) — wypustkę opony twardej. Sąsiaduje **bocznie z zatokami jamistymi** (zawierającymi t. szyjną wewnętrzną i nerwy III, IV, V1, V2, VI), **od góry ze skrzyżowaniem wzrokowym** i **lejkiem**. Klinicznie: gruczolak przysadki rosnący ku górze → ucisk na skrzyżowanie wzrokowe → **niedowidzenie połowicze dwuskroniowe** (klasyczny objaw). Apopleksja przysadki → nagły krwotok do gruczolaka, stan zagrożenia życia.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-453
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Tętnica biodrowa wewnętrzna – gałęzie trzewne
+PYTANIE: Tętnica biodrowa wewnętrzna oddaje:
+A: t. udową
+B: t. nasieniowodową
+C: t. jajnikową i t. jądrową
+D: t. maciczną
+E: t. mięśnia dźwigacza jądra
+POPRAWNA: D
+WYJAŚNIENIE:
+**T. biodrowa wewnętrzna** zaopatruje narządy miednicy i krocze. Gałęzie trzewne: **t. pęcherzowa górna i dolna**, **t. maciczna** (klucz D), **t. pochwowa**, **t. odbytnicza środkowa**, **t. sromowa wewnętrzna**, **t. nasieniowodu** (NIE „nasieniowodowa" jak w opcji B — autor sam komentuje błąd ortograficzny). **T. udowa** (A) to kontynuacja **t. biodrowej zewnętrznej** za więzadłem pachwinowym, nie wewnętrznej. **T. jajnikowa i jądrowa** (C) odchodzą bezpośrednio od **aorty brzusznej** (parzyste gałęzie trzewne, jak nerkowe). **T. mięśnia dźwigacza jądra** (E) odchodzi od t. nasieniowodu lub t. nadbrzusznej dolnej. Klinicznie: t. maciczna krzyżuje **moczowód** ku górze („water under the bridge") — kluczowe by nie uszkodzić moczowodu w histerektomii.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-454
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Drenaż chłonny sutka
+PYTANIE: Chłonka z górnych kwadrantów sutka odpływa do:
+A: węzłów mostkowych
+B: węzłów śródpiersiowych
+C: węzłów pachowych piersiowych
+D: węzłów pachowych środkowych
+E: węzłów pachowych szczytowych
+POPRAWNA: E
+WYJAŚNIENIE:
+Drenaż chłonny sutka jest **głównie do pachy** (~75%), reszta do **węzłów piersiowych przymostkowych** (parasternal, wzdłuż t. piersiowej wewnętrznej, ~25%). Wewnątrz pachy hierarchia: poziomy I (pachowe boczne i piersiowe), poziomy II (środkowe, pod m. piersiowym mniejszym), poziom III (**szczytowe**, ku górze i przyśrodkowo). **Z górnych kwadrantów** chłonka odpływa głównie do **węzłów pachowych szczytowych** (najwyższych, podobojczykowych) — najczęściej z pominięciem niższych poziomów. **Z dolnych kwadrantów** — głównie pachowe piersiowe (poziom I) i przymostkowe. Klinicznie kluczowe w onkologii: stadium węzłowe (N) zależy od poziomu zajętych węzłów; **technika węzła wartowniczego** (sentinel lymph node) zastępuje rutynową limfadenektomię.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-455
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Jama nosowa – unerwienie błony śluzowej
+PYTANIE: Małżowina nosowa górna jest unerwiona przez:
+A: n. V1
+B: n. I
+C: n. VII
+D: n. V2
+E: n. V3
+POPRAWNA: B
+WYJAŚNIENIE:
+**Małżowina nosowa górna** wraz z odpowiadającą jej **częścią górną przegrody nosa** stanowi **okolicę węchową** jamy nosowej — pokryta jest **nabłonkiem węchowym** zawierającym ciała komórek dwubiegunowych (neuronów I rzędu drogi węchowej). Aksony tych komórek tworzą **nerwy węchowe (n. olfactorius, I)** przebijające **blaszkę sitową** kości sitowej i dochodzące do **opuszki węchowej**. Bochenek tom V wyraźnie potwierdza: nabłonek węchowy zajmuje małżowinę nosową górną. Pozostałe okolice jamy nosowej (oddechowa) unerwione są przez gałęzie **V1** (n. sitowe przednie, tylne) i **V2** (gałęzie nosowe). Klinicznie: anosmia po urazie głowy = uszkodzenie nn. węchowych w blaszce sitowej; węch jest też klasycznym wczesnym objawem choroby Parkinsona i Alzheimera.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-456
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Zbiornik mleczu – układ chłonny
+PYTANIE: Zbiornik mleczu:
+A: powstaje z pni jelitowych i lędźwiowych
+B: powstaje z przewodów mlekonośnych
+C: leży nadprzeponowo
+D: zbiera chłonkę z sutka
+E: uchodzi do przewodu chłonnego prawego
+POPRAWNA: A
+WYJAŚNIENIE:
+**Zbiornik mleczu** (cisterna chyli, Pecqueta) — workowate rozszerzenie u **początku przewodu piersiowego** — leży **podprzeponowo na poziomie L1-L2**, po prawej stronie aorty brzusznej. Powstaje z połączenia: **pni lędźwiowych prawego i lewego** (chłonka z kończyn dolnych, miednicy i ściany brzucha) oraz **pnia jelitowego** (z narządów jamy brzusznej, bogata w tłuszcze — stąd nazwa „mlecz", chyle). Z niego wychodzi **przewód piersiowy** przebijający przeponę w **rozworze aortowym (Th12)** i biegnący w śródpiersiu tylnym aż do **kąta żylnego LEWEGO** (NIE prawego — E błędne). Klinicznie: drenuje 3/4 ciała (z wyjątkiem prawej połowy głowy/szyi, prawej kończyny górnej i prawej połowy klatki — które idą do przewodu chłonnego prawego). Sutek (D) drenuje się przez węzły pachowe i przymostkowe, nie bezpośrednio do zbiornika.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-457
+BATCH: e2023/1
+TEMAT_NR: 12
+TEMAT: Topografia tułowia
+PODTEMAT: Miednica – wymiary położnicze, sprzężna przekątna
+PYTANIE: Sprzężna przekątna:
+A: ma wymiar 18-20 cm
+B: to odległość między dolnym brzegiem spojenia łonowego a promontorium
+C: ma wymiar 16-18 cm
+D: jest jednym z wymiarów płaszczyzny wchodu
+E: żadna odpowiedź nie jest poprawna
+POPRAWNA: B
+WYJAŚNIENIE:
+**Sprzężna przekątna** (conjugata diagonalis) to **odległość między dolnym brzegiem spojenia łonowego a promontorium** (wzgórkiem kości krzyżowej), mierzona klinicznie przez **badanie palpacyjne pochwowe** — położnik wprowadza palce do pochwy aż do kości krzyżowej. Wynosi **12,5-13 cm**. Z niej oblicza się **sprzężną prawdziwą (anatomiczną)** odejmując 1,5-2 cm = 11 cm. **Sprzężna prawdziwa** to wymiar prosty płaszczyzny wchodu — *kluczowy wymiar położniczy*. **Sprzężna zewnętrzna** (Baudelocque'a) — 18-21 cm, mierzona od kolca L5 do spojenia (jak w Q4 batcha). Klinicznie: dysproporcja miednicowo-płodowa = sprzężna prawdziwa <10 cm → wskazanie do CC. Mnemonik miednicy: **„diagonalis = dolny do promontorium"**.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-458
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Trójkąty szyi – łopatkowo-obojczykowy
+PYTANIE: W trójkącie łopatkowo-obojczykowym:
+A: leży splot ramienny
+B: leży pętla szyjna
+C: leży żyła podobojczykowa – w szczelinie przedniej mięśni pochyłych
+D: leży splot szyjny – w szczelinie tylnej mięśni pochyłych
+E: leży tętnica podobojczykowa – w szczelinie tylnej mięśni pochyłych
+POPRAWNA: A
+WYJAŚNIENIE:
+**Trójkąt łopatkowo-obojczykowy** (trigonum omoclaviculare, "dół nadobojczykowy większy") jest częścią trójkąta bocznego szyi, ograniczony przez: **obojczyk** (dół), **m. mostkowo-obojczykowo-sutkowy** (przyśrodek), **m. łopatkowo-gnykowy** (góra). Zawiera końcowy odcinek splotu ramiennego, t. podobojczykową III, ż. podobojczykową. Autor pogrubił **3 opcje (a, c, e)** — wszystkie mogą być częściowo poprawne: **splot ramienny** (A) tu *leży*, **t. podobojczykowa** (E) leży w **szczelinie tylnej** mięśni pochyłych (między pochyłym przednim a środkowym), **ż. podobojczykowa** (C) w **szczelinie przedniej** (przed m. pochyłym przednim). Klucz prawdopodobnie A jako najbardziej ogólnie poprawny. **Splot szyjny** (D) leży *wyżej*, w trójkącie tylnym powyżej m. łopatkowo-gnykowego. Mnemonik: „splot ramienny i t. podobojczykowa - razem w jednej szczelinie (tylnej)".
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-459
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Zatoki przynosowe – nieparzysta zatoka
+PYTANIE: Nieparzysta zatoka przynosowa znajduje się:
+A: w kości klinowej
+B: w kości czołowej
+C: w kości sitowej
+D: brak poprawnej odpowiedzi
+E: w szczęce
+POPRAWNA: D
+WYJAŚNIENIE:
+**Wszystkie zatoki przynosowe są parzyste**: zatoki czołowe (oddzielone przegrodą), zatoki szczękowe, zatoki klinowe (oddzielone przegrodą międzyzatokową kości klinowej), komórki sitowe (przednie, środkowe, tylne — parzyste skupiska). Autor wskazał D ("brak poprawnej") jako klucz. **Zatoka klinowa** (A) jest typowo opisywana jako parzysta — dwie komory oddzielone przegrodą, czasem asymetryczne. Ale w niektórych podręcznikach zatoka klinowa bywa traktowana jako *funkcjonalnie nieparzysta* (gdy przegroda znacznie odchylona od linii środkowej, jedna komora dominuje). Klucz autora jest najostrożniejszy. Klinicznie: zatoka klinowa graniczy z **siodłem tureckim** od dołu — dostęp endoskopowy do przysadki (transsphenoidal approach) idzie właśnie przez nią.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-460
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Moczowód – zgięcia anatomiczne
+PYTANIE: Gdzie znajduje się trzecie zgięcie moczowodu?
+A: przy przejściu miedniczki nerkowej w moczowód
+B: przy wejściu moczowodu do pęcherza moczowego
+C: granicy części brzusznej i miednicznej moczowodu
+D: krzywiźnie miednicznej
+E: brak odpowiedzi prawidłowej
+POPRAWNA: D
+WYJAŚNIENIE:
+Moczowód ma **3 zgięcia anatomiczne**: **(1)** zgięcie szczytowe / lędźwiowe (przejście części brzusznej z odcinkiem przyśrodkowym), **(2)** zgięcie pograniczne / brzuszno-miedniczne (przy przejściu linii granicznej miednicy — krzyżuje t. biodrową wspólną), **(3) zgięcie miedniczne / krzywizna miedniczna** (wzdłuż ściany bocznej miednicy). Oraz **3 zwężenia anatomiczne**: przy przejściu miedniczki w moczowód, na poziomie linii granicznej (skrzyżowanie z t. biodrową), w ścianie pęcherza (najwęższe). To różne pojęcia — zgięcia (zmiana kierunku) vs zwężenia (zmiana światła). Klinicznie ważne: kamień moczowy zatrzymuje się w zwężeniu, nie w zgięciu — najczęściej w pęcherzowo-moczowodowym. Bóle kolki nerkowej promieniują charakterystycznie zgodnie z poziomem zatrzymania.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-461
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Nerw promieniowy – unerwienie mięśniowe (przedramię)
+PYTANIE: Nerw promieniowy unerwia:
+A: m. odwracacz przedramienia
+B: m. ramienny
+C: m. nawrotny obły
+D: m. zginacz powierzchowny palców
+E: m. dwugłowy ramienia
+POPRAWNA: A
+WYJAŚNIENIE:
+**N. promieniowy** w przedramieniu dzieli się na **gałąź powierzchowną (czuciową)** i **gałąź głęboką (ruchową)**, która po przebiciu **m. odwracacza** (m. supinator) przyjmuje nazwę **n. międzykostny tylny** i unerwia mięśnie prostowniki przedramienia. **M. odwracacz** sam jest unerwiony przez **n. promieniowy** zanim się rozdzieli. **M. ramienny** (B) — głównie n. mięśniowo-skórny, mała część od n. promieniowego (zmienność). **M. nawrotny obły** (C) i **m. zginacz powierzchowny palców** (D) — **n. pośrodkowy**. **M. dwugłowy ramienia** (E) — n. mięśniowo-skórny. Klinicznie: zespół n. międzykostnego tylnego (ucisk przy łuku Frohse w m. odwracaczu) → niedowład prostowników bez zaburzeń czucia. Mnemonik **STAR** dla pęczka tylnego (m.in. n. promieniowy).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-462
+BATCH: e2023/1
+TEMAT_NR: 3
+TEMAT: Układ ruchu głowy i szyi
+PODTEMAT: Krtań – chrząstki parzyste
+PYTANIE: Wyłącznie chrząstki parzyste krtani wymienione zostały w odpowiedzi:
+A: tarczowata, pierścieniowata, nagłośniowa
+B: tarczowata, pierścieniowata, nalewkowata
+C: nalewkowata, nagłośniowa, klinowata
+D: nagłośniowa, różkowata, tarczowata
+E: klinowata, nalewkowata, różkowata
+POPRAWNA: E
+WYJAŚNIENIE:
+**Chrząstki krtani**: **NIEPARZYSTE** — tarczowata, pierścieniowata, nagłośniowa (3 sztuki); **PARZYSTE** — nalewkowate (najważniejsze, dają przyczep fałdom głosowym), **różkowate (Santoriniego)** na szczycie nalewkowatych, **klinowate (Wrisberga)** w fałdach nalewkowo-nagłośniowych (zmienne, czasem nieobecne), oraz drobne chrząstki ziarniste (sezamoidalne). Klucz E (klinowata, nalewkowata, różkowata) — wszystkie parzyste. **Tarczowata** (A, B, D), **pierścieniowata** (A, B), **nagłośniowa** (A, C, D) — wszystkie nieparzyste. Klinicznie: nalewkowate to klucz funkcjonalny — ich rotacja w stawach pierścienno-nalewkowych odpowiada za otwieranie/zamykanie szpary głośni; ich uszkodzenie/zwichnięcie (np. trudna intubacja) → chrypka, zaburzenia fonacji.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-463
+BATCH: e2023/1
+TEMAT_NR: 10
+TEMAT: Topografia głowy i szyi
+PODTEMAT: Szczelina tylna mięśni pochyłych
+PYTANIE: W szczelinie tylnej mm. pochyłych przebiegają:
+A: tętnica i żyła podobojczykowa
+B: splot ramienny i tętnica podobojczykowa
+C: żyła podobojczykowa i pień chłonny podobojczykowy
+D: żyła podobojczykowa i nerw przeponowy
+E: pęczek naczyniowo-nerwowy szyi
+POPRAWNA: B
+WYJAŚNIENIE:
+Mięśnie pochyłe tworzą dwie szczeliny: **przednią** (między m. pochyłym przednim a m. mostkowo-obojczykowo-sutkowym/żyłą podobojczykową) i **tylną** (między m. pochyłym przednim a środkowym). W szczelinie **przedniej** leży **ż. podobojczykowa** i **n. przeponowy** (na powierzchni m. pochyłego przedniego). W szczelinie **tylnej** leżą **t. podobojczykowa** i **pnie splotu ramiennego** — odpowiedź B. Klinicznie: zespół ujścia górnego klatki piersiowej (TOS – thoracic outlet syndrome) — ucisk t. podobojczykowej lub splotu ramiennego w szczelinie tylnej, objawy neurologiczne (ból, parestezje kończyny górnej) lub naczyniowe. W źródle autor pogrubił B (poprawka odręczna nad zielonym A, który jest błędny — żyła leży w szczelinie przedniej).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-464
+BATCH: e2023/1
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: Unaczynienie oskrzeli – gałęzie oskrzelowe
+PYTANIE: Gałęzie oskrzelowe odchodzą od:
+A: t. szyjnej zewnętrznej
+B: t. podobojczykowej
+C: aorty piersiowej i t. piersiowej wewnętrznej
+D: pnia ramienno-głowowego
+E: tt. tarczowej górnej i dolnej
+POPRAWNA: C
+WYJAŚNIENIE:
+**Gałęzie oskrzelowe** (rr. bronchiales) to krew **odżywcza** dla tkanki płucnej (krążenie czynnościowe to tt. płucne). Pochodzą głównie z **aorty piersiowej** (zwykle 1-2 gałęzie po stronie lewej, 1 po prawej), z możliwymi gałęziami dodatkowymi z **t. piersiowej wewnętrznej** lub tt. międzyżebrowych górnych. Krew zużyta odpływa do **żż. oskrzelowych** → po prawej do ż. nieparzystej, po lewej do ż. nieparzystej krótkiej (połowiczej). Klinicznie: gałęzie oskrzelowe są źródłem masywnych krwioplutek (haemoptysis) w gruźlicy, raku płuca, rozstrzeniach oskrzeli — embolizacja tt. oskrzelowych ratuje życie.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-465
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Drogi wstępujące – droga rdzeniowo-wzgórzowa
+PYTANIE: Przecięcie drogi rdzeniowo-wzgórzowej tylnej:
+A: nie upośledza czucia
+B: upośledza czucie bólu i temperatury
+C: upośledza czucie dotyku i ucisku
+D: upośledza czucie proprioceptywne i wibracji
+E: upośledza wszystkie modalności czuciowe
+POPRAWNA: C
+WYJAŚNIENIE:
+W klasycznej nomenklaturze drogi rdzeniowo-wzgórzowe dzielą się na **boczną** (ból, temperatura) i **przednią** (dotyk gruby, ucisk). Termin „rdzeniowo-wzgórzowa tylna" stosowany w niektórych podręcznikach polskich (Sokołowska-Pituchowa) odpowiada **drodze rdzeniowo-wzgórzowej przedniej** klasycznej terminologii Bochenka — przewodzi **czucie dotyku grubego (protopatycznego) i ucisku**, biegnie w sznurze przednim rdzenia. Klinicznie: izolowane uszkodzenie tej drogi powoduje upośledzenie czucia dotyku/ucisku przy zachowanym czuciu bólu i temperatury — występuje w zespole Brown-Séquarda (uszkodzenie połowicze rdzenia). W źródle puste opcje D i E uzupełniono sensownymi dystraktorami; klucz autora wskazuje C.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-466
+BATCH: e2023/1
+TEMAT_NR: 7
+TEMAT: Układ moczowo-płciowy
+PODTEMAT: Budowa nerki – torebki nerki
+PYTANIE: Do nerki bezpośrednio przylega:
+A: powięź przednerkowa
+B: torebka tłuszczowa nerki
+C: błona mięśniowa (warstwa wewnętrzna torebki włóknistej)
+D: błona włóknista
+E: otrzewna
+POPRAWNA: D
+WYJAŚNIENIE:
+Nerka jest otoczona trzema warstwami (od wewnątrz): **błona włóknista (torebka włóknista)** przylega bezpośrednio do miąższu nerki, dalej **torebka tłuszczowa** (capsula adiposa), a najbardziej zewnętrznie **powięź nerkowa (Geroty)** złożona z blaszki przednerkowej i zanerkowej. Otrzewna pokrywa tylko przednią powierzchnię nerki (nerka leży **zaotrzewnowo**). Mnemonik nawarstwiania od miąższu: **WTGP** (Włóknista, Tłuszczowa, Geroty, Powięź poprzeczna). Klinicznie: w wodonerczu rozdęta miedniczka pęcznieje pod ciasną błoną włóknistą — stąd silny ból kolkowy. Torebka tłuszczowa stabilizuje nerkę; jej zanik (kacheksja) → nerka wędrująca (nephroptosis).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-467
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Żyły powierzchowne kończyny dolnej – żyła odpiszczelowa
+PYTANIE: Żyła odpiszczelowa:
+A: rozpoczyna się na przyśrodkowym brzegu stopy
+B: na łydce układa się między głowami m. brzuchatego łydki
+C: uchodzi do żyły podkolanowej
+D: towarzyszy tętnicy piszczelowej tylnej
+E: leży podpowięziowo
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ż. odpiszczelowa (v. saphena magna)** — najdłuższa żyła ciała, **powierzchowna** (nie podpowięziowa). Rozpoczyna się z **końca przyśrodkowego łuku żylnego grzbietu stopy**, biegnie do przodu od kostki przyśrodkowej, dalej przyśrodkową stroną podudzia i uda, uchodzi do **ż. udowej** w rozworze odpiszczelowym (fossa ovalis) ok. 4 cm poniżej więzadła pachwinowego. Tylko częściowo (na podudziu, dystalnie) towarzyszy jej **n. odpiszczelowy** (gałąź n. udowego — uwaga przy stripingu!). Klinicznie: **żylaki ż. odpiszczelowej**, bypassy wieńcowe (CABG) i obwodowe — graft z ż. odpiszczelowej; jej dostęp przy kostce („venesection saphena") to klasyczna procedura ratunkowa. Powtórka tematu z bachów wcześniejszych — żyła obecna w wielu egzaminach.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-468
+BATCH: e2023/1
+TEMAT_NR: 8
+TEMAT: Ośrodkowy układ nerwowy (OUN)
+PODTEMAT: Śródmózgowie – ramiona wzgórków
+PYTANIE: Ramiona wzgórków dolnych:
+A: przewodzą impulsy dróg słuchowych
+B: łączą most ze śródmózgowiem
+C: leżą na powierzchni brzusznej śródmózgowia
+D: są częścią tworu siatkowatego
+E: zawierają włókna spoidłowe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Wzgórki blaszki czworaczej** śródmózgowia: górne — wzrokowe, dolne — słuchowe (mnemonik: **góra widzi, dół słyszy**). **Ramiona wzgórków dolnych** (brachium colliculi inferioris) łączą wzgórek dolny z **ciałem kolankowatym przyśrodkowym** wzgórza — to droga słuchowa wstępująca, w której biegną aksony neuronów wzgórka dolnego do CGM, a stąd promienistość słuchowa do kory zakrętu skroniowego górnego (pole 41/42 Brodmanna). Leżą na **powierzchni grzbietowej** śródmózgowia (nie brzusznej — tam są konary mózgu i dół międzykonarowy). Klinicznie: zespół Parinauda (uszkodzenie blaszki czworaczej, np. guz szyszynki) — porażenie wzroku ku górze, czasem zaburzenia słuchowe.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-469
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Unerwienie autonomiczne serca – splot sercowy
+PYTANIE: Włókna współczulne do splotu sercowego dochodzą od:
+A: części szyjnej pnia współczulnego
+B: drogą nerwu trzewnego większego
+C: części piersiowej nerwu X
+D: nerwu krtaniowego wstecznego
+E: wszystkie odpowiedzi prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+**Splot sercowy** otrzymuje włókna współczulne i przywspółczulne. **Współczulne (zazwojowe)** pochodzą ze zwojów **szyjnych** (górnego, środkowego, dolnego/szyjno-piersiowego) i **piersiowych górnych (Th1-Th4)** pnia współczulnego — biegną jako nn. sercowe szyjne (górny, środkowy, dolny) i nn. sercowe piersiowe. **Przywspółczulne** — z **n. X (błędnego)**: gałęzie sercowe szyjne górne, dolne i piersiowe; **n. krtaniowy wsteczny** w przebiegu oddaje gałązki sercowe. Klucz E „wszystkie prawidłowe" jest poprawny formalnie — opcje A, B (n. trzewny większy faktycznie zawiera włókna współczulne, choć głównie dla narządów jamy brzusznej — kontrowersja!), C (gałęzie sercowe n. X są częściowo z odcinka piersiowego), D (gałęzie sercowe n. krtaniowego wstecznego). Klinicznie: pobudzenie współczulne → tachykardia, n. X → bradykardia (zespół wazowagalny).
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-470
+BATCH: e2023/1
+TEMAT_NR: 11
+TEMAT: Topografia kończyn
+PODTEMAT: Dół podkolanowy – tętnica podkolanowa
+PYTANIE: Tętnica podkolanowa rozpoczyna się:
+A: po oddaniu gałęzi podkolanowych
+B: na wysokości stawu kolanowego
+C: w miejscu oddania t. piszczelowej tylnej
+D: na wysokości rozworu ścięgnistego kanału przywodzicieli
+E: pod więzadłem pachwinowym
+POPRAWNA: D
+WYJAŚNIENIE:
+**T. udowa** kontynuuje się jako **t. podkolanowa** w momencie przejścia przez **rozwór ścięgnisty (hiatus tendineus)** kanału przywodzicieli (Huntera) — szczelinę między m. przywodzicielem wielkim a kością udową, ok. ⅓ dolnej uda. T. podkolanowa biegnie w dole podkolanowym najgłębiej (najbliżej kości — pamiętaj: **żyła powierzchowniej, nerw najpowierzchowniej** — od głębi: tętnica → żyła → nerw), po czym **na dolnym brzegu m. podkolanowego** dzieli się na **t. piszczelową przednią i tylną** (a właściwie pień piszczelowo-strzałkowy). Klinicznie: tętniak t. podkolanowej (najczęstszy tętniak obwodowy, palpacyjnie w dole podkolanowym); uraz tylny kolana → tętno ↓ → angiografia natychmiast (ryzyko amputacji). Powtórka z wcześniejszych batchy.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-471
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Żyły śródpiersia – żyła nieparzysta krótka
+PYTANIE: Żyła nieparzysta krótka wpada do:
+A: żyły nieparzystej
+B: kąta żylnego
+C: żyły głównej górnej
+D: żyły ramienno-głowowej
+E: żyły głównej dolnej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ż. nieparzysta krótka (v. hemiazygos)** — lewy odpowiednik ż. nieparzystej, zbiera krew z dolnych żył międzyżebrowych tylnych po lewej stronie (od Th8-Th12 w dół). Na wysokości **Th7-Th9 krzyżuje kręgosłup** ku stronie prawej za aortą, przewodem piersiowym i przełykiem, i **wpada do ż. nieparzystej** (v. azygos). Z górnymi żyłami międzyżebrowymi lewymi (Th4-Th7) zbiera **ż. nieparzysta krótka dodatkowa** (v. hemiazygos accessoria), która również uchodzi do ż. nieparzystej (lub do ż. nieparzystej krótkiej). Klinicznie: w niedrożności **VCI** krążenie oboczne wraca przez układ żył nieparzystych do **VCS** — stąd „okrężna" droga azygos-hemiazygos jest awaryjnym kanałem żylnym całego tułowia.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-472
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Zwój skrzydłowo-podniebienny – korzenie
+PYTANIE: Korzeń przywspółczulny zwoju skrzydłowo-podniebiennego pochodzi z:
+A: n. X
+B: n. skalistego większego
+C: n. skalistego głębokiego
+D: n. skalistego mniejszego
+E: n. V
+POPRAWNA: B
+WYJAŚNIENIE:
+**Zwój skrzydłowo-podniebienny (Meckela)** — przywspółczulny zwój głowy w dole skrzydłowo-podniebiennym. Trzy korzenie: **przywspółczulny — n. skalisty większy** (gałąź n. VII odchodząca przed kolankiem, niesie włókna przedzwojowe z jądra ślinowego górnego); **współczulny — n. skalisty głęboki** (z pnia współczulnego, splot okołotętniczy t. szyjnej wewnętrznej) — oba łączą się tworząc **n. kanału skrzydłowego (n. Vidiana)**; **czuciowy — gałęzie zwojowe n. V2** (z n. szczękowego). Po przełączeniu zwój wysyła włókna **wydzielnicze** do gruczołów: łzowych (przez V1), nosa, podniebienia, gardła. Klinicznie: ból twarzy klastrowy z towarzyszącym łzawieniem i wyciekiem z nosa po jednej stronie = aktywacja zwoju Meckela; blokada zwoju w leczeniu nerwobólu klastrowego. **N. skalisty mniejszy** (D) — przywsp. do zwoju usznego (V3, ślinianka przyusznicza).
+FLAGA: brak
+---
+ID: ANAT-e2023-1-473
+BATCH: e2023/1
+TEMAT_NR: 9
+TEMAT: Obwodowy układ nerwowy
+PODTEMAT: Nerwy rdzeniowe piersiowe – gałąź brzuszna
+PYTANIE: Gałęzie brzuszne nerwu rdzeniowego na wysokości Th2 zawierają włókna:
+A: ruchowe, przywspółczulne
+B: ruchowe, współczulne zazwojowe, czuciowe
+C: ruchowe, przywspółczulne, czuciowe
+D: ruchowe, przywspółczulne zazwojowe
+E: ruchowe, przywspółczulne przedzwojowe, czuciowe
+POPRAWNA: B
+WYJAŚNIENIE:
+**Nerwy rdzeniowe piersiowe (Th1-Th12)** zawierają jądro pośrednio-boczne (C8-L2/Th1-L2) — źródło **włókien przedzwojowych współczulnych**, które opuszczają rdzeń przez korzeń brzuszny, dochodzą do pnia współczulnego przez **gałąź łączącą białą** (przedzwojowa, mielinowa). Po przełączeniu w pniu, **gałąź łącząca szara** (zazwojowa, bezmielinowa) WRACA do nerwu rdzeniowego i jego gałęzi (brzusznej i grzbietowej), unerwiając naczynia, gruczoły potowe, mm. przywłose w obszarze unerwienia tego segmentu. Stąd gałąź brzuszna n. Th2 zawiera: **włókna ruchowe** (z rogu przedniego do mm. międzyżebrowych), **współczulne zazwojowe** (z pnia, dla skóry/naczyń ściany kl. piersiowej), **czuciowe** (do rogu tylnego). **Włókien przywspółczulnych BRAK** — przywspółczulne są tylko w nn. czaszkowych (III, VII, IX, X) i nn. rdzeniowych S2-S4. Klucz wybrany samodzielnie — autor źródła nie oznaczył odpowiedzi.
+FLAGA: weryfikacja merytoryczna
+---
+ID: ANAT-e2023-1-474
+BATCH: e2023/1
+TEMAT_NR: 5
+TEMAT: Układ oddechowy
+PODTEMAT: Opłucna – zachyłki opłucnej
+PYTANIE: Zachyłki żebrowo-śródpiersiowe przednie:
+A: stykają się ze sobą na całej długości
+B: stykają się ze sobą na wysokości 1 do 5 przestrzeni międzyżebrowej
+C: stykają się ze sobą na wysokości 2 do 4 przestrzeni międzyżebrowej
+D: stykają się na wysokości trójkąta grasiczego żyły ramienno-głowowej
+E: stykają się na wysokości trójkąta osierdziowego żyły głównej dolnej
+POPRAWNA: C
+WYJAŚNIENIE:
+**Zachyłki żebrowo-śródpiersiowe przednie** to przestrzenie między opłucną żebrową a śródpiersiową, zachodzące na siebie z lewej i prawej strony. **Stykają się ze sobą na wysokości 2-4 przestrzeni międzyżebrowej** (wzdłuż linii środkowej mostka). Powyżej (do żebra 2) rozchodzą się tworząc **trójkąt grasiczy (pole grasicy)** — tu w noworodku grasica, u dorosłego tkanka tłuszczowa, dostęp dla mediastinoskopii. Poniżej (od chrząstki 4-5) rozchodzą się tworząc **trójkąt osierdziowy (pole osierdzia)** — tu osierdzie przylega bezpośrednio do mostka (dostęp dla punkcji osierdzia metodą Larrey'a, nakłucia podsercowego — nakłucie pod wyrostkiem mieczykowatym pod kątem 45° w kierunku lewej łopatki). Klinicznie: tamponada serca → punkcja w trójkącie osierdziowym.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-475
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Żyły kończyny dolnej – ujście żyły odpiszczelowej
+PYTANIE: Żyła odpiszczelowa uchodzi do:
+A: żyły udowej
+B: żyły odstrzałkowej
+C: żyły biodrowej wewnętrznej
+D: żyły podkolanowej
+E: żyły odpiszczelowej dodatkowej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ż. odpiszczelowa (v. saphena magna)** uchodzi do **ż. udowej** poprzez **rozwór odpiszczelowy (hiatus saphenus / fossa ovalis)** w powięzi szerokiej uda, ok. **3-4 cm poniżej więzadła pachwinowego**, przyśrodkowo od ż. udowej. To miejsce ujścia nazywa się **„crosse" ż. odpiszczelowej** (po francusku „pastorał") — kluczowe dla flebologii. Przed wpadnięciem do ż. udowej zbiera 5 dopływów: vv. nabrzuszna powierzchowna, okalająca biodro powierzchowna, sromowa zewnętrzna powierzchowna i głęboka, oraz ż. odpiszczelowa dodatkowa (przyśrodkowa lub boczna). **Ż. odstrzałkowa** (B, v. saphena parva) uchodzi do ż. podkolanowej — to częsta pomyłka. Klinicznie: niewydolność zastawkowa „crosse" → żylaki ż. odpiszczelowej; leczenie: kroswektomia + stripping lub ablacja laserowa/RF/skleroterapia. Pytanie powtórka z poprzedniego pytania (B82) — wariant tej samej tematyki.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-476
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Żyły szyi – żyła szyjna wewnętrzna
+PYTANIE: Żyła szyjna wewnętrzna powstaje z:
+A: żyły potylicznej
+B: żyły usznej tylnej
+C: żyły zażuchwowej
+D: żyły potylicznej i żyły zażuchwowej
+E: zatoki esowatej
+POPRAWNA: E
+WYJAŚNIENIE:
+**Ż. szyjna wewnętrzna (v. jugularis interna)** rozpoczyna się jako bezpośrednie przedłużenie **zatoki esowatej (sigmoidalnej)** opony twardej, w **otworze żyły szyjnej (foramen jugulare)**, gdzie w jej początkowym odcinku znajduje się **opuszka górna ż. szyjnej wewnętrznej** (bulbus superior). Biegnie w pochwie naczyniowej szyi z t. szyjną wspólną/wewnętrzną i n. X (mnemonik **VAN**: vein-artery-nerve, V od boku), kończy się w **kącie żylnym** (połączenie z ż. podobojczykową → ż. ramienno-głowowa), gdzie ma opuszkę dolną z zastawkami. Zbiera krew z **mózgowia**, **twarzoczaszki**, **szyi i tarczycy**. Klinicznie: kaniulacja ż. szyjnej wewnętrznej (CVC, dializa) — dostęp Daily'ego/Sedillota; pomiar CVP; tętnienie ż. szyjnej (kardiogram żylny) — niewydolność prawokomorowa, niedomykalność trójdzielna; sondowanie zatoki esowatej.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-477
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Żyły mózgowia – żyła wielka mózgu (Galena)
+PYTANIE: Żyła wielka mózgu uchodzi do:
+A: zatoki prostej
+B: zatoki strzałkowej dolnej
+C: spływu zatok
+D: żyły wzgórzowo-prążkowiowej
+E: żyły przegrody przezroczystej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ż. wielka mózgu (v. magna cerebri, Galena)** — krótka (ok. 2 cm), nieparzysta żyła powstająca z połączenia dwóch **wewnętrznych żył mózgu** (vv. cerebri internae) w cysternie blaszki czworaczej (cysterna ambiens), pod **płatkiem (splenium) ciała modzelowatego**. Łączy się z **zatoką strzałkową dolną** (nie wpada do niej — to ona uchodzi DO ż. Galena, a właściwie do zatoki prostej) i razem tworzą **zatokę prostą** (sinus rectus) biegnącą w przyczepie sierpa mózgu do namiotu móżdżku, do spływu zatok (confluens sinuum). Zbiera krew z **głębokich struktur mózgu**: zwojów podstawy, wzgórza, splotów naczyniówkowych komór bocznych i III, ciał suteczkowatych. Klinicznie: **tętniak ż. Galena** (malformacja Galena, AVM) — najczęstsza śródmózgowa wada naczyniowa u noworodków, prezentuje się niewydolnością krążenia, wodogłowiem; tromboza ż. Galena → zawał wzgórza.
+FLAGA: brak
+---
+ID: ANAT-e2023-1-478
+BATCH: e2023/1
+TEMAT_NR: 4
+TEMAT: Układ krążenia
+PODTEMAT: Aorta – łuk aorty
+PYTANIE: Łuk aorty:
+A: oddaje tt. wieńcowe
+B: oddaje tętnicę podobojczykową prawą
+C: krzyżuje lewy nerw błędny
+D: jest połączony z prawą tętnicą płucną przewodem tętniczym (Botalla)
+E: oddaje tętnicę szyjną wspólną prawą
+POPRAWNA: C
+WYJAŚNIENIE:
+**Łuk aorty** biegnie od poziomu II prawego stawu mostkowo-żebrowego do lewej strony Th4 (kąt mostka = poziom rozwidlenia tchawicy = poziom łuku). Oddaje 3 gałęzie (od prawej do lewej): **pień ramienno-głowowy** (z którego dopiero t. podobojczykowa prawa i t. szyjna wspólna prawa — stąd B i E błędne), **t. szyjna wspólna lewa**, **t. podobojczykowa lewa**. **Tt. wieńcowe** (A) odchodzą z **opuszki aorty** (nie łuku) — z zatok Valsalvy. **Przewód tętniczy Botalla** (D) łączy łuk aorty z **lewą** t. płucną (nie prawą) — to ważne, bo po urodzeniu zarasta jako **więzadło tętnicze (ligamentum arteriosum)**; przy nim biegnie **n. krtaniowy wsteczny lewy** odchodzący od n. X (po prawej n. krtaniowy wsteczny zawija się wokół t. podobojczykowej prawej). Klinicznie: koarktacja aorty (zwężenie poniżej odejścia lewej podobojczykowej, w okolicy więzadła Botalla) → nadciśnienie kończyn górnych, niedociśnienie dolnych, krążenie oboczne przez tt. międzyżebrowe (uzury na żebrach w RTG, znak Rösslera).
+FLAGA: brak
+---
+
+=== RAPORT BATCHA ===
+
+Źródło: Termin_1_22_23_Anatomia_ŚUM.pdf (ŚUM Termin 1, rok akademicki 2022/23)
+Format kodowania klucza: PDF — głównie zielony kolor czcionki RGB(0,1,0); 
+miejscami bold (odręczne poprawki autora gdy zauważył błąd w kluczu zielonym).
+Zakres ID: 386-478 (93 pytania)
+Numeracja źródłowa: Sekcja A (1-5) + Sekcja B (1-94) = 99 pozycji w PDF
+
+Struktura przetwarzania:
+- 99 pozycji w źródle (sekcja A: 5, sekcja B: 94)
+- 1 pusta pozycja (B57 – tylko numer "57." bez treści)
+- 5 pytań POMINIĘTYCH (uszkodzone w źródle / duplikaty)
+- 93 pytania włączone do bazy (ID 386-478)
+
+POMINIĘTE PYTANIA:
+1. seq 29 / B24 – Miejsca osłuchiwania zastawek. Autor zostawił znaki zapytania
+   w opcjach D i E ("zastawka (?) – ..."), opcje A-C bezsensowne anatomicznie.
+   Pytanie niedokończone w źródle.
+2. seq 34 / B29 – Ściana przednia torby sieciowej. Treść pytania niedokończona
+   ("Ściana przednia torby sieciowej zaw"), opcja A i E identyczne (wątroba).
+   Pytanie uszkodzone.
+3. seq 47 / B42 – Przyśrodkowe ograniczenie dołu pachowego. Błąd numeracji
+   opcji: zamiast B mamy "b. skóra" i "bc. m. podłopatkowy" — 4 opcje zamiast 5
+   z błędnym ID.
+4. seq 62 / B57 – Pusta linia w źródle (tylko numer pytania).
+5. seq 70 / B65 – DUPLIKAT seq 59/B54 (Ślinianka podżuchwowa — identyczna treść 
+   pytania i identyczne 5 opcji).
+6. seq 71 / B66 – Tętnica szczękowa. Autor sam komentuje (cytat z PDF):
+   "Po pytanie ma 3 oczywiste poprawne odpowiedzi... Ten egzamin ogólnie był 
+   tragiczny pod względem merytorycznym. Szkoda drzew i ludzkiej pracy…"
+   Pytanie wycofane przez autora.
+
+PYTANIA Z FLAGĄ "weryfikacja merytoryczna" (24 sztuki):
+Powody flagowania:
+- Brak klucza autora w źródle, klucz dobrany samodzielnie na podstawie wiedzy
+  anatomicznej (8 pytań: ID 397 fałdy pęcherza, ID 404 m. głosowy, ID 444 ślinianka
+  podżuchwowa, ID 445 dopływy VCI, ID 448 splot trzewny, ID 450 ściana tylna
+  przedsionka, ID 462 zbiornik mleczu, ID 473 Th2 gałęzie brzuszne).
+- Klucz autora dyskusyjny merytorycznie (autor pogrubił dwie odpowiedzi, lub
+  sam w komentarzu napisał że klucz wątpliwy).
+- Klucz autora ewidentnie błędny — w wyjaśnieniu sugestia korekty w SQL.
+- Niezgodności nomenklaturowe między batchami (do ustalenia jednego standardu).
+
+KLUCZOWE NIEZGODNOŚCI/BŁĘDY (do ustalenia w SQL):
+- ID 414 (B25, m. napinacz błony bębenkowej): klucz autora D (n. twarzowy VII)
+  jest BŁĘDNY. Poprawne C (n. żuchwowy V3) – m. napinacz błony bębenkowej
+  unerwiony przez gałąź V3 (n. trójdzielny). W SQL skorygować na C.
+- ID 421 (B33, żołądek): klucz autora E (splot podbrzuszny górny) BŁĘDNY.
+  Żołądek unerwiony przez splot trzewny i n. X (B częściowo prawdziwe, ale też
+  zła). Sugestia korekty w SQL.
+- ID 424 (B36, splot szyjny): autor sam napisał w PDF "najlepsza z najgorszych
+  odpowiedzi D ale nadal jest niepoprawna". Klucz D dyskusyjny.
+- ID 426 (B38, m. SIAI – przyczepy do kolca biodrowego przedniego dolnego):
+  autor wskazał A (m. krawiecki) — błędne. Z SIAI odchodzi tylko m. prosty
+  uda (B częściowo). M. krawiecki przyczepia się do SIAS.
+- ID 434 (B47, jądro pośrednio-boczne): klucz autora C8-L2 — zgodne z 
+  batchem 4 (ID 328). Klasyczna anatomia (Bochenek): Th1-L2. Niezgodność
+  nomenklaturowa do śledzenia w bazie.
+- ID 445 (B59, dopływy VCI): autor zaznaczył jako klucz OBA D i E na zielono.
+  Wybrano D jako kanoniczne, ale E też poprawne.
+- ID 458 (B74, trójkąt łopatkowo-obojczykowy): autor pogrubił 3 opcje (a, c, e).
+  Wybrano A.
+- ID 463 (B79, szczelina tylna mm. pochyłych): autor zaznaczył A na zielono,
+  ale POPRAWIŁ na B boldem (jak w innych pytaniach z dwoma mechanizmami).
+  Wybrano B (anatomicznie poprawna — żyła leży w szczelinie PRZEDNIEJ).
+
+JAKOŚĆ EGZAMINU: WYRAŹNIE GORSZA od poprzednich (e2024-1, e2024-2, e2025-1/2).
+Autor PDF sam wielokrotnie komentuje absurdalność pytań, błędy nomenklaturowe
+("nie istnieje t. nasieniowodowa, tylko t. nasieniowodu"), brak doczytania
+podręcznika przed drukiem ("Po sesji trzeba jeszcze raz zajrzeć do pytań i
+wylistować jak wielu rzeczy układający nie doczytał przed oddaniem go do
+druku"). Wiele literówek, niedokończonych treści, błędnych kluczy. Stosunek
+pytań z flagą weryfikacji merytorycznej: 24/93 = 26% (poprzednie batche
+typowo 5-10%).
+
+Rozkład odpowiedzi (A-E): A=26, B=18, C=18, D=16, E=15. Lekka nadreprezentacja
+A, ale rozsądny rozkład (target 20% każda).
+
+Rozkład tematyczny:
+- TEMAT_NR 1 (Układ ruchu kończyn): 2
+- TEMAT_NR 3 (Układ ruchu głowy i szyi): 6
+- TEMAT_NR 4 (Układ krążenia): 20
+- TEMAT_NR 5 (Układ oddechowy): 4
+- TEMAT_NR 6 (Układ pokarmowy): 6
+- TEMAT_NR 7 (Układ moczowo-płciowy): 7
+- TEMAT_NR 8 (OUN): 12
+- TEMAT_NR 9 (Obwodowy układ nerwowy): 14
+- TEMAT_NR 10 (Topografia głowy i szyi): 11
+- TEMAT_NR 11 (Topografia kończyn): 4
+- TEMAT_NR 12 (Topografia tułowia): 7
+(TEMAT_NR 2 brak — pytań o układ ruchu tułowia w tym egzaminie nie było)
+
+NOMENKLATURA – AKTUALIZACJA LISTY GLOBALNEJ:
+- Jądro pośrednio-boczne: batch 5 (ID 434) potwierdza C8-L2 — zgodne z batch 4
+  (ID 328). Standard projektu: C8-L2 (zgodnie z ośrodkiem ciliospinalnym 
+  Budge'a-Wallera). Klasyczna anatomia akademicka Th1-L2 — różnica do
+  uwzględnienia w explanations.
+
+ŁĄCZNA BAZA PO BATCHU 5: 385 + 93 = 478 pytań.
+Następne wolne globalne ID: 479.

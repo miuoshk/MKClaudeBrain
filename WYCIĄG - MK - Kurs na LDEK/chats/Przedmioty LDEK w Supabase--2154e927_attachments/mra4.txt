@@ -1,0 +1,198 @@
+ID: CEM-MRA1-091
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Mózg nie magazynuje tlenu – jego zapas wystarcza na ok. 10 sekund, a nieodwracalne uszkodzenie pojawia się po 4–6 minutach niedotlenienia.
+WYJAŚNIENIE:
+Mózg zużywa ok. 20% tlenu przy 2% masy ciała i praktycznie nie ma rezerw – **zapas tlenu wystarcza na ok. 10 sekund**. Po tym czasie od ustania przepływu mózgowego dochodzi do utraty przytomności.
+
+Przyczyną jest wysoki metabolizm tlenowy neuronów przy braku magazynów tlenu i glikogenu. Kolejne progi to drgawki i bezdech po kilkudziesięciu sekundach oraz **nieodwracalne uszkodzenie po 4–6 minutach** – stąd nacisk na natychmiastowe uciskanie klatki piersiowej.
+PIVOT: c | 4–6 minut to czas do nieodwracalnego uszkodzenia, nie wielkość zapasu tlenu
+DLACZEGO-NIE:
+b: Po minucie bez przepływu mózgowego zapas tlenu jest dawno wyczerpany, a pacjent jest nieprzytomny od kilkudziesięciu sekund.
+c: Przedział 4–6 minut opisuje próg nieodwracalnego uszkodzenia neuronów, a nie czas, na jaki starcza zapas tlenu.
+d: 5–10 minut to czas, po którym uszkodzenie mózgu jest już utrwalone, a nie rezerwa tlenowa.
+e: 10–20 minut bez krążenia oznacza rozległe, zwykle nieodwracalne uszkodzenie mózgu w normotermii.
+PUŁAPKA: Zapas tlenu (sekundy) myli się z czasem do nieodwracalnego uszkodzenia mózgu (4–6 minut).
+PROJEKT:
+wiedza-ogólna: fizjologia niedotlenienia mózgu – zapas tlenu ok. 10 s, utrata przytomności po ok. 10–15 s, nieodwracalne uszkodzenie po 4–6 min
+pewność: 2
+---
+ID: CEM-MRA1-092
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Chrapanie oznacza niedrożność przez język, gulgotanie – płyn w drogach oddechowych, świsty – skurcz oskrzeli, stridor – zwężenie krtani.
+WYJAŚNIENIE:
+Każde z czterech zestawień dźwięku z przyczyną jest poprawne, więc prawidłowa jest opcja obejmująca je wszystkie. Rodzaj dźwięku wskazuje **poziom niedrożności**.
+
+Chrapanie powstaje, gdy nasada języka opada na tylną ścianę gardła. Gulgotanie to przepływ powietrza przez płyn (krew, woda, wymiociny) w gardle. Świsty powstają w zwężonych oskrzelach (astma, skurcz oskrzeli). **Stridor** to dźwięk z zwężonej krtani, np. przy obrzęku lub kurczu krtani.
+PIVOT: d | stridor to częściowa niedrożność krtani – zestawienie poprawne, nie jedyne poprawne
+DLACZEGO-NIE:
+a: Zestawienie chrapania z opadnięciem języka jest poprawne, ale nie jedyne poprawne w tym pytaniu.
+b: Gulgotanie przy płynie w drogach oddechowych to poprawne zestawienie, lecz pozostałe także są prawidłowe.
+c: Świsty przy astmie są poprawnym zestawieniem, ale równie poprawne są trzy pozostałe pary.
+d: Stridor przy częściowej niedrożności krtani jest poprawny, lecz nie wyczerpuje listy prawidłowych zestawień.
+PROJEKT:
+wiedza-ogólna: dźwięki częściowej niedrożności dróg oddechowych (chrapanie, gulgotanie, świsty, stridor) i ich przyczyny
+pewność: 2
+---
+ID: CEM-MRA1-093
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Lidokaina w zatrzymaniu krążenia ma miejsce tylko w opornym VF/pVT jako alternatywa amiodaronu, nie w każdym zatrzymaniu akcji serca.
+WYJAŚNIENIE:
+Błędne jest przypisanie lidokainy do **zatrzymania akcji serca** ogółem. W asystolii i PEA leki antyarytmiczne nie mają zastosowania, a w VF/pVT lekiem pierwszego wyboru po trzeciej defibrylacji jest **amiodaron 300 mg**.
+
+Lidokaina działa na pobudliwość komór, więc ma sens tylko w rytmach komorowych. W wytycznych ERC 2021 lidokaina 100 mg pozostaje alternatywą amiodaronu w opornym VF/pVT. Pozostałe pary wskazanie–lek odpowiadają klasycznym zestawom leków ratunkowych.
+PIVOT: a | atropina w objawowej bradykardii to wskazanie trafne mimo nietypowo zapisanej ampułki
+DLACZEGO-NIE:
+a: Trafne: atropina jest lekiem pierwszego rzutu w objawowej bradykardii, łącznie do 3 mg.
+b: Trafne: lidokaina 100 mg (1–1,5 mg/kg) służy do leczenia komorowych zaburzeń rytmu serca.
+c: Trafne: werapamil dożylnie przerywa napadowy częstoskurcz nadkomorowy, gdy manewry wagalne i adenozyna zawiodą.
+e: Trafne: dopamina lub dobutamina we wlewie wspierają krążenie w objawowej hipotonii.
+PUŁAPKA: Ta sama ampułka lidokainy pojawia się dwa razy – błąd tkwi we wskazaniu, nie w dawce.
+PROJEKT:
+dowód-www: [https://esanum.com/today/posts/erc-guidelines-2021-adult-advanced-life-support] „After the third shock: amiodarone 300 mg or lidocaine 100 mg iv/io.”
+wiedza-ogólna: wskazania atropiny, werapamilu, dopaminy/dobutaminy w stanach nagłych
+pewność: 2
+spór-klucza: [siła: średnia] Lidokaina 100 mg jest dopuszczalna w zatrzymaniu krążenia z VF/pVT, więc zestawienie jest błędne tylko w odniesieniu do zatrzymania akcji serca ogółem; zapis dawki atropiny (2 amp. 10 ml, 1,0 mg/10 ml) jest nietypowy
+---
+ID: CEM-MRA1-094
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: e
+ZASADA: BLS kupuje czas – przeżycie zatrzymania krążenia zależy od wdrożenia ALS: drożności dróg oddechowych, monitorowania, defibrylacji i leków.
+WYJAŚNIENIE:
+Pytanie wymienia cztery składowe **zaawansowanych zabiegów resuscytacyjnych (ALS)**: zabezpieczenie dróg oddechowych z wentylacją, monitorowanie i rozpoznanie rytmu, defibrylację z kardiowersją oraz farmakoterapię. Wszystkie razem stanowią ciąg leczenia, więc prawidłowa jest opcja obejmująca każdą z nich.
+
+BLS jedynie podtrzymuje przepływ krwi i natlenienie do czasu leczenia przyczynowego. Przeżycie rośnie, gdy po RKO szybko następuje **defibrylacja** i dalsze postępowanie zaawansowane.
+PIVOT: c | defibrylacja jest kluczowa, ale ALS obejmuje też drogi oddechowe, monitorowanie i leki
+DLACZEGO-NIE:
+a: Zabezpieczenie dróg oddechowych z intubacją jest elementem ALS, ale nie jedynym warunkiem poprawy przeżycia.
+b: Monitorowanie i rozpoznanie rytmu to tylko jeden z elementów ALS, bez defibrylacji i leków nie wystarcza.
+c: Defibrylacja i kardiowersja to najsilniejszy element ALS, lecz pytanie obejmuje cały zestaw działań zaawansowanych.
+d: Leczenie farmakologiczne uzupełnia ALS, ale samo nie zastępuje defibrylacji ani zabezpieczenia dróg oddechowych.
+PROJEKT:
+dowód-www: [https://www.cprguidelines.eu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf] „can be markedly increased if victims receive immediate CPR and a defibrillator is used”
+wiedza-ogólna: składowe ALS uzupełniające BLS
+pewność: 2
+---
+ID: CEM-MRA1-095
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Ciśnienie tętnicze powyżej 200/115 mmHg (ASA IV) wyklucza rutynowe leczenie stomatologiczne i wymaga pilnej konsultacji lekarskiej.
+WYJAŚNIENIE:
+Ciśnienie **>200/115 mmHg** odpowiada kategorii ASA IV: po ponownym pomiarze po 5 minutach odstępuje się od leczenia rutynowego i kieruje pacjenta na pilną konsultację lekarską.
+
+Stres i ból zabiegu oraz adrenalina w znieczuleniu dodatkowo podnoszą ciśnienie, co grozi udarem, ostrą niewydolnością lewej komory lub zawałem. Pozostałe parametry mieszczą się w zakresach akceptowanych przed zabiegiem.
+PIVOT: e | masa ciała nie jest parametrem życiowym wykluczającym leczenie stomatologiczne
+DLACZEGO-NIE:
+a: Częstość 60–110/min mieści się w zakresie akceptowanym przed leczeniem stomatologicznym.
+b: Ciepłota w jamie ustnej 36,1–37,5°C jest prawidłowa i nie stanowi przeciwwskazania.
+d: 12–16 oddechów na minutę to prawidłowa częstość oddechów u dorosłego.
+e: Masa ciała powyżej 130 kg wymaga dostosowania fotela i sprzętu, ale sama nie jest przeciwwskazaniem do leczenia.
+PROJEKT:
+dowód-www: [https://www.slideshare.net/HamdiAlaqal/emergencyplanppt] „Recheck BP in 5 minutes  Immediate medical consultation  No routine treatment  Emergency treatment in hospital”
+wiedza-ogólna: wytyczne Malameda dotyczące ciśnienia tętniczego i parametrów życiowych przed leczeniem stomatologicznym (ASA IV: >200/115 mmHg)
+pewność: 2
+---
+ID: CEM-MRA1-096
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: b
+ZASADA: W stanie nagłym w gabinecie stomatologicznym obowiązuje schemat P-A-B-C-D: pozycja, drogi oddechowe, oddychanie, krążenie, leczenie ostateczne.
+WYJAŚNIENIE:
+Postępowanie w gabinecie zaczyna się od **ułożenia pacjenta (P)**, potem kolejno drogi oddechowe (A), oddychanie (B), krążenie (C) i leczenie ostateczne (D). Kolejność 4, 1, 2, 3 i 5 odpowiada temu schematowi.
+
+Pozycja jest pierwsza, bo większość stanów nagłych w fotelu (omdlenie, niedociśnienie) ustępuje po ułożeniu na plecach z uniesionymi nogami. Dalsza ocena A-B-C wykrywa zagrożenia życia w kolejności, w jakiej najszybciej zabijają.
+PIVOT: c | po pozycji ocenia się drogi oddechowe i oddech przed krążeniem
+DLACZEGO-NIE:
+a: Pozycja pacjenta stoi w schemacie na początku, a nie po ocenie krążenia.
+c: Ocena oddechu poprzedza ocenę krążenia, więc krążenie przed oddychaniem łamie kolejność A-B-C.
+d: Ułożenie pacjenta jest pierwszym krokiem, nie elementem wstawionym między oddychanie a krążenie.
+e: Krążenie oceniane przed drogami oddechowymi i oddechem odwraca sekwencję A-B-C po ułożeniu pacjenta.
+PROJEKT:
+wiedza-ogólna: schemat P-A-B-C-D postępowania w stanach nagłych w gabinecie stomatologicznym (Malamed)
+pewność: 2
+---
+ID: CEM-MRA1-097
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: c
+ZASADA: Maska FFP2 bez zastawki chroni obie strony – zastawka wydechowa chroni tylko użytkownika, bo wydychane powietrze nie jest filtrowane.
+WYJAŚNIENIE:
+Ochronę **obu stron** zapewnia półmaska filtrująca FFP2 **bez zastawki wydechowej**: filtruje powietrze wdychane przez lekarza i wydychane do otoczenia pacjenta.
+
+Zastawka wydechowa otwiera się przy wydechu i wypuszcza niefiltrowane powietrze, więc nawet FFP3 z zastawką nie chroni pacjenta przed zakażonym lekarzem. Maski chirurgiczne i materiałowe słabo przylegają i nie zatrzymują skutecznie aerozolu.
+PIVOT: d | zastawka wydechowa przepuszcza niefiltrowany wydech – chroni tylko noszącego
+DLACZEGO-NIE:
+a: Maska chirurgiczna nie przylega szczelnie i nie zatrzymuje aerozolu w stopniu porównywalnym z FFP2.
+b: Maska materiałowa ma najmniejszą skuteczność filtracji i nie jest środkiem ochrony indywidualnej.
+d: FFP2 i FFP3 z zastawką wydechową chronią użytkownika, ale wypuszczają niefiltrowane powietrze wydechowe na pacjenta.
+e: FFP1 ma najniższą klasę filtracji półmasek i nie jest zalecana przy procedurach generujących aerozol.
+PUŁAPKA: Wyższa klasa (FFP3) kusi, ale zastawka wydechowa wyklucza ochronę pacjenta.
+PROJEKT:
+wiedza-ogólna: budowa i działanie półmasek filtrujących FFP z zastawką i bez zastawki wydechowej
+pewność: 2
+---
+ID: CEM-MRA1-098
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: e
+ZASADA: Zasada dwójek: supresję kory nadnerczy podejrzewa się przy ≥20 mg kortyzonu dziennie przez ≥2 tygodnie w ciągu ostatnich 2 lat.
+WYJAŚNIENIE:
+Wszystkie trzy kryteria tworzą **zasadę dwójek** (rule of twos): dawka co najmniej **20 mg kortyzonu** lub równoważnika na dobę, czas leczenia co najmniej **2 tygodnie**, terapia w ciągu ostatnich **2 lat**.
+
+Egzogenne glikokortykosteroidy hamują oś podwzgórze–przysadka–nadnercza. Kora nadnerczy po takim leczeniu może nie odpowiedzieć na stres zabiegu wyrzutem kortyzolu, co grozi przełomem nadnerczowym z hipotonią i wstrząsem.
+PIVOT: d | brak trzeciego kryterium – terapii w ciągu ostatnich 2 lat
+DLACZEGO-NIE:
+a: Dawka 20 mg kortyzonu dziennie to tylko jedno z trzech kryteriów zasady dwójek.
+b: Czas terapii co najmniej 2 tygodnie jest kryterium prawdziwym, ale niepełnym.
+c: Steroidoterapia w ciągu 2 ostatnich lat to jedno kryterium, uzupełniane dawką i czasem leczenia.
+d: Zestaw dawki i czasu leczenia pomija trzecie kryterium – terapię w ciągu ostatnich 2 lat.
+PROJEKT:
+dowód-www: [https://dimensionsofdentalhygiene.com/?p=4737] „The Rule of Twos states that adrenal suppression may occur if a patient is taking 20 mg of cortisone or its equivalent daily”
+pewność: 2
+uwaga: Zasada dwójek jest regułą historyczną; współczesne źródła stomatologiczne podważają jej przydatność u chorych z wtórną niewydolnością nadnerczy.
+---
+ID: CEM-MRA1-099
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: b
+ZASADA: AED zaleca wyładowanie tylko w rytmach do defibrylacji: migotaniu komór i częstoskurczu komorowym bez tętna.
+WYJAŚNIENIE:
+AED analizuje rytm i zaleca wyładowanie wyłącznie w **migotaniu komór (VF)** lub **częstoskurczu komorowym bez tętna (pVT)**. W pozostałych rytmach komunikat brzmi: wyładowanie niewskazane, kontynuuj RKO.
+
+Defibrylacja depolaryzuje jednocześnie cały mięsień sercowy, co pozwala węzłowi zatokowemu przejąć rytm. W asystolii i PEA nie ma chaotycznej aktywności do przerwania, więc wyładowanie nie przynosi korzyści.
+PIVOT: e | w PEA aktywność elektryczna jest zorganizowana – wyładowanie nie jest zalecane
+DLACZEGO-NIE:
+a: Nie przy każdym zatrzymaniu – w asystolii i PEA AED nie zaleca wyładowania.
+c: Blok przedsionkowo-komorowy wymaga stymulacji lub leków, a nie defibrylacji.
+d: W asystolii nie ma rytmu do przerwania, więc AED wyładowania nie zaleca.
+e: Aktywność elektryczna bez tętna to rytm niedefibrylacyjny – AED poleca kontynuację RKO.
+PROJEKT:
+dowód-www: [https://www.cprguidelines.eu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf] „For other heart rhythms (including asystole and a normal rhythm), no shock is advised.”
+pewność: 3
+---
+ID: CEM-MRA1-100
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Podczas analizy rytmu przez AED nikt nie dotyka poszkodowanego – ruch i uciskanie zakłócają analizę.
+WYJAŚNIENIE:
+Komunikat o analizie rytmu oznacza, że **wszyscy odsuwają się i nikt nie dotyka pacjenta**, również ratownik uciskający klatkę piersiową.
+
+Uciskanie i wentylacja wywołują artefakty ruchowe, które mogą zafałszować analizę rytmu. Przerwa w uciśnięciach ma być jak najkrótsza – trwa tylko na czas analizy i ewentualnego wyładowania.
+PIVOT: b | uciskanie klatki piersiowej zakłóca analizę rytmu przez AED
+DLACZEGO-NIE:
+b: Uciskanie klatki piersiowej w czasie analizy wywołuje artefakty ruchowe i jest przerywane na czas analizy.
+c: Wentylacja usta-usta to dotykanie pacjenta, więc w czasie analizy również jest przerywana.
+d: Wystarczy brak kontaktu z pacjentem – odległość 10 m nie ma uzasadnienia.
+e: Analiza trwa kilka sekund, a przerwa w RKO ma być możliwie najkrótsza, nie 2 min.
+PROJEKT:
+dowód-www: [https://www.cprguidelines.eu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf] „Ensure that nobody is touching the victim whilst the AED is analysing the heart rhythm.”
+pewność: 3
+---

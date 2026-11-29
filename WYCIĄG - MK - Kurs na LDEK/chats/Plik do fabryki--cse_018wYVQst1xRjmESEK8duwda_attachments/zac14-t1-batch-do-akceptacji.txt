@@ -1,0 +1,256 @@
+ID: ZAC14-001
+TEMAT: ZAC-14
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wyboru materiału do wypełnienia ostatecznego ubytku próchnicowego dokonuje się z uwzględnieniem:
+
+A. rodzaju znieczulenia, umiejscowienia ubytku, jego rozległości i głębokości oraz kosztu wypełnienia
+B. pochodzenia ubytku, umiejscowienia na zębie, jego rozległości i głębokości, warunków okluzji, wieku pacjenta, oczekiwań estetycznych oraz kosztu wypełnienia
+C. pochodzenia i umiejscowienia ubytku, jego rozległości i głębokości, usytuowania względem dziąsła oraz warunków okluzji i kosztu wypełnienia
+D. wyłącznie rozległości i głębokości ubytku oraz jego umiejscowienia względem kieszonki dziąsłowej
+E. rodzaju znieczulenia, stopnia współpracy pacjenta oraz kosztu wypełnienia
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wybór materiału do wypełnienia ostatecznego jest decyzją wieloczynnikową, nie sprowadza się do pojedynczego kryterium. Rozstrzygają łącznie: **pochodzenie i umiejscowienie ubytku**, jego **rozległość i głębokość**, **usytuowanie względem kieszonki dziąsłowej**, **warunki okluzji** oraz koszt wypełnienia. Dodanie do tej listy czynnika niezwiązanego bezpośrednio z samym ubytkiem, takiego jak wiek pacjenta czy rodzaj znieczulenia, poszerza kryteria poza to, co faktycznie decyduje o wyborze materiału odtwórczego — brzmi wiarygodnie, ale miesza dwie różne kategorie decyzji klinicznych. Pominięcie któregokolwiek z wymienionych elementów, na przykład sprowadzenie wyboru wyłącznie do rozległości i głębokości, tworzy niepełny, zbyt wąski zestaw kryteriów.
+
+PROJEKT:
+encja: kryteria wyboru materiału do wypełnienia ostatecznego
+dowód: [14.3] "Wybór materiału powinien uwzględniać pochodzenie ubytku, umiejscowienie na zębie i powierzchni, rozległość i głębokość, usytuowanie względem kieszonki dziąsłowej, warunki okluzji i koszt wypełnienia."
+A: mutacja=zakres | kotwica=trzy realne kryteria są obecne | granica=rodzaj znieczulenia nie jest kryterium doboru materiału
+B: mutacja=zakres (dołożone kryteria) | kotwica=wszystkie prawdziwe kryteria są obecne | granica=wiek pacjenta i oczekiwania estetyczne nie figurują w tej liście
+C: KLUCZ
+D: mutacja=zakres (zawężony) | kotwica=dwa z realnych kryteriów są obecne | granica=pomija pochodzenie, umiejscowienie na powierzchni, okluzję i koszt
+E: mutacja=zakres | kotwica=koszt jest realnym kryterium | granica=rodzaj znieczulenia i współpraca pacjenta nie są kryteriami doboru materiału
+
+---
+ID: ZAC14-002
+TEMAT: ZAC-14
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących klasyfikacji ubytków próchnicowych według Blacka:
+
+1) klasa II obejmuje ubytki rozpoczynające się na powierzchniach żujących zębów przedtrzonowych i trzonowych
+2) klasa III obejmuje ubytki rozpoczynające się na powierzchniach stycznych zębów przednich z zachowaniem kąta siecznego
+3) klasa V obejmuje wyłącznie ubytki rozpoczynające się na powierzchni wargowej zębów przednich
+4) klasyfikacja Blacka uwzględnia ocenę zaawansowania zmiany próchnicowej oraz próchnicy wtórnej
+5) klasę VI, ze względu na rzadkość występowania próchnicy w tej lokalizacji, na ogół pomija się w klasyfikacji klinicznej
+
+A. 2 i 3
+B. tylko 2
+C. 1 i 5
+D. 1, 2 i 4
+E. 2 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Klasyfikacja Blacka porządkuje ubytki według **umiejscowienia**, nie według głębokości czy rokowania. Klasa III obejmuje powierzchnie styczne zębów przednich **z zachowaniem kąta siecznego** — to rozróżnienie oddziela ją od klasy IV, w której kąt sieczny zostaje utracony. Klasę VI pomija się w praktyce klinicznej, bo próchnica na brzegach siecznych i szczytach guzków występuje rzadko dzięki naturalnemu samooczyszczaniu tych powierzchni. Pułapką jest przypisanie klasie II powierzchni żujących, które w rzeczywistości należą do klasy I, oraz zawężenie klasy V wyłącznie do zębów przednich, mimo że obejmuje ona wszystkie grupy zębowe. Klasyfikacja Blacka jest też celowo ograniczona — nie ocenia zaawansowania zmiany, próchnicy korzenia ani próchnicy wtórnej.
+
+PROJEKT:
+encja: klasyfikacja ubytków próchnicowych wg Blacka
+prawda: 2, 5
+fałsz: 1 — [14.1] "Klasa II – ubytki rozpoczynające się na powierzchniach stycznych zębów przedtrzonowych i trzonowych."; 3 — [14.1] "Klasa V – ubytki rozpoczynające się na 1/3 przydziąsłowej części powierzchni wargowej/policzkowej i podniebiennej/językowej wszystkich zębów."; 4 — [14.1] "Klasyfikacja ta nie obejmuje oceny zaawansowania zmiany próchnicowej, próchnicy korzenia, próchnicy wtórnej i leczenia ubytków twardych tkanek niepróchnicowego (niebakteryjnego) pochodzenia."
+dowód: [14.1] "Klasa III – ubytki rozpoczynające się na powierzchniach stycznych zębów przednich (zębów siecznych i kłów) z zachowaniem kąta siecznego."
+A: mutacja=podmiana pozycji 5 na 3 | kotwica=oba dotyczą zawężenia/wyjątku klasyfikacyjnego | granica=pozycja 3 jest fałszywa, pozycja 5 prawdziwa
+B: mutacja=usunięcie pozycji 5 | kotwica=pozycja 2 sama w sobie jest prawdziwa | granica=pomija drugie prawdziwe stwierdzenie o klasie VI
+C: mutacja=podmiana pozycji 2 na 1 | kotwica=obie dotyczą klas o niskich numerach | granica=pozycja 1 jest fałszywa, pozycja 2 prawdziwa
+D: mutacja=podmiana pozycji 5 na 1, 4 | kotwica=trzy pozycje brzmią jak spójny zestaw faktów o klasyfikacji | granica=pozycje 1 i 4 są fałszywe
+E: KLUCZ
+
+---
+ID: ZAC14-003
+TEMAT: ZAC-14
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Podczas opracowania ubytku klasy II u dorosłego pacjenta na powierzchni stycznej zęba sąsiedniego stwierdzono początkową zmianę próchnicową w postaci białej plamy, bez klinicznie widocznego ubytku. Na zdjęciu rentgenowskim nie stwierdzono cech demineralizacji zębiny w tym miejscu. Postępowaniem z wyboru wobec tej zmiany jest:
+
+A. natychmiastowe opracowanie ubytku i wypełnienie materiałem kompozytowym mimo braku ubytku widocznego klinicznie
+B. remineralizacja zmiany z kontrolą radiologiczną po upływie 12 miesięcy, bez wcześniejszej oceny klinicznej
+C. wyłącznie obserwacja kliniczna zmiany, bez wykonywania kontrolnego zdjęcia rentgenowskiego
+D. remineralizacja zmiany z kontrolą kliniczną i radiologiczną po upływie 3–6 miesięcy
+E. natychmiastowe opracowanie ubytku z założeniem podkładu ochronnego i wypełnieniem materiałem kompozytowym, niezależnie od wyniku kontroli radiologicznej zębiny
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zmiana w postaci **białej plamy**, bez towarzyszącej demineralizacji zębiny widocznej radiologicznie, oznacza wczesny, jeszcze odwracalny etap procesu próchnicowego, sprzed powstania ubytku tkanek twardych. Postępowaniem z wyboru jest więc **remineralizacja**, a nie opracowanie mechaniczne — interwencja chirurgiczna na tym etapie oznaczałaby poświęcenie tkanki, którą wciąż można uratować. Kontrola musi być dwuskładnikowa (kliniczna i radiologiczna) i przeprowadzona po **3–6 miesiącach**: krótszy odstęp nie pozwala ocenić dynamiki zmiany, a wydłużenie go do 12 miesięcy przy jednoczesnej rezygnacji z oceny klinicznej opóźnia wykrycie ewentualnej progresji. Najsilniejszą pułapką jest wariant łączący od razu opracowanie, podkład i wypełnienie — brzmi jak postępowanie "na wszelki wypadek", ale niepotrzebnie poświęca zdrową tkankę zęba wbrew zasadzie maksymalnego jej zachowania.
+
+PROJEKT:
+encja: postępowanie z wczesną, przedubytkową zmianą próchnicową (plamą) na powierzchni stycznej
+dowód: [14.3] "Często na sąsiednim zębie występuje początkowa zmiana próchnicowa w postaci plamy. Gdy na zdjęciu rentgenowskim nie dostrzega się demineralizacji zębiny, przeprowadza się remineralizację z następczą kontrolą kliniczną i radiologiczną po upływie 3–6 miesięcy."
+A: mutacja=inwazyjność | kotwica=czujność wobec sąsiedniego ubytku jest uzasadniona | granica=zmiana bez ubytku klinicznego nie kwalifikuje się do opracowania
+B: mutacja=czas kontroli | kotwica=remineralizacja jako metoda jest poprawna | granica=kontrola po 3–6, nie po 12 miesiącach, i musi obejmować ocenę kliniczną
+C: mutacja=zakres kontroli | kotwica=obserwacja kliniczna jest częścią prawidłowego postępowania | granica=kontrola musi być też radiologiczna, nie wyłącznie kliniczna
+D: KLUCZ
+E: mutacja=inwazyjność (długa pułapka) | kotwica=szczegółowość i "kompletność" procedury brzmi bezpiecznie | granica=opracowanie i wypełnienie zmiany bez ubytku jest niepotrzebną utratą tkanek zęba
+
+---
+ID: ZAC14-004
+TEMAT: ZAC-14
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Zależność między minimalnie interwencyjną stomatologią a minimalnie inwazyjną stomatologią (mikrostomatologią) polega na tym, że:
+
+A. oba terminy są synonimami i określają tożsamy zakres postępowania klinicznego
+B. minimalnie inwazyjna stomatologia jest pojęciem szerszym, obejmującym całość działań od profilaktyki po leczenie chirurgiczne
+C. minimalnie inwazyjna stomatologia (mikrostomatologia) jest częścią minimalnie interwencyjnej stomatologii i promuje jak najmniej inwazyjne wykonanie leczenia we wszystkich specjalnościach
+D. minimalnie interwencyjna stomatologia dotyczy wyłącznie technicznego sposobu wykonania opracowania ubytku, a mikrostomatologia obejmuje edukację pacjenta
+E. minimalnie interwencyjna stomatologia jest częścią minimalnie inwazyjnej stomatologii, a jej zastosowanie ogranicza się wyłącznie do zabiegów odtwórczych wykonywanych w zębach bocznych z użyciem materiałów kompozytowych
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zależność między obiema koncepcjami jest **hierarchiczna, nie równorzędna**. Minimalnie interwencyjna stomatologia to szerszy program obejmujący całość postępowania — od profilaktyki i edukacji pacjenta po samo leczenie — natomiast minimalnie inwazyjna stomatologia, czyli **mikrostomatologia**, jest jej **częścią składową**, odnoszącą się konkretnie do sposobu technicznego wykonania zabiegu, gdy leczenie jest już niezbędne. Odwrócenie tej relacji jest błędem szczególnie łatwym do popełnienia, bo oba polskie terminy brzmią niemal identycznie ("interwencyjna" wobec "inwazyjna"), mimo odmiennego zakresu znaczeniowego. Traktowanie ich jako synonimów albo przypisywanie edukacji pacjenta wyłącznie mikrostomatologii miesza poziom ogólnej strategii z poziomem samego wykonania zabiegu.
+
+PROJEKT:
+encja: relacja między minimalnie interwencyjną a minimalnie inwazyjną stomatologią
+dowód: [14.3] "Zatem minimalnie inwazyjna stomatologia (minimal invasive dentistry – MID), zwana też mikrostomatologią (micro dentistry), jest częścią minimalnie interwencyjnej stomatologii promującą takie leczenie we wszystkich specjalnościach stomatologicznych."
+A: mutacja=relacja (fałszywa tożsamość) | kotwica=oba terminy brzmią bardzo podobnie | granica=jeden jest częścią drugiego, nie synonimem
+B: mutacja=relacja (odwrócona hierarchia) | kotwica=jeden z terminów faktycznie jest szerszy | granica=to interwencyjna, nie inwazyjna, jest pojęciem nadrzędnym
+C: KLUCZ
+D: mutacja=relacja (odwrócone przypisanie zakresu) | kotwica=oba terminy rzeczywiście różnią się zakresem | granica=to interwencyjna obejmuje edukację, a inwazyjna dotyczy techniki wykonania — role są zamienione
+E: mutacja=relacja (odwrócona hierarchia, długa pułapka) | kotwica=szczegółowy, precyzyjnie brzmiący opis dzięki dodanemu zawężeniu | granica=hierarchia jest odwrócona, a zawężenie do zębów bocznych i materiałów kompozytowych jest wymyślone
+
+---
+ID: ZAC14-005
+TEMAT: ZAC-14
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących koncepcji minimalnie interwencyjnej stomatologii (MID):
+
+1) podstawą MID jest remineralizacja zmiany próchnicowej przebiegającej bez ubytku tkanek twardych
+2) celem MID jest wyłączne chirurgiczne usunięcie zmienionych próchnicowo tkanek i ich odbudowa materiałem wypełniającym
+3) do działań MID należy naprawa istniejącego wypełnienia zamiast jego całkowitej wymiany
+4) redukcja liczby bakterii próchnicotwórczych ogranicza ryzyko dalszej demineralizacji i powstania ubytku tkanek
+5) kontrola przebiegu choroby próchnicowej stanowi jedno z działań uwzględnianych w koncepcji MID
+
+A. 1, 3, 4 i 5
+B. 1, 2, 3 i 5
+C. 1, 2 i 4
+D. 1 i 4
+E. 2, 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Koncepcja minimalnie interwencyjnej stomatologii opiera się na **czterech** konkretnych działaniach: remineralizacji zmiany bez ubytku tkanek, redukcji bakterii próchnicotwórczych, naprawie wypełnienia zamiast jego wymiany oraz kontroli przebiegu choroby próchnicowej. Fałszywym elementem jest przypisanie jej wyłącznie chirurgicznego, inwazyjnego schematu — to opis podejścia **sprzed** wprowadzenia MID, które miało zastąpić rutynowe, szerokie wycinanie tkanek postępowaniem możliwie najmniej inwazyjnym tam, gdzie leczenie jest konieczne. Cztery prawdziwe działania tworzą spójną całość: od zapobiegania progresji zmiany, przez ograniczenie przyczyny bakteryjnej, po oszczędne postępowanie z już istniejącym wypełnieniem.
+
+PROJEKT:
+encja: cztery działania koncepcji minimalnie interwencyjnej stomatologii (MID)
+prawda: 1, 3, 4, 5
+fałsz: 2 — [14.3] "Polega ona na jak najwcześniejszym wykryciu pierwotnej zmiany próchnicowej i leczeniu jej za pomocą minimalnie inwazyjnej i optymalnej dla pacjenta metody naprawy uszkodzenia spowodowanego chorobą próchnicową."
+dowód: [14.3] "Jest oparta na czterech działaniach: 1) remineralizacji zmiany próchnicowej bez ubytku tkanek, 2) redukcji bakterii próchnicotwórczych w celu eliminacji ryzyka dalszej demineralizacji zmiany i powstania ubytku tkanek, 3) naprawie wypełnienia zamiast jego wymiany i 4) kontroli choroby próchnicowej."
+A: KLUCZ
+B: mutacja=podmiana pozycji 4 na 2 | kotwica=cztery pozycje sprawiają wrażenie kompletnego zestawu | granica=pozycja 2 jest fałszywa, pozycja 4 prawdziwa
+C: mutacja=podmiana pozycji 3, 5 na 2 | kotwica=trzy pozycje brzmią spójnie jako opis MID | granica=pozycja 2 jest fałszywa, pozycje 3 i 5 prawdziwe
+D: mutacja=usunięcie pozycji 3, 5 | kotwica=dwie pozostawione pozycje są prawdziwe | granica=pomija dwa z czterech realnych działań MID
+E: mutacja=podmiana pozycji 1 na 2 | kotwica=cztery pozycje sprawiają wrażenie kompletnego zestawu | granica=pozycja 2 jest fałszywa, pozycja 1 prawdziwa
+
+---
+ID: ZAC14-006
+TEMAT: ZAC-14
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Celem wypełnienia ubytku próchnicowego nie jest:
+
+A. eliminacja ryzyka próchnicy wtórnej przez materiał bakteriobójczy
+B. usunięcie zmienionych chorobowo tkanek zęba i zatrzymanie dalszego rozwoju procesu próchnicowego
+C. odtworzenie integralności powierzchni zęba
+D. przywrócenie funkcji i estetyki zęba
+E. zachowanie żywej i zdrowej miazgi
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wypełnienie zęba realizuje **cztery** zdefiniowane cele: usunięcie zmienionych chorobowo tkanek z zatrzymaniem procesu próchnicowego, odtworzenie integralności powierzchni zęba, przywrócenie funkcji i estetyki oraz **zachowanie żywej, zdrowej miazgi**. Całkowite wyeliminowanie ryzyka próchnicy wtórnej dzięki bakteriobójczym właściwościom materiału nie figuruje wśród tych celów — żaden dostępny materiał wypełniający nie daje takiej gwarancji, a ryzyko próchnicy wtórnej zależy przede wszystkim od szczelności wypełnienia i higieny jamy ustnej, nie od samego materiału. To pułapka typu "brzmi słusznie": bakteriobójcze działanie części materiałów jest zjawiskiem realnym, ale nie jest zdefiniowanym celem wypełnienia w takim sensie, w jakim są nim pozostałe cztery punkty.
+
+PROJEKT:
+encja: cele wypełnienia ubytku próchnicowego (pytanie negatywne)
+dowód: [14.3] "Wypełnienie zęba ma na celu: 1) usunięcie zmienionych tkanek i zatrzymanie procesu chorobowego, 2) odtworzenie integralności powierzchni zęba, 3) przywrócenie funkcji i estetyki i 4) zachowanie żywej, zdrowej miazgi."
+A: KLUCZ
+B: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowny pierwszy cel z listy źródłowej | granica=nie dotyczy — to prawdziwy, wymieniony wprost cel wypełnienia
+C: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowny drugi cel z listy źródłowej | granica=nie dotyczy — to prawdziwy, wymieniony wprost cel wypełnienia
+D: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowny trzeci cel z listy źródłowej | granica=nie dotyczy — to prawdziwy, wymieniony wprost cel wypełnienia
+E: mutacja=brak (stwierdzenie prawdziwe, foil) | kotwica=dosłowny czwarty cel z listy źródłowej | granica=nie dotyczy — to prawdziwy, wymieniony wprost cel wypełnienia
+
+---
+ID: ZAC14-007
+TEMAT: ZAC-14
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących faz opracowania i wypełniania ubytku według Blacka:
+
+1) fazy I–VI opracowania ubytku obejmują otwarcie ubytku, nadanie zarysu, usunięcie zębiny próchnicowej, nadanie kształtu oporowego, opracowanie brzegów szkliwa oraz nadanie kształtu retencyjnego
+2) fazy VII i VIII, czyli wybór materiału oraz przemycie i osuszenie ubytku, są związane bezpośrednio z wypełnianiem ubytku
+3) fazy IX i X, czyli wypełnienie ubytku oraz wykończenie wypełnienia, są związane z wypełnianiem ubytku
+4) metodyka Blacka wyróżnia dziewięć kolejnych faz opracowania i wypełniania ubytku próchnicowego
+5) faza VII, czyli wybór materiału i jego przygotowanie, poprzedza fazę przemycia i osuszenia ubytku
+
+A. 1, 4 i 5
+B. 1, 3 i 5
+C. 2 i 5
+D. tylko 1
+E. 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Metodyka Blacka obejmuje **dziesięć**, nie dziewięć, kolejnych faz (I–X), pogrupowanych w trzy funkcjonalne bloki: fazy I–VI dotyczą samego opracowania ubytku, fazy VII–VIII to czynności **przygotowawcze** do wypełniania, a dopiero fazy IX–X są bezpośrednio związane z wypełnianiem. Pułapką jest przesunięcie faz VII i VIII do etapu wypełniania — brzmi logicznie, bo obie dotyczą materiału, ale źródło wyraźnie oddziela przygotowanie od samego aktu wypełnienia. Kolejność liter rzymskich odzwierciedla kolejność wykonania, więc faza VII (wybór materiału) z definicji poprzedza fazę VIII (przemycie i osuszenie).
+
+PROJEKT:
+encja: grupowanie i liczba faz opracowania ubytku wg Blacka
+prawda: 1, 3, 5
+fałsz: 2 — [14.2] "Fazy od I do VI dotyczą opracowywania ubytku, fazy VII i VIII obejmują czynności przygotowawcze do wypełniania, a fazy IX i X są związane z wypełnianiem ubytku."; 4 — [14.2] "I – otwarcie ubytku, II – nadanie ubytkowi zarysu, III – usunięcie zębiny próchnicowej, IV – nadanie kształtu oporowego, V – opracowanie brzegów szkliwa, VI – nadanie kształtu retencyjnego, VII – wybór materiału i jego przygotowanie, VIII – przemycie i osuszenie ubytku, IX – wypełnienie ubytku, X – wykończenie wypełnienia."
+dowód: [14.2] "Fazy od I do VI dotyczą opracowywania ubytku, fazy VII i VIII obejmują czynności przygotowawcze do wypełniania, a fazy IX i X są związane z wypełnianiem ubytku."
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=trzy pozycje sprawiają wrażenie spójnego opisu | granica=pozycja 4 jest fałszywa, pozycja 3 prawdziwa
+B: KLUCZ
+C: mutacja=podmiana pozycji 1, 3 na 2 | kotwica=pozycja 5 sama w sobie jest prawdziwa | granica=pozycja 2 jest fałszywa
+D: mutacja=usunięcie pozycji 3, 5 | kotwica=pozycja 1 sama w sobie jest prawdziwa | granica=pomija dwa dalsze prawdziwe stwierdzenia
+E: mutacja=podmiana pozycji 1 na 4 | kotwica=trzy pozycje sprawiają wrażenie spójnego opisu | granica=pozycja 4 jest fałszywa, pozycja 1 prawdziwa
+
+---
+ID: ZAC14-008
+TEMAT: ZAC-14
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Które stwierdzenie prawidłowo opisuje zależność między oceną ryzyka choroby próchnicowej a oceną aktywności zmiany próchnicowej w planowaniu leczenia?
+
+A. ocena ryzyka choroby próchnicowej u pacjenta zastępuje potrzebę oceny aktywności poszczególnych zmian
+B. w planowaniu leczenia istotna jest zarówno ocena ryzyka próchnicy u pacjenta, jak i ocena aktywności zmiany
+C. ocena aktywności zmiany próchnicowej dotyczy wyłącznie pacjenta jako całości, a nie pojedynczego ogniska
+D. ocena aktywności zmiany jest nadrzędna wobec oceny ryzyka i całkowicie ją zastępuje we współczesnym podejściu
+E. obie oceny są tożsame, opierają się na tych samych kryteriach klinicznych i mogą być prowadzone zamiennie przez tego samego badającego w ramach jednej wizyty kontrolnej
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Współczesne planowanie leczenia próchnicy wymaga **dwóch niezależnych ocen**: ryzyka choroby próchnicowej u danego pacjenta oraz aktywności każdej konkretnej zmiany. Źródło podkreśla to spójnikiem "nie tylko… lecz także" — obie oceny są **komplementarne**, żadna nie zastępuje drugiej ani nie jest wobec niej nadrzędna. Zamiana ich ról, na przykład przypisanie oceny aktywności całemu pacjentowi zamiast pojedynczej zmianie, albo twierdzenie, że są tożsame, myli dwa odrębne poziomy diagnostyczne, na których opiera się zindywidualizowane, bardziej "biologiczne" podejście do leczenia.
+
+PROJEKT:
+encja: relacja między oceną ryzyka choroby próchnicowej a oceną aktywności zmiany
+dowód: [14.3] "W planowaniu i wyborze metod leczenia istotna jest ocena nie tylko ryzyka choroby próchnicowej u danego pacjenta, lecz także ocena aktywności każdej zmiany."
+A: mutacja=relacja (fałszywe podporządkowanie) | kotwica=obie oceny rzeczywiście dotyczą tego samego procesu chorobowego | granica=źródło łączy je spójnikiem "nie tylko… lecz także", nie relacją zastępowania
+B: KLUCZ
+C: mutacja=relacja (odwrócony poziom odniesienia) | kotwica=oceny rzeczywiście dotyczą różnych poziomów | granica=to ocena ryzyka dotyczy pacjenta, a ocena aktywności — pojedynczej zmiany, role są zamienione
+D: mutacja=relacja (odwrócone podporządkowanie) | kotwica=obie oceny są rzeczywiście istotne | granica=żadna z ocen nie jest nadrzędna, obie są wymagane łącznie
+E: mutacja=relacja (fałszywa tożsamość) | kotwica=obie oceny dotyczą tego samego pacjenta | granica=oceniają różne poziomy (pacjent vs pojedyncza zmiana), więc nie są tożsame
+
+---

@@ -1,0 +1,174 @@
+=== bch-06-046
+WYJAŚNIENIE:
+Wszystkie pięć zdań prawidłowo opisuje witaminę A: retinal tworzy rodopsynę, gotowe retinoidy pochodzą z pokarmów zwierzęcych, kwas retinowy reguluje ekspresję genów, nadmiar retinolu działa toksycznie, a niedobór sprzyja zakażeniom.
+ZASADA: Retinal służy widzeniu, kwas retinowy ekspresji genów; rośliny dostarczają karotenów, a nie gotowych retinoidów.
+STWIERDZENIA:
+1 | P | retinal jako grupa prostetyczna rodopsyny | 11-cis-retinal połączony z opsyną tworzy rodopsynę pręcików; światło izomeryzuje go do całkowicie-trans-retinalu.
+2 | P | retinoidy tylko w pokarmach zwierzęcych | Gotowe retinoidy występują tylko w produktach zwierzęcych (wątroba, mięso, mleko, tran); warzywa dostarczają karotenów, czyli prowitamin, z których retinal powstaje dopiero w organizmie.
+3 | P | kwas retinowy reguluje ekspresję genów | Kwas retinowy wiąże receptor jądrowy, a kompleks przyłącza się do DNA i reguluje transkrypcję podobnie jak hormony steroidowe.
+4 | P | duże stężenia witaminy A toksyczne | Nadmierna podaż retinolu wywołuje hiperwitaminozę A z nieswoistymi objawami toksycznymi, a w ciąży działa teratogennie.
+5 | P | niedobór a podatność na infekcje | Kwas retinowy podtrzymuje prawidłowy nabłonek; przy niedoborze nabłonki rogowacieją, a kseroftalmię często powikłają zakażenia bakteryjne.
+PIVOT: 2 | karoteny w roślinach to prowitamina, nie gotowy retinoid
+PUŁAPKA: Rośliny są źródłem witaminy A tylko pośrednio: zawierają β-karoten, z którego retinal powstaje dopiero w enterocytach.
+
+PROJEKT:
+dowód: [s.447] „Rodopsyna, barwnik wzrokowy pręcików, składa się z 11-cis-retinalu połączonego z białkiem opsyną”
+dowód: [s.371] „Stanowi on grupę prostetyczną rodopsyny, białka transbłonowego zwanego także purpurą wzrokową, występującego w pręcikach siatkówki”
+dowód: [s.372] „Wątroba, produkty mięsne i mleczne oraz tran są źródłem witaminy A w postaci estrów retinolu, natomiast warzywa dostarczają karotenów, będących prowitaminami”
+dowód: [s.372] „Kompleks kwasu retinowego z receptorem reguluje ekspresję genów poprzez wiązanie się z odpowiednim miejscem w DNA”
+dowód: [s.372] „Wysoka podaż retinolu, ponad 40 mg na dobę, wywołuje nieswoiste efekty toksyczne”
+dowód: [s.449] „Nadmierne spożycie witaminy A (ale nie karotenu) wywołuje zespół toksyczny, zwany hiperwitaminozą A”
+dowód: [s.372] „Pojawia się zespół objawów określanych jako kseroftalmia (wysychanie spojówek), często powikłany infekcjami wywołanymi przez bakterie i chlamydie”
+korekta-treści: trzon „błędnie charakteryzujące” → „prawidłowo charakteryzujące”; wszystkie pięć zdań jest prawdziwych, klucz „wszystkie wymienione” bez zmian (decyzja właściciela 20.11)
+wiedza-ogólna: toksyczność dotyczy retinolu niezwiązanego z białkiem wiążącym retinol (zdanie 4)
+
+=== bch-07-028
+ZASADA: Cyjanek hamuje oksydazę cytochromową; amytal i rotenon blokują przepływ z FMN na CoQ, antymycyna z cytochromu b na c.
+WYJAŚNIENIE:
+Cyjanek, podobnie jak tlenek węgla i azydek, hamuje **oksydazę cytochromową** (kompleks IV): wiąże się z żelazem hemu a₃ w formie utlenionej (Fe³⁺) i blokuje przekazanie elektronów na tlen. Pozostałe opisy przesuwają miejsce blokady: amytal działa przed koenzymem Q, antymycyna przed cytochromem c, a oligomycyna zamyka kanał H⁺ syntazy ATP.
+
+Przy każdym takim bloku przenośniki przed miejscem zahamowania pozostają zredukowane, a za nim utlenione, więc synteza ATP ustaje.
+PIVOT: a | amytal blokuje przepływ na koenzym Q, nie z niego
+DLACZEGO-NIE:
+a: Amytal, podobnie jak rotenon, hamuje przepływ elektronów z FMN na koenzym Q w kompleksie I, czyli przed CoQ, a nie za nim.
+b: Antymycyna hamuje przekazanie elektronów z cytochromu b na cytochrom c w kompleksie III; cytochrom c leży już za blokadą.
+d: Oligomycyna wiąże domenę F₀ syntazy ATP i zamyka kanał H⁺; kompleksu III nie hamuje.
+e: Nie wszystkie zdania są prawdziwe: opisy amytalu, antymycyny i oligomycyny wskazują złe miejsce działania.
+PUŁAPKA: Sformułowania „przepływ z X” i „przepływ na X” wskazują różne ogniwa łańcucha; inhibitor działa między dwoma przenośnikami i liczy się kierunek.
+
+PROJEKT:
+dowód: [s.91] „amytal i rotenon – hamujące przepływ elektronów z FMN na koenzym Q, antymycyna – hamująca przekazywanie elektronów z cytochromu b na cytochrom c oraz cyjanek, tlenek węgla i azydek – hamujące funkcję oksydazy cytochromowej”
+dowód: [s.88] „Jedynie cytochrom a+a3 jest podatny na działanie tych inhibitorów”
+dowód: [s.89] „Antybiotyk ten wiąże się z domeną F₀ syntazy ATP, zamykając kanał H⁺ i uniemożliwiając ponowne wnikanie H⁺ do macierzy, co hamuje fosforylację ADP do ATP”
+dowód: [s.86] „Dlatego wszystkie nośniki elektronów przed blokiem są w pełni zredukowane, podczas gdy te znajdujące się za blokiem są utlenione”
+wiedza-ogólna: cyjanek wiąże Fe³⁺ hemu a₃ (forma utleniona) w oksydazie cytochromowej
+
+=== bch-07-029
+ZASADA: Grzebienie zwiększają powierzchnię błony wewnętrznej, w której leżą kompleksy łańcucha oddechowego i syntaza ATP.
+WYJAŚNIENIE:
+Grzebienie to fałdy **błony wewnętrznej**, a w niej leżą kompleksy łańcucha oddechowego i syntaza ATP. Więcej fałdów oznacza większą powierzchnię, więcej zestawów fosforylacji oksydacyjnej i wyższą wydajność syntezy ATP, której mięsień sercowy, pracujący bez przerwy i tlenowo, potrzebuje więcej niż hepatocyt.
+
+Liczba grzebieni odzwierciedla zapotrzebowanie tkanki na energię, a nie potrzebę magazynowania czy wymiany jonów.
+PIVOT: e | gradient H⁺ wytwarzają kompleksy, a grzebienie dają im miejsce
+DLACZEGO-NIE:
+a: Mitochondrialny DNA leży w macierzy razem z mtRNA i rybosomami; jego obecność nie wymaga fałdowania błony.
+b: Pirogronian nie jest magazynowany w mitochondrium; po wejściu do macierzy ulega przemianie w acetylo-CoA.
+c: Nieprzepuszczalność błony wewnętrznej dla jonów wynika z jej budowy, a nie z liczby grzebieni, które zwiększają tylko jej powierzchnię.
+e: Przepływ H⁺ wyznaczają pompy kompleksów I, III i IV oraz kanał F₀ syntazy ATP; pofałdowanie daje miejsce tym białkom, a nie inny mechanizm wymiany protonów.
+PUŁAPKA: Kilka dystraktorów brzmi fizjologicznie; różnicę między tkankami wyjaśnia dopiero związek kształtu błony z wydajnością syntezy ATP.
+
+PROJEKT:
+dowód: [s.84] „Zawiera również pofałdowania zwane grzebieniami, które znacznie zwiększają jej powierzchnię”
+dowód: [s.84] „Wewnętrzna błona mitochondrialna jest niezwykle bogata w białka, z których ponad połowa jest bezpośrednio zaangażowana w fosforylację oksydacyjną”
+dowód: [s.84] „Macierz zawiera również mitochondrialny kwas dezoksyrybonukleinowy (mtDNA), kwas rybonukleinowy (mtRNA) i rybosomy”
+dowód: [s.83] „wewnętrzna błona jest wyspecjalizowaną strukturą, nieprzepuszczalną dla większości małych jonów, w tym H⁺”
+dowód: [s.90] „Tkanki z największym zapotrzebowaniem na ATP (na przykład ośrodkowy układ nerwowy, mięśnie szkieletowe, mięsień sercowy i wątroba)”
+wiedza-ogólna: kardiomiocyty mają gęściej upakowane grzebienie niż hepatocyty
+
+=== bch-07-030
+WYJAŚNIENIE:
+Rozprzęgaczem jest tylko 2,4-dinitrofenol: przenosi H⁺ przez błonę wewnętrzną z pominięciem syntazy ATP, więc transport elektronów trwa, a energia rozprasza się jako ciepło. Oligomycyna blokuje syntazę ATP, a tlenek węgla, rotenon i siarkowodór hamują przenośniki elektronów.
+ZASADA: Rozprzęgacz rozprasza gradient H⁺ przy działającym łańcuchu; inhibitor zatrzymuje transport elektronów albo syntazę ATP.
+STWIERDZENIA:
+1 | P | 2,4-dinitrofenol jako rozprzęgacz | Lipofilny przenośnik H⁺ dyfunduje przez błonę wewnętrzną i rozprasza gradient protonowy, więc zużycie tlenu trwa bez syntezy ATP.
+2 | F | oligomycyna jako rozprzęgacz | Oligomycyna zamyka kanał H⁺ w domenie F₀ syntazy ATP; gradient nie może się rozładować. | Oligomycyna jest inhibitorem syntazy ATP, nie rozprzęgaczem.
+3 | F | tlenek węgla jako rozprzęgacz | Tlenek węgla wiąże oksydazę cytochromową i zatrzymuje przekazanie elektronów na tlen. | Tlenek węgla jest inhibitorem kompleksu IV.
+4 | F | rotenon jako rozprzęgacz | Rotenon hamuje przepływ elektronów z FMN na koenzym Q w kompleksie I. | Rotenon jest inhibitorem kompleksu I.
+5 | F | siarkowodór jako rozprzęgacz | Siarkowodór hamuje oksydazę cytochromową podobnie jak cyjanek i tlenek węgla. | Siarkowodór jest inhibitorem kompleksu IV.
+PIVOT: 2 | oligomycyna zamyka kanał H⁺, rozprzęgacz go omija
+PUŁAPKA: Inhibitor i rozprzęgacz obniżają syntezę ATP; różni je zużycie tlenu, które przy rozprzęgaczu rośnie, a przy inhibitorze spada.
+
+PROJEKT:
+dowód: [s.89] „Klasycznym przykładem jest 2,4-dinitrofenol, lipofilowy przenośnik H⁺ (jonofor), który łatwo dyfunduje przez błonę mitochondrialną”
+dowód: [s.93] „W rozprzęgniętych mitochondriach, energia uwalniana przez transport elektronów rozprasza się w postaci ciepła”
+dowód: [s.89] „Antybiotyk ten wiąże się z domeną F₀ syntazy ATP, zamykając kanał H⁺ i uniemożliwiając ponowne wnikanie H⁺ do macierzy”
+dowód: [s.93] „Tlenek węgla (CO) wiąże się i hamuje Kompleks IV łańcucha transportu elektronów”
+dowód: [s.91] „amytal i rotenon – hamujące przepływ elektronów z FMN na koenzym Q”
+wiedza-ogólna: siarkowodór hamuje oksydazę cytochromową (zdanie 5); zużycie tlenu przy rozprzęganiu rośnie (Pułapka)
+
+=== bch-07-031
+ZASADA: Łańcuch oddechowy utlenia zredukowane NADH i FADH₂; NAD⁺ i FAD wracają do dehydrogenaz cyklu Krebsa.
+WYJAŚNIENIE:
+Fałszywe jest zdanie o koenzymach utlenionych: łańcuch oddechowy odbiera pary elektronów ze **zredukowanych** NADH i FADH₂, a dehydrogenazom oddaje NAD⁺ i FAD gotowe do kolejnego obrotu cyklu. Forma utleniona nie niesie elektronów, więc nie ma czego przekazać.
+
+Pozostałe zdania są trafne, w tym bilans 2 ATP z FADH₂ (stosunek P:O = 2). Nowsze pomiary dają ok. 1,5 ATP na FADH₂ i ok. 2,5 ATP na NADH.
+PIVOT: b | FADH₂ omija pierwsze miejsce fosforylacji, więc daje 2, a nie 3 ATP
+DLACZEGO-NIE:
+b: Trafne: elektrony z FADH₂ omijają pierwsze miejsce fosforylacji, więc powstają 2 cząsteczki ATP (P:O = 2).
+c: Trafne: oligomycyna wiąże domenę F₀ syntazy ATP i zamyka kanał H⁺, hamując fosforylację ADP do ATP.
+d: Trafne: energia przepływu elektronów zostaje zmagazynowana w gradiencie H⁺, którego rozładowanie napędza syntezę ATP.
+e: Trafne: fragmenty łańcucha oddechowego tworzą kompleksy I–IV w błonie wewnętrznej; piąty kompleks to syntaza ATP.
+PUŁAPKA: Nazwy NAD⁺ i NADH różnią się jednym znakiem; do łańcucha trafia tylko forma niosąca parę elektronów.
+
+PROJEKT:
+dowód: [s.83] „tworząc ich bogate w energię zredukowane formy, NADH i FADH₂. Te zredukowane kofaktory mogą z kolei przekazywać pary elektronów”
+dowód: [s.91] „Utlenienie substratu przez dehydrogenazę zależną od FAD i kolejne ogniwa łańcucha oddechowego pomija miejsce pierwszej fosforylacji i dostarcza jedynie 2 cząsteczki ATP”
+dowód: [s.89] „Antybiotyk ten wiąże się z domeną F₀ syntazy ATP, zamykając kanał H⁺ i uniemożliwiając ponowne wnikanie H⁺ do macierzy, co hamuje fosforylację ADP do ATP”
+dowód: [s.90] „Kompleksy I do IV zawierają fragmenty łańcucha oddechowego”
+wiedza-ogólna: nowsze wartości ok. 2,5 ATP/NADH i 1,5 ATP/FADH₂ (zdanie informacyjne obok wartości 3 i 2)
+
+=== bch-07-032
+WYJAŚNIENIE:
+Wysokoenergetyczne są fosfoenolopirogronian (enolofosforan), bursztynylo-CoA (tioester) i 1,3-bisfosfoglicerynian (bezwodnik acylofosforanowy); ich rozpad napędza fosforylację substratową. Szczawiooctan nie ma wiązania bogatego w energię, a AMP zachował tylko wiązanie estrowe o niskiej energii.
+ZASADA: O wysokiej energii decyduje typ wiązania: bezwodnikowe, enolofosforanowe albo tioestrowe, a nie sama obecność fosforanu.
+STWIERDZENIA:
+1 | P | fosfoenolopirogronian | Enolofosforan PEP ma energię hydrolizy wyższą niż ATP i w glikolizie oddaje fosforan na ADP.
+2 | P | bursztynylo-CoA | Wysokoenergetyczne wiązanie tioestrowe rozrywa tiokinaza bursztynianowa, wytwarzając GTP.
+3 | P | 1,3-bisfosfoglicerynian | Grupa fosforanowa przy węglu 1 magazynuje energię z utleniania aldehydu i napędza syntezę ATP w kinazie fosfoglicerynianowej.
+4 | F | szczawiooctan jako związek wysokoenergetyczny | Szczawiooctan to ketokwas bez wiązania fosforanowego czy tioestrowego. | Szczawiooctan nie jest związkiem wysokoenergetycznym.
+5 | F | AMP jako związek wysokoenergetyczny | Po odłączeniu dwóch reszt fosforanowych zostaje tylko wiązanie estrowe z rybozą. | AMP jest nukleotydem o niskiej energii wiązania fosforanowego.
+PIVOT: 5 | AMP ma tylko wiązanie estrowe; bogate w energię są wiązania bezwodnikowe ATP i ADP
+PUŁAPKA: Sam fosforan w cząsteczce nie czyni jej wysokoenergetyczną; AMP i fosforany cukrów mają niską energię hydrolizy.
+
+PROJEKT:
+dowód: [s.82] „Należą do nich: 1,3-bis-fosfoglicerynian, fosfoenolopirogronian i fosfokreatyna”
+dowód: [s.129] „rozrywa wysokoenergetyczne wiązanie tioestrowe w bursztynylo-CoA”
+dowód: [s.116] „Wysokoenergetyczna grupa fosforanowa obecna przy atomie węgla 1 w 1,3-BPG magazynuje dużo wolnej energii, wytworzonej przez utlenianie aldehydu 3-fosfoglicerynowego”
+dowód: [s.117] „fosfoenolopirogronianu (PEP), który zawiera enolofosforan o wysokiej energii”
+dowód: [s.81] „Jeżeli odłączy się kolejna grupa fosforanowa, powstaje adenozynomonofosforan (AMP) – związek o niskiej zawartości energii”
+korekta-treści: opcje a i b miały identyczne brzmienie „tylko 1”; opcja b → „1 i 3”
+wiedza-ogólna: szczawiooctan nie zawiera wiązania wysokoenergetycznego (zdanie 4)
+
+=== bch-07-033
+ZASADA: Transport elektronów podnosi pH macierzy: H⁺ trafiają do przestrzeni międzybłonowej, która staje się kwaśniejsza i dodatnia.
+WYJAŚNIENIE:
+Fałszywe jest zdanie o obniżeniu pH w macierzy: kompleksy wyprowadzają H⁺ z macierzy, więc **pH macierzy rośnie**, a niższe pH ma strona cytozolowa błony wewnętrznej. Pompowanie odbywa się w kompleksach I, III i IV.
+
+Ten sam ruch H⁺ daje **ładunek dodatni** po stronie przestrzeni międzybłonowej i ujemny po stronie macierzy.
+PIVOT: e | pompowanie w kompleksach I, III i IV jest prawdą
+DLACZEGO-NIE:
+a: Trafne: wyciek elektronów z łańcucha daje reaktywne formy tlenu, w tym anionorodnik ponadtlenkowy i H₂O₂.
+c: Trafne: dehydrogenaza bursztynianowa działa w cyklu Krebsa i jednocześnie tworzy kompleks II łańcucha oddechowego.
+d: Trafne: wypompowanie H⁺ czyni stronę macierzy ujemną, a stronę przestrzeni międzybłonowej dodatnią.
+e: Trafne: H⁺ pompowane są na etapie kompleksów I, III i IV; kompleks II protonów nie przepompowuje.
+PUŁAPKA: Kierunek pompowania przesądza o pH: strona, z której H⁺ ubywa, staje się bardziej zasadowa.
+
+PROJEKT:
+dowód: [s.88] „Wartość pH po stronie cytozolowej jest mniejsza niż po stronie macierzy”
+dowód: [s.88] „Jest to przyczyną powstania gradientu elektrycznego (z bardziej dodatnim ładunkiem po stronie cytozolowej błony niż w macierzy)”
+dowód: [s.85] „Ze wzgledu na to, że w tym procesie nie dochodzi do utraty energii, na etapie Kompleksu II nie są pompowane H⁺”
+dowód: [s.86] „Energia ta jest wykorzystywana do transportu H⁺, co zachodzi w obrębie Kompleksów I, III i IV”
+dowód: [s.86] „Wyciek elektronów z ETC wytwarza reaktywne formy tlenu (ROS), takie jak anionorodnik ponadtlenkowy”
+dowód: [s.85] „W kompleksie II, elektrony z katalizowanego przez dehydrogenazę bursztynianową procesu utleniania bursztynianu do fumaranu”
+
+=== bch-07-034
+ZASADA: Cytochromy P-450 to hemowe monooksygenazy zależne od NADPH: jeden atom O₂ trafia do substratu, drugi do wody.
+WYJAŚNIENIE:
+Mikrosomalny układ z cytochromem P-450 hydroksyluje leki i inne ksenobiotyki, co zwiększa ich hydrofilność i ułatwia wydalanie; w błonach siateczki śródplazmatycznej współpracuje z cytochromem b₅. To jedyny opis bez błędu.
+
+P-450 to **monooksygenaza** z hemem: z cząsteczki O₂ jeden atom wbudowuje do substratu, drugi redukuje do wody, a elektronów dostarcza NADPH.
+PIVOT: c | elektrony daje zredukowany NADPH, nie NADP⁺
+DLACZEGO-NIE:
+a: Fenobarbital indukuje syntezę cytochromów P-450, przez co przyspiesza unieczynnianie własne i innych leków, np. warfaryny.
+b: P-450 wbudowuje do substratu jeden atom tlenu, a drugi redukuje do wody; oba atomy do substratu wprowadzają dioksygenazy.
+c: Równoważniki redukujące dostarcza zredukowany NADPH; NADP⁺ jest produktem tej reakcji.
+d: Grupą prostetyczną cytochromów P-450 jest hem z jonem żelaza; anion cyjankowy nie jest ich składnikiem.
+PUŁAPKA: Określenie „oksygenaza o mieszanej funkcji” oznacza podział jednej cząsteczki O₂ między substrat i wodę, czyli monooksygenazę.
+
+PROJEKT:
+dowód: [s.173] „włączają jeden atom tlenu z O₂ do substratu (tworząc grupę hydroksylową), a drugi atom redukując do wody (H₂O)”
+dowód: [s.173] „W układzie monooksygenazy cytochromu P450 (CYP), NADPH dostarcza równoważników redukujących do wielu reakcji”
+dowód: [s.173] „Enzymy CYP są nadrodziną podobnych, zawierających hem monooksygenaz”
+dowód: [s.452] „fenobarbital – lek o działaniu przeciwpadaczkowym – indukuje syntezę cytochromów P-450, które unieczynniają zarówno fenobarbital, jak i inne leki”
+dowód: [s.451] „przekształca lipofilny substrat w hydrofilny produkt, dobrze rozpuszczalny w wodzie, który może być wydalony z organizmu”
+wiedza-ogólna: cytochrom b₅ współdziała z P-450 w mikrosomalnym układzie hydroksylacji (opcja e)

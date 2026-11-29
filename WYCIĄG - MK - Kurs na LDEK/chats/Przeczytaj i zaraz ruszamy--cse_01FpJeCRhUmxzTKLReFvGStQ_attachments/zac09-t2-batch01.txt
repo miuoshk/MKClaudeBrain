@@ -1,0 +1,306 @@
+ID: ZAC09-029
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wybór wskaźnika higieny jamy ustnej stosowanego rutynowo podczas kontrolnych
+wizyt pacjenta wynika przede wszystkim z zależności między:
+
+A. czasochłonnością pomiaru a dokładnością uzyskanego wyniku, przez co im dokładniejszy wskaźnik, tym rzadziej można go stosować w praktyce
+B. czasochłonnością badania a możliwością jego rutynowego wykorzystania w codziennej praktyce stomatologicznej
+C. liczbą ocenianych powierzchni zęba a stopniem zabarwienia płytki nazębnej po zastosowaniu roztworu wybarwiającego
+D. rodzajem zastosowanego przyboru higienicznego a skutecznością usuwania kamienia poddziąsłowego
+E. wiekiem pacjenta a stężeniem fluorku zawartego w zalecanej mu paście do zębów
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wskaźniki **OHI** i **Pl.I** są dokładne, ale zbyt **czasochłonne** na potrzeby
+codziennej kontroli, dlatego w rutynowej praktyce częściej stosuje się
+prostszy i szybszy wskaźnik **API**. Zależność ta dotyczy więc kompromisu
+między precyzją pomiaru a możliwością jego powtarzania przy każdej wizycie,
+a nie liczby ocenianych powierzchni, rodzaju przyboru higienicznego czy wieku
+pacjenta. Te ostatnie czynniki wpływają na dobór metody szczotkowania lub
+stężenia past, nie zaś na wybór samego narzędzia kontrolnego służącego do
+oceny higieny.
+
+PROJEKT:
+encja: wybór wskaźnika higieny jamy ustnej — dokładność a praktyczność (OHI/Pl.I vs API)
+dowód: [9.4] "są dokładne, ale zbyt czasochłonne, aby mogły być stosowane na potrzeby codziennej praktyki"
+A: mutacja=kierunek, odwrócona zależność dokładność↔częstość | kotwica=oba wskaźniki (OHI, Pl.I) są rzeczywiście dokładne | granica=[9.4] "Tu najlepiej nadaje się aproksymalny wskaźnik płytki nazębnej (API)"
+B: KLUCZ
+C: mutacja=kryterium, podmiana na liczbę powierzchni i wybarwianie | kotwica=wybarwianie i liczba powierzchni to realne elementy opisu wskaźników | granica=[9.4] "Bardzo pomocne jest wybarwianie nalotów, które wykonuje się powtórnie podczas badania kontrolnego"
+D: mutacja=kryterium, podmiana na przybór higieniczny i kamień poddziąsłowy | kotwica=przybory higieniczne i kamień poddziąsłowy są realnymi elementami rozdziału | granica=[9.4] "Do kontroli skuteczności zabiegów higienicznych służą przede wszystkim: wskaźniki higieny jamy ustnej, roztwory wybarwiające, niektóre aparaty pomocnicze"
+E: mutacja=kryterium, podmiana na wiek i stężenie fluorku w paście | kotwica=stężenie fluorku w paście jest realnym elementem rozdziału | granica=[9.4] "pasty dla młodzieży i osób dorosłych o zwartości F– od 0,1 do 0,15%"
+
+---
+
+ID: ZAC09-030
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wskaźnika higieny jamy ustnej (OHI)
+według Greena i Vermilliona:
+
+1) Wskaźnik OHI stanowi sumę wskaźnika osadu (DI) i wskaźnika kamienia (CI).
+2) Wartości cząstkowe wskaźnika mieszczą się w zakresie od 0 do 3, a łączna wartość wskaźnika higieny — od 0 do 6.
+3) Ocena w uproszczonej wersji OHI-S obejmuje, oprócz powierzchni policzkowych, językowych i wargowych, także powierzchnie styczne badanych zębów.
+4) W górnych zębach trzonowych ocenie podlegają powierzchnie policzkowe, w dolnych — językowe, a w siekaczach — powierzchnie wargowe.
+5) Wynikiem badania wskaźnikiem OHI jest pojedyncza wartość uzyskana z przestrzeni między dwoma sąsiadującymi zębami.
+
+A. 1, 4 i 5
+B. 2, 4 i 5
+C. 2 i 5
+D. 1, 2, 3 i 4
+E. 1, 2 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Wskaźnik **OHI** według Greena i Vermilliona jest rzeczywiście sumą
+wskaźnika osadu (**DI**) i wskaźnika kamienia (**CI**), a jego wartości
+cząstkowe mieszczą się w przedziale 0–3, dając łączny wynik 0–6. Ocena
+obejmuje ustalone powierzchnie sześciu zębów — policzkowe w górnych
+trzonowcach, językowe w dolnych trzonowcach i wargowe w siekaczach — ale
+**bez powierzchni stycznych**, które uwzględnia dopiero wskaźnik płytki
+Pl.I. Pojedyncza wartość liczona z przestrzeni między dwoma zębami to z
+kolei cecha zupełnie innego narzędzia — aproksymalnego wskaźnika API, a nie
+OHI.
+
+PROJEKT:
+encja: wskaźnik OHI wg Greena i Vermilliona — budowa i zakres oceny
+dowód: [9.4] "Jest sumą wskaźnika osadu (debris index – DI) i wskaźnika kamienia (calculus index – CI)."
+prawda: 1, 2, 4
+fałsz: 3 — [9.4] "Bada się kilka powierzchni jednego zęba, bez powierzchni stycznych (OHI) lub z powierzchniami stycznymi (Pl.I)."; 5 — [9.4] "Uzyskuje się jedną wartość z przestrzeni między dwoma zębami."
+A: mutacja=podmiana pozycji 2 na 5 | kotwica=pozycja 2 (zakres wartości 0–6) jest prawdziwa, więc łatwo ją pomylić z fałszywą piątką | granica=[9.4] "Uzyskuje się jedną wartość z przestrzeni między dwoma zębami." — to opis API, nie OHI
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=pozycja 1 (suma DI i CI) jest prawdziwa, co uwiarygadnia całą kombinację | granica=[9.4] "Uzyskuje się jedną wartość z przestrzeni między dwoma zębami." — to cecha API, nie OHI
+C: mutacja=podmiana pozycji 1, 4 na 5 | kotwica=obie usunięte pozycje (1 i 4) opisują realne cechy OHI, więc ich brak łatwo przeoczyć | granica=pomija dwie prawdziwe pozycje (1 i 4) i dodaje fałszywą piątkę opisującą API
+D: mutacja=dodanie pozycji 3 | kotwica=pozycje 1, 2, 4 są prawdziwe, więc kombinacja z dodaną trójką brzmi wiarygodnie | granica=[9.4] "Bada się kilka powierzchni jednego zęba, bez powierzchni stycznych (OHI) lub z powierzchniami stycznymi (Pl.I)." — powierzchnie styczne dotyczą Pl.I, nie OHI
+E: KLUCZ
+długości opcji: [2, 3, 3, 3, 4]
+
+---
+
+ID: ZAC09-031
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wskaźnika płytki bakteryjnej (Pl.I)
+według Silness i Löe:
+
+1) Pl.I ocenia grubość płytki bakteryjnej w okolicy szyjki zęba na czterech powierzchniach: policzkowej lub wargowej, językowej, przyśrodkowej i odśrodkowej.
+2) Wartość 0 w skali Pl.I oznacza brak płytki bakteryjnej.
+3) Wartość 1 oznacza cienką warstwę płytki wykrywalną zgłębnikiem, ale niewidoczną gołym okiem.
+4) Wartości uzyskane ze wszystkich powierzchni zęba sumuje się i dzieli przez sześć.
+5) Wskaźnik Pl.I ocenia wyłącznie obecność płytki w przestrzeniach międzyzębowych.
+
+A. 1, 2 i 3
+B. 2, 3 i 4
+C. 1 i 4
+D. tylko 3
+E. 1, 3 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wskaźnik **Pl.I** według Silness i Löe rzeczywiście ocenia grubość płytki
+bakteryjnej przy szyjce zęba na czterech powierzchniach — wargowej lub
+policzkowej, językowej, przyśrodkowej i odśrodkowej — przyznając 0 punktów
+przy braku płytki i 1 punkt, gdy cienka warstwa jest wykrywalna tylko
+zgłębnikiem. Uzyskane wartości sumuje się i dzieli przez **cztery**, a nie
+przez sześć, co odróżnia go od wskaźnika OHI liczonego z sześciu zębów.
+Ocena wyłącznie przestrzeni międzyzębowych to z kolei cecha innego
+narzędzia — wskaźnika API.
+
+PROJEKT:
+encja: wskaźnik Pl.I wg Silness i Löe — kryteria oceny i sposób obliczania
+dowód: [9.4] "Służy do oceny grubości płytki bakteryjnej umiejscowionej w okolicy szyjki zęba na 4 powierzchniach zęba (policzkowej lub wargowej, językowej, przyśrodkowej oraz odśrodkowej)."
+prawda: 1, 2, 3
+fałsz: 4 — [9.4] "Wartości uzyskane ze wszystkich powierzchni zęba sumuje się i dzieli przez 4."; 5 — [9.4] "Bada się tylko przestrzenie międzyzębowe."
+A: KLUCZ
+B: mutacja=podmiana pozycji 1 na 4 | kotwica=pozycje 2 i 3 (kryteria 0 i 1) są prawdziwe | granica=[9.4] "sumuje się i dzieli przez 4" — nie przez sześć
+C: mutacja=podmiana pozycji 2, 3 na 4 | kotwica=pozycje 2 i 3 opisują realne kryteria skali | granica=usuwa dwa prawdziwe kryteria (0 i 1) i dodaje fałszywy dzielnik „sześć"
+D: mutacja=usunięcie pozycji 1, 2 | kotwica=pozycja 3 sama w sobie jest prawdziwa | granica=pomija dwie dodatkowe prawdziwe pozycje (1 i 2)
+E: mutacja=podmiana pozycji 2 na 5 | kotwica=pozycje 1 i 3 są prawdziwe | granica=[9.4] "Bada się tylko przestrzenie międzyzębowe." — to opis API, nie Pl.I
+długości opcji: [1, 2, 3, 3, 3]
+
+---
+
+ID: ZAC09-032
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: bardzo trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aproksymalnego wskaźnika płytki
+nazębnej (API) według Langego:
+
+1) Wskaźnik API polega na rejestrowaniu obecności płytki nazębnej w przestrzeniach międzyzębowych.
+2) Wartości wskaźnika API mieszczące się w przedziale 100–70% świadczą o właściwej higienie jamy ustnej.
+3) Wartości wskaźnika API poniżej 25% wymagają poprawy poziomu higieny jamy ustnej pacjenta.
+4) Skuteczną higienę jamy ustnej uznaje się za osiągniętą przy wartości wskaźnika API powyżej 35%.
+5) Praktyczna modyfikacja pomiaru wskaźnika API wymaga zbadania 10–12 przestrzeni międzyzębowych, koniecznie między zębami trzonowymi.
+
+A. tylko 2
+B. 1 i 5
+C. 4 i 5
+D. 3 i 5
+E. 1, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wskaźnik **API** rzeczywiście polega na rejestrowaniu samej **obecności**
+płytki nazębnej w przestrzeniach międzyzębowych, a jego praktyczna,
+zmodyfikowana wersja wymaga zbadania **10–12** takich przestrzeni,
+koniecznie między zębami trzonowymi. Wartości 100–70% świadczą o
+niewłaściwej higienie, nie o właściwej, a wynik poniżej 25% oznacza higienę
+optymalną i nie wymaga poprawy — poprawy wymaga dopiero zakres 70–40%.
+Granicą skutecznej higieny jest wynik **poniżej 35%**, a nie powyżej tej
+wartości.
+
+PROJEKT:
+encja: wskaźnik API wg Langego — konstrukcja pomiaru i progi interpretacyjne
+dowód: [9.4] "Polega on na rejestrowaniu obecności płytki nazębnej w przestrzeniach międzyzębowych"
+prawda: 1, 5
+fałsz: 2 — [9.4] "wskazują na niewłaściwą higienę jamy ustnej"; 3 — [9.4] "a wartości wynoszące < 25% na higienę optymalną"; 4 — [9.4] "Za skuteczną higienę jamy ustnej uważa się osiągnięcie wskaźnika API poniżej 35%."
+A: mutacja=podmiana pozycji 1, 5 na 2 | kotwica=samo rejestrowanie obecności płytki brzmi znajomo | granica=usuwa obie prawdziwe pozycje i wstawia fałszywy próg „100–70%"
+B: KLUCZ
+C: mutacja=podmiana pozycji 1 na 4 | kotwica=pozycja 5 (10–12 przestrzeni) jest prawdziwa | granica=[9.4] "Za skuteczną higienę jamy ustnej uważa się osiągnięcie wskaźnika API poniżej 35%." — nie powyżej
+D: mutacja=podmiana pozycji 1 na 3 | kotwica=pozycja 5 jest prawdziwa | granica=[9.4] "a wartości wynoszące < 25% na higienę optymalną" — niski wynik nie wymaga poprawy
+E: mutacja=dodanie pozycji 3 | kotwica=pozycje 1 i 5 są prawdziwe, więc dodana trójka brzmi wiarygodnie | granica=[9.4] "a wartości wynoszące < 25% na higienę optymalną" — pozycja 3 fałszywa
+długości opcji: [1, 2, 2, 2, 3]
+
+---
+
+ID: ZAC09-033
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka po wykonaniu mostu protetycznego zgłasza trudności w oczyszczeniu
+dodziąsłowej powierzchni przęsła mostu, a dodatkowo ma bardzo wąskie
+przestrzenie międzyzębowe, w których nie mieści się żadna szczoteczka
+międzyzębowa. Najbardziej odpowiednim przyborem higienicznym w tej sytuacji
+będzie:
+
+A. nitka Super Floss, czyli nitka z miękką gąbeczką czyszczącą, szczególnie przydatna do oczyszczania dodziąsłowej powierzchni przęseł mostu
+B. szczoteczka międzyzębowa jednopęczkowa, zalecana do oczyszczania niedostępnych miejsc pod przęsłami mostów i w okolicy nieprawidłowo ustawionych zębów
+C. szczoteczka międzyzębowa „buteleczkowa", szczególnie skuteczna w przypadku bardzo szerokich przestrzeni międzyzębowych
+D. zwykła wykałaczka o trójkątnym przekroju, stosowana ostrożnie w miejscach, gdzie brodawki dziąsłowe nie wypełniają przestrzeni międzyzębowych
+E. zwykła nitka dentystyczna, bez gąbeczki czyszczącej, przesuwana ostrożnie w kierunku pionowym, a nie poziomym, aby nie uszkodzić przyczepu nabłonkowego ani łącznotkankowego brodawek międzyzębowych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Do oczyszczenia **dodziąsłowej powierzchni przęsła mostu** przy jednocześnie
+bardzo wąskich przestrzeniach międzyzębowych najlepiej nadaje się **Super
+Floss** — odmiana nitki z miękką gąbeczką czyszczącą stworzona właśnie do
+tego zadania. Szczoteczki międzyzębowe, „buteleczkowa" i jednopęczkowa, w
+tym wypadku odpadają, bo obie wymagają choćby minimalnej przestrzeni między
+zębami, której tu brakuje. Wykałaczka nie rozwiązuje problemu powierzchni
+pod przęsłem, a zwykła nitka bez gąbeczki, mimo prawidłowo opisanej techniki
+pionowego przesuwania, nie ma właściwości czyszczących potrzebnych właśnie
+pod mostem.
+
+PROJEKT:
+encja: dobór przyboru higienicznego przy moście protetycznym i wąskich przestrzeniach międzyzębowych
+dowód: [9.4] "Szczególną odmianą nitki zębowej jest Super Floss, czyli nitka z miękką gąbeczką czyszczącą, która jest szczególnie przydatna do oczyszczania dodziąsłowej powierzchni przęseł mostu"
+A: KLUCZ
+B: mutacja=przybór, podmiana nitki Super Floss na szczoteczkę jednopęczkową | kotwica=jednopęczkowa faktycznie służy miejscom pod przęsłami mostów | granica=w zadaniu przestrzenie międzyzębowe są zbyt wąskie na jakąkolwiek szczoteczkę
+C: mutacja=przybór, podmiana na szczoteczkę „buteleczkową" | kotwica=buteleczkowa to realny przybór ze źródła | granica=[9.4] "Szczoteczki „buteleczkowe" są szczególnie skuteczne w przypadku szerokich przestrzeni międzyzębowych" — w zadaniu przestrzenie są wąskie, nie szerokie
+D: mutacja=przybór, podmiana na wykałaczkę | kotwica=wykałaczka to realny przybór higieniczny | granica=[9.4] "Nie można zalecać używania ich w miejscach, w których brodawki dziąsłowe wypełniają przestrzenie międzyzębowe" — wykałaczka nie rozwiązuje problemu oczyszczenia przęsła mostu
+E: mutacja=przybór, podmiana Super Floss na zwykłą nitkę bez gąbeczki, z poprawnym opisem techniki jako przynętą | kotwica=technika pionowego przesuwania nitki jest prawdziwa | granica=[9.4] "Super Floss... szczególnie przydatna do oczyszczania dodziąsłowej powierzchni przęseł mostu" — zwykła nitka bez gąbeczki nie ma tej właściwości
+
+---
+
+ID: ZAC09-034
+TEMAT: ZAC-09
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym kolonizacji bakteryjnej powierzchni
+grzbietowej języka jest to, że:
+
+A. do pojedynczej komórki nabłonkowej na grzbiecie języka może przyczepić się ok. 100 bakterii
+B. do jednej komórki nabłonka w innych rejonach jamy ustnej przyczepia się jedynie ok. 25 bakterii
+C. nieregularna budowa morfologiczna grzbietu języka, z licznymi szczelinami i kryptami, chroni bakterie przed wymywaniem przez ślinę
+D. do jednej komórki nabłonka w innych rejonach jamy ustnej przyczepia się średnio ok. 50 bakterii
+E. niskie stężenie tlenu na grzbiecie języka sprzyja rozwojowi bakterii beztlenowych
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Do pojedynczej komórki nabłonkowej grzbietu języka przyczepia się
+rzeczywiście ok. **100 bakterii**, natomiast do komórki nabłonka w innych
+rejonach jamy ustnej — tylko ok. **25 bakterii**, a nie 50. Ta różnica
+wynika z nieregularnej budowy grzbietu języka, pełnej szczelin, krypt i
+brodawek, które chronią drobnoustroje przed wymywaniem przez ślinę. Niskie
+stężenie tlenu w tych zagłębieniach dodatkowo sprzyja rozwojowi bakterii
+beztlenowych, co razem tłumaczy wyjątkowo wysoką kolonizację bakteryjną tej
+powierzchni.
+
+PROJEKT:
+encja: kolonizacja bakteryjna grzbietu języka i jej podłoże anatomiczne
+dowód: [9.4] "Do pojedynczej komórki nabłonkowej na grzbiecie języka może przyczepić się ok. 100 bakterii, podczas gdy do jednej komórki nabłonka w innych rejonach jamy ustnej przyczepia się tylko ok. 25 bakterii."
+A: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+D: KLUCZ (fałszywe) | mutacja=wartość liczbowa, podmiana „25” na bliski sąsiad numeryczny „50” | kotwica=obie wartości dotyczą tej samej kolonizacji bakteryjnej nabłonka poza grzbietem języka | granica=[9.4] "do jednej komórki nabłonka w innych rejonach jamy ustnej przyczepia się tylko ok. 25 bakterii"
+E: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+
+---
+
+ID: ZAC09-035
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zasad dietetycznych w profilaktyce
+próchnicy:
+
+1) Ze względu na dużą podaż słodyczy i słodkich napojów na rynku celowe jest szerokie informowanie pacjentów o ich szkodliwości wraz z promocją sposobów zmniejszania niekorzystnego wpływu.
+2) Skutecznym sposobem ograniczenia szkodliwego wpływu słodyczy jest upowszechnienie skandynawskiego modelu „słodkich sobót" dla dzieci i młodzieży zamiast codziennego ich spożywania.
+3) Spożywanie słodyczy i słodkich napojów między posiłkami jest zalecane, o ile bezpośrednio po nich umyje się zęby.
+4) W jadłospisie powinny przeważać pokarmy twarde, ziarniste, nawet włókniste, w tym świeże owoce i warzywa.
+5) Żucie gumy, najlepiej z ksylitolem, sorbitolem lub fluorkiem, przez 10–20 minut po posiłku jest skutecznym sposobem zapobiegania próchnicy.
+
+A. 1, 2, 3 i 4
+B. 2, 3, 4 i 5
+C. 1 i 3
+D. 1, 2, 4 i 5
+E. wszystkie wymienione
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zasady dietetyczne profilaktyki próchnicy obejmują rzeczywiście szerokie
+**informowanie** pacjentów o szkodliwości słodyczy z promocją sposobów
+zmniejszania tego wpływu oraz upowszechnianie skandynawskiego modelu
+**„słodkich sobót"** zamiast codziennego spożywania. Prawdziwe jest też
+zalecenie przewagi pokarmów **twardych, ziarnistych i włóknistych** w
+jadłospisie oraz żucia gumy z ksylitolem przez **10–20 minut** po posiłku.
+Fałszywe jest natomiast spożywanie słodyczy między posiłkami nawet pod
+warunkiem mycia zębów — to przyzwyczajenie źródło określa jako szkodliwe i
+zaleca jego zwalczanie, ograniczając słodycze najwyżej do deseru po głównym
+posiłku.
+
+PROJEKT:
+encja: zasady dietetyczne w profilaktyce próchnicy
+dowód: [9.4] "celowe jest szerokie informowanie, także przez pracowników służby zdrowia, o ich szkodliwości, z jednoczesną promocją sposobów zmniejszających ich niekorzystny wpływ"
+prawda: 1, 2, 4, 5
+fałsz: 3 — [9.4] "Celowe jest zwalczanie bardzo szkodliwego przyzwyczajenia spożywania słodyczy i słodkich napojów między posiłkami"
+A: mutacja=podmiana pozycji 5 na 3 | kotwica=pozycje 1, 2, 4 są prawdziwe | granica=[9.4] "Celowe jest zwalczanie bardzo szkodliwego przyzwyczajenia spożywania słodyczy i słodkich napojów między posiłkami" — pozycja 3 fałszywa
+B: mutacja=podmiana pozycji 1 na 3 | kotwica=pozycje 2, 4, 5 są prawdziwe | granica=spożywanie słodyczy między posiłkami nie jest zalecane nawet przy myciu zębów
+C: mutacja=podmiana pozycji 2, 4, 5 na 3 | kotwica=pozycja 1 sama w sobie jest prawdziwa | granica=usuwa trzy prawdziwe pozycje i dodaje fałszywą trójkę
+D: KLUCZ
+E: mutacja=dodanie pozycji 3 | kotwica=pozycje 1, 2, 4, 5 są prawdziwe, więc dodanie trójki jako „wszystkie” brzmi kusząco | granica=pozycja 3 pozostaje fałszywa mimo prawdziwości pozostałych czterech
+długości opcji: [2, 4, 4, 4, 5]

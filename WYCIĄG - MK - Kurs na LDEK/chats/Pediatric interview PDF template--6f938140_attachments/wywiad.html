@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Wywiad pediatryczny</title>
+<style>
+@page { size: A4; margin: 10mm 11mm 9mm 11mm; background: #FBF8F1;
+  @bottom-left { content: "Kurs na LDEK · Pediatria · Badanie podmiotowe"; font: 6.2pt "DM Sans"; color: #8A9B95; }
+  @bottom-right { content: counter(page) " / 2"; font: 6.2pt "DM Sans"; color: #8A9B95; } }
+:root { --ink:#002A27; --gold:#C9A84C; --sage:#367368; --line:#CFC6B0; --soft:#F2EDE0; --mute:#5E726C; }
+* { box-sizing: border-box; }
+body { font-family: "DM Sans"; font-size: 7.4pt; line-height: 1.32; color: var(--ink); margin: 0; }
+h1 { font-family: "DM Serif Display"; font-weight: 400; font-size: 23pt; margin: 0; line-height: 1; letter-spacing: -0.2pt; }
+.sub { font-size: 7.6pt; color: var(--sage); margin-top: 2.5pt; letter-spacing: .3pt; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1.4pt solid var(--ink); padding-bottom: 4pt; margin-bottom: 5pt; }
+.brand { text-align: right; font-size: 6.6pt; color: var(--mute); line-height: 1.35; }
+.brand b { font-family: "DM Serif Display"; font-weight: 400; font-size: 11pt; color: var(--ink); }
+.legend { font-size: 6.6pt; color: var(--mute); margin-top: 2pt; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); vertical-align: -1.6pt; margin-right: 3pt; }
+.dot.s { width: 7px; height: 7px; vertical-align: -.6pt; margin-right: 2pt; }
+
+h2 { font-family: "DM Serif Display"; font-weight: 400; font-size: 12pt; margin: 6pt 0 3pt; display: flex; align-items: baseline; gap: 5pt; }
+h2 .n { font-family: "DM Sans"; font-size: 6.6pt; font-weight: 700; color: #fff; background: var(--sage); border-radius: 2pt; padding: 1pt 3.5pt; letter-spacing: .5pt; position: relative; top: -1.5pt; }
+h2 .hint { font-family: "DM Sans"; font-size: 6.6pt; color: var(--mute); font-weight: 400; }
+h3 { font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: .7pt; color: var(--sage); margin: 4pt 0 2pt; }
+
+.row { display: flex; gap: 7pt; margin-bottom: 3.2pt; }
+.f { display: flex; align-items: flex-end; gap: 3pt; flex: 1; min-width: 0; }
+.f > i { font-style: normal; white-space: nowrap; color: var(--mute); }
+.f > u { flex: 1; text-decoration: none; border-bottom: .6pt solid var(--line); height: 11pt; min-width: 14pt; }
+.w2 { flex: 2; } .w3 { flex: 3; } .w05 { flex: .55; }
+.ln { border-bottom: .6pt solid var(--line); height: 12pt; }
+.ck { white-space: nowrap; margin-right: 6pt; }
+.ck::before { content: ""; display: inline-block; width: 6.5pt; height: 6.5pt; border: .7pt solid var(--sage); border-radius: 1.2pt; margin-right: 2.5pt; vertical-align: -1pt; background: #fff; }
+.cks { line-height: 1.75; }
+
+.cols { display: flex; gap: 9pt; }
+.cols > div { flex: 1; min-width: 0; }
+
+table { width: 100%; border-collapse: collapse; font-size: 6.9pt; }
+th { text-align: left; font-weight: 700; color: var(--sage); font-size: 6.3pt; text-transform: uppercase; letter-spacing: .4pt; padding: 2pt 3pt; border-bottom: .9pt solid var(--ink); }
+td { border-bottom: .6pt solid var(--line); padding: 1.5pt 3pt; height: 14pt; vertical-align: middle; }
+td.lab { font-weight: 600; white-space: nowrap; }
+td.nm { color: var(--mute); font-size: 6.5pt; white-space: nowrap; }
+tr.grp td { background: var(--soft); height: auto; font-size: 6.2pt; font-weight: 700; color: var(--sage); text-transform: uppercase; letter-spacing: .5pt; padding: 1.5pt 3pt; }
+
+.box { background: var(--soft); border-radius: 3pt; padding: 4pt 6pt; margin-top: 4pt; }
+.box.dark { background: var(--ink); color: #EDE6D3; }
+.box.dark b { color: var(--gold); }
+.box .t { font-family: "DM Serif Display"; font-size: 9.5pt; margin-bottom: 1.5pt; }
+.box ul { margin: 0; padding-left: 9pt; } .box li { margin: .6pt 0; }
+.note { font-size: 6.5pt; color: var(--mute); margin-top: 1.5pt; }
+.page2 { page-break-before: always; }
+.chip { display:inline-block; border:.6pt solid var(--sage); color: var(--sage); border-radius: 6pt; padding: 0 4pt; font-size: 6.2pt; margin-right: 2pt; }
+</style></head><body>
+
+<!-- ===================== STRONA 1 ===================== -->
+<div class="top">
+  <div>
+    <h1>Wywiad pediatryczny</h1>
+    <div class="sub">Karta badania podmiotowego · moduł gastroenterologiczny</div>
+    <div class="legend"><span class="dot"></span>= kluczowe / sygnał alarmowy — tego nie pomijasz</div>
+  </div>
+  <div class="brand"><b>Kurs na LDEK</b><br>Rozdz. 5 · Badanie pediatryczne dziecka<br>na podst. M. Kaczmarski + uzupełnienia</div>
+</div>
+
+<div class="row">
+  <div class="f"><i>Data</i><u></u></div>
+  <div class="f w2"><i>Badający (przedstaw się + funkcja)</i><u></u></div>
+  <div class="f"><i>Oddział / poradnia</i><u></u></div>
+</div>
+<div class="row">
+  <div class="f w3"><i>Informator:</i>&nbsp;<span class="ck">matka</span><span class="ck">ojciec</span><span class="ck">opiekun prawny</span><span class="ck">pacjent (&gt;16 r.ż.)</span><span class="ck">inny</span><u></u></div>
+  <div class="f"><i>Wiarygodność</i><u></u></div>
+</div>
+
+<h2><span class="n">01</span>Dane osobowe dziecka</h2>
+<div class="row">
+  <div class="f w2"><i>Imię i nazwisko</i><u></u></div>
+  <div class="f"><i>Data ur.</i><u></u></div>
+  <div class="f w05"><i>Wiek</i><u></u></div>
+  <div class="f w05"><i>Płeć</i>&nbsp;<span class="ck">K</span><span class="ck">M</span></div>
+</div>
+<div class="row">
+  <div class="f w2"><i>Adres</i><u></u></div>
+  <div class="f"><i>Opiekun prawny / kontakt</i><u></u></div>
+</div>
+<div class="row">
+  <div class="f"><i>Masa ciała</i><u></u></div><div class="f"><i>Długość / wzrost</i><u></u></div>
+  <div class="f"><i>Centyle (m / wz / BMI)</i><u></u></div><div class="f"><i>Skierowanie od</i><u></u></div>
+</div>
+
+<h2><span class="n">02</span>Aktualne dolegliwości <span class="hint">— zacznij od słów rodzica, potem doprecyzuj</span></h2>
+<div class="row"><div class="f"><i><span class="dot s"></span>Główna skarga (powód zgłoszenia)</i><u></u></div></div>
+<div class="cols">
+<div>
+ <div class="row"><div class="f"><i>Od kiedy / początek (nagły? stopniowy?)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Lokalizacja / charakter</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Przebieg w czasie (stały, napadowy, narasta?)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Co nasila / co łagodzi</i><u></u></div></div>
+</div>
+<div>
+ <div class="row"><div class="f"><i>Objawy towarzyszące (gorączka? apetyt?)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Dotychczasowe leczenie i efekt</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Wpływ na sen / przedszkole / szkołę</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Czego rodzic się boi?</i><u></u></div></div>
+</div>
+</div>
+<div class="note">Rozdzielaj: <b>rzeczywiste</b> (objaw widoczny u dziecka, potwierdzalny) vs <b>subiektywne</b> (obserwowane tylko przez informatora). Epizody „mało widoczne” zgłaszane przez uważną matkę — bladość, sinienie, bezdechy, poty — traktuj poważnie.</div>
+
+<h2><span class="n">03</span>Wywiad rozwojowy</h2>
+<div class="cols">
+<div>
+ <h3>Ciąża i poród</h3>
+ <div class="row"><div class="f"><i>Ciąża nr / poród nr (G / P)</i><u></u></div><div class="f w05"><i>Hbd</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Przebieg:</i>&nbsp;<span class="ck">prawidłowy</span><span class="ck">powikłany</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Choroby / leki / infekcje matki w ciąży</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Używki w ciąży (papierosy, alkohol)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Poród:</i>&nbsp;<span class="ck">SN</span><span class="ck">CC</span><span class="ck">kleszcze / VE</span><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Apgar 1′ / 5′ / 10′</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Masa ur.</i><u></u></div><div class="f"><i>Długość</i><u></u></div><div class="f"><i>Obw. głowy</i><u></u></div></div>
+ <h3>Okres noworodkowo-niemowlęcy</h3>
+ <div class="row"><div class="f"><i>Przebieg:</i>&nbsp;<span class="ck">prawidłowy</span><span class="ck">powikłany</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Żółtaczka (kiedy, jak długo, fototerapia)</i><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Smółka w pierwszych 48 h?</i>&nbsp;<span class="ck">tak</span><span class="ck">nie</span><u></u></div></div>
+ <div class="row"><div class="f"><i>OIOMN / tlenoterapia / przesiewy</i><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Przyrosty masy:</i>&nbsp;<span class="ck">prawidłowe</span><span class="ck">nieprawidłowe</span><u></u></div></div>
+</div>
+<div>
+ <h3>Kamienie milowe</h3>
+ <table>
+  <tr><th>Umiejętność</th><th>Norma (ok.)</th><th style="width:30%">U dziecka</th></tr>
+  <tr><td class="lab">Uśmiech społeczny</td><td class="nm">6–8 tydz.</td><td></td></tr>
+  <tr><td class="lab">Unosi głowę na brzuchu</td><td class="nm">2–3 mż</td><td></td></tr>
+  <tr><td class="lab">Siada samodzielnie</td><td class="nm">6–8 mż</td><td></td></tr>
+  <tr><td class="lab">Raczkuje</td><td class="nm">8–10 mż</td><td></td></tr>
+  <tr><td class="lab">Chodzi samodzielnie</td><td class="nm">12–15 mż <span class="dot s"></span>alarm &gt;18 mż</td><td></td></tr>
+  <tr><td class="lab">Pierwsze słowa</td><td class="nm">~12 mż</td><td></td></tr>
+  <tr><td class="lab">Zdania 2-wyrazowe</td><td class="nm">~24 mż</td><td></td></tr>
+  <tr><td class="lab">Pierwszy ząb</td><td class="nm">~6 mż (zakres 4–12)</td><td></td></tr>
+ </table>
+ <h3>Działania profilaktyczne</h3>
+ <div class="row"><div class="f"><i>Szczepienia:</i>&nbsp;<span class="ck">wg PSO, komplet</span><span class="ck">niekompletne</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Szczepienia zalecane (rota, pneumo…)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Witamina D (dawka, od kiedy)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Bilanse zdrowia / uwagi</i><u></u></div></div>
+</div>
+</div>
+
+<h2><span class="n">04</span>Żywienie <span class="hint">— w gastro to często połowa diagnozy</span></h2>
+<div class="cols">
+<div>
+ <h3>Okres niemowlęcy</h3>
+ <div class="row"><div class="f"><i>Karmienie piersią — wyłącznie do</i><u></u></div><div class="f"><i>łącznie do</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Mieszanka:</i>&nbsp;<span class="ck">początkowa</span><span class="ck">HA</span><span class="ck">hydrolizat</span><span class="ck">AA</span><span class="ck">inna</span></div></div>
+ <div class="row"><div class="f"><i>Od kiedy / powód zmiany mieszanki</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Rozszerzanie diety — start (norma 17.–26. tydz.)</i><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Gluten — kiedy wprowadzony, ile</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Alergeny (jajo, orzeszki, ryba) — kiedy, reakcja?</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Ulewania / kolka / problemy z ssaniem</i><u></u></div></div>
+</div>
+<div>
+ <h3>Obecnie</h3>
+ <div class="row"><div class="f"><i>Posiłki / dobę, przekąski</i><u></u></div><div class="f"><i>Apetyt</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Mleko krowie (ml/dobę)</i><u></u></div><div class="f"><i>Soki / słodkie napoje</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Dieta eliminacyjna (jaka, kto zlecił, efekt)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Wybiórczość, unikane pokarmy, tekstury</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Związek objawów z konkretnym pokarmem</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Suplementy / probiotyki / zioła</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Kto karmi, gdzie, przy ekranie?</i><u></u></div></div>
+</div>
+</div>
+<div class="note">Odruch myślenia: dużo mleka krowiego (&gt;500 ml/d u malucha) → mało żelaza w diecie + mikrokrwawienia → niedokrwistość z niedoboru Fe. Dużo soków → biegunka osmotyczna („biegunka maluchów”) i próchnica.</div>
+
+<!-- ===================== STRONA 2 ===================== -->
+<div class="page2"></div>
+
+<h2 style="margin-top:0"><span class="n">05</span>Wywiad rodzinny <span class="hint">— trzy pokolenia, z wiekiem i przyczyną zgonu</span></h2>
+<table>
+ <tr><th style="width:15%">Osoba</th><th style="width:7%">Wiek</th><th style="width:8%">Żyje?</th><th>Choroby przewlekłe / ważne rozpoznania</th><th style="width:22%">Przyczyna i wiek zgonu</th></tr>
+ <tr class="grp"><td colspan="5">Rodzice</td></tr>
+ <tr><td class="lab">Matka</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr><td class="lab">Ojciec</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr class="grp"><td colspan="5">Rodzeństwo</td></tr>
+ <tr><td class="lab">Rodzeństwo 1</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr><td class="lab">Rodzeństwo 2</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr class="grp"><td colspan="5">Dziadkowie</td></tr>
+ <tr><td class="lab">Babcia (ze str. matki)</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr><td class="lab">Dziadek (ze str. matki)</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr><td class="lab">Babcia (ze str. ojca)</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr><td class="lab">Dziadek (ze str. ojca)</td><td></td><td class="nm">T / N</td><td></td><td></td></tr>
+ <tr><td class="lab">Inni krewni</td><td></td><td></td><td></td><td></td></tr>
+</table>
+<div class="cks" style="margin-top:3pt">
+ <b>Choroby w rodzinie:</b>&nbsp;
+ <span class="dot s"></span><span class="ck">celiakia</span><span class="dot s"></span><span class="ck">IBD (Crohn / WZJG)</span><span class="ck">alergia / atopia / astma</span><span class="ck">mukowiscydoza</span><span class="ck">cukrzyca t. 1</span><span class="ck">choroby tarczycy</span><span class="ck">inne autoimmunologiczne</span><span class="ck">choroby wątroby / dróg żółciowych</span><span class="ck">wrzód / H. pylori</span><span class="ck">nowotwory przew. pokarmowego (wiek!)</span><span class="ck">polipowatość</span><span class="ck">padaczka</span><span class="ck">wady wrodzone / genetyczne</span><span class="ck">nagłe zgony w dzieciństwie</span><span class="ck">choroby psychiczne / uzależnienia</span>
+ <span class="dot s"></span><span class="ck">pokrewieństwo rodziców</span>
+</div>
+
+<h2><span class="n">06</span>Wywiad społeczny <span class="hint">— pogłębiony; trudne pytania na koniec, w intymnych warunkach</span></h2>
+<div class="cols">
+<div>
+ <h3>Rodzina i opieka</h3>
+ <div class="row"><div class="f"><i>Kto mieszka z dzieckiem (skład)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Kto opiekuje się na co dzień</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Sytuacja rodzinna:</i>&nbsp;<span class="ck">pełna</span><span class="ck">rozwód / rozłąka</span><span class="ck">zastępcza</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Rodzice — zawód / praca zmianowa / wyjazdy</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Sytuacja materialna / wsparcie (MOPS)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Atmosfera w domu, ostatnie zmiany, stresory</i><u></u></div></div>
+ <h3>Warunki mieszkaniowe i sanitarne</h3>
+ <div class="row"><div class="f"><i>Mieszkanie / dom (m², liczba osób, pokój)</i><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Woda:</i>&nbsp;<span class="ck">wodociąg</span><span class="ck">studnia własna</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Wilgoć / pleśń / ogrzewanie (piec węglowy?)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Palenie w domu:</i>&nbsp;<span class="ck">papierosy</span><span class="ck">e-papierosy</span><span class="ck">nie</span></div></div>
+ <div class="row"><div class="f"><i>Zwierzęta (jakie, kontakt, odrobaczanie)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Higiena, mycie rąk, gospodarstwo rolne?</i><u></u></div></div>
+</div>
+<div>
+ <h3>Dziecko — instytucje i zachowanie</h3>
+ <div class="row"><div class="f"><i></i><span class="ck">dom</span><span class="ck">żłobek</span><span class="ck">przedszkole</span><span class="ck">szkoła — klasa</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Wyniki w nauce, absencja (ile dni?)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Relacje z rówieśnikami, przemoc szkolna</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Zachowanie:</i>&nbsp;<span class="ck">spokojne</span><span class="ck">nadruchliwe</span><span class="ck">agresywne</span></div></div>
+ <div class="row"><div class="f"><i></i><span class="ck">apatyczne</span><span class="ck">odważne</span><span class="ck">nieśmiałe</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Sen (godziny, wybudzenia, chrapanie)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Czas przed ekranem / aktywność fizyczna</i><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Podróże zagraniczne (gdzie, kiedy)</i><u></u></div></div>
+ <h3>Nastolatek — HEADSSS (rozmowa bez rodzica)</h3>
+ <div class="cks"><span class="ck">Home</span><span class="ck">Education</span><span class="ck">Activities</span><span class="ck">Drugs</span><span class="ck">Sexuality</span><span class="ck">Suicide / mood</span><span class="ck">Safety</span></div>
+ <div class="ln"></div>
+ <div class="note"><span class="dot s"></span>Niespójny wywiad, opóźnione zgłoszenie, urazy niepasujące do wieku/mechanizmu → myśl o krzywdzeniu dziecka.</div>
+</div>
+</div>
+
+<h2><span class="n">07</span>Wywiad dotyczący chorób</h2>
+<div class="cols">
+<div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Kontakt z chorobą zakaźną (ost. 3 tyg.)</i><u></u></div></div>
+ <div class="cks"><b>Przebyte zakaźne:</b>&nbsp;<span class="ck">ospa</span><span class="ck">odra</span><span class="ck">świnka</span><span class="ck">różyczka</span><span class="ck">płonica</span><span class="ck">krztusiec</span><span class="ck">rumień zakaźny</span><span class="ck">gorączka trzydniowa</span><span class="ck">WZW</span><span class="ck">rotawirus / inne biegunki</span></div>
+ <div class="row"><div class="f"><i>Inne choroby przewlekłe</i><u></u></div></div>
+ <div class="row"><div class="f"><i><span class="dot s"></span>Uczulenia (lek / pokarm → jaka reakcja)</i><u></u></div></div>
+</div>
+<div>
+ <div class="row"><div class="f"><i>Pobyty w szpitalu (kiedy, dlaczego)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Urazy, wypadki, operacje</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Leki obecnie (dawki) / antybiotyki ost. 3 mies.</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Choroby jamy ustnej / leczenie stomat.</i><u></u></div></div>
+</div>
+</div>
+
+<h2><span class="n">08</span>Moduł gastroenterologiczny</h2>
+<div class="cols">
+<div>
+ <div class="row"><div class="f"><i>Stolce: ile / dobę</i><u></u></div><div class="f"><i>Bristol 1–7</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Kolor:</i>&nbsp;<span class="ck">typowy</span><span class="dot s"></span><span class="ck">odbarwiony / gliniasty</span><span class="ck">czarny</span><u></u></div></div>
+ <div class="row"><div class="f"><i>Domieszki:</i>&nbsp;<span class="dot s"></span><span class="ck">krew</span><span class="ck">śluz</span><span class="ck">tłuszcz / niestrawione</span></div></div>
+ <div class="row"><div class="f"><i>Zaparcia (ból, parcie, brudzenie bielizny)</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Wymioty: kiedy, treść (żółć?), chlustające?</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Ból brzucha: gdzie, kiedy, związek z posiłkiem</i><u></u></div></div>
+ <div class="row"><div class="f"><i>Wzdęcia / zgaga / dysfagia / odbijania</i><u></u></div></div>
+</div>
+<div>
+ <div class="box dark">
+  <div class="t"><span class="dot"></span>Red flags — tu zwalniasz</div>
+  <ul>
+   <li>zahamowanie przyrostu masy / wzrostu, spadek o ≥2 centyle</li>
+   <li>krew w stolcu, smoliste stolce, niedokrwistość</li>
+   <li>biegunka lub ból <b>budzące w nocy</b>; gorączka bez infekcji</li>
+   <li><b>wymioty z żółcią</b> (niedrożność!); chlustające u 3–6-tyg. → pylorostenoza</li>
+   <li><b>odbarwione stolce + żółtaczka</b> u noworodka → cholestaza (atrezja dróg żółciowych)</li>
+   <li>dysfagia, opóźnione dojrzewanie, zmiany okołoodbytnicze</li>
+   <li>dodatni wywiad rodzinny IBD / celiakii</li>
+  </ul>
+ </div>
+ <div class="box">
+  <div class="t">Okiem dentysty</div>
+  <ul>
+   <li><b>Celiakia</b>: symetryczna hipoplazja szkliwa zębów stałych, nawracające afty</li>
+   <li><b>Crohn</b>: brukowanie śluzówki, obrzęk warg, owrzodzenia</li>
+   <li><b>GERD</b>: erozje na podniebiennych powierzchniach zębów</li>
+   <li>Opóźnione ząbkowanie → krzywica, niedoczynność tarczycy</li>
+  </ul>
+ </div>
+</div>
+</div>
+
+<div class="box" style="margin-top:5pt">
+ <div class="t">Zasady, które warto mieć w głowie</div>
+ <ul>
+  <li>Dobrze zebrany wywiad daje więcej niż badanie fizykalne i dodatkowe — myśl przewodnia rozdziału (A. Bier).</li>
+  <li>Informacje o dziecku są <b>pośrednie</b> (od opiekuna); od &gt;16 r.ż. pytaj też samego pacjenta. Krótki okres choroby → mniej zniekształceń pamięci niż u dorosłych.</li>
+  <li><span class="dot s"></span>Stan nagły, zagrożenie życia, próba samobójcza, trudności wychowawcze → odstąp od schematu, braki uzupełnij później.</li>
+ </ul>
+</div>
+</body></html>

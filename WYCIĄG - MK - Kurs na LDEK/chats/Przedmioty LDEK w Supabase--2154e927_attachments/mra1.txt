@@ -1,0 +1,320 @@
+ID: CEM-MRA1-001
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Świadek nieprzeszkolony w RKO wzywa pomoc i działa według instrukcji dyspozytora, który prowadzi go przez uciskanie klatki piersiowej.
+WYJAŚNIENIE:
+Trzon dotyczy osoby **nieprzeszkolonej medycznie**. Według ERC 2015 taką osobę instruuje **dyspozytor medyczny**, który przez telefon prowadzi ją przez RKO ograniczoną do uciśnięć do czasu przyjazdu zespołu. Pierwszym krokiem jest więc wezwanie służb i wykonywanie poleceń dyspozytora.
+
+Mechanizm: laik nie zna techniki, więc samodzielne działanie bywa opóźnione lub nieskuteczne. Telefoniczna instrukcja skraca czas do pierwszych uciśnięć i jednocześnie uruchamia przyjazd zespołu z defibrylatorem. Art. 4 ustawy o PRM nakłada na każdego świadka obowiązek niezwłocznego powiadomienia służb.
+PIVOT: a | kto prowadzi laika: dyspozytor przez telefon, a nie samodzielne uciskanie bez wezwania pomocy
+DLACZEGO-NIE:
+a: Uciskanie jest właściwe, ale laik najpierw wzywa pomoc, a uciska według instrukcji dyspozytora.
+b: Oddechy usta-usta przy uciśnięciach zaleca się osobom przeszkolonym; dyspozytor instruuje laika do RKO bez wentylacji.
+d: Szukanie AED przed wezwaniem pomocy opóźnia uciśnięcia; AED przynosi druga osoba, gdy jest dostępna.
+e: Poszukiwanie osoby przeszkolonej opóźnia wezwanie pomocy i RKO; dyspozytor zastępuje szkolenie na miejscu.
+PUŁAPKA: Hasło „natychmiast uciskaj” jest prawdziwe, ale w ERC 2015 u laika nieprzeszkolonego rolę przewodnika pełni dyspozytor — wezwanie służb poprzedza i umożliwia instruowane uciskanie.
+PROJEKT:
+dowód-www: [https://ercguidelines.elsevierresource.com/node/13] „When a bystander has not been trained in CPR, the emergency medical dispatcher should instruct him or her to give chest-compression-only CPR while awaiting the arrival of professional help.”
+dowód: [prm__2023 art. 4] „Kto zauważy osobę lub osoby znajdujące się w stanie nagłego zagrożenia zdrowotnego lub jest świadkiem zdarzenia powodującego taki stan, w miarę posiadanych możliwości i umiejętności ma obowiązek niezwłocznego podjęcia działań zmierzających do skutecznego powiadomienia”
+pewność: 2
+---
+ID: CEM-MRA1-002
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Częściowa niedrożność górnych dróg oddechowych grozi niedotlenieniem i obrzękiem mózgu, obrzękiem płuc z podciśnienia i NZK.
+WYJAŚNIENIE:
+Każde z wymienionych powikłań jest następstwem **częściowej niedrożności** górnych dróg oddechowych, więc poprawny jest zestaw obejmujący wszystkie.
+
+Mechanizm: zwężenie dróg → hipoksemia i hiperkapnia → niedotlenienie mózgu i jego obrzęk. Wdech przy zwężonej krtani wytwarza duże ujemne ciśnienie w klatce → **obrzęk płuc z podciśnienia**. Narastająca hipoksja prowadzi do bradykardii i zatrzymania krążenia, a częściowa niedrożność może w każdej chwili przejść w całkowitą.
+PIVOT: b | obrzęk płuc z podciśnienia jako powikłanie wdechu przy zwężonych górnych drogach oddechowych
+DLACZEGO-NIE:
+a: Obrzęk mózgu wynika z hipoksji i hiperkapnii, ale nie jest jedynym powikłaniem niedrożności.
+b: Obrzęk płuc z podciśnienia jest realnym powikłaniem, lecz obok niego występują też powikłania mózgowe i NZK.
+c: Niedotlenienie mózgu to pierwsze następstwo, ale niedrożność prowadzi także do obrzęku płuc i NZK.
+d: NZK jest końcowym skutkiem narastającej hipoksji, ale nie wyczerpuje listy możliwych powikłań.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Negative_pressure_pulmonary_edema] „is a clinical phenomenon that results from the generation of large negative pressures in the airways”
+wiedza-ogólna: hipoksja z niedrożności dróg oddechowych prowadzi do obrzęku mózgu i zatrzymania krążenia
+pewność: 2
+---
+ID: CEM-MRA1-003
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Diureza świadcząca o wystarczającej perfuzji nerek u dorosłego wynosi co najmniej 0,5 ml/kg/h, czyli około 30 ml/h.
+WYJAŚNIENIE:
+Pacjent po wyprowadzeniu ze wstrząsu wymaga kontroli diurezy godzinowej. Próg wystarczającej perfuzji nerek to **0,5 ml/kg/h**, co u mężczyzny o masie około 70 kg daje **około 30 ml/h**.
+
+Mechanizm: spadek przepływu nerkowego we wstrząsie → oliguria. Wytyczne ERC 2021 zalecają takie średnie ciśnienie tętnicze, które zapewnia diurezę powyżej 0,5 ml/kg/h. W klasyfikacji krwotoku ATLS diureza powyżej 30 ml/h odpowiada stanowi bez wstrząsu.
+PIVOT: c | 0,5 ml/kg/h × 70 kg ≈ 35 ml/h, czyli najbliżej 30 ml/h, a nie 50 ml/h
+DLACZEGO-NIE:
+a: 100 ml/h to diureza ponad 1,4 ml/kg/h, typowa dla poliurii lub działania diuretyku, nie dla oceny perfuzji.
+b: 70 ml/h odpowiada 1 ml/kg/h, czyli wartości wyższej niż próg wystarczającej perfuzji nerek.
+c: 50 ml/h mieści się w normie, ale progiem kontrolowanym po wstrząsie jest około 0,5 ml/kg/h, czyli około 30 ml/h.
+e: 5 ml/h to niemal bezmocz, typowy dla ciężkiego wstrząsu klasy III–IV.
+KONTRAST:
+| Klasa krwotoku ATLS | Utrata krwi | Diureza |
+|---|---|---|
+| I | do 750 ml | powyżej 30 ml/h |
+| II | 750–1500 ml | 20–30 ml/h |
+| III | 1500–2000 ml | 5–15 ml/h |
+PROJEKT:
+dowód-www: [https://www.esanum.com/today/posts/the-erc-guidelines-2021-post-resuscitation-care-part-6] „achieve a mean arterial pressure such that adequate urine output is obtained (>0.5 ml kg-1 h-1)”
+dowód-www: [https://ccforum.biomedcentral.com/articles/10.1186/cc8943/tables/2] tabela ATLS: klasa I — diureza „>30” ml/h, klasa II — „20–30” ml/h
+pewność: 1
+spór-klucza: [siła: średnia] Trzon pyta o wartość „około”, bez kryterium; 50 ml/h (ok. 0,7 ml/kg/h, ok. 1200 ml/dobę) też opisuje prawidłową diurezę, a ERC 2015 podawało cel 1 ml/kg/h (ok. 70 ml/h). Wybrano próg 0,5 ml/kg/h (ERC 2021, ATLS).
+---
+ID: CEM-MRA1-004
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: c
+ZASADA: W segregacji przedszpitalnej czerwony oznacza pomoc natychmiastową, żółty pilną, zielony odroczoną, a czarny zgon.
+WYJAŚNIENIE:
+Segregacja wstępna dzieli żywych poszkodowanych na trzy grupy: pomoc **natychmiastowa** (czerwony), **pilna** (żółty) i **odroczona** (zielony). Tryb odroczony dotyczy lekko rannych, zwykle chodzących, więc oznacza się go kolorem zielonym.
+
+Kolejność grup wynika z priorytetu leczniczo-transportowego: najpierw zagrożeni utratą życia w ciągu minut, potem wymagający pomocy w ciągu godzin, na końcu ci, u których opóźnienie nie pogorszy rokowania. Czarny oznacza zmarłych lub bez szans przeżycia.
+PIVOT: b | kolor żółty to w polskiej nomenklaturze pomoc pilna, a nie odroczona
+DLACZEGO-NIE:
+a: Czerwony oznacza pomoc natychmiastową, czyli pierwszy priorytet, a nie tryb odroczony.
+b: Żółty oznacza pomoc pilną, czyli drugą kolejkę; odroczona to trzecia grupa, oznaczana kolorem zielonym.
+d: Czarny oznacza zgon lub brak szans przeżycia, a nie odroczenie pomocy.
+e: Niebieski nie należy do podstawowych kolorów segregacji przedszpitalnej START.
+PUŁAPKA: Angielskie „delayed” w START odpowiada kolorowi żółtemu; w polskiej nomenklaturze żółty to „pilny”, a „odroczony” to zielony.
+PROJEKT:
+dowód: [kpp_kurs_rozp__aktualny zał. pkt 12] „z zakwalifikowaniem do poszczególnych grup segregacji (osoby wymagające natychmiastowej pomocy, w drugiej kolejności osoby wymagające pilnej pomocy, a następnie osoby wymagające pomocy odroczonej)”
+dowód-www: [https://en.wikipedia.org/wiki/Simple_triage_and_rapid_treatment] kategorie START: czerwony (immediate), żółty (delayed), zielony (walking wounded), czarny (deceased)
+pewność: 2
+spór-klucza: [siła: średnia] W anglojęzycznym START „delayed” to żółty; klucz zielony przyjęto wg polskiej nomenklatury trzech grup (natychmiastowa, pilna, odroczona).
+uwaga: Rozporządzenie o kursie KPP podaje kolejność grup, a nie kolory; przypisanie kolorów to standard szkolenia KPP.
+---
+ID: CEM-MRA1-005
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: e
+ZASADA: Zakrzepica żył głębokich daje ból, obrzęk, tkliwość, ocieplenie, zasinienie i poszerzenie żył powierzchownych, a nie zaburzenia czucia.
+WYJAŚNIENIE:
+**Zaburzenie czucia** nie należy do objawów zapalenia (zakrzepicy) żył głębokich. Choroba dotyczy żył, a nie nerwów ani tętnic, więc czucie pozostaje zachowane.
+
+Objawy wynikają z utrudnionego odpływu żylnego: zastój → obrzęk i tkliwość, przekrwienie → ocieplenie i sinawe zabarwienie, przepływ obocznymi drogami → poszerzenie żył powierzchownych. Zaburzenia czucia z bladością i chłodem skóry sugerują raczej ostre niedokrwienie tętnicze.
+PIVOT: d | poszerzenie żył powierzchownych jest objawem zakrzepicy, bo krew odpływa drogami obocznymi
+DLACZEGO-NIE:
+a: Należy: obrzęk i tkliwość uciskowa wynikają z zastoju żylnego i stanu zapalnego.
+b: Należy: ból kończyny to częsty objaw zakrzepicy żył głębokich.
+c: Należy: zastój i przekrwienie dają ocieplenie oraz sinawe zabarwienie skóry.
+d: Należy: żyły powierzchowne poszerzają się, bo przejmują odpływ krwi drogą oboczną.
+KONTRAST:
+| Cecha | Zakrzepica żył głębokich | Ostre niedokrwienie kończyny |
+|---|---|---|
+| Skóra | ciepła, zasiniona | blada, chłodna |
+| Czucie | zachowane | zaburzone |
+| Tętno obwodowe | obecne | brak |
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Deep_vein_thrombosis] „Symptoms can include pain, swelling, redness, and enlarged veins in the affected area, but some DVTs have no symptoms.”
+dowód-www: [https://en.wikipedia.org/wiki/Deep_vein_thrombosis] „tenderness, pitting edema” oraz „dilation of surface veins, warmth, discoloration”
+pewność: 2
+---
+ID: CEM-MRA1-006
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Hipoglikemia pobudza układ współczulny, więc daje tachykardię, a nie bradykardię.
+WYJAŚNIENIE:
+**Bradykardia** nie jest objawem hipoglikemii. Spadek glikemii uruchamia wyrzut katecholamin, który przyspiesza czynność serca.
+
+Objawy dzielą się na dwie grupy. Adrenergiczne: **tachykardia**, kołatanie serca, wzrost ciśnienia, bladość, poty, drżenie. Neuroglikopeniczne: zaburzenia widzenia, mowy, zachowania i świadomości aż do drgawek i śpiączki.
+PIVOT: b | wzrost ciśnienia jest skutkiem wyrzutu katecholamin, tak jak tachykardia
+DLACZEGO-NIE:
+b: Należy: katecholaminy podnoszą ciśnienie tętnicze, zwłaszcza skurczowe.
+c: Należy: zaburzenia widzenia to objaw neuroglikopenii.
+d: Należy: zaburzenia mowy wynikają z niedoboru glukozy w mózgu.
+e: Należy: bladość skóry powoduje skurcz naczyń skórnych pod wpływem adrenaliny.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Hypoglycemia] objawy adrenergiczne: „Fast heart rate”, „Pale skin color”; neuroglikopeniczne: „Blurred vision”, „Difficulty speaking or slurred speech”
+pewność: 2
+---
+ID: CEM-MRA1-007
+TEMAT: MRA-02
+TYP: SBA
+KLUCZ: e
+ZASADA: Ciało obce w nosie daje jednostronną niedrożność, wyciek śluzowy lub ropny, kichanie i łzawienie.
+WYJAŚNIENIE:
+Każdy z wymienionych objawów może świadczyć o **ciele obcym w przewodzie nosowym**, więc poprawny jest zestaw obejmujący wszystkie.
+
+Mechanizm: ciało obce mechanicznie zwęża przewód → upośledzona drożność. Drażni błonę śluzową → odruchowe kichanie i łzawienie. Zalegające dłużej wywołuje stan zapalny → wydzielina śluzowa, a potem ropna i cuchnąca. Typowa jest jednostronność objawów u dziecka.
+PIVOT: c | jednostronny ropny, cuchnący wyciek u dziecka jako klasyczny znak zalegającego ciała obcego
+DLACZEGO-NIE:
+a: Upośledzona drożność występuje, ale nie jest jedynym objawem ciała obcego w nosie.
+b: Kichanie pojawia się jako odruch z podrażnienia, lecz towarzyszą mu też inne objawy.
+c: Wyciek śluzowy lub ropny jest typowy, ale nie wyklucza pozostałych wymienionych objawów.
+d: Łzawienie wynika z podrażnienia błony śluzowej, ale nie jest jedynym możliwym objawem.
+PROJEKT:
+wiedza-ogólna: objawy ciała obcego w przewodzie nosowym (laryngologia dziecięca)
+pewność: 2
+---
+ID: CEM-MRA1-008
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: e
+ZASADA: Krew spływająca po tylnej ścianie gardła pochodzi zwykle z nosa: z polipa krwawiącego, włókniaka młodzieńczego lub raka.
+WYJAŚNIENIE:
+Krew na **tylnej ścianie gardła** spływa najczęściej z jamy nosowej lub nosogardła. Źródłem może być każda z trzech zmian, więc poprawny jest zestaw obejmujący polipa krwawiącego przegrody, włókniaka młodzieńczego i nowotwór złośliwy nosa i zatok.
+
+Polip krwawiący przegrody to bogato unaczyniona zmiana łagodna. **Włókniak młodzieńczy** nosogardła to łagodny, lecz miejscowo naciekający guz naczyniowy u młodych mężczyzn, objawiający się krwawieniami z nosa. Rak nosa i zatok krwawi z rozpadu guza.
+PIVOT: b | włókniak młodzieńczy to łagodny guz naczyniowy, który typowo krwawi do nosa i nosogardła
+DLACZEGO-NIE:
+a: Polip krwawiący przegrody to możliwe źródło, ale krew może pochodzić też z włókniaka i raka.
+b: Włókniak młodzieńczy krwawi, ale nie jest jedynym możliwym źródłem krwi w gardle.
+c: Rak nosa i zatok krwawi, ale łagodne zmiany naczyniowe dają ten sam objaw.
+d: Zestaw polipa i raka pomija włókniaka młodzieńczego, który typowo krwawi do nosogardła.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Juvenile_nasopharyngeal_angiofibroma] „It is a benign but locally aggressive vascular tumor of the nasopharynx”
+dowód-www: [https://en.wikipedia.org/wiki/Juvenile_nasopharyngeal_angiofibroma] „Clinically, an individual with one may present with nosebleeds, followed by nasal obstruction”
+pewność: 2
+---
+ID: CEM-MRA1-009
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: c
+ZASADA: Paradoksalny ruch oddechowy to objaw wiotkiej klatki piersiowej: wolny fragment zapada się przy wdechu i uwypukla przy wydechu.
+WYJAŚNIENIE:
+**Paradoksalna ruchomość** oddechowa jest charakterystyczna dla **wiotkiej klatki piersiowej**, czyli złamania co najmniej 2–3 sąsiednich żeber w dwóch miejscach.
+
+Mechanizm: odłamany fragment traci ciągłość ze szkieletem klatki → przy wdechu ujemne ciśnienie wciąga go do środka, a przy wydechu wypycha na zewnątrz. Utrudnia to wentylację, a stłuczenie płuca pod fragmentem nasila hipoksję.
+PIVOT: d | odma opłucnowa zmniejsza ruchomość strony chorej, a nie odwraca kierunku ruchu ściany
+DLACZEGO-NIE:
+a: Tamponada osierdzia daje triadę Becka i tętno paradoksalne, a nie paradoksalny ruch ściany klatki.
+b: Zawał serca nie zmienia mechaniki ściany klatki piersiowej.
+d: Odma opłucnowa ogranicza ruchomość strony chorej i ścisza szmer, ale nie odwraca ruchu ściany.
+e: Pęknięcie przepony może dawać paradoksalny ruch brzucha, ale klasycznym obrazem tego objawu jest wiotka klatka.
+PUŁAPKA: Tętno paradoksalne w tamponadzie to spadek ciśnienia skurczowego przy wdechu, a nie ruch ściany klatki — nazwa myląco podobna.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Flail_chest] „This so-called paradoxical breathing is painful and increases the work involved in breathing.”
+pewność: 3
+---
+ID: CEM-MRA1-010
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Majaczenie u osób starszych wyzwalają m.in. unieruchomienie, stres środowiskowy i hipoksemia.
+WYJAŚNIENIE:
+Każdy z wymienionych czynników należy do typowych wyzwalaczy **majaczenia** u osób starszych, więc poprawny jest zestaw obejmujący wszystkie.
+
+Starszy mózg ma małą rezerwę poznawczą. Nawet niewielki stres — hipoksemia, unieruchomienie, zmiana otoczenia w szpitalu, odwodnienie, leki, zakażenie — zaburza neuroprzekaźnictwo i wywołuje ostre zaburzenia świadomości i uwagi.
+PIVOT: c | hipoksemia to wyzwalacz somatyczny, a unieruchomienie i stres to czynniki środowiskowe — działają razem
+DLACZEGO-NIE:
+a: Unieruchomienie wyzwala majaczenie, ale obok stresu środowiskowego i hipoksemii.
+b: Stres środowiskowy, np. pobyt w szpitalu, wyzwala majaczenie, ale nie jako jedyny czynnik.
+c: Hipoksemia wyzwala majaczenie, ale pozostałe wymienione czynniki również.
+e: Każdy z trzech czynników udokumentowano jako wyzwalacz majaczenia, więc negacja jest błędna.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Delirium] czynniki wyzwalające: „Environmental, psychophysiological stress (as found in acute care settings)”, „Immobilization, use of physical restraints”, „Hypoxia, hypercapnea, anemia”
+pewność: 3
+---
+ID: CEM-MRA1-011
+TEMAT: MRA-05
+TYP: SBA
+KLUCZ: a
+ZASADA: Rozszerzone źrenice występują w toksydromie sympatykomimetycznym, cholinolitycznym i w odstawieniu opioidów; opioidy i cholinergiki zwężają źrenice.
+WYJAŚNIENIE:
+Z wymienionych tylko **zespół odstawienny opioidowy** daje rozszerzenie źrenic. Pozostałe zestawy zawierają toksydrom ze zwężeniem źrenic.
+
+Mechanizm: opioidy pobudzają jądro Edingera-Westphala → szpilkowate źrenice. Ich odstawienie odwraca efekt i wyzwala nadmierną aktywność współczulną → **rozszerzenie źrenic**, łzawienie, ziewanie, gęsia skórka. Zwężenie daje też toksydrom cholinergiczny (pobudzenie receptorów muskarynowych zwieracza źrenicy).
+PIVOT: d | opioidy zwężają źrenice; cholinolityki rozszerzają, ale zestaw z opioidem jest błędny
+DLACZEGO-NIE:
+b: Toksydrom opioidowy daje szpilkowate, zwężone źrenice.
+c: Toksydrom cholinergiczny daje zwężenie źrenic przez pobudzenie receptorów muskarynowych.
+d: Cholinolityki rozszerzają źrenice, ale opioidy je zwężają, więc zestaw jest błędny.
+e: Sympatykomimetyki rozszerzają źrenice, ale toksydrom cholinergiczny je zwęża.
+KONTRAST:
+| Toksydrom | Źrenice |
+|---|---|
+| opioidowy, cholinergiczny | zwężone |
+| odstawienny opioidowy, cholinolityczny | rozszerzone |
+| sympatykomimetyczny | rozszerzone |
+PROJEKT:
+dowód-www: [https://merckmanuals.com/professional/multimedia/table/common-toxic-syndromes] odstawienie opioidów: „Tachycardia, mild hypertension, mydriasis, diaphoresis, agitation, restlessness, anxiety, hyperreflexia, piloerection”
+dowód-www: [https://merckmanuals.com/professional/multimedia/table/common-toxic-syndromes] opioidy: „Hypoventilation, hypotension, miosis, sedation, possibly hypothermia”
+dowód-www: [https://geekymedics.com/common-toxidromes/] cholinergiczny: „Miosis”; antycholinergiczny i sympatykomimetyczny: „Mydriasis”
+pewność: 3
+---
+ID: CEM-MRA1-012
+TEMAT: MRA-01
+TYP: SBA
+KLUCZ: d
+ZASADA: W resuscytacji niemowląt i dzieci prowadzonej przez personel stosunek uciśnięć do oddechów wynosi 15:2, po 5 oddechach wstępnych.
+WYJAŚNIENIE:
+U **niemowląt** wytyczne ERC zalecają cykl **15:2** — 15 uciśnięć mostka i 2 oddechy ratownicze, po początkowych 5 oddechach.
+
+Mechanizm: u dzieci zatrzymanie krążenia jest zwykle wtórne do niewydolności oddechowej (hipoksja → bradykardia → NZK), więc wentylacja ma większy udział niż u dorosłych z pierwotnie sercowym NZK, u których stosuje się 30:2. Stosunek 3:1 dotyczy noworodków bezpośrednio po porodzie.
+PIVOT: a | 3:1 to stosunek dla noworodka na sali porodowej, a nie dla niemowlęcia
+DLACZEGO-NIE:
+a: Stosunek 3:1 dotyczy resuscytacji noworodka bezpośrednio po porodzie, nie niemowlęcia.
+b: Stosunek 5:1 to dawny schemat, nieobecny w wytycznych ERC 2015 i 2021.
+c: Stosunek 5:2 nie występuje w wytycznych resuscytacji niemowląt.
+e: Stosunek 30:2 obowiązuje u dorosłych; u niemowląt personel stosuje 15:2.
+PROJEKT:
+dowód-www: [https://prc.krakow.pl/wp-content/uploads/2025/03/Zabiegi-resuscytacyjne-u-dzieci.pdf] „powinny nastąpić 2 oddechy ratownicze, a następnie należy wykonywać te czynności naprzemiennie (w cyklu 15:2)”
+pewność: 3
+treść: Opcje zapisane jako godziny po konwersji arkusza (03:01, 05:01, 05:02, 15:02, 30:02:00) | propozycja: 3:1; 5:1; 5:2; 15:2; 30:2
+---
+ID: CEM-MRA1-013
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: a
+ZASADA: Nieprzytomnemu z hipoglikemią podaje się glukozę dożylnie; gdy brak dostępu żylnego, glukagon domięśniowo.
+WYJAŚNIENIE:
+Hipoglikemia z **utratą przytomności** wymaga szybkiego dostarczenia glukozy z pominięciem przewodu pokarmowego, bo chory nie połyka. Leczeniem pierwszego rzutu jest **glukoza dożylnie** (np. 10–20% w dawkach frakcjonowanych).
+
+Mechanizm: neurony korzystają niemal wyłącznie z glukozy, więc jej niedobór szybko uszkadza mózg. Glukoza dożylnie przywraca przytomność w ciągu minut. Gdy brak dostępu dożylnego, alternatywą jest glukagon domięśniowo lub podskórnie.
+PIVOT: d | mleczan Ringera nie zawiera glukozy, więc nie podnosi glikemii
+DLACZEGO-NIE:
+b: Hydrokortyzon działa po godzinach i stosuje się go w przełomie nadnerczowym, a nie jako lek pierwszego rzutu w hipoglikemii.
+c: Nalokson odwraca zatrucie opioidami; nie wpływa na stężenie glukozy.
+d: Mleczan Ringera to krystaloid bez glukozy; uzupełnia objętość, nie glikemię.
+e: Deksametazon nie podnosi glikemii doraźnie i nie przywraca przytomności w hipoglikemii.
+PROJEKT:
+dowód-www: [https://en.wikipedia.org/wiki/Hypoglycemia] „In those with intravenous access, 25 grams of 50% dextrose is commonly administered.”
+dowód-www: [https://en.wikipedia.org/wiki/Hypoglycemia] „If the person is unconscious, a glucagon kit may be used to treat severe hypoglycemia.”
+pewność: 3
+---
+ID: CEM-MRA1-014
+TEMAT: MRA-04
+TYP: SBA
+KLUCZ: c
+ZASADA: GCS ≤8 pkt oznacza utratę ochrony dróg oddechowych i jest wskazaniem do ich zabezpieczenia, najlepiej intubacją.
+WYJAŚNIENIE:
+Wynik **7 pkt** w skali Glasgow mieści się w przedziale śpiączki (**GCS ≤8**). Priorytetem na miejscu zdarzenia jest więc zabezpieczenie drożności dróg oddechowych — intubacja dotchawicza lub przyrząd nadgłośniowy.
+
+Mechanizm: głęboko zaburzona świadomość → utrata napięcia mięśni gardła i odruchów obronnych → zapadanie się języka, aspiracja treści, hipoksja i hiperkapnia. U chorego z urazem głowy pogarsza to obrzęk mózgu. Kolejność ABC stawia drogi oddechowe przed dostępem naczyniowym.
+PIVOT: a | dostęp żylny jest potrzebny, ale w kolejności ABC drogi oddechowe mają pierwszeństwo
+DLACZEGO-NIE:
+a: Dostęp żylny jest potrzebny, ale w kolejności ABC ustępuje zabezpieczeniu dróg oddechowych.
+b: Dostęp doszpikowy to alternatywa dla żylnego, a nie pierwsza czynność przy GCS 7 pkt.
+d: Kołnierz stosuje się przy podejrzeniu urazu kręgosłupa, ale nie rozwiązuje zagrożenia dróg oddechowych.
+e: Adrenalina domięśniowo jest lekiem w anafilaksji, nie w zaburzeniach świadomości.
+PROJEKT:
+dowód-www: [https://www.nbt.nhs.uk/sites/default/files/T16-1C-108%20Traumatic%20Brain%20Injury%20%20%283%29.pdf] „Intubate and ventilate the patient immediately in the following circumstances:” — pierwsza pozycja: „GCS ≤8”
+pewność: 3
+---
+ID: CEM-MRA1-015
+TEMAT: MRA-03
+TYP: SBA
+KLUCZ: d
+ZASADA: Miarowy częstoskurcz z szerokimi QRS u przytomnego pacjenta to częstoskurcz komorowy z tętnem, a nie stan zatrzymania krążenia.
+WYJAŚNIENIE:
+Zapis przedstawia szybki, miarowy rytm z **szerokimi, jednokształtnymi zespołami QRS** — częstoskurcz komorowy. Pacjent jest **przytomny i w kontakcie logicznym**, więc ma zachowany przepływ mózgowy, a zatem tętno.
+
+Rozpoznanie rytmu wymaga połączenia zapisu z oceną kliniczną. Ten sam zapis u chorego nieprzytomnego bez tętna oznacza NZK w mechanizmie VT bez tętna i wymaga defibrylacji. U przytomnego decyzję o leczeniu (kardiowersja albo leki) podejmuje się zależnie od objawów niepokojących.
+PIVOT: b | przytomność i kontakt logiczny wykluczają brak tętna, mimo identycznego zapisu VT
+DLACZEGO-NIE:
+a: Pacjent przytomny w kontakcie logicznym nie jest w stanie nagłego zatrzymania krążenia.
+b: VT bez tętna oznacza NZK, a przytomność dowodzi zachowanej perfuzji.
+c: Warunek braku tętna jest sprzeczny z trzonem, w którym pacjent jest przytomny.
+e: Zespoły QRS w zapisie są szerokie, a nie wąskie.
+PROJEKT:
+wiedza-ogólna: interpretacja ryciny (miarowy częstoskurcz z szerokimi QRS) i zależność rozpoznania VT z tętnem od stanu klinicznego
+dowód-www: [https://www.erc.edu/assets/documents/RESUS-8995-Exec-Summary_copy.pdf] ALS ERC 2021: częstoskurcz z szerokimi QRS u pacjenta z tętnem leczony wg algorytmu tachyarytmii, z oceną objawów niepokojących
+pewność: 2
+uwaga: Rycina obejrzana — szybki, miarowy rytm z szerokimi, jednokształtnymi QRS w odprowadzeniach II i III.

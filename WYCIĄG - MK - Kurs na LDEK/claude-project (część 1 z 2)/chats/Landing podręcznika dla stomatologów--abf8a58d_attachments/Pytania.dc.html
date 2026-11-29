@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Pytania · Periodontologia</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p-row:hover{background:var(--sunken)}
+.p-tile{transition:border-color .18s ease-out}
+.p-tile:hover{border-color:var(--line-strong)}
+.p-btn:hover{filter:brightness(1.08)}
+.p-seg:hover{color:#F7F3E8}
+@media (prefers-reduced-motion: reduce){*{transition:none !important}}
+@media (max-width: 980px){.p-rail{display:none !important}.p-hero{grid-template-columns:1fr !important}.p-kpi{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.p-two{grid-template-columns:1fr !important}.p-three{grid-template-columns:1fr !important}}
+</style>
+</helmet>
+<div style="{{themeVars}} font-family: 'Hanken Grotesk', Arial, sans-serif; background: var(--bg); color: var(--ink); min-height: 100vh; display: flex; font-feature-settings: 'tnum' 1">
+
+  <nav class="p-rail" aria-label="Menu główne" style="flex: 0 0 72px; background: #12301F; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 20px 0">
+    <img src="/_blob/538d09da0a3a23069402f043e291978a" alt="Kurs na LDEK" style="width: 34px; height: 34px; margin-bottom: 20px; object-fit: contain">
+    <a href="#" aria-label="Pulpit" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #C9D6CB"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></a>
+    <a href="#" aria-label="Moje przedmioty" aria-current="page" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #EFE4C6; background: rgba(239,228,198,.10); position: relative"><span style="position: absolute; left: -14px; top: 12px; width: 2px; height: 20px; background: #E9A53A; border-radius: 2px"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></a>
+    <a href="#" aria-label="Statystyki" style="width: 44px; height: 44px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #C9D6CB"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></a>
+    <span style="margin-top: auto; width: 36px; height: 36px; border-radius: 50%; background: #2F5A33; color: #EFE4C6; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center">MK</span>
+  </nav>
+
+  <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column">
+
+    <!-- ===== OKŁADKA PYTAŃ ===== -->
+    <header style="position: relative; background: #173A2A; color: #EFE4C6; overflow: hidden">
+      <img src="/_blob/fe0e110cec2034da25b60d4ce76d4c64" alt="" aria-hidden="true" style="position: absolute; right: -40px; bottom: -60px; height: 420px; opacity: .08">
+      <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 48px 112px; box-sizing: border-box">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; min-height: 48px">
+          <nav aria-label="Okruszki" style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #AFC2B3"><a href="#" style="color: #AFC2B3; text-decoration: none">Rok 5</a><span aria-hidden="true">/</span><span style="color: #EFE4C6">Periodontologia</span></nav>
+          <nav aria-label="Część przedmiotu" style="display: flex; gap: 4px; padding: 4px; border: 1px solid rgba(239,228,198,.18); border-radius: 999px">
+            <a href="#" aria-current="page" style="min-height: 36px; display: flex; align-items: center; gap: 8px; padding: 0 18px; border-radius: 999px; font-size: 13.5px; font-weight: 700; color: #173A2A; text-decoration: none; background: #EFE4C6"><span style="width: 6px; height: 6px; border-radius: 50%; background: #E9A53A"></span>Pytania</a>
+            <a href="Main.dc.html" style="min-height: 36px; display: flex; align-items: center; padding: 0 18px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: #C9D6CB; text-decoration: none">Podręcznik</a>
+          </nav>
+        </div>
+
+        <div class="p-hero" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-top: 40px">
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #AFC2B3">Pytania · {{srcLabel}}</div>
+            <h1 style="margin: 0; font-size: 64px; line-height: 64px; font-weight: 800; letter-spacing: -0.04em; color: #F7F3E8">Periodontologia</h1>
+            <!-- łuk opanowania -->
+            <figure style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start">
+              <svg role="img" aria-label="{{arcAria}}" viewBox="-6 -6 452 352" style="width: 100%; max-width: 440px; height: auto">
+                <sc-for list="{{arc}}" as="t" hint-placeholder-count="16"><circle cx="{{t.cx}}" cy="{{t.cy}}" r="{{t.r}}" fill="{{t.fill}}"></circle></sc-for>
+                <text x="220" y="210" text-anchor="middle" style="font: 800 84px 'Hanken Grotesk', Arial, sans-serif; letter-spacing: -0.04em; fill: #F7F3E8">{{pctText}}</text>
+                <text x="220" y="250" text-anchor="middle" style="font: 600 15px 'Hanken Grotesk', Arial, sans-serif; fill: #AFC2B3">{{arcCaption}}</text>
+              </svg>
+              <figcaption style="font-size: 12.5px; color: #AFC2B3">Jeden ząb to 6,25% pytań. Pełny łuk to cały materiał opanowany.</figcaption>
+            </figure>
+          </div>
+
+          <!-- sesja -->
+          <div style="background: #F7F3E8; color: #173A2A; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #4A6E52">Sesja na dziś</span>
+              <span style="font-size: 26px; line-height: 32px; font-weight: 800; letter-spacing: -0.02em">{{sessionTitle}}</span>
+              <span style="font-size: 14px; line-height: 21px; color: #4A6E52">Najpierw pytania, które właśnie zaczynasz zapominać. Potem nowe, z działów, które już czytałeś.</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span id="src-l" style="font-size: 12px; font-weight: 600; color: #4A6E52">Źródło pytań</span>
+              <div role="group" aria-labelledby="src-l" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #EDE6D6; border-radius: 999px">
+                <sc-for list="{{sources}}" as="s" hint-placeholder-count="3">
+                  <button type="button" aria-pressed="{{s.pressed}}" onClick="{{s.pick}}" style="{{s.style}}">{{s.label}}<span style="font-weight: 600; opacity: .7">{{s.count}}</span></button>
+                </sc-for>
+              </div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span id="size-l" style="font-size: 12px; font-weight: 600; color: #4A6E52">Liczba pytań</span>
+              <div role="group" aria-labelledby="size-l" style="display: flex; gap: 8px; flex-wrap: wrap">
+                <sc-for list="{{sizes}}" as="z" hint-placeholder-count="4">
+                  <button type="button" aria-pressed="{{z.pressed}}" onClick="{{z.pick}}" style="{{z.style}}">{{z.label}}</button>
+                </sc-for>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 4px">
+              <span style="font-size: 13px; color: #4A6E52">{{sessionMeta}}</span>
+              <a class="p-btn" href="#" style="min-height: 52px; display: inline-flex; align-items: center; gap: 10px; padding: 0 28px; border-radius: 999px; background: #2F5A33; color: #EFE4C6; text-decoration: none; font-size: 15px; font-weight: 700">Zacznij sesję<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== KPI ===== -->
+    <div style="max-width: 1240px; width: 100%; margin: -64px auto 0; padding: 0 48px; box-sizing: border-box; position: relative; z-index: 2">
+      <div class="p-kpi" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+        <div style="padding: 24px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line-soft)">
+          <span style="font-size: 12px; font-weight: 600; color: var(--ink2)">Trafność</span>
+          <span style="display: flex; align-items: flex-end; justify-content: space-between; gap: 12px"><span style="font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">71<span style="font-size: 15px; font-weight: 700">%</span></span>
+            <svg role="img" aria-label="Trafność w ostatnich 8 tygodniach: od 58 do 71 procent" viewBox="0 0 96 32" style="width: 96px; height: 32px"><polyline points="2,26 15,24 28,21 41,22 54,16 67,13 80,11 92,8" fill="none" stroke="{{lineC}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline><circle cx="92" cy="8" r="4" fill="{{lineC}}" stroke="{{cardC}}" stroke-width="2"></circle></svg></span>
+          <span style="align-self: flex-start; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: {{okC}}; background: {{okBg}}">▲ 13 pp w 8 tygodni</span>
+        </div>
+        <div style="padding: 24px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line-soft)">
+          <span style="font-size: 12px; font-weight: 600; color: var(--ink2)">Rozwiązane</span>
+          <span style="font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">412<span style="font-size: 15px; font-weight: 700; color: var(--ink2)"> z 649</span></span>
+          <span style="font-size: 12.5px; color: var(--muted)">237 jeszcze nie widziałeś</span>
+        </div>
+        <div style="padding: 24px 28px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid var(--line-soft)">
+          <span style="font-size: 12px; font-weight: 600; color: var(--ink2)">Powtórki na dziś</span>
+          <span style="font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">24</span>
+          <span style="font-size: 12.5px; color: var(--muted)">jutro 18, pojutrze 9</span>
+        </div>
+        <div style="padding: 24px 28px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 12px; font-weight: 600; color: var(--ink2)">Seria</span>
+          <span style="font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.02em">9<span style="font-size: 15px; font-weight: 700"> dni</span></span>
+          <span style="font-size: 12.5px; color: var(--muted)">najdłuższa: 23 dni</span>
+        </div>
+      </div>
+    </div>
+
+    <main style="max-width: 1240px; width: 100%; margin: 0 auto; padding: 96px 48px 64px; box-sizing: border-box; display: flex; flex-direction: column; gap: 112px">
+
+      <!-- ===== DZIAŁY ===== -->
+      <section aria-labelledby="dz-t" class="p-two" style="display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 48px; align-items: start">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">Działy</div>
+          <h2 id="dz-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Szesnaście działów, jak rozdziały</h2>
+          <p style="margin: 0; font-size: 15px; line-height: 23px; color: var(--ink2)">Każdy dział ma swój rozdział w Podręczniku. Gdy dział idzie słabo, przeczytaj tekst i wróć do pytań.</p>
+          <div role="group" aria-label="Filtr działów" style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px">
+            <sc-for list="{{filters}}" as="f" hint-placeholder-count="4">
+              <button type="button" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}" style="{{f.style}}"><span>{{f.label}}</span><span style="font-weight: 600; opacity: .7">{{f.count}}</span></button>
+            </sc-for>
+          </div>
+        </div>
+        <ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line)">
+          <sc-for list="{{topics}}" as="t" hint-placeholder-count="8">
+            <li class="p-row" style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 132px auto; align-items: center; gap: 16px; min-height: 72px; padding: 10px 12px; margin: 0 -12px; border-radius: 14px; border-bottom: 1px solid var(--line-soft)">
+              <span style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--line-strong)">{{t.num}}</span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+                <span style="font-size: 15.5px; font-weight: 700; line-height: 21px">{{t.name}}</span>
+                <span style="font-size: 12.5px; color: var(--muted)">{{t.meta}}</span>
+              </span>
+              <span style="display: flex; flex-direction: column; gap: 6px; align-items: flex-start">
+                <span aria-label="{{t.aria}}" style="display: flex; gap: 3px"><sc-for list="{{t.dots}}" as="d" hint-placeholder-count="10"><span style="width: 8px; height: 8px; border-radius: 50%; background: {{d.c}}"></span></sc-for></span>
+                <span style="font-size: 12px; font-weight: 700; color: {{t.pctColor}}">{{t.pct}}</span>
+              </span>
+              <span style="display: flex; gap: 8px; align-items: center">
+                <a href="Main.dc.html" style="min-height: 36px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: var(--ink2); text-decoration: none">Rozdział</a>
+                <a href="#" style="min-height: 36px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); font-size: 12.5px; font-weight: 700; color: var(--ink); text-decoration: none">Ćwicz</a>
+              </span>
+            </li>
+          </sc-for>
+        </ol>
+      </section>
+
+      <!-- ===== RYTM NAUKI ===== -->
+      <section aria-labelledby="rytm-t" class="p-two" style="display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 48px; align-items: start">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">Rytm</div>
+          <h2 id="rytm-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Ostatnie dwanaście tygodni</h2>
+          <p style="margin: 0; font-size: 15px; line-height: 23px; color: var(--ink2)">Kuleczka to jeden dzień. Im ciemniejsza, tym więcej pytań rozwiązanych tego dnia.</p>
+        </div>
+        <div style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+            <span style="font-size: 15px; font-weight: 800">Więcej pytań w tygodniu, mniej w weekendy</span>
+            <span role="group" aria-label="Widok" style="display: flex; gap: 4px; padding: 3px; background: var(--sunken); border-radius: 999px; font-size: 12px; font-weight: 700"><span style="padding: 4px 12px; border-radius: 999px; background: var(--card)">Wykres</span><span style="padding: 4px 12px; color: var(--ink2)">Tabela</span></span>
+          </div>
+          <div role="img" aria-label="Kalendarz aktywności: 84 dni, najwięcej pytań we wtorki i czwartki" style="display: grid; grid-template-columns: 28px repeat(12, minmax(0, 1fr)); gap: 6px; align-items: center">
+            <sc-for list="{{cal}}" as="row" hint-placeholder-count="7">
+              <span style="font-size: 11px; color: var(--muted)">{{row.day}}</span>
+              <sc-for list="{{row.cells}}" as="c" hint-placeholder-count="12"><span style="justify-self: center; width: 18px; height: 18px; border-radius: 50%; background: {{c.c}}"></span></sc-for>
+            </sc-for>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted)">mniej<sc-for list="{{scale}}" as="s" hint-placeholder-count="5"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{s.c}}"></span></sc-for>więcej</div>
+        </div>
+      </section>
+
+      <!-- ===== INNE TRYBY ===== -->
+      <section aria-labelledby="tryby-t" style="display: flex; flex-direction: column; gap: 32px">
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink2)">Inaczej niż sesją</div>
+          <h2 id="tryby-t" style="margin: 0; font-size: 36px; line-height: 40px; font-weight: 800; letter-spacing: -0.03em">Trzy inne sposoby pracy z pytaniami</h2>
+        </div>
+        <div class="p-three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+          <a class="p-tile" href="#" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; min-height: 300px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--ink); overflow: hidden">
+            <span style="font-size: 20px; font-weight: 800; letter-spacing: -0.01em">Nauka klasyczna</span>
+            <span style="font-size: 14px; line-height: 21px; color: var(--ink2)">Pytania po kolei z wybranych działów, z wyjaśnieniem po każdej odpowiedzi.</span>
+            <span style="flex: 1; display: flex; align-items: flex-end; justify-content: center"><img src="{{img.piorko}}" alt="" aria-hidden="true" style="max-height: 140px"></span>
+          </a>
+          <a class="p-tile" href="#" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; min-height: 300px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--ink); overflow: hidden">
+            <span style="font-size: 20px; font-weight: 800; letter-spacing: -0.01em">Arkusze egzaminacyjne</span>
+            <span style="font-size: 14px; line-height: 21px; color: var(--ink2)">Pytania z sesji CEM w tej samej kolejności co na egzaminie, z czasem i wynikiem na koniec.</span>
+            <span style="flex: 1; display: flex; align-items: flex-end; justify-content: center"><img src="{{img.waga}}" alt="" aria-hidden="true" style="max-height: 150px"></span>
+          </a>
+          <a class="p-tile" href="#" style="background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; min-height: 300px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--ink); overflow: hidden">
+            <span style="font-size: 20px; font-weight: 800; letter-spacing: -0.01em">Katalog pytań</span>
+            <span style="font-size: 14px; line-height: 21px; color: var(--ink2)">Wszystkie 649 pytań z wyjaśnieniami. Szukasz, filtrujesz, zapisujesz do powtórki.</span>
+            <span style="flex: 1; display: flex; align-items: flex-end; justify-content: center"><img src="{{img.karty}}" alt="" aria-hidden="true" style="max-height: 150px"></span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"motyw":{"editor":"enum","options":["kość","butelka"],"default":"kość","section":"Wygląd"},"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { src: 'all', size: 40, filter: 'all' };
+  }
+  renderVals() {
+    const self = this;
+    const dark = (this.props.motyw ?? 'kość') === 'butelka';
+    const T = dark
+      ? { bg: '#10221A', card: '#173126', sunken: '#132A20', ink: '#EFE4C6', ink2: '#C9D6CB', muted: '#9DB2A3', line: '#2A4A3A', lineSoft: '#21402F', lineStrong: '#5E7F6A', dotOff: '#2A4A3A', scale: ['#2A4A3A', '#3F6A4E', '#5E7F6A', '#87A08F', '#AFC2B3'], ok: '#BFD9C3', okBg: '#24452F', bad: '#F2B9AC', line2: '#AFC2B3' }
+      : { bg: '#F7F3E8', card: '#FFFFFF', sunken: '#F1ECDD', ink: '#173A2A', ink2: '#4A6E52', muted: '#6B7F70', line: '#CFDBD1', lineSoft: '#E2E6DE', lineStrong: '#87A08F', dotOff: '#DCE4DD', scale: ['#E4ECE5', '#AFC2B3', '#87A08F', '#5E7F6A', '#2F5A33'], ok: '#2F5A33', okBg: '#E4ECE5', bad: '#8F2F22', line2: '#2F5A33' };
+    const themeVars = '--bg:' + T.bg + ';--card:' + T.card + ';--sunken:' + T.sunken + ';--ink:' + T.ink + ';--ink2:' + T.ink2 + ';--muted:' + T.muted + ';--line:' + T.line + ';--line-soft:' + T.lineSoft + ';--line-strong:' + T.lineStrong + ';';
+    const img = dark
+      ? { piorko: '/_blob/7ad7d3144927964fd58a9c8f7ad24d25', waga: '/_blob/fe0e110cec2034da25b60d4ce76d4c64', karty: '/_blob/2bc35bc1994907d8f1d0371abc32c83b' }
+      : { piorko: '/_blob/930d5cfbe0c4ace1a7d8af59c9bdec99', waga: '/_blob/f7ea91c8ed150ff1e58b0e77e8ba97cf', karty: '/_blob/8809d29d73ccdd5298220a1d1c9a1f40' };
+
+    const srcDefs = { all: { label: 'Wszystkie', count: 649, mastery: 38, due: 24, fresh: 16, hdr: '649 w 16 działach' }, cem: { label: 'CEM', count: 266, mastery: 44, due: 11, fresh: 9, hdr: '266 z egzaminów CEM' }, own: { label: 'Autorskie', count: 383, mastery: 34, due: 13, fresh: 7, hdr: '383 autorskie' } };
+    const S = srcDefs[this.state.src];
+    const sources = Object.keys(srcDefs).map((k) => {
+      const on = k === this.state.src;
+      return { label: srcDefs[k].label + ' ', count: String(srcDefs[k].count), pressed: on ? 'true' : 'false', pick: () => self.setState({ src: k }),
+        style: 'min-height: 40px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; ' + (on ? 'background: #FFFFFF; color: #173A2A' : 'background: transparent; color: #4A6E52') };
+    });
+    const sizes = [10, 20, 40, 'Własna'].map((n) => {
+      const on = n === this.state.size;
+      return { label: typeof n === 'number' ? String(n) : n, pressed: on ? 'true' : 'false', pick: () => self.setState({ size: n }),
+        style: 'min-width: 56px; min-height: 44px; padding: 0 16px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; ' + (on ? 'background: #173A2A; color: #EFE4C6; border: 1px solid #173A2A' : 'background: transparent; color: #173A2A; border: 1px solid #CFDBD1') };
+    });
+    const n = typeof this.state.size === 'number' ? this.state.size : S.due + S.fresh;
+    const rev = Math.min(S.due, n);
+    const fresh = Math.max(0, n - rev);
+    const sessionTitle = rev + ' powtórek i ' + fresh + ' nowych pytań';
+    const sessionMeta = 'około ' + Math.round(n * 0.75) + ' min · ' + S.label.toLowerCase();
+
+    /* łuk: geometria znaku zenit (luk-geometria.json), szerokość 440 */
+    const G = [[0.05135, 0.71905, 0.05135], [0.05812, 0.58952, 0.05437], [0.08301, 0.45301, 0.06042], [0.12304, 0.336, 0.03927], [0.17255, 0.2428, 0.04229], [0.24241, 0.1558, 0.04531], [0.32879, 0.09004, 0.03927], [0.43666, 0.05135, 0.05135], [0.56334, 0.05135, 0.05135], [0.67121, 0.09004, 0.03927], [0.75759, 0.1558, 0.04531], [0.82745, 0.2428, 0.04229], [0.87696, 0.336, 0.03927], [0.91699, 0.45301, 0.06042], [0.94188, 0.58952, 0.05437], [0.94865, 0.71905, 0.05135]];
+    const filled = Math.round(S.mastery / 6.25);
+    const arc = G.map(([cx, cy, r], i) => ({ cx: (cx * 440).toFixed(1), cy: (cy * 440).toFixed(1), r: (r * 440 * 0.9).toFixed(1), fill: i < filled ? '#EFE4C6' : 'rgba(239,228,198,0.16)' }));
+
+    /* działy: liczby pytań z bazy */
+    const raw = [
+      ['01', 'Podstawy anatomii i fizjologii przyzębia', 44, 72, 0], ['02', 'Etiopatogeneza chorób przyzębia i okołowszczepowych', 75, 58, 4], ['03', 'Epidemiologia periodontologiczna', 32, 64, 1],
+      ['04', 'Diagnostyka chorób przyzębia i tkanek wokół implantów', 97, 36, 12], ['05', 'Kliniczne badanie periodontologiczne', 42, 29, 5], ['06', 'Diagnostyka obrazowa w periodontologii', 19, 0, 0],
+      ['07', 'Profilaktyka chorób przyzębia', 40, 0, 0], ['08', 'Niechirurgiczne leczenie chorób przyzębia', 80, 18, 2], ['09', 'Chirurgiczne leczenie chorób przyzębia', 50, 0, 0],
+      ['10', 'Terapia śluzówkowo-dziąsłowa', 31, 0, 0], ['11', 'Podstawy współczesnej implantologii stomatologicznej', 32, 0, 0], ['12', 'Lasery w leczeniu chorób przyzębia', 19, 0, 0],
+      ['13', 'Leczenie podtrzymujące', 15, 0, 0], ['14', 'Rehabilitacja protetyczna pacjentów z chorobami przyzębia', 20, 0, 0], ['15', 'Leczenie ortodontyczne u pacjentów z zapaleniem przyzębia', 13, 0, 0], ['16', 'Związek zapalenia przyzębia z chorobami ogólnymi', 40, 0, 0]
+    ];
+    const f = this.state.filter;
+    const keep = (r) => f === 'all' || (f === 'due' && r[4] > 0) || (f === 'weak' && r[3] > 0 && r[3] < 50) || (f === 'new' && r[3] === 0);
+    const counts = { all: raw.length, due: raw.filter((r) => r[4] > 0).length, weak: raw.filter((r) => r[3] > 0 && r[3] < 50).length, new: raw.filter((r) => r[3] === 0).length };
+    const filters = [['all', 'Wszystkie'], ['due', 'Do powtórki dziś'], ['weak', 'Najsłabsze'], ['new', 'Jeszcze nietknięte']].map(([id, label]) => {
+      const on = id === f;
+      return { label, count: String(counts[id]), pressed: on ? 'true' : 'false', pick: () => self.setState({ filter: id }),
+        style: 'display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; text-align: left; ' + (on ? 'background: ' + T.ink + '; color: ' + T.bg + '; border: 1px solid ' + T.ink : 'background: transparent; color: ' + T.ink + '; border: 1px solid ' + T.line) };
+    });
+    const topics = raw.filter(keep).map(([num, name, q, m, due]) => ({
+      num, name,
+      meta: q + ' pytań' + (due ? ' · ' + due + ' do powtórki dziś' : '') + (m === 0 ? ' · jeszcze bez odpowiedzi' : ''),
+      dots: Array.from({ length: 10 }, (_, i) => ({ c: i < Math.round(m / 10) ? (m >= 50 ? (dark ? '#AFC2B3' : '#2F5A33') : '#B8442E') : T.dotOff })),
+      pct: m ? m + '% opanowane' : 'nie zaczęte', pctColor: m === 0 ? T.muted : m >= 50 ? T.ok : T.bad,
+      aria: 'Opanowanie: ' + m + ' procent'
+    }));
+
+    /* kalendarz kuleczek: 7 dni × 12 tygodni */
+    const days = ['pn', 'wt', 'śr', 'cz', 'pt', 'sb', 'nd'];
+    const weight = [3, 4, 3, 4, 2, 1, 1];
+    const cal = days.map((day, d) => ({ day, cells: Array.from({ length: 12 }, (_, w) => {
+      const v = Math.max(0, Math.min(4, Math.round(((Math.sin(w * 1.7 + d * 2.3) + 1) / 2) * weight[d] + (w > 7 ? 1 : 0) - (w < 2 ? 1 : 0))));
+      return { c: T.scale[v] };
+    }) }));
+    const scale = T.scale.map((c) => ({ c }));
+
+    return {
+      themeVars, img, sources, sizes, sessionTitle, sessionMeta, arc,
+      pctText: S.mastery + '%', arcCaption: 'opanowane · ' + filled + ' z 16 zębów', arcAria: 'Opanowanie ' + S.mastery + ' procent, ' + filled + ' z 16 zębów łuku',
+      srcLabel: S.hdr, filters, topics, cal, scale,
+      lineC: T.line2, cardC: T.card, okC: T.ok, okBg: T.okBg
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,518 @@
+ID: ZAC04B2-001
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłową ocenę zależności między zawartością miedzi w amalgamacie a wielkością jego płynięcia (creep):
+
+A. amalgamat niskomiedziowy wykazuje kilkakrotnie większe płynięcie niż wysokomiedziowy
+B. amalgamat wysokomiedziowy wykazuje większe płynięcie niż niskomiedziowy, ponieważ zawiera więcej fazy gamma 2 odpowiedzialnej za odkształcenia plastyczne pod obciążeniem, w przeciwieństwie do amalgamatów niskomiedziowych, w których faza ta nie występuje w ogóle
+C. płynięcie amalgamatu niskomiedziowego wynosi ok. 6,3%, a wysokomiedziowego 0,15–0,44%
+D. cykliczne obciążanie wypełnienia amalgamatowego siłami żucia powoduje jego płynięcie, manifestujące się klinicznie uszkodzeniem brzeżnym
+E. płynięcie amalgamatu jest zjawiskiem klinicznie istotnym, ponieważ prowadzi do powstania rowka (ditch) wokół brzegu wypełnienia
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Stwierdzenie B odwraca rzeczywistą zależność w dwóch miejscach naraz: to amalgamat **niskomiedziowy** wykazuje kilkakrotnie **większe** płynięcie (6,3% wobec 0,15–0,44%), a faza gamma 2 występuje właśnie w amalgamatach **niskomiedziowych**, nie w wysokomiedziowych, które są jej pozbawione. Pozostałe cztery stwierdzenia są prawdziwe i wprost potwierdzone w materiale.
+
+PROJEKT:
+encja: kierunek zależności między zawartością miedzi w amalgamacie a wielkością płynięcia i obecnością fazy gamma 2
+dowód: [4.1.3.1] "Płynięcie amalgamatu wysokomiedziowego jest kilkakrotnie mniejsze niż amalgamatu niskomiedziowego (0,15–0,44% vs. 6,3%)."
+A: mutacja=kierunek | kotwica=prawdziwe stwierdzenie zgodne z materiałem | granica=materiał potwierdza kilkakrotnie większe płynięcie amalgamatu niskomiedziowego
+B: KLUCZ
+C: mutacja=kierunek | kotwica=prawdziwe wartości liczbowe wprost z materiału | granica=materiał potwierdza te dokładne wartości procentowe płynięcia
+D: mutacja=kierunek | kotwica=prawdziwy opis mechanizmu klinicznego płynięcia | granica=materiał potwierdza ten mechanizm powstawania uszkodzenia brzeżnego
+E: mutacja=kierunek | kotwica=prawdziwy opis klinicznego skutku płynięcia | granica=materiał potwierdza powstawanie rowka (ditch) jako skutku płynięcia
+
+---
+
+ID: ZAC04B2-002
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych jest wprost wymienioną zaletą, a nie wadą, wypełnień amalgamatowych?
+
+A. produkty korozji uszczelniają szparę brzeżną, zapobiegając mikroprzeciekowi
+B. wymaga preparacji ubytku nieoszczędzającej tkanek zęba
+C. może stanowić źródło prądu galwanicznego i powodować miejscową alergię
+D. długotrwała korozja powoduje uszkodzenie wypełnienia i konieczność wymiany
+E. nadmiar rtęci w amalgamacie może przenikać do kanalików zębinowych i przebarwiać zębinę na szary kolor, co stanowi istotne ograniczenie estetyczne tego materiału zwłaszcza w widocznych obszarach uzębienia bocznego
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Materiał wprost zalicza do **zalet** amalgamatu fakt, że **produkty korozji uszczelniają szparę brzeżną, zapobiegając mikroprzeciekowi**. Pozostałe cztery opcje — nieoszczędzająca preparacja, ryzyko prądu galwanicznego i alergii, konieczność wymiany po długotrwałej korozji oraz przebarwienie zębiny nadmiarem rtęci — są wprost wymienione wśród **wad** tego materiału.
+
+PROJEKT:
+encja: rozróżnienie zalet i wad wypełnień amalgamatowych
+dowód: [4.1.3.1] "Zalety : wypełnienie jest trwałe i mniej „wrażliwe” na technikę wypełniania; łatwy do umieszczenia w ubytku; produkty korozji uszczelniają szparę brzeżną, zapobiegając mikroprzeciekowi"
+A: KLUCZ
+B: mutacja=zbiór | kotwica=realna cecha amalgamatu wymieniona w tym samym fragmencie materiału | granica=materiał zalicza tę cechę do wad, nie do zalet
+C: mutacja=zbiór | kotwica=realna cecha amalgamatu wymieniona w tym samym fragmencie materiału | granica=materiał zalicza ryzyko prądu galwanicznego i alergii do wad, nie do zalet
+D: mutacja=zbiór | kotwica=realna cecha amalgamatu wymieniona w tym samym fragmencie materiału | granica=materiał zalicza konieczność wymiany po korozji do wad, nie do zalet
+E: mutacja=zbiór | kotwica=realna cecha amalgamatu, rozbudowana o wiarygodnie brzmiące uzasadnienie kliniczne | granica=materiał zalicza przebarwienie zębiny nadmiarem rtęci do wad, nie do zalet
+
+---
+
+ID: ZAC04B2-003
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Według ADA, minimalna standardowa wartość wczesnej (po upływie 1 godziny) wytrzymałości amalgamatu na zgniatanie/ściskanie wynosi:
+
+A. 30 MPa
+B. 40 MPa
+C. 10–14 MPa
+D. 80 MPa
+E. 6,3%
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Minimalna standardowa wartość wczesnej wytrzymałości amalgamatu na zgniatanie/ściskanie według ADA wynosi **80 MPa**. Wartość 10–14 MPa dotyczy siły wiązania systemu adhezyjnego z amalgamatem, a 6,3% to wartość płynięcia (creep) amalgamatu niskomiedziowego — zupełnie inny parametr, wyrażony w innej jednostce. Wartości 30 MPa i 40 MPa nawiązują liczbowo do siły kondensacji (30–40 N), ale dotyczą innej jednostki i innego etapu postępowania klinicznego.
+
+PROJEKT:
+encja: wartość minimalnej wczesnej wytrzymałości amalgamatu na zgniatanie/ściskanie według ADA
+dowód: [4.1.3.1] "Wczesna (po upływie 1 godziny) wytrzymałość amalgamatu na zgniatanie/ściskanie (compressive strenght), określana jako minimalna wartość standardowa, według ADA wynosi 80 MPa."
+A: mutacja=parametr | kotwica=liczba bliska realnej wartości siły kondensacji (30–40 N) z tego samego materiału | granica=materiał przypisuje wartość 30–40 N sile kondensacji, nie wytrzymałości na ściskanie
+B: mutacja=parametr | kotwica=liczba bliska realnej wartości siły kondensacji (30–40 N) z tego samego materiału | granica=materiał przypisuje wartość 30–40 N sile kondensacji, nie wytrzymałości na ściskanie
+C: mutacja=parametr | kotwica=realna wartość z materiału, dotycząca innego parametru amalgamatu | granica=10–14 MPa to siła wiązania systemu adhezyjnego z amalgamatem, nie wytrzymałość na ściskanie
+D: KLUCZ
+E: mutacja=parametr i jednostka | kotwica=realna wartość z materiału, w innej jednostce | granica=6,3% to wartość płynięcia amalgamatu niskomiedziowego, inny parametr i inna jednostka
+
+---
+
+ID: ZAC04B2-004
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących składu i klasyfikacji amalgamatu:
+
+1) Amalgamat jest mieszaniną rtęci oraz stopu złota, miedzi i cyny.
+2) Wyróżnia się amalgamaty cynkowe i wysokocynkowe w zależności od zawartości cynku.
+3) Amalgamat wysokomiedziowy zawiera 13–30% miedzi.
+4) Ze względu na kształt cząstek stopu wyróżnia się amalgamaty sferyczne, nieregularne i jednorodne.
+5) Wyróżnia się trzy typy amalgamatu ze względu na kształt cząstek i skład stopu.
+
+A. 1, 4 i 5
+B. tylko 4
+C. żadne z wymienionych
+D. tylko 2
+E. tylko 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie 3: amalgamat wysokomiedziowy zawiera **13–30% miedzi**. Amalgamat jest mieszaniną rtęci oraz stopu **srebra**, miedzi i cyny, nie złota. Klasyfikacja obejmuje amalgamaty **bezcynkowe i cynkowe**, a nie „wysokocynkowe”. Ze względu na kształt cząstek wyróżnia się amalgamaty sferyczne, nieregularne i **mieszane**, nie jednorodne. Materiał wyróżnia **cztery**, a nie trzy, typy amalgamatu ze względu na kształt cząstek i skład stopu.
+
+PROJEKT:
+encja: skład chemiczny i podstawowa klasyfikacja amalgamatu
+prawda: 3
+fałsz: 1 — [4.1.3.1] "Jest mieszaniną rtęci oraz stopu srebra, miedzi i cyny"; 2 — [4.1.3.1] "bezcynkowe i cynkowe (> 0,01% cynku)"; 4 — [4.1.3.1] "amalgamaty sferyczne, nieregularne i mieszane"; 5 — [4.1.3.1] "wyróżnia się cztery typy amalgamatu"
+dowód: [4.1.3.1] "wysokomiedziowe (13–30% miedzi)"
+A: mutacja=podmiana pozycji 3 na 1, 4, 5 | kotwica=łączy trzy fałszywe stwierdzenia o składzie i klasyfikacji | granica=stop zawiera srebro nie złoto, klasyfikacja kształtu obejmuje mieszane nie jednorodne, a typów jest cztery nie pięć w tym zestawieniu
+B: mutacja=podmiana pozycji 3 na 4 | kotwica=izoluje jedno fałszywe stwierdzenie o klasyfikacji kształtu cząstek | granica=trzecia kategoria kształtu to mieszane, nie jednorodne
+C: mutacja=usunięcie pozycji 3 | kotwica=„żadne z wymienionych” kusi przy złożonym, wieloelementowym pytaniu | granica=stwierdzenie o zawartości miedzi w amalgamacie wysokomiedziowym jest wprost potwierdzone w materiale
+D: mutacja=podmiana pozycji 3 na 2 | kotwica=izoluje jedno fałszywe stwierdzenie o klasyfikacji cynkowej | granica=materiał wyróżnia amalgamaty bezcynkowe i cynkowe, nie „wysokocynkowe”
+E: KLUCZ
+
+---
+
+ID: ZAC04B2-005
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących czterech typów amalgamatu wyróżnionych ze względu na kształt cząstek i skład stopu:
+
+1) Typ 1 amalgamatu to jednorodny stop srebrowo-cynowo-miedziowy z cząstkami sferycznymi.
+2) Typ 3 amalgamatu to stop jednorodny z cząstkami mieszanymi.
+3) Wszystkie cztery typy amalgamatu zawierają wyłącznie cząstki sferyczne.
+4) Typ 4 amalgamatu to stop jednorodny z cząstkami nieregularnymi.
+5) Typ 2 amalgamatu to jednorodny stop z cząstkami sferycznymi.
+
+A. tylko 1
+B. tylko 5
+C. 3, 4 i 5
+D. 1 i 2
+E. tylko 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie 5: **typ 2** amalgamatu to jednorodny stop z **cząstkami sferycznymi**. Typ 1 to jednorodny stop z cząstkami **nieregularnymi**, nie sferycznymi. Typ 3 to stop **mieszany** (niskomiedziowy i srebrowo-miedziowy eutektyczny), nie jednorodny. Typ 4 to stop **mieszany** z nieregularnymi i jednoskładnikowymi sferycznymi cząstkami, nie jednorodny stop z cząstkami nieregularnymi. Cztery typy różnią się właśnie kształtem cząstek, więc stwierdzenie o wyłącznie sferycznych cząstkach we wszystkich typach jest fałszywe.
+
+PROJEKT:
+encja: klasyfikacja czterech typów amalgamatu ze względu na kształt cząstek i skład stopu
+prawda: 5
+fałsz: 1 — [4.1.3.1] "Jednorodny stop srebrowo-cynowo-miedziowy z nieregularnymi cząstkami."; 2 — [4.1.3.1] "Stop mieszany, tj. stop niskomiedziowy i srebrowo-miedziowy eutektyczny z cząstkami nieregularnymi i sferycznymi."; 4 — [4.1.3.1] "Stop mieszany z nieregularnymi cząstkami i z jednoskładnikowymi sferycznymi cząstkami."
+dowód: [4.1.3.1] "Jednorodny stop z cząstkami sferycznymi."
+A: mutacja=podmiana pozycji 5 na 1 | kotwica=zachowuje pojedynczy zestaw, zamieniając prawdziwą pozycję na fałszywą o typie 1 | granica=typ 1 ma cząstki nieregularne, nie sferyczne
+B: KLUCZ
+C: mutacja=dodanie pozycji 3, 4 | kotwica=łączy prawdziwą pozycję z dwoma fałszywymi o typie 4 i uniwersalności kształtu | granica=typ 4 to stop mieszany, a cztery typy różnią się właśnie kształtem cząstek
+D: mutacja=podmiana pozycji 5 na 1, 2 | kotwica=zestawia dwa fałszywe stwierdzenia o typach 1 i 3 | granica=typ 1 ma cząstki nieregularne, a typ 3 to stop mieszany, nie jednorodny
+E: mutacja=podmiana pozycji 5 na 4 | kotwica=zachowuje pojedynczy zestaw, zamieniając prawdziwą pozycję na fałszywą o typie 4 | granica=typ 4 to stop mieszany z nieregularnymi i sferycznymi cząstkami, nie jednorodny stop z cząstkami nieregularnymi
+
+---
+
+ID: ZAC04B2-006
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz planuje wypełnienie amalgamatowe w zębie bocznym u pacjenta obciążonego dużymi siłami żucia i chce zminimalizować ryzyko odkształcenia plastycznego wypełnienia pod długotrwałym obciążeniem cyklicznym. Najodpowiedniejszym wyborem jest:
+
+A. amalgamat niskomiedziowy zawierający fazę gamma 2, charakteryzującą się dobrą odpornością na korozję
+B. amalgamat sferyczny wymagający większych upychadeł i większej siły kondensacji
+C. amalgamat wysokomiedziowy, którego płynięcie (creep) wynosi 0,15–0,44%, kilkakrotnie mniej niż amalgamatu niskomiedziowego
+D. amalgamat kapsułkowany mieszany ręcznie, bez użycia wstrząsarki mechanicznej
+E. amalgamat o niskiej zawartości miedzi (2–4%), tworzący podczas twardnienia fazę cynowo-rtęciową (gamma 2), odpowiedzialną za zwiększoną podatność na odkształcenia i słabszą odporność na korozję długoterminową w porównaniu z nowoczesnymi stopami wysokomiedziowymi pozbawionymi tej niekorzystnej fazy krystalicznej
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Amalgamat wysokomiedziowy** ma płynięcie (creep) kilkakrotnie mniejsze niż niskomiedziowy — dokładnie to jest potrzebne przy dużym obciążeniu cyklicznym z ryzykiem odkształcenia plastycznego. Faza gamma 2, obecna w amalgamatach niskomiedziowych, ma w rzeczywistości **małą**, a nie dobrą, odporność na korozję. Amalgamat sferyczny wymaga **mniejszej**, nie większej, siły kondensacji. Obecnie stosuje się wyłącznie amalgamat kapsułkowany mieszany **mechanicznie**, nie ręcznie. Amalgamat niskomiedziowy z fazą gamma 2 (opcja E) to materiał o gorszych, nie lepszych, właściwościach pod kątem creep — mimo trafnie opisanej fazy krystalicznej, jest to zły wybór dla tej winietki.
+
+PROJEKT:
+encja: dobór rodzaju amalgamatu minimalizującego płynięcie (creep) pod długotrwałym obciążeniem cyklicznym
+dowód: [4.1.3.1] "Płynięcie amalgamatu wysokomiedziowego jest kilkakrotnie mniejsze niż amalgamatu niskomiedziowego (0,15–0,44% vs. 6,3%)."
+A: mutacja=właściwość | kotwica=faza gamma 2 jest realnym pojęciem opisanym w materiale | granica=materiał przypisuje jej małą, a nie dobrą, odporność na korozję
+B: mutacja=kierunek | kotwica=amalgamat sferyczny jest realnie opisany w materiale w kontekście kondensacji | granica=wymaga mniejszej, a nie większej, siły kondensacji
+C: KLUCZ
+D: mutacja=technika | kotwica=kapsułkowanie jest realną, opisaną w materiale metodą przygotowania amalgamatu | granica=materiał opisuje mieszanie mechaniczne we wstrząsarkach, nie ręczne
+E: mutacja=kierunek doboru | kotwica=trafnie opisuje realny mechanizm fazy gamma 2 w amalgamacie niskomiedziowym, rozbudowany o wiarygodne uzasadnienie | granica=ten materiał ma gorsze, nie lepsze, właściwości pod kątem płynięcia — niewłaściwy wybór dla winietki
+
+---
+
+ID: ZAC04B2-007
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Która z poniższych par poprawnie zestawia parametry związane z amalgamatem?
+
+A. minimalna wytrzymałość na zgniatanie/ściskanie wg ADA: 80 MPa; siła używana przy kondensacji większych porcji materiału: 30–40 N
+B. minimalna wytrzymałość na zgniatanie/ściskanie wg ADA: 30–40 MPa; siła kondensacji: 80 N
+C. minimalna wytrzymałość na zgniatanie/ściskanie wg ADA: 80 N; siła kondensacji: 30–40 MPa
+D. minimalna wytrzymałość na zgniatanie/ściskanie wg ADA: 10–14 MPa; siła kondensacji: 30–40 N
+E. minimalna wytrzymałość na zgniatanie/ściskanie wg ADA nie została określona liczbowo w materiale, a siła kondensacji zależy wyłącznie od preferencji operatora
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Minimalna wytrzymałość na zgniatanie/ściskanie według ADA wynosi **80 MPa**, a siła używana przy kondensacji większych porcji amalgamatu — **30–40 N**. Zamiana tych wartości miejscami (opcje B, C) to klasyczna pułapka pamięciowa — te same liczby, inaczej przypisane lub z zamienionymi jednostkami. Wartość 10–14 MPa dotyczy siły wiązania systemu adhezyjnego z amalgamatem, nie wytrzymałości na ściskanie, a materiał wprost podaje obie wartości liczbowe, więc opcja E jest fałszywa.
+
+PROJEKT:
+encja: wartości liczbowe wytrzymałości na ściskanie i siły kondensacji amalgamatu
+dowód: [4.1.3.1] "adaptuje się mniejsze porcje do ścian, a potem większe z użyciem siły 30–40 N"
+A: KLUCZ
+B: mutacja=podmiana wartości między parą | kotwica=te same liczby co w kluczu, zamienione miejscami między parametrami | granica=materiał przypisuje 80 MPa wytrzymałości, a 30–40 N sile kondensacji, nie odwrotnie
+C: mutacja=podmiana jednostek | kotwica=te same liczby co w kluczu, z zamienionymi jednostkami | granica=wytrzymałość wyrażona jest w MPa, a siła kondensacji w N, nie odwrotnie
+D: mutacja=parametr | kotwica=realna wartość z materiału, ale opisująca inny parametr (siłę wiązania systemu adhezyjnego) | granica=10–14 MPa to siła wiązania systemu adhezyjnego z amalgamatem, nie wytrzymałość na ściskanie
+E: mutacja=istnienie danych | kotwica=brzmi jak ostrożna, naukowo powściągliwa odpowiedź | granica=materiał wprost podaje obie wartości liczbowe dla amalgamatu
+
+---
+
+ID: ZAC04B2-008
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących właściwości chemicznych amalgamatu:
+
+1) Matowienie powierzchni amalgamatu jest następstwem powstania na jego powierzchni siarczków.
+2) Matowienie amalgamatu nie wpływa na integralność wypełnienia ani parametry mechaniczne.
+3) Korozja elektrochemiczna powstaje w wyniku prądu galwanicznego między różnymi metalami w wilgotnym środowisku.
+4) Wewnętrzna korozja amalgamatu zawsze zmniejsza mikroprzeciek, podobnie jak korozja powierzchniowa.
+5) Wypolerowanie amalgamatu nie usuwa efektu matowienia powierzchni.
+
+A. 1, 2 i 3
+B. tylko 2
+C. 3 i 5
+D. 2, 3 i 5
+E. 1, 2 i 4
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Matowienie powierzchni amalgamatu wynika z powstania **siarczków** (korozja chemiczna) i **nie wpływa** na integralność ani parametry mechaniczne wypełnienia — wystarczy je wypolerować. Korozja elektrochemiczna powstaje w wyniku **prądu galwanicznego** między różnymi metalami w wilgotnym środowisku. Wewnętrzna korozja prowadzi do **złamania brzeżnego**, a nie zmniejszenia mikroprzecieku — to powierzchniowa korozja zmniejsza mikroprzeciek, wypełniając szczelinę produktami korozji. Wypolerowanie amalgamatu wprost **usuwa** efekt matowienia, więc stwierdzenie o jego nieusuwalności jest fałszywe.
+
+PROJEKT:
+encja: mechanizmy i skutki kliniczne korozji chemicznej i elektrochemicznej amalgamatu
+prawda: 1, 2, 3
+fałsz: 4 — [4.1.3.1] "wewnętrzna korozja prowadzi do złamania brzeżnego"; 5 — [4.1.3.1] "wystarcza wypolerowanie amalgamatu"
+dowód: [4.1.3.1] "Matowienie powierzchni amalgamatu jest następstwem powstania na jego powierzchni siarczków (korozja chemiczna)"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 3 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o matowieniu | granica=pomija fakty o mechanizmie matowienia i korozji elektrochemicznej
+C: mutacja=podmiana pozycji 1, 2 na 5 | kotwica=zachowuje jedną prawdziwą pozycję o korozji elektrochemicznej przy jednej fałszywej o polerowaniu | granica=wypolerowanie amalgamatu wprost usuwa efekt matowienia
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o polerowaniu | granica=wypolerowanie amalgamatu wprost usuwa efekt matowienia
+E: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o wewnętrznej korozji | granica=wewnętrzna korozja prowadzi do złamania brzeżnego, nie zmniejsza mikroprzecieku
+
+---
+
+ID: ZAC04B2-009
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących właściwości termicznych amalgamatu:
+
+1) Amalgamat cechuje wysokie przewodnictwo termiczne.
+2) W głębokich ubytkach niezbędne jest założenie grubej warstwy podkładu (typu base) chroniącej miazgę.
+3) Współczynnik ekspansji termicznej amalgamatu jest 3-krotnie większy niż współczynnik zębiny.
+4) Wysokie przewodnictwo cieplne wraz z większym współczynnikiem ekspansji powoduje znacznie większe kurczenie się i rozkurczanie amalgamatu niż tkanek zęba.
+5) Brak adhezji między amalgamatem a twardymi tkankami zęba może powodować mikroprzeciek związany z różnicą w rozszerzalności termicznej.
+
+A. 2 i 5
+B. 1, 3, 4 i 5
+C. wszystkie wymienione
+D. 1, 2, 3 i 5
+E. 2, 3 i 4
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest prawdziwych i wprost potwierdzonych w materiale: wysokie przewodnictwo termiczne amalgamatu wymaga grubego podkładu w głębokich ubytkach, a jego współczynnik ekspansji termicznej jest 3-krotnie większy niż zębiny. Te dwie cechy razem powodują znacznie większe kurczenie się i rozkurczanie amalgamatu niż otaczających tkanek zęba, co przy braku adhezji między materiałami może prowadzić do mikroprzecieku.
+
+PROJEKT:
+encja: właściwości termiczne amalgamatu i ich konsekwencje kliniczne
+prawda: 1, 2, 3, 4, 5
+dowód: [4.1.3.1] "Współczynnik ekspansji termicznej amalgamatu jest 3-krotnie większy niż współczynnik zębiny, co wraz z wysokim przewodnictwem cieplnym powoduje jego znacznie większe kurczenie się i rozkurczanie niż tkanek otaczających ząb"
+A: mutacja=usunięcie pozycji 1, 3, 4 | kotwica=zachowuje dwie prawdziwe pozycje jako niepełny, zawężony zestaw | granica=pomija trzy dodatkowe prawdziwe fakty o przewodnictwie, ekspansji i ich łącznym skutku
+B: mutacja=usunięcie pozycji 2 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji, pomijając jedną | granica=fakt o konieczności grubego podkładu w głębokich ubytkach jest również wprost potwierdzony w materiale
+C: KLUCZ
+D: mutacja=usunięcie pozycji 4 | kotwica=zachowuje cztery z pięciu prawdziwych pozycji, pomijając jedną | granica=fakt o łącznym skutku przewodnictwa i ekspansji na kurczenie się materiału jest również wprost potwierdzony
+E: mutacja=usunięcie pozycji 1, 5 | kotwica=zachowuje trzy z pięciu prawdziwych pozycji jako zawężony zestaw | granica=pomija fakty o przewodnictwie termicznym i mikroprzecieku wynikającym z braku adhezji
+
+---
+
+ID: ZAC04B2-010
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących reakcji twardnienia amalgamatu:
+
+1) We współcześnie stosowanych amalgamatach wysokomiedziowych powstaje faza cynowo-rtęciowa (gamma 2).
+2) Faza cynowo-rtęciowa (gamma 2) cechuje się małą odpornością na korozję.
+3) W amalgamatach niskomiedziowych (2–4% Cu) powstają fazy srebrowo-rtęciowa i miedziowo-cynowa, zamiast fazy gamma 2.
+4) W obecnie używanych amalgamatach wysokomiedziowych powstają fazy srebrowo-rtęciowa (gamma 1) i miedziowo-cynowa.
+5) Brak fazy cynowo-rtęciowej w amalgamatach wysokomiedziowych powoduje większą odporność na korozję i złamanie brzeżne.
+
+A. 2, 3 i 4
+B. tylko 2
+C. 1, 4 i 5
+D. 2, 4 i 5
+E. 2 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Faza cynowo-rtęciowa (gamma 2) rzeczywiście cechuje się **małą odpornością na korozję**, a w obecnie używanych amalgamatach **wysokomiedziowych** powstają zamiast niej fazy **srebrowo-rtęciowa (gamma 1) i miedziowo-cynowa**, co daje większą odporność na korozję i złamanie brzeżne. Faza gamma 2 powstaje w amalgamatach **niskomiedziowych**, nie wysokomiedziowych — stwierdzenie 1 odwraca tę zależność. Stwierdzenie 3 również odwraca kierunek: to w amalgamatach **wysokomiedziowych**, nie niskomiedziowych, powstają fazy srebrowo-rtęciowa i miedziowo-cynowa.
+
+PROJEKT:
+encja: fazy krystaliczne powstające podczas reakcji twardnienia amalgamatów nisko- i wysokomiedziowych
+prawda: 2, 4, 5
+fałsz: 1 — [4.1.3.1] "W obecnie używanych amalgamatach wysokomiedziowych nie powstaje faza cynowo-rtęciowa"; 3 — [4.1.3.1] "W obecnie używanych amalgamatach wysokomiedziowych nie powstaje faza cynowo-rtęciowa, natomiast powstają fazy srebrowo-rtęciowa"
+dowód: [4.1.3.1] "co powoduje większą odporność na korozję i złamanie brzeżne"
+A: mutacja=podmiana pozycji 5 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o niskomiedziowych | granica=fazy srebrowo-rtęciowa i miedziowo-cynowa powstają w amalgamatach wysokomiedziowych, nie niskomiedziowych
+B: mutacja=usunięcie pozycji 4, 5 | kotwica=ogranicza prawdziwy zestaw do jednej, węższej pozycji o fazie gamma 2 | granica=pomija fakty o fazach powstających w amalgamatach wysokomiedziowych i ich skutku
+C: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o obecności fazy gamma 2 | granica=faza cynowo-rtęciowa nie powstaje we współczesnych amalgamatach wysokomiedziowych
+D: KLUCZ
+E: mutacja=usunięcie pozycji 4 | kotwica=zachowuje dwie z trzech prawdziwych pozycji, pomijając jedną | granica=fakt o fazach srebrowo-rtęciowej i miedziowo-cynowej w amalgamacie wysokomiedziowym jest również wprost potwierdzony
+
+---
+
+ID: ZAC04B2-011
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Ile rtęci uwalnia się dziennie z wypełnień amalgamatowych w warunkach klinicznych podczas żucia?
+
+A. 3 µg/kg masy ciała
+B. 400 mg
+C. 1–2 µg/dzień
+D. 30–40 N
+E. 80 MPa
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Z wypełnień amalgamatowych podczas żucia uwalnia się jedynie **1–2 µg rtęci dziennie**. Wartość 3 µg/kg masy ciała to najmniejsza dawka powodująca łagodne i odwracalne objawy zatrucia — zupełnie inny parametr, dotyczący progu toksyczności, nie codziennej ekspozycji. Pozostałe wartości (400 mg, 30–40 N, 80 MPa) opisują inne aspekty amalgamatu: masę porcji materiału w kapsułce, siłę kondensacji i wytrzymałość na ściskanie.
+
+PROJEKT:
+encja: dzienne uwalnianie rtęci z wypełnień amalgamatowych podczas żucia, w odróżnieniu od progu toksyczności i innych parametrów liczbowych
+dowód: [4.1.3.1] "W warunkach klinicznych podczas żucia z wypełnień amalgamatowych uwalniają się jedynie minimalne ilości rtęci (1–2 µg/dzień)."
+A: mutacja=parametr | kotwica=realna wartość z materiału, dotycząca progu toksyczności rtęci | granica=3 µg/kg masy ciała to dawka progowa objawów, nie dzienne uwalnianie z wypełnienia
+B: mutacja=parametr i jednostka | kotwica=realna wartość z materiału, dotycząca masy porcji materiału w kapsułce | granica=400 mg to masa amalgamatu w małej kapsułce, inny parametr i inna jednostka
+C: KLUCZ
+D: mutacja=parametr i jednostka | kotwica=realna wartość z materiału, dotycząca siły kondensacji | granica=30–40 N to siła używana przy kondensacji, inny parametr i inna jednostka
+E: mutacja=parametr i jednostka | kotwica=realna wartość z materiału, dotycząca wytrzymałości na ściskanie | granica=80 MPa to wytrzymałość na ściskanie, inny parametr i inna jednostka
+
+---
+
+ID: ZAC04B2-012
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Kobieta karmiąca piersią zgłasza się z ubytkiem w zębie bocznym wymagającym wypełnienia. Pacjentka nie ma alergii na metale ani szczególnych wymagań estetycznych, ale materiał wypełniający nie powinien stwarzać ryzyka przenikania substancji do mleka matki. Najodpowiedniejszym wyborem jest:
+
+A. amalgamat, biokompatybilny i tani materiał do wypełnień zębów bocznych narażonych na siły zgryzowe
+B. materiał inny niż amalgamat, np. kompozyt lub cement glass-jonomerowy
+C. amalgamat sferyczny wysokomiedziowy, twardniejący szybciej niż amalgamaty mieszane
+D. amalgamat kapsułkowany, minimalizujący uwalnianie rtęci podczas mieszania
+E. amalgamat zawierający płynny stop rtęci z indem zamiast czystej rtęci, co zgodnie z materiałem zmniejsza uwalnianie rtęci podczas twardnienia wypełnienia i tym samym ogranicza ekspozycję pacjentki oraz personelu gabinetu na opary tego pierwiastka w trakcie zabiegu
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Materiał wprost wskazuje, że amalgamat **nie jest zalecany** u kobiet karmiących piersią, ponieważ rtęć może przechodzić do dziecka wraz z mlekiem matki — dlatego jedynym właściwym wyborem jest **materiał inny niż amalgamat**. Wszystkie pozostałe opcje, mimo że opisują realne, częściowo korzystne cechy amalgamatu (biokompatybilność, twardnienie sferycznych stopów, kapsułkowanie, stop z indem zmniejszający uwalnianie rtęci przy twardnieniu), łamią podstawowy warunek winietki: żadna z nich nie eliminuje samego amalgamatu jako materiału przeciwwskazanego w tej sytuacji klinicznej.
+
+PROJEKT:
+encja: dobór materiału wypełniającego z uwzględnieniem przeciwwskazania do amalgamatu u kobiet karmiących piersią
+dowód: [4.1.3.1] "amalgamat nie jest zalecany... u kobiet karmiących piersią (rtęć może przechodzić do dziecka wraz z mlekiem matki)"
+A: mutacja=materiał | kotwica=biokompatybilność i niska cena to realne, wymienione w materiale zalety amalgamatu | granica=materiał wprost odradza amalgamat u kobiet karmiących piersią, niezależnie od jego innych zalet
+B: KLUCZ
+C: mutacja=materiał | kotwica=amalgamat sferyczny wysokomiedziowy jest realnie opisanym w materiale wariantem o korzystnych właściwościach | granica=nadal jest to amalgamat, przeciwwskazany w tej sytuacji klinicznej
+D: mutacja=materiał | kotwica=kapsułkowanie jest realną, opisaną w materiale metodą ograniczającą narażenie na rtęć | granica=nadal jest to amalgamat, przeciwwskazany niezależnie od metody przygotowania
+E: mutacja=materiał | kotwica=stop rtęci z indem jest realnym, opisanym w materiale sposobem zmniejszenia uwalniania rtęci podczas twardnienia | granica=nadal jest to amalgamat, a przeciwwskazanie dotyczy samego materiału, nie tylko ilości uwalnianej rtęci podczas zabiegu
+
+---
+
+ID: ZAC04B2-013
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który z poniższych jest realnym preparatem amalgamatu wysokomiedziowego wymienionym w materiale?
+
+A. Vitremer
+B. Dycal
+C. Ketac-Silver
+D. ProRoot MTA
+E. Tytin (13% Cu, cząstki sferyczne), jeden z sześciu preparatów amalgamatu wysokomiedziowego wymienionych w materiale wraz z producentem i dokładnym składem procentowym miedzi
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Tytin** jest jednym z sześciu realnych preparatów amalgamatu wysokomiedziowego wymienionych w materiale, z podanym producentem (Kerr) i zawartością miedzi (13%). Vitremer to cement glass-jonomerowy modyfikowany żywicą (RMGIC), Dycal to preparat wodorotlenkowo-wapniowy, Ketac-Silver to wzmocniony cement glass-jonomerowy (cermet), a ProRoot MTA to agregat mineralnych trójtlenków — żaden z nich nie jest amalgamatem.
+
+PROJEKT:
+encja: przyporządkowanie nazw handlowych preparatów do kategorii materiałów opisanych w rozdziale
+dowód: [4.1.3.1] "Tytin (13% Cu, cząstki sferyczne) (Kerr)"
+A: mutacja=kategoria | kotwica=realna nazwa preparatu z rozdziału o materiałach podkładowych | granica=Vitremer materiał przypisuje do cementów RMGIC, nie amalgamatów
+B: mutacja=kategoria | kotwica=realna nazwa preparatu z rozdziału o materiałach podkładowych | granica=Dycal materiał przypisuje do preparatów wodorotlenkowo-wapniowych, nie amalgamatów
+C: mutacja=kategoria | kotwica=realna nazwa preparatu z rozdziału o cementach glass-jonomerowych | granica=Ketac-Silver materiał przypisuje do cermetów, nie amalgamatów
+D: mutacja=kategoria | kotwica=realna nazwa preparatu z rozdziału o materiałach podkładowych | granica=ProRoot MTA materiał przypisuje do agregatu mineralnych trójtlenków, nie amalgamatów
+E: KLUCZ
+
+---
+
+ID: ZAC04B2-014
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Zależność między kształtem cząstek stopu a siłą potrzebną do kondensacji amalgamatu jest następująca:
+
+A. amalgamat sferyczny wymaga mniejszej siły kondensacji niż amalgamat o cząstkach nieregularnych lub mieszanych
+B. amalgamat sferyczny wymaga większej siły kondensacji niż amalgamat o cząstkach nieregularnych
+C. kształt cząstek stopu nie ma wpływu na siłę potrzebną do kondensacji
+D. amalgamat o cząstkach mieszanych wymaga mniejszej siły kondensacji niż amalgamat sferyczny
+E. wyłącznie amalgamat niskomiedziowy wymaga zróżnicowanej siły kondensacji w zależności od kształtu cząstek, podczas gdy w przypadku amalgamatu wysokomiedziowego kształt cząstek nie ma żadnego znaczenia klinicznego
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Amalgamat sferyczny wymaga mniejszej siły kondensacji** niż amalgamat o cząstkach nieregularnych lub mieszanych — materiał wprost to potwierdza dwukrotnie: przy opisie ogólnych właściwości kształtu cząstek oraz w osobnym zdaniu o amalgamatach sferycznych. Kierunek tej zależności jest więc odwrotny do podanego w opcji B, a materiał nie twierdzi, że kształt cząstek jest nieistotny (opcja C) ani że ma znaczenie wyłącznie w amalgamatach niskomiedziowych (opcja E) — omawiana klasyfikacja kształtu dotyczy amalgamatu ogólnie, niezależnie od zawartości miedzi.
+
+PROJEKT:
+encja: zależność między kształtem cząstek stopu amalgamatu a siłą wymaganą do jego kondensacji
+dowód: [4.1.3.1] "amalgamat sferyczny twardnieje szybciej, wymaga mniej rtęci i użycia mniejszej siły do kondensacji"
+A: KLUCZ
+B: mutacja=kierunek | kotwica=brzmi jak logiczne skojarzenie z większą gęstością upakowania cząstek sferycznych | granica=materiał wprost podaje odwrotny kierunek — amalgamat sferyczny wymaga mniejszej, nie większej, siły
+C: mutacja=zależność | kotwica=sugeruje jednorodność procedury klinicznej niezależnie od materiału | granica=materiał wprost opisuje różnicę w wymaganej sile w zależności od kształtu cząstek
+D: mutacja=kierunek | kotwica=brzmi jak logiczne przeciwieństwo prawidłowej zależności | granica=to amalgamat sferyczny, nie mieszany, wymaga mniejszej siły kondensacji
+E: mutacja=zakres zależności | kotwica=amalgamaty nisko- i wysokomiedziowe są realnie rozróżniane w materiale | granica=zależność między kształtem cząstek a siłą kondensacji materiał opisuje ogólnie, nie wyłącznie dla amalgamatu niskomiedziowego
+
+---
+
+ID: ZAC04B2-015
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową kolejność czterech etapów postępowania klinicznego z amalgamatem, zgodną z materiałem:
+
+A. kondensacja, wybór amalgamatu i mieszanie, wykańczanie z polerowaniem, modelowanie
+B. modelowanie, kondensacja, wykańczanie z polerowaniem, wybór amalgamatu i mieszanie
+C. wybór amalgamatu i mieszanie, wykańczanie z polerowaniem, kondensacja, modelowanie
+D. wykańczanie z polerowaniem, modelowanie, wybór amalgamatu i mieszanie, kondensacja
+E. wybór amalgamatu i mieszanie, kondensacja, modelowanie (rzeźbienie), wykańczanie z polerowaniem — cztery etapy uwzględniające dobór odpowiedniej wielkości porcji materiału w kapsułce oraz przestrzeganie zalecanego przez producenta czasu i szybkości mieszania
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Materiał wprost wymienia cztery etapy postępowania klinicznego z amalgamatem w tej kolejności: **wybór amalgamatu i jego mieszanie, kondensację, modelowanie (rzeźbienie) i wykańczanie z polerowaniem**. Pozostałe cztery opcje przestawiają tę kolejność w różny sposób — każda z nich umieszcza co najmniej jeden etap w niewłaściwym miejscu względem pozostałych trzech.
+
+PROJEKT:
+encja: kolejność czterech etapów postępowania klinicznego z amalgamatem
+dowód: [4.1.3.1] "W postępowaniu klinicznym wyróżnia się cztery etapy: wybór amalgamatu i jego mieszanie, kondensację, modelowanie (rzeźbienie) i wykańczanie z polerowaniem."
+A: mutacja=kolejność | kotwica=zawiera wszystkie cztery realne etapy z materiału | granica=materiał podaje inną kolejność — kondensacja następuje po wyborze i mieszaniu, nie przed nim
+B: mutacja=kolejność | kotwica=zawiera wszystkie cztery realne etapy z materiału | granica=materiał podaje inną kolejność — wybór i mieszanie jest pierwszym, nie ostatnim etapem
+C: mutacja=kolejność | kotwica=zawiera wszystkie cztery realne etapy z materiału | granica=materiał podaje inną kolejność — kondensacja poprzedza modelowanie, a wykańczanie następuje jako ostatnie
+D: mutacja=kolejność | kotwica=zawiera wszystkie cztery realne etapy z materiału | granica=materiał podaje inną kolejność — wybór i mieszanie jest pierwszym, a wykańczanie ostatnim etapem
+E: KLUCZ
+
+---
+
+ID: ZAC04B2-016
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące ekspozycji na rtęć związanej z wypełnieniami amalgamatowymi:
+
+A. najmniejsza dawka rtęci powodująca łagodne i odwracalne objawy wynosi 3 µg/kg masy ciała
+B. osoba ważąca 70 kg musiałaby przyjąć ponad 200 µg rtęci, aby wystąpiły łagodne objawy zatrucia
+C. dzienne uwalnianie rtęci z wypełnień amalgamatowych (1–2 µg) jest około 100 razy mniejsze niż dawka progowa wywołująca łagodne objawy, dlatego nie należy przekraczać liczby dwudziestu wypełnień amalgamatowych średniej wielkości u jednego pacjenta
+D. prawo Rebla ogranicza liczbę wypełnień amalgamatowych średniej wielkości do siedmiu
+E. rtęć jest wolno eliminowana z organizmu, dlatego stałe narażenie na niewielką dawkę prowadzi do jej akumulacji
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Materiał wprost podaje, że prawo Rebla ogranicza liczbę wypełnień amalgamatowych średniej wielkości do **siedmiu**, a nie dwudziestu — stwierdzenie C podmienia tę liczbę, mimo że poprzedzająca je relacja liczbowa (dzienne uwalnianie rtęci ok. 100 razy mniejsze niż dawka progowa) jest prawdziwa. Pozostałe cztery stwierdzenia — próg dawki 3 µg/kg, wartość ponad 200 µg dla osoby 70-kilogramowej, ograniczenie do siedmiu wypełnień i powolna eliminacja rtęci prowadząca do akumulacji — są wprost potwierdzone w materiale.
+
+PROJEKT:
+encja: liczbowe fakty dotyczące progu toksyczności rtęci i limitu liczby wypełnień amalgamatowych (prawo Rebla)
+dowód: [4.1.3.1] "Nie należy przekraczać liczby siedmiu wypełnień amalgamatowych średniej wielkości (prawo Rebla)."
+A: mutacja=liczba | kotwica=prawdziwa wartość progowa wprost potwierdzona w materiale | granica=materiał potwierdza dokładnie tę wartość jako najmniejszą dawkę wywołującą łagodne objawy
+B: mutacja=liczba | kotwica=prawdziwa wartość wynikająca z obliczenia podanego wprost w materiale | granica=materiał potwierdza, że osoba 70-kilogramowa musiałaby przyjąć ponad 200 µg rtęci
+C: KLUCZ
+D: mutacja=liczba | kotwica=prawdziwa wartość prawa Rebla wprost potwierdzona w materiale | granica=materiał potwierdza limit siedmiu wypełnień amalgamatowych średniej wielkości
+E: mutacja=mechanizm | kotwica=prawdziwy opis mechanizmu akumulacji rtęci w organizmie | granica=materiał wprost potwierdza powolną eliminację rtęci i wynikającą z niej akumulację
+
+---

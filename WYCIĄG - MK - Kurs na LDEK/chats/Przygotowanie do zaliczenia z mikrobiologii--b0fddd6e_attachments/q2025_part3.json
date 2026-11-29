@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "id": "mju-zal-176",
+      "text": "Spośród poniższych środków dezynfekcyjnych wybierz wyłącznie te uszkadzające błonę komórkową bakterii:",
+      "options": [
+        "podchloryn, chlorheksydyna, bromki",
+        "podchloryn, aldehyd glutarynowy, formaldehyd",
+        "chlorheksydyna, alkohole, fenole",
+        "chlorheksydyna, alkohole, podchloryn",
+        "wszystkie powyższe odpowiedzi są nieprawidłowe"
+      ],
+      "correct": "c",
+      "explanation": "**Trzy główne mechanizmy dezynfekcji** (Q148/2019, Q42/2025-Q192): **(1) Uszkodzenie błony cytoplazmatycznej** — *chlorheksydyna* (biguanid, łączy się z ujemnie naładowanymi fosfolipidami), *alkohole* (etanol, izopropanol — denaturacja białek + rozpuszczenie lipidów), *fenole* (precypitacja białek + uszkodzenie błony). **(2) Utlenianie** — podchloryn (HOCl), H2O2, KMnO4, jod, kwas nadoctowy. **(3) Alkilacja** — aldehyd glutarynowy, formaldehyd, tlenek etylenu (Q158/2025). Stąd **C** = trzy klasyczne błonowo-uszkadzające. Pułapki: **(A) podchloryn** to UTLENIACZ, nie błonowo. **(B) aldehydy** to ALKILATORY. **(D) podchloryn** miesza mechanizmy. Klucz: trzy kategorie mechanizmów to fundamentalna klasyfikacja środków dezynfekcyjnych — *błonowe* (CHX, alkohole, fenole), *utleniające* (chlor, jod, nadtlenki, kwasy), *alkilujące* (aldehydy, EtO)."
+    },
+    {
+      "id": "mju-zal-177",
+      "text": "Wybierz zdanie fałszywe dotyczące otoczek bakterii:",
+      "options": [
+        "biorą udział w adhezji do powierzchni",
+        "hamują fagocytozę przez komórki gospodarza",
+        "ich obecność można wykazać reakcją pęcznienia otoczek (test Quellunga)",
+        "wywołują reakcję odpornościową, dlatego wykorzystywane są w wytwarzaniu szczepionek",
+        "występują tylko u bakterii Gram-ujemnych"
+      ],
+      "correct": "e",
+      "explanation": "**Otoczki bakteryjne** (*capsules*) występują u zarówno **Gram-DODATNICH** jak i **Gram-UJEMNYCH** bakterii. Klasyczne przykłady: **Gram(+) otoczkowe**: ***Streptococcus pneumoniae*** (polisacharydowa, ~90 serotypów, cel szczepionki PCV13/PPSV23), ***Streptococcus pyogenes*** (kwas hialuronowy — mimikra molekularna), ***Bacillus anthracis*** (polipeptydowa z kwasu D-glutaminowego!). **Gram(-) otoczkowe**: ***Haemophilus influenzae typ b (Hib)*** (PRP — cel szczepionki Hib), ***Neisseria meningitidis*** (polisaharydowa, serogrupy A/B/C/W/Y), ***Klebsiella pneumoniae*** (śluzowa otoczka — *„soczewa"*), ***E. coli K1*** (zakażenia noworodków). Stąd **E** = klasyczne odwrócenie = fałsz. Pozostałe (A-D) — prawdziwe funkcje otoczek: **(A)** adhezja, **(B)** anty-fagocytarna (bariera dla komplementu i przeciwciał), **(C)** test Quellunga (przeciwciało + otoczka → optyczne pęcznienie), **(D)** immunogenność → cel szczepionek polisacharydowych. Klucz: otoczki = obie strony Gram."
+    },
+    {
+      "id": "mju-zal-178",
+      "text": "SARS-CoV-2:",
+      "options": [
+        "jest wirusem DNA",
+        "ma rozmiary zbliżone do małych wirusów (~20 mikrometrów)",
+        "nie posiada otoczki lipidowej",
+        "może się namnażać tylko wewnątrz jądra komórki gospodarza",
+        "posiada receptory ACE2 i CD209L"
+      ],
+      "correct": "e",
+      "explanation": "**SARS-CoV-2** (*Severe Acute Respiratory Syndrome Coronavirus 2*) — wirus odpowiedzialny za COVID-19. Cechy: **(1) ssRNA(+)** ~30 kb (jeden z największych genomów RNA-wirusów), **(2) wirion ~100 nm** (klasyczny średni wirus, kulisty z koroną S — stąd *„corona"*), **(3) **OTOCZKA LIPIDOWA**** (dlatego skuteczne mydło/alkohole — niszczą otoczkę), **(4) namnażanie w **CYTOPLAZMIE**** (typowe dla wszystkich coronawirusów), **(5) WEJŚCIE: receptor główny **ACE2** + korreceptor **TMPRSS2/CD209L** (DC-SIGN-related). Stąd **E**. Pułapki — **wszystkie odwrócenia**: **(A) DNA** — fałsz, RNA. **(B) 20 µm** — fałsz; to byłaby wielkość bakterii (np. *E. coli* ~2 µm), wirusy to nanometry (20-300 nm); typowa pułapka skali. **(C) bez otoczki** — fałsz, ma; *(adenowirusy są BEZ otoczki, picornawirusy też — ale nie SARS)*. **(D) jądro** — fałsz, namnaża się w cytoplazmie (jak wszystkie RNA(+) wirusy, poza grypą i retrowirusami). Klucz: SARS = ssRNA(+), otoczka, cytoplazma, ACE2."
+    },
+    {
+      "id": "mju-zal-179",
+      "text": "Fluor działa jako inhibitor poprzez:",
+      "options": [
+        "pobudzenie działania enolazy co zwiększa wydajność glikolizy",
+        "zahamowanie działania enolazy co zmniejsza wydajność glikolizy",
+        "zakwaszanie wnętrza bakterii (H+ trapping)",
+        "odpowiedzi A i C są prawidłowe",
+        "odpowiedzi B i C są prawidłowe"
+      ],
+      "correct": "e",
+      "explanation": "**Trzy mechanizmy fluoru** w hamowaniu próchnicy (Q91/2022): **(1) Hamowanie ENOLAZY** — kluczowy enzym glikolizy (2-fosfoglicerynian → fosfoenolopirogronian, PEP); fluor wiąże Mg²+ w centrum aktywnym → bakteria nie może fermentować cukrów → mniej kwasów (B). **(2) PUŁAPKA H+** — w niskim pH środowiska HF (niezdysocjowany kwas fluorowodorowy, pKa ~3) przenika błonę cytoplazmatyczną; wewnątrz pH wyższe → dysocjacja na H+ + F- → akumulacja H+ wewnątrz bakterii → **zakwaszenie cytoplazmy** → osłabienie metabolizmu (C). **(3) Wzmocnienie szkliwa** — F- zastępuje OH- w hydroksyapatycie → **fluoroapatyt** (Ca10(PO4)6F2), wyższy próg demineralizacji (pH ~4,5 zamiast 5,5). Stąd **E = B + C** (oba mechanizmy bakteriobójcze). Pułapki: **(A) pobudzenie enolazy** — odwrócenie; fluor HAMUJE, nie pobudza. **(D) A+C** — nieprawidłowa, bo A samo jest odwrócone."
+    },
+    {
+      "id": "mju-zal-180",
+      "text": "Próchnica wtórna:",
+      "options": [
+        "występuje wyłącznie w zębach pozbawionych żywej miazgi",
+        "występuje wyłącznie w zębach z żywą miazgą",
+        "rozwija się wokół i pod wypełnieniami",
+        "obejmuje pośrednio tylko powierzchnie styczne zębów",
+        "powstaje wyłącznie na powierzchniach żujących trzonowców"
+      ],
+      "correct": "c",
+      "explanation": "Powtórka z 2019 (Q127) — **próchnica wtórna** (*caries secundaria*, *recurrent caries*) = nowy ubytek **przy granicy wypełnienia z zębem** (margines wypełnienia). Etiologia: **mikroprzecieki** (*microleakage*) między materiałem (amalgamat, kompozyt) a zębem → bakterie + kwasy wnikają w szczelinę → demineralizacja od strony granicy. Czynniki ryzyka: złe założenie, korozja amalgamatu, polimeryzacyjny skurcz kompozytu (~2-3% obj.), pęknięcia szkliwa wokół brzegu. Pułapki — wszystkie ”wyłącznie..." (A, B, D, E) to fałszywe ograniczenia. Próchnica wtórna **dotyczy każdego zęba z wypełnieniem**, niezależnie od witalności miazgi, lokalizacji wypełnienia. Klucz: próchnica wtórna = pod/wokół wypełnień, dowolne zęby."
+    },
+    {
+      "id": "mju-zal-181",
+      "text": "Wybrać prawidłowe stwierdzenie dotyczące chlorheksydyny:",
+      "options": [
+        "jest płynem o jasnożółtym zabarwieniu i mocnym zapachu, substancją czynną jest wolny chlor",
+        "to organiczny związek z grupy halogenoalkanów, ma słodkawy zapach, jest bezbarwny, słabo rozpuszcza się w wodzie",
+        "jest stosowana do znieczuleń miejscowych, zawiera pierścień tiofenowy",
+        "to związek z grupy biguanidów, jest zasadą, atom chloru jest umiejscowiony przy pierścieniu fenolowym",
+        "wszystkie powyższe zdania są fałszywe"
+      ],
+      "correct": "d",
+      "explanation": "**Chlorheksydyna** (CHX) = **bis-biguanid** kationowy — związek z grupy **biguanidów** (jak metformina, ale farmakologicznie zupełnie inna), zasada organiczna z dwoma atomami chloru przy pierścieniach **fenolowych**. Substancja czynna jako diglukonian lub diacetan, rozpuszczalna w wodzie i alkoholu. Mechanizm: kation wiąże się elektrostatycznie z ujemnymi fosfolipidami błony cytoplazmatycznej Gram(+) i błony zewnętrznej Gram(-) → uszkodzenie błony → wyciek cytoplazmy (Q176). Klinicznie: **”złoty standard” chemicznej kontroli płytki** w periodontologii (0,12-0,2% płyn do płukania). Pułapki — wszystkie odwrócenia/inne związki: **(A)** *wolny chlor + żółty + mocny zapach* — to opis **podchlorynu sodu** (NaOCl), klasyczny irygator endodontyczny. **(B)** *halogenoalkany + słodkawy + bezbarwny* — opis **chloroformu** (CHCl3) lub **halotanu** (anestetyk wziewny). **(C)** *znieczulenie + tiofen* — opis **artikainy** (lokalny anestetyk stomatologiczny z grupą tiofenową). **(E)** *wszystkie fałszywe* — pułapka uniwersalna, gdy D jest prawdą."
+    },
+    {
+      "id": "mju-zal-182",
+      "text": "Wybierz zdanie nieprawidłowe o próchnicy:",
+      "options": [
+        "jest procesem wynikającym z braku równowagi pomiędzy demineralizacją a remineralizacją",
+        "bardziej narażeni są pacjenci z kserostomią (zmniejszone wydzielanie śliny)",
+        "najmniej podatne są powierzchnie językowe zębów",
+        "najmniej podatne są powierzchnie żujące pierwszego i drugiego trzonowca",
+        "kwaśne pH środowiska (poniżej 5,5) sprzyja demineralizacji szkliwa"
+      ],
+      "correct": "d",
+      "explanation": "**Powierzchnie żujące trzonowców = NAJBARDZIEJ podatne**, nie najmniej (Q132/2019, Q77/2022). Trzy powody: **(1) głębokie bruzdy i dołki** — fizyczna nisza dla *S. mutans* niedostępna dla szczotki ani języka; **(2) długi okres dojrzewania szkliwa po wyrznięciu** (~2-3 lata) — *posteruptywna dojrzewałość* — świeże szkliwo bardziej porowate; **(3) lokalizacja z tyłu łuku** — gorzej szczotkowane. Stąd **D = odwrócenie prawdy = fałsz**. Pozostałe (A, B, C, E) — prawdziwe: **(A)** klasyczna definicja próchnicy jako dyrównowaga demineralizacja/remineralizacja. **(B)** kserostomia → mniej śliny → mniej buforowania → wyższe ryzyko (Q9/2023). **(C)** powierzchnie językowe (podniebienne i lingwalne) najlepiej obmywane przez ślinę i ruchy języka → najmniej podatne. **(E)** krytyczne pH ~5,5 dla hydroksyapatytu (Q149/2019). Klucz: trzonowce żujące = brud + bruzdy = arch-bohater próchnicy."
+    },
+    {
+      "id": "mju-zal-183",
+      "text": "Zdolności adhezyjne do powierzchni jamy ustnej posiadają:",
+      "options": [
+        "fimbrie",
+        "lipooligosacharyd (LOS)",
+        "lipopolisacharyd (LPS)",
+        "odpowiedzi A i B",
+        "peptydoglikan ściany komórkowej"
+      ],
+      "correct": "a",
+      "explanation": "**Fimbrie** (*pili*) = włókniste białkowe wypustki na powierzchni bakterii, podstawowy aparat adhezji. Klasyczne fimbrie: ***P. gingivalis*** (FimA — adhezja do osłonki nabytej i komórek nabłonka), ***Actinomyces*** (typ 1 — adhezja do osłonki, typ 2 — koagregacja z paciorkowcami), ***E. coli*** uropatogenne (P-pili, fimbrie typu 1), ***N. gonorrhoeae*** (pili typu IV, *twitching motility* + adhezja, Q136/2019). Stąd **A**. Pułapki: **(B) LOS** i **(C) LPS** — to **endotoksyny** (Q159), **antygeny powierzchniowe**, niektóre szczepy używają ich do adhezji (np. *N. gonorrhoeae* LOS wiąże asialoglikoproteiny nabłonka), ale **fimbrie są klasycznym i głównym adhezynem**. Klucz: chociaż LPS/LOS mogą uczestniczyć w niespecyficznej adhezji, **klasyczna odpowiedź to fimbrie** (jak w kluczu źródłowym). **(D) A + B** — pułapka kombinacyjna. **(E) peptydoglikan** — strukturalny składnik ściany Gram(+), antygenny dla układu odpornościowego, ale nie adhezyna. Klucz: fimbrie = klasyk adhezji."
+    },
+    {
+      "id": "mju-zal-184",
+      "text": "Zdanie nieprawdziwe dotyczące Enterobacter cloacae:",
+      "options": [
+        "nie stanowi prawidłowej (głównej) mikroflory jelit",
+        "nie odpowiada za pierwotne zakażenia jamy ustnej",
+        "jest Gram-dodatnią pałeczką tlenową",
+        "powoduje szpitalne zakażenia układu moczowego",
+        "jest typowym przedstawicielem grupy ESKAPE patogenów szpitalnych"
+      ],
+      "correct": "c",
+      "explanation": "***Enterobacter cloacae*** to **Gram-UJEMNA fakultatywna pałeczka** z rodziny *Enterobacteriaceae* (jak *E. coli*, *Klebsiella*, *Salmonella*) — NIE Gram-dodatnia tlenowa! Stąd **C = fałsz**. Cechy prawdziwe (A, B, D, E): **(A)** *E. cloacae* jest **bakterią głównie środowiskową** (gleba, woda, rośliny) i sporadycznym komensalem; nie jest głównym składnikiem mikroflory jelit (*Bacteroides*, *E. coli* dominują). **(B)** Pierwotnie nie atakuje jamy ustnej; oportunistycznie u immunosupresyjnych. **(D)** Klasyczny patogen szpitalny — **UTI, VAP, bakteriemie, infekcje rany**. **(E)** Należy do grupy ***ESKAPE*** (***E***nterococcus, ***S***. aureus, ***K***lebsiella, ***A***cinetobacter, ***P***seudomonas, ***E***nterobacter) — sześć kluczowych patogenów MDR według WHO. Klinicznie *E. cloacae* produkuje **AmpC β-laktamazę** indukcyjną → naturalna oporność na cefalosporyny 3. generacji. **Flaga walidatorska**: opcja A (”nie stanowi mikroflory jelit”) jest dyskusyjna — w nowszej literaturze *E. cloacae* jest częstym składnikiem mikroflory jelit. Idziemy za kluczem 2025."
+    },
+    {
+      "id": "mju-zal-185",
+      "text": "Sposobem umożliwiającym obserwację krętków w preparacie mikroskopowym jest:",
+      "options": [
+        "barwienie metodą Grama z fuksyną zasadową",
+        "barwienie gorącą fuksyną karbolową (Ziehl-Neelsen)",
+        "barwienie błękitem toluidynowym z chondroityną",
+        "mikroskopia immunofluorescencyjna (DFA, FTA-ABS)",
+        "klasyczne barwienie hematoksyliną-eozyną"
+      ],
+      "correct": "d",
+      "explanation": "**Krętki** (Treponema, Borrelia, Leptospira) są **bardzo cienkie** (~0,1-0,3 µm × 5-15 µm) i **słabo barwią się standardowym Gramem** (cienka ściana ze ślabą peptydoglikanu). Cztery klasyczne metody obserwacji krętków: **(1) MIKROSKOPIA W CIEMNYM POLU** — ”żywe" krętki, ruchome, widoczne jako lśniące spirale (rutynowo dla kiły wczesnej). **(2) IMMUNOFLUORESCENCJA** — *DFA-TP* (Direct Fluorescent Antibody, bezpośrednie wykrywanie *T. pallidum* w wymazie) i *FTA-ABS* (serologia kiły, IgG przeciw *T. pallidum*). **(3) Impregnacja srebrowa** (Fontana-Tribondeau) — krętki czarne na żółtym tle. **(4) Barwienie Giemsy/Wrighta** dla *Borrelia recurrentis* w rozmazie krwi (gorączki nawrotne). Stąd **D = immunofluorescencja** zgodnie z kluczem 2025. Pułapki: **(A) Gram** — krętki Gram-ujemne, ale słabo wybarwiają się standardowym barwieniem. **(B) ZN** — to barwienie kwasoodporne dla prątków (Q107/2019). **(C) chondroityna** — nieistniejące standardowe barwienie. **(E) HE** — barwienie histologiczne tkanek, słabe dla krętków (chociaż TP można czasem zidentyfikować w tkance po Warthin-Starry)."
+    },
+    {
+      "id": "mju-zal-186",
+      "text": "Bakteria nieposiadająca ściany komórkowej, zachowująca swój kształt nawet w środowisku hipertonicznym, mogąca powodować choroby układu oddechowego i moczowego, to:",
+      "options": [
+        "sferoplasty (formy bakterii bez fragmentu ściany)",
+        "protoplasty (formy bakterii pozbawione całkowicie ściany)",
+        "Mycoplasma spp.",
+        "krętki (Treponema, Leptospira)",
+        "L-formy bakterii (przejściowe formy bez ściany)"
+      ],
+      "correct": "c",
+      "explanation": "***Mycoplasma*** = unikalny rodzaj bakterii **NATURALNIE pozbawiony ściany komórkowej** (peptydoglikan nieobecny od narodzin gatunku, nie wtórnie zniszczony). Cecha kluczowa: **steroidy (cholesterol) w błonie cytoplazmatycznej** — usztywniają błonę, dają oporność na lizę osmotyczną. Stąd *Mycoplasma* **zachowuje kształt nawet w hipertonii** (typowe dla L-form to liza w hipotonii). Klinicznie: ***M. pneumoniae*** — *atypowe zapalenie płuc* (walking pneumonia, Q111/2019); ***M. genitalium*** — niegonokokowe zapalenie cewki moczowej; ***Ureaplasma urealyticum*** — zakażenia urogenitalne. Naturalna **oporność na antybiotyki β-laktamowe** (brak peptydoglikanu jako celu!) → leczenie makrolidami/tetracyklinami/fluorochinolonami. Pułapki — *„nie do końca Mycoplasma"* formy: **(A) sferoplasty** — bakterie z **częściowo** zniszczoną ścianą (zostaje błona zewnętrzna u Gram(-)). **(B) protoplasty** — **całkowicie** pozbawione ściany (lizozym), **lizują w hipotonii** — różnica niuansowa od *Mycoplasma*. **(E) L-formy** — bakterie wtórnie tracące ścianę pod wpływem antybiotyków/lizozymu, **przejściowe**, mogą wrócić do normalnej formy. **(D) krętki** — mają ścianę (Q185). Klucz: *Mycoplasma* = jedyne **stabilne** bezścianowe."
+    },
+    {
+      "id": "mju-zal-187",
+      "text": "Pierwsze drobnoustroje zasiedlające osłonkę nabytą szkliwa stanowią:",
+      "options": [
+        "ziarniaki Gram-ujemne i Gram-dodatnie",
+        "tylko ziarniaki Gram-dodatnie",
+        "tylko ziarniaki Gram-ujemne",
+        "pałeczki Gram-dodatnie i Gram-ujemne",
+        "promieniowce i nitkowate bakterie Gram-dodatnie"
+      ],
+      "correct": "a",
+      "explanation": "**Sukcesja mikrobiologiczna w biofilmie** — pionierzy zasiedlają **osłonkę nabytą** (*acquired pellicle* — warstwa białek śliny adsorbowanych na szkliwie ~10 min po szczotkowaniu) w pierwszych godzinach po higienie. **Pierwsi kolonizatorzy = ziarniaki Gram(+) i Gram(-)**: **Gram(+)**: ***S. sanguinis***, ***S. oralis***, ***S. mitis***, ***S. gordonii*** (grupa mitis, Q11/2023, Q153/2025); **Gram(-)**: ***Neisseria*** (zwłaszcza *N. subflava*, *N. mucosa* — Q114/2019), ***Veillonella*** (ziarniak Gram(-) beztlenowy). Stąd **A**. Pułapki: **(B) tylko Gram+** — fałsz, *Neisseria* też. **(C) tylko Gram-** — fałsz, paciorkowce dominują. **(D) pałeczki** — pałeczki przychodzą **PÓŹNIEJ** (24-48h): *Actinomyces*, *Corynebacterium*, później *Lactobacillus*. **(E) promieniowce + nitkowate Gram+** — *„późni kolonizatorzy"* (po 48-72h), dojrzała płytka, obraz ”corn cob” (Q162/2025). Klucz sukcesji: **pionierzy (ziarniaki) → mid (pałeczki, *Actinomyces*) → źrali kolonizatorzy (Fusobacterium-bridge → czerwony kompleks)**."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+=== per-05-001
+ZASADA: Sonda WHO: kulka 0,5 mm, odcinek jasny 3 mm i czarny 2 mm; sonda co 1 mm mierzy dodatkowo dziąsło właściwe i recesje.
+WYJAŚNIENIE:
+Wyróżnikiem sondy WHO jest **kulka 0,5 mm** i wyskalowanie **3 mm jasny, 2 mm czarny**, dalej co 3 mm. Pomiar szerokości dziąsła właściwego i recesji to dodatkowa możliwość sondy kalibrowanej co 1 mm, a nie cecha WHO.
+
+Obie sondy stosuje się z tą samą siłą **0,25 N**, więc siła nacisku ich nie różnicuje.
+PIVOT: b | pomiar dziąsła właściwego i recesji to cecha sondy kalibrowanej co 1 mm
+DLACZEGO-NIE:
+a: Siła nie różnicuje sond: periodontologiczną stosuje się z naciskiem 0,25 N, a nie mniejszą siłą 0,1 N.
+b: Dodatkowy pomiar dziąsła właściwego i recesji umożliwia właśnie sonda kalibrowana co 1 mm, a nie sonda WHO.
+c: Podziałka jednostajna z odczytem w milimetrach to cecha sondy kalibrowanej co 1 mm; sonda WHO ma odcinki 3 i 2 mm.
+d: Tworzywo sztuczne lub grafit to sondy do tkanek wokół wszczepów, a nie cecha sondy WHO.
+PUŁAPKA: Sonda WHO służy do kodów przesiewowych, sonda co 1 mm do dokładnych pomiarów; cecha pomiaru milimetrowego wskazuje na sondę kalibrowaną.
+
+PROJEKT:
+dowód: [s.54] „sondy periodontologicznej WHO zakończonej kulką 0,5 mm i wyskalowanej następująco: pierwszy odcinek jest jasny i posiada długość 3 mm, następny jest czarny o długości 2 mm”
+dowód: [s.54] „Sondą kalibrowaną co 1 mm (► ryc. 5.1B) można dodatkowo zmierzyć szerokość strefy dziąsła właściwego oraz ustalić obecność i wymiary recesji dziąsłowych”
+dowód: [s.55] „Sondę periodontologiczną używa się z siłą nacisku 0,25 N”
+dowód: [s.55] „stan tkanek okołowszczepowych bada się sondami plastikowymi lub grafitowymi, aby uniknąć zarysowania”
+
+=== per-05-002
+WYJAŚNIENIE:
+Prawdziwe są kody 3 i 4; fałszywe dotyczą średnicy kulki, długości czarnego odcinka i przeznaczenia sondy.
+ZASADA: Kody sondy WHO: 3 — kieszonki 3,5–5,5 mm, 4 — co najmniej 6 mm; kulka 0,5 mm, odcinki 3 mm jasny i 2 mm czarny.
+STWIERDZENIA:
+1 | F | kulka o średnicy 1 mm | Sonda WHO kończy się kulką o średnicy 0,5 mm. | Sondę WHO zakończono kulką o średnicy 0,5 mm.
+2 | P | kod 3: kieszonki 3,5–5,5 mm | Kod 3 oznacza obecność kieszonek od 3,5 do 5,5 mm.
+3 | F | czarny odcinek długości 3 mm | Odcinek jasny ma 3 mm, a czarny 2 mm. | Czarny odcinek ma długość 2 mm.
+4 | F | sonda do zabiegów chirurgicznych | Sondę WHO stworzono do badań epidemiologicznych, zwłaszcza CPITN i PSR. | Sondę WHO opracowano do badań epidemiologicznych.
+5 | P | kod 4: kieszonki co najmniej 6 mm | Kod 4 oznacza kieszonki o głębokości co najmniej 6 mm.
+PIVOT: 3 | czarny odcinek 2 mm, jasny 3 mm
+PUŁAPKA:
+
+PROJEKT:
+dowód: [s.54] „3 – obecność kieszonek od 3,5 do 5,5 mm, 4 – obecność kieszonek co najmniej 6 mm”
+dowód: [s.54] „pierwszy odcinek jest jasny i posiada długość 3 mm, następny jest czarny o długości 2 mm”
+dowód: [s.54] „Sondę WHO stworzono do badań epidemiologicznych, zwłaszcza do badania wskaźnika CPITN”
+uwaga: Pułapka pominięta — tylko Zasada od drugiej strony

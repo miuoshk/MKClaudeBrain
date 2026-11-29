@@ -1,0 +1,511 @@
+Last login: Thu Nov  5 18:22:31 on ttys000
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+MacBook-Pro-M1Max:~ miuoshk$ export DB_URL='postgresql://postgres.unfcpipxraiyacyzqanh:<HASLO_DB>@aws-0-eu-central-1.pooler.supabase.com:5432/postgres'
+MacBook-Pro-M1Max:~ miuoshk$ brew install libpq && brew link --force libpq
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Downloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:43ff285a82f48c84a06d0676a3800815a19d290d32e44182ddd7a6e95478e18e
+######################################################################### 100.0%
+==> Pouring portable-ruby-4.0.9.arm64_big_sur.bottle.tar.gz
+==> Auto-updated Homebrew!
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+agent-desktop: Native desktop automation CLI for AI agents
+agent-manager: Run Claude Code, Codex, OpenCode and other AI coding agents in tmux
+all-smi: GPU monitoring tool for NVIDIA/Jetson/Apple Silicon/Tenstorrent
+android-file-transfer-linux: Command-line MTP client for Android and other MTP devices
+annotsv: Annotation and ranking of structural variations
+apkid: Android application identifier for compilers, packers, and obfuscators
+arcane-cli: Command-line client for the Arcane Docker management platform
+arm-optimized-routines: Optimized implementations of various library functions for Arm processors
+ascelerate: Command-line tool for the App Store Connect API
+bashka: Static verification of installation bash scripts
+baysor: Bayesian segmentation of imaging-based spatial transcriptomics data
+bend: Language that blocks AI mistakes via proof
+beszel: Lightweight server monitoring with historical data, Docker stats, and alerts
+beszel-agent: Agent for the Beszel lightweight server monitoring platform
+bitbucket-cli: CLI for Bitbucket Cloud and Data Center
+blint: Security linter and SBOM generator for binaries
+bqlog: Cross-language logging library
+budget-tracker: Feature rich TUI budget tracker app
+buildkite: Work with Buildkite from the command-line
+calcure: Modern TUI calendar and task manager
+cargo-mutants: Inject bugs and see if your tests catch them
+ccmux: Run all your AI coding agents in tmux
+cellpose: Generalist algorithm for cell and nucleus segmentation
+chisel-ubuntu: Carve and cut Debian packages into slices
+confluence-markdown-exporter: Export Atlassian Confluence pages as Markdown files
+ctcache: Cache for clang-tidy static analysis results
+cx: CLI for querying and managing Coralogix observability data
+cymbal: Language-agnostic code navigation CLI powered by tree-sitter
+ddns-updater: Lightweight universal DDNS Updater program
+deja: Predictive ghost-text autosuggestions for zsh
+dep-scan: Security and risk audit tool for project dependencies and container images
+designcraft-cli: Headless DesignCraft CLI and MCP server to script, export and validate layouts
+diffle: Keyboard-first diff viewer with LSP support and GitHub integration
+dnswire: Library for encoding/decoding different DNS encapsulations
+doltlite: SQLite fork with Git-style version control via prolly trees
+elasticmq: In-memory message queue with an Amazon SQS-compatible interface
+entire-cli: Capture AI agent sessions in your Git workflow
+erpc: Fault-tolerant RPC proxy with re-org-aware permanent caching
+fastplong: Ultra-fast preprocessing and quality control for long-read sequencing data
+ffmpeg@8: Play, record, convert, and stream select audio and video codecs
+filmcraft-cli: Headless FilmCraft CLI and MCP server to edit, render and export video projects
+forgejo-runner: Official Actions runner for Forgejo instances
+gitea-cli: Official command-line tool for Gitea
+gitea-importer: CLI to migrate repositories from GitHub, GitLab and Gitea into Gitea
+glci: Run GitLab CI/CD pipelines locally
+go-arch-lint: Architecture linter for Go projects
+godu: Simple golang utility helping to discover large files/folders
+goleft: Tools for coverage and QC of BAM/CRAM files, including indexcov
+gridcraft-cli: Headless GridCraft CLI and MCP server to inspect, convert and script workbooks
+hidapitester: Command-line tool to exercise USB HID devices via HIDAPI
+hister: Self-hosted search engine for your browsing history
+hoppr: Collects, processes and bundles components listed in CycloneDX SBOMs
+icu4c@79: C/C++ and Java libraries for Unicode and globalization
+ketch: Web search and scraping for agents
+kontext: Identity, credentials, and governance for AI agents
+kpt: Toolchain for composing, customizing, and deploying Kubernetes packages
+kubectl-radar: Missing open-source Kubernetes UI with a built-in MCP server for AI agents
+libgovirt: GObject-based library to access oVirt REST API
+libklvanc: VANC Processing Framework
+libkrunfw: Dynamic library bundling the guest payload consumed by libkrun
+libmysofa: Reader for AES SOFA files to get better HRTFs
+licensee: Detect under what license a project is distributed
+lightcraft-cli: Headless LightCraft CLI and MCP server to develop and export photos
+localsend-cli: Terminal client for sending files between nearby devices
+lovable-oj: Experimental next generation frontend tooling
+mailtrap-local: Local email sandbox with SMTP server, web UI, and JSON API
+maki: Efficient AI coding agent extendable by neovim-like Lua plugins
+mariadb@12.3: Drop-in replacement for MySQL
+mcpc: Universal command-line client for the Model Context Protocol (MCP)
+memex: Index and search local agent conversation history
+modflow6: USGS modular hydrologic model
+morphe: Desktop app and CLI for patching Android apps with Morphe
+nelm@1: Kubernetes deployment tool that manages and deploys Helm Charts
+netbird: Securely connects across any network with one identity-based platform
+ng-log: C++ library for application-level logging
+noodle: Terminal REST client with file-based collections
+ntfs2btrfs: In-place conversion of NTFS filesystem to Btrfs
+openfasttrace: Requirement tracing suite
+openshell: Safe, private runtime for autonomous AI agents
+openssh-sk-provider: Standalone FIDO2 SecurityKeyProvider (sk-libfido2) for the system OpenSSH
+openssl@3.6: Cryptography and SSL/TLS Toolkit
+osctrl-mcp: Fast and efficient osquery management
+packslip: Signed release manifest for vendor binaries
+pdfcraft-cli: Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs
+peekaboo: macOS screen capture, accessibility inspection and UI automation
+percona-server@8.4: Drop-in MySQL replacement
+percona-xtrabackup@8.4: Open source hot backup tool for InnoDB and XtraDB databases
+pg_activity: Top-like interactive monitoring tool for PostgreSQL server activity
+photocraft-cli: Headless PhotoCraft engine to convert, inspect and batch-edit images
+planetiler: Flexible tool to build planet-scale vector tilesets from OpenStreetMap data fast
+plink1: Whole-genome association analysis toolset
+pnpm@11: Fast, disk space efficient package manager
+portop: Terminal UI showing which processes are using TCP and UDP ports
+pypy3.12: Implementation of Python 3 in Python
+python-gdbm@3.15: Python interface to gdbm
+python-tk@3.15: Python interface to Tcl/Tk
+python@3.15: Interpreted, interactive, object-oriented programming language
+qdl: Flash firmware on Qualcomm-based devices via USB Emergency Download (EDL) mode
+regenie: Whole genome regression modelling of large genome-wide association studies
+roborev: Background code review with AI agents
+robot-framework-robocop: Static code analysis tool (linter) and code formatter for Robot Framework
+rubocop: Ruby static code analyzer and formatter, based on the community Ruby style guide
+rustqc: Fast genomics quality control tools for sequencing data
+ryl: Fast YAML linter and formatter written in Rust
+sabiql: Fast, safe-by-design, driverless, Vim-first DB TUI with ER diagrams
+sac: Seismic Analysis Code, Community Edition
+sbom-tools: SBOM multi-tool: diff, quality, compliance, vulnerability tracking, VEXes, etc.
+sbomasm: Tool to assemble and edit SBOMs
+sbomqs: SBOM quality scorer and compliance checker
+sdrmm: Modular, client-server software-defined radio
+shpool: Persistent shell session manager
+skillspector: Security scanner for AI agent skills
+slivar: Filter and annotate genetic variants with expressions, for trios and cohorts
+smbclient-ng: Fast and user friendly way to interact with SMB shares
+sniffles: Structural variant caller for long-read sequencing data
+snx-rs: Open-source client for Check Point VPN tunnels
+sofka: Kubernetes TUI, reimagined in Rust
+somalier: Relatedness, QC and ancestry checks from BAM/CRAM/VCF
+spidermonkey@140: JavaScript-C Engine
+svt-jpegxs: JPEG XS codec
+taoup: Tao of Unix Programming with Ruby-powered ANSI-colored fortunes
+tcltls: OpenSSL extension to Tcl
+termaid: Render Mermaid diagrams in the terminal
+tfswitch: Command-line tool to switch between Terraform versions
+tgrep: Trigram-indexed grep for fast regex search in large codebases
+tinycbor: Concise Binary Object Representation (CBOR) Library
+tinyframe: Minimalistic library for reading and writing the Frame Streams protocol
+titus: High-performance secrets scanner
+toit: High-level programming language and SDK
+tpcgen-cli: Fast TPC-H and TPC-DS data generator
+trealla-prolog: Compact and efficient ISO Prolog interpreter written in plain old C
+tsuzuri: Block-based Markdown notebook for the terminal
+tunnelite: Secure tunneling to local applications
+typdiff: Diff tool that generates Typst documents highlighting differences between inputs
+unixcw: Morse code tutor and command-line tools
+upki: Implements platform-independent browser-grade certificate infrastructure
+vcfexpress: Filter and format VCF/BCF files with Lua expressions
+vectorcraft-cli: Headless VectorCraft CLI and MCP server to convert, inspect and script artwork
+virglrenderer: VirGL virtual OpenGL renderer
+vortix: Terminal UI for WireGuard and OpenVPN with live telemetry and leak guarding
+wavemon: Ncurses-based monitoring application for wireless network devices on Linux
+wordcraft-cli: Headless WordCraft CLI and MCP server to convert, inspect and script documents
+workmux: Git worktrees + tmux windows for zero-friction parallel dev
+worldmonitor: Command-line client for the World Monitor global intelligence API
+xevd: Very fast Essential Video Decoder, MPEG-5 EVC (Essential Video Coding)
+xfr: Modern network bandwidth testing with TUI
+xgrammar: Structured generation and reasoning engine for LLMs
+xwpe: Borland-style IDE clone with LSP/DAP support (terminal UI)
+zig@0.16: Programming language designed for robustness, optimality, and clarity
+zmij: Fast floating-point-to-string conversion library for C and C++
+zvec-grep: Agent-friendly hybrid workspace search across code and non-code content
+==> New Casks
+activitywatch@experimental: Time tracker
+agentiloop-agent: Autonomous agent
+airbuild: AI agents that build iOS apps and handle App Store review
+airstats: Menu bar system monitor
+amp-app: Coding agent and development environment
+anydrag: Move any window by holding a modifier key and dragging anywhere on it
+argo-books: Accounting software for small businesses
+artcraft: Video crafting engine
+artcraft-launcher: Installer and updater for the Craft App Suite
+audacity@3: Multi-track audio editor and recorder
+audioroute: System and per-app audio capture tool
+auto-tune-central: Software download manager for Antares products
+azure-cli: Microsoft Azure CLI 2.0
+bambu-studio@beta: 3D model slicing software for 3D printers, maintained by Bambu Lab
+beat-link-trigger: Event trigger and show automation tool for Pioneer CDJs
+betteraudio: Per-app volume, EQ and audio device control
+bettermacwidgets: Live-animated widgets that sit on the desktop
+biscotti: Private meeting transcription
+bitmuse: Bit-perfect music player for local hi-res libraries
+buholaunchpad: Launchpad alternative
+buildin: Collaborative workspace for notes, documents and wikis
+cadcraft: Computer-aided design and drafting tool
+caldera-amp: Headless player for Plex music servers
+calyx: Terminal for running and supervising coding agents
+capso: Screenshot and screen recording tool
+capsomnia: Utility that keeps your computer awake with the lid closed
+clamshell: Keep the computer awake with the lid closed and the built-in display dark
+claudoscope: Menu bar dashboard for Claude Code sessions
+clawd-on-desk: Desktop pet that reacts to AI coding agents
+cleeen: Disk cleaner
+cline-app: AI coding agent
+codeburn-app: Track AI coding token usage and cost
+colamd: Markdown editor
+crest: Notch utility with widgets
+crest-browser: Open-source web browser
+cuadriver: Background desktop automation driver for AI agents
+cyd: Archive and delete your data on social media platforms
+db-pro: Query, explore, and manage your databases with built-in AI
+deckcraft: Presentation editor
+deepseek-harness: Plugin-based AI agent desktop application
+designcraft: Page layout and publishing tool
+deutschlandgpt: Desktop client for the DeutschlandGPT AI assistant
+deviceshelf: Scanner for devices, open ports and security risks on the local network
+diri: Terminal workspace for running coding agents in parallel
+diskboard: Disk benchmark and S.M.A.R.T. health monitor
+distill-web-monitor: Monitor webpages for changes
+dockdoor-pro: Dock replacement with widgets, profiles and window previews
+doubaoime: Chinese input method with voice input and intelligent suggestions
+easymac-cleaner: Cleaning, privacy, and system optimisation utility
+effectcraft: Motion graphics and visual effects compositor
+emeetlink: Configuration utility for EMEET webcams and speakerphones
+expose: Tunnel for sharing local web services
+figcraft: Interface design and prototyping tool
+filmcraft: Video editor
+fl-studio: Digital audio production application
+flick: Radial command wheel triggered by holding a key and flicking the mouse
+fluxer: Chat for friends, groups, and communities with text, voice, and video
+font-agrave-pro
+font-aptos
+font-clarity-city
+font-firjar
+font-geist-serif
+font-google-sans
+font-google-sans-flex
+font-ioskeley-mono-term-nerd-font
+font-isometra
+font-kripa
+font-lexica-ultralegible
+font-libre-caslon-condensed
+font-libron
+font-madhuban
+font-mengshen-handwritten
+font-nebula-sans
+font-nordwand-mono
+font-pennstander
+font-pyeojin-gothic
+font-redaction
+font-redaction-10
+font-redaction-100
+font-redaction-20
+font-redaction-35
+font-redaction-50
+font-redaction-70
+font-tiny5-duo
+font-xmind
+fore-studio-vitals: System monitor with per-app metrics and history
+forel: Rule-based file automation
+freellmapi: Local OpenAI-compatible LLM router
+gamemaker@beta: Complete development tool for making 2D games
+genoffice: Open-source AI office suite
+ghostex: Workspace for running and reviewing multiple CLI coding agents
+gitdifferent: Git client built around a three-way merge tool
+gloomberb: Finance terminal
+gridcraft: Spreadsheet editor
+hagimimonitordirect: Menu bar monitor for system performance and hardware
+herdr-app: Desktop app for terminals and coding agents
+highball: Tool to run Windows games
+hol-guard: Local-first runtime firewall for AI coding agents
+holst: Online whiteboard for team collaboration
+homebrew-app: Homebrew's official GUI
+hoptodesk: Remote desktop and remote support tool with end-to-end encryption
+hotkeyclash: Keyboard shortcut conflict detector
+ideashell: AI partner for notes, voice, and to-dos
+ideashell-cn: AI partner for notes, voice, and to-dos (China edition)
+incy: Proxy client
+jlcone: Desktop client for JLCPCB quoting, ordering and order tracking
+jpki: Digital signature and authentication client for the My Number Card (JPKI)
+junie: AI coding agent by JetBrains
+kaku: Terminal optimised for AI coding
+kero: Terminal app optimised for agents
+keyboop: Keyboard layout switcher with local voice dictation
+keyecho: Mechanical keyboard sounds for every keystroke
+kkterm: Local-first administration workspace for terminals, SSH, and SFTP
+langdock: Platform for AI Adoption
+lightcraft: Photo library manager and raw image developer
+littlebird: AI assistant that captures meetings and work context
+local-studio: Local workstation for running and managing language models
+lody: Share coding agent sessions across desktop and mobile
+look: Keyboard-first local launcher
+mac-performance-monitor: Menu bar performance monitor with recorded history and analytics
+macdirstat: Disk space analyser
+macshot-offline: Screenshot and screen recording tool without upload integrations
+mactoy: Ventoy installer and disk image flasher
+magpie: Model gateway for AI coding agents
+mangodisk: Disk cleaner and storage analyser
+manus-cue: Personal AI agents with their own identities
+markpad: Markdown viewer and editor
+mcplinker: Manage and sync MCP server configurations across AI clients
+mdhero: Markdown viewer and editor
+mindroom: Self-hostable AI stack for multi-user, multi-agent workflows on Matrix
+minmaxcal: Minimal menu bar calendar, maximal full-screen notifications
+muse: AI assistant for managing tasks, projects, and long-term goals
+napari: Multi-dimensional image viewer for Python
+nebius: Command-line interface for Nebius
+network-weather: Network diagnostics tool
+nextdns-app: Encrypted DNS client with ad and tracker blocking
+nextpad++: Unofficial native port of Notepad++
+nodeterm: Node-based terminal manager for terminals and coding agents on a canvas
+notational-velocity: Store and retrieve notes
+notomo: Markdown shortcuts, quick actions and AI for Apple Notes
+nuphyio: Keyboard configurator for NuPhy devices
+nvalt: Note taking app, fork of Notational Velocity
+nvidia-pair: Local inference router for a group of compatible computers
+obelisk: Game launcher for Steam, Epic Games and GOG libraries
+oleafly: LaTeX, Typst and Markdown editor for research writing
+ollama-binary: Get up and running with large language models locally
+omniwm: Tiling window manager
+omniwm@canary: Tiling window manager
+open-science: AI research workbench with scientific agents and notebooks
+openclip: Instant actions for selected text
+opencodex: Proxy that connects AI coding agents to other LLM providers
+opendisk: Disk space analyser
+opendisplay-receiver: Receiver that turns a computer into a second display for OpenDisplay
+openframe-console: Desktop client for IT management notifications and sessions
+openplc-editor: IDE for creating programs for the OpenPLC Runtime
+openscreen: Screen recorder and demo video editor
+pdfcraft: PDF editor
+peel: App uninstaller and disk space cleaner
+pen: Agentic design canvas
+petal: Multi-window screen sharing where each shared window becomes a native window
+photocraft: Image editor
+phtv: Vietnamese input method
+picmal: Converts and compresses images, video, audio and PDFs locally
+picsart-ai-playground: Workspace for AI image, video and audio creation
+plane: Project management tool for tasks, sprints and docs
+portkiller: Monitor listening ports and kill their processes
+privacynotes: End-to-end encrypted notes, tasks, files, journal, passwords and bookmark sync
+prusaslicer@preview: G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)
+psysonic: Desktop client for Navidrome and other Subsonic-compatible servers
+pulse: System activity monitor for CPU, memory, GPU, disk and network
+purge: Clears caches and junk files by moving them to the Trash
+qoder: Agentic coding platform
+receipts-space: Organise receipts, invoices and other documents
+recordly: Creator-focused screen recorder with auto-zoom, cursor effects, and more
+relay: Menu bar app for building LLM prompts from files, clipboard and voice notes
+rencal: Desktop calendar
+reolink: Client for viewing and managing security cameras and NVRs
+rew: Record, visualise and measure audio
+robbietilton-compositor: Photoshop alternative
+ruffle: Flash Player emulator
+ruswitcher: Keyboard layout switcher
+sacnview: Tool for monitoring and sending the Streaming ACN lighting control protocol
+saega: Dictation and meeting transcription for Swedish and Norwegian
+sandisk: Managing SanDisk external drives
+screendrop: Screenshot and screen recording tool
+sdrmm-app: Modular, client-server software-defined radio
+sidex: Code editor based on VS Code and Tauri
+snapline: Screenshot, screen recording and GIF tool
+solidcraft: Parametric 3D CAD modeller
+solidtime: Open-source time tracker
+sononym: AI-powered sample browser for exploring audio samples
+sound-studio: Audio recorder and editor
+soundcraft: Digital audio workstation
+spencer: Window and workspace layout manager across Spaces and displays
+spotify-soloist: Headless Spotify client
+sprites: Command-line interface for Fly.io Sprites
+ssl-360: Plugin mixer and control software for SSL 360-enabled hardware
+ssl-download-manager: Software manager for SSL plug-ins
+stashcat: Secure messenger for organisations
+status-trio: Menu bar and Dock monitor for Wi-Fi, battery, and volume
+stockbit: Indonesian stock trading and analysis platform
+superhuman-docs: Desktop client for team documents
+swiftcord: Native Discord client
+switchbar: Browser and email client picker
+sxitch: Tree-based app switcher
+tabularis@nightly: Lightweight database management tool
+taperlabs-shadow: AI meeting notetaker
+tapmap: Visualise network connections on an interactive world map
+task-manager-tmog: System monitor that identifies resource-heavy processes
+telari: Markdown reader built for typography
+telegram@beta: Messaging app with a focus on speed and security
+tencent-yingyongbao: Tencent application store
+terminal-browser: Terminal-based web browser
+textus: WYSIWYG Markdown editor with built-in AI writing tools
+thinkrail: Agentic development environment
+threat-dragon: Threat modeling tool
+tine: Outliner for Markdown and Org notes
+tinycast: Application launcher and productivity tool
+tldv: AI meeting recorder and note taker
+tnas-pc: Desktop client for TerraMaster TNAS network storage devices
+tone3000: Amp modeling plug-in for Neural Amp Modeler captures and impulse responses
+tracexy: Inspect network sessions, protocols, processes, and packet evidence
+tungsten-edge: Window-oriented taskbar that replaces the Dock
+tutti: Workspace for connecting and coordinating AI agents
+vectorcraft: Vector editor
+vercel: Command-line interface for Vercel
+vernier-graphical-analysis: Instrument data analysis tool
+vernier-instrumental-analysis: Instrument data acquisition tool
+volumehud: Bring back the pre-Tahoe volume and brightness HUDs
+waku: Native desktop app for coding agents
+wblock: Ad blocker for Safari
+wheelwizard: Mod manager for Mario Kart Wii and Retro Rewind
+wordcraft: Word processor
+workbuddy-ai: AI agent for everyday office work
+workbuddy-cn: AI agent for everyday office work
+wsl-manager: Manage native Linux VMs and remote WSL distros
+yap-app: On-device voice dictation
+zeal: Offline documentation browser
+zed-delta: Multiplayer environment for coding with agents
+zentty: Terminal for agent-driven development
+
+You have 31 outdated formulae and 1 outdated cask installed.
+
+libpq  is already installed but outdated (so it will be upgraded).
+==> Downloading bottle manifests
+✔︎ Bottle Manifest libpq (18.6_2)                    Downloaded   91.8KB/ 91.8KB
+==> Would upgrade 1 formula:
+libpq 18.6 -> 18.6_2
+==> Would install 2 dependencies for libpq:
+icu4c@79   79.1
+openssl@4  4.1.0
+==> Would upgrade 3 dependencies for libpq:
+ca-certificates  2026-08-13 -> 2026-11-05
+krb5             1.22.2     -> 1.22.2_2
+readline         8.3.3      -> 8.3.6
+==> Do you want to proceed with the installation? [y/n]
+==> Fetching downloads for: libpq
+✔︎ Bottle Manifest ca-certificates (2026-11-05)      Downloaded    8.1KB/  8.1KB
+✔︎ Bottle Manifest openssl@4 (4.1.0)                 Downloaded   19.6KB/ 19.6KB
+✔︎ Bottle Manifest icu4c@79 (79.1)                   Downloaded   17.9KB/ 17.9KB
+✔︎ Bottle Manifest krb5 (1.22.2_2)                   Downloaded   37.5KB/ 37.5KB
+✔︎ Bottle Manifest readline (8.3.6)                  Downloaded   15.3KB/ 15.3KB
+✔︎ Bottle ca-certificates (2026-11-05)               Downloaded  109.6KB/109.6KB
+✔︎ Bottle readline (8.3.6)                           Downloaded  757.0KB/757.0KB
+✔︎ Bottle krb5 (1.22.2_2)                            Downloaded    1.3MB/  1.3MB
+✔︎ Bottle openssl@4 (4.1.0)                          Downloaded   11.5MB/ 11.5MB
+✔︎ Bottle libpq (18.6_2)                             Downloaded    8.1MB/  8.1MB
+✔︎ Bottle icu4c@79 (79.1)                            Downloaded   32.1MB/ 32.1MB
+==> Installing dependencies for libpq: icu4c@79, ca-certificates ↑, openssl@4, krb5 ↑ and readline ↑
+==> Installing libpq dependency: icu4c@79 (79.1)
+==> Pouring icu4c@79--79.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/icu4c@79/79.1: 279 files, 88.6MB
+==> Upgrading libpq dependency: ca-certificates (2026-08-13 -> 2026-11
+==> Pouring ca-certificates--2026-11-05.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-11-05: 5 files, 196.1KB
+==> Installing libpq dependency: openssl@4 (4.1.0)
+==> Pouring openssl@4--4.1.0.arm64_tahoe.bottle.tar.gz
+Unlinking /opt/homebrew/Cellar/openssl@3/3.6.3... 6566 symlinks removed.
+🍺  /opt/homebrew/Cellar/openssl@4/4.1.0: 6,869 files, 24.6MB
+==> Upgrading libpq dependency: krb5 (1.22.2 -> 1.22.2_2)
+==> Pouring krb5--1.22.2_2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/krb5/1.22.2_2: 163 files, 5.2MB
+==> Upgrading libpq dependency: readline (8.3.3 -> 8.3.6)
+==> Pouring readline--8.3.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/readline/8.3.6: 56 files, 2.6MB
+==> Installing libpq
+==> Pouring libpq--18.6_2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libpq/18.6_2: 2,429 files, 35.5MB
+==> Cleanup
+Removing: /opt/homebrew/Cellar/libpq/18.6... (2,429 files, 35.4MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/libpq--18.6... (8.1MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/libpq_bottle_manifest--18.6... (93.3KB)
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> `brew cleanup` has not been run in the last 30 days, running now...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /opt/homebrew/Cellar/ca-certificates/2026-03-19... (4 files, 237.5KB)
+Removing: /opt/homebrew/Cellar/ca-certificates/2026-08-13... (5 files, 204.3KB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/ca-certificates--2026-08-13... (112.2KB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/ca-certificates_bottle_manifest--2026-08-13... (9.4KB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/gh--2.92.0... (13.1MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/gh_bottle_manifest--2.92.0... (7.3KB)
+Removing: /opt/homebrew/Cellar/giflib/6.1.2... (19 files, 512.3KB)
+Removing: /opt/homebrew/Cellar/krb5/1.22.2... (163 files, 5.2MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/krb5--1.22.2... (1.3MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/krb5_bottle_manifest--1.22.2... (16.3KB)
+Removing: /opt/homebrew/Cellar/libtiff/4.7.1_1... (488 files, 9MB)
+Removing: /opt/homebrew/Cellar/readline/8.3.3... (56 files, 2.6MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/readline--8.3.3... (757.9KB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/readline_bottle_manifest--8.3.3... (10KB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/Cask/ollama-app--0.32.9.zip... (182.5MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/portable-ruby-4.0.6.arm64_big_sur.bottle.tar.gz... (12.7MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/bootsnap/cbcc7a28608961f53179008c4df6fbdd0012109a271c795809dd4641a0f4d195... (745 files, 6.7MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/bootsnap/8d78006a3755c8c555a1ff4b19491c91150f5638350af98f9a4241465a07c266... (1,050 files, 9.5MB)
+Removing: /Users/miuoshk/Library/Caches/Homebrew/bootsnap/34de6cb0fb04e1502e337b70e77119dd5ca691bf4ebe0c8a8a0aecd4430c66e7... (1,062 files, 9.7MB)
+Removing: /Users/miuoshk/Library/Logs/Homebrew/glib... (64B)
+Removing: /Users/miuoshk/Library/Logs/Homebrew/fontconfig... (64B)
+Removing: /Users/miuoshk/Library/Logs/Homebrew/openssl@3... (64B)
+Removing: /Users/miuoshk/Library/Logs/Homebrew/ca-certificates... (64B)
+Pruned 0 symbolic links and 2 directories from /opt/homebrew
+==> Caveats
+==> libpq
+libpq is keg-only, which means it was not symlinked into /opt/homebrew,
+because it conflicts with PostgreSQL.
+
+If you need to have libpq first in your PATH, run:
+  printf '%s\n' export\ PATH\=/opt/homebrew/opt/libpq/bin:\$PATH >> /Users/miuoshk/.bash_profile
+
+For compilers to find libpq you may need to set:
+  export LDFLAGS=-L/opt/homebrew/opt/libpq/lib
+  export CPPFLAGS=-I/opt/homebrew/opt/libpq/include
+Linking /opt/homebrew/Cellar/libpq/18.6_2... 382 symlinks created.
+
+If you need to have this software first in your PATH instead consider running:
+  printf '%s\n' export\ PATH\=/opt/homebrew/opt/libpq/bin:\$PATH >> /Users/miuoshk/.bash_profile
+MacBook-Pro-M1Max:~ miuoshk$ export DB_URL='postgresql://postgres.unfcpipxraiyacyzqanh:<HASLO_DB>@aws-0-eu-central-1.pooler.supabase.com:5432/postgres'
+MacBook-Pro-M1Max:~ miuoshk$ cd ~/Downloads/"Ldeki i LDEPy"/import_sql
+MacBook-Pro-M1Max:import_sql miuoshk$ bash wgraj.sh
+01_ldep-2008-s2.sql                BŁĄD — szczegóły w logi/01_ldep-2008-s2.err
+psql: error: connection to server at "aws-0-eu-central-1.pooler.supabase.com" (18.198.145.223), port 5432 failed: FATAL:  (ENOTFOUND) tenant/user postgres.unfcpipxraiyacyzqanh not found
+connection to server at "aws-0-eu-central-1.pooler.supabase.com" (18.198.145.223), port 5432 failed: FATAL:  (ENOTFOUND) tenant/user postgres.unfcpipxraiyacyzqanh not found
+MacBook-Pro-M1Max:import_sql miuoshk$ 

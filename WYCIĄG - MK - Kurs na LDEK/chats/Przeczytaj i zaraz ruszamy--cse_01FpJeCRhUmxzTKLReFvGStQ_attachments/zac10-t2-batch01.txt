@@ -1,0 +1,720 @@
+ID: ZAC10-012
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących etapów powstawania płytki nazębnej:
+
+1) Tworzenie błonki nabytej (pellicle) jest ostatnim etapem powstawania płytki nazębnej, następującym po utworzeniu dojrzałej wspólnoty bakteryjnej.
+2) Przyczepianie się pojedynczych bakterii do błonki nabytej zachodzi w ciągu pierwszych 0–4 godzin.
+3) Sukcesja mikroorganizmów, polegająca na przesunięciu dominacji paciorkowców na korzyść Actinomyces spp., zachodzi już w ciągu pierwszych 4–24 godzin.
+4) Utworzenie wspólnoty bakteryjnej — dojrzałej płytki — następuje po co najmniej dwóch tygodniach.
+5) Wszystkie etapy powstawania płytki zachodzą jednocześnie, a nie kolejno po sobie.
+
+A. 2, 3, 4 i 5
+B. 3 i 4
+C. 2 i 4
+D. tylko 4
+E. 1 i 3
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Powstawanie płytki przebiega **etapowo**, jako kolejne i oddzielne stadia: przyczepianie się pojedynczych bakterii do błonki nabytej zachodzi w ciągu pierwszych **0–4 godzin**, a utworzenie dojrzałej wspólnoty bakteryjnej następuje dopiero po **co najmniej dwóch tygodniach**. Nieprawdą jest, że tworzenie błonki nabytej jest ostatnim etapem — to etap pierwszy, poprzedzający wszystkie kolejne. Fałszywe jest też umiejscowienie sukcesji mikroorganizmów w oknie 4–24 godzin — to okres wzrostu liczby przyczepionych drobnoustrojów, natomiast sukcesja zachodzi znacznie później, w ciągu 1–14 dni. Nieprawdą jest wreszcie, że wszystkie etapy zachodzą jednocześnie — stanowią one kolejne, następujące po sobie stadia rozwojowe.
+
+PROJEKT:
+encja: etapy powstawania płytki nazębnej i ich ramy czasowe
+dowód: [10.3] "Etapy powstawania płytki, które stanowią kolejne i oddzielne stadia rozwojowe, obejmują: 1) tworzenie błonki nabytej (pellicle), 2) przyczepianie się pojedynczych bakterii (0–4 godziny)"
+prawda: 2, 4
+fałsz: 1 — [10.3] "tworzenie błonki nabytej (pellicle)" jest wymienione jako pierwszy, nie ostatni etap listy; 3 — [10.3] "sukcesja mikroorganizmów (przesunięcie dominacji paciorkowców na korzyść Actinomyces spp.) i koagregacja mikroorganizmów (...), którym towarzyszy wzrost mikrokolonii (1–14 dni)"; 5 — [10.3] "które stanowią kolejne i oddzielne stadia rozwojowe"
+A: mutacja=dodanie pozycji 3, 5 | kotwica=obie dodatkowe pozycje brzmią jak realne etapy | granica=stwierdzenia 3 i 5 są fałszywe co do treści
+B: mutacja=podmiana pozycji 2 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo poprawnie przywołuje sukcesję Actinomyces | granica=[10.3] sukcesja zachodzi w oknie 1–14 dni, nie 4–24 godzin
+C: KLUCZ
+D: mutacja=usunięcie pozycji 2 | kotwica=stwierdzenie 4 samo w sobie jest prawdziwe | granica=stwierdzenie 2 jest również prawdziwe, więc ograniczenie do samego 4 zaniża wynik
+E: mutacja=podmiana pozycji 2, 4 na 1, 3 | kotwica=stwierdzenia 1 i 3 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 1 i 3 są fałszywe co do treści
+długości opcji: [4, 2, 2, 1, 2]
+
+---
+
+ID: ZAC10-013
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Płytki nazębnej nie można usunąć samym płukaniem jamy ustnej, ponieważ:
+
+A. zawiera duże ilości leukocytów, które neutralizują działanie płynu płuczącego
+B. jest miękkim złogiem ściśle przylegającym do twardych powierzchni zębów, który można usunąć jedynie mechanicznie, przez szczotkowanie i nitkowanie
+C. zawiera fosforany nieorganiczne wiążące wodę, co czyni ją odporną na rozpuszczanie
+D. jest błoną półprzepuszczalną o grubości przekraczającej 1 mm, niemożliwą do przeniknięcia przez płyn płuczący, a jej matryca zawiera wyłącznie nierozpuszczalne w wodzie mutany, dekstrany i lewany, wiążące się kowalencyjnie z powierzchnią szkliwa
+E. rozwija się wyłącznie na powierzchniach stycznych zębów, niedostępnych dla strumienia płynu płuczącego
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Płytka nazębna jest **miękkim złogiem ściśle przylegającym** do twardych powierzchni zębów i uzupełnień protetycznych, dlatego można ją usunąć **jedynie mechanicznie** — przez szczotkowanie i nitkowanie, a nie samo płukanie. Nie chodzi tu o neutralizowanie płynu przez leukocyty, wiązanie wody przez fosforany ani o ograniczenie płytki wyłącznie do powierzchni stycznych — płytka rozwija się na wszystkich powierzchniach zębów. Nieprawdziwy jest też opis błony o grubości przekraczającej 1 mm z kowalencyjnie związaną matrycą — to fabrykowany, nieopisany w materiale mechanizm.
+
+PROJEKT:
+encja: mechanizm nieusuwalności płytki nazębnej przez samo płukanie
+dowód: [10.3] "Stanowi miękki złóg ściśle przylegający do twardych powierzchni, tworzący się na wszystkich powierzchniach zębów i uzupełnieniach protetycznych. (...) Nie można jej usunąć płukaniem, a jedynie mechanicznie, przez szczotkowanie i nitkowanie."
+A: mutacja=fabrykacja, fałszywy mechanizm neutralizacji przez leukocyty | kotwica=leukocyty to realny składnik płytki opisany w materiale | granica=[10.3] leukocyty są jedynie jednym ze składników płytki, materiał nie opisuje ich roli w neutralizowaniu płukania
+B: KLUCZ
+C: mutacja=fabrykacja, fałszywy mechanizm wiązania wody przez fosforany | kotwica=fosforany są realnym składnikiem płytki | granica=[10.3] fosfor jest wymieniony jako składnik płytki, ale nie jako mechanizm odporności na płukanie
+D: mutacja=fabrykacja, wiarygodnie brzmiący, przesadzony opis grubości i wiązań kowalencyjnych (długa pułapka) | kotwica=mutany, dekstrany i lewan to realne polisacharydy opisane w dalszej części materiału | granica=[10.3] materiał nie podaje grubości płytki w milimetrach ani nie opisuje wiązań kowalencyjnych z matrycą
+E: mutacja=kryterium, fałszywe ograniczenie lokalizacji do powierzchni stycznych | kotwica=powierzchnie styczne są realnym miejscem gromadzenia płytki | granica=[10.3] "tworzący się na wszystkich powierzchniach zębów i uzupełnieniach protetycznych" — płytka nie jest ograniczona do powierzchni stycznych
+
+---
+
+ID: ZAC10-014
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Objętościowy udział bakterii w dojrzałej płytce nazębnej wynosi:
+
+A. 60–70%, przy czym pozostałą część stanowi bezpostaciowa substancja organiczna zwana matrycą
+B. 40–50%, przy czym pozostałą część stanowi bezpostaciowa substancja organiczna zwana matrycą
+C. 80–90%, przy czym pozostałą część stanowi bezpostaciowa substancja organiczna zwana matrycą
+D. 30–40%, przy czym pozostałą część stanowi bezpostaciowa substancja organiczna zwana matrycą
+E. mniej niż 10%, ponieważ dojrzała płytka składa się przede wszystkim z zewnątrzkomórkowych polisacharydów, glikoprotein ślinowych, złuszczonych komórek nabłonka, leukocytów oraz związków wapnia i fosforu, które łącznie tworzą jej zorganizowaną, wielowarstwową strukturę
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Płytka nazębna objętościowo składa się w **60–70%** z bakterii, zatopionych w bezpostaciowej substancji organicznej zwanej **matrycą**. Pozostałe wartości procentowe — 40–50%, 80–90% czy 30–40% — nie odpowiadają rzeczywistemu udziałowi bakterii opisanemu w materiale. Fałszywe jest też twierdzenie, że bakterie stanowią mniej niż 10% płytki — mimo że matryca rzeczywiście zawiera wymienione składniki (polisacharydy, glikoproteiny, komórki nabłonka, leukocyty, wapń i fosfor), to właśnie bakterie stanowią większościowy, a nie marginalny składnik dojrzałej płytki.
+
+PROJEKT:
+encja: udział objętościowy bakterii w dojrzałej płytce nazębnej
+dowód: [10.3] "Objętościowo składa się z 60–70% z bakterii, które są zatopione w bezpostaciowej substancji organicznej, zwanej matrycą (matrix)."
+A: KLUCZ
+B: mutacja=granica, sąsiad numeryczny 40–50% zamiast 60–70% | kotwica=liczby w podobnym przedziale procentowym brzmią wiarygodnie | granica=[10.3] "60–70% z bakterii" — to wartość wyższa niż 40–50%
+C: mutacja=granica, sąsiad numeryczny 80–90% zamiast 60–70% | kotwica=wyższy udział bakterii brzmi wiarygodnie jako "większość płytki" | granica=[10.3] "60–70% z bakterii" — to wartość niższa niż 80–90%
+D: mutacja=granica, sąsiad numeryczny 30–40% zamiast 60–70% | kotwica=niższy udział bakterii brzmi wiarygodnie, skoro płytka zawiera też matrycę i inne składniki | granica=[10.3] "60–70% z bakterii" — to wartość wyższa niż 30–40%
+E: mutacja=fabrykacja, wiarygodnie brzmiący opis składu matrycy przy fałszywie zaniżonym udziale bakterii (długa pułapka) | kotwica=wymienione składniki matrycy (polisacharydy, glikoproteiny, nabłonek, leukocyty, wapń, fosfor) są realnymi elementami z materiału | granica=[10.3] "60–70% z bakterii" — to zdecydowana większość, a nie mniej niż 10%
+
+---
+
+ID: ZAC10-015
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Zależność między sposobem powstawania błonki nabytej (pellicle) a sposobem powstawania płytki nazębnej polega na tym, że:
+
+A. płytka nazębna powstaje najpierw, a błonka nabyta tworzy się dopiero po jej bakteryjnej kolonizacji
+B. obie struktury powstają jednocześnie i całkowicie niezależnie od siebie, bez żadnego związku przyczynowego
+C. błonka nabyta jest produktem wyłącznie bakteryjnym, podobnie jak płytka nazębna
+D. błonka nabyta powstaje niemal natychmiast, bez udziału bakterii, z adsorbowanych selektywnie składników śliny, natomiast płytka nazębna powstaje wtórnie, w wyniku jej bakteryjnej kolonizacji
+E. błonka nabyta i płytka nazębna są usuwane w identyczny sposób, wyłącznie przez płukanie jamy ustnej
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**Błonka nabyta** powstaje niemal natychmiast po mechanicznym oczyszczeniu powierzchni zęba, bez udziału bakterii, z selektywnie adsorbowanych składników śliny. Dopiero jej **bakteryjna kolonizacja** przekształca ją z czasem w **płytkę nazębną** — to dwa odrębne, następujące po sobie etapy, a nie odwrócona kolejność, niezależne procesy czy tożsame zjawiska. Nieprawdą jest też, że obie struktury usuwa się identycznie samym płukaniem — błonka tworzy się na nowo natychmiast, natomiast dojrzałej płytki nie da się usunąć inaczej niż mechanicznie.
+
+PROJEKT:
+encja: kolejność i mechanizm powstawania błonki nabytej i płytki nazębnej
+dowód: [10.3] "Bakterie nie przyczepiają się bezpośrednio do zębów, lecz przez zawsze je pokrywającą bezkomórkową białkową osłonkę – błonkę nabytą (acquired pellicle, pellicle). Powstaje ona niemal natychmiast na mechanicznie oczyszczonej powierzchni zębów."
+A: mutacja=kierunek, odwrócenie kolejności powstawania | kotwica=obie struktury są realnymi elementami tego samego mechanizmu | granica=[10.3] błonka nabyta powstaje jako pierwsza, płytka jest wynikiem jej kolonizacji bakteryjnej, nie odwrotnie
+B: mutacja=kryterium, fałszywe zaprzeczenie związku przyczynowego | kotwica=obie struktury są realnie ze sobą powiązane w materiale | granica=[10.3] "Ulega kolonizacji bakteryjnej, przekształcając się z czasem w płytkę nazębną" — błonka bezpośrednio prowadzi do powstania płytki
+C: mutacja=kryterium, fałszywe przypisanie błonce pochodzenia bakteryjnego | kotwica=błonka jest realną, bezkomórkową strukturą opisaną w materiale | granica=[10.3] "bezkomórkową białkową osłonkę" — błonka nabyta powstaje bez udziału bakterii, w przeciwieństwie do płytki
+D: KLUCZ
+E: mutacja=kryterium, fałszywe zrównanie metod usuwania | kotwica=płukanie jest realnie opisaną metodą w kontekście płytki | granica=[10.3] "Nie można jej usunąć płukaniem, a jedynie mechanicznie" — dotyczy to dojrzałej płytki, nie błonki nabytej
+
+---
+
+ID: ZAC10-016
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Nieskolonizowana przez bakterie błonka nabyta osiąga po 24 godzinach grubość:
+
+A. 20–30 µm
+B. 0,0–10 µm
+C. 10–20 µm
+D. 50–100 µm
+E. ponad 200 µm, przy czym jej grubość jest jednakowa na wszystkich powierzchniach zębów stałych i mlecznych, niezależnie od lokalizacji anatomicznej czy wieku pacjenta, ze względu na stałe tempo adsorpcji glikoprotein ślinowych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Nieskolonizowana przez bakterie błonka nabyta osiąga po 24 godzinach grubość zaledwie **0,0–10 µm**. Wartości 10–20 µm, 20–30 µm czy 50–100 µm są zawyżone i nie odpowiadają rzeczywistej, bardzo cienkiej warstwie błonki na tym etapie. Fałszywe jest też twierdzenie o jednakowej grubości ponad 200 µm na wszystkich powierzchniach — grubość błonki jest zróżnicowana w zależności od lokalizacji (najgrubsza na powierzchni językowej zębów trzonowych żuchwy, najcieńsza przyszyjkowo) oraz od tego, czy ząb jest mleczny, czy stały.
+
+PROJEKT:
+encja: grubość nieskolonizowanej błonki nabytej po 24 godzinach
+dowód: [10.3] "Nieskolonizowana przez bakterie po 24 godzinach osiąga grubość 0,0–10 µm."
+A: mutacja=granica, sąsiad numeryczny 20–30 µm | kotwica=wartość w podobnym rzędzie wielkości brzmi wiarygodnie | granica=[10.3] "grubość 0,0–10 µm" — to wartość wyraźnie niższa niż 20–30 µm
+B: KLUCZ
+C: mutacja=granica, sąsiad numeryczny 10–20 µm | kotwica=wartość blisko górnej granicy prawdziwego przedziału brzmi wiarygodnie | granica=[10.3] "grubość 0,0–10 µm" — górna granica to 10 µm, nie 20 µm
+D: mutacja=granica, sąsiad numeryczny 50–100 µm | kotwica=wyższa wartość brzmi wiarygodnie jako "znaczna grubość po dobie" | granica=[10.3] "grubość 0,0–10 µm" — to wartość dziesięciokrotnie niższa niż 50–100 µm
+E: mutacja=fabrykacja, wiarygodnie brzmiący, mocno zawyżony opis z fałszywym ujednoliceniem (długa pułapka) | kotwica=zróżnicowanie grubości błonki w zależności od lokalizacji i typu zęba to realny fakt z materiału | granica=[10.3] "Grubość błonki na zębach stałych jest zróżnicowana – najgrubsza jest na powierzchni językowej zębów trzonowych żuchwy, a najcieńsza w rejonie przyszyjkowym zębów" — grubość NIE jest jednakowa
+
+---
+
+ID: ZAC10-017
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowo wymienionym początkowym kolonizatorem błonki nabytej jest:
+
+A. S. sanguinis
+B. Streptococcus mutans
+C. S. oralis
+D. S. mitis
+E. Actinomyces
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Początkowymi kolonizatorami błonki nabytej są **S. sanguinis, S. oralis i S. mitis**, które stanowią 95% paciorkowców początkowej flory, a pozostałymi drobnoustrojami są m.in. **Actinomyces**. Przez wiele lat sądzono, że również **Streptococcus mutans** stanowi istotną część początkowej flory, jednak udowodniono, że stanowi on jedynie ok. 2% początkowej flory paciorkowców — nie jest więc typowym, prawidłowo wymienianym początkowym kolonizatorem błonki, w przeciwieństwie do pozostałych czterech wymienionych gatunków.
+
+PROJEKT:
+encja: początkowi kolonizatorzy błonki nabytej
+dowód: [10.3] "Początkowymi jej kolonizatorami są S. sanguinis, S. oralis i S. mitis. Stanowią one 95% paciorkowców i 56% całej początkowej mikroflory. Pozostałymi drobnoustrojami są Actinomyces i Gram-ujemne bakterie"
+A: mutacja=brak, prawdziwy początkowy kolonizator | kotwica=wymieniony wprost w materiale | granica=[10.3] "Początkowymi jej kolonizatorami są S. sanguinis, S. oralis i S. mitis"
+B: KLUCZ (podmiana członka zbioru — S. mutans stanowi tylko 2% początkowej flory, nie jest głównym początkowym kolonizatorem)
+C: mutacja=brak, prawdziwy początkowy kolonizator | kotwica=wymieniony wprost w materiale | granica=[10.3] "S. sanguinis, S. oralis i S. mitis"
+D: mutacja=brak, prawdziwy początkowy kolonizator | kotwica=wymieniony wprost w materiale | granica=[10.3] "S. sanguinis, S. oralis i S. mitis"
+E: mutacja=brak, prawdziwy uczestnik początkowej flory | kotwica=wymieniony wprost w materiale jako pozostały drobnoustrój | granica=[10.3] "Pozostałymi drobnoustrojami są Actinomyces i Gram-ujemne bakterie"
+
+---
+
+ID: ZAC10-018
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+W którym momencie rozwoju płytki nazębnej dochodzi do przesunięcia dominacji drobnoustrojów w kierunku flory względnie beztlenowej i beztlenowej?
+
+A. już po 12 godzinach, równocześnie z gwałtownym wzrostem liczby bakterii pokrywających powierzchnię błonki
+B. po upływie doby (24 godzin), gdy błonka jest już całkowicie pokryta bakteriami
+C. po upływie ok. 9 dni
+D. dopiero po 2 tygodniach, równocześnie z utworzeniem dojrzałej wspólnoty bakteryjnej
+E. od 2. dnia, równocześnie z pojawieniem się bakterii nitkowatych i strukturami typu „kolby kukurydzy”
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przesunięcie dominacji z drobnoustrojów głównie tlenowych i względnie beztlenowych w kierunku flory **względnie beztlenowej i beztlenowej** następuje **po upływie ok. 9 dni** — jest to konsekwencja obniżającego się wraz z grubością płytki stężenia tlenu. Momenty wcześniejsze — 12 godzin, doba czy 2. dzień — odpowiadają innym zjawiskom (gwałtownemu wzrostowi liczby bakterii, pełnemu pokryciu błonki, pojawieniu się bakterii nitkowatych), a nie zmianie w kierunku flory beztlenowej. Dwa tygodnie to z kolei moment utworzenia dojrzałej wspólnoty bakteryjnej jako takiej, następujący już po ustabilizowaniu się tej zmiany.
+
+PROJEKT:
+encja: moment przesunięcia dominacji bakteryjnej w kierunku flory beztlenowej w rozwoju płytki
+dowód: [10.3] "Dochodzi zatem do zmiany: z dominacji głównie tlenowych i względnie beztlenowych bakterii występujących we wczesnym stadium płytki do dominacji względnie beztlenowych i beztlenowych drobnoustrojów. Zmiana ta następuje po upływie ok. 9 dni."
+A: mutacja=granica, sąsiad czasowy 12 godzin | kotwica=gwałtowny wzrost liczby bakterii po 12 godzinach to realny fakt z materiału | granica=[10.3] "po 12 godzinach następuje gwałtowny wzrost liczby bakterii" — to dotyczy liczebności, nie zmiany w kierunku flory beztlenowej
+B: mutacja=granica, sąsiad czasowy 24 godziny | kotwica=pełne pokrycie błonki bakteriami po dobie to realny fakt z materiału | granica=[10.3] "po upływie doby jest ona całkowicie pokryta bakteriami" — to dotyczy pokrycia powierzchni, nie sukcesji tlenowo-beztlenowej
+C: KLUCZ
+D: mutacja=granica, sąsiad czasowy 2 tygodnie | kotwica=2 tygodnie to realny moment utworzenia dojrzałej płytki z materiału | granica=[10.3] "utworzenie wspólnoty bakteryjnej – dojrzałej płytki (2 tygodnie i dłużej)" — zmiana w kierunku flory beztlenowej zachodzi wcześniej, po ok. 9 dniach
+E: mutacja=granica, sąsiad czasowy 2. dzień | kotwica=pojawienie się bakterii nitkowatych i "kolb kukurydzy" od 2. dnia to realny fakt z materiału | granica=[10.3] "Od 2. dnia postępuje kolonizacja bakterii nitkowatych" — to dotyczy struktury płytki, nie zmiany tlenowo-beztlenowej
+
+---
+
+ID: ZAC10-019
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących mikrośrodowiska i odżywiania bakterii płytki nazębnej:
+
+1) Mikrokolonie bakteryjne w płytce są otoczone ochronną matrycą, zawierającą kanały przepływowe dla środków odżywczych, metabolitów, enzymów i tlenu.
+2) Głównym źródłem pożywienia dla bakterii płytki jest krew z naczyń dziąsłowych, a nie ślina.
+3) Stężenia środków odżywczych zawartych w ślinie są niskie, dlatego flora jamy ustnej normalnie funkcjonuje w warunkach permanentnego niedoboru pokarmowego.
+4) Nagły, okresowy nadmiar pożywienia po posiłku nie stanowi zagrożenia dla bakterii płytki, ponieważ są one w pełni odporne na wysokie stężenia cukru.
+5) Wielkość i skład mikrokolonii bakteryjnych w płytce są jednakowe we wszystkich jej rejonach, niezależnie od lokalnego pH czy stężenia tlenu.
+
+A. żadne z wymienionych
+B. 1, 2, 3 i 5
+C. 2 i 5
+D. 1 i 4
+E. 1 i 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Mikrokolonie bakteryjne płytki są otoczone ochronną matrycą z **kanałami przepływowymi** dla środków odżywczych, metabolitów, enzymów i tlenu, a ponieważ stężenia środków odżywczych w **ślinie** — głównym ich źródle — są niskie, flora jamy ustnej normalnie funkcjonuje w warunkach permanentnego **niedoboru pokarmowego**. Nieprawdą jest, że głównym źródłem pożywienia jest krew z naczyń dziąsłowych — to ślina, mimo niskich stężeń substratów. Fałszywe jest też, że nagły nadmiar pożywienia po posiłku jest bezpieczny — może on wywołać „śmierć przyspieszoną substratem”, a przeżywają go tylko bakterie z odpowiednimi mechanizmami adaptacyjnymi. Nieprawdą jest wreszcie, że mikrokolonie są jednakowe we wszystkich rejonach płytki — różnią się pH, dostępnością środków odżywczych i stężeniem tlenu.
+
+PROJEKT:
+encja: mikrośrodowisko i odżywianie bakterii płytki nazębnej
+dowód: [10.3] "Mikrokolonie są otoczone ochronną matrycą, w której znajdują się kanały przepływowe (dyfuzyjne) dla środków odżywczych, metabolitów, enzymów i tlenu. Głównym ich źródłem pożywienia jest ślina."
+prawda: 1, 3
+fałsz: 2 — [10.3] "Głównym ich źródłem pożywienia jest ślina"; 4 — [10.3] "Cukry szybko wchodzą do komórki bakteryjnej i powodują „śmierć przyspieszoną substratem”. Zatem tylko bakterie z odpowiednimi mechanizmami adaptacyjnymi mogą przeżyć"; 5 — [10.3] "bakterie są uszeregowane w różnej wielkości mikrokolonie, w obrębie których występują odmienne mikrośrodowiska, różniące się pH, dostępnością środków odżywczych i stężeniem tlenu"
+A: mutacja=usunięcie pozycji 1, 3 | kotwica=obie usunięte pozycje są realnie prawdziwe | granica=stwierdzenia 1 i 3 są prawdziwe, więc "żadne z wymienionych" jest błędne
+B: mutacja=dodanie pozycji 2, 5 | kotwica=oba dodatkowe stwierdzenia dotyczą realnych wątków tematycznych | granica=stwierdzenia 2 i 5 są fałszywe co do treści
+C: mutacja=podmiana pozycji 1, 3 na 2, 5 | kotwica=stwierdzenia 2 i 5 brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 2 i 5 są fałszywe, więc ich kombinacja nie może być poprawna
+D: mutacja=podmiana pozycji 3 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo poprawnie przywołuje ryzyko związane z cukrem | granica=[10.3] nagły nadmiar cukru STANOWI zagrożenie, więc stwierdzenie 4 jest fałszywe
+E: KLUCZ
+długości opcji: [3, 3, 2, 2, 2]
+
+---
+
+ID: ZAC10-020
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących transportu cukru do wnętrza komórki bakteryjnej:
+
+1) Transport cukru do wnętrza komórki bakteryjnej zawsze zachodzi zgodnie z gradientem stężenia, czyli drogą dyfuzji biernej.
+2) System PEP–PTS jest jedynym możliwym sposobem transportu cukru u wszystkich bakterii jamy ustnej.
+3) Zasadniczym aktywnym systemem transportowym cukru w bakteriach kwasotwórczych, takich jak Streptococcus, Actinomyces i Lactobacilli, jest system fosfoenolopirogronian–cukrowa fosfotransferaza (PEP–PTS).
+4) Streptococcus mutans nie posiada żadnego alternatywnego, niezwiązanego z systemem PTS, sposobu transportu glukozy do wnętrza komórki.
+5) Aktywny transport cukru wymaga wyższego stężenia cukru wewnątrz komórki bakteryjnej niż na zewnątrz, czyli transportu wbrew gradientowi stężenia.
+
+A. 4 i 5
+B. 1 i 3
+C. 2, 3 i 4
+D. żadne z wymienionych
+E. 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Zasadniczym aktywnym systemem transportowym cukru w bakteriach kwasotwórczych jest system **PEP–PTS**, a aktywny transport wymaga wyższego stężenia cukru **wewnątrz** komórki niż na zewnątrz, czyli działa **wbrew gradientowi stężenia**. Nieprawdą jest, że transport zawsze zachodzi zgodnie z gradientem drogą dyfuzji biernej — to opisuje transport bierny, a nie aktywny. Fałszywe jest też, że PEP–PTS to jedyny możliwy sposób transportu — istnieją alternatywne drogi, np. S. mutans może transportować glukozę dzięki koncentracji i fosforylacji za pomocą ATP, co obala również stwierdzenie o braku takiej alternatywy u tego gatunku.
+
+PROJEKT:
+encja: mechanizmy transportu cukru do komórki bakteryjnej
+dowód: [10.3] "Zasadniczym aktywnym systemem transportowym cukru w bakteriach kwasotwórczych (Streptococcus, Actinomyces, Lactobacilli) jest system fosfoenolopirogronian (PEP)–cukrowa fosfotransferaza (PTS)."
+prawda: 3, 5
+fałsz: 1 — [10.3] "potrzebny jest transport wbrew gradientowi stężenia, co określa się jako aktywny transport"; 2 — [10.3] "Występują również alternatywne sposoby transportu cukru niezwiązane z PTS"; 4 — [10.3] "S. mutans może transportować glukozę dzięki zdolności do jej koncentracji i fosforylacji za pomocą ATP"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie, bo poprawnie przywołuje S. mutans i transport glukozy | granica=[10.3] S. mutans POSIADA alternatywny sposób transportu glukozy, więc stwierdzenie 4 jest fałszywe
+B: mutacja=podmiana pozycji 5 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie, bo poprawnie przywołuje pojęcie gradientu stężenia | granica=[10.3] aktywny transport działa WBREW gradientowi, a nie zgodnie z nim, więc stwierdzenie 1 jest fałszywe
+C: mutacja=dodanie pozycji 2, 4 | kotwica=oba dodatkowe stwierdzenia dotyczą realnych wątków o transporcie cukru | granica=stwierdzenia 2 i 4 są fałszywe co do treści
+D: mutacja=usunięcie pozycji 3, 5 | kotwica=oba usunięte stwierdzenia są realnie prawdziwe | granica=stwierdzenia 3 i 5 są prawdziwe, więc "żadne z wymienionych" jest błędne
+E: KLUCZ
+długości opcji: [2, 2, 3, 0, 2]
+
+---
+
+ID: ZAC10-021
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+U pacjenta z zaniedbaną higieną jamy ustnej płytka nazębna od kilku tygodni nie jest usuwana i osiąga znaczną grubość. Zgodnie z opisanym mechanizmem sukcesji bakteryjnej, w tak dojrzałej, grubej płytce należy się spodziewać dominacji:
+
+A. drobnoustrojów wyłącznie tlenowych, ponieważ grubsza płytka umożliwia lepszy dostęp tlenu do jej głębszych warstw
+B. drobnoustrojów pionierskich, takich jak S. oralis, które utrzymują przewagę niezależnie od wieku i grubości płytki
+C. wyłącznie bakterii Gram-ujemnych, ponieważ to jedyna grupa zdolna do wzrostu przy ograniczonym dostępie tlenu
+D. drobnoustrojów względnie beztlenowych i beztlenowych, ze względu na obniżające się wraz z grubością płytki stężenie tlenu w jej głębszych warstwach
+E. drobnoustrojów wyłącznie kwasotwórczych, niezależnie od dostępności tlenu, ponieważ to zakwaszenie, a nie stężenie tlenu, decyduje o sukcesji bakteryjnej w dojrzałej płytce
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Wraz ze wzrostem grubości płytki obniża się w niej stężenie **tlenu**, co jest odpowiedzialne za sukcesję bakteryjną w kierunku dominacji drobnoustrojów **względnie beztlenowych i beztlenowych**. Odwrotnie niż w opcji z dominacją tlenową — to właśnie gruba, długo niesprzątana płytka ogranicza dostęp tlenu do głębszych warstw, a nie go zwiększa. W dojrzałej płytce nie ma już bakterii pionierskich, takich jak S. oralis — są one zastępowane przez inne gatunki. Nieprawdą jest też ograniczanie sukcesji wyłącznie do bakterii Gram-ujemnych czy wyłącznie kwasotwórczych — mechanizmem opisanym w materiale jest zmiana zależna od stężenia tlenu, obejmująca szerszą grupę drobnoustrojów beztlenowych.
+
+PROJEKT:
+encja: wpływ grubości płytki na sukcesję bakteryjną tlenowo-beztlenową
+dowód: [10.3] "Wraz ze zwiększeniem grubości płytki obniża się stężenie w niej tlenu, co jest odpowiedzialne za sukcesję bakteryjną. Dochodzi zatem do zmiany: z dominacji głównie tlenowych i względnie beztlenowych bakterii (...) do dominacji względnie beztlenowych i beztlenowych drobnoustrojów."
+A: mutacja=kierunek, odwrócenie wpływu grubości na dostęp tlenu | kotwica=dostęp tlenu jest realnym czynnikiem sukcesji opisanym w materiale | granica=[10.3] "wraz ze zwiększeniem grubości płytki obniża się stężenie w niej tlenu" — grubsza płytka OGRANICZA, a nie zwiększa dostęp tlenu
+B: mutacja=kryterium, fałszywe utrzymanie dominacji gatunków pionierskich | kotwica=S. oralis jest realnym gatunkiem pionierskim z materiału | granica=[10.3] "W dojrzałej płytce nie ma już pionierskich bakterii (np. S. oralis) (...) są zastępowane przez inne gatunki"
+C: mutacja=kryterium, fałszywe ograniczenie do bakterii Gram-ujemnych | kotwica=bakterie Gram-ujemne są realnie wymienione w materiale | granica=[10.3] sukcesja dotyczy drobnoustrojów względnie beztlenowych i beztlenowych ogólnie, nie tylko Gram-ujemnych
+E: mutacja=kryterium, fałszywe zastąpienie mechanizmu tlenowego zakwaszeniem | kotwica=zakwaszenie jest realnym, ale odrębnym mechanizmem opisanym gdzie indziej w materiale | granica=[10.3] to stężenie tlenu, nie zakwaszenie, jest opisane jako czynnik odpowiedzialny za tę konkretną sukcesję
+
+---
+
+ID: ZAC10-022
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wartość pH krytycznego, poniżej którego rozpoczyna się rozpuszczanie hydroksyapatytu szkliwa, wynosi:
+
+A. 4,5 — wartość identyczna jak dla fluoroapatytu
+B. 6,0 — wartość identyczna jak dla zębiny
+C. 5,5
+D. 6,7 — wartość identyczna jak dla cementu korzeniowego
+E. 7,0, ponieważ dopiero spadek pH poniżej wartości obojętnej inicjuje rozpuszczanie wszystkich składników mineralnych zęba niezależnie od rodzaju tkanki i jej podatności na demineralizację
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wartość pH krytycznego dla **hydroksyapatytu** wynosi **5,5**. Nie należy jej mylić z wartością dla fluoroapatytu (4,5), zębiny (ok. 6,0) czy cementu (6,7) — każda z tych tkanek ma inny, niższy lub wyższy próg demineralizacji. Nieprawdą jest też, że dopiero pH 7,0 inicjuje rozpuszczanie — to wartość obojętna, znacznie powyżej progu krytycznego jakiejkolwiek z wymienionych tkanek, a próg ten wyraźnie różni się między tkankami, a nie jest dla nich jednakowy.
+
+PROJEKT:
+encja: wartości pH krytycznego dla poszczególnych tkanek zęba
+dowód: [10.3] "Obniżenie pH płytki poniżej „wartości krytycznej” (dla hydroksyapatytu wartość ta wynosi 5,5, dla fluoroapatytu 4,5, dla szkliwa 4,5–5,5, dla zębiny ok. 6,0, dla cementu 6,7) powoduje rozpuszczanie fosforanów wapnia"
+A: mutacja=granica, sąsiad numeryczny 4,5 (wartość fluoroapatytu) | kotwica=4,5 to realna wartość krytyczna z materiału, ale dla innej tkanki | granica=[10.3] "dla hydroksyapatytu wartość ta wynosi 5,5, dla fluoroapatytu 4,5" — to różne progi dla różnych związków
+B: mutacja=granica, sąsiad numeryczny 6,0 (wartość zębiny) | kotwica=6,0 to realna wartość krytyczna z materiału, ale dla innej tkanki | granica=[10.3] "dla zębiny ok. 6,0" — to wyższy próg niż dla hydroksyapatytu (5,5)
+C: KLUCZ
+D: mutacja=granica, sąsiad numeryczny 6,7 (wartość cementu) | kotwica=6,7 to realna wartość krytyczna z materiału, ale dla innej tkanki | granica=[10.3] "dla cementu 6,7" — to najwyższy z wymienionych progów, nie dotyczy hydroksyapatytu
+E: mutacja=fabrykacja, wiarygodnie brzmiące uogólnienie do pH obojętnego (długa pułapka) | kotwica=próg krytyczny jako wartość pH poniżej obojętnego brzmi wiarygodnie | granica=[10.3] progi krytyczne dla poszczególnych tkanek mieszczą się w przedziale 4,5–6,7, wyraźnie poniżej pH 7,0, i różnią się między sobą
+
+---
+
+ID: ZAC10-023
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących początkowej flory bakteryjnej i wczesnej kolonizacji płytki:
+
+1) Streptococcus mutans stanowi jedynie ok. 2% początkowej flory paciorkowców, niezależnie od dowozu sacharozy.
+2) S. sanguinis, S. oralis i S. mitis stanowią łącznie mniej niż połowę początkowej mikroflory błonki nabytej.
+3) Kolonizacja cementu korzeniowego przebiega wolniej niż kolonizacja szkliwa, ze względu na jego bardziej regularną topografię powierzchni.
+4) W pierwszych dniach wzrost płytki wynika przede wszystkim z ciągłej adsorpcji nowych, pojedynczych drobnoustrojów ze śliny, a nie z podziału już przyczepionych komórek.
+5) W dojrzałej płytce nadal dominują pionierskie bakterie, takie jak S. oralis, które zapoczątkowały jej powstawanie.
+
+A. tylko 1
+B. tylko 2
+C. 1, 2 i 4
+D. 3 i 5
+E. tylko 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie, że **Streptococcus mutans** stanowi jedynie ok. **2%** początkowej flory paciorkowców. Nieprawdą jest, że S. sanguinis, S. oralis i S. mitis stanowią mniej niż połowę początkowej mikroflory — stanowią aż 95% paciorkowców i 56% całej mikroflory początkowej. Fałszywe jest też, że kolonizacja cementu jest wolniejsza niż szkliwa z powodu regularnej topografii — przebiega ona szybciej, a jej powierzchnia jest nieregularna. Nieprawdą jest wreszcie, że wzrost płytki w pierwszych dniach wynika głównie z adsorpcji nowych bakterii — to przede wszystkim wynik podziału komórek już przyczepionych, oraz że w dojrzałej płytce nadal dominują bakterie pionierskie — są one zastępowane przez inne gatunki.
+
+PROJEKT:
+encja: skład i dynamika początkowej flory bakteryjnej płytki
+dowód: [10.3] "Jednak udowodniono, że stanowią tylko 2% początkowej flory paciorkowców niezależnie od dowozu sacharozy."
+prawda: 1
+fałsz: 2 — [10.3] "Stanowią one 95% paciorkowców i 56% całej początkowej mikroflory"; 3 — [10.3] "Jednak postępuje szybciej i ze względu na nieregularną topografię powierzchni nie można wyróżnić żadnego schematu"; 4 — [10.3] "W pierwszych dniach wzrost płytki jest przede wszystkim wynikiem podziału komórek, a w mniejszym stopniu ciągłej adsorpcji pojedynczych drobnoustrojów ze śliny"; 5 — [10.3] "W dojrzałej płytce nie ma już pionierskich bakterii (np. S. oralis) (...) są zastępowane przez inne gatunki"
+A: KLUCZ
+B: mutacja=podmiana pozycji 1 na 2 | kotwica=stwierdzenie 2 brzmi wiarygodnie, bo poprawnie przywołuje gatunki pionierskie | granica=[10.3] S. sanguinis, S. oralis i S. mitis stanowią WIĘCEJ niż połowę (56%) mikroflory, więc stwierdzenie 2 jest fałszywe
+C: mutacja=dodanie pozycji 2, 4 | kotwica=oba dodatkowe stwierdzenia brzmią wiarygodnie przez podobieństwo tematyczne | granica=stwierdzenia 2 i 4 są fałszywe co do treści
+D: mutacja=podmiana pozycji 1 na 3, 5 | kotwica=stwierdzenia 3 i 5 brzmią wiarygodnie, bo dotyczą realnych wątków o kolonizacji | granica=stwierdzenia 3 i 5 są fałszywe co do treści
+E: mutacja=podmiana pozycji 1 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo poprawnie przywołuje temat kolonizacji cementu | granica=[10.3] kolonizacja cementu jest szybsza, nie wolniejsza, więc stwierdzenie 3 jest fałszywe
+długości opcji: [1, 1, 3, 2, 1]
+
+---
+
+ID: ZAC10-024
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Pacjent spożywa posiłki rzadko, w dużych odstępach czasowych, przez większość dnia nie dostarczając jamie ustnej węglowodanów z zewnątrz. Zgodnie z opisanym mechanizmem odżywiania bakterii płytki, w tych okresach głównym źródłem substancji odżywczych dla drobnoustrojów płytki pozostaje:
+
+A. resztki pokarmowe zalegające w bruzdach, utrzymujące się tam przez wiele godzin niezależnie od częstości posiłków
+B. wyłącznie płyn dziąsłowy, będący głównym i jedynym źródłem substratów odżywczych dla bakterii płytki między posiłkami
+C. krew z mikrouszkodzeń dziąsła, dostarczająca stężeń środków odżywczych porównywalnych do tych występujących bezpośrednio po posiłku
+D. produkty rozpadu własnych, obumarłych komórek bakteryjnych płytki, które w pełni zastępują zewnętrzne źródła odżywcze w okresach głodzenia
+E. ślina, mimo że zawarte w niej stężenia środków odżywczych, takich jak glukoza czy pirogronian, są niskie
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Nawet w okresach bez spożywania pokarmu głównym źródłem pożywienia dla bakterii płytki pozostaje **ślina**, mimo że zawarte w niej stężenia środków odżywczych — glukozy, pirogronianu i innych — są **niskie**. To właśnie dlatego flora jamy ustnej normalnie funkcjonuje w warunkach permanentnego głodzenia. Resztki pokarmowe, płyn dziąsłowy, krew z mikrouszkodzeń czy produkty rozpadu własnych komórek bakteryjnych nie są opisywane jako główne, stałe źródło odżywcze bakterii płytki między posiłkami — tę rolę pełni właśnie ślina.
+
+PROJEKT:
+encja: główne źródło odżywcze bakterii płytki między posiłkami
+dowód: [10.3] "Głównym ich źródłem pożywienia jest ślina. Jednak stężenia zawartych w niej środków odżywczych są niskie (np. stężenie glukozy wynosi 5–40 µmol, pirogronianu 17–70 µmol"
+A: mutacja=fabrykacja, fałszywe wskazanie resztek pokarmowych jako stałego źródła | kotwica=resztki pokarmowe to realny, choć inny wątek próchnicotwórczy | granica=[10.3] materiał nie opisuje resztek pokarmowych jako głównego źródła odżywczego bakterii płytki między posiłkami
+B: mutacja=kryterium, fałszywe wyłączne wskazanie płynu dziąsłowego | kotwica=płyn dziąsłowy jest wymieniony w materiale w innym kontekście | granica=[10.3] "Głównym ich źródłem pożywienia jest ślina" — nie płyn dziąsłowy
+C: mutacja=fabrykacja, fałszywe porównanie krwi do stężeń poposiłkowych | kotwica=uszkodzenia dziąsła i krwawienie to realne zjawiska kliniczne | granica=[10.3] materiał nie opisuje krwi jako źródła odżywczego bakterii płytki
+D: mutacja=fabrykacja, fałszywe zastąpienie źródeł zewnętrznych rozpadem komórek własnych | kotwica=obumieranie komórek bakteryjnych to realny proces biologiczny | granica=[10.3] głównym źródłem pożywienia pozostaje ślina, nie produkty rozpadu komórek płytki
+E: KLUCZ
+
+---
+
+ID: ZAC10-025
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłowym stwierdzeniem dotyczącym relacji między błonką nabytą a płytką nazębną jest to, że:
+
+A. błonka nabyta i płytka nazębna to dwa określenia tej samej struktury, różniące się jedynie etapem rozwojowym, a nie składem czy pochodzeniem
+B. błonka nabyta powstaje niemal natychmiast po mechanicznym oczyszczeniu powierzchni zęba, jeszcze zanim dojdzie do jej kolonizacji bakteryjnej
+C. głównymi składnikami błonki nabytej są selektywnie adsorbowane składniki śliny — glikoproteiny, fosfoproteiny i lipidy
+D. płytka nazębna powstaje dopiero w wyniku bakteryjnej kolonizacji uprzednio utworzonej błonki nabytej
+E. grubość błonki nabytej jest zróżnicowana w zależności od lokalizacji w jamie ustnej, co wiąże się z indywidualnym składem śliny pacjenta
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Błonka nabyta i płytka nazębna to **dwie odrębne struktury**, różniące się nie tylko etapem rozwojowym, ale i **składem oraz pochodzeniem** — błonka jest bezkomórkowa i abakteryjna, powstająca z selektywnie adsorbowanych **glikoprotein, fosfoprotein i lipidów** śliny, natomiast płytka powstaje dopiero w wyniku jej **bakteryjnej kolonizacji**. Traktowanie ich jako dwóch nazw tej samej struktury jest błędem — to fałszywa tożsamość. Pozostałe stwierdzenia poprawnie opisują mechanizm i zróżnicowanie grubości błonki, zgodnie z materiałem.
+
+PROJEKT:
+encja: relacja między błonką nabytą a płytką nazębną
+dowód: [10.3] "Powstaje ona niemal natychmiast na mechanicznie oczyszczonej powierzchni zębów. (...) Głównymi składowymi błonki są adsorbowane selektywnie składniki śliny – glikoproteiny, fosfoproteiny i lipidy"
+A: KLUCZ (fałszywa tożsamość — błonka i płytka różnią się składem i pochodzeniem, nie tylko etapem)
+B: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis szybkości powstawania błonki | granica=[10.3] "Powstaje ona niemal natychmiast na mechanicznie oczyszczonej powierzchni zębów"
+C: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis składu błonki | granica=[10.3] "Głównymi składowymi błonki są adsorbowane selektywnie składniki śliny – glikoproteiny, fosfoproteiny i lipidy"
+D: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis mechanizmu powstawania płytki | granica=[10.3] "Ulega kolonizacji bakteryjnej, przekształcając się z czasem w płytkę nazębną"
+E: mutacja=brak, stwierdzenie prawdziwe | kotwica=wierny opis zróżnicowania grubości błonki | granica=[10.3] "Grubość błonki na zębach stałych jest zróżnicowana – najgrubsza jest na powierzchni językowej zębów trzonowych żuchwy, a najcieńsza w rejonie przyszyjkowym zębów"
+
+---
+
+ID: ZAC10-026
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych zestawów wartości procentowych poprawnie opisuje udział wybranych bakterii w początkowej mikroflorze błonki nabytej?
+
+A. S. sanguinis, S. oralis i S. mitis stanowią 56% paciorkowców i 95% całej początkowej mikroflory, a S. mutans — ok. 20%
+B. S. sanguinis, S. oralis i S. mitis stanowią 75% paciorkowców i 40% całej początkowej mikroflory, a S. mutans — ok. 2%
+C. S. sanguinis, S. oralis i S. mitis stanowią 95% paciorkowców i 56% całej początkowej mikroflory, a S. mutans — ok. 20%
+D. S. sanguinis, S. oralis i S. mitis stanowią 95% paciorkowców i 56% całej początkowej mikroflory, a S. mutans — tylko ok. 2% początkowej flory paciorkowców
+E. S. sanguinis, S. oralis i S. mitis stanowią 95% paciorkowców i 56% całej początkowej mikroflory, ale udziału S. mutans nie oszacowano dotychczas w żadnych badaniach, ze względu na trudności metodyczne związane z hodowlą tego gatunku w warunkach beztlenowych oraz brak wiarygodnych markerów molekularnych pozwalających na jego identyfikację w mieszanej florze błonki
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Prawidłowy zestaw wartości to: S. sanguinis, S. oralis i S. mitis stanowią **95% paciorkowców** i **56%** całej początkowej mikroflory, natomiast **S. mutans** — tylko ok. **2%** początkowej flory paciorkowców. Pozostałe zestawy albo zamieniają miejscami wartości 95% i 56%, albo podstawiają błędne procenty (75%/40%, 20% zamiast 2%), albo — najbardziej podstępnie — poprawnie podają wartości dla trzech gatunków pionierskich, ale fałszywie twierdzą, że udziału S. mutans nigdy nie oszacowano, podczas gdy materiał podaje dla niego konkretną, dobrze ugruntowaną wartość 2%.
+
+PROJEKT:
+encja: dokładne wartości procentowe udziału bakterii w początkowej mikroflorze błonki
+dowód: [10.3] "Początkowymi jej kolonizatorami są S. sanguinis, S. oralis i S. mitis. Stanowią one 95% paciorkowców i 56% całej początkowej mikroflory. (...) udowodniono, że stanowią tylko 2% początkowej flory paciorkowców"
+A: mutacja=kierunek, zamiana miejscami wartości 95% i 56%, oraz błędna wartość dla S. mutans | kotwica=obie wartości procentowe (56% i 95%) są realne, ale przypisane niewłaściwie | granica=[10.3] "Stanowią one 95% paciorkowców i 56% całej początkowej mikroflory" — kolejność jest odwrotna niż w opcji A
+B: mutacja=granica, sąsiad numeryczny 75%/40% zamiast 95%/56% | kotwica=wartości procentowe w podobnym rzędzie wielkości brzmią wiarygodnie | granica=[10.3] rzeczywiste wartości to 95% i 56%, nie 75% i 40%
+C: mutacja=granica, sąsiad numeryczny 20% zamiast 2% dla S. mutans | kotwica=20% pojawia się w materiale w innym kontekście (korelacja PUW), co brzmi znajomo | granica=[10.3] "stanowią tylko 2% początkowej flory paciorkowców" — to 2%, nie 20%
+D: KLUCZ
+E: mutacja=fabrykacja, wiarygodnie brzmiące zaprzeczenie istnienia oszacowania (długa pułapka) | kotwica=trudności metodyczne z hodowlą bakterii beztlenowych brzmią jak realne ograniczenie badawcze | granica=[10.3] materiał wprost podaje wartość 2% dla S. mutans, więc twierdzenie o braku oszacowania jest fałszywe
+
+---
+
+ID: ZAC10-027
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Zależność między rodzajem kwasów wykrywanych w płytce nazębnej rano przed pierwszym posiłkiem a kwasami wykrywanymi po ekspozycji na cukier polega na tym, że:
+
+A. rano dominuje kwas mlekowy, a po ekspozycji na cukier — kwas mrówkowy
+B. proporcje kwasów są identyczne rano i po ekspozycji na cukier, niezależnie od spożycia węglowodanów
+C. rano w płytce nie wykrywa się żadnych kwasów, a dopiero ekspozycja na cukier inicjuje ich powstawanie
+D. zarówno rano, jak i po ekspozycji na cukier dominuje wyłącznie kwas octowy, niezależnie od rodzaju spożywanego pokarmu
+E. rano dominuje kwas mrówkowy, a po ekspozycji na cukier proporcje kwasów zmieniają się na korzyść zdecydowanej przewagi kwasu mlekowego
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Rano, przed pierwszym posiłkiem, w płytce wykrywa się kwasy mrówkowy, octowy, propionowy, mlekowy i masłowy, z przewagą **mrówkowego**. Po ekspozycji na cukier proporcje kwasów wyraźnie się zmieniają — dochodzi do ogromnej przewagi kwasu **mlekowego**. Odwrócenie tej zależności, zrównanie proporcji, zaprzeczenie obecności jakichkolwiek kwasów rano czy sprowadzenie obu sytuacji wyłącznie do kwasu octowego nie odpowiadają rzeczywistemu, udokumentowanemu przebiegowi zakwaszania płytki.
+
+PROJEKT:
+encja: zmiana proporcji kwasów w płytce po ekspozycji na cukier
+dowód: [10.3] "Zazwyczaj rano, przed pierwszym posiłkiem w płytce wykrywa się kwasy mrówkowy, octowy, propionowy, mlekowy i masłowy, z przewagą mrówkowego, ale ekspozycja na cukier znacznie zmienia proporcje kwasów i dochodzi do ogromnej przewagi kwasu mlekowego."
+A: mutacja=kierunek, odwrócenie dominujących kwasów | kotwica=oba kwasy (mlekowy i mrówkowy) są realnie wymienione w materiale | granica=[10.3] rano dominuje kwas mrówkowy, nie mlekowy — po ekspozycji na cukier jest odwrotnie
+B: mutacja=kryterium, fałszywe zrównanie proporcji | kotwica=oba momenty (rano i po ekspozycji) są realnie opisane w materiale | granica=[10.3] "ekspozycja na cukier znacznie zmienia proporcje kwasów" — proporcje NIE są identyczne
+C: mutacja=kryterium, fałszywe zaprzeczenie obecności kwasów rano | kotwica=brak kwasów rano brzmiałby wiarygodnie jako punkt wyjściowy | granica=[10.3] "rano (...) w płytce wykrywa się kwasy mrówkowy, octowy, propionowy, mlekowy i masłowy" — kwasy są obecne również rano
+D: mutacja=kryterium, fałszywe ograniczenie do wyłącznie kwasu octowego | kotwica=kwas octowy jest realnie wymieniony wśród kwasów płytki | granica=[10.3] materiał wymienia pięć różnych kwasów o zmiennych proporcjach, nie wyłącznie octowy
+E: KLUCZ
+
+---
+
+ID: ZAC10-028
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wewnątrzkomórkowych polisacharydów bakteryjnych:
+
+1) Wewnątrzkomórkowe polisacharydy bakteryjne powstają wyłącznie przy niskich stężeniach cukru w otoczeniu komórki.
+2) Każdy cukier dietetyczny może być substratem do syntezy wewnątrzkomórkowych polisacharydów bez konieczności jakiejkolwiek przemiany metabolicznej.
+3) Przy braku dowozu węglowodanów z diety zapasowe wewnątrzkomórkowe polisacharydy pozostają nienaruszone i nie są wykorzystywane przez bakterie jako źródło energii.
+4) Wewnątrzkomórkowe polisacharydy bakteryjne mają strukturę zbliżoną do celulozy roślinnej.
+5) Związki te mają strukturę podobną do glikogenu i powstają w obecności wysokich stężeń cukru.
+
+A. tylko 5
+B. 3 i 5
+C. tylko 4
+D. 1, 2, 4 i 5
+E. tylko 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie, że wewnątrzkomórkowe polisacharydy bakteryjne mają strukturę podobną do **glikogenu** i powstają w obecności **wysokich** stężeń cukru — a nie niskich, jak błędnie podaje pierwsze stwierdzenie. Nieprawdą jest też, że każdy cukier może być substratem bez żadnej przemiany metabolicznej — wymagana jest wcześniejsza przemiana do glukozo-6-fosforanu. Fałszywe jest twierdzenie o strukturze zbliżonej do celulozy — struktura ta przypomina glikogen, nie celulozę. Nieprawdą jest wreszcie, że przy braku węglowodanów z diety polisacharydy zapasowe pozostają nienaruszone — są one przekształcane i metabolizowane, dostarczając bakteriom energii.
+
+PROJEKT:
+encja: właściwości i rola wewnątrzkomórkowych polisacharydów bakteryjnych
+dowód: [10.3] "Związki te mają strukturę podobną do glikogenu i powstają w obecności wysokich stężeń cukru."
+prawda: 5
+fałsz: 1 — [10.3] "powstają w obecności wysokich stężeń cukru"; 2 — [10.3] "Każdy cukier może być dla nich substratem pod warunkiem przemiany do glukozo-6-fosforanu"; 3 — [10.3] "Przy braku dowozu węglowodanów z diety zapasowe wewnątrzkomórkowe polisacharydy są przekształcane do glukozo-1-fosforanu, a następnie do glukozo-6-fosforanu i metabolizowane w cyklu glikolitycznym do pirogronianu, dostarczając energii"; 4 — [10.3] "Związki te mają strukturę podobną do glikogenu"
+A: KLUCZ
+B: mutacja=dodanie pozycji 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo poprawnie przywołuje temat zapasów przy braku węglowodanów | granica=[10.3] polisacharydy zapasowe SĄ metabolizowane przy braku węglowodanów, więc stwierdzenie 3 jest fałszywe
+C: mutacja=podmiana pozycji 5 na 4 | kotwica=stwierdzenie 4 brzmi wiarygodnie przez skojarzenie z inną substancją roślinną | granica=[10.3] struktura przypomina glikogen, nie celulozę, więc stwierdzenie 4 jest fałszywe
+D: mutacja=dodanie pozycji 1, 2, 4 | kotwica=wszystkie trzy dodatkowe stwierdzenia dotyczą tego samego wątku tematycznego | granica=stwierdzenia 1, 2 i 4 są fałszywe co do treści
+E: mutacja=podmiana pozycji 5 na 3 | kotwica=stwierdzenie 3 brzmi wiarygodnie, bo dotyczy tego samego mechanizmu zapasowego | granica=stwierdzenie 3 jest fałszywe, w przeciwieństwie do prawdziwego stwierdzenia 5
+długości opcji: [1, 2, 1, 3, 1]
+
+---
+
+ID: ZAC10-029
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłowe przyporządkowanie zewnątrzkomórkowego polisacharydu wytwarzanego z sacharozy do bakterii, która go syntetyzuje:
+
+A. S. mutans i S. sanguis wytwarzają z fruktozy rozgałęzione glukany, natomiast z glukozy — fruktan (lewan)
+B. wyłącznie S. mutans wytwarza zarówno glukany, jak i fruktan, podczas gdy S. sanguis, S. salivarius i Actinomyces viscosus nie uczestniczą w syntezie żadnych zewnątrzkomórkowych polisacharydów z sacharozy
+C. S. mutans i S. sanguis wytwarzają z sacharozy rozgałęzione glukany — rozpuszczalne dekstrany i nierozpuszczalne mutany, a S. mutans, S. salivarius i Actinomyces viscosus wytwarzają z fruktozy rozpuszczalny fruktan (lewan)
+D. glukany i fruktan są wytwarzane wyłącznie z laktozy, niezależnie od gatunku bakterii, ponieważ to jedyny dwucukier zdolny do polimeryzacji w warunkach panujących w płytce
+E. S. mutans i S. sanguis wytwarzają nierozpuszczalne dekstrany i rozpuszczalne mutany, a S. mutans, S. salivarius i Actinomyces viscosus wytwarzają z glukozy rozpuszczalny fruktan (lewan)
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**S. mutans i S. sanguis** wytwarzają z sacharozy rozgałęzione **glukany** — rozpuszczalne dekstrany i nierozpuszczalne mutany — a **S. mutans, S. salivarius i Actinomyces viscosus** wytwarzają z **fruktozy** rozpuszczalny fruktan (lewan). Zamiana cukrów miejscami (fruktoza zamiast sacharozy jako substrat dla glukanów), zamiana rozpuszczalności dekstranów i mutanów, czy fałszywe ograniczenie syntezy wyłącznie do S. mutans lub wyłącznie do laktozy nie odpowiadają rzeczywistemu mechanizmowi opisanemu w materiale.
+
+PROJEKT:
+encja: przyporządkowanie zewnątrzkomórkowych polisacharydów sacharozowych do bakterii je syntetyzujących
+dowód: [10.3] "Niektóre bakterie, takie jak S. mutans i S. sanguis, wytwarzają także polisacharydy z sacharozy. Energia uwalniana z rozkładu sacharozy (na glukozę i fruktozę) wykorzystywana jest do polimeryzacji glukozy w rozgałęzione glukany (rozpuszczalne dekstrany i nierozpuszczalne mutany). Bakterie S. mutans, S. salivarius i Actinomyces viscosus wytwarzają z fruktozy rozpuszczalny zewnątrzkomórkowy polisacharyd fruktan (lewan)."
+A: mutacja=kierunek, zamiana cukrów substratowych dla glukanów i fruktanu | kotwica=fruktoza i glukoza są realnymi produktami rozkładu sacharozy | granica=[10.3] "polimeryzacji glukozy w rozgałęzione glukany" — to glukoza, nie fruktoza, jest substratem dla glukanów
+B: mutacja=kryterium, fałszywe ograniczenie syntezy wyłącznie do S. mutans | kotwica=S. mutans jest realnie wymieniony jako jeden z producentów | granica=[10.3] "S. mutans i S. sanguis" oraz "S. mutans, S. salivarius i Actinomyces viscosus" — kilka gatunków uczestniczy w syntezie, nie tylko S. mutans
+C: KLUCZ
+D: mutacja=fabrykacja, fałszywe podstawienie laktozy jako jedynego substratu | kotwica=laktoza jest realnym dwucukrem wymienionym w materiale w innym kontekście | granica=[10.3] substratem dla glukanów i fruktanu jest sacharoza (rozkładana na glukozę i fruktozę), nie laktoza
+E: mutacja=kierunek, zamiana rozpuszczalności dekstranów i mutanów oraz cukru substratowego dla fruktanu | kotwica=dekstrany, mutany i fruktan są realnymi związkami z materiału | granica=[10.3] "rozpuszczalne dekstrany i nierozpuszczalne mutany" — to dekstrany są rozpuszczalne, a mutany nierozpuszczalne, nie odwrotnie
+
+---
+
+ID: ZAC10-030
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących właściwości bakterii próchnicotwórczych:
+
+1) Są kwasotwórcze i obniżają pH poniżej 5,5, odwapniając szkliwo.
+2) Przeżywają i wytwarzają kwasy przy niskim pH środowiska.
+3) Ulegają adhezji do gładkich powierzchni zęba.
+4) Wytwarzają nierozpuszczalne polisacharydy.
+5) Streptococcus mutans potrafi żyć w środowisku o pH nawet 4,2.
+
+A. 2, 4 i 5
+B. wszystkie wymienione
+C. 1, 3, 4 i 5
+D. 2, 3, 4 i 5
+E. 1 i 3
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wszystkie pięć stwierdzeń jest prawdziwych: bakterie próchnicotwórcze są **kwasotwórcze** i obniżają pH poniżej **5,5**, odwapniając szkliwo, **przeżywają i wytwarzają kwasy** przy niskim pH, **ulegają adhezji** do gładkich powierzchni zęba oraz **wytwarzają nierozpuszczalne polisacharydy**, a Streptococcus mutans wyróżnia się zdolnością do przeżycia nawet w środowisku o pH **4,2**. Każda z opcji pomijających którekolwiek z tych stwierdzeń zaniża prawidłowy wynik, ponieważ wszystkie pięć cech jest udokumentowane jako prawdziwe.
+
+PROJEKT:
+encja: właściwości bakterii próchnicotwórczych
+dowód: [10.3] "Właściwości bakterii próchnicotwórczych: są kwasotwórcze, obniżają pH poniżej 5,5, odwapniając szkliwo, przeżywają i wytwarzają kwasy przy niskim pH środowiska, ulegają adhezji do gładkich powierzchni zęba, wytwarzają nierozpuszczalne polisacharydy."
+prawda: 1, 2, 3, 4, 5
+A: mutacja=usunięcie pozycji 1, 3 | kotwica=pozostałe trzy stwierdzenia są realnie prawdziwe | granica=stwierdzenia 1 i 3 są również prawdziwe, więc ich pominięcie zaniża wynik
+B: KLUCZ
+C: mutacja=usunięcie pozycji 2 | kotwica=pozostałe cztery stwierdzenia są realnie prawdziwe | granica=stwierdzenie 2 jest również prawdziwe, więc jego pominięcie zaniża wynik
+D: mutacja=usunięcie pozycji 1 | kotwica=pozostałe cztery stwierdzenia są realnie prawdziwe | granica=stwierdzenie 1 jest również prawdziwe, więc jego pominięcie zaniża wynik
+E: mutacja=usunięcie pozycji 2, 4, 5 | kotwica=stwierdzenia 1 i 3 same w sobie są prawdziwe | granica=stwierdzenia 2, 4 i 5 są również prawdziwe, więc ich pominięcie mocno zaniża wynik
+długości opcji: [2, 3, 4, 4, 5]
+
+---
+
+ID: ZAC10-031
+TEMAT: ZAC-10
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż prawidłową wartość pH, przy której Streptococcus mutans zachowuje zdolność do przeżycia i wytwarzania kwasów:
+
+A. 5,5
+B. 4,2
+C. 6,0
+D. 6,8
+E. 3,0
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Streptococcus mutans jest bakterią wyjątkowo kwasoodporną — zachowuje zdolność do przeżycia i wytwarzania kwasów nawet w środowisku o pH tak niskim jak **4,2**. Wartości 5,5, 6,0 czy 6,8 odpowiadają warunkom znacznie mniej kwaśnym, w których większość bakterii jamy ustnej radzi sobie bez trudu, więc nie oddają wyjątkowej kwasoodporności tego gatunku. Wartość 3,0 jest z kolei niższa niż jakakolwiek podana w materiale w odniesieniu do przeżywalności S. mutans.
+
+PROJEKT:
+encja: graniczna wartość pH przeżywalności Streptococcus mutans
+dowód: [10.3] "Kariogenne właściwości bakterii S. mutans: rozkładają cukry do kwasów (zwłaszcza kwasu mlekowego), mogą żyć w niskim pH (4,2)"
+A: mutacja=granica, sąsiad numeryczny 5,5 | kotwica=5,5 to realna wartość krytyczna wymieniona w materiale, ale w innym kontekście (próg dla hydroksyapatytu) | granica=[10.3] "mogą żyć w niskim pH (4,2)" — to wartość niższa niż 5,5
+C: mutacja=granica, sąsiad numeryczny 6,0 | kotwica=6,0 to realna wartość z materiału (próg dla zębiny), ale w innym kontekście | granica=[10.3] "mogą żyć w niskim pH (4,2)" — to wartość znacznie niższa niż 6,0
+D: mutacja=granica, sąsiad numeryczny 6,8 | kotwica=wartość zbliżona do neutralnego pH śliny brzmi wiarygodnie jako "typowa" | granica=[10.3] "mogą żyć w niskim pH (4,2)" — to wartość znacznie niższa niż 6,8
+B: KLUCZ
+E: mutacja=granica, sąsiad numeryczny 3,0 (poniżej realnej wartości) | kotwica=bardzo niska wartość brzmi wiarygodnie jako "ekstremalna kwasoodporność" | granica=[10.3] materiał podaje wartość 4,2, nie 3,0, jako graniczne pH przeżywalności S. mutans
+
+---
+
+ID: ZAC10-032
+TEMAT: ZAC-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących mechanizmów ochrony bakterii przed toksycznym nadmiarem cukru dietetycznego:
+
+1) Streptokoki chronią się przed toksycznym nadmiarem cukru głównie przez natychmiastowe wydalanie jego nadmiaru poza komórkę.
+2) Regulują szybkość glikolizy.
+3) Przemieniają pirogronian do produktów pośrednich.
+4) Syntetyzują wewnątrzkomórkowe polisacharydy.
+5) Hamują transport cukru drogą systemu PEP–PTS przez tworzenie zależnego od ATP niespecyficznego białka transportowego (Hpr).
+
+A. 2, 3 i 5
+B. 1, 2, 4 i 5
+C. tylko 1
+D. 2, 3, 4 i 5
+E. 1, 2, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Drobnoustroje, głównie streptokoki, chronią się przed toksycznym nadmiarem cukru przez cztery mechanizmy: **regulację szybkości glikolizy**, **przemianę pirogronianu** do produktów pośrednich, **syntezę wewnątrzkomórkowych polisacharydów** oraz **hamowanie transportu cukru** drogą systemu PEP–PTS przez tworzenie zależnego od ATP niespecyficznego białka transportowego (Hpr). Nieprawdą jest natomiast, że głównym mechanizmem ochronnym jest natychmiastowe wydalanie nadmiaru cukru poza komórkę — taki mechanizm nie jest opisany, a opisane cztery mechanizmy działają wewnątrz komórki, nie przez usuwanie substratu.
+
+PROJEKT:
+encja: mechanizmy ochrony bakterii przed toksycznym nadmiarem cukru dietetycznego
+dowód: [10.3] "Drobnoustroje, głównie streptokoki, chronią się przed tym przez: 1) regulację szybkości glikolizy, 2) przemianę pirogronianu do produktów pośrednich, 3) syntezę wewnątrzkomórkowych polisacharydów i 4) hamowanie transportu cukru drogą systemu PEP–PTS przez tworzenie zależnego od ATP niespecyficznego białka transportowego (Hpr)."
+prawda: 2, 3, 4, 5
+fałsz: 1 — [10.3] "Drobnoustroje, głównie streptokoki, chronią się przed tym przez: 1) regulację szybkości glikolizy, 2) przemianę pirogronianu do produktów pośrednich, 3) syntezę wewnątrzkomórkowych polisacharydów i 4) hamowanie transportu cukru" — wydalanie nadmiaru cukru poza komórkę nie jest wymienione
+A: mutacja=usunięcie pozycji 4 | kotwica=pozostałe trzy mechanizmy są realnie prawdziwe | granica=stwierdzenie 4 (synteza wewnątrzkomórkowych polisacharydów) jest również prawdziwe, więc jego pominięcie zaniża wynik
+B: mutacja=podmiana pozycji 3 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie jako intuicyjny mechanizm obronny | granica=[10.3] wydalanie cukru poza komórkę nie jest jednym z czterech wymienionych mechanizmów
+C: mutacja=podmiana pozycji 2, 3, 4, 5 na 1 | kotwica=stwierdzenie 1 brzmi jak prosty, intuicyjny mechanizm ochronny | granica=stwierdzenie 1 jest fałszywe, a cztery prawdziwe mechanizmy zostały pominięte
+D: KLUCZ
+E: mutacja=podmiana pozycji 4 na 1 | kotwica=stwierdzenie 1 brzmi wiarygodnie obok trzech prawdziwych mechanizmów | granica=stwierdzenie 4 (nie 1) jest czwartym prawdziwym mechanizmem z listy
+długości opcji: [3, 4, 1, 4, 4]
+
+---
+
+ID: ZAC10-033
+TEMAT: ZAC-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Pacjent często podjada słodycze między posiłkami, utrzymując w jamie ustnej wysokie i częste stężenia sacharozy. Zgodnie z opisanym mechanizmem, taki sposób odżywiania sprzyja rozwojowi próchnicy przede wszystkim przez:
+
+A. częstą indukcję syntezy zewnątrzkomórkowych i wewnątrzkomórkowych polisacharydów bakteryjnych oraz utrzymywanie niskiego pH płytki wskutek powtarzającej się produkcji kwasów
+B. wyłącznie mechaniczne ścieranie szkliwa przez twarde cząstki słodyczy, niezależnie od aktywności metabolicznej bakterii płytki
+C. zmniejszenie liczebności bakterii kwasoodpornych, które przy częstym dowozie cukru ustępują miejsca florze wrażliwej na niskie pH
+D. wyłącznie zwiększone wydzielanie śliny stymulowanej, które w tym przypadku przyspiesza demineralizację szkliwa zamiast jej zapobiegać
+E. całkowite zahamowanie aktywnego transportu cukru do wnętrza komórek bakteryjnych, co zgodnie z mechanizmem katabolicznej represji trwale unieczynnia większość enzymów glikolitycznych niezbędnych do dalszego metabolizowania jakichkolwiek węglowodanów przez bakterie płytki
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Częste, wysokie stężenia sacharozy sprzyjają **częstej indukcji syntezy polisacharydów** — zarówno zewnątrzkomórkowych, jak i zapasowych wewnątrzkomórkowych — oraz utrzymywaniu **niskiego pH** płytki wskutek powtarzającej się produkcji kwasów przez bakterie kwasotwórcze i kwasoodporne. Nie chodzi tu o mechaniczne ścieranie szkliwa ani o zwiększone wydzielanie śliny — te mechanizmy nie są opisywane jako główny efekt częstego spożycia cukru. Nieprawdą jest też, że częsty dowóz cukru zmniejsza liczebność bakterii kwasoodpornych — wręcz przeciwnie, przy wysokim i ciągłym dowozie cukrów dominują właśnie kwasoodporne Lactobacillus i S. mutans. Fałszywe jest wreszcie twierdzenie o całkowitym i trwałym zahamowaniu transportu cukru — częsty dowóz sacharozy sprzyja aktywności metabolicznej bakterii, a nie jej trwałemu zablokowaniu.
+
+PROJEKT:
+encja: wpływ częstego spożywania sacharozy na aktywność metaboliczną bakterii płytki
+dowód: [10.3] "przy częstym spożywaniu dietetycznych węglowodanów zmienia się aktywność metaboliczna bakterii. Rozkład cukrów generuje powstanie kwasowych produktów końcowych, zakwaszając środowisko płytki."
+A: KLUCZ
+B: mutacja=fabrykacja, fałszywy mechanizm mechanicznego ścierania | kotwica=twarde słodycze i kontakt z zębami to realny element diety | granica=[10.3] materiał opisuje mechanizm biochemiczny (metabolizm bakteryjny), nie mechaniczne ścieranie szkliwa
+C: mutacja=kierunek, odwrócenie wpływu częstego cukru na bakterie kwasoodporne | kotwica=bakterie kwasoodporne są realnie opisane w materiale | granica=[10.3] "przy wysokim i ciągłym dowozie cukrów do jamy ustnej dominują kwasoodporne bakterie Lactobacillus i Streptococcus mutans" — częsty cukier ZWIĘKSZA, nie zmniejsza ich liczebność
+D: mutacja=fabrykacja, fałszywe przypisanie głównego efektu wydzielaniu śliny | kotwica=wydzielanie śliny jest realnym czynnikiem modyfikującym próchnicę opisanym w innych częściach materiału | granica=[10.3] opisany mechanizm dotyczy metabolizmu bakteryjnego cukru, nie wydzielania śliny
+E: mutacja=fabrykacja, wiarygodnie brzmiący, ale odwrócony mechanizm katabolicznej represji (długa pułapka) | kotwica=kataboliczna represja to realne pojęcie z materiału | granica=[10.3] kataboliczna represja dotyczy hamowania enzymów dla INNYCH cukrów przez glukozę, nie trwałego unieczynnienia całego metabolizmu węglowodanowego bakterii
+
+---

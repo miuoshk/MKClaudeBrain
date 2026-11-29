@@ -1,0 +1,645 @@
+ID: ORTO-006
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do struktur powstających z chrząstki Meckela nie należy:
+
+A. młoteczek
+B. kowadełko
+C. kolec dolny kości klinowej
+D. wyrostek rylcowaty wraz z więzadłem rylcowo-gnykowym
+E. kostna część okolicy bródki
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**Chrząstka Meckela** wyodrębnia się z pierwszego łuku skrzelowego między 41. a 45. dniem i stanowi szynę kierunkową dla kostnienia żuchwy, choć sama wnosi niewiele do jej budowy kostnej. Powstają z niej kostne części okolicy bródki, młoteczek, kowadełko, kolec dolny kości klinowej oraz więzadło klinowo-żuchwowe. Wyrostek rylcowaty i więzadło rylcowo-gnykowe wywodzą się natomiast z **drugiego łuku**, razem z kością gnykową i strzemiączkiem → kuszą sąsiedztwem topograficznym, ale należą do innego pnia rozwojowego. Główna część chrząstki Meckela zanika przed 24. tygodniem życia płodowego.
+
+PROJEKT:
+encja: pochodne chrząstki Meckela
+dowód: [s.7] "Z tej chrząstki powstają: kostne części okolicy bródki, młoteczek, kowadełko, kolec dolny kości klinowej, więzadło wewnętrzne"
+A: mutacja=przynależność do zbioru | kotwica=kosteczka słuchowa, faktyczna pochodna | granica=wymieniona wprost w źródle
+B: mutacja=przynależność do zbioru | kotwica=kosteczka słuchowa, faktyczna pochodna | granica=wymieniona wprost w źródle
+C: mutacja=przynależność do zbioru | kotwica=struktura odległa topograficznie, budzi wątpliwość | granica=jednak wymieniona wprost w źródle
+D: KLUCZ
+E: mutacja=przynależność do zbioru | kotwica=bródka kojarzy się z żuchwą wtórną | granica=kostne części bródki wymienione wprost
+
+---
+
+ID: ORTO-007
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących rozwoju stawu skroniowo-żuchwowego:
+
+1) dołek stawowy i krążek stawowy tworzą się w 7. tygodniu
+2) torebka stawowa powstaje między 9. a 11. tygodniem
+3) wyrostek kłykciowy pojawia się jako pierwszy element stawu, przed dołkiem stawowym
+4) górne i dolne piętro stawu wykształcają się między 10. a 12. tygodniem
+5) kostnienie obszaru stawu poprzedza różnicowanie chrząstki wtórnej na wyrostku kłykciowym
+
+A. 1, 2 i 3
+B. 1, 3 i 5
+C. 2, 3 i 4
+D. 3, 4 i 5
+E. 1, 2 i 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Rozwój stawu rozpoczyna się w 5. tygodniu od mięśnia skrzydłowego bocznego, następnie w 7. tygodniu tworzą się **dołek i krążek stawowy**, między 9. a 11. tygodniem **torebka**, a między 10. a 12. **oba piętra stawu**. Wyrostek kłykciowy pojawia się między 10. a 11. tygodniem, czyli **po** dołku stawowym — odwrócenie tej kolejności jest najczęstszym błędem, bo kłykieć intuicyjnie uchodzi za element pierwotny. Kostnienie obszaru stawu przebiega **równolegle** z różnicowaniem chrząstki wtórnej na wyrostku kłykciowym i kości skroniowej, a nie przed nim. Warto zapamiętać ciąg: mięsień → dołek i krążek → torebka → kłykieć → piętra stawu.
+
+PROJEKT:
+encja: chronologia rozwoju stawu skroniowo-żuchwowego
+dowód: [s.8] "Dołek stawowy i krążek stawowy tworzą się w 7. tygodniu, między 9. a 11. tygodniem tworzy się torebka stawowa, a między 10. a 11. – wyrostek kłykciowy"
+A: mutacja=podmiana pozycji 4 na 3 | kotwica=dwie prawdziwe pozycje czasowe | granica=kłykieć powstaje po dołku stawowym
+B: mutacja=podmiana dwóch pozycji | kotwica=zachowuje najwcześniejszą prawdziwą datę | granica=kolejność i relacja kostnienia odwrócone
+C: mutacja=podmiana pozycji 1 na 3 | kotwica=zawiera dwie prawdziwe daty późniejsze | granica=kłykieć nie jest elementem pierwszym
+D: mutacja=zestaw wyłącznie z pozycji późnych | kotwica=zawiera prawdziwą datę pięter stawu | granica=dwie pozostałe pozycje odwracają kolejność
+E: KLUCZ
+
+---
+
+ID: ORTO-008
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena relacji między szczęką a żuchwą w okresie zarodkowym i płodowym jest prawidłowa?
+
+A. retrogenia embrionalna występuje do 6. tygodnia, następnie pojawia się progenia embrionalna
+B. progenia embrionalna poprzedza retrogenię embrionalną i utrzymuje się do porodu
+C. relacja szczęk pozostaje niezmieniona przez cały okres zarodkowy i płodowy
+D. retrogenia embrionalna utrzymuje się aż do momentu porodu bez fazy pośredniej
+E. progenia embrionalna wynika z zahamowania wzrostu szczęki po wykształceniu podniebienia
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wzajemne położenie szczęk zmienia się dwukrotnie. Do 6. tygodnia utrzymuje się **retrogenia embrionalna**; po wykształceniu podniebienia wtórnego długość żuchwy **podwaja się** i powstaje **progenia embrionalna**. Następnie dochodzi do nasilonego wzrostu szczęki i dziecko rodzi się z fizjologicznym **tyłożuchwiem** — sekwencja jest więc trójfazowa, a nie jednokierunkowa. Wariant odwracający kolejność faz kusi, bo obie nazwy w nim występują, ale myli punkt wyjścia z punktem pośrednim. Wariant tłumaczący progenię zahamowaniem wzrostu szczęki wskazuje właściwy moment, lecz błędny mechanizm — decyduje **przyrost żuchwy**, nie zatrzymanie szczęki.
+
+PROJEKT:
+encja: sekwencja relacji szczęka–żuchwa w rozwoju przedurodzeniowym
+dowód: [s.8] "Retrogenia embrionalna występuje do 6. tygodnia, po wykształceniu się podniebienia wtórnego długość żuchwy podwaja się i powstaje progenia embrionalna"
+A: KLUCZ
+B: mutacja=kolejność faz | kotwica=obie prawdziwe nazwy w jednym zdaniu | granica=retrogenia jest pierwsza, a poród następuje w tyłożuchwiu
+C: mutacja=istnienie zmiany | kotwica=stabilność brzmi jak norma rozwojowa | granica=źródło opisuje dwie zmiany relacji
+D: mutacja=liczba faz | kotwica=poród rzeczywiście następuje w tyłożuchwiu | granica=pomija fazę progenii embrionalnej
+E: mutacja=mechanizm | kotwica=trafnie wskazuje moment po wykształceniu podniebienia | granica=decyduje podwojenie długości żuchwy
+
+---
+
+ID: ORTO-009
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena zależności między wiekiem metrykalnym a wiekiem biologicznym jest prawidłowa?
+
+A. u dzieci o podobnym poziomie rozwoju wiek metrykalny może się wyraźnie różnić
+B. wiek metrykalny i wiek kostny są pojęciami tożsamymi, różnią się jedynie metodą pomiaru
+C. wiek zębowy jest składową wieku metrykalnego, a nie biologicznego
+D. wiek biologiczny określa czas od urodzenia do momentu badania danej osoby
+E. wiek kostny pokrywa się z metrykalnym, jeżeli dziecko rozwija się prawidłowo i jest odpowiednio odżywione, a jego pozycja centylowa pozostaje stabilna
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wiek metrykalny daje jedynie ogólną orientację; istotniejszy jest **wiek biologiczny**, na który składają się wiek kostny, wiek zębowy i rozwój psychosomatyczny. Między dziećmi o zbliżonym stopniu rozwoju **wyraźne różnice wieku chronologicznego są regułą**, i to właśnie uzasadnia ocenę dojrzałości szkieletowej przed planowaniem leczenia. Definicja czasu od urodzenia do badania opisuje wiek **chronologiczny**, nie biologiczny → podmiana obu pojęć jest najczęstszym błędem. Rozbudowany wariant o stabilnej pozycji centylowej brzmi wiarygodnie i zawiera prawdziwe elementy, ale sugeruje zbieżność obu wieków, podczas gdy właśnie ich **rozbieżność** jest przesłanką do wyznaczania wieku kostnego.
+
+PROJEKT:
+encja: relacja wieku metrykalnego i biologicznego
+dowód: [s.24] "Między dziećmi, które osiągnęły podobny poziom rozwoju, bywają wyraźne różnice w wieku chronologicznym"
+A: KLUCZ
+B: mutacja=tożsamość pojęć | kotwica=oba wieki podaje się w latach | granica=wiek kostny jest składową biologicznego
+C: mutacja=przynależność | kotwica=wiek zębowy rzeczywiście odnosi się do lat | granica=to składowa wieku biologicznego
+D: mutacja=definicja | kotwica=poprawna definicja, ale innego pojęcia | granica=opisuje wiek chronologiczny
+E: mutacja=kierunek zależności | kotwica=prawdziwe elementy o odżywieniu i siatkach centylowych | granica=rozbieżność wieków jest regułą, nie wyjątkiem
+
+---
+
+ID: ORTO-010
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena kierunku przebudowy kostnej szczęki po urodzeniu jest prawidłowa?
+
+A. apozycja zachodzi w dolnej części przedniej powierzchni kości przysiecznej, resorpcja w górnej
+B. apozycja i resorpcja zachodzą jednocześnie na tej samej powierzchni kości przysiecznej
+C. na przedniej powierzchni kości przysiecznej zachodzi wyłącznie apozycja na całej wysokości, dzięki czemu szczęka przemieszcza się do przodu i ku dołowi wraz z całym kompleksem nosowo-szczękowym
+D. przebudowa kości przysiecznej nie wpływa na kierunek rotacji szczęki
+E. apozycja zachodzi w górnej części przedniej powierzchni kości przysiecznej, resorpcja w dolnej
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Na przedniej powierzchni **kości przysiecznej** apozycja zachodzi w części **górnej**, a resorpcja w **dolnej**. Skutkiem tej pary przeciwstawnych procesów jest przemieszczanie się szczęki do dołu i do tyłu, opisywane jako umiarkowana **rotacja w kierunku przeciwnym do ruchu wskazówek zegara**. Wariant odwracający lokalizację obu procesów jest najsilniejszą pułapką, bo zachowuje poprawny mechanizm i zmienia jedynie piętro → daje rotację w przeciwną stronę. Warto pamiętać, że apozycja i resorpcja zawsze przebiegają na **przeciwległych** powierzchniach kości; równoczesność na tej samej powierzchni znosiłaby efekt przebudowy.
+
+PROJEKT:
+encja: apozycja i resorpcja na kości przysiecznej
+dowód: [s.15] "Na przedniej powierzchni kości przysiecznej, w jej górnej części, odbywa się apozycja, w dolnej części resorpcja"
+A: mutacja=lokalizacja | kotwica=zachowuje prawidłowy mechanizm, zmienia tylko piętro | granica=apozycja jest w części górnej
+B: mutacja=umiejscowienie procesów | kotwica=oba procesy faktycznie zachodzą równolegle w czasie | granica=przebiegają na przeciwległych powierzchniach
+C: mutacja=obecność resorpcji | kotwica=kompleks nosowo-szczękowy rzeczywiście przemieszcza się do przodu i w dół | granica=pomija resorpcję, bez której nie ma rotacji
+D: mutacja=istnienie zależności | kotwica=rotacja bywa wiązana z podstawą czaszki | granica=to właśnie ta przebudowa określa rotację
+E: KLUCZ
+
+---
+
+ID: ORTO-011
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących typów kostnienia w obrębie czaszki:
+
+1) sklepienie czaszki powstaje na drodze kostnienia łącznotkankowego
+2) kości podstawy czaszki powstają na podłożu chrzęstnym
+3) w kostnieniu ochrzęstnym komórki mezenchymalne ochrzęstnej różnicują się w osteoblasty
+4) kostnienie chrząstki stawowej określa się jako kostnienie pierwotne
+5) kostnienie łącznotkankowe wymaga uprzedniego wytworzenia modelu chrzęstnego
+
+A. 1, 2 i 3
+B. 1, 3 i 5
+C. 2, 3 i 4
+D. 1, 2 i 4
+E. 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Sklepienie czaszki kostnieje **łącznotkankowo**, bez prekursorów chrzęstnych, natomiast kości podstawy — potyliczna, klinowa i część skalista skroniowej — powstają **na podłożu chrzęstnym**. W kostnieniu ochrzęstnym komórki mezenchymalne ochrzęstnej różnicują się w osteoblasty, które otaczają trzon w postaci mankietu. Kostnienie chrząstek nasadowych jest **pierwotne**, a chrząstki stawowej **wtórne** — ta para bywa mylona, bo obie dotyczą chrząstki. Brak modelu chrzęstnego jest cechą definiującą kostnienie łącznotkankowe → wymaganie takiego modelu byłoby wewnętrzną sprzecznością.
+
+PROJEKT:
+encja: typy kostnienia w rozwoju czaszki
+dowód: [s.12] "Kostnienie chrząstek nasadowych, określane jako pierwotne (...) W przeciwieństwie do tego kostnienie chrząstki stawowej (kostnienie wtórne)"
+A: KLUCZ
+B: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=łącznotkankowe nie wymaga modelu chrzęstnego
+C: mutacja=podmiana pozycji 1 na 4 | kotwica=zawiera dwie prawdziwe pozycje | granica=chrząstka stawowa to kostnienie wtórne
+D: mutacja=podmiana pozycji 3 na 4 | kotwica=dwie prawdziwe pozycje o sklepieniu i podstawie | granica=chrząstka stawowa to kostnienie wtórne
+E: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwy opis kostnienia ochrzęstnego | granica=pozycje o kostnieniu pierwotnym i modelu chrzęstnym są fałszywe
+
+---
+
+ID: ORTO-012
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Chłopiec 8 lat, zgłoszony z powodu diastemy w szczęce, guzkowego ustawienia pierwszych stałych zębów trzonowych oraz niewielkiego stłoczenia dolnych zębów siecznych. Brak wad szkieletowych. Postępowaniem z wyboru jest:
+
+A. obserwacja bez interwencji ortodontycznej
+B. natychmiastowe zamknięcie diastemy aparatem stałym
+C. ekstrakcja seryjna zębów mlecznych
+D. wyciąg zewnątrzustny korygujący ustawienie zębów trzonowych
+E. rozszerzenie łuku dolnego płytą Schwarza
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wszystkie trzy opisane cechy — **diastema fizjologiczna**, **guzkowe ustawienie** pierwszych stałych trzonowców z tendencją do II klasy oraz **przejściowe stłoczenie** dolnych siecznych związane z ich dojęzykowym nachyleniem podczas wyrzynania — należą do prawidłowego obrazu uzębienia mieszanego i wymagają **jedynie obserwacji**. Zamykanie diastemy na tym etapie kusi, bo szpara jest widoczna dla rodziców, ale bloku­je fizjologiczne ustawianie się zębów siecznych. Korygowanie guzkowego ustawienia szóstek jest przedwczesne — relacja poprawia się samoistnie po wyrznięciu drugich trzonowych mlecznych i wykorzystaniu miejsca poresorpcyjnego. Ekstrakcja seryjna i poszerzanie łuku dotyczą **rzeczywistych stłoczeń**, a nie stłoczenia przejściowego.
+
+PROJEKT:
+encja: fizjologiczne cechy uzębienia mieszanego u 8-latka
+dowód: [s.20] "diastema fizjologiczna (...) przejściowe niewielkie stłoczenie zębów siecznych dolnych (...) Mają one charakter fizjologiczny i wymagają jedynie obserwacji"
+A: KLUCZ
+B: mutacja=wskazanie | kotwica=diastema jest widoczna i niepokoi rodziców | granica=w tym okresie jest fizjologiczna
+C: mutacja=wskazanie | kotwica=metoda właściwa dla wieku mieszanego | granica=dotyczy rzeczywistych stłoczeń, nie przejściowych
+D: mutacja=wskazanie | kotwica=tendencja do II klasy jest realnie opisana | granica=guzkowe ustawienie szóstek jest przejściowe
+E: mutacja=wskazanie | kotwica=stłoczenie dolne rzeczywiście występuje | granica=ma charakter przejściowy i fizjologiczny
+
+---
+
+ID: ORTO-013
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących fizjologicznych zmian zwarcia w okresie rozwoju uzębienia:
+
+1) pierwsze fizjologiczne wysunięcie żuchwy następuje w pierwszych czterech miesiącach życia
+2) pierwsze fizjologiczne podniesienie zwarcia następuje po wyrznięciu bocznych zębów siecznych i pierwszych trzonowych mlecznych
+3) drugie fizjologiczne wysunięcie żuchwy jest następstwem starcia koron zębów mlecznych
+4) drugie fizjologiczne podniesienie zwarcia następuje po wyrznięciu trzecich zębów trzonowych
+5) trzecie fizjologiczne podniesienie zwarcia następuje po wyrznięciu pierwszych stałych zębów trzonowych
+
+A. 1, 2 i 3
+B. 1, 3 i 5
+C. 2, 3 i 4
+D. 1, 2 i 5
+E. 3, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Fizjologiczne tyłożuchwie noworodka wyrównuje się w pierwszych czterech miesiącach — to **pierwsze wysunięcie żuchwy**, napędzane ssaniem, zwłaszcza naturalnym. **Pierwsze podniesienie zwarcia** wiąże się z wyrznięciem bocznych siecznych i pierwszych trzonowych mlecznych, a **drugie wysunięcie** wynika ze starcia koron mlecznych i przejściowego zgryzu prostego przed wymianą. Kolejne podniesienia zwarcia przypisano w dwóch pozycjach błędnym zębom: drugie następuje po wyrznięciu **pierwszych stałych trzonowców**, a trzecie po **drugich stałych** → przesunięcie o jedną grupę zębową w obu przypadkach. Cały ciąg warto zapamiętać jako naprzemienny: wysunięcie → podniesienie → wysunięcie → podniesienie.
+
+PROJEKT:
+encja: fizjologiczne wysunięcia żuchwy i podniesienia zwarcia
+dowód: [s.20] "zjawisko to określa się mianem drugiego fizjologicznego podniesienia zwarcia" oraz [s.18] "pierwszego fizjologicznego podniesienia zwarcia"
+A: KLUCZ
+B: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=trzecie podniesienie dotyczy drugich stałych trzonowców
+C: mutacja=podmiana pozycji 1 na 4 | kotwica=dwie prawdziwe pozycje środkowe | granica=drugie podniesienie dotyczy pierwszych stałych trzonowców
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=zawiera dwie prawdziwe pozycje wczesne | granica=przypisuje trzecie podniesienie szóstkom
+E: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą pozycję o starciu koron | granica=obie pozostałe pozycje przesuwają grupę zębową
+
+---
+
+ID: ORTO-014
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między kolejnością wyrzynania zębów stałych a typem ząbkowania:
+
+A. u wszystkich dzieci wymianę rozpoczynają pierwsze stałe zęby trzonowe
+B. siekaczowy typ ząbkowania dotyczy około 30% dzieci polskich i rozpoczyna się od dolnych zębów siecznych
+C. siekaczowy typ ząbkowania rozpoczyna się od górnych zębów siecznych przyśrodkowych
+D. typ ząbkowania nie ma znaczenia dla oceny nagryzu w okresie wymiany
+E. u dzieci z siekaczowym typem ząbkowania nagryz w odcinku przednim ulega spłyceniu do czasu wyrznięcia pierwszych stałych trzonowców
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wymianę uzębienia zwykle rozpoczyna wyrznięcie **zębów szóstych** w 6. roku życia, jednak u około **30% dzieci polskich** jako pierwsze pojawiają się **dolne zęby sieczne** — jest to siekaczowy typ ząbkowania. U tych pacjentów do momentu całkowitego wyrznięcia pierwszych stałych trzonowców obserwuje się **pogłębiony**, a nie spłycony nagryz w odcinku przednim → wariant odwracający kierunek zmiany jest najtrudniejszy do odrzucenia, bo poprawnie wskazuje moment i grupę pacjentów. Wariant przypisujący początek ząbkowania górnym siecznym myli kolejność w obrębie samych siekaczy: w uzębieniu stałym wyrzynają się najpierw przyśrodkowe górne, ale dopiero po szóstkach.
+
+PROJEKT:
+encja: siekaczowy typ ząbkowania
+dowód: [s.20] "Nawet u 30% dzieci polskich jako pierwsze wyrzynają się jednak zęby sieczne dolne (siekaczowy typ ząbkowania)"
+A: mutacja=zakres obowiązywania | kotwica=to rzeczywiście reguła u większości | granica=u około 30% dzieci wymianę rozpoczynają dolne sieczne
+B: KLUCZ
+C: mutacja=lokalizacja | kotwica=przyśrodkowe górne rzeczywiście wyrzynają się wcześnie | granica=typ siekaczowy dotyczy siecznych dolnych
+D: mutacja=istnienie zależności | kotwica=typ ząbkowania bywa uznawany za wariant bez skutków | granica=wiąże się z pogłębionym nagryzem
+E: mutacja=kierunek zmiany | kotwica=trafnie wskazuje grupę pacjentów i moment | granica=nagryz jest pogłębiony, nie spłycony
+
+---
+
+ID: ORTO-015
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wzrostu czaszki po urodzeniu:
+
+1) największy przyrost sklepienia czaszki dotyczy wymiaru długościowego
+2) w obrębie części twarzowej czaszki największy jest wzrost pionowy
+3) ciemiączko potyliczne zamyka się w 6. miesiącu życia
+4) ciemiączko czołowe zamyka się w 6. miesiącu życia
+5) przekształcanie więzozrostów w kościozrosty rozpoczyna się w 2. roku życia
+
+A. 1, 2 i 3
+B. 1, 3 i 5
+C. 2, 3 i 4
+D. 1, 2 i 5
+E. 2, 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wzrost sklepienia odbywa się przez apozycję i resorpcję, a jego największy przyrost dotyczy **długości**, następnie szerokości i wysokości; w części **twarzowej** proporcje są odwrotne — dominuje wzrost **pionowy**. Ciemiączka zbudowane z tkanki łącznej zamykają się w różnym czasie: **potyliczne w 6. miesiącu**, **czołowe dopiero w 2. roku życia** → przypisanie obu tej samej daty jest najczęstszym uproszczeniem. Przekształcanie więzozrostów w kościozrosty rozpoczyna się natomiast w **10. roku życia** i kończy w trzeciej dekadzie skostnieniem szwu łączącego obie kości szczęki. Warto powiązać to z praktyką: elastyczne szwy najpierw ułatwiają przejście przez kanał rodny, potem umożliwiają szybki wzrost mózgowia.
+
+PROJEKT:
+encja: wzrost sklepienia czaszki i zamykanie ciemiączek
+dowód: [s.14] "Ciemiączka (...) zamykają się w 6. miesiącu życia (potyliczne) oraz w 2. roku życia (czołowe)"
+A: KLUCZ
+B: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje dwie prawdziwe pozycje | granica=więzozrosty przekształcają się od 10. roku życia
+C: mutacja=podmiana pozycji 1 na 4 | kotwica=zawiera dwie prawdziwe pozycje | granica=ciemiączko czołowe zamyka się w 2. roku
+D: mutacja=podmiana pozycji 3 na 5 | kotwica=dwie prawdziwe pozycje o kierunkach wzrostu | granica=błędna data przekształcania więzozrostów
+E: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą pozycję o wzroście pionowym | granica=obie daty w pozostałych pozycjach są błędne
+
+---
+
+ID: ORTO-016
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między stadium dojrzałości kręgów szyjnych a szczytem wzrostu żuchwy według metody Baccettiego, Franchiego i McNamary:
+
+A. szczyt wzrostu żuchwy przypada między stadiami CVMS I a CVMS II
+B. szczyt wzrostu żuchwy poprzedza stadium CVMS I
+C. szczyt wzrostu żuchwy przypada dopiero między stadiami CVMS IV a CVMS V, gdy trzony kręgów C3 i C4 przybierają kształt prostokątny wertykalnie lub kwadratowy
+D. szczyt wzrostu żuchwy przypada między stadiami CVMS II a CVMS III
+E. stadia CVMS opisują wyłącznie dojrzałość szkieletu dłoni i nadgarstka
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Metoda Baccettiego, Franchiego i McNamary ocenia dojrzałość szkieletową **bezpośrednio** na podstawie cech morfologicznych kręgów szyjnych C2–C4, a szczyt tempa wzrostu żuchwy przypada między stadiami **CVMS II a CVMS III**. To dlatego CVMS II uchodzi za idealny moment rozpoczęcia leczenia czynnościowego — największy przyrost długości żuchwy obserwuje się w roku następującym po tym stadium. Rozbudowany wariant wskazujący stadia IV–V zawiera prawidłowy opis kształtu trzonów, ale przesuwa szczyt **po** okresie największej dynamiki → przy CVMS V szczyt wystąpił nie później niż dwa lata wcześniej. Powiązanie stadiów z dłonią jest błędem historycznym: metoda kręgowa powstała właśnie po to, by **uniknąć** dodatkowego zdjęcia RTG dłoni.
+
+PROJEKT:
+encja: stadia CVMS a szczyt wzrostu żuchwy
+dowód: [s.30] "Według tej metody szczyt wzrostu żuchwy występuje między stadiami CVMS II a CVMS III"
+A: mutacja=przedział stadiów | kotwica=sąsiaduje z prawidłowym przedziałem | granica=przy CVMS I szczyt nastąpi nie wcześniej niż za rok
+B: mutacja=kierunek w czasie | kotwica=CVMS I to stadium najwcześniejsze | granica=CVMS I poprzedza szczyt, nie następuje po nim
+C: mutacja=przedział stadiów | kotwica=poprawny opis morfologii trzonów kręgów | granica=przy CVMS V szczyt wystąpił do dwóch lat wcześniej
+D: KLUCZ
+E: mutacja=przedmiot oceny | kotwica=wiek kostny klasycznie ocenia się z RTG dłoni | granica=CVM opiera się na kręgach szyjnych
+
+---
+
+ID: ORTO-017
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących zakończenia wzrostu części twarzowej czaszki:
+
+1) żuchwa jest kością rosnącą najdłużej
+2) o zakończeniu wzrostu świadczy zamiana chrząstki na głowach żuchwy na kość
+3) o zakończeniu wzrostu świadczy całkowite zarośnięcie szwu podniebiennego
+4) o zakończeniu wzrostu świadczy wyrznięcie pierwszych stałych zębów trzonowych
+5) wzrost kości nosa kończy się około 14. roku życia
+
+A. 1, 2 i 4
+B. 1, 2 i 3
+C. 2, 3 i 5
+D. 1, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Żuchwa rośnie **najdłużej**, nawet gdy pozostałe kości twarzoczaszki zakończyły już wzrost, dlatego trzy klasyczne wykładniki jego zakończenia to: skostnienie strefy wzrostowej na **głowach żuchwy**, całkowite zarośnięcie **szwu podniebiennego** oraz wyrznięcie **zębów ósmych**. Przypisanie tej roli pierwszym stałym trzonowcom przesuwa moment o kilkanaście lat — szóstki wyrzynają się w 6. roku życia, gdy wzrost dopiero przyspiesza. Wzrost kości nosa kończy się natomiast około **10. roku życia**, a dalsze powiększanie wymiarów wynika ze wzrostu chrząstki i tkanek miękkich podczas skoku pokwitaniowego. Zakończenie wzrostu ma znaczenie praktyczne: dopiero wtedy można osadzać implanty i planować zabiegi chirurgiczno-ortopedyczne.
+
+PROJEKT:
+encja: wykładniki zakończenia wzrostu twarzoczaszki
+dowód: [s.21] "zamiana chrząstki na głowach żuchwy na kość (skostnienie strefy wzrostowej); ostateczne zarośnięcie szwu podniebiennego; wyrznięcie się zębów ósmych"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=wykładnikiem są ósemki, nie szóstki
+B: KLUCZ
+C: mutacja=podmiana pozycji 1 na 5 | kotwica=zawiera dwa prawdziwe wykładniki | granica=kość nosa kończy wzrost około 10. roku
+D: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą pozycję o żuchwie | granica=obie pozostałe pozycje przesuwają terminy
+E: mutacja=zestaw wyłącznie z pozycji późnych | kotwica=zawiera prawdziwy wykładnik szwu podniebiennego | granica=dwie pozostałe pozycje są fałszywe
+
+---
+
+ID: ORTO-018
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących mineralizacji i rozwoju zawiązków zębowych w okresie płodowym:
+
+1) listewka zębowa wykształca się między 30. a 40. dniem życia zarodkowego
+2) mineralizacja zębów siecznych mlecznych rozpoczyna się w 17. tygodniu
+3) mineralizacja mlecznych zębów trzonowych rozpoczyna się w 20. tygodniu
+4) zawiązki stałych zębów trzonowych powstają między 24. a 26. tygodniem
+5) dzwon szkliwny wytwarza się dopiero po 30. tygodniu
+
+A. 1, 2 i 4
+B. 2, 3 i 5
+C. 1, 2 i 3
+D. 1, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Rozwój zębów rozpoczyna się od wykształcenia **listewki zębowej** między 30. a 40. dniem życia zarodkowego, a **dzwon szkliwny** wytwarza się do 17. tygodnia, przechodząc przez stadia pączka i czapeczki. Mineralizacja mlecznych zębów siecznych startuje w **17. tygodniu**, a mlecznych trzonowych w **20.** — obie daty łatwo pomylić z terminami dotyczącymi zawiązków stałych. Zawiązki stałych zębów trzonowych powstają między **14. a 15. tygodniem**, czyli wcześniej, niż sugeruje błędna pozycja, i są ustawione dystalnie względem mlecznych trzonowców. Przesunięcie dzwonu szkliwnego poza 30. tydzień jest sprzeczne z faktem, że do porodu korony mlecznych siecznych i kłów są już niemal całkowicie wykształcone.
+
+PROJEKT:
+encja: chronologia rozwoju i mineralizacji zawiązków zębowych
+dowód: [s.9] "Mineralizacja zębów siecznych mlecznych rozpoczyna się w 17. tygodniu życia płodowego, a mlecznych zębów trzonowych – w 20. tygodniu"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe daty | granica=zawiązki stałych trzonowców powstają w 14.–15. tygodniu
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=zawiera dwie prawdziwe daty mineralizacji | granica=dzwon szkliwny powstaje do 17. tygodnia
+C: KLUCZ
+D: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą datę listewki zębowej | granica=obie pozostałe daty są przesunięte
+E: mutacja=zestaw wyłącznie z pozycji późnych | kotwica=zawiera prawdziwą datę mineralizacji trzonowców | granica=dwie pozostałe pozycje są fałszywe
+
+---
+
+ID: ORTO-019
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Dziewczynka 11 lat, leczona z powodu zwężenia szczęki. Na zdjęciu RTG dłoni trzeszczka kciuka jest już widoczna, nasada środkowego paliczka trzeciego palca nie obejmuje jeszcze trzonu. Oczekiwanym skutkiem zastosowania aparatu do szybkiej ekspansji szczęki jest:
+
+A. przewaga zmian szkieletowych z rozwarciem szwu podniebiennego
+B. przewaga zmian zębowo-wyrostkowych bez rozwarcia szwu
+C. brak jakiegokolwiek efektu poprzecznego
+D. wyłącznie wydłużenie szczęki w wymiarze strzałkowym
+E. rotacja żuchwy w kierunku anteriorotacji
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Widoczna **trzeszczka kciuka** odpowiada stadium S według Björka, które u dziewcząt przypada około 11. roku życia i poprzedza szczyt tempa wzrostu — kostnieje średnio **12 miesięcy przed** jego wystąpieniem. Brak objęcia trzonu przez nasadę środkowego paliczka potwierdza, że stadium MP3cap jeszcze nie nastąpiło, czyli pacjentka znajduje się **przed** szczytem. Zastosowanie szybkiej ekspansji w tym okresie wywołuje wyraźniejsze **zmiany szkieletowe** z rozwarciem szwu podniebiennego. Ten sam aparat użyty w czasie szczytu lub po nim daje głównie efekt **zębowo-wyrostkowy** → wariant ten jest poprawny, ale dla innego momentu leczenia.
+
+PROJEKT:
+encja: moment zastosowania szybkiej ekspansji szczęki a rodzaj uzyskanych zmian
+dowód: [s.31] "Stosowanie RPE w okresie przed szczytem wzrostu okresu dojrzewania wywołuje wyraźniejsze zmiany szkieletowe"
+A: KLUCZ
+B: mutacja=moment leczenia | kotwica=to prawdziwy skutek tej samej metody | granica=dotyczy okresu na szczycie lub po szczycie wzrostu
+C: mutacja=istnienie efektu | kotwica=ekspansja bywa nieskuteczna po zakończeniu wzrostu | granica=pacjentka jest przed szczytem wzrostu
+D: mutacja=płaszczyzna działania | kotwica=szczęka rzeczywiście przemieszcza się doprzednio | granica=ekspansja działa w wymiarze poprzecznym
+E: mutacja=struktura docelowa | kotwica=leczenie ortopedyczne wpływa na położenie żuchwy | granica=rotacja zależy od wzorca wzrostu, nie od ekspansji
+
+---
+
+ID: ORTO-020
+TEMAT: ORTO-02
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena różnicy tempa dojrzewania szkieletowego między dziewczętami a chłopcami jest prawidłowa?
+
+A. rozwój szkieletowy dziewcząt w wieku 14 lat odpowiada rozwojowi chłopców w wieku 16 lat
+B. rozwój szkieletowy dziewcząt w wieku 14 lat odpowiada rozwojowi chłopców w wieku 12 lat
+C. tempo dojrzewania szkieletowego nie różni się istotnie między płciami
+D. różnica dotyczy wyłącznie kości dłoni, a nie kręgów szyjnych ani szczęk
+E. dojrzewanie kości przebiega u dziewcząt około dwóch lat później niż u chłopców
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Dziewczęta wyprzedzają chłopców w dojrzewaniu szkieletowym o około **dwa lata**: rozwój dziewcząt w wieku 14 lat odpowiada rozwojowi chłopców w wieku 16 lat, a w młodszej grupie różnica jest mniejsza — dziewczynka sześcioletnia odpowiada chłopcu siedmioletniemu. Wariant odwracający kierunek różnicy jest najsilniejszą pułapką, bo zachowuje prawidłową skalę dwóch lat i zmienia jedynie **zwrot** → prowadzi do rozpoczęcia leczenia czynnościowego zbyt późno u dziewcząt. Ma to bezpośrednie znaczenie praktyczne: ocena dojrzałości jest szczególnie ważna u dziewcząt, ponieważ okres przyspieszenia wzrostu trwa u nich **krócej**.
+
+PROJEKT:
+encja: różnica tempa dojrzewania szkieletowego między płciami
+dowód: [s.26] "rozwój szkieletowy dziewcząt w wieku 14 lat odpowiada rozwojowi szkieletowemu chłopców w wieku 16 lat"
+A: KLUCZ
+B: mutacja=kierunek różnicy | kotwica=zachowuje skalę dwóch lat | granica=to dziewczęta wyprzedzają chłopców
+C: mutacja=istnienie różnicy | kotwica=zakresy wiekowe wyrzynania częściowo się pokrywają | granica=różnica wynosi około dwóch lat
+D: mutacja=zakres obowiązywania | kotwica=różnicę faktycznie opisano na RTG dłoni | granica=dotyczy dojrzewania szkieletowego ogółem
+E: mutacja=kierunek różnicy | kotwica=poprawna skala i poprawne nazwanie zjawiska | granica=dziewczęta dojrzewają wcześniej, nie później
+
+---
+
+ID: ORTO-021
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Bezpośrednim następstwem apozycji kości od strony sklepienia podniebienia jest:
+
+A. wzrost szczęki ku dołowi o około 0,3 mm rocznie
+B. wzrost szczęki ku dołowi o około 3 mm rocznie
+C. poszerzenie szczęki w wymiarze poprzecznym o około 0,3 mm rocznie
+D. skrócenie podniebienia twardego na brzegu tylnym
+E. zamknięcie szwu podniebiennego przed 7. rokiem życia
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Apozycja kości od strony **sklepienia podniebienia** przy jednoczesnej resorpcji na dnie jamy nosowej powoduje przemieszczanie się podniebienia ku dołowi w tempie około **0,3 mm rocznie**. Wartość dziesięciokrotnie wyższa kusi, bo bliższa jest rocznym przyrostom wysokości ciała, ale w skali dekady oznaczałaby obniżenie podniebienia o kilka centymetrów. Poszerzenie poprzeczne nie wynika z apozycji podniebiennej, lecz ze wzrostu w obrębie **szwu podniebiennego** i wyrostków zębodołowych. Podniebienie twarde nie skraca się, tylko **wydłuża** na brzegu tylnym, a szew podniebienny kostnieje dopiero w trzeciej dekadzie życia.
+
+PROJEKT:
+encja: skutki apozycji od strony sklepienia podniebienia
+dowód: [s.15] "apozycja od strony sklepienia kostnego podniebienia powoduje wzrost szczęki ku dołowi (0,3 mm na rok)"
+A: KLUCZ
+B: mutacja=wartość liczbowa | kotwica=rząd wielkości zbliżony do rocznych przyrostów ciała | granica=źródło podaje 0,3 mm rocznie
+C: mutacja=płaszczyzna wzrostu | kotwica=zachowuje prawidłową wartość liczbową | granica=apozycja podniebienna działa pionowo
+D: mutacja=kierunek zmiany | kotwica=brzeg tylny rzeczywiście podlega przebudowie | granica=podniebienie wydłuża się, nie skraca
+E: mutacja=struktura i czas | kotwica=chrząstkozrosty kostnieją do 7. roku życia | granica=szew podniebienny kostnieje w trzeciej dekadzie
+
+---
+
+ID: ORTO-022
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wzrostu żuchwy po urodzeniu:
+
+1) u noworodka żuchwa składa się z dwóch części połączonych chrząstką
+2) kościozrost w linii pośrodkowej powstaje w pierwszym roku życia
+3) gałąź żuchwy wydłuża się głównie przez wzrost wyrostka kłykciowego
+4) kąt żuchwy ulega rozwarciu w miarę rozwoju
+5) trzon żuchwy rośnie przede wszystkim w wymiarze poprzecznym
+
+A. 1, 2 i 4
+B. 2, 3 i 5
+C. 1, 2 i 3
+D. 1, 4 i 5
+E. 3, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Żuchwa noworodka składa się z **dwóch części kostnych** połączonych chrząstką, która już w pierwszym roku życia zamienia się w **kościozrost** i nie wpływa na dalszy rozwój kości na szerokość. Gałąź wydłuża się głównie przez wzrost **wyrostka kłykciowego**, co przemieszcza żuchwę do dołu i do przodu. Dwie pozostałe pozycje odwracają kierunki: kąt żuchwy ulega **zaostrzeniu**, a nie rozwarciu, natomiast trzon rośnie przede wszystkim na **długość**, potem na wysokość, z niewielkim tylko przyrostem szerokości. Obraz noworodkowej żuchwy warto zapamiętać jako całość: krótkie gałęzie, małe wyrostki kłykciowe, wydatne dziobiaste i duży kąt.
+
+PROJEKT:
+encja: wzrost i przebudowa żuchwy po urodzeniu
+dowód: [s.16] "Kąt ten ulega zaostrzeniu w dalszym rozwoju żuchwy. Trzon rośnie głównie na długość, potem na wysokość, z niewielkim przyrostem szerokości"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje wczesne | granica=kąt żuchwy ulega zaostrzeniu
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=zawiera dwie prawdziwe pozycje | granica=trzon rośnie głównie na długość
+C: KLUCZ
+D: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwy opis żuchwy noworodka | granica=obie pozostałe pozycje odwracają kierunek
+E: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą pozycję o wyrostku kłykciowym | granica=kąt i wymiar trzonu opisane odwrotnie
+
+---
+
+ID: ORTO-023
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Chłopiec 12 lat z III klasą szkieletową i niedorozwojem szczęki. Na telerentgenogramie bocznym stwierdzono stadium CVS2. Postępowaniem dającym największą korzyść szkieletową jest:
+
+A. odroczenie leczenia do zakończenia okresu pokwitania
+B. leczenie chirurgiczno-ortopedyczne po zakończeniu wzrostu szczęk
+C. wyciąg zewnątrzustny hamujący wzrost szczęki
+D. leczenie ortopedyczne z ekspansją i protrakcją szczęki
+E. obserwacja z kontrolą telerentgenogramu co pół roku
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Stadium **CVS2** lokalizuje pacjenta w okresie **przedpokwitaniowym**, a właśnie wtedy leczenie ortopedyczne III klasy — z ekspansją i **protrakcją szczęki** — jest skuteczne w obu szczękach jednocześnie: daje dodatkowy wzrost szczęki i ogranicza wzrost żuchwy względem grupy kontrolnej. Leczenie podjęte w czasie pokwitania działa już **wyłącznie na żuchwę**, więc odroczenie oznacza utratę komponenty szczękowej. Wyciąg hamujący wzrost szczęki adresuje sytuację odwrotną, czyli **II klasę** z nadmiarem szczęki, i pogłębiłby istniejący niedorozwój. Leczenie chirurgiczno-ortopedyczne pozostaje opcją późną, gdy wada w pełni się ujawni i nie odpowie na leczenie ortopedyczne.
+
+PROJEKT:
+encja: moment i rodzaj leczenia III klasy szkieletowej
+dowód: [s.30] "Leczenie ortopedyczne (RPE i protrakcja szczęki) w okresie przedpokwitaniowym jest efektywne zarówno w szczęce, jak i w żuchwie"
+A: mutacja=moment leczenia | kotwica=cierpliwość bywa właściwa przy wadach szkieletowych | granica=w czasie pokwitania działa już tylko na żuchwę
+B: mutacja=faza leczenia | kotwica=III klasa często kończy się leczeniem chirurgicznym | granica=przy CVS2 pozostaje pełen potencjał ortopedyczny
+C: mutacja=kierunek działania | kotwica=wyciąg zewnątrzustny to realna metoda ortopedyczna | granica=hamowanie szczęki dotyczy II klasy
+D: KLUCZ
+E: mutacja=aktywność postępowania | kotwica=monitorowanie dojrzałości jest zasadne | granica=CVS2 to moment działania, nie czekania
+
+---
+
+ID: ORTO-024
+TEMAT: ORTO-02
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do przyczyn przemieszczenia wtórnego szczęki nie należy:
+
+A. wzrost środkowego dołu czaszki
+B. wzrost podstawy przedniego dołu czaszki
+C. wzrost czoła i łuków jarzmowych
+D. apozycja kości w szwach łączących szczękę z podstawą czaszki
+E. bierna zmiana położenia przestrzennego kości
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+**Przemieszczenie wtórne** oznacza zmianę położenia przestrzennego kości zachodzącą **biernie**, na skutek rozrostu struktur sąsiednich, bez bezpośredniego udziału własnego. Tak działa wzrost środkowego dołu czaszki, podstawy dołu przedniego oraz czoła i łuków jarzmowych, które przesuwają szczękę do przodu. **Apozycja w szwach** łączących szczękę z podstawą czaszki jest natomiast wzrostem własnym kości i należy do przemieszczenia **pierwotnego** → to rozróżnienie decyduje o odpowiedzi. Praktyczna konsekwencja: aparaty ortopedyczne mogą modyfikować przemieszczenie pierwotne, na wtórne wpływają tylko pośrednio.
+
+PROJEKT:
+encja: przemieszczenie pierwotne a wtórne szczęki
+dowód: [s.16] "Ten proces określa się jako przemieszczenie wtórne, gdyż zmiana położenia przestrzennego kości następuje w sposób bierny, na skutek rozrostu innych struktur"
+A: mutacja=przynależność do zbioru | kotwica=struktura odległa od szczęki | granica=wprost wymieniona jako przyczyna przemieszczenia wtórnego
+B: mutacja=przynależność do zbioru | kotwica=podstawa czaszki kojarzy się ze wzrostem własnym szczęki | granica=oddziałuje biernie, przez rozrost sąsiedni
+C: mutacja=przynależność do zbioru | kotwica=struktury sąsiadujące bezpośrednio ze szczęką | granica=wymienione wprost przy przemieszczeniu wtórnym
+D: KLUCZ
+E: mutacja=przynależność do zbioru | kotwica=brzmi jak definicja ogólna, nie przyczyna | granica=to istota przemieszczenia wtórnego
+
+---
+
+ID: ORTO-025
+TEMAT: ORTO-02
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących resorpcji korzeni zębów mlecznych:
+
+1) resorpcja korzeni zębów siecznych rozpoczyna się między 4. a 5. rokiem życia
+2) resorpcja korzeni kłów rozpoczyna się między 6. a 7. rokiem życia
+3) resorpcja korzeni drugich zębów trzonowych rozpoczyna się między 8. a 9. rokiem życia
+4) rozwój korzeni zębów mlecznych kończy się w momencie wyrznięcia ostatniego zęba mlecznego
+5) resorpcja korzeni pierwszych zębów trzonowych rozpoczyna się później niż drugich
+
+A. 1, 2 i 4
+B. 2, 3 i 5
+C. 1, 4 i 5
+D. 1, 2 i 3
+E. 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Resorpcja postępuje w kolejności odpowiadającej wymianie: **zęby sieczne między 4. a 5. rokiem**, **kły i pierwsze trzonowce między 6. a 7.**, a **drugie trzonowce między 8. a 9. rokiem życia**. Twierdzenie o późniejszej resorpcji pierwszych trzonowców odwraca tę kolejność — pierwsze trzonowce resorbują się **razem z kłami**, czyli wcześniej niż drugie. Rozwój korzeni zębów mlecznych trwa natomiast jeszcze **rok do półtora roku po** wyrznięciu ostatniego zęba, a nie kończy się w tym momencie → to typowe uproszczenie, wynikające z utożsamiania wyrznięcia z zakończeniem rozwoju. Zapamiętanie ciągu 4–5, 6–7, 8–9 lat porządkuje całą sekwencję wymiany.
+
+PROJEKT:
+encja: chronologia resorpcji korzeni zębów mlecznych
+dowód: [s.20] "Resorpcja korzeni zębów siecznych mlecznych rozpoczyna się między 4. a 5. rokiem życia, między 6. a 7. rokiem życia rozpoczyna się resorpcja korzeni kłów i pierwszych mlecznych zębów trzonowych, w 8.–9. roku życia resorpcja obejmuje także korzenie drugich zębów trzonowych"
+A: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe daty | granica=rozwój korzeni trwa jeszcze rok po wyrznięciu
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=zawiera dwie prawdziwe daty | granica=pierwsze trzonowce resorbują się razem z kłami
+C: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą datę zębów siecznych | granica=obie pozostałe pozycje są fałszywe
+D: KLUCZ
+E: mutacja=zestaw z dwiema fałszywymi | kotwica=zawiera prawdziwą datę drugich trzonowców | granica=pozostałe pozycje odwracają kolejność

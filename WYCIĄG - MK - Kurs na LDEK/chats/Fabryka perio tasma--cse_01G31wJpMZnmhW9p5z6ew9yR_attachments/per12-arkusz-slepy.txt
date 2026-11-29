@@ -1,0 +1,221 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### PER12-001
+
+Wskaż zestawienie rodzaju lasera z emitowaną przez niego długością fali, które nie jest prawidłowe:
+
+A. laser Nd:YAG — 1064 nm
+B. laser Er,Cr:YSGG — 2780 nm
+C. laser Er:YAG — 2940 nm
+D. laser dwutlenkowo-węglowy — 10600 nm
+E. laser diodowy — 1340 nm
+
+### PER12-002
+
+Oceń poprawność stwierdzeń dotyczących zasady działania i pracy urządzeń laserowych stosowanych w periodontologii:
+
+1) Nazwa „laser” jest akronimem oznaczającym wzmocnienie światła przez rozproszenie promieniowania.
+2) Promieniowanie lasera jest spójne i ma bardzo małą szerokość linii emisyjnej.
+3) Lasery erbowe operują w zakresie promieniowania bliskiej podczerwieni.
+4) Skrót PW oznacza tryb pracy modulowanej urządzenia laserowego.
+5) W laserach impulsowych można uzyskać bardzo dużą moc w impulsie przy krótkim czasie jego trwania.
+
+A. 2 i 4
+B. 1, 2, 3 i 5
+C. 2 i 5
+D. tylko 2
+E. 1 i 3
+
+### PER12-003
+
+Oceń poprawność stwierdzeń dotyczących oddziaływania energii lasera z tkankami i doboru sondy pracującej:
+
+1) Zaabsorbowane przez tkankę światło lasera przekształca się w ciepło podnoszące jej temperaturę.
+2) Lasery diodowe zalicza się do laserów głęboko penetrujących.
+3) Przy mocy ustawionej na jeden wat sonda o średnicy 5 mm pozwala uzyskać koagulację tkanek.
+4) Światłowód o średnicy 320 µm daje większą gęstość mocy w miejscu docelowym niż włókno o średnicy 400 µm.
+5) Laser dwutlenkowo-węglowy zalicza się do laserów głęboko penetrujących.
+
+A. 2, 4 i 5
+B. 3, 4 i 5
+C. 1 i 2
+D. 1, 2 i 4
+E. tylko 4
+
+### PER12-004
+
+Które stwierdzenie prawidłowo opisuje zachowanie światła lasera w tkance w zależności od długości emitowanej fali:
+
+A. Światło laserów diodowych wnika i rozprasza się głębiej w tkance, a światło laserów erbowych jest pochłaniane przez warstwy powierzchowne.
+B. Światło laserów erbowych wnika i rozprasza się głębiej w tkance, a światło laserów diodowych jest pochłaniane przez warstwy powierzchowne.
+C. Światło lasera neodymowo-yagowego jest pochłaniane przez warstwy powierzchowne, a światło lasera dwutlenkowo-węglowego penetruje głęboko.
+D. Zarówno lasery erbowe, jak i laser dwutlenkowo-węglowy rozpraszają światło głęboko w tkance, a płytko penetruje jedynie wiązka lasera neodymowo-yagowego.
+E. Głębokość wnikania wiązki zależy przede wszystkim od trybu pracy urządzenia, a własności optyczne naświetlanej tkanki mają znaczenie drugorzędne.
+
+### PER12-005
+
+Oceń poprawność stwierdzeń dotyczących biostymulacji laserowej i fotobiomodulacji tkanek:
+
+1) Biostymulację laserową przeprowadza się laserami klasy 4 o mocy powyżej 500 mW.
+2) Prawidłowo dobrane dawki powodują w naświetlanych tkankach wzrost temperatury o 1 °C.
+3) W stanach ostrych stosuje się mniejsze dawki energii niż w leczeniu stanów przewlekłych.
+4) Biostymulacji laserowej nie stosuje się jako monoterapii.
+5) Efekt przeciwbólowy wynika z oddziaływania na mitochondria i zahamowania pompy sodowo-potasowej.
+
+A. 1, 2 i 4
+B. 3, 4 i 5
+C. 2, 3, 4 i 5
+D. 3 i 5
+E. 2, 3 i 5
+
+### PER12-006
+
+Skuteczność przeciwbakteryjnej terapii fotodynamicznej w leczeniu chorób przyzębia opiera się na tym, że:
+
+A. reaktywne formy tlenu powstają ze współdziałania fotouczulacza i tlenu, bez udziału światła o dobranej długości fali
+B. fotouczulacz wiąże się wybiórczo z komórkami docelowymi, a energię niszczącą drobnoustroje dostarcza bezpośrednio wiązka lasera dużej mocy, bez udziału tlenu cząsteczkowego
+C. związany z komórkami docelowymi fotouczulacz, oświetlony światłem o długości fali jego maksimum absorpcji, wytwarza z tlenem reaktywne formy tlenu
+D. fotosensybilizatory penetrują tkanki przyzębia na całą głębokość kieszonki przyzębnej, docierając do periopatogenów zdolnych do inwazji tkanek
+E. aktywacja błękitu toluidyny wymaga naświetlania światłem o długości fali 810 nm, odpowiadającej maksimum jego absorpcji
+
+### PER12-007
+
+Które stwierdzenie prawidłowo odróżnia lasery dużej mocy od terapii niskoenergetycznej:
+
+A. Lasery dużej mocy pracują przy mocy powyżej 0,5 W i koagulują tkanki, a terapia niskoenergetyczna ogranicza się do efektów biostymulacji i fotobiomodulacji.
+B. Lasery dużej mocy i terapia niskoenergetyczna różnią się długością emitowanej fali, a nie mocą zastosowanego urządzenia.
+C. Dawki biostymulacji wynoszą od 0,5 do 12 J/cm² i w tym samym zakresie gęstości energii pracują lasery dużej mocy.
+D. Lasery dużej mocy emitują promieniowanie o długości fali 550–950 nm, a lasery niskoenergetyczne o długości 800–980 nm.
+E. Terapia niskoenergetyczna i lasery dużej mocy wywołują w tkance zjawiska tego samego typu, a różnica sprowadza się do czasu naświetlania i średnicy zastosowanej sondy pracującej.
+
+### PER12-008
+
+Podczas zabiegu wspomaganego laserem diodowym światłowód prowadzi się w kontakcie ze ścianą kieszonki przyzębnej ruchem ciągłym poziomym i pionowym, z prędkością około:
+
+A. 0,5 mm/s
+B. 2 mm/s
+C. 5 mm/s
+D. 10 mm/s
+E. 20 mm/s
+
+### PER12-009
+
+Które stwierdzenie o przeciwbakteryjnym i termicznym działaniu laserów w kieszonce przyzębnej jest prawidłowe:
+
+A. Większość bakterii wywołujących zapalenie przyzębia ulega dezaktywacji dopiero w temperaturze około 60°C, w której zachodzi także koagulacja.
+B. Działanie bakteriobójcze laserów jest silniejsze wobec bakterii Gram-dodatnich niż wobec beztlenowców Gram-ujemnych kieszonki przyzębnej.
+C. Koagulacja tkanek w kieszonce zachodzi w temperaturze około 40°C, a więc poniżej progu dezaktywacji bakterii.
+D. Większość bakterii wywołujących zapalenie przyzębia jest dezaktywowana w temperaturze 50°C, a hemostaza i koagulacja zachodzą w temperaturze około 60°C.
+E. Przeciwbakteryjny efekt pracy laserem w kieszonce wynika z mechanicznego działania końcówki światłowodu na biofilm, a nie z podniesienia temperatury w opracowywanej tkance.
+
+### PER12-010
+
+Oceń poprawność stwierdzeń dotyczących laserów diodowych dużej mocy w leczeniu kieszonek przyzębnych i tkanek okołowszczepowych:
+
+1) Lasery diodowe dużej mocy emitują promieniowanie o długości fali od 800 do 980 nm, pochłaniane głównie przez hemoglobinę.
+2) Zabieg laserowy wewnątrz kieszonki wykonuje się po zakończeniu skalingu i wygładzania powierzchni korzenia.
+3) Lepsze efekty kliniczne uzyskuje się, prowadząc laseroterapię jako monoterapię, niż łącząc ją ze skalingiem.
+4) Do efektów działania laserów dużej mocy należą destrukcja bakterii i redukcja poziomu cytokin prozapalnych.
+5) Lasery diodowe stosowane zgodnie z odpowiednimi parametrami nie uszkadzają powierzchni tytanowych.
+
+A. 1, 4 i 5
+B. 1, 2 i 3
+C. 1, 2 i 5
+D. 1, 3, 4 i 5
+E. tylko 4
+
+### PER12-011
+
+Przyczyną bezpośredniego niszczącego działania lasera neodymowo-yagowego na drobnoustroje kieszonki przyzębnej jest:
+
+A. pochłanianie całej energii promieniowania przez hydroksyapatyt zmineralizowanych złogów nazębnych
+B. wybiórcze wiązanie promieniowania przez śródbłonek naczyń zmienionej zapalnie ściany kieszonki
+C. przekształcenie energii promieniowania w falę uderzeniową rozrywającą błony komórkowe beztlenowców
+D. pochłanianie całej energii promieniowania przez bakterie czarnopigmentowe, między innymi Porphyromonas gingivalis i Treponema denticola
+E. gromadzenie energii promieniowania w tkance ziarninowej wyściełającej kieszonkę i wtórne oddawanie jej w postaci ciepła uszkadzającego otaczającą tkankę łączną
+
+### PER12-012
+
+Bezpośrednio przed naświetlaniem kieszonki przyzębnej laserem diodowym nie wykonuje się:
+
+A. przepłukania kieszonki solą fizjologiczną
+B. wygładzenia powierzchni korzenia narzędziami ręcznymi lub ultradźwiękowymi
+C. przepłukania kieszonki wodą utlenioną
+D. zaaplikowania do kieszonki żelu nadtlenku wodoru
+E. znieczulenia pacjenta i doboru włókna światłowodu o średnicy 320 lub 400 µm
+
+### PER12-013
+
+Oceń poprawność stwierdzeń dotyczących laserów erbowych:
+
+1) Energia laserów erbowych jest w znacznym stopniu absorbowana przez powierzchnię implantów tytanowych.
+2) Promieniowanie laserów erbowych jest bardzo dobrze absorbowane przez wodę, hydroksyapatyt i zmineralizowane złogi nazębne.
+3) Fluencja poniżej 0,5 J/cm² nie jest energią wystarczającą do ablacji twardych tkanek zęba.
+4) Usuwanie twardych złogów nazębnych zachodzi przy gęstości mocy od 11 do 19 J/cm² w pulsie.
+5) Lasery erbowe wymagają zewnętrznego chłodzenia wodnego, ponieważ ich kątnice nie mają wewnętrznego sprayu.
+
+A. 2, 3 i 4
+B. 1, 4 i 5
+C. 3, 4 i 5
+D. tylko 2
+E. 2, 3, 4 i 5
+
+### PER12-014
+
+Pacjent z zapaleniem tkanek okołowszczepowych i utratą kości wokół wszczepu został zakwalifikowany do leczenia niechirurgicznego wspomaganego laserem. Postępowanie powinno obejmować:
+
+A. odsłonięcie chirurgiczne wszczepu, ponieważ terapia zamknięta nie pozwala na oczyszczenie gwintowanej powierzchni implantu
+B. naświetlanie laserem diodowym bez zdejmowania nadbudowy protetycznej i bez mechanicznego oczyszczenia powierzchni implantu
+C. zdjęcie nadbudowy protetycznej, oczyszczenie powierzchni implantu metodami tradycyjnymi i aplikację światła lasera diodowego lub erbowego
+D. zastosowanie samej biostymulacji sondą o średnicy 5 mm jako metody odkażenia gwintowanej powierzchni wszczepu
+E. serię naświetlań laserem erbowym skierowanych na powierzchnię implantu, poprzedzoną wytworzeniem warstwy mazistej zabezpieczającej odsłonięte zwoje gwintu
+
+### PER12-015
+
+U pacjenta z zapaleniem przyzębia stwierdzono kieszonkę o głębokości 6 mm z wyczuwalnym twardym złogiem poddziąsłowym. Planując zabieg wspomagany laserem, należy:
+
+A. odstąpić od skalingu i wykonać monoterapię laserem diodowym, ponieważ jego promieniowanie usuwa zmineralizowane złogi
+B. wykonać skaling i wygładzenie powierzchni korzenia, poprzedzając je zabiegiem laserem diodowym z włóknem 320 lub 400 µm
+C. ograniczyć zabieg do biostymulacji sondą o średnicy 5 mm, ponieważ głębokość kieszonki przekracza 4 mm
+D. skierować wiązkę lasera diodowego prostopadle do korzenia, utrzymując stały kontakt końcówki z cementem korzeniowym
+E. zastosować laser neodymowo-yagowy w trybie pracy ciągłej, prowadząc światłowód bez kontaktu ze ścianą kieszonki i z prędkością około 10 mm/s
+
+### PER12-016
+
+Które stwierdzenie prawidłowo określa miejsce laseroterapii w leczeniu chorób przyzębia:
+
+A. Laseroterapia jest równorzędnym zamiennikiem kompleksowego leczenia konwencjonalnego chorób przyzębia.
+B. Lasery diodowe mogą zastąpić skaling, ponieważ ich promieniowanie jest bardzo dobrze absorbowane przez zmineralizowane złogi nazębne.
+C. Zabiegi laserowe dają lepsze efekty kliniczne jako monoterapia niż w połączeniu ze skalingiem i wygładzaniem powierzchni korzenia.
+D. O doborze urządzenia decyduje w pierwszej kolejności klasa bezpieczeństwa lasera, a długość emitowanej fali i tryb pracy mają dla efektu klinicznego znaczenie drugorzędne.
+E. Laseroterapia stanowi uzupełnienie leczenia konwencjonalnego, a do laserowego usuwania złogów nazębnych wskazane są lasery erbowe.

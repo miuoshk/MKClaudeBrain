@@ -1,0 +1,175 @@
+{
+  "batch_label": "e_mju_zal_2025",
+  "topic_id": "MJU-ZAL",
+  "questions": [
+    {
+      "id": "mju-zal-151",
+      "text": "Pierwotne środowisko bytowania pałeczek z rodzaju Aggregatibacter to:",
+      "options": [
+        "błona śluzowa podniebienia",
+        "dno jamy ustnej",
+        "grzbiet języka",
+        "szczeliny dziąsłowe",
+        "powierzchnie styczne zębów"
+      ],
+      "correct": "d",
+      "explanation": "***Aggregatibacter actinomycetemcomitans*** (AA) bytuje pierwotnie w **kieszonkach/szczelinach dziąsłowych** — jego idealna nisza ze względu na **kapnofilność** (5-10% CO2, dostępność w warstwach beztlenowych biofilmu) i **bogactwo białek** w GCF (do proteolizy). Klinicznie: kluczowy patogen **dziecięcego/agresywnego periodontitis** (Q25/2023, Q112/2019) — leukotoksyna niszczy neutrofile. Pułapki: **(A) podniebienie** — głównie ziarniaki Gram(+) (paciorkowce *mitis*-group). **(B) dno jamy ustnej** — *Lactobacillus*, *Veillonella*, paciorkowce. **(C) grzbiet języka** — *S. salivarius*, *Veillonella*, krętki (źródło VSC i halitozy). **(E) powierzchnie styczne** — *Actinomyces* dominuje biofilm aproksymalny (Q14/2023). Klucz: AA = kieszonki = ”dom periodontopatogenów”."
+    },
+    {
+      "id": "mju-zal-152",
+      "text": "Ile bakterii powstanie po 2 godzinach, jeśli początkowo były dwie, a czas podwajania wynosił 20 minut?",
+      "options": [
+        "32",
+        "64",
+        "128",
+        "256",
+        "512"
+      ],
+      "correct": "c",
+      "explanation": "**Wzrost wykładniczy bakterii**: N(t) = N₀ × 2^(t/T), gdzie N₀ = 2 (początek), T = 20 min (czas podwajania), t = 120 min (2 godziny). Liczba podziałów: 120 ÷ 20 = **6**. Zatem N = 2 × 2⁶ = 2 × 64 = **128**. Mnemotechniczne sprawdzenie: każde 20 min liczba podwaja się: 2 → 4 → 8 → 16 → 32 → 64 → 128. Dokładnie 6 kroków = 6 podwojeń. Pułapki: **(A) 32** — zapomnienie o początkowych 2 bakteriach (czyli 2⁵ zamiast 2 × 2⁶). **(B) 64** — pomyłka liczby kroków (5 zamiast 6). **(D) 256** — jeden krok za dużo (8 podziałów). **(E) 512** — 9 podziałów. Klucz: zawsze sprawdzaj N₀, czas T i czas całkowity t przed podstawieniem do wzoru."
+    },
+    {
+      "id": "mju-zal-153",
+      "text": "Streptococcus oralis należy do grupy:",
+      "options": [
+        "S. gordonii",
+        "S. vestibularis",
+        "S. agalactiae",
+        "S. sanguis",
+        "prawidłowe są odpowiedzi A i D"
+      ],
+      "correct": "e",
+      "explanation": "***S. oralis*** należy do **grupy mitis** (*mitis-group streptococci*) — paciorkowce zieleniące, alfa-hemolizujące, *pionierzy zdrowej płytki* (Q11/2023). W grupie mitis razem są: ***S. mitis***, ***S. oralis***, ***S. sanguinis*** (dawniej *S. sanguis* — D), ***S. gordonii*** (A), ***S. parasanguinis***. Wszystkie te gatunki ekologicznie i filogenetycznie blisko powiązane — fermentują podobnie, dzielą wspólne adhezyny do osłonki nabytej. Stąd **A + D = E**. Pułapki: **(B) S. vestibularis** — grupa **salivarius** (razem z *S. salivarius* i *S. thermophilus*), nie mitis. **(C) S. agalactiae** — grupa B Lancefield, paciorkowiec β-hemolizujący, patogen ginekologiczno-położniczy (zakażenia noworodków), zupełnie inna kategoria. Klucz: grupa mitis = ”cisi pionierzy zdrowej płytki”, m.in. *S. oralis*, *S. mitis*, *S. sanguinis*, *S. gordonii*."
+    },
+    {
+      "id": "mju-zal-154",
+      "text": "Które bakterie nie wytwarzają kwasu tejchojowego i lipotejchojowego?",
+      "options": [
+        "Stomatococcus mucilagenosus",
+        "Streptococcus mutans",
+        "Neisseria subflava",
+        "Lactobacillus acidophilus",
+        "Actinomyces naeslundii"
+      ],
+      "correct": "c",
+      "explanation": "**Kwasy tejchojowe (WTA)** i **lipotejchojowe (LTA)** to **specyficzne komponenty ściany komórkowej bakterii Gram-DODATNICH** — kotwiczone w peptydoglikanie (WTA) lub w błonie cytoplazmatycznej (LTA). Pełnią funkcję: stabilizacja ściany, regulacja autolizy, adhezja, modulacja odpowiedzi immunologicznej. ***Neisseria subflava*** (C) to **Gram-UJEMNA dwoinka** (Q11/2023, Q114/2019) — ma LPS w błonie zewnętrznej zamiast LTA/WTA. Stąd **C** = jedyna z listy bez tych kwasów. Pozostałe to **Gram-DODATNIE**: **(A) Stomatococcus mucilagenosus** — Gram(+) ziarniak (obecnie *Rothia mucilaginosa*). **(B) S. mutans** — Gram(+) ziarniak. **(D) L. acidophilus** — Gram(+) pałeczka (Q134/2019). **(E) A. naeslundii** — Gram(+) pałeczka nitkowata. Klucz prosty: **LTA/WTA tylko Gram(+)**; reszta z Gram(-) ma LPS/LOS jako odpowiednik strukturalny."
+    },
+    {
+      "id": "mju-zal-155",
+      "text": "Streptococcus mitis wg klasyfikacji Lancefield należy do:",
+      "options": [
+        "grupy A",
+        "grupy B",
+        "grupy C",
+        "grupy D",
+        "brak poprawnej odpowiedzi"
+      ],
+      "correct": "e",
+      "explanation": "**Klasyfikacja Lancefield** (Rebecca Lancefield, 1933) opiera się na **antygenach węglowodanowych ściany komórkowej** (antygen C, polisaharydy). Obejmuje grupy A-W. Klasyczne klinicznie ważne: **A** = *S. pyogenes* (angina, szkarlatyna, RHD), **B** = *S. agalactiae* (zakażenia noworodków), **C** = *S. equi/dysgalactiae*, **D** = *Enterococcus* (kiedyś) + *S. bovis*. ***S. mitis*** wraz z całą **grupą viridans/mitis** (Q153) — paciorkowce zieleniące — **NIE MA antygenu Lancefield**! Ściana jest morfologicznie ”niesklasyfikowalna” w tym schemacie. Stąd **E = brak poprawnej odpowiedzi**. Pułapki: **(A, B, C, D)** — wszystkie konkretne grupy są błędne, viridans/mitis są poza systemem Lancefield. Klucz dydaktyczny: jeżeli pytanie o Lancefield + viridans-group (mitis, sanguinis, mutans, salivarius, anginosus) → automatycznie ”brak grupy”."
+    },
+    {
+      "id": "mju-zal-156",
+      "text": "Plamki Koplika są charakterystyczne dla wirusa:",
+      "options": [
+        "odry",
+        "różyczki",
+        "HIV",
+        "HBV",
+        "świnki"
+      ],
+      "correct": "a",
+      "explanation": "**Plamki Koplika** (*Koplik spots*) — białe punkciki z czerwoną otoczką na **błonie śluzowej policzków naprzeciw zębów trzonowych górnych**. Patognomoniczne dla **odry** (*Measles*, *Morbillivirus*, paramyxowirus RNA) — pojawiają się **2-4 dni PRZED wysypką skórną**, w fazie nieżytowej. Klinicznie ważne: pozwalają na **wczesną diagnozę** i izolację chorego (odra jest wysoce zakaźna — R0 ~12-18, najwyższe z chorób zakaźnych ludzi). Pułapki — *inne wysypki wirusowe*: **(B) różyczka** (*Rubella*) — plamki Forschheimera na podniebieniu miękkim (rzadziej), wysypka skórna z węzłami chłonnymi za uchem. **(C) HIV** — brak charakterystycznych plamek śluzówkowych w fazie ostrej. **(D) HBV** — żółtaczka, brak plamek śluzówkowych. **(E) świnka** (*Mumps*) — zapalenie ślinianek przyusznych, brak plamek. Klucz mnemoniczny: *plamki Koplika = odra; pierwsze, śluzówkowe, przed wysypką*."
+    },
+    {
+      "id": "mju-zal-157",
+      "text": "Zewnątrzkomórkowy wielocukier wytwarzają wszystkie bakterie za wyjątkiem:",
+      "options": [
+        "Streptococcus salivarius",
+        "Streptococcus parasanguinis",
+        "Streptococcus mutans",
+        "Actinomyces viscosus",
+        "Rothia dentocariosa"
+      ],
+      "correct": "b",
+      "explanation": "**Zewnątrzkomórkowe polisacharydy (EPS)** to składnik matrycy biofilmu (Q101/2019) — produkują je głównie bakterie posiadające **glukozylotransferazy (GTF)** lub **fruktozylotransferazy (FTF)**. ***S. parasanguinis*** — z grupy mitis (Q153), pionier zdrowej płytki, NIE wytwarza zewnątrzkomórkowych polimerów cukrowych jak inni paciorkowce próchnicowo aktywni. Stąd **B**. Pozostałe **wytwarzają EPS**: **(A) S. salivarius** — produkuje **lewan** (polimer fruktozy) z sacharozy FTF (Q34/2023, Q123/2019). **(C) S. mutans** — produkuje **glukany (mutany)** GTF (Q6/2023, Q33/2023) — fundament kariogenności. **(D) A. viscosus** — produkuje **levan-like polimery** (stąd nazwa *viscosus* = lepki). **(E) R. dentocariosa** — produkuje śluzowate ekstracelularne polisacharydy. Klucz: *S. parasanguinis* = mitis, pionier, nie matrycowy."
+    },
+    {
+      "id": "mju-zal-158",
+      "text": "Jaki związek może przeprowadzać alkilację reszt terminalnych: hydroksylowej, karboksylowej, aminowej?",
+      "options": [
+        "tlenek etylenu",
+        "formaldehyd",
+        "nadtlenek wodoru",
+        "odpowiedzi A i B",
+        "odpowiedzi A, B i C"
+      ],
+      "correct": "d",
+      "explanation": "**Alkilacja** = wprowadzenie grupy alkilowej (-CH3, -CH2-) do reaktywnych grup funkcyjnych (-OH, -COOH, -NH2, -SH) w białkach i kwasach nukleinowych → trwałe modyfikacje denaturujące. **Klasyczne alkilatory dezynfekcyjne/sterylizujące**: **(A) Tlenek etylenu (EtO)** — gaz, sterylizacja niskotemperaturowa wrażliwych narzędzi (np. plastiki, elektronika); alkiluje DNA i białka. **(B) Formaldehyd (HCHO)** — utrwalacz histologiczny + sterylizator gazowy; tworzy mostki metylenowe między aminokwasami. Stąd **D = A + B**. **(C) Nadtlenek wodoru (H2O2)** — NIE jest alkilatorem! H2O2 to **utleniacz** generujący wolne rodniki •OH (Q148/2019). Mechanizm zupełnie inny. Stąd opcja E (A+B+C) jest pułapką. Klucz dydaktyczny: dwa wielkie mechanizmy dezynfekcji to **alkilacja** (EtO, HCHO, GA) i **utlenianie** (H2O2, PAA, NaOCl, jod, KMnO4) — Q42/2025."
+    },
+    {
+      "id": "mju-zal-159",
+      "text": "Lipopolisacharyd nie wchodzi w skład ściany u:",
+      "options": [
+        "Porphyromonas gingivalis",
+        "Lactobacillus casei",
+        "Veillonella parvula",
+        "Neisseria mucosa",
+        "Prevotella intermedia"
+      ],
+      "correct": "b",
+      "explanation": "**Lipopolisacharyd (LPS)** = endotoksyna **bakterii Gram-UJEMNYCH**, składnik błony zewnętrznej. Struktura: **lipid A** (toksyczna kotwica) + **rdzeń węglowodanowy** + **antygen O** (zmienny łańcuch). ***Lactobacillus casei*** to **Gram-DODATNIA pałeczka** (Q4 z 2023, Q124/2019) — w ścianie ma peptydoglikan + LTA/WTA (Q154), brak LPS. Stąd **B**. Pozostałe to **Gram-UJEMNE**, wszystkie mają LPS lub LOS: **(A) P. gingivalis** — Gram(-), LPS atypowy (lipid A z 5 łańcuchami acylowymi zamiast 6 → słabsza aktywacja TLR4). **(C) V. parvula** — Gram(-) ziarniak beztlenowy (Q66/2022), ma LPS. **(D) N. mucosa** — Gram(-), ma **LOS** (lipooligosacharyd — wersja LPS bez antygenu O, charakterystyczna dla *Neisseria* — Q11/2023). **(E) P. intermedia** — Gram(-), LPS. Klucz: LPS = tylko Gram(-); Gram(+) ma LTA/WTA."
+    },
+    {
+      "id": "mju-zal-160",
+      "text": "W przypadku podejrzenia zakażenia jamy ustnej związanego z używaniem protez, należy wykonać badanie mikrobiologiczne wykorzystując podłoże:",
+      "options": [
+        "Löwensteina-Jensena",
+        "Thayera-Martina",
+        "Sabourauda",
+        "SF (z selenianem sodu)",
+        "agar czekoladowy"
+      ],
+      "correct": "c",
+      "explanation": "**Zakażenie protetyczne jamy ustnej** = **kandydoza protetyczna** (*denture stomatitis*) — ***Candida albicans*** dominuje (Q15/2023, Q83/2022, Q108/2019). Akryl protezy adsorbuje ślinę → osłonka pseudomucynowa → adhezja *Candida* przez Hwp1, Als → biofilm → zapalenie błony śluzowej pod protezą (typ I-III wg Newtona). Diagnostyka: **podłoże Sabourauda** (Q44/2023, Q130/2019) — niskie pH (5,6), wysoka glukoza, chloramfenikol → selekcjonuje grzyby. Pułapki — *inne podłoża*: **(A) Löwenstein-Jensen** — dla *Mycobacterium* (Q46/2023), zawiera zieleń malachitową + jaja kurze; izolacja prątków. **(B) Thayer-Martin** — selektywne dla *N. gonorrhoeae* (zawiera vankomycynę, kolistynę, nystatynę, trimetoprim — VCNT). **(D) SF / selenian sodu** — wzbogacenie dla pałeczek Gram(-) jelitowych (*Salmonella*, *Shigella*). **(E) agar czekoladowy** — dla *Haemophilus*, *Neisseria* (Q106/2019). Klucz: protezy = *Candida* = Sabouraud."
+    },
+    {
+      "id": "mju-zal-161",
+      "text": "Rolę autoinduktorów dla bakterii Gram-ujemnych w biofilmie pełnią:",
+      "options": [
+        "alfa-butyrylolaktony",
+        "gamma-butyrylolaktony",
+        "acylowane laktony homoseryny",
+        "acylowane laktony homocysteiny",
+        "trans-aminolaktony"
+      ],
+      "correct": "c",
+      "explanation": "Powtórka z 2019 (Q103) i 2023 (Q30) — **AHL (N-acyl-homoserine lactones)** to klasyczne autoinduktory **bakterii Gram-UJEMNYCH** w quorum sensing. Małe lipofilne cząsteczki, swobodnie dyfundują przez błonę zewnętrzną. System *LuxI/LuxR*: *LuxI* syntetaza AHL, *LuxR* receptor cytoplazmatyczny. Aktywują geny biofilmu, wirulencji, bioluminescencji. Pułapki: **(A) alfa-butyrylolaktony** — atypowa modyfikacja, nieklasyczne. **(B) gamma-butyrylolaktony** — autoinduktory **Streptomyces** (bakterie glebowe Gram+), nie typowe dla jamy ustnej. **(D) acylowane laktony homocysteiny** — niuans! Homoseryna (HSL) vs homocysteina — różnica jednej grupy SH; podpucha o jeden atom. **(E) trans-aminolaktony** — nieistniejąca klasa. Klucz: **AHL = Gram(-)**, **AIP = Gram(+) oligopeptydy**, **AI-2 (DPD) = uniwersalny** (interspecies)."
+    },
+    {
+      "id": "mju-zal-162",
+      "text": "Charakterystyczne ”kolby kukurydzy” w płytce poddziąsłowej wytwarzają:",
+      "options": [
+        "Lactobacillus casei",
+        "Eubacterium yurii",
+        "Actinomyces viscosus",
+        "Actinomyces naeslundii",
+        "Fusobacterium nucleatum"
+      ],
+      "correct": "b",
+      "explanation": "**”Kolby kukurydzy”** (*corn cob structures*) — charakterystyczne agregaty mikrobiologiczne w płytce poddziąsłowej widoczne w SEM/TEM, gdzie centralna pałeczka (np. ***Eubacterium yurii***) jest obłożona radialnie przez ziarniaki paciorkowców → wygląd przypominający kolbę kukurydzy lub szczotkę do butelek. ***E. yurii*** to Gram(+) beztlenowiec, klasyczny ”trzon” struktury kolby. **Funkcja**: koagregacja międzygatunkowa stabilizuje strukturę biofilmu. Pułapki — inne struktury w biofilmie: **(C, D) Actinomyces viscosus/naeslundii** — tworzą ”corn cob” z paciorkowcami też, ale historycznie nazwa ”kolby kukurydzy” przypisywana *Eubacterium*. **(E) Fusobacterium nucleatum** — tworzy struktury ”bridge” (*bridging organism*) między pierwszymi a późnymi kolonizatorami (Q24/2023), ale to inna geometria. **(A) L. casei** — Gram(+) pałeczka, nie tworzy ”kolb”. Klucz: kolby kukurydzy = *E. yurii* (lub *Actinomyces*) jako trzon + paciorkowce obłożone."
+    },
+    {
+      "id": "mju-zal-163",
+      "text": "U pacjentów z zaawansowaną chorobą przyzębia i głębokimi kieszonkami okołozębowymi stwierdza się obecność bakterii należących do kompleksu czerwonego, czyli:",
+      "options": [
+        "Porphyromonas gingivalis, Treponema denticola, Tannerella forsythia",
+        "Porphyromonas gingivalis, Prevotella intermedia, Peptostreptococcus anaerobius",
+        "Streptococcus mutans, Lactobacillus acidophilus",
+        "Candida albicans, Candida glabrata",
+        "Actinomyces israelii i inne promieniowce"
+      ],
+      "correct": "a",
+      "explanation": "**Kompleks czerwony Socranskyego** (1998) — klasyczna triada periodontopatogenów przewlekłego periodontitis dorosłych: ***Porphyromonas gingivalis*** (Q19/2019, Q23/2023) + ***Treponema denticola*** (Q117/2019) + ***Tannerella forsythia*** (dawniej *Bacteroides forsythus*). Stąd **A**. Synergiczna współpraca: *P. gingivalis* (gingipainy → niszczy IgA, kolagen), *T. denticola* (dentilizyna, motilność → wnika do nabłonka), *T. forsythia* (cysteinowe proteazy, SLP osłonka). Pozostałe to **inne kompleksy lub poza klasyfikacją**: **(B) P. intermedia + Peptostreptococcus** — kompleks **pomarańczowy**, prekursor czerwonego (oranizacja-rekrutacja czerwonego do biofilmu). **(C) S. mutans + Lactobacillus** — patogeny próchnicy, NIE periodontitis (źle pomylone choroby!). **(D) Candida** — kandydoza śluzówkowa, nie periodontitis. **(E) Actinomyces** — promienica lub komensal, nie czerwony. **Typo źródłowy**: ”Porphyromonax” → naprawione na ”Porphyromonas”. Klucz: czerwony = P.g. + T.d. + T.f."
+    }
+  ]
+}

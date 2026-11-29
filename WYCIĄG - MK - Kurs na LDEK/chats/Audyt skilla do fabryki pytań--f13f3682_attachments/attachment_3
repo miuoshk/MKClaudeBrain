@@ -1,0 +1,124 @@
+Werdykt: **batch blokuję. Nie nadaje się jeszcze do produkcji ani do SQL-a.** Jest wyraźnie lepszy językowo od wcześniejszych prób, ale mechanizm kontroli dystraktorów i samoaudytu miejscami tylko udaje, że działa.
+
+Najpoważniejszy problem: sekcja `PROJEKT` zawiera błędne informacje o tym, jak zbudowano odpowiedzi. To znaczy, że bot potrafi wygenerować profesjonalnie brzmiącą dokumentację dystraktora, która nie odpowiada rzeczywistej treści pytania.
+
+## Co działa
+
+* Jest dokładnie 20 pytań: `ORTO-006`–`ORTO-025`.
+* Każde ma komplet A–E i pojedynczy klucz.
+* Rozkład kluczy jest idealny: **A/B/C/D/E po 4**, maksymalnie dwie takie same odpowiedzi z rzędu.
+* Wszystkie pytania wielostwierdzeniowe mają poprawny stem:
+  `Oceń poprawność stwierdzeń dotyczących...`
+* Odpowiedzi w nich zawierają wyłącznie numery — wcześniejszy problem z „zgodne z prawdą są pozycje...” został usunięty.
+* Nie ma języka typu „według podręcznika” czy „na podstawie materiału”.
+* `ORTO-016` ma poprawny klucz A: oryginalna metoda Baccettiego rzeczywiście lokalizuje szczyt wzrostu żuchwy między CVMS II i III. [Baccetti, Franchi i McNamara](https://pubmed.ncbi.nlm.nih.gov/12169031/).
+
+## Awarie systemowe
+
+### 1. Pytania wielostwierdzeniowe nie przechodzą bramki
+
+Jest ich aż **8/20, czyli 40% batcha**. Wszystkie:
+
+* mają dokładnie trzy prawdziwe stwierdzenia;
+* mają niezrównoważoną częstość występowania numerów w A–E;
+* naruszają mechanizm equal-statement-saturation;
+* tworzą przewidywalny wzorzec: pozycja 5 jest prawdziwa w **6/8 pytań, czyli 75%**.
+
+Automatyczna bramka truth-mask: **FAIL**.
+
+To nie jest drobiazg. Student może zacząć rozwiązywać konstrukcję odpowiedzi zamiast wiedzę.
+
+### 2. „PROJEKT” halucynuje własną konstrukcję
+
+Przeanalizowałem deklaracje typu:
+
+> `mutacja=podmiana pozycji 4 na 3`
+
+i porównałem je matematycznie z rzeczywistą różnicą między kluczem a danym zestawem.
+
+* zadeklarowane konkretne podmiany: **20**;
+* zgodne z rzeczywistą zmianą: **5**;
+* błędne: **15/20, czyli 75%**.
+
+Przykład `ORTO-007`:
+
+* klucz E: `2, 4 i 5`;
+* A: `3, 4 i 5`;
+* rzeczywista mutacja: **2 → 3**;
+* dokumentacja twierdzi: **4 → 3**.
+
+Czyli samoaudyt nie audytuje — generuje kolejną warstwę tekstu. To jest obecnie największa dziura fabryki.
+
+### 3. Źródło nie jest związane z batchem
+
+Batch podaje lokalizatory `[s.7]`–`[s.31]`, ale nie zawiera:
+
+* identyfikatora źródła,
+* hasha PDF-a,
+* indeksu lokalizatorów,
+* osobnych dowodów dla każdego stwierdzenia i dystraktora.
+
+Dostępny PDF ortodontyczny ma 20 stron i przedstawia inny rozdział, więc nie jest źródłem odpowiadającym tym lokalizatorom. Nie da się zatem formalnie potwierdzić source-grounding. Jedno zdanie „dowodu” nie wystarcza do potwierdzenia pięciu stwierdzeń.
+
+### 4. Trudność jest sztucznie napompowana
+
+* 18 pytań oznaczono jako „trudne”;
+* 1 jako „bardzo trudne”;
+* 1 jako „średnie”.
+
+Tymczasem część to zwykłe odtwarzanie pojedynczej daty albo relacji, np. `ORTO-006`, `020`, `021`. Trudność często wynika z pięciu stwierdzeń lub pamięciówki, a nie z wymagającej operacji poznawczej.
+
+## Audyt pozycji
+
+| ID  | Werdykt         | Najważniejszy problem                                                                                                                                                                                             |
+| --- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 006 | Do zachowania   | Klucz D jest spójny, ale w negatywnym SBA A/B/C/E są prawdziwymi foilami, a `PROJEKT` błędnie opisuje je jak fałszywe mutacje.                                                                                    |
+| 007 | Naprawić        | Klucz E spójny; wadliwe kombinacje i nieprawdziwa dokumentacja mutacji.                                                                                                                                           |
+| 008 | Blisko gotowego | Klucz E stabilny, sensowna sekwencja; wymaga związania ze źródłem i wyjaśnień A–E.                                                                                                                                |
+| 009 | Naprawić        | Robotyczne „Która ocena zależności...”; E ma 21 słów przy medianie około 12.                                                                                                                                      |
+| 010 | **Odrzucić**    | B i C mogą być uznane za prawdziwe. Uzasadnienie przeczy stemowi i cytowanemu dowodowi, mówiąc raz o tej samej, a raz o przeciwległych powierzchniach.                                                            |
+| 011 | Naprawić        | Treść klucza A jest spójna, lecz konstrukcja kombinacji i opis mutacji są wadliwe.                                                                                                                                |
+| 012 | **Odrzucić**    | „Diastema w szczęce” jest niedoprecyzowana. Uzasadnienie mówi o poprawie po wyrznięciu drugich trzonowców mlecznych u ośmiolatka — etap ten dawno już nastąpił.                                                   |
+| 013 | Naprawić        | Klucz A prawdopodobny; błędne maski i mutacje. Mnemonik pomija trzecie podniesienie zwarcia.                                                                                                                      |
+| 014 | Naprawić        | Klucz C stabilny, ale dwa dystraktory wykorzystują sygnalizujące `zawsze`; stem jest typowo generatorowy.                                                                                                         |
+| 015 | Wstrzymać       | Poza wadliwą kombinacją konieczne jest sprawdzenie źródła dla zamykania ciemiączka potylicznego i terminów kościozrostów.                                                                                         |
+| 016 | Do zachowania   | Klucz A potwierdzony; D jest przesadnie długie, E odległe i zawiera `wyłącznie`. Miesza się też nomenklaturę pięcio- i sześciostopniowej metody CVM. [Przewodnik CVM](https://pubmed.ncbi.nlm.nih.gov/29337631/). |
+| 017 | Naprawić        | B spójne, ale kombinacje i dowody niepełne; uzasadnienie dodaje zbyt szerokie twierdzenie o implantach i chirurgii.                                                                                               |
+| 018 | **Odrzucić**    | Niebezpieczny błąd zakresu: „stałe zęby trzonowe” potraktowano zbiorczo, mimo różnej chronologii M1, M2 i M3. Jeden cytat nie pokrywa pięciu twierdzeń.                                                           |
+| 019 | Naprawić        | E prawdopodobne, ale tylko A jest naprawdę konkurencyjne; B–D to odległe wypełniacze.                                                                                                                             |
+| 020 | Naprawić        | D poprawne; A i E są praktycznie tym samym błędem kierunku, więc jeden dystraktor jest zmarnowany.                                                                                                                |
+| 021 | **Odrzucić**    | `3 mm` nie pochodzi z sąsiedniej wartości źródłowej, tylko zostało wymyślone jako „plausible”. E zmienia jednocześnie strukturę i czas.                                                                           |
+| 022 | Naprawić        | C spójne; ponownie wadliwe kombinacje i fałszywy opis podmian.                                                                                                                                                    |
+| 023 | Mocno naprawić  | B prawdopodobne, ale nie nazwano wariantu metody CVM, a odpowiedź łączy protrakcję z ekspansją mimo braku informacji o zwężeniu poprzecznym.                                                                      |
+| 024 | **Odrzucić**    | D i E odpowiadają na pytanie „nie należy do przyczyn”: D jest mechanizmem pierwotnym, a E definicją/skutkiem, nie przyczyną. Dwie defensywne odpowiedzi.                                                          |
+| 025 | Naprawić        | Klucz C spójny, ale pytanie ponownie oblewa bramkę kombinacji i nie ma dowodu dla każdego stwierdzenia.                                                                                                           |
+
+Bilans:
+
+* **3 konstrukty blisko zachowania:** 006, 008, 016;
+* **12 do naprawy;**
+* **5 do wyrzucenia i wygenerowania od nowa:** 010, 012, 018, 021, 024;
+* **0/20 gotowych produkcyjnie**, ponieważ żadne nie ma kompletnego, hash-związanego pakietu dowodowego.
+
+## Co trzeba dodać do skilla
+
+Najpilniejsze są cztery twarde bramki:
+
+1. **Mutation Reality Gate**
+   Automat wylicza faktyczną różnicę klucz–dystraktor i porównuje ją z deklarowanym `X → Y`. Niezgodność = natychmiastowy reject.
+
+2. **Combination Sampler Only**
+   Bot nie może sam pisać kombinacji A–E. Muszą pochodzić wyłącznie z deterministycznego samplera, który pilnuje saturacji i zmienności liczby prawdziwych zdań.
+
+3. **Semantic Counterexample Gate**
+   Drugi solver ma szukać alternatywnej odpowiedzi wynikającej z dosłownego brzmienia stema. Wyłapałby `ORTO-010` i `024`.
+
+4. **Explanation–Item Consistency Gate**
+   Uzasadnienie musi zostać rozbite na atomowe twierdzenia i porównane ze stemem, kluczem oraz dowodem. Dzięki temu nie przejdzie sytuacja „ta sama powierzchnia” → „przeciwległe powierzchnie”.
+
+Automatyczne raporty: [draft_audit.json](sandbox:/workspace/scratch/68950b3706f1/audit_orto_batch20/draft_audit.json) i [rhythm_report.json](sandbox:/workspace/scratch/68950b3706f1/audit_orto_batch20/rhythm_report.json).
+
+`execution_surface=standard_chat`
+`release_ceiling=structural_draft`
+`run_id=AUDIT-ORTO-20260807-01`
+`receipt_sha256=279c4e74e468dbda33cfe45817c9430b446613b5440a74510d53caf4e05ffade`

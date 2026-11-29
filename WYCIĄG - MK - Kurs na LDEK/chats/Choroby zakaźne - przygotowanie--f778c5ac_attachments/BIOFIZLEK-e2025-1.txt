@@ -1,0 +1,1120 @@
+ID: BIOFIZLEK-1
+NR_LOKALNY: 1
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Błędy pomiarowe
+PODTEMAT: estymatory wartości rzeczywistej
+PYTANIE: Aby zmniejszyć błąd wyznaczenia mierzonej wielkości zwiększamy liczbę pomiarów. Przybliżeniem wartości rzeczywistej mierzonej wielkości, obliczonej z szeregu pomiarowego, jest:
+A: Średnia
+B: Wariancja
+C: Odchylenie standardowe
+D: Błąd standardowy
+POPRAWNA: A
+WYJAŚNIENIE:
+Najlepszym estymatorem wartości rzeczywistej jest **średnia arytmetyczna** szeregu pomiarowego — wraz ze wzrostem liczby pomiarów dąży ona do wartości prawdziwej (prawo wielkich liczb). **Wariancja** i **odchylenie standardowe** opisują rozrzut wyników wokół średniej, a nie samą wartość. **Błąd standardowy** (odchylenie standardowe średniej) określa niepewność wyznaczenia średniej i maleje jak **$1/\sqrt{n}$**, ale jest miarą precyzji, nie estymatorem wartości mierzonej.
+---
+ID: BIOFIZLEK-2
+NR_LOKALNY: 2
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Błędy pomiarowe
+PODTEMAT: miary rozrzutu
+PYTANIE: Która z miar statystycznych informuje, jak bardzo poszczególne wartości w zbiorze różnią się od średniej arytmetycznej, i jest obliczana jako średnia arytmetyczna kwadratów tych odchyleń?
+A: Błąd standardowy
+B: Błąd względny
+C: Wariancja
+D: Odchylenie standardowe
+POPRAWNA: C
+WYJAŚNIENIE:
+**Wariancja** to średnia arytmetyczna **kwadratów odchyleń** od średniej ($\sigma^2$) — definicja wprost odpowiada opisowi. **Odchylenie standardowe** to pierwiastek z wariancji ($\sigma$), więc ma jednostkę wielkości mierzonej, a nie jej kwadrat. **Błąd standardowy** to $\sigma/\sqrt{n}$. **Błąd względny** to stosunek błędu bezwzględnego do wartości mierzonej, wyrażany zwykle w procentach. Klucz wyróżnia kwadrat odchyleń, co jednoznacznie wskazuje wariancję.
+---
+ID: BIOFIZLEK-3
+NR_LOKALNY: 3
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Błędy pomiarowe
+PODTEMAT: wzory na rozrzut
+PYTANIE: Po wykonaniu n pomiarów wielkości X obliczamy parametry statystyczne. Równanie $\sqrt{\dfrac{1}{n(n-1)}\sum_{i=1}^{n}\left(x_i - \bar{x}\right)^2}$ jest wykorzystywane do obliczenia:
+A: Błędu standardowego
+B: Błędu bezwzględnego pomiaru
+C: Wariancji
+D: Odchylenia standardowego
+POPRAWNA: A
+WYJAŚNIENIE:
+Wzór z mianownikiem **$n(n-1)$** pod pierwiastkiem (suma kwadratów odchyleń od średniej) opisuje **błąd standardowy średniej**, czyli niepewność wyznaczenia wartości średniej. Sama **wariancja** próby ma postać $\frac{1}{n-1}\sum(x_i-\bar{x})^2$ — bez dodatkowego $n$ i bez pierwiastka, a **odchylenie standardowe** to jej pierwiastek. **Błąd bezwzględny** to różnica wartości zmierzonej i rzeczywistej. Dodatkowe dzielenie przez $n$ (uśrednienie) jednoznacznie wskazuje błąd standardowy.
+---
+ID: BIOFIZLEK-4
+NR_LOKALNY: 4
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Błędy pomiarowe
+PODTEMAT: współczynnik korelacji Pearsona
+PYTANIE: Współczynnik liniowej korelacji (współczynnik Pearsona) charakteryzuje zależność między dwoma zmiennymi. Gdy jest dodatni, odpowiada funkcji:
+A: Malejącej, a jego wartości mieszczą się w zakresie od –1 do 1
+B: Rosnącej, a jego wartości mieszczą się w zakresie od 0 do 1
+C: Malejącej, a jego wartości mieszczą się w zakresie od 0 do 1
+D: Rosnącej, a jego wartości mieszczą się w zakresie od –1 do 1
+POPRAWNA: D
+WYJAŚNIENIE:
+Współczynnik Pearsona **r** przyjmuje wartości z całego zakresu **od −1 do 1**. Znak **dodatni** oznacza zależność **rosnącą** (wzrost jednej zmiennej wiąże się ze wzrostem drugiej), znak ujemny — malejącą. Wartość bezwzględna bliska 1 to silna korelacja liniowa, bliska 0 — brak liniowego związku. Pełny zakres r to zawsze [−1, 1], niezależnie od znaku, więc opcje ograniczające do [0, 1] są błędne.
+---
+ID: BIOFIZLEK-5
+NR_LOKALNY: 5
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: źródła pola magnetycznego
+PYTANIE: W metodzie NMR wykorzystywane jest silne pole magnetyczne. Źródłem pola magnetycznego w ogólnym przypadku mogą być:
+A: Nieruchome ładunki i prądy elektryczne
+B: Ładunki przeciwnego znaku na okładkach kondensatora i elektromagnesy
+C: Nieruchome ładunki i magnesy
+D: Zwoje, przez które przepływa prąd elektryczny, i magnesy
+POPRAWNA: D
+WYJAŚNIENIE:
+Pole magnetyczne wytwarzają **poruszające się ładunki** — prąd elektryczny płynący w **zwojach** (elektromagnes, cewka) oraz **magnesy trwałe** (uporządkowane momenty magnetyczne). **Nieruchome ładunki** wytwarzają wyłącznie pole elektryczne, więc opcje je wymieniające są błędne. W tomografach MRI źródłem stałego pola $B_0$ jest najczęściej cewka nadprzewodząca (zwoje z prądem), co odpowiada wskazanej odpowiedzi.
+---
+ID: BIOFIZLEK-6
+NR_LOKALNY: 6
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: rezonans
+PYTANIE: Rezonans występuje w układach biologicznych i przyrządach badawczych. Zjawisko to polega na przekazie energii z jednego układu drgającego do drugiego:
+A: O stałej amplitudzie drgań i częstotliwości wymuszonej niezależnej od struktury układu odbierającego energię
+B: O najmniejszej amplitudzie drgań i częstotliwości wymuszającej określonej przez układ przesyłający energię
+C: O największej amplitudzie drgań dla częstotliwości wymuszającej określonej przez strukturę układu odbierającego energię
+D: Z amplitudą drgań proporcjonalną do częstotliwości wymuszającej układu
+POPRAWNA: C
+WYJAŚNIENIE:
+**Rezonans** zachodzi, gdy częstotliwość wymuszająca pokrywa się z **częstotliwością własną** układu odbierającego energię — wówczas amplituda drgań osiąga **maksimum**, a przekaz energii jest najefektywniejszy. To struktura układu odbierającego (jego częstotliwość własna) decyduje o warunku rezonansu. Pozostałe opcje błędnie wiążą amplitudę z układem przesyłającym lub czynią ją niezależną od struktury, co przeczy istocie rezonansu.
+---
+ID: BIOFIZLEK-7
+NR_LOKALNY: 7
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: czasy relaksacji T1 i T2
+PYTANIE: Wykresy przedstawiają czasowe zmiany głównych parametrów w obrazowaniu NMR po zaburzeniu wektora magnetyzacji impulsem $\pi/2$. Prawidłowo opisuje je:
+A: T1 – czas relaksacji spin-sieć, odpowiadający zmianom składowej podłużnej magnetyzacji; T2 – czas relaksacji spin-spin, odpowiadający zmianom składowej poprzecznej magnetyzacji
+B: T1 – relaksacji spin-spin, składowa podłużna; T2 – relaksacji spin-sieć, składowa poprzeczna
+C: T1 – relaksacji spin-sieć, składowa poprzeczna; T2 – relaksacji spin-spin, składowa podłużna
+D: T1 – relaksacji spin-spin, składowa poprzeczna; T2 – relaksacji spin-sieć, składowa podłużna
+POPRAWNA: A
+WYJAŚNIENIE:
+**T1 (spin-sieć)** opisuje **odbudowę składowej podłużnej** magnetyzacji (wzdłuż $B_0$) wskutek oddawania energii do otoczenia. **T2 (spin-spin)** opisuje **zanik składowej poprzecznej** wskutek defazowania spinów. Zawsze zachodzi $T_2 \le T_1$. Pozostałe warianty mieszają przypisanie czasów do mechanizmów lub składowych. Mnemonik: **T1 = podŁużna (Longitudinal), T2 = poprzeczna (Transverse)**.
+---
+ID: BIOFIZLEK-8
+NR_LOKALNY: 8
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: bezpieczeństwo MRI
+PYTANIE: Czy podczas stosowania metody MRI (obrazowanie NMR) pacjent jest narażony na promieniowanie jonizujące?
+A: Tak, ponieważ silne pole magnetyczne jonizuje materię
+B: Nie, ponieważ stosowane pole magnetyczne i pole elektromagnetyczne z zakresu radiowego nie wnikają do organizmu człowieka
+C: Tak, ponieważ pole elektromagnetyczne z zakresu radiowego jonizuje materię
+D: Nie, ponieważ w metodzie tej stosuje się silne pole magnetyczne i pole elektromagnetyczne z zakresu radiowego
+POPRAWNA: D
+WYJAŚNIENIE:
+MRI **nie wykorzystuje promieniowania jonizującego** — używa silnego **pola magnetycznego** $B_0$ i fal **radiowych (RF)**, których energia kwantu jest zbyt mała, by wybić elektrony i jonizować materię. To główna przewaga MRI nad CT. Opcja B jest błędna, bo fale RF i tak oddziałują z organizmem (na tym opiera się metoda) — nie chodzi o brak wnikania, lecz o nie-jonizujący charakter używanego promieniowania.
+---
+ID: BIOFIZLEK-9
+NR_LOKALNY: 9
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: impedancja akustyczna
+PYTANIE: W metodach ultrasonograficznych ważnymi parametrami są prędkość rozchodzenia się fali w ośrodku i gęstość ośrodka. Iloczyn tych parametrów nazywamy:
+A: Przewodnością akustyczną
+B: Tłumieniem akustycznym
+C: Impedancją akustyczną
+D: Ciśnieniem akustycznym
+POPRAWNA: C
+WYJAŚNIENIE:
+**Impedancja akustyczna** to **$Z = \rho c$** (gęstość ośrodka razy prędkość fali). Decyduje o odbiciu i przejściu fali na granicy ośrodków — im większa różnica $Z$, tym silniejsze odbicie (stąd potrzeba żelu sprzęgającego w USG, dopasowującego impedancje). **Tłumienie** opisuje zanik energii wzdłuż drogi, a **ciśnienie akustyczne** to lokalne wahania ciśnienia w fali. Iloczyn $\rho c$ jednoznacznie definiuje impedancję.
+---
+ID: BIOFIZLEK-10
+NR_LOKALNY: 10
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: definicja czasu relaksacji
+PYTANIE: Po zaburzeniu impulsem $\pi/2$ wektor magnetyzacji w NMR powraca do ustawienia zgodnego z $B_0$. Czas, po którym wartość podłużna magnetyzacji osiąga 37% wartości początkowej, nazywamy czasem:
+A: Relaksacji spin-sieć ($T_1$)
+B: Relaksacji spin-spin ($T_2$)
+C: Połowicznego zaniku sygnału
+D: Poprzecznej relaksacji spin-sieć
+POPRAWNA: A
+WYJAŚNIENIE:
+Odbudowa **składowej podłużnej** magnetyzacji (wzdłuż $B_0$) to relaksacja **spin-sieć** ($T_1$) — i to ją mierzy pytanie. Charakterystyczny czas $T_1$ opisuje powrót magnetyzacji podłużnej do równowagi wskutek oddawania energii do otoczenia (sieci). **$T_2$** (spin-spin) dotyczy zaniku składowej **poprzecznej**. Opcja D jest sprzeczna pojęciowo — relaksacja spin-sieć odnosi się do składowej podłużnej, nie poprzecznej. Mnemonik: **$T_1$ = podŁużna (Longitudinal)**.
+---
+ID: BIOFIZLEK-11
+NR_LOKALNY: 11
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: efekt piezoelektryczny
+PYTANIE: Efekt piezoelektryczny umożliwia generowanie fali ultradźwiękowej. Główna cecha tego efektu to:
+A: Przy odkształceniu kryształu pojawiają się ładunki tego samego znaku na przeciwległych ściankach
+B: Przy odkształceniu kryształu pojawiają się ładunki przeciwnych znaków na przeciwległych ściankach
+C: Przy ogrzewaniu kryształu pojawiają się ładunki przeciwnych znaków na jego ściankach
+D: Po przyłożeniu pola elektrycznego do kryształu następuje jego odkształcenie
+POPRAWNA: B
+WYJAŚNIENIE:
+**Prosty efekt piezoelektryczny**: mechaniczne **odkształcenie** kryształu (np. kwarcu) powoduje pojawienie się **ładunków przeciwnych znaków** na przeciwległych ściankach — tak działa odbiornik USG. Opcja D opisuje **odwrotny** efekt piezoelektryczny (pole → odkształcenie), wykorzystywany do nadawania fali. Opcja C to efekt **piroelektryczny** (ogrzewanie). Pytanie o cechę główną efektu wskazuje generację ładunku przy odkształceniu.
+---
+ID: BIOFIZLEK-12
+NR_LOKALNY: 12
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: natura fal dźwiękowych
+PYTANIE: Fale akustyczne (dźwiękowe) rozchodzące się w gazach i cieczach zaliczamy do:
+A: Elektromagnetycznych i poprzecznych
+B: Sprężystych i poprzecznych
+C: Elektromagnetycznych i podłużnych
+D: Sprężystych i podłużnych
+POPRAWNA: D
+WYJAŚNIENIE:
+Dźwięk to fala **sprężysta** (mechaniczna) — wymaga ośrodka materialnego i polega na lokalnych zagęszczeniach i rozrzedzeniach. W **gazach i cieczach** rozchodzi się wyłącznie jako fala **podłużna**, bo płyny nie przenoszą naprężeń ścinających (brak sztywności postaciowej). Fale poprzeczne dźwięku możliwe są tylko w ciałach stałych. Fale elektromagnetyczne nie wymagają ośrodka — to inna kategoria, więc opcje z "elektromagnetycznych" są błędne.
+---
+ID: BIOFIZLEK-13
+NR_LOKALNY: 13
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: wektor magnetyzacji próbki
+PYTANIE: Zewnętrzne pole magnetyczne powoduje, że w umieszczonej w nim próbce pojawia się wektor magnetyzacji próbki, który:
+A: Nie zależy od indukcji pola magnetycznego
+B: Jest odwrotnie proporcjonalny do indukcji pola i nie zależy od liczby jąder
+C: Jest odwrotnie proporcjonalny do liczby jąder i proporcjonalny do indukcji pola
+D: Jest proporcjonalny do indukcji pola magnetycznego oraz liczby jąder w próbce
+POPRAWNA: D
+WYJAŚNIENIE:
+Wektor magnetyzacji **M** rośnie z **indukcją pola** $B_0$ (większe pole → większa nadwyżka spinów na niższym poziomie energetycznym, zgodnie z rozkładem Boltzmanna) oraz z **liczbą jąder** w próbce (więcej momentów magnetycznych do zsumowania). Stąd proporcjonalność do obu wielkości. Im silniejsze pole i większa próbka, tym mocniejszy sygnał NMR — to fundament budowy aparatów o wysokim $B_0$.
+---
+ID: BIOFIZLEK-14
+NR_LOKALNY: 14
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Promieniowanie niejonizujące, lasery, RTG
+PODTEMAT: lampa rentgenowska
+PYTANIE: W medycynie szeroko wykorzystywane jest promieniowanie rentgenowskie powstające w lampie rentgenowskiej. Obwód wysokiego napięcia w tej lampie ma na celu:
+A: rozpędzenie elektronów do dużej prędkości w kierunku od anody do katody
+B: rozpędzenie elektronów do dużej prędkości w kierunku od katody do anody
+C: zwiększenie emisji elektronów z powierzchni anody
+D: zwiększenie emisji elektronów z powierzchni katody
+POPRAWNA: B
+WYJAŚNIENIE:
+**Wysokie napięcie anodowe** rozpędza elektrony wybite z rozgrzanej **katody** i kieruje je ku **anodzie** — uderzając w nią z dużą energią, generują promieniowanie hamowania (Bremsstrahlung) i charakterystyczne. Kierunek ruchu elektronów to zawsze **katoda → anoda** (opcja A ma go odwrócony). Samą emisję elektronów z katody zapewnia osobny **obwód żarzenia** (termoemisja), a nie obwód wysokiego napięcia — stąd opcje C i D mylą funkcje obu obwodów.
+---
+ID: BIOFIZLEK-15
+NR_LOKALNY: 15
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: rozszczepienie poziomów energetycznych
+PYTANIE: Zjawisko rozszczepienia energii jąder w zewnętrznym polu magnetycznym $B_0$ cechuje się tym, że różnica między poziomami energii jąder:
+A: Jest proporcjonalna do $B_0$ i nosi nazwę zjawiska Larmora
+B: Jest proporcjonalna do $B_0$ i nosi nazwę zjawiska Zeemana
+C: Jest odwrotnie proporcjonalna do $B_0$ i nosi nazwę zjawiska Larmora
+D: Jest odwrotnie proporcjonalna do $B_0$ i nosi nazwę zjawiska Zeemana
+POPRAWNA: B
+WYJAŚNIENIE:
+Rozszczepienie poziomów energetycznych jąder (lub elektronów) w polu magnetycznym to **zjawisko Zeemana**, a różnica energii $\Delta E = \gamma \hbar B_0$ jest **wprost proporcjonalna do $B_0$**. Im silniejsze pole, tym większy rozstaw poziomów i wyższa częstotliwość rezonansowa. **Częstotliwość Larmora** (precesji) także rośnie z $B_0$, ale samo rozszczepienie poziomów nosi nazwę Zeemana — to klucz różnicujący odpowiedzi.
+---
+ID: BIOFIZLEK-16
+NR_LOKALNY: 16
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Błędy pomiarowe
+PODTEMAT: rodzaje błędów
+PYTANIE: Błąd wynikający z braku kalibracji przyrządu pomiarowego nazywamy błędem:
+A: Bezwzględnym
+B: Przypadkowym
+C: Systematycznym
+D: Względnym
+POPRAWNA: C
+WYJAŚNIENIE:
+Brak kalibracji daje **stałe, jednokierunkowe** zaburzenie wyniku — to typowy **błąd systematyczny**, którego nie usuwa uśrednianie wielu pomiarów (wszystkie są przesunięte tak samo). **Błąd przypadkowy** jest losowy i maleje przy uśrednianiu. **Błąd bezwzględny** i **względny** to nie typy ze względu na źródło, lecz sposób wyrażenia wielkości błędu. Systematyczny → źródło aparaturowe, np. niewykalibrowana skala.
+---
+ID: BIOFIZLEK-17
+NR_LOKALNY: 17
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: prędkość fali w tkankach
+PYTANIE: Fale ultradźwiękowe stosuje się do obrazowania wnętrza organizmu. Prędkość tych fal w tkankach miękkich jest:
+A: znacznie mniejsza niż w kościach
+B: nieco większa niż w kościach
+C: dużo większa niż w kościach
+D: taka sama jak w kościach
+POPRAWNA: A
+WYJAŚNIENIE:
+Prędkość dźwięku rośnie ze sztywnością ośrodka, dlatego w **kościach** (ok. **3500–4000 m/s**) jest **znacznie większa** niż w **tkankach miękkich** (przyjmuje się uśrednioną wartość **1540 m/s**, na której kalibrowane są aparaty USG). Tkanki miękkie → wolniej, kość → szybciej. Duża różnica prędkości i **impedancji akustycznej** na granicy tkanka–kość powoduje silne odbicia fali, co utrudnia obrazowanie struktur leżących za kością i daje cień akustyczny.
+---
+ID: BIOFIZLEK-18
+NR_LOKALNY: 18
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Obrazowanie rezonansu magnetycznego (MRI/NMR)
+PODTEMAT: definicja magnetyzacji
+PYTANIE: Wartość wektora magnetyzacji próbki w obrazowaniu NMR jest definiowana jako:
+A: objętość próbki
+B: wektorowa suma momentów magnetycznych jąder w próbce pomnożona przez objętość próbki
+C: wektorowy iloczyn momentów magnetycznych jąder pomnożony przez objętość próbki
+D: wektorowa suma momentów magnetycznych jąder w próbce podzielona przez objętość próbki
+POPRAWNA: D
+WYJAŚNIENIE:
+**Magnetyzacja M** to **wektorowa suma momentów magnetycznych** jąder przypadająca na **jednostkę objętości**, czyli suma momentów **podzielona przez objętość** próbki. Jest to wielkość gęstościowa (moment magnetyczny na $\mathrm{m^3}$). Mnożenie przez objętość (opcja B) dałoby całkowity moment, a nie magnetyzację. „Iloczyn wektorowy" momentów (opcja C) nie ma tu sensu fizycznego. Definicja: $M = \dfrac{\sum \vec{\mu}}{V}$.
+---
+ID: BIOFIZLEK-19
+NR_LOKALNY: 19
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: natężenie fali
+PYTANIE: Natężenie fali (elektromagnetycznej lub mechanicznej) definiujemy jako iloraz:
+A: energii fali do powierzchni prostopadłej do kierunku rozchodzenia się fali
+B: mocy fali do powierzchni prostopadłej do kierunku rozchodzenia się fali
+C: energii fali do powierzchni równoległej do kierunku rozchodzenia się fali
+D: mocy fali do powierzchni równoległej do kierunku rozchodzenia się fali
+POPRAWNA: B
+WYJAŚNIENIE:
+**Natężenie fali** $I = P/S$ — to **moc** przenoszona przez falę przez jednostkową powierzchnię **prostopadłą** do kierunku rozchodzenia (jednostka $\mathrm{W/m^2}$). Powierzchnia musi być prostopadła, bo liczy się strumień energii przechodzący przez przekrój fali. Energia ($\mathrm{J}$) zamiast mocy dałaby inną wielkość, a powierzchnia równoległa do kierunku propagacji nie jest przecinana przez falę. $I$ = moc / pole prostopadłe.
+---
+ID: BIOFIZLEK-20
+NR_LOKALNY: 20
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: Tomografia komputerowa (CT)
+PODTEMAT: elementy objętościowe obrazu
+PYTANIE: W tomografii komputerowej objętość badanej tkanki dzielona jest na jednakowe, niewielkie elementy objętościowe, które nazywamy:
+A: Pikselami
+B: Wokselami
+C: Gradientami
+D: projekcjami
+POPRAWNA: B
+WYJAŚNIENIE:
+**Woksel** (volume element) to trójwymiarowy odpowiednik piksela — najmniejszy element **objętości** rekonstruowanej w CT, któremu przypisuje się wartość osłabienia promieniowania (w jednostkach Hounsfielda). **Piksel** to element obrazu 2D (na ekranie). **Projekcja** to pojedynczy profil pomiarowy pod danym kątem, a **gradient** dotyczy MRI (kodowanie przestrzenne). Objętość → woksel.
+---
+ID: BIOFIZLEK-21
+NR_LOKALNY: 21
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Promieniowanie jonizujące, dozymetria
+PODTEMAT: dawka efektywna i jednostki
+PYTANIE: Dawka efektywna promieniowania jonizującego dla człowieka wyrażana jest w jednostce (Sv – siwert, Gy – grej):
+A: 0,25 Sv
+B: 25 mGy
+C: 25 Sv
+D: 2,5 mSv
+POPRAWNA: D
+WYJAŚNIENIE:
+**Dawka efektywna** uwzględnia rodzaj promieniowania i wrażliwość narządów, więc jej jednostką jest **siwert (Sv)**, a nie grej (Gy, jednostka dawki pochłoniętej). Realistyczna wartość rzędu badania diagnostycznego to **2,5 mSv** (typowa skala mSv). Opcje w Gy/mGy są błędne jednostkowo, a 25 Sv to dawka śmiertelna o nierealnym dla diagnostyki rzędzie wielkości. Sv → dawka równoważna/efektywna; Gy → pochłonięta.
+---
+ID: BIOFIZLEK-22
+NR_LOKALNY: 22
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: układ dwóch soczewek
+PYTANIE: Dwie soczewki o mocach $D_1$ i $D_2$ znajdujące się w powietrzu w odległości $d$ od siebie tworzą układ, którego moc $D$ wynosi:
+A: $D = D_1 + D_2 + dD_1D_2$
+B: $D = D_1 + D_2$
+C: $D = D_1 + D_2 - dD_1D_2$
+D: $D = \dfrac{D_1 + D_2}{2}$
+POPRAWNA: C
+WYJAŚNIENIE:
+Moc układu **dwóch cienkich soczewek** oddalonych o $d$ opisuje **wzór Gullstranda:** $D = D_1 + D_2 - d\,D_1 D_2$. Człon $-d\,D_1D_2$ uwzględnia **odległość między soczewkami** — gdy się stykają ($d=0$), moce po prostu się sumują ($D = D_1 + D_2$, opcja B). Odsuwanie soczewek zmniejsza moc układu, stąd znak ujemny. Wzór ma zastosowanie m.in. w optyce oka i układach wieloskładnikowych. Wariant dodatni (A) i uśrednienie (D) są fizycznie błędne.
+---
+ID: BIOFIZLEK-23
+NR_LOKALNY: 23
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: wady wzroku - krótkowzroczność
+PYTANIE: Dla oka krótkowzrocznego (R – refrakcja oka):
+A: Punkt daleki znajduje się w skończonej odległości przed okiem, a R > 0
+B: Punkt daleki znajduje się w skończonej odległości przed okiem, a R < 0
+C: Punkt daleki znajduje się w skończonej odległości za okiem, a R < 0
+D: Punkt daleki znajduje się w skończonej odległości za okiem, a R > 0
+POPRAWNA: B
+WYJAŚNIENIE:
+W **krótkowzroczności (myopia)** układ optyczny ma **za dużą moc** względem długości gałki — obraz ostry powstaje **przed siatkówką**. **Punkt daleki** (najdalszy punkt widziany ostro bez akomodacji) leży w **skończonej odległości przed okiem**, a nie w nieskończoności jak w oku miarowym. Korekcja wymaga soczewki **rozpraszającej (ujemnej)**, co odpowiada $R < 0$. Krótkowzroczność → minus. Punkt daleki za okiem dotyczyłby nadwzroczności (hyperopii), gdzie $R > 0$.
+---
+ID: BIOFIZLEK-24
+NR_LOKALNY: 24
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: zdolność rozdzielcza mikroskopu
+PYTANIE: Większą zdolność rozdzielczą mikroskopu można uzyskać poprzez:
+A: Zastosowanie promieniowania o większej długości fali
+B: Zwiększenie apertury numerycznej
+C: Zmianę ustawienia przesłony oświetlacza
+D: Zmianę ustawienia kondensora
+POPRAWNA: B
+WYJAŚNIENIE:
+Zdolność rozdzielcza zależy od kryterium Abbego: $d = \dfrac{0{,}61\,\lambda}{NA}$ (ogólnie $k\lambda/NA$) — im **mniejsze $d$**, tym lepsza rozdzielczość. Zwiększenie **apertury numerycznej $NA$** (np. obiektyw immersyjny) **zmniejsza $d$**, poprawiając rozdzielczość. Zwiększenie **długości fali $\lambda$ pogarsza** rozdzielczość (stąd opcja A błędna). Przesłona i kondensor wpływają na kontrast i oświetlenie, nie na graniczną zdolność rozdzielczą.
+---
+ID: BIOFIZLEK-25
+NR_LOKALNY: 25
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Biospektroskopia
+PODTEMAT: addytywność absorbancji
+PYTANIE: Światło monochromatyczne przechodzi przez mieszaninę trzech substancji absorbujących przy danej długości fali o absorbancjach $A_1$, $A_2$, $A_3$. Absorbancja całego roztworu $A$ jest równa:
+A: $A = A_1 + A_2 + A_3$
+B: $A = \dfrac{A_1 + A_2 + A_3}{3}$
+C: $\dfrac{1}{A} = \dfrac{1}{A_1} + \dfrac{1}{A_2} + \dfrac{1}{A_3}$
+D: $A$ = wartości maksymalnej z $A_1$, $A_2$, $A_3$
+POPRAWNA: A
+WYJAŚNIENIE:
+**Absorbancja jest addytywna** — przy danej długości fali absorbancje składników **sumują się**: $A = A_1 + A_2 + A_3$. Wynika to wprost z prawa **Lamberta-Beera** ($A = \varepsilon c l$) i logarytmicznej definicji absorbancji: iloczyn transmitancji przekłada się na sumę absorbancji. Uśrednianie, odwrotności czy branie maksimum nie mają tu podstaw — addytywność jest podstawą analizy spektrofotometrycznej mieszanin.
+---
+ID: BIOFIZLEK-26
+NR_LOKALNY: 26
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Promieniowanie niejonizujące, lasery, RTG
+PODTEMAT: głębokość wnikania promieniowania w skórę
+PYTANIE: Głębokości wnikania fal elektromagnetycznych z zakresu widzialnego (VIS), nadfioletu (UV) i podczerwieni (IR) w skórę i tkanki podskórne można uszeregować od największej do najmniejszej następująco:
+A: UV, VIS, IR
+B: IR, VIS, UV
+C: VIS, IR, UV
+D: UV, IR, VIS
+POPRAWNA: B
+WYJAŚNIENIE:
+Najgłębiej w skórę wnika **podczerwień (IR)** — większa długość fali, słabe rozpraszanie, stąd uczucie głębokiego ogrzewania. **Światło widzialne (VIS)** wnika płycej, a **nadfiolet (UV)** o najkrótszej fali jest silnie pochłaniany w naskórku i powierzchownych warstwach skóry (stąd oparzenia słoneczne dotyczą powierzchni). Kolejność malejąca: **IR > VIS > UV**. Im krótsza fala, tym płytsze wnikanie.
+---
+ID: BIOFIZLEK-27
+NR_LOKALNY: 27
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: interferencja - doświadczenie Younga
+PYTANIE: W doświadczeniu Younga (interferencja światła spójnego o długości fali $\lambda$ po przejściu przez dwie szczeliny) warunek maksimum natężenia na ekranie określa równanie ($\Delta s$ – różnica dróg optycznych, $n = 0, 1, 2, 3\ldots$):
+A: $\Delta s = n\lambda$
+B: $\Delta s = (2n + 1)\dfrac{\lambda}{2}$
+C: $\Delta s = 2n + 1$
+D: $\Delta s = (3n + 1)\lambda$
+POPRAWNA: A
+WYJAŚNIENIE:
+**Maksimum interferencyjne** (jasny prążek) powstaje, gdy różnica dróg jest **całkowitą wielokrotnością długości fali**: $\Delta s = n\lambda$ — fale docierają w zgodnej fazie i wzmacniają się. Warunek $\Delta s = (2n+1)\frac{\lambda}{2}$ (opcja B) opisuje **minimum** (wygaszenie). Opcja C jest niespójna wymiarowo (brak $\lambda$), a opcja D nie odpowiada żadnemu warunkowi interferencyjnemu. Maksima: wielokrotność $\lambda$; minima: nieparzysta wielokrotność $\lambda/2$.
+---
+ID: BIOFIZLEK-28
+NR_LOKALNY: 28
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: prawo Stokesa
+PYTANIE: Zgodnie ze wzorem Stokesa siła lepkości działająca na kulkę o promieniu r, opadającą z prędkością $v$ w cieczy o lepkości $\eta$, jest:
+A: odwrotnie proporcjonalna do v oraz do r
+B: wprost proporcjonalna do v oraz do r
+C: wprost proporcjonalna do v, a odwrotnie proporcjonalna do r
+D: wprost proporcjonalna do r, a odwrotnie proporcjonalna do v
+POPRAWNA: B
+WYJAŚNIENIE:
+**Wzór Stokesa:** $F = 6\pi\eta r v$ — siła oporu lepkiego jest **wprost proporcjonalna** zarówno do **promienia kulki $r$**, jak i do **prędkości $v$** (oraz do lepkości $\eta$). Większa kulka i większa prędkość → większy opór. To podstawa wiskozymetrii Stokesa (pomiar lepkości z prędkości opadania kulki) i wyznaczania prędkości granicznej, gdy $F$ równoważy ciężar. Zależność liniowa od $r$ i $v$.
+---
+ID: BIOFIZLEK-29
+NR_LOKALNY: 29
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Promieniowanie jonizujące, dozymetria
+PODTEMAT: radioliza wody
+PYTANIE: Końcowym efektem reakcji radiolizy wody NIE jest:
+A: Zmniejszenie wartości pH
+B: Wydzielanie wodoru cząsteczkowego
+C: Zmniejszenie stężenia jonu hydroniowego $\mathrm{H_3O^+}$
+D: Powstanie cząsteczek nadtlenku wodoru
+POPRAWNA: C
+WYJAŚNIENIE:
+Radioliza wody generuje **rodniki** ($\mathrm{{}^{\bullet}OH}$, $\mathrm{H^{\bullet}}$, $\mathrm{e^-_{aq}}$) i produkty stabilne: **$\mathrm{H_2}$**, **$\mathrm{H_2O_2}$** oraz jony, w tym **$\mathrm{H_3O^+}$**. Powstawanie jonów hydroniowych **obniża pH** (zakwaszenie środowiska). Zatem **zmniejszenie stężenia $\mathrm{H_3O^+}$** (opcja C) **NIE zachodzi** — przeciwnie, jego stężenie rośnie. Pytanie negatywne: szukamy efektu, który nie występuje. Pozostałe to realne produkty radiolizy.
+---
+ID: BIOFIZLEK-30
+NR_LOKALNY: 30
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Promieniowanie niejonizujące, lasery, RTG
+PODTEMAT: porównanie UV i IR
+PYTANIE: Fala elektromagnetyczna z zakresu UV ma w porównaniu z falą z zakresu IR:
+A: Większą długość fali i mniejszą częstotliwość
+B: Mniejszą długość fali i mniejszą częstotliwość
+C: Większą długość fali i większą częstotliwość
+D: Mniejszą długość fali i większą częstotliwość
+POPRAWNA: D
+WYJAŚNIENIE:
+**UV** leży po stronie krótkofalowej widma, **IR** po długofalowej. Zatem UV ma **mniejszą długość fali** niż IR. Ponieważ $c = \lambda f$ (stała prędkość światła), krótsza fala oznacza **większą częstotliwość**. UV: krótka $\lambda$, duża $f$, większa energia kwantu ($E = hf$) — stąd jonizujący charakter dalekiego UV i jego szkodliwość biologiczna. IR: długa $\lambda$, mała $f$, niskoenergetyczne kwanty odczuwane jako ciepło. Reguła: krótsza fala ↔ wyższa częstotliwość ↔ większa energia.
+---
+ID: BIOFIZLEK-31
+NR_LOKALNY: 31
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Biospektroskopia
+PODTEMAT: przejścia oscylacyjne
+PYTANIE: W cząsteczkach oprócz skwantowanych stanów elektronowych wyróżnia się stany oscylacyjne (drgania atomów) i rotacyjne (obroty cząsteczki). Zmiana stanu oscylacyjnego cząsteczki następuje wskutek absorpcji lub emisji promieniowania:
+A: Widzialnego (VIS)
+B: Ultrafioletowego w zakresie A (UVA)
+C: Podczerwonego (IR)
+D: Ultrafioletowego w zakresie B (UVB)
+POPRAWNA: C
+WYJAŚNIENIE:
+Przejścia między **poziomami oscylacyjnymi** (drgania wiązań) odpowiadają energiom kwantów **podczerwieni (IR)** — stąd spektroskopia IR służy identyfikacji grup funkcyjnych i wiązań. Promieniowanie **UV/VIS** ma większą energię i wywołuje przejścia **elektronowe**, a przejścia czysto **rotacyjne** wymagają jeszcze mniejszych energii (mikrofale). Drgania (oscylacje) → zakres IR. Reguła: rotacje < oscylacje < elektronowe pod względem energii.
+---
+ID: BIOFIZLEK-32
+NR_LOKALNY: 32
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Promieniowanie niejonizujące, lasery, RTG
+PODTEMAT: inwersja obsadzeń w laserze
+PYTANIE: Warunkiem koniecznym do działania lasera jest inwersja obsadzeń, czyli:
+A: Stan równowagi termodynamicznej, w którym obsadzenie poziomów zgodne jest z rozkładem Boltzmanna
+B: Stan, w którym liczba cząstek o niższej energii jest większa niż liczba cząstek o wyższej energii
+C: Stan, w którym więcej cząstek znajduje się na wyższym poziomie energetycznym niż na niższym, co umożliwia emisję wymuszoną
+D: Proces spontanicznego przejścia cząstek z poziomu wyższego na niższy z emisją fotonu
+POPRAWNA: C
+WYJAŚNIENIE:
+**Inwersja obsadzeń** to nierównowagowy stan, w którym **więcej cząstek zajmuje poziom wyższy** niż niższy — odwrotnie niż przewiduje rozkład Boltzmanna w równowadze. Dopiero wtedy przeważa **emisja wymuszona** nad absorpcją i możliwe jest wzmacnianie światła (akcja laserowa). Opcja B opisuje stan równowagowy, A wprost wyklucza inwersję, a D to emisja **spontaniczna**, nie wymuszona. Inwersja = przewaga obsadzenia stanu wzbudzonego.
+---
+ID: BIOFIZLEK-33
+NR_LOKALNY: 33
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Biospektroskopia
+PODTEMAT: fosforescencja
+PYTANIE: Czas życia fosforescencji (czas trwania emisji światła po wzbudzeniu) wynosi, zależnie od rodzaju związku:
+A: od milisekund do sekund, a nawet godzin
+B: około $10^{-8}$ sekundy
+C: znacznie mniej niż $10^{-8}$ sekundy
+D: $10^{-6}$ sekundy
+POPRAWNA: A
+WYJAŚNIENIE:
+**Fosforescencja** to emisja z **wzbronionym** przejściem (zmiana multipletowości, stan trypletowy → singletowy), dlatego jest **długotrwała**: od **milisekund** przez sekundy aż do godzin. **Fluorescencja** jako przejście dozwolone trwa krótko, rzędu **$10^{-8}$ s** (opcja B). Im dłuższy czas życia stanu wzbudzonego, tym wolniejszy zanik świecenia. Fosforescencja → poświata utrzymująca się po ustaniu wzbudzenia.
+---
+ID: BIOFIZLEK-34
+NR_LOKALNY: 34
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Promieniowanie niejonizujące, lasery, RTG
+PODTEMAT: zastosowania laserów
+PYTANIE: Irydotomia jest zabiegiem wykonywanym z zastosowaniem lasera w:
+A: Stomatologii
+B: medycynie estetycznej
+C: Okulistyce
+D: Urologii
+POPRAWNA: C
+WYJAŚNIENIE:
+**Irydotomia** (laserowa, najczęściej laserem **Nd:YAG**) to wykonanie otworu w **tęczówce oka** — zabieg z zakresu **okulistyki**, stosowany m.in. w jaskrze z zamkniętym kątem przesączania, by udrożnić odpływ cieczy wodnistej i obniżyć ciśnienie wewnątrzgałkowe. Nazwa pochodzi od greckiego "iris" (tęczówka) i "tome" (cięcie). Zabieg nie dotyczy zębów (stomatologia), skóry (medycyna estetyczna) ani układu moczowego (urologia). Tęczówka → okulistyka.
+---
+ID: BIOFIZLEK-35
+NR_LOKALNY: 35
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: termoregulacja - parowanie
+PYTANIE: Szybkość utraty ciepła z organizmu poprzez parowanie zależy m.in. od różnicy:
+A: temperatury powietrza i skóry
+B: czwartych potęg ciśnień parcjalnych pary wodnej w powietrzu i przy powierzchni skóry
+C: ciśnień parcjalnych pary wodnej w powietrzu i przy powierzchni skóry
+D: czwartych potęg temperatur otaczających obiektów i skóry
+POPRAWNA: C
+WYJAŚNIENIE:
+**Parowanie** (utrata ciepła z potem) napędzane jest **różnicą ciśnień parcjalnych pary wodnej** między powierzchnią skóry a otaczającym powietrzem — im suchsze powietrze, tym szybsze parowanie. Dlatego w wilgotnym otoczeniu chłodzenie przez pot jest mało skuteczne. Różnica **temperatur** dotyczy konwekcji/przewodzenia, a **czwarte potęgi temperatur** (prawo Stefana-Boltzmanna) to mechanizm **promieniowania**, nie parowania.
+---
+ID: BIOFIZLEK-36
+NR_LOKALNY: 36
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: prawo załamania światła
+PYTANIE: Gdy promienie światła przechodzą z ośrodka optycznie gęstszego (o większym współczynniku załamania) do rzadszego (o mniejszym współczynniku załamania), kąt załamania jest:
+A: równy kątowi padania
+B: mniejszy od kąta padania
+C: większy od kąta padania
+D: mniejszy bądź równy kątowi padania
+POPRAWNA: C
+WYJAŚNIENIE:
+Zgodnie z prawem **Snella** ($n_1\sin\theta_1 = n_2\sin\theta_2$), przejście do ośrodka **rzadszego** (mniejsze $n_2$) powoduje, że kąt załamania jest **większy** od kąta padania — promień odchyla się od normalnej. Przy dostatecznie dużym kącie padania pojawia się **całkowite wewnętrzne odbicie** (podstawa światłowodów). Gęstszy → rzadszy: oddalenie od normalnej, kąt rośnie. Odwrotnie byłoby przy przejściu do ośrodka gęstszego.
+---
+ID: BIOFIZLEK-37
+NR_LOKALNY: 37
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: zdolność skupiająca soczewki
+PYTANIE: Zdolność skupiająca (moc) $D$ cienkiej soczewki sferycznej w powietrzu jest sumą mocy przedniej ($D_1$) i tylnej ($D_2$) powierzchni. Wyraża ją wzór ($n$ – współczynnik załamania soczewki, $r_1$, $r_2$ – promienie krzywizny):
+A: $D = (n-1)\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right)$
+B: $D = (n+1)\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right)$
+C: $D = (n-1)\left(\dfrac{1}{r_1} + \dfrac{1}{r_2}\right)$
+D: $D = (n+1)\left(\dfrac{1}{r_1} + \dfrac{1}{r_2}\right)$
+POPRAWNA: A
+WYJAŚNIENIE:
+**Równanie szlifierzy soczewek** dla cienkiej soczewki w powietrzu: $D = (n-1)\left(\frac{1}{r_1} - \frac{1}{r_2}\right)$. Czynnik **$(n-1)$** odzwierciedla kontrast współczynników załamania soczewka–powietrze, a **różnica** odwrotności promieni wynika z przyjętej konwencji znaków dla obu powierzchni. Użycie $(n+1)$ lub sumy odwrotności promieni jest błędne. Moc w dioptriach zależy od kształtu i materiału soczewki.
+---
+ID: BIOFIZLEK-38
+NR_LOKALNY: 38
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: apertura numeryczna
+PYTANIE: Apertura numeryczna ($A$) obiektywu mikroskopu decyduje o zbieraniu światła i liczbie szczegółów obrazu. Jest zdefiniowana jako ($\alpha$ – połowa maksymalnego kąta wejścia światła do obiektywu, $n$ – współczynnik załamania ośrodka):
+A: $A = n \times \cos(\alpha)$
+B: $A = n \times \alpha$
+C: $A = n \times \alpha$
+D: $A = n \times \sin(\alpha)$
+POPRAWNA: D
+WYJAŚNIENIE:
+**Apertura numeryczna:** $NA = n \sin\alpha$, gdzie $n$ to współczynnik załamania ośrodka między preparatem a obiektywem (powietrze, olejek immersyjny), a $\alpha$ – połowa kąta rozwarcia stożka światła. Większe $NA$ → lepsza zdolność rozdzielcza ($d \propto \lambda/NA$) i jasność obrazu. Olejek immersyjny ($n\approx1{,}5$) podnosi $NA$ powyżej 1. Funkcje $\cos$ lub liniowa $\alpha$ nie opisują geometrii zbierania światła — kluczowy jest **sinus** kąta aperturowego.
+---
+ID: BIOFIZLEK-39
+NR_LOKALNY: 39
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: fala de Broglie'a
+PYTANIE: Zgodnie z mechaniką kwantową materia wykazuje dualizm korpuskularno-falowy; każdej cząstce przypisuje się falę de Broglie'a. Długość fali $\lambda$ poruszającego się elektronu wynosi ($h$ – stała Plancka, $m$ – masa, $v$ – prędkość elektronu):
+A: $\lambda = \dfrac{h}{mv}$
+B: $\lambda = \dfrac{mv}{h}$
+C: $\lambda = -\dfrac{h}{mv}$
+D: $\lambda = -\dfrac{mv}{h}$
+POPRAWNA: A
+WYJAŚNIENIE:
+**Równanie de Broglie'a:** $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$ — długość fali jest **odwrotnie proporcjonalna do pędu** cząstki. Im większy pęd (większa masa lub prędkość), tym krótsza fala — dlatego elektrony o dużej energii dają bardzo małe $\lambda$, co wykorzystuje mikroskopia elektronowa o wysokiej rozdzielczości. Długość fali jest dodatnia, więc warianty ze znakiem minus są niefizyczne, a odwrócony ułamek $mv/h$ ma złą zależność.
+---
+ID: BIOFIZLEK-40
+NR_LOKALNY: 40
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: prawo Torricellego
+PYTANIE: Prędkość wypływu cieczy doskonałej pod wpływem grawitacji $g$ z otworu na głębokości $h$ pod swobodną powierzchnią opisuje prawo Torricellego o postaci:
+A: $v = 2gh$
+B: $v = \sqrt{2gh}$
+C: $v = \sqrt{3gh}$
+D: $v = 4gh$
+POPRAWNA: B
+WYJAŚNIENIE:
+**Prawo Torricellego:** $v = \sqrt{2gh}$ — prędkość wypływu jest taka sama jak prędkość ciała swobodnie spadającego z wysokości $h$, co wynika z prawa Bernoulliego (zamiana energii potencjalnej słupa cieczy na kinetyczną). Zależność od **pierwiastka** z $h$, nie liniowa. Wzory $v = 2gh$ czy $4gh$ są wymiarowo i fizycznie błędne. Większa głębokość → większa, lecz pierwiastkowo rosnąca prędkość.
+---
+ID: BIOFIZLEK-41
+NR_LOKALNY: 41
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: prawo dyfuzji Ficka
+PYTANIE: Transport substancji od stężeń większych do mniejszych (dyfuzja) opisuje I prawo Ficka ($dn$ – liczba moli przenoszona w czasie $dt$ przez powierzchnię $S$, $D$ – współczynnik dyfuzji, $dc$ – zmiana stężenia na odległości $dx$):
+A: $\dfrac{dn}{dt} = D\,S\,\dfrac{dc}{dx}$
+B: $\dfrac{dn}{dt} = -D\,S\,\dfrac{dx}{dc}$
+C: $\dfrac{dn}{dt} = D\,S\,\dfrac{dx}{dc}$
+D: $\dfrac{dn}{dt} = -D\,S\,\dfrac{dc}{dx}$
+POPRAWNA: D
+WYJAŚNIENIE:
+**I prawo Ficka:** $\dfrac{dn}{dt} = -D\,S\,\dfrac{dc}{dx}$. Strumień moli jest proporcjonalny do **powierzchni $S$**, współczynnika dyfuzji **$D$** i **gradientu stężenia $\frac{dc}{dx}$**, a **znak minus** oznacza transport w kierunku **malejącego stężenia**. Opcje z $\frac{dx}{dc}$ (B, C) mają odwrócony gradient, a brak minusa (A, C) ignoruje kierunek dyfuzji. Tylko D łączy poprawny gradient i znak minus.
+---
+ID: BIOFIZLEK-42
+NR_LOKALNY: 42
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: ciśnienie osmotyczne - prawo van't Hoffa
+PYTANIE: Po wprowadzeniu błony półprzepuszczalnej między dwa roztwory o różnym stężeniu rozpuszczalnik przenika do roztworu stężonego, a powstające ciśnienie osmotyczne opisuje prawo van't Hoffa ($c_m$ – stężenie molowe, $R$ – stała gazowa, $T$ – temperatura):
+A: $\pi = c_m \cdot R \cdot T$
+B: $\pi = \dfrac{c_m}{R \cdot T}$
+C: $\pi = \dfrac{R \cdot T}{c_m}$
+D: $\pi = c_m + R \cdot T$
+POPRAWNA: A
+WYJAŚNIENIE:
+**Prawo van't Hoffa:** $\pi = c_m R T$ — ciśnienie osmotyczne jest **wprost proporcjonalne** do stężenia molowego rozpuszczonych cząstek i do temperatury bezwzględnej. Forma analogiczna do równania gazu doskonałego ($\pi V = nRT$). Większe stężenie i wyższa temperatura → wyższe ciśnienie osmotyczne. Warianty z dzieleniem lub dodawaniem są niespójne wymiarowo. Dla elektrolitów dochodzi współczynnik van't Hoffa $i$ (dysocjacja).
+---
+ID: BIOFIZLEK-43
+NR_LOKALNY: 43
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: potencjał spoczynkowy
+PYTANIE: Potencjał spoczynkowy błony mięśnia szkieletowego wynosi około:
+A: -70 mV
+B: -55 mV
+C: -40 mV
+D: -80 mV
+POPRAWNA: D
+WYJAŚNIENIE:
+Potencjał spoczynkowy **mięśnia szkieletowego** wynosi ok. **−80 do −90 mV** — z dostępnych opcji najbliżej jest **−80 mV**. Wartości ujemne wynikają z nierównomiernego rozkładu jonów po obu stronach błony (głównie $\mathrm{K^+}$, dla którego błona jest najbardziej przepuszczalna w spoczynku) i opisuje je **równanie Goldmana**. Dla porównania: neurony mają ok. −70 mV, a wartość −55 mV odpowiada raczej **progowi pobudzenia**. Im bardziej ujemny potencjał, tym silniejsza polaryzacja błony.
+---
+ID: BIOFIZLEK-44
+NR_LOKALNY: 44
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: współczynnik odbicia fali
+PYTANIE: Ilość energii odbitej od granicy między dwoma ośrodkami o impedancjach akustycznych $Z_1$ i $Z_2$ określa wzór na współczynnik odbicia:
+A: $R = \left(\dfrac{Z_1 - Z_2}{Z_1 + Z_2}\right)^2$
+B: $R = \dfrac{Z_1 - Z_2}{Z_1 + Z_2}$
+C: $R = \dfrac{Z_1 Z_2}{(Z_1 + Z_2)^2}$
+D: $R = \dfrac{Z_1 + Z_2}{(Z_1 - Z_2)^2}$
+POPRAWNA: A
+WYJAŚNIENIE:
+Współczynnik odbicia **energii** fali na granicy ośrodków: $R = \left(\dfrac{Z_1-Z_2}{Z_1+Z_2}\right)^2$. Im większa różnica impedancji akustycznych, tym więcej energii się odbija — przy zbliżonych $Z$ odbicie jest minimalne (dlatego w USG stosuje się żel sprzęgający dopasowujący impedancje skóra–głowica). Wyrażenie bez kwadratu opisywałoby odbicie **amplitudy**, a nie energii. Odbicie energii zależy więc od **kwadratu** względnej różnicy impedancji.
+---
+ID: BIOFIZLEK-45
+NR_LOKALNY: 45
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: prawo Bernoulliego
+PYTANIE: Prawo Bernoulliego wyraża zasadę zachowania energii cieczy płynącej bez tarcia. Można je zdefiniować jedynie dla cieczy:
+A: Nielepkich, nieściśliwych i płynących w elastycznym przewodzie
+B: Nielepkich, nieściśliwych i płynących w sztywnym przewodzie
+C: Lepkich, ściśliwych i płynących w sztywnym przewodzie
+D: Lepkich, ściśliwych i płynących w elastycznym przewodzie
+POPRAWNA: B
+WYJAŚNIENIE:
+Prawo **Bernoulliego** zakłada **ciecz doskonałą** — **nielepką** (bez strat na tarcie) i **nieściśliwą** (stała gęstość), płynącą ustalonym przepływem w **sztywnym przewodzie** (stały przekrój nieodkształcalny). Lepkość wprowadza straty energii (wtedy obowiązuje Hagena-Poiseuille'a), a ściśliwość i elastyczność ścian łamią założenia. Idealizacja: brak tarcia + stała gęstość + sztywne ściany.
+---
+ID: BIOFIZLEK-46
+NR_LOKALNY: 46
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: prawo Hagena-Poiseuille'a
+PYTANIE: Zależność między strumieniem objętości cieczy a różnicą ciśnień powodującą przepływ określa prawo Hagena-Poiseuille'a. Prawo to stosuje się przy założeniu m.in., że:
+A: Ciecz jest nieściśliwa, przepływ laminarny, a ściany elastyczne
+B: Ciecz jest ściśliwa, przepływ laminarny, a ściany sztywne
+C: Ciecz jest ściśliwa, przepływ laminarny, a ściany elastyczne
+D: Ciecz jest nieściśliwa, przepływ laminarny, a ściany sztywne
+POPRAWNA: D
+WYJAŚNIENIE:
+Prawo **Hagena-Poiseuille'a** $\left(Q = \dfrac{\pi r^4 \Delta p}{8\eta l}\right)$ obowiązuje dla cieczy **nieściśliwej**, **lepkiej** newtonowskiej, w przepływie **laminarnym** przez **sztywną** rurę o stałym przekroju. Kluczowa jest zależność od **$r^4$** — niewielka zmiana promienia drastycznie zmienia przepływ (istotne w hemodynamice). Założenia elastycznych ścian lub ściśliwości cieczy łamią warunki stosowalności. Nieściśliwa + laminarny + sztywne ściany.
+---
+ID: BIOFIZLEK-47
+NR_LOKALNY: 47
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: równanie Clapeyrona
+PYTANIE: Równanie opisujące związek między temperaturą, ciśnieniem i objętością gazu doskonałego (równanie Clapeyrona) ma postać ($n$ – liczba moli, $T$ – temperatura bezwzględna, $R$ – stała gazowa, $p$ – ciśnienie, $V$ – objętość):
+A: $nV = pRT$
+B: $RT = npV$
+C: $pV = nRT$
+D: $pT = nRT$
+POPRAWNA: C
+WYJAŚNIENIE:
+**Równanie stanu gazu doskonałego (Clapeyrona):** $pV = nRT$. Iloczyn ciśnienia i objętości jest proporcjonalny do liczby moli i temperatury bezwzględnej, ze stałą gazową $R$ jako współczynnikiem. Z niego wynikają prawa szczegółowe (Boyle'a-Mariotte'a, Charlesa, Gay-Lussaca). Pozostałe warianty mają błędnie poprzestawiane wielkości stanu. Podstawowa forma: $p\,V = n\,R\,T$.
+---
+ID: BIOFIZLEK-48
+NR_LOKALNY: 48
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: obraz w mikroskopie
+PYTANIE: Mikroskop służy do obserwacji obiektów małych rozmiarów. Obserwowany w mikroskopie obraz jest:
+A: Pozorny, prosty, powiększony
+B: Rzeczywisty, odwrócony, powiększony
+C: Pozorny, odwrócony, powiększony
+D: Rzeczywisty, prosty, powiększony
+POPRAWNA: C
+WYJAŚNIENIE:
+Mikroskop optyczny tworzy obraz końcowy **pozorny, odwrócony i powiększony**. Obiektyw daje obraz rzeczywisty, odwrócony i powiększony, który okular (działający jak lupa) dodatkowo powiększa do obrazu **pozornego** — oglądanego przez oko jako wirtualny, wciąż **odwrócony** względem przedmiotu. Stąd preparat przesuwa się w polu widzenia w kierunku przeciwnym do ruchu stolika. Pozorny + odwrócony + powiększony.
+---
+ID: BIOFIZLEK-49
+NR_LOKALNY: 49
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: ruch harmoniczny
+PYTANIE: Ruch harmoniczny można opisać równaniem ($x$ – wychylenie, $t$ – czas, $A$ – amplituda drgań, $\omega$ – częstość drgań, $\varphi$ – przesunięcie fazowe):
+A: $x = A \cos\cos(\varphi t + \omega)$
+B: $x = A (\omega t + \varphi)$
+C: $x = A \cos\cos(\omega t + \varphi)$
+D: $x = A \sin(\omega t + \varphi)$
+POPRAWNA: D
+WYJAŚNIENIE:
+Ruch harmoniczny prosty opisuje funkcja sinusoidalna: $x = A\sin(\omega t + \varphi)$ (równoważnie cosinus przy odpowiednim $\varphi$). **$A$** to amplituda, **$\omega$** – częstość kołowa, **$\varphi$** – faza początkowa. Funkcja liniowa (B) nie jest okresowa, a zapisy z podwojonym „$\cos\cos$" (A, C) to artefakt zapisu bez sensu fizycznego; dodatkowo w A zamieniono argument na $\varphi t + \omega$. Kluczowa jest pojedyncza funkcja okresowa argumentu $\omega t + \varphi$.
+---
+ID: BIOFIZLEK-50
+NR_LOKALNY: 50
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Promieniowanie niejonizujące, lasery, RTG
+PODTEMAT: strumień fotonów lampy RTG
+PYTANIE: Strumień fotonów promieniowania RTG ($\Phi$) zależy od materiału tarczy ($Z$), napięcia $U$ przyłożonego na lampie oraz natężenia prądu anodowego $I$. Zależność tę określa wzór ($A$ – stała):
+A: $\Phi = A\,Z\,I\,U\omega^3$
+B: $\Phi = A\,Z\,I\,U\omega$
+C: $\Phi = A\,Z\,I^{2}\,U\omega^3$
+D: $\Phi = A\,Z\,I^{3}\,U\omega$
+POPRAWNA: A
+WYJAŚNIENIE:
+Strumień (moc) promieniowania lampy RTG rośnie z trzema czynnikami: jest **proporcjonalny do liczby atomowej $Z$** materiału anody (cięższa tarcza → wydajniejsza emisja), do **natężenia prądu anodowego $I$** (więcej elektronów uderzających w anodę) oraz **silnie rośnie z napięciem $U$** (większa energia elektronów i wydajność konwersji). Stąd regulacja $U$ i $I$ steruje odpowiednio jakością (twardością) i ilością promieniowania w diagnostyce RTG.
+---
+ID: BIOFIZLEK-51
+NR_LOKALNY: 51
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Promieniowanie jonizujące, dozymetria
+PODTEMAT: liniowy współczynnik przekazania energii (LET)
+PYTANIE: LET (liniowy współczynnik przenoszenia energii) dla promieniowania jonizującego to:
+A: Wartość w radiobiologii wyrażana zwyczajowo w jednostkach pola magnetycznego
+B: Wartość, która nie zależy od rodzaju promieniowania
+C: Miara gęstości przekazywania energii do ośrodka, decydująca o efektach chemicznych i biologicznych
+D: Wartość tym mniejsza, im mniej przenikliwe jest promieniowanie
+POPRAWNA: C
+WYJAŚNIENIE:
+**LET** to ilość energii przekazywanej ośrodkowi na **jednostkę drogi** cząstki ($\mathrm{keV/\mu m}$) — miara **gęstości jonizacji**. Wysoki LET (cząstki $\alpha$, neutrony) oznacza gęste, skoncentrowane uszkodzenia (więcej dwuniciowych pęknięć DNA) i większą skuteczność biologiczną (RBE). LET **silnie zależy od rodzaju** promieniowania (B błędne). Promieniowanie mało przenikliwe ($\alpha$) ma **wysoki**, nie niski LET — D jest odwrotne. LET → gęstość deponowanej energii.
+---
+ID: BIOFIZLEK-52
+NR_LOKALNY: 52
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Promieniowanie jonizujące, dozymetria
+PODTEMAT: krzywa Bragga
+PYTANIE: W którym odcinku drogi naładowanych cząstek w materiale obserwuje się maksymalny stopień jonizacji (widoczny na krzywej Bragga jako pik)?
+A: Na początku drogi, gdy cząstka ma najwyższą prędkość
+B: W połowie drogi cząstki przez ośrodek
+C: W końcowym odcinku drogi, tuż przed zatrzymaniem cząstki
+D: Po całkowitym zatrzymaniu cząstki
+POPRAWNA: C
+WYJAŚNIENIE:
+**Pik Bragga** występuje **na końcu drogi**, tuż przed zatrzymaniem cząstki — wówczas, gdy zwalnia, gęstość jonizacji gwałtownie rośnie (im wolniejsza cząstka, tym dłużej oddziałuje z atomami, większy LET). Na początku drogi przy dużej prędkości jonizacja jest mniejsza. Po zatrzymaniu cząstka nie jonizuje. Ta właściwość jest wykorzystywana w **radioterapii protonowej/hadronowej** do precyzyjnego deponowania dawki w guzie.
+---
+ID: BIOFIZLEK-53
+NR_LOKALNY: 53
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: prawo Wiena
+PYTANIE: Ciało doskonale czarne emituje energię w postaci fal elektromagnetycznych. Zgodnie z prawem Wiena długość fali, przy której przypada maksimum emisji, jest:
+A: Proporcjonalna do bezwzględnej temperatury
+B: Proporcjonalna do czwartej potęgi bezwzględnej temperatury
+C: Odwrotnie proporcjonalna do bezwzględnej temperatury
+D: Nie zależy od bezwzględnej temperatury
+POPRAWNA: C
+WYJAŚNIENIE:
+**Prawo przesunięć Wiena:** $\lambda_{max} = b/T$ — długość fali maksimum emisji jest **odwrotnie proporcjonalna** do temperatury bezwzględnej. Im gorętsze ciało, tym krótsza fala maksimum (przesunięcie ku barwom niebieskim — stąd kolor rozgrzanego metalu). **Czwarta potęga T** dotyczy prawa **Stefana-Boltzmanna** (całkowita moc emisji), nie położenia maksimum. Gorętsze → krótsza $\lambda_{max}$.
+---
+ID: BIOFIZLEK-54
+NR_LOKALNY: 54
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: kąt Brewstera
+PYTANIE: Kąt Brewstera, związany z otrzymywaniem światła spolaryzowanego przez odbicie, spełnia zależność $n = \mathrm{tg}(\theta)$, gdzie $n$ to współczynnik załamania na powierzchni dielektryka, a $\theta$ oznacza kąt:
+A: pomiędzy kierunkami drgań pola elektrycznego i rozchodzenia się światła
+B: między promieniem odbitym a załamanym
+C: załamania światła
+D: padania światła na powierzchnię dielektryka
+POPRAWNA: D
+WYJAŚNIENIE:
+W zależności $n = \mathrm{tg}(\theta_B)$ kąt $\theta$ to **kąt padania** światła na granicę ośrodka — tzw. **kąt Brewstera**. Przy tym kącie światło odbite jest **całkowicie spolaryzowane** liniowo (drgania prostopadłe do płaszczyzny padania), a promień odbity i załamany tworzą kąt **90°**. Wartość kąta zależy od współczynnika załamania dielektryka. To kąt padania, nie załamania ani kąt między promieniami.
+---
+ID: BIOFIZLEK-55
+NR_LOKALNY: 55
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Biomechanika (sprężystość, dźwignie)
+PODTEMAT: modele lepkosprężystości
+PYTANIE: Model molekularny, w którym element lepki (tłoczek z cieczą) połączony jest równolegle z elementem sprężystym (sprężyna), nazywamy modelem:
+A: Maxwella
+B: Kelvina-Voighta
+C: Hooke'a
+D: mięśni poprzecznie prążkowanych
+POPRAWNA: B
+WYJAŚNIENIE:
+**Model Kelvina-Voighta** to **równoległe** połączenie sprężyny (element sprężysty Hooke'a) i tłumika (element lepki Newtona) — opisuje **pełzanie** (powolne odkształcenie pod stałym naprężeniem) z odwracalnym powrotem. **Model Maxwella** to połączenie **szeregowe** tych elementów (opisuje relaksację naprężeń). Hooke to czysta sprężystość bez lepkości. Połączenie równoległe → Kelvin-Voigt; szeregowe → Maxwell.
+---
+ID: BIOFIZLEK-56
+NR_LOKALNY: 56
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: prezentacje obrazu USG
+PYTANIE: W której technice ultrasonograficznej jasność punktów na ekranie odpowiada sile odbitego sygnału, obrazując przekrój badanego obszaru ciała?
+A: prezentacja A
+B: prezentacja B
+C: prezentacja M
+D: prezentacja D
+POPRAWNA: B
+WYJAŚNIENIE:
+**Prezentacja B (Brightness)** koduje **jasność** punktu proporcjonalnie do amplitudy echa, budując dwuwymiarowy **przekrój** anatomiczny — to standardowy obraz USG. **Prezentacja A (Amplitude)** pokazuje echa jako piki amplitudy na osi czasu (jednowymiarowo). **Prezentacja M (Motion)** rejestruje ruch struktur w czasie (np. zastawek serca). Jasność = siła echa, obraz 2D → tryb B.
+---
+ID: BIOFIZLEK-57
+NR_LOKALNY: 57
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: efekt Dopplera w USG
+PYTANIE: Zjawisko Dopplera w ultrasonografii pozwala obliczyć prędkość przepływu krwi. Metoda ta polega na pomiarze:
+A: natężenia fali odbitej lub rozproszonej
+B: czasu opóźnienia powrotu fali odbitej lub rozproszonej
+C: zmiany częstotliwości fali odbitej lub rozproszonej względem fali padającej
+D: zmiany prędkości rozchodzenia się fali odbitej lub rozproszonej względem fali padającej
+POPRAWNA: C
+WYJAŚNIENIE:
+**Efekt Dopplera** polega na **zmianie częstotliwości** fali odbitej od poruszającego się obiektu (krwinek) względem fali padającej — przesunięcie dopplerowskie jest proporcjonalne do prędkości przepływu i kosinusa kąta. Stąd USG dopplerowskie mierzy prędkość krwi. **Czas opóźnienia** (B) służy do określania odległości (tryb B/A), a prędkość fali w tkance jest w przybliżeniu stała (D błędne). Doppler → przesunięcie częstotliwości.
+---
+ID: BIOFIZLEK-58
+NR_LOKALNY: 58
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Optyka cieczy (refrakcja, polaryzacja)
+PODTEMAT: refrakcja molowa (wzór Lorentza-Lorenza)
+PYTANIE: Zależność między masą molową ($M$), gęstością ($\rho$) oraz współczynnikiem załamania światła ($n$) określa wzór:
+A: $\dfrac{n^2+1}{n^2-2} \times \dfrac{M}{\rho}$
+B: $\dfrac{n^2-1}{n^2+2} \times \dfrac{\rho}{M}$
+C: $\dfrac{n^2+2}{n^2-1} \times \dfrac{M}{\rho}$
+D: $\dfrac{n^2-1}{n^2+2} \times \dfrac{M}{\rho}$
+POPRAWNA: D
+WYJAŚNIENIE:
+**Refrakcja molowa** (wzór Lorentza-Lorenza): $R = \dfrac{n^2-1}{n^2+2} \cdot \dfrac{M}{\rho}$. Wyrażenie wiąże współczynnik załamania z objętością molową ($M/\rho$) i polaryzowalnością cząsteczek. Charakterystyczna jest kombinacja $\frac{n^2-1}{n^2+2}$ oraz mnożnik $M/\rho$. Warianty z odwróconym ułamkiem $n^2$ lub z $\rho/M$ zamiast $M/\rho$ są błędne. Refrakcja molowa jest wielkością addytywną, zależną od budowy cząsteczki.
+---
+ID: BIOFIZLEK-59
+NR_LOKALNY: 59
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: prędkość krytyczna i liczba Reynoldsa
+PYTANIE: Prędkość przejścia z przepływu laminarnego do burzliwego (prędkość krytyczna $v_k$) wyraża się wzorem ($\eta$ – lepkość, $d$ – średnica naczynia, $\rho$ – gęstość, $Re$ – krytyczna liczba Reynoldsa):
+A: $v_k = \dfrac{Re \times \rho}{\eta \times d}$
+B: $v_k = \dfrac{Re \times d}{\rho \times \eta}$
+C: $v_k = \dfrac{Re \times \eta}{Z \times \rho \times d}$
+D: $v_k = \dfrac{Re \times \eta}{\rho \times d}$
+POPRAWNA: D
+WYJAŚNIENIE:
+Z definicji liczby Reynoldsa $Re = \dfrac{\rho v d}{\eta}$, po przekształceniu dla wartości krytycznej: $v_k = \dfrac{Re\,\eta}{\rho d}$. Prędkość krytyczna rośnie z lepkością $\eta$ (lepka ciecz dłużej pozostaje laminarna), a maleje ze wzrostem gęstości i średnicy. Powyżej $v_k$ przepływ staje się **burzliwy**. Warianty z $\eta$ lub $d$ w złym miejscu dają odwrotne zależności (opcja C ma dodatkowo zbędne $Z$).
+---
+ID: BIOFIZLEK-60
+NR_LOKALNY: 60
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: prawo Ohma
+PYTANIE: W którym stwierdzeniu zawarty jest prawdziwy sens prawa Ohma?
+A: Napięcie między końcami przewodnika jest wprost proporcjonalne do jego natężenia
+B: Opór przewodnika jest wprost proporcjonalny do napięcia, a odwrotnie proporcjonalny do natężenia prądu
+C: Natężenie prądu w przewodniku jest wprost proporcjonalne do napięcia na jego końcach, a odwrotnie proporcjonalne do jego oporu elektrycznego
+D: Opór elektryczny przewodnika to stosunek napięcia na jego końcach do natężenia płynącego prądu
+POPRAWNA: C
+WYJAŚNIENIE:
+Prawo Ohma ($I = U/R$) mówi, że **natężenie prądu jest wprost proporcjonalne do napięcia i odwrotnie proporcjonalne do oporu** — to fizyczna treść prawa. Opcja D jest tylko **definicją oporu** ($R = U/I$), prawdziwą, lecz niewyrażającą zależności przyczynowej prawa Ohma. Opcja B błędnie sugeruje, że opór zależy od $U$ i $I$ (opór jest cechą przewodnika, niezależną od nich). Istota: $I \propto U$, $I \propto 1/R$.
+---
+ID: BIOFIZLEK-61
+NR_LOKALNY: 61
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: opór naczyniowy kapilary
+PYTANIE: Dla kapilary o długości $l$ i promieniu przekroju $r$ opór naczyniowy $R$ można zapisać jako ($\eta$ – współczynnik lepkości cieczy):
+A: $R = \dfrac{\eta l}{\pi r^4}$
+B: $R = \dfrac{8\eta l}{\pi r^4}$
+C: $R = \dfrac{8\eta l}{\pi r^2}$
+D: $R = \dfrac{8\eta l}{\pi r}$
+POPRAWNA: B
+WYJAŚNIENIE:
+Z prawa Hagena-Poiseuille'a opór hydrodynamiczny: $R = \dfrac{8\eta l}{\pi r^4}$. Kluczowa jest zależność od **czwartej potęgi promienia** ($r^4$) w mianowniku — dwukrotne zwężenie naczynia zwiększa opór **16-krotnie**, co ma ogromne znaczenie w regulacji przepływu krwi. Opór rośnie też z lepkością i długością. Pominięcie czynnika 8 lub błędna potęga $r$ ($r^2$ zamiast $r^4$) dają nieprawidłowy wzór. $R \propto \eta l / r^4$.
+---
+ID: BIOFIZLEK-62
+NR_LOKALNY: 62
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: prawo ciągłości strumienia
+PYTANIE: Prawo ciągłości strumienia, opisujące zachowanie cieczy przy przewężeniach lub rozszerzeniach naczynia, stwierdza, że:
+A: W połączonych równolegle naczyniach strumień objętości jest jednakowy na całej długości
+B: W połączonych szeregowo naczyniach strumień objętości w danym przekroju jest jednakowy na całej długości połączonych naczyń
+C: W połączonych szeregowo naczyniach strumień objętości jest zmienny na całej długości
+D: W połączonych równolegle naczyniach strumień objętości jest zmienny na całej długości
+POPRAWNA: B
+WYJAŚNIENIE:
+**Prawo ciągłości** ($S v = \mathrm{const}$) wynika z zachowania masy cieczy nieściśliwej: w naczyniu połączonym **szeregowo** strumień objętości ($Q = Sv$) jest **stały** na całej długości — w przewężeniu prędkość rośnie, w rozszerzeniu maleje. Stała ilość cieczy musi przejść przez każdy przekrój. Dotyczy to układu szeregowego; w rozgałęzieniach równoległych strumień się dzieli. Q = const w danej gałęzi szeregowej.
+---
+ID: BIOFIZLEK-63
+NR_LOKALNY: 63
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Biomechanika (sprężystość, dźwignie)
+PODTEMAT: zysk mechaniczny dźwigni
+PYTANIE: Zysk mechaniczny (przekładnia mechaniczna) dźwigni to:
+A: Iloraz długości ramienia obciążenia do długości ramienia działania siły
+B: Suma długości ramienia działania siły i ramienia obciążenia
+C: Iloczyn długości ramienia działania siły i siły przyłożonej do obciążenia
+D: Iloraz długości ramienia działania siły do długości ramienia obciążenia
+POPRAWNA: D
+WYJAŚNIENIE:
+**Zysk mechaniczny** dźwigni = stosunek **ramienia siły** (działania) do **ramienia obciążenia**: MA = r_siły / r_obciążenia. Gdy ramię siły jest dłuższe (MA > 1), dźwignia daje **przewagę siły**. W ciele człowieka większość dźwigni (np. staw łokciowy) ma MA < 1 — przegrywa na sile, ale zyskuje na zakresie i prędkości ruchu. Odwrócony iloraz (opcja A) opisuje przewagę prędkości, nie siły. MA = ramię siły / ramię obciążenia.
+---
+ID: BIOFIZLEK-64
+NR_LOKALNY: 64
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: Bioreologia (lepkość, wiskozymetria)
+PODTEMAT: ciecz newtonowska
+PYTANIE: Ciecz newtonowska charakteryzuje się:
+A: Nieliniową zależnością naprężenia ścinającego od szybkości ścinania przy stałej lepkości
+B: Liniową zależnością naprężenia ścinającego od szybkości ścinania przy zmiennej lepkości
+C: Nieliniową zależnością naprężenia ścinającego od szybkości ścinania przy zmiennej lepkości
+D: Liniową zależnością naprężenia ścinającego od szybkości ścinania przy stałej lepkości
+POPRAWNA: D
+WYJAŚNIENIE:
+**Ciecz newtonowska** spełnia $\tau = \eta\dfrac{dv}{dx}$ — **liniową** zależność naprężenia ścinającego od szybkości ścinania, ze **stałą lepkością** $\eta$ niezależną od prędkości ścinania (np. woda, osocze). Ciecze **nienewtonowskie** (np. krew pełna, z uwagi na erytrocyty) mają lepkość zmienną — efekty ścinania, tiksotropia. Liniowość + stała lepkość = newtonowska. Zmienna lepkość lub nieliniowość wykluczają charakter newtonowski.
+---
+ID: BIOFIZLEK-65
+NR_LOKALNY: 65
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: Tomografia komputerowa (CT)
+PODTEMAT: skala Hounsfielda
+PYTANIE: Skala Hounsfielda (HU) to ilościowa skala radiologiczna w tomografii komputerowej, opierająca się na pomiarze osłabienia promieniowania rentgenowskiego. Wartość 0 HU określa:
+A: Gęstość radiologiczną wody
+B: Gęstość radiologiczną powietrza
+C: Gęstość radiologiczną kości
+D: Gęstość radiologiczną tkanki tłuszczowej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Skala Hounsfielda** jest kalibrowana tak, że **0 HU = woda**, a **−1000 HU = powietrze**. Kości gęste osiągają +1000 HU i więcej, tkanka tłuszczowa ma wartości ujemne (ok. −100 HU). Skala odzwierciedla **współczynnik osłabienia** promieniowania względem wody. Znajomość punktów odniesienia (woda 0, powietrze −1000) pozwala interpretować gęstości tkanek w obrazach CT. Punkt zerowy skali to woda.
+---
+ID: BIOFIZLEK-66
+NR_LOKALNY: 66
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: I zasada termodynamiki
+PYTANIE: Które stwierdzenie najlepiej opisuje pierwszą zasadę termodynamiki?
+A: Zmiana energii wewnętrznej układu jest równa sumie ciepła dostarczonego do układu i pracy wykonanej nad układem
+B: Zmiana energii wewnętrznej układu jest równa różnicy między ciepłem oddanym przez układ a pracą wykonaną przez układ
+C: Zmiana energii wewnętrznej zależy tylko od ilości ciepła dostarczonego do układu
+D: Energia wewnętrzna układu nie może się zmieniać, niezależnie od procesów w otoczeniu
+POPRAWNA: A
+WYJAŚNIENIE:
+**I zasada termodynamiki** (zachowanie energii): $\Delta U = Q + W$, gdzie $\Delta U$ to zmiana energii wewnętrznej, Q – ciepło **dostarczone** do układu, W – praca **wykonana nad** układem (przyjmując tę konwencję znaków). Energia nie ginie ani nie powstaje, jedynie zmienia formę (ciepło ↔ praca). Opcja C pomija pracę, a D zaprzecza możliwości zmiany energii wewnętrznej. $\Delta U = Q + W$ (ciepło i praca jako formy przekazu energii).
+---
+ID: BIOFIZLEK-67
+NR_LOKALNY: 67
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: mechanizmy wymiany ciepła
+PYTANIE: Temperatura skóry wynika z równowagi między ciepłem wytwarzanym metabolicznie a oddawanym do otoczenia. Człowiek zanurzony w lodowatej wodzie traci energię cieplną głównie na skutek:
+A: Promieniowania
+B: Parowania
+C: innego mechanizmu niż wymienione powyżej
+D: przewodzenia i konwekcji
+POPRAWNA: D
+WYJAŚNIENIE:
+W **lodowatej wodzie** dominuje utrata ciepła przez **przewodzenie i konwekcję** — woda ma ok. **25 razy większe przewodnictwo cieplne** niż powietrze i odbiera ciepło bardzo szybko, a ruch wody (konwekcja) stale odprowadza ogrzaną warstwę przy skórze. Stąd wychłodzenie w wodzie następuje wielokrotnie szybciej niż w powietrzu. **Parowanie** i **promieniowanie** mają w zanurzeniu znikomy udział. Woda → przewodzenie + konwekcja.
+---
+ID: BIOFIZLEK-68
+NR_LOKALNY: 68
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 11
+TEMAT: Inne
+PODTEMAT: pęd fotonu
+PYTANIE: Pęd fotonu określamy wzorem ($h$ – stała Plancka, $\nu$ – częstotliwość promieniowania, $c$ – prędkość światła, $\lambda$ – długość fali):
+A: $\dfrac{h\nu}{c} = \dfrac{h}{\lambda}$
+B: $\dfrac{h\lambda}{c} = \dfrac{h}{\nu}$
+C: $\dfrac{hc}{\nu} = \dfrac{h}{\lambda}$
+D: $\dfrac{hc}{\nu} = \dfrac{\lambda}{h}$
+POPRAWNA: A
+WYJAŚNIENIE:
+**Pęd fotonu:** $p = \dfrac{h\nu}{c} = \dfrac{h}{\lambda}$ (bo $c = \lambda\nu$). Wynika z połączenia $E = h\nu$ oraz relatywistycznego $E = pc$ dla cząstki bezmasowej. Pęd jest **odwrotnie proporcjonalny do długości fali** — fotony krótkofalowe ($X$, $\gamma$) niosą większy pęd niż długofalowe. Na tym opiera się **ciśnienie promieniowania** i **efekt Comptona**. Pozostałe warianty dają błędne wymiary. Zapamiętaj: $p = \dfrac{h}{\lambda} = \dfrac{h\nu}{c}$.
+---
+ID: BIOFIZLEK-69
+NR_LOKALNY: 69
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Bioakustyka, słuch, USG
+PODTEMAT: cechy fizyczne dźwięku
+PYTANIE: Dźwięk można opisać za pomocą cech fizycznych, do których NIE zaliczamy:
+A: częstotliwości dźwięku
+B: natężenia dźwięku
+C: struktury widmowej
+D: wysokości dźwięku
+POPRAWNA: D
+WYJAŚNIENIE:
+**Wysokość dźwięku** to cecha **subiektywna (psychoakustyczna)** — wrażenie słuchowe odpowiadające fizycznej **częstotliwości**, ale nie tożsame z nią. Cechy **fizyczne** (obiektywne, mierzalne) to: **częstotliwość**, **natężenie** i **struktura widmowa** (skład harmoniczny). Wysokość, głośność i barwa to ich subiektywne odpowiedniki. Pytanie negatywne: szukamy cechy, która nie jest fizyczna — to wysokość dźwięku.
+---
+ID: BIOFIZLEK-70
+NR_LOKALNY: 70
+BATCH: e2025-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Promieniowanie jonizujące, dozymetria
+PODTEMAT: licznik Geigera-Müllera
+PYTANIE: W liczniku Geigera-Müllera wykorzystuje się jonizację pierwotną i wtórną gazu wypełniającego cylindryczny kondensator. Jest to tak zwane:
+A: zjawisko jonizacji lawinowej
+B: zjawisko termoemisji elektronów
+C: zjawisko Comptona
+D: wyładowanie ciągłe między elektrodami kondensatora cylindrycznego
+POPRAWNA: A
+WYJAŚNIENIE:
+W **liczniku Geigera-Müllera** pojedyncza cząstka jonizująca wywołuje **jonizację lawinową** — elektrony przyspieszane silnym polem jonizują kolejne atomy gazu, tworząc gwałtowną **lawinę** (mnożenie ładunku). Daje to silny, łatwo mierzalny impuls niezależny od energii cząstki (stąd GM zlicza, ale nie mierzy energii). **Termoemisja** dotyczy katody lamp, **efekt Comptona** to rozpraszanie fotonów. Lawina jonizacyjna = mechanizm działania GM.
+---

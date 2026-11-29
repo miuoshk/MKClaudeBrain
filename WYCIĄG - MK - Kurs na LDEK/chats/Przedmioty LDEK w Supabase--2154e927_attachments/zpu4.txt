@@ -1,0 +1,259 @@
+ID: CEM-ZPU2-006
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: b
+ZASADA: Narodowy Program Zdrowia to główny dokument strategiczny zdrowia publicznego, określany rozporządzeniem Rady Ministrów.
+WYJAŚNIENIE:
+Pytanie dotyczy dokumentu nadrzędnego dla całego zdrowia publicznego, a nie programu dla jednej grupy chorób. Takim dokumentem jest **Narodowy Program Zdrowia** (NPZ).
+
+Art. 9 ustawy o zdrowiu publicznym określa NPZ jako dokument ustanawiany w celu realizacji polityki zdrowia publicznego; zawiera on **cel strategiczny** i cele operacyjne na okres nie krótszy niż 5 lat. Programy chorobowe (onkologiczny, kardiologiczny, transplantacyjny) są programami celowymi o węższym zakresie.
+PIVOT: a | program jednej grupy chorób vs dokument obejmujący całe zdrowie publiczne
+DLACZEGO-NIE:
+a: Program zwalczania chorób nowotworowych dotyczy jednej grupy chorób, więc nie jest dokumentem strategicznym całego zdrowia publicznego.
+c: Program medycyny transplantacyjnej obejmuje wąską dziedzinę leczenia, a nie całość zdrowia publicznego.
+d: Program chorób układu sercowo-naczyniowego jest programem celowym dla jednej grupy schorzeń.
+e: Program dotyczący przewlekłych chorób płuc obejmuje jedną grupę chorób, a nie całe zdrowie publiczne.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 9 ust. 1] „jest dokumentem ustanawianym w celu realizacji polityki zdrowia publicznego i opiera się na współdziałaniu organów administracji rządowej”
+pewność: 3
+uwaga: Pułapka pominięta — dystraktory to oczywiste programy celowe.
+---
+ID: CEM-ZPU2-007
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: c
+ZASADA: Współczynnik śmiertelności to odsetek zgonów wśród chorych na daną chorobę, więc mierzy ciężkość jej przebiegu.
+WYJAŚNIENIE:
+**Współczynnik śmiertelności** odnosi liczbę zgonów z powodu choroby do liczby chorych na tę chorobę. Mianownikiem są chorzy, a nie cała populacja, więc wskaźnik mówi, jak często choroba kończy się zgonem, czyli o **ciężkości przebiegu**.
+
+Negatywną miarą stanu zdrowia całej populacji jest współczynnik umieralności (zgony w przeliczeniu na liczbę ludności). Pomylenie śmiertelności z umieralnością to najczęstszy błąd w tym temacie.
+PIVOT: a | mianownik: chorzy (śmiertelność) vs cała populacja (umieralność)
+DLACZEGO-NIE:
+a: Podstawowym negatywnym miernikiem zdrowia populacji jest umieralność, liczona na całą ludność, a nie na chorych.
+b: Lokalną sytuację epidemiologiczną opisują zapadalność i chorobowość, a śmiertelność charakteryzuje samą chorobę.
+d: Śmiertelność bywa pośrednio zależna od leczenia, ale z definicji mierzy ciężkość choroby, a nie poziom opieki zdrowotnej.
+e: Wartość wskaźnika wynika z przebiegu choroby u chorych, a nie z poziomu wiedzy o zdrowiu w społeczeństwie.
+KONTRAST:
+| Cecha | Śmiertelność | Umieralność |
+|---|---|---|
+| Mianownik | chorzy na daną chorobę | cała populacja |
+| Co mierzy | ciężkość przebiegu choroby | obciążenie populacji zgonami |
+PROJEKT:
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html] „The case-fatality rate is the proportion of persons with a particular condition (cases) who die from that condition.”
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html] „It is a measure of the severity of the condition.”
+pewność: 3
+---
+ID: CEM-ZPU2-008
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: d
+ZASADA: Na rzecz indywidualnych osób zdrowie publiczne zapewnia szczepienia, skrining i czynne poradnictwo dla grup wysokiego ryzyka.
+WYJAŚNIENIE:
+Pytanie oddziela zadania zdrowia publicznego w **wymiarze indywidualnym** od zadań w wymiarze zbiorowym. Do indywidualnych należy objęcie grup wysokiego ryzyka badaniami przesiewowymi i **czynnym poradnictwem**, obok dostępu do szczepień i bezpłatnego leczenia wybranych chorób o znaczeniu społecznym.
+
+Pozostałe zadania dotyczą społeczeństwa jako całości: nadzoru nad środowiskiem i epidemiologią, promocji zdrowia, regulacji prawnych i oceny jakości systemu. Ich adresatem jest populacja, a nie konkretna osoba.
+PIVOT: b | adresat działania: osoba z grupy ryzyka vs społeczeństwo jako całość
+DLACZEGO-NIE:
+a: Identyfikacja i zwalczanie zagrożeń w środowisku, żywności i wodzie chroni całą populację, więc to funkcja zbiorowa.
+b: Promocja zdrowia i organizacja współuczestnictwa społeczeństwa to działania skierowane do zbiorowości, a nie do pojedynczych osób.
+c: Ocena jakości świadczeń i zagadnienia prawne dotyczą systemu ochrony zdrowia, a nie indywidualnych osób.
+e: Nadzór epidemiologiczny i kontrola laboratoryjna chorób zakaźnych chronią społeczeństwo jako całość.
+PROJEKT:
+dowód-www: [https://termedia.pl/pobierz/bfee40db3f21e19145adfb1ec98c9dde] „Objęcie badaniami skriningowymi i czynnym poradnictwem grup wysokiego ryzyka zachorowania na wybrane choroby o znaczeniu społecznym”
+pewność: 2
+uwaga: podział zadań na wymiar zbiorowy i indywidualny wg opracowania O. Partyki (Zadania zdrowia publicznego w strukturze systemu opieki zdrowotnej).
+---
+ID: CEM-ZPU2-009
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: a
+ZASADA: Działania zdrowia publicznego są zbiorowe: dotyczą determinant zdrowia, na które pojedyncza osoba nie ma wpływu.
+WYJAŚNIENIE:
+Stwierdzenie fałszywe łączy sprzeczne elementy: działania **indywidualne** i determinanty, które nie poddają się zabiegom jednostki. Zdrowie publiczne to **działania zbiorowe**, organizowane przez społeczeństwo właśnie dlatego, że pojedyncza osoba nie zmieni np. jakości wody, powietrza czy przepisów.
+
+Pozostałe wymiary są trafne: realizacja poza strukturami nastawionymi na zysk, nastawienie na problemy środowiska społecznego, koncentracja na problemach rozpowszechnionych lub ważnych oraz zasada maksymalizacji efektu zdrowotnego przy minimalnym koszcie.
+PIVOT: e | maksymalizacja efektu za minimalną cenę brzmi rynkowo, ale jest trafną zasadą efektywności
+DLACZEGO-NIE:
+b: Trafne: zdrowie publiczne realizują głównie instytucje publiczne i organizacje niedziałające dla zysku.
+c: Trafne: świadczenia zdrowia publicznego są nastawione na problemy środowiska społecznego, a nie pojedynczego pacjenta.
+d: Trafne: priorytet mają problemy szczególnie rozpowszechnione lub uznane w danym społeczeństwie za szczególnie ważne.
+e: Trafne: przy ograniczonych środkach działania zdrowia publicznego podlegają zasadzie efektywności kosztowej przy akceptowanej jakości.
+PROJEKT:
+dowód-www: [https://www.fph.org.uk/what-is-public-health/] „through the organised efforts of society.”
+wiedza-ogólna: wymiary zdrowia publicznego wg C. Włodarczyka (działania zbiorowe, niekomercyjne, nastawione na determinanty niepoddające się działaniom jednostki); tekstu pierwotnego nie odnaleziono online
+pewność: 2
+---
+ID: CEM-ZPU2-010
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Model Siemaszki to finansowanie wyłącznie z budżetu centralnego i centralne planowanie całej opieki zdrowotnej.
+WYJAŚNIENIE:
+Finansowanie **wyłącznie z budżetu centralnego** połączone z **centralnym planowaniem** inwestycji i leczenia to cechy **modelu Siemaszki**, stosowanego w ZSRR i krajach bloku wschodniego, w tym w PRL. Placówki są państwowe, a dostęp do świadczeń bezpłatny.
+
+Model Beveridge’a także opiera się na podatkach, ale w narodowej służbie zdrowia część zadań planują i finansują struktury regionalne, a obok działa sektor prywatny. Model Bismarcka finansują obowiązkowe składki ubezpieczeniowe.
+PIVOT: a | podatki z pełnym centralnym planowaniem (Siemaszko) vs narodowa służba zdrowia z decentralizacją (Beveridge)
+DLACZEGO-NIE:
+a: Model Beveridge’a finansuje się z podatków, ale bez pełnego centralnego planowania i z dopuszczeniem sektora prywatnego.
+b: Model Bismarcka opiera się na obowiązkowych składkach ubezpieczenia zdrowotnego, a nie na budżecie państwa.
+d: Model wolnorynkowy finansują prywatne ubezpieczenia i opłaty pacjentów, bez centralnego planowania.
+e: Model oparty na pomocy publicznej finansuje z budżetu tylko opiekę nad najuboższymi, a nie cały system.
+KONTRAST:
+| Model | Źródło finansowania | Organizacja |
+|---|---|---|
+| Siemaszki | wyłącznie budżet centralny | centralne planowanie, placówki państwowe |
+| Beveridge’a | podatki | narodowa służba zdrowia, część decentralizacji |
+| Bismarcka | składki ubezpieczeniowe | kasy chorych, wielu świadczeniodawców |
+PROJEKT:
+dowód-www: [https://contemporaryeconomy.ug.edu.pl/wp-content/uploads/2014/04/6.Finansowanie-systemu-ochrony-zdrowia_WG_1_2014_ZE.pdf] „Jedynym źródłem finansowania jest budżet państwa, Zakłady Opieki Zdrowotnej są państwowe”
+dowód-www: [https://contemporaryeconomy.ug.edu.pl/wp-content/uploads/2014/04/6.Finansowanie-systemu-ochrony-zdrowia_WG_1_2014_ZE.pdf] „silna centralizacja i budżetowe finansowanie”
+pewność: 2
+---
+ID: CEM-ZPU2-011
+TEMAT: ZPU-01
+TYP: SBA
+KLUCZ: c
+ZASADA: Ustawa o zdrowiu publicznym przewiduje edukację zdrowotną dla różnych grup społeczeństwa, a nie wyłącznie dla grup wysokiego ryzyka.
+WYJAŚNIENIE:
+Art. 2 pkt 2 ustawy o zdrowiu publicznym obejmuje **edukację zdrowotną dostosowaną do potrzeb różnych grup społeczeństwa**, w szczególności dzieci, młodzieży i osób starszych. Zawężenie do grup wysokiego ryzyka (**wyłącznie**) czyni to brzmienie sprzecznym z ustawą.
+
+Pozostałe zadania art. 2 wymienia niemal dosłownie: monitorowanie stanu zdrowia (pkt 1), działania wobec zagrożeń w środowisku (pkt 5), analiza adekwatności i efektywności świadczeń (pkt 6) oraz ograniczanie nierówności w zdrowiu (pkt 9).
+PIVOT: b | ograniczanie nierówności to zadanie ustawowe (art. 2 pkt 9), choć brzmi jak cel polityki społecznej
+DLACZEGO-NIE:
+a: Należy: monitorowanie i ocena stanu zdrowia społeczeństwa, zagrożeń i jakości życia to zadanie z art. 2 pkt 1.
+b: Należy: ograniczanie nierówności w zdrowiu wynikających z uwarunkowań społeczno-ekonomicznych wymienia art. 2 pkt 9.
+d: Należy: rozpoznawanie i ograniczanie zagrożeń w środowisku zamieszkania, nauki i pracy to zadanie z art. 2 pkt 5.
+e: Należy: analiza adekwatności i efektywności świadczeń wobec potrzeb zdrowotnych to zadanie z art. 2 pkt 6.
+PROJEKT:
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 2] „edukację zdrowotną dostosowaną do potrzeb różnych grup społeczeństwa, w szczególności dzieci, młodzieży i osób starszych”
+dowód: [zdrowie_publiczne__2023 art. 2 pkt 9] „ograniczanie nierówności w zdrowiu wynikających z uwarunkowań społeczno-ekonomicznych”
+pewność: 3
+---
+ID: CEM-ZPU2-012
+TEMAT: ZPU-05
+TYP: SBA
+KLUCZ: a
+ZASADA: Struktura progresywna to przewaga osób w wieku przedprodukcyjnym i mały udział osób w wieku poprodukcyjnym.
+WYJAŚNIENIE:
+Duży udział dzieci i młodzieży przy małym udziale osób starszych oznacza **strukturę progresywną**. Piramida wieku ma szeroką podstawę i wąski wierzchołek, co wynika z wysokiej liczby urodzeń; taka populacja rośnie.
+
+W strukturze regresywnej proporcje są odwrotne: niska rozrodczość daje wąską podstawę i rosnący udział osób w wieku poprodukcyjnym. W strukturze stacjonarnej (zastojowej) udziały kolejnych grup wieku są zbliżone, a piramida przypomina prostokąt.
+PIVOT: c | przewaga młodych (progresywna) vs przewaga starszych (regresywna)
+DLACZEGO-NIE:
+b: Struktura stacjonarna ma wyrównane udziały grup wieku, bez wyraźnej przewagi osób w wieku przedprodukcyjnym.
+c: Struktura regresywna oznacza odwrotny układ: mały udział osób w wieku przedprodukcyjnym i duży w poprodukcyjnym.
+d: Typ stacjonarno-progresywny opisuje stan przejściowy, a nie wyraźną dominację osób w wieku przedprodukcyjnym.
+e: Typ regresywno-progresywny nie opisuje populacji z dominacją młodych i niskim udziałem osób starszych.
+KONTRAST:
+| Typ | Podstawa piramidy | Udział osób starszych |
+|---|---|---|
+| progresywny | szeroka, dużo urodzeń | mały |
+| stacjonarny | zbliżona do wyższych grup | umiarkowany |
+| regresywny | wąska, mało urodzeń | duży |
+PROJEKT:
+dowód-www: [https://zpe.gov.pl/a/biologiczna-struktura-ludnosci-polski/Dr2yCmsWh] „piramida progresywna, szeroka podstawa, duża liczba urodzeń”
+dowód-www: [https://zpe.gov.pl/a/biologiczna-struktura-ludnosci-polski/Dr2yCmsWh] „piramida regresywna, wąska podstawa, niska liczba urodzeń”
+pewność: 2
+---
+ID: CEM-ZPU2-013
+TEMAT: ZPU-04
+TYP: SBA
+KLUCZ: e
+ZASADA: Skrining wymaga choroby istotnej dla życia, akceptowanego leczenia, okresu bezobjawowego i częstości uzasadniającej koszty.
+WYJAŚNIENIE:
+Wszystkie cztery stwierdzenia to kryteria Frame’a i Carlsona: choroba ma **znaczący wpływ na długość lub jakość życia**, istnieją **akceptowane metody leczenia**, występuje okres bezobjawowy, w którym wykrycie i leczenie zmniejsza chorobowość i śmiertelność, a zachorowalność uzasadnia koszty badań. Żadna para nie jest więc pełna.
+
+Para obejmująca wpływ na długość lub jakość życia oraz dostępność leczenia odpowiada dwóm pierwszym, podstawowym kryteriom listy Frame’a i Carlsona. Program przesiewowy wymaga jednak spełnienia wszystkich czterech warunków.
+PIVOT: c | okres bezobjawowy i wpływ na życie też są kryteriami; każda para pomija dwa warunki
+DLACZEGO-NIE:
+a: Okres bezobjawowy i dostępne leczenie są kryteriami skriningu, ale para pomija wpływ choroby na życie i jej częstość.
+b: Okres bezobjawowy i wystarczająca zachorowalność są kryteriami, ale para pomija leczenie i znaczenie choroby.
+c: Okres bezobjawowy i wpływ na długość lub jakość życia są kryteriami, ale para pomija dostępność leczenia i częstość.
+d: Dostępne leczenie i wystarczająca zachorowalność są kryteriami, ale para pomija okres bezobjawowy i znaczenie choroby.
+PROJEKT:
+dowód-www: [https://cdn.mdedge.com/files/s3fs-public/jfp-archived-issues/1975_volume_2/JFP_1975-08_v2_i4_a-critical-review-of-periodic-health-scr.pdf] „The disease must have a significant effect on quality or quantity of life.”
+dowód-www: [https://cdn.mdedge.com/files/s3fs-public/jfp-archived-issues/1975_volume_2/JFP_1975-08_v2_i4_a-critical-review-of-periodic-health-scr.pdf] „Acceptable methods of treatment must be available.”
+dowód-www: [https://cdn.mdedge.com/files/s3fs-public/jfp-archived-issues/1975_volume_2/JFP_1975-08_v2_i4_a-critical-review-of-periodic-health-scr.pdf] „The incidence of the condition must be sufficient to justify the cost of screening.”
+pewność: 1
+spór-klucza: [siła: wysoka] wszystkie cztery stwierdzenia są kryteriami Frame’a i Carlsona (1975), więc każda para jest niepełna; wybrano parę odpowiadającą dwóm pierwszym kryteriom listy (wpływ na życie, akceptowane leczenie), klucz CEM nieznany.
+treść: brak zestawu obejmującego wszystkie cztery prawdziwe kryteria | propozycja: zastąpić jeden z zestawów (np. „2 i 3”) zestawem „1, 2, 3 i 4” i uznać go za klucz
+---
+ID: CEM-ZPU2-014
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Randomizacja to losowy przydział uczestników do grupy badanej i kontrolnej.
+WYJAŚNIENIE:
+**Randomizacja** polega na **losowym** przydziale uczestników do grupy badanej i kontrolnej. O przydziale nie decyduje ani badacz, ani uczestnik, więc znane i nieznane czynniki zakłócające rozkładają się w grupach przypadkowo.
+
+Dobór celowy lub według określonej cechy (wiek, płeć) to dopasowanie (matching) albo dobór warstwowy. Takie metody wyrównują tylko wybrane cechy i nie chronią przed błędem selekcji tak jak losowanie.
+PIVOT: c | losowanie vs dobieranie według cechy (dopasowanie)
+DLACZEGO-NIE:
+b: Celowy dobór oznacza decyzję badacza, czyli dokładnie to, czego randomizacja ma uniknąć.
+c: Dobór według danej cechy to dopasowanie (matching); randomizacja przydziela uczestników losowo, bez kryterium cechy.
+d: Dobór według wieku to dopasowanie pod względem jednej cechy, a nie losowy przydział.
+e: Dobór według płci to dopasowanie pod względem jednej cechy, a nie losowy przydział.
+PROJEKT:
+dowód: [dpk_rozp__2012 § 6 pkt 4] „przestrzega zasad losowego doboru uczestników badania klinicznego do grupy badanej i kontrolnej”
+dowód-www: [https://pacjentwbadaniach.abm.gov.pl/pwb/slownik-i-fq/slownik/129,Randomizacja.pdf] „proces polegający na losowym przydzielaniu uczestników badania do grupy z lekiem badanym lub do grupy kontrolnej”
+pewność: 3
+---
+ID: CEM-ZPU2-015
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: a
+ZASADA: Rozpowszechnienie krótkich, ostrych chorób najlepiej opisuje zapadalność; chorobowość służy chorobom przewlekłym.
+WYJAŚNIENIE:
+Choroba ostra o ciężkim przebiegu trwa krótko, bo szybko kończy się wyzdrowieniem albo zgonem. Chorobowość (liczba chorych w danym momencie) zależy od zapadalności i **czasu trwania**, więc dla takich chorób jest niska i zaniża ich znaczenie. Rozpowszechnienie lepiej oddaje **zapadalność**, czyli liczba nowych zachorowań w danym okresie.
+
+Chorobowość stosuje się głównie do chorób przewlekłych o długim czasie trwania. Śmiertelność mierzy ciężkość choroby, a nie jej rozpowszechnienie.
+PIVOT: b | chorobowość rośnie z czasem trwania choroby; krótki przebieg ją zaniża
+DLACZEGO-NIE:
+b: Chorobowość zależy od czasu trwania choroby, więc dla krótkich chorób ostrych jest niska; służy głównie chorobom przewlekłym.
+c: Śmiertelność mierzy ciężkość przebiegu wśród chorych, a nie rozpowszechnienie choroby w populacji.
+d: Współczynnik zgonów opisuje zgony w populacji, a nie liczbę zachorowań.
+e: Umieralność proporcjonalna podaje udział danej przyczyny w ogóle zgonów, a nie rozpowszechnienie choroby.
+PROJEKT:
+dowód-www: [https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html] „Prevalence rather than incidence is often measured for chronic diseases”
+wiedza-ogólna: zależność chorobowości od zapadalności i czasu trwania choroby
+pewność: 2
+---
+ID: CEM-ZPU2-016
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: d
+ZASADA: Porównanie częstości cechy jakościowej (odsetków) między dwiema grupami wymaga testu chi-kwadrat.
+WYJAŚNIENIE:
+Próchnica w tym badaniu jest **cechą jakościową** (występuje albo nie), a porównuje się jej **częstość** w dwóch grupach (miasto, wieś). Dane tworzą tabelę 2 × 2, a istotność różnicy odsetków ocenia **test chi-kwadrat**.
+
+Test t-Studenta i ANOVA porównują średnie zmiennej ilościowej, a korelacja Pearsona i Spearmana ocenia związek dwóch zmiennych mierzalnych lub porządkowych, a nie różnicę częstości między grupami.
+PIVOT: a | porównanie częstości (chi-kwadrat) vs porównanie średnich (t-Studenta)
+DLACZEGO-NIE:
+a: Test t-Studenta porównuje średnie zmiennej ilościowej w dwóch grupach, a tu porównuje się odsetki dzieci z próchnicą.
+b: Korelacja Pearsona ocenia liniowy związek dwóch zmiennych ilościowych, a nie różnicę częstości między grupami.
+c: Korelacja Spearmana ocenia związek dwóch zmiennych porządkowych lub ilościowych, a nie różnicę odsetków.
+e: ANOVA porównuje średnie zmiennej ilościowej w co najmniej trzech grupach, a tu porównuje się częstości w dwóch.
+PROJEKT:
+dowód-www: [https://library.roehampton.ac.uk/statistics/testsforrelationships] „The Chi-Square Test for Independence determines whether there is a relationship (association) between categorical variables.”
+wiedza-ogólna: dobór testu statystycznego do typu zmiennej
+pewność: 2
+---
+ID: CEM-ZPU2-017
+TEMAT: ZPU-02
+TYP: SBA
+KLUCZ: c
+ZASADA: Zależność między dwiema zmiennymi ilościowymi mierzonymi u tych samych osób ocenia analiza korelacji liniowej.
+WYJAŚNIENIE:
+BMI i czas trwania znieczulenia w minutach to dwie **zmienne ilościowe** mierzone u tych samych osób. Celem jest poznanie **zależności** między nimi, więc właściwa jest **analiza korelacji liniowej** (współczynnik Pearsona, a przy rozkładzie odbiegającym od normalnego Spearmana).
+
+Testy t-Studenta i ANOVA porównują średnie między grupami, test chi-kwadrat porównuje częstości cech jakościowych, a test Shapiro-Wilka sprawdza tylko normalność rozkładu przed wyborem metody.
+PIVOT: e | Shapiro-Wilk to test założeń (normalności), a nie metoda odpowiedzi na pytanie badawcze
+DLACZEGO-NIE:
+a: Test t-Studenta porównuje średnie dwóch grup, a tu nie ma podziału na grupy, tylko dwie zmienne ciągłe.
+b: ANOVA porównuje średnie w kilku grupach i nie ocenia związku między dwiema zmiennymi ilościowymi.
+d: Test chi-kwadrat analizuje cechy jakościowe w tabeli liczebności, a BMI i czas znieczulenia są ilościowe.
+e: Test Shapiro-Wilka sprawdza jedynie normalność rozkładu i nie mierzy zależności między zmiennymi.
+PROJEKT:
+dowód-www: [https://library.roehampton.ac.uk/statistics/testsforrelationships] „The two test variables are continuous (interval or ratio).”
+wiedza-ogólna: zastosowanie korelacji liniowej do dwóch zmiennych ilościowych
+pewność: 3

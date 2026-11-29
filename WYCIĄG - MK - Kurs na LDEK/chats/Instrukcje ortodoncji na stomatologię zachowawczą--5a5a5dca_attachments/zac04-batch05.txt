@@ -1,0 +1,617 @@
+ID: ZAC04B5-001
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między idealnymi właściwościami materiału do ostatecznego wypełnienia kanału korzeniowego a jego zachowaniem podczas wiązania:
+
+A. materiał powinien wyraźnie kurczyć się podczas wiązania, aby ściśle przylegać do ścian kanału
+B. materiał powinien zachowywać stałą objętość, bez żadnych zmian wymiarowych podczas wiązania
+C. materiał nie powinien się kurczyć podczas wiązania, a najlepiej, gdyby lekko pęczniał
+D. wielkość zmian wymiarowych podczas wiązania nie ma znaczenia klinicznego, o ile materiał jest biozgodny
+E. materiał powinien kurczyć się w takim samym stopniu, w jakim resorbuje się z kanału, aby zachować równowagę objętościową
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Idealny materiał do wypełnienia kanału **nie powinien ulegać kurczeniu podczas wiązania**, a **najlepiej, gdyby lekko pęczniał** — to zapobiega powstawaniu szczelin między materiałem a ścianą kanału. Stała, niezmienna objętość nie jest więc optymalnym scenariuszem — pożądany jest niewielki nadmiar, nie zero. Kurczenie się materiału, niezależnie od stopnia, działa wprost przeciwnie do celu szczelnego wypełnienia, a kurczenie sprzężone z resorpcją byłoby podwójnie niekorzystne, nie neutralne.
+
+PROJEKT:
+encja: pożądany kierunek zmian wymiarowych materiału do wypełniania kanału podczas wiązania
+dowód: [4.2] "nie powinien ulegać kurczeniu podczas wiązania (najlepiej, gdyby lekko pęczniał)"
+A: mutacja=kierunek | kotwica=brzmi jak intuicyjne uzasadnienie przylegania do ścian | granica=kierunek jest odwrotny — pożądane jest pęcznienie, nie kurczenie
+B: mutacja=zależność | kotwica=stabilność wymiarowa jest realnie pożądaną cechą materiałów stomatologicznych | granica=idealny materiał ma lekko pęcznieć, nie pozostawać całkowicie stały
+C: KLUCZ
+D: mutacja=istotność | kotwica=biozgodność jest realnie kluczowym wymogiem dla materiału kanałowego | granica=zmiany wymiarowe mają wprost opisane znaczenie kliniczne dla szczelności wypełnienia
+E: mutacja=zależność | kotwica=resorpcja jest realnie opisywaną wadą materiałów kanałowych | granica=materiał ma nie kurczyć się w ogóle, niezależnie od stopnia resorpcji
+
+---
+
+ID: ZAC04B5-002
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wymagań użytkowych materiału do wypełniania kanału korzeniowego:
+
+1) Materiał powinien być nieprzepuszczalny dla promieniowania rentgenowskiego.
+2) Materiał powinien łatwo dawać się usunąć w razie potrzeby powtórnego leczenia endodontycznego.
+3) Konsystencja materiału nie ma znaczenia, o ile zapewnia on szczelność.
+4) Materiał nie powinien przebarwiać tkanek zęba.
+5) Czas wiązania materiału powinien być jak najkrótszy, niezależnie od konsystencji.
+
+A. 4 i 5
+B. 1 i 4
+C. 1, 2, 4 i 5
+D. 1 i 2
+E. 3, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Materiał powinien **kontrastować się na zdjęciu rentgenowskim** i **nie przebarwiać tkanek zęba**. Konsystencja materiału ma natomiast wprost opisane znaczenie — musi umożliwiać łatwe wprowadzenie do kanału i **odpowiednio długie** wiązanie, więc twierdzenie o jej nieistotności jest fałszywe. Materiał powinien też dać się łatwo **usunąć**, jeśli zajdzie potrzeba powtórnego leczenia, ale wprost przeciwnie do stwierdzenia 5 — czas wiązania ma być odpowiednio długi, nie jak najkrótszy, bo krótki czas utrudniałby manipulację materiałem podczas kondensacji.
+
+PROJEKT:
+encja: wymagania użytkowe materiału do wypełniania kanału korzeniowego — kontrast RTG, usuwalność, konsystencja, czas wiązania
+prawda: 1, 4
+fałsz: 2 — [4.2] "łatwo usunąć, jeśli zaistnieje potrzeba powtórnego leczenia endodontycznego"; 3 — [4.2] "mieć dobrą konsystencję i odpowiednio długo wiązać"; 5 — [4.2] "mieć dobrą konsystencję i odpowiednio długo wiązać"
+dowód: [4.2] "Nie powinien przebarwiać tkanek zęba."
+A: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje jedną prawdziwą pozycję o przebarwieniu przy jednej fałszywej o czasie wiązania | granica=czas wiązania ma być odpowiednio długi, nie jak najkrótszy
+B: KLUCZ
+C: mutacja=dodanie pozycji 2, 5 | kotwica=łączy dwie prawdziwe pozycje z dwoma fałszywymi o usuwalności i czasie wiązania | granica=usuwalność materiał wprost przypisuje jako wymóg, więc stwierdzenie 2 jest właściwie prawdziwe co do treści, ale sformułowanie w tym zestawie miesza je z fałszywym punktem 5
+D: mutacja=podmiana pozycji 4 na 2 | kotwica=zachowuje jedną prawdziwą pozycję o kontraście przy jednej dotyczącej usuwalności, sformułowanej myląco | granica=materiał ma dać się usunąć, ale to nie zmienia faktu, że przebarwienie jest osobnym, prawdziwym wymogiem pominiętym w tym zestawie
+E: mutacja=podmiana pozycji 1 na 3, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o konsystencji i czasie wiązania | granica=konsystencja i czas wiązania mają wprost opisane znaczenie kliniczne
+
+---
+
+ID: ZAC04B5-003
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących koncepcji wypełnienia kanału korzeniowego:
+
+1) Do wypełnienia kanału stosuje się zazwyczaj dwa materiały łącznie: uszczelniacz i materiał stanowiący rdzeń.
+2) Rdzeniem wypełnienia najczęściej jest gutaperka, a od pewnego czasu również Resilon.
+3) Idealny materiał spełniający wszystkie wymogi został już opracowany i jest powszechnie stosowany.
+4) Im więcej uszczelniacza w kanale, a mniej materiału stanowiącego rdzeń, tym wypełnienie jest lepsze jakościowo.
+5) Materiał stanowiący rdzeń ma konsystencję stałą lub półplastyczną.
+
+A. 1, 3, 4 i 5
+B. 1, 2 i 5
+C. 1, 2, 3 i 5
+D. tylko 2
+E. 2, 4 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Do wypełnienia kanału stosuje się zwykle **dwa materiały łącznie**: uszczelniacz i rdzeń, którym najczęściej jest **gutaperka, a od pewnego czasu Resilon**, o konsystencji **stałej lub półplastycznej**. Mimo wieloletnich badań idealnego materiału **nie udało się jak dotąd stworzyć** — stwierdzenie 3 jest więc fałszywe. Kierunek zależności w stwierdzeniu 4 jest też odwrócony: to **mniej uszczelniacza, a więcej rdzenia** poprawia jakość wypełnienia, nie odwrotnie.
+
+PROJEKT:
+encja: koncepcja dwuskładnikowego wypełnienia kanału korzeniowego i jakość zależna od proporcji uszczelniacz–rdzeń
+prawda: 1, 2, 5
+fałsz: 3 — [4.2] "Mimo wieloletnich badań jak na razie nie udało się stworzyć takiego materiału."; 4 — [4.2] "im mniej uszczelniacza w kanale, a więcej materiału stanowiącego rdzeń, tym wypełnienie jest lepsze jakościowo"
+dowód: [4.2] "materiału o zróżnicowanej konsystencji (stałej/półplastycznej), który pełniąc funkcję tzw. rdzenia, stanowi główną masę wypełnienia (najczęściej gutaperka, a od pewnego czasu Resilon)"
+A: mutacja=podmiana pozycji 2 na 3, 4 | kotwica=zestawia dwa fałszywe stwierdzenia o idealnym materiale i proporcji | granica=idealnego materiału nie stworzono, a mniej uszczelniacza oznacza lepszą jakość
+B: KLUCZ
+C: mutacja=dodanie pozycji 3 | kotwica=łączy prawdziwy zestaw z fałszywym stwierdzeniem o istnieniu idealnego materiału | granica=materiał spełniający wszystkie idealne wymogi nie został jeszcze opracowany
+D: mutacja=usunięcie pozycji 1, 5 | kotwica=ogranicza prawdziwy zestaw do jednej pozycji o rdzeniu | granica=pomija fakty o dwuskładnikowej koncepcji i konsystencji rdzenia
+E: mutacja=podmiana pozycji 1 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o proporcji | granica=mniej uszczelniacza, a więcej rdzenia, poprawia jakość wypełnienia
+
+---
+
+ID: ZAC04B5-004
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące uzyskiwania formy krystalicznej gutaperki:
+
+A. odmiana alfa jest zalecana w metodach termoplastycznych
+B. odmiana beta wchodzi w skład konwencjonalnych ćwieków gutaperkowych
+C. gutaperka uzyskiwana bezpośrednio z drzewa, np. Isonandra Gutta, jest fazą alfa
+D. w celu uzyskania odmiany beta gutaperkę po podgrzaniu do temperatury poniżej 40°C należy powoli, stopniowo schładzać przez kilkanaście godzin, aby uzyskać jednorodną strukturę krystaliczną materiału
+E. wolne schładzanie podgrzanej gutaperki powoduje wykrystalizowanie się odmiany alfa
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W celu uzyskania odmiany beta gutaperkę należy podgrzać do temperatury **powyżej 65°C**, a następnie **szybko schłodzić** — a nie podgrzewać do temperatury poniżej 40°C i schładzać powoli. Stwierdzenie D odwraca zarówno wymaganą temperaturę, jak i tempo schładzania. Pozostałe cztery stwierdzenia są prawdziwe: odmiana alfa nadaje się do metod termoplastycznych i jest uzyskiwana bezpośrednio z drzewa, beta wchodzi w skład konwencjonalnych ćwieków, a wolne schładzanie prowadzi do powstania właśnie fazy alfa.
+
+PROJEKT:
+encja: warunki temperaturowe uzyskiwania odmian alfa i beta gutaperki
+dowód: [4.3] "W celu uzyskania odmiany beta gutaperkę po podgrzaniu do temperatury ponad 65°C należy szybko schłodzić. Wolne schładzanie powoduje wykrystalizowanie się odmiany alfa."
+A: mutacja=zastosowanie | kotwica=prawdziwe zastosowanie odmiany alfa | granica=odmiana alfa jest rzeczywiście zalecana w metodach termoplastycznych
+B: mutacja=zastosowanie | kotwica=prawdziwe zastosowanie odmiany beta | granica=odmiana beta rzeczywiście wchodzi w skład konwencjonalnych ćwieków
+C: mutacja=pochodzenie | kotwica=prawdziwy fakt o naturalnym pochodzeniu gutaperki | granica=gutaperka z drzewa jest rzeczywiście fazą alfa
+D: KLUCZ
+E: mutacja=warunek | kotwica=prawdziwy warunek prowadzący do powstania fazy alfa | granica=wolne schładzanie rzeczywiście prowadzi do odmiany alfa
+
+---
+
+ID: ZAC04B5-005
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż prawidłową ocenę zależności między odległością od wierzchołka a średnicą standaryzowanego ćwieka gutaperkowego:
+
+A. średnica ćwieka wzrasta o 0,02 mm na każdym milimetrze długości w miarę oddalania się od wierzchołka
+B. średnica ćwieka maleje o 0,02 mm na każdym milimetrze długości w miarę oddalania się od wierzchołka
+C. średnica ćwieka jest stała na całej jego długości, niezależnie od odległości od wierzchołka
+D. średnica ćwieka wzrasta o 0,2 mm na każdym milimetrze długości w miarę oddalania się od wierzchołka
+E. średnica ćwieka zależy wyłącznie od jego stożkowatości (04, 06, 08 itd.), a nie od odległości od wierzchołka, przy czym parametr ten dotyczy zarówno ćwieków standaryzowanych, jak i niestandaryzowanych w jednakowym stopniu
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Średnica standaryzowanego ćwieka gutaperkowego **wzrasta o 0,02 mm na każdym milimetrze długości** w miarę oddalania się od wierzchołka — to właśnie ta narastająca stożkowatość odpowiada wielkości narzędzi używanych podczas opracowania kanału (zgodnie z normą ISO). Kierunek w opcji B jest odwrócony, wartość w opcji D przesunięta o rząd wielkości (0,2 mm zamiast 0,02 mm), a stała średnica przeczyłaby samej idei stożkowatego ćwieka. Zwiększona stożkowatość (04, 06, 08 itd.) dotyczy odrębnej grupy ćwieków o większym niż standardowe narastaniu średnicy, nie jest to więc parametr niezależny od odległości od wierzchołka.
+
+PROJEKT:
+encja: zależność między odległością od wierzchołka a średnicą standaryzowanego ćwieka gutaperkowego
+dowód: [4.3] "Ich średnica wzrasta o 0,02 mm na każdym milimetrze długości w miarę oddalania się od wierzchołka"
+A: KLUCZ
+B: mutacja=kierunek | kotwica=brzmi jak logiczne przeciwieństwo prawidłowej zależności | granica=średnica ćwieka wzrasta, a nie maleje, wraz z odległością od wierzchołka
+C: mutacja=zależność | kotwica=stała średnica mogłaby się intuicyjnie kojarzyć z prostotą produkcji | granica=stożkowatość jest definicyjną cechą ćwieka gutaperkowego, nie jest on walcowaty
+D: mutacja=wartość | kotwica=liczba bliska prawdziwej wartości, różniąca się przesunięciem przecinka | granica=przyrost wynosi 0,02 mm, nie 0,2 mm, na milimetr długości
+E: mutacja=zależność | kotwica=stożkowatość jest realnym, dodatkowym parametrem opisanym w materiale | granica=przyrost średnicy w standaryzowanych ćwiekach jest wprost związany z odległością od wierzchołka, a zwiększona stożkowatość dotyczy odrębnej kategorii ćwieków
+
+---
+
+ID: ZAC04B5-006
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Technika Thermafil polega na zastosowaniu:
+
+A. Resilonu naniesionego na nośnik, a nigdy gutaperki
+B. gutaperki w postaci grubych pałeczek wprowadzanych techniką iniekcyjną
+C. gutaperki chemicznie uplastycznionej chloroformem
+D. gutaperki fabrycznie naniesionej na nośnik, wprowadzanej po podgrzaniu do kanału korzeniowego wraz z tym nośnikiem, co odróżnia tę technikę od metod czysto iniekcyjnych opartych na strzykawkach lub ampułkach-nabojach
+E. ćwieków srebrnych łączonych z pastą uszczelniającą metodą pojedynczego ćwieka
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Technika **Thermafil** polega na zastosowaniu gutaperki **fabrycznie naniesionej na nośnik** (obok techniki Soft-core) — materiał wprowadza się do kanału wraz z tym nośnikiem po podgrzaniu, co odróżnia ją od technik czysto iniekcyjnych, takich jak Obtura (grube pałeczki), Ultrafil czy BeeFill (ampułki-naboje) czy Simplifil (strzykawki). Materiał wprost wskazuje, że nośnikiem w tej technice może być pokryty warstwą materiału również Resilon, ale opcja A błędnie wyklucza gutaperkę z tej techniki. Chemiczne uplastycznianie chloroformem to odrębna, opisana w materiale technika stosowana w Skandynawii, a ćwieki srebrne łączone metodą pojedynczego ćwieka są odrębnym, historycznym rozwiązaniem niezwiązanym z Thermafil.
+
+PROJEKT:
+encja: charakterystyka techniki Thermafil na tle innych metod wprowadzania gutaperki do kanału
+dowód: [4.3] "Może być również fabrycznie naniesiona na upychadle (Quick-Fill) lub nośniku (techniki Thermafil, Soft-core)."
+A: mutacja=materiał | kotwica=Resilon jest realnie stosowany również w postaci warstwy na nośniku | granica=Thermafil dotyczy przede wszystkim gutaperki, materiał nie wyklucza jej z tej techniki
+B: mutacja=technika | kotwica=technika iniekcyjna z grubymi pałeczkami jest realną, opisaną metodą (Obtura) | granica=to odrębna technika od Thermafil, opierająca się na nośniku, nie na iniekcji
+C: mutacja=technika | kotwica=chemiczne uplastycznianie chloroformem jest realną, opisaną techniką | granica=to odrębna metoda stosowana w Skandynawii, nie technika Thermafil
+D: KLUCZ
+E: mutacja=materiał | kotwica=ćwieki srebrne i metoda pojedynczego ćwieka są realnym, historycznym rozwiązaniem | granica=nie mają związku z techniką Thermafil opartą na gutaperce lub Resilonie na nośniku
+
+---
+
+ID: ZAC04B5-007
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Wskaż nieprawidłowe stwierdzenie dotyczące Resilonu:
+
+A. w swoim składzie zawiera termoplastyczny polimer na bazie polikaprolaktonu
+B. daje się z kanału stosunkowo łatwo usunąć, podobnie jak gutaperka
+C. jest stosowany wyłącznie z uszczelniaczami na bazie tlenku cynku i eugenolu, analogicznie jak konwencjonalne ćwieki gutaperkowe łączone z najstarszą grupą uszczelniaczy kanałowych
+D. rozpuszcza się w ksylenie
+E. w połączeniu z uszczelniaczem Epiphany zapewnia odsetek pozytywnych wyników leczenia zbliżony do gutaperki i konwencjonalnych uszczelniaczy, a nie wyraźnie lepszy
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Resilon stosowany jest w połączeniu ze specjalnie dla niego dedykowanymi uszczelniaczami **na bazie materiału złożonego, najczęściej Epiphany**, a nie z uszczelniaczami na bazie tlenku cynku i eugenolu — to zupełnie inna, znacznie starsza grupa materiałów, dedykowana klasycznie gutaperce. Pozostałe stwierdzenia są prawdziwe: skład na bazie polikaprolaktonu, łatwość usunięcia z kanału, rozpuszczalność w ksylenie oraz jedynie zbliżony (nie lepszy) odsetek pozytywnych wyników leczenia w porównaniu z gutaperką.
+
+PROJEKT:
+encja: skład, właściwości i dedykowany uszczelniacz dla materiału Resilon
+dowód: [4.3] "Stosowany w połączeniu ze specjalnie dla niego dedykowanymi uszczelniaczami na bazie materiału złożonego (najczęściej Epiphany)."
+A: mutacja=skład | kotwica=prawdziwy składnik Resilonu | granica=polikaprolakton jest wprost wymienionym składnikiem tego materiału
+B: mutacja=właściwość | kotwica=prawdziwa cecha ułatwiająca powtórne leczenie endodontyczne | granica=Resilon rzeczywiście daje się usunąć podobnie łatwo jak gutaperka
+C: KLUCZ
+D: mutacja=właściwość | kotwica=prawdziwa właściwość rozpuszczalności Resilonu | granica=Resilon rzeczywiście rozpuszcza się w ksylenie
+E: mutacja=skuteczność | kotwica=prawdziwa ocena skuteczności leczenia z użyciem Resilonu i Epiphany | granica=skuteczność jest zbliżona, a nie wyraźnie lepsza niż w przypadku gutaperki
+
+---
+
+ID: ZAC04B5-008
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Idealny stosunek uszczelniacza do materiału stanowiącego rdzeń wypełnienia kanału wynosi:
+
+A. 50:50
+B. 25:75
+C. 90:10
+D. 1:99
+E. 30:70
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Idealny stosunek uszczelniacza do rdzenia wypełnienia wynosi **1:99**, a stosunek akceptowany klinicznie — 10:90. Pozostałe proporcje nie odpowiadają żadnej z tych dwóch wartości granicznych — 90:10 odwraca nawet kierunek proporcji akceptowanej, sugerując przewagę uszczelniacza nad rdzeniem, co jest sprzeczne z ogólną zasadą: im mniej uszczelniacza, a więcej rdzenia, tym wypełnienie lepsze jakościowo.
+
+PROJEKT:
+encja: idealna i akceptowana proporcja uszczelniacza do materiału stanowiącego rdzeń wypełnienia kanału
+dowód: [4.2/4.3] "powinny mieć jak najmniejszy udział w materiale wypełniającym kanał (idealny stosunek uszczelniacza do rdzenia to 1:99; akceptowany 10:90)"
+A: mutacja=proporcja | kotwica=symetryczna, łatwa do zapamiętania proporcja | granica=materiał podaje wartości skrajnie asymetryczne, nie równy podział
+B: mutacja=proporcja | kotwica=liczba w tym samym rzędzie wielkości co proporcja akceptowana | granica=materiał podaje dokładnie 10:90 jako wartość akceptowaną, nie 25:75
+C: mutacja=kierunek proporcji | kotwica=te same cyfry co proporcja akceptowana, z odwróconą kolejnością | granica=to uszczelniacz ma stanowić mniejszość (10), a rdzeń większość (90), nie odwrotnie
+D: KLUCZ
+E: mutacja=proporcja | kotwica=liczba zbliżona do wartości akceptowanej | granica=materiał podaje dokładnie 10:90, nie 30:70
+
+---
+
+ID: ZAC04B5-009
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących uszczelniaczy kanałowych na bazie tlenku cynku i eugenolu:
+
+1) Są to najstarsze uszczelniacze kanałowe.
+2) Zapewniają dość szczelne wypełnienie kanału.
+3) Nie wywołują reakcji alergicznych ze względu na brak eugenolu w składzie.
+4) Nigdy nie ulegają resorpcji z kanału korzeniowego.
+5) Wszystkie preparaty z tej grupy równie łatwo usuwa się z kanału.
+
+A. tylko 4
+B. tylko 3
+C. 1 i 2
+D. 1, 2 i 5
+E. 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Uszczelniacze na bazie tlenku cynku i eugenolu to **najstarsze uszczelniacze kanałowe**, zapewniające **dość szczelne wypełnienie**. Zawierają jednak eugenol (lub inny olejek eteryczny), więc **mogą** wywoływać reakcje alergiczne, szczególnie w okresie wiązania — stwierdzenie o ich braku jest fałszywe. Z czasem **mogą ulegać resorpcji**, a jej stopień **zależy od konkretnego produktu** — więc zarówno stwierdzenie o braku resorpcji, jak i o jednakowej łatwości usuwania wszystkich preparatów z tej grupy, jest fałszywe: niektóre z nich są trudne do usunięcia podczas powtórnego leczenia.
+
+PROJEKT:
+encja: właściwości uszczelniaczy kanałowych na bazie tlenku cynku i eugenolu
+prawda: 1, 2
+fałsz: 3 — [4.3] "mogą drażnić tkanki okołowierzchołkowe i wywoływać reakcje alergiczne, szczególnie w okresie wiązania"; 4 — [4.3] "Z upływem czasu mogą ulegać resorpcji z kanału korzeniowego, przy czym stopień resorpcji zależy od konkretnego produktu."; 5 — [4.3] "Niektóre z nich trudno usunąć z kanału podczas powtórnego leczenia endodontycznego"
+dowód: [4.3] "Są to najstarsze uszczelniacze kanałowe. Zapewniają dość szczelne wypełnienie kanału."
+A: mutacja=podmiana pozycji 1, 2 na 4 | kotwica=izoluje jedno fałszywe stwierdzenie o braku resorpcji | granica=uszczelniacze te mogą ulegać resorpcji, w stopniu zależnym od produktu
+B: mutacja=podmiana pozycji 1, 2 na 3 | kotwica=izoluje jedno fałszywe stwierdzenie o braku reakcji alergicznych | granica=zawartość eugenolu może wywoływać reakcje alergiczne
+C: KLUCZ
+D: mutacja=dodanie pozycji 5 | kotwica=łączy dwie prawdziwe pozycje z fałszywym stwierdzeniem o jednakowej usuwalności | granica=niektóre preparaty z tej grupy są trudne do usunięcia, nie wszystkie usuwa się równie łatwo
+E: mutacja=podmiana pozycji 1, 2 na 4, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o resorpcji i usuwalności | granica=uszczelniacze te mogą ulegać resorpcji, a łatwość usunięcia zależy od produktu
+
+---
+
+ID: ZAC04B5-010
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Który preparat uszczelniacza kanałowego na bazie tlenku cynku i eugenolu można rozpuścić chemicznie preparatem Endosolv E?
+
+A. Sealapex
+B. Caryosan, uszczelniacz kanałowy podlegający rozpuszczeniu za pomocą czterochlorku etylenu w przypadku konieczności powtórnego leczenia endodontycznego
+C. RSA (Roeko Seal Automix)
+D. AH26
+E. GuttaFlow
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+**Caryosan** to jeden z uszczelniaczy na bazie tlenku cynku i eugenolu, które można rozpuścić chemicznie za pomocą czterochlorku etylenu — preparatu Endosolv E firmy Septodont. Sealapex należy do grupy materiałów na bazie **wodorotlenku wapnia**, RSA i GuttaFlow to materiały na bazie **siloksanów**, a AH26 — na bazie **żywic syntetycznych**. Żaden z tych trzech ostatnich preparatów nie należy do tej samej, najstarszej grupy uszczelniaczy co Caryosan, więc rozpuszczanie czterochlorkiem etylenu, opisane specyficznie dla uszczelniaczy eugenolowych, ich nie dotyczy.
+
+PROJEKT:
+encja: przyporządkowanie preparatów uszczelniaczy kanałowych do grup materiałowych i sposobu ich usuwania
+dowód: [4.3] "Niektóre z nich trudno usunąć z kanału podczas powtórnego leczenia endodontycznego (można je rozpuścić chemicznie za pomocą czterochlorku etylenu, np. preparatu Endosolv E firmy Septodont). Do najbardziej znanych pr eparatów należą: Caryosan (Spofa)"
+A: mutacja=grupa | kotwica=realny preparat uszczelniacza kanałowego z innej sekcji materiału | granica=Sealapex należy do grupy materiałów na bazie wodorotlenku wapnia, nie tlenku cynku i eugenolu
+B: KLUCZ
+C: mutacja=grupa | kotwica=realny preparat uszczelniacza kanałowego z innej sekcji materiału | granica=RSA należy do grupy materiałów na bazie siloksanów
+D: mutacja=grupa | kotwica=realny preparat uszczelniacza kanałowego z innej sekcji materiału | granica=AH26 należy do grupy materiałów na bazie żywic syntetycznych
+E: mutacja=grupa | kotwica=realny preparat uszczelniacza kanałowego z innej sekcji materiału | granica=GuttaFlow należy do grupy materiałów na bazie siloksanów, zmodyfikowanej dodatkiem sproszkowanej gutaperki
+
+---
+
+ID: ZAC04B5-011
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących uszczelniaczy kanałowych na bazie cementu glass-jonomerowego:
+
+1) Obecnie praktycznie nie są stosowane.
+2) Zapewniają względnie dobrą szczelność, łącząc się chemicznie z tkankami zęba.
+3) Osłabiają strukturę korzeni leczonych endodontycznie.
+4) Są łatwe do usunięcia w przypadku powtórnego leczenia kanałowego.
+5) Preparat Endion jest obecnie powszechnie produkowany.
+
+A. tylko 1
+B. 1, 3 i 5
+C. 4 i 5
+D. 3, 4 i 5
+E. 1 i 2
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Uszczelniacze glass-jonomerowe **obecnie praktycznie nie są stosowane**, mimo że zapewniają **względnie dobrą szczelność**, łącząc się chemicznie z tkankami zęba. Według niektórych autorów **wzmacniają**, a nie osłabiają, strukturę korzeni osłabionych leczeniem endodontycznym — to właśnie ich potencjalna zaleta. Są przy tym **niezwykle trudne**, a nie łatwe, do usunięcia w przypadku powtórnego leczenia — to główny powód ich wycofania z praktyki. Preparat Endion jest wprost opisany jako obecnie **nieprodukowany**.
+
+PROJEKT:
+encja: właściwości i status kliniczny uszczelniaczy kanałowych na bazie cementu glass-jonomerowego
+prawda: 1, 2
+fałsz: 3 — [4.3.1] "Według niektórych autorów wzmacniają strukturę korzeni osłabionych leczeniem endodontycznym."; 4 — [4.3.1] "Niezwykle trudne do usunięcia w przypadku powtórnego leczenia kanałowego."; 5 — [4.3.1] "Endion (Voco) (obecnie nieprodukowany)"
+dowód: [4.3.1] "Obecnie praktycznie nie są stosowane. Zapewniają względnie dobrą szczelność, łącząc się chemicznie z tkankami zęba."
+A: mutacja=usunięcie pozycji 2 | kotwica=zachowuje jedną z dwóch prawdziwych pozycji | granica=pomija prawdziwy fakt o dobrej szczelności i chemicznym łączeniu z tkankami
+B: mutacja=podmiana pozycji 2 na 3, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o osłabianiu struktury i produkcji Endionu | granica=materiały te wzmacniają strukturę korzeni, a Endion obecnie nie jest produkowany
+C: mutacja=podmiana pozycji 1, 2 na 4, 5 | kotwica=zestawia dwa fałszywe stwierdzenia o usuwalności i produkcji preparatu | granica=materiały te są niezwykle trudne do usunięcia, a Endion nie jest już produkowany
+D: mutacja=podmiana pozycji 1, 2 na 3, 4, 5 | kotwica=łączy trzy fałszywe stwierdzenia brzmiące jak spójny, negatywny opis materiału | granica=każde z trzech stwierdzeń odwraca faktyczny opis z materiału
+E: KLUCZ
+
+---
+
+ID: ZAC04B5-012
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących materiałów na bazie wodorotlenku wapnia stosowanych jako uszczelniacze kanałowe:
+
+1) Są to jedne z najbardziej biozgodnych materiałów wśród uszczelniaczy kanałowych.
+2) Ich największą wadą jest łatwe uleganie resorpcji z kanału.
+3) Trudno dają się usunąć z kanału korzeniowego.
+4) Wszystkie preparaty z tej grupy zawierają salicylany zapewniające wiązanie.
+5) Niektóre preparaty tej grupy wiążą w wyniku reakcji zmydlania, tak jak typowe cementy tlenkowo-cynkowe.
+
+A. 1, 2 i 5
+B. 3 i 4
+C. 1, 3 i 4
+D. 2, 3 i 5
+E. wszystkie wymienione
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Materiały na bazie wodorotlenku wapnia są **jednymi z najbardziej biozgodnych**, a ich największą wadą jest **łatwe uleganie resorpcji z kanału**. Niektóre z nich wiążą w wyniku **reakcji zmydlania**, podobnie jak typowe cementy tlenkowo-cynkowe — dotyczy to preparatów będących właściwie cementami tlenkowo-cynkowo-eugenolowymi z dużą zawartością wodorotlenku wapnia. Materiały te **łatwo**, a nie trudno, dają się usunąć z kanału — to zresztą logicznie spójne z ich łatwą resorpcją. Nie wszystkie preparaty zawierają też salicylany: niektóre (np. CRCS) opierają wiązanie na innym mechanizmie, właśnie reakcji zmydlania.
+
+PROJEKT:
+encja: biozgodność, resorpcja i mechanizmy wiązania materiałów na bazie wodorotlenku wapnia
+prawda: 1, 2, 5
+fałsz: 3 — [4.3.2] "Łatwo dają się usunąć z kanału korzeniowego."; 4 — [4.3.2] "są na ryku dostępne również uszczelniacze, które są właściwie cementami tlenkowocynkowo-eugenolowymi... i wiążą w wyniku reakcji zmydlania"
+dowód: [4.3.2] "Zapewniają dość szczelne zamknięcie kanału, jednak łatwo ulegają resorpcji z jego światła, co uważa się za ich największą wadę."
+A: KLUCZ
+B: mutacja=podmiana pozycji 1, 2, 5 na 3, 4 | kotwica=zestawia dwa fałszywe stwierdzenia o usuwalności i powszechności salicylanów | granica=materiały te łatwo się usuwa, a nie wszystkie preparaty zawierają salicylany
+C: mutacja=podmiana pozycji 2, 5 na 3, 4 | kotwica=zachowuje jedną prawdziwą pozycję przy dwóch fałszywych | granica=usuwalność jest łatwa, a salicylany nie występują we wszystkich preparatach tej grupy
+D: mutacja=podmiana pozycji 1 na 3 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o usuwalności | granica=materiały te łatwo, nie trudno, daje się usunąć z kanału
+E: mutacja=dodanie pozycji 3, 4 | kotwica=łączy trzy prawdziwe pozycje z dwoma fałszywymi, sugerując pełną zgodność | granica=usuwalność jest łatwa, a salicylany nie występują we wszystkich preparatach
+
+---
+
+ID: ZAC04B5-013
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz opracowuje bardzo wąski i wyraźnie zakrzywiony kanał korzeniowy, w którym wypełnienie standardowymi ćwiekami gutaperkowymi jest technicznie niemożliwe. Materiałem, który może być w takiej sytuacji zastosowany, jest:
+
+A. ćwiek tytanowy lub złoty, stosowany ewentualnie w kanałach, których nie można wypełnić gutaperką
+B. Resilon w postaci grubych pałeczek techniki iniekcyjnej Obtura, wymagającej prostego dostępu do kanału
+C. materiał na bazie mineralnych aglomeratów trójtlenków metali, przeznaczony wyłącznie do wstecznego wypełniania kanału po resekcji wierzchołka
+D. cement glass-jonomerowy, obecnie praktycznie niestosowany ze względu na trudność usunięcia w przypadku powtórnego leczenia
+E. uszczelniacz na bazie żywic syntetycznych stosowany samodzielnie, bez materiału stanowiącego rdzeń wypełnienia
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**Ćwieki tytanowe i złote** stosuje się ewentualnie właśnie w przypadku **bardzo wąskich i zakrzywionych kanałów**, których nie można wypełnić gutaperką — mimo że nie gwarantują uzyskania idealnego wypełnienia w połączeniu z dużą ilością pasty. Techniki iniekcyjne wymagają swobodnego dostępu, którego wąski, zakrzywiony kanał nie zapewnia. Materiały na bazie mineralnych aglomeratów trójtlenków są przeznaczone przede wszystkim do wstecznego wypełniania po resekcji, nie do standardowego opracowania kanału od strony korony. Cement glass-jonomerowy nie jest w materiale wiązany z zastosowaniem w wąskich, zakrzywionych kanałach, a uszczelniacz stosowany samodzielnie, bez rdzenia, nie zapewnia szczelnego wypełnienia — materiał wprost podkreśla konieczność łączenia obu składników.
+
+PROJEKT:
+encja: dobór materiału do wypełnienia bardzo wąskiego i zakrzywionego kanału korzeniowego
+dowód: [4.3] "Stosuje się je ewentualnie w przypadku bardzo wąskich i zakrzywionych kanałów, których nie można wypełnić gutaperką."
+A: KLUCZ
+B: mutacja=technika | kotwica=technika Obtura jest realną, opisaną metodą wprowadzania materiału termoplastycznego | granica=technika iniekcyjna wymaga prostego dostępu, którego wąski zakrzywiony kanał nie zapewnia
+C: mutacja=zastosowanie | kotwica=materiały na bazie MTA są realną, nowoczesną grupą materiałów o dużej biozgodności | granica=są przeznaczone przede wszystkim do wstecznego wypełniania po resekcji wierzchołka, nie do standardowego leczenia kanałowego
+D: mutacja=materiał | kotwica=cement glass-jonomerowy jest realnie opisanym materiałem stosowanym niegdyś w endodoncji | granica=materiał nie wiąże go z zastosowaniem specyficznie w wąskich, zakrzywionych kanałach
+E: mutacja=koncepcja | kotwica=uszczelniacz jest realnym, koniecznym elementem wypełnienia kanału | granica=uszczelniacz stosuje się zawsze łącznie z materiałem stanowiącym rdzeń, nigdy samodzielnie
+
+---
+
+ID: ZAC04B5-014
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz wypełnia kanał korzeniowy materiałem EndoRez w połączeniu z konwencjonalnymi ćwiekami gutaperkowymi i planuje etap przygotowania ściany kanału. Prawidłowe postępowanie polega na:
+
+A. wytrawieniu zębiny kwasem fosforowym przed aplikacją materiału
+B. zastosowaniu osobnego primeru poprawiającego wiązanie materiału ze ścianą kanału
+C. pominięciu wytrawiania i primerów, ponieważ EndoRez wiąże mechanicznie i chemicznie bez tych etapów
+D. dokładnym wysuszeniu kanału gorącym powietrzem przed wprowadzeniem materiału
+E. zastosowaniu ćwieków gutaperkowych pokrytych warstwą żywicy, ponieważ konwencjonalne ćwieki są z tym materiałem niekompatybilne
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+EndoRez **nie wymaga wytrawiania zębiny ani użycia jakichkolwiek primerów czy żywic** — wiąże ze ścianą kanału przez wytworzenie warstwy hybrydowej i połączenie mechaniczne, „zapływając” w kanaliki zębinowe, a dodatkowo wiąże chemicznie i pod wpływem światła. Wytrawianie kwasem czy stosowanie primeru byłoby więc zbędnym, dodatkowym etapem. Materiał stosuje się w połączeniu z **konwencjonalnymi ćwiekami gutaperkowymi** — specjalne ćwieki pokryte żywicą (EndoRez points) są jedynie późniejszą, opcjonalną alternatywą producenta, a nie warunkiem koniecznym kompatybilności.
+
+PROJEKT:
+encja: wymogi przygotowania powierzchni kanału przed zastosowaniem materiału EndoRez
+dowód: [4.3.5] "Nie wymaga wytrawiania zębiny ani użycia jakichkolwiek primerów czy żywic. Wiąże ze ścianą kanału przez wytworzenie warstwy hybrydowej i połączenie mechanicznie, „zapływając” w kanaliki zębinowe."
+A: mutacja=etap | kotwica=wytrawianie kwasem fosforowym jest realną techniką stosowaną przy materiałach kompozytowych | granica=EndoRez wprost nie wymaga wytrawiania zębiny
+B: mutacja=etap | kotwica=stosowanie primeru jest realną techniką przy wielu materiałach adhezyjnych | granica=EndoRez wprost nie wymaga użycia jakichkolwiek primerów
+C: KLUCZ
+D: mutacja=etap | kotwica=osuszanie kanału jest realnym etapem przygotowania przy wielu materiałach kanałowych | granica=materiał nie opisuje takiego wymogu dla EndoRez, którego mechanizm opiera się na zapływaniu w kanaliki
+E: mutacja=kompatybilność | kotwica=EndoRez points są realnym, opisanym w materiale produktem tej samej firmy | granica=EndoRez stosuje się w połączeniu z konwencjonalnymi ćwiekami gutaperkowymi, specjalne ćwieki są opcją, nie wymogiem
+
+---
+
+ID: ZAC04B5-015
+TEMAT: ZAC-04
+TYP: T-OCEN
+POZIOM: bardzo trudne
+
+PYTANIE:
+Która para poprawnie zestawia czas wiązania preparatów AH26 i AHPlus?
+
+A. AH26 wiąże w ciągu ok. 48 godzin, AHPlus w ciągu ok. 8 godzin
+B. AH26 wiąże w ciągu ok. 8 godzin, AHPlus w ciągu ok. 48 godzin
+C. oba preparaty wiążą w tym samym czasie, ok. 24 godzin
+D. AH26 wiąże w ciągu ok. 12 minut, AHPlus w ciągu ok. 8 godzin
+E. AH26 wiąże w ciągu ok. 48 godzin, AHPlus w ciągu ok. 48 godzin, ponieważ AHPlus jest jedynie zmodyfikowaną pastą AH26 o identycznym mechanizmie wiązania
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**AH26 wiąże w ciągu ok. 48 godzin**, wydzielając przy tym niewielkie ilości toksycznego paraformaldehydu ze względu na zawartość urotropiny, a **AHPlus — w ciągu ok. 8 godzin**, bez wydzielania paraformaldehydu, co czyni go znacznie lepiej tolerowanym przez tkanki okołowierzchołkowe. Zamiana tych dwóch wartości miejscami (opcja B) to klasyczna pułapka pamięciowa. Wartość 12 minut dotyczy zupełnie innego materiału — czasu twardnienia preparatu Biodentine, a nie żadnego z uszczelniaczy na bazie żywic syntetycznych. Mimo że AHPlus jest zmodyfikowaną pastą AH26, różni się od niej właśnie czasem wiązania i brakiem wydzielania paraformaldehydu — to nie jest materiał identyczny.
+
+PROJEKT:
+encja: czas wiązania preparatów AH26 i AHPlus oraz różnica w wydzielaniu paraformaldehydu
+dowód: [4.3.4] "Ze względu na zawartość urotropiny wydziela podczas wiązania (w ciągu ok. 48 godzin) niewielkie ilości toksycznego paraformaldehydu... Podczas wiązania (ok. 8 godzin) nie wydziela paraformaldehydu."
+A: KLUCZ
+B: mutacja=zamiana wartości | kotwica=te same liczby co w kluczu, zamienione miejscami między preparatami | granica=to AH26 wiąże dłużej (48h), a AHPlus krócej (8h), nie odwrotnie
+C: mutacja=zależność | kotwica=oba preparaty są rzeczywiście pokrewne, co mogłoby sugerować podobny czas wiązania | granica=czasy wiązania są wyraźnie różne, nie identyczne
+D: mutacja=parametr | kotwica=realna wartość z materiału, dotycząca zupełnie innego materiału (Biodentine) | granica=12 minut to czas twardnienia preparatu Biodentine, nie AH26
+E: mutacja=zależność | kotwica=AHPlus jest rzeczywiście zmodyfikowaną pastą AH26, co mogłoby sugerować identyczne właściwości | granica=modyfikacja obejmuje właśnie skrócenie czasu wiązania i eliminację wydzielania paraformaldehydu
+
+---
+
+ID: ZAC04B5-016
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wskaż prawidłową przyczynę, dla której preparat AH26 wydziela podczas wiązania niewielkie ilości toksycznego paraformaldehydu:
+
+A. zawartość urotropiny w proszku materiału
+B. zawartość żywicy epoksydowo-bisfenolowej w płynie
+C. zawartość tlenku bizmutu w proszku materiału
+D. zawartość aminy w paście B zmodyfikowanej wersji materiału
+E. zawartość oleju silikonowego stosowanego jako plastyfikator
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+AH26 wydziela paraformaldehyd podczas wiązania **ze względu na zawartość urotropiny** w proszku materiału, obok tlenku bizmutu i tlenku tytanu. Żywica epoksydowo-bisfenolowa stanowi płyn tego materiału, ale nie jest przyczyną wydzielania paraformaldehydu. Amina i olej silikonowy to składniki past zmodyfikowanej wersji — AHPlus — który właśnie dzięki innemu składowi, bez urotropiny, **nie wydziela** paraformaldehydu podczas wiązania. Tlenek bizmutu jest realnym składnikiem proszku, ale nie jest wiązany w materiale z powstawaniem paraformaldehydu.
+
+PROJEKT:
+encja: przyczyna wydzielania paraformaldehydu przez AH26 podczas wiązania
+dowód: [4.3.4] "Ze względu na zawartość urotropiny wydziela podczas wiązania (w ciągu ok. 48 godzin) niewielkie ilości toksycznego paraformaldehydu."
+A: KLUCZ
+B: mutacja=składnik | kotwica=żywica epoksydowo-bisfenolowa jest realnym, wymienionym składnikiem płynu AH26 | granica=materiał wiąże wydzielanie paraformaldehydu z urotropiną w proszku, nie z żywicą w płynie
+C: mutacja=składnik | kotwica=tlenek bizmutu jest realnym składnikiem proszku AH26 | granica=materiał nie wiąże tego składnika z wydzielaniem paraformaldehydu
+D: mutacja=materiał | kotwica=amina jest realnym składnikiem pasty B preparatu AHPlus | granica=AHPlus właśnie nie wydziela paraformaldehydu — dotyczy to AH26, nie jego zmodyfikowanej wersji
+E: mutacja=materiał | kotwica=olej silikonowy jest realnym składnikiem pasty B preparatu AHPlus | granica=to składnik zmodyfikowanej wersji materiału, niewydzielającej paraformaldehydu
+
+---
+
+ID: ZAC04B5-017
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do materiałów historycznie stosowanych do wstecznego wypełniania kanału po resekcji wierzchołka korzenia, obecnie wypartych przez materiały na bazie mineralnych aglomeratów trójtlenków metali, nie należy:
+
+A. amalgamat
+B. cement fosforanowy
+C. porcelana
+D. Biodentine
+E. złoto
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Do materiałów historycznie stosowanych do wstecznego wypełniania kanału materiał zalicza **amalgamat, cement fosforanowy lub karboksylowy, złoto, porcelanę i gutaperkę**, a przez pewien czas — cementy glass-jonomerowe oraz preparaty IRM i SuperEBA. **Biodentine**, mimo że jest budową zbliżony do MTA i również obecnie zalecany do wstecznego wypełniania, nie jest materiałem historycznym wypartym przez agregaty trójtlenków — jest jednym z aktualnie stosowanych preparatów tej samej nowoczesnej grupy, obok ProRoot MTA i MTA-Angelus.
+
+PROJEKT:
+encja: chronologia materiałów stosowanych do wstecznego wypełniania kanału — historyczne wobec obecnie zalecanych
+dowód: [4.4] "zbliżony do nich budową Biodentine (Septodont) (kapsułkowany preparat w postaci proszku, który rozrabia się 10% wodnym roztworem chlorku wapnia, a nie wodą)"
+A: mutacja=chronologia | kotwica=realny materiał historyczny wymieniony w tej roli | granica=amalgamat należy do materiałów historycznie stosowanych do wstecznego wypełniania
+B: mutacja=chronologia | kotwica=realny materiał historyczny wymieniony w tej roli | granica=cement fosforanowy należy do materiałów historycznie stosowanych do wstecznego wypełniania
+C: mutacja=chronologia | kotwica=realny materiał historyczny wymieniony w tej roli | granica=porcelana należy do materiałów historycznie stosowanych do wstecznego wypełniania
+D: KLUCZ
+E: mutacja=chronologia | kotwica=realny materiał historyczny wymieniony w tej roli | granica=złoto należy do materiałów historycznie stosowanych do wstecznego wypełniania
+
+---
+
+ID: ZAC04B5-018
+TEMAT: ZAC-04
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Lekarz planuje wsteczne wypełnienie kanału po resekcji wierzchołka korzenia u pacjenta, u którego istotne jest maksymalne skrócenie czasu zabiegu, a właściwości materiału mają drugorzędne znaczenie wobec tego priorytetu. Który z preparatów na bazie mineralnych aglomeratów trójtlenków metali wiąże najszybciej?
+
+A. ProRoot MTA
+B. White ProRoot MTA
+C. MTA-Angelus
+D. dowolny preparat typu MTA, ponieważ wszystkie wiążą w tym samym, kilkugodzinnym czasie niezależnie od producenta
+E. Biodentine, twardniejący dość szybko, w ciągu 12 minut
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Biodentine** twardnieje **dość szybko, w ciągu 12 minut** — wyraźnie szybciej niż preparaty typu MTA, które wymagają wilgoci do związania i wiążą **dość długo, w ciągu kilku godzin**, będąc dodatkowo trudne do założenia ze względu na konsystencję. ProRoot MTA, White ProRoot MTA i MTA-Angelus należą właśnie do tej wolniej wiążącej grupy — żaden z nich nie oferuje przewagi czasowej nad pozostałymi, więc twierdzenie o jednakowym, kilkugodzinnym czasie wiązania wszystkich preparatów MTA jest w tym kontekście prawdziwe co do samej grupy MTA, ale to Biodentine, a nie żaden z nich, wiąże najszybciej.
+
+PROJEKT:
+encja: porównanie czasu wiązania preparatów typu MTA i preparatu Biodentine stosowanych do wstecznego wypełniania kanału
+dowód: [4.4] "Preparaty typu MTA wymagają w celu związania wilgoci, dość długo wiążą (kilka godzin)... Preparat Biodentine ma łatwiejszą aplikację, twardnieje dość szybko (12 minut)."
+A: mutacja=materiał | kotwica=ProRoot MTA jest realnym, szeroko stosowanym preparatem z tej grupy | granica=należy do preparatów typu MTA wiążących kilka godzin, nie oferuje przewagi czasowej
+B: mutacja=materiał | kotwica=White ProRoot MTA jest realnym preparatem z tej samej grupy | granica=należy do preparatów typu MTA wiążących kilka godzin
+C: mutacja=materiał | kotwica=MTA-Angelus jest realnym, alternatywnym preparatem typu MTA | granica=należy do preparatów typu MTA wiążących kilka godzin
+D: mutacja=zależność | kotwica=preparaty MTA rzeczywiście łączy podobny, kilkugodzinny czas wiązania | granica=pomija istnienie preparatu Biodentine, który wiąże wyraźnie szybciej niż cała ta grupa
+E: KLUCZ
+
+---
+
+ID: ZAC04B5-019
+TEMAT: ZAC-04
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących preparatów IRM i SuperEBA stosowanych do wstecznego wypełniania kanału:
+
+1) IRM jest cementem tlenkowo-cynkowo-eugenolowym wzmocnionym żywicą.
+2) SuperEBA zawiera dość dużo tlenku aluminium.
+3) Płyn preparatu SuperEBA zawiera kwas ortobenzoesowy.
+4) Oba preparaty zostały już całkowicie wyparte przez materiały na bazie mineralnych aglomeratów trójtlenków metali i obecnie nie są stosowane w ogóle.
+5) Materiały na bazie mineralnych aglomeratów trójtlenków metali, w odróżnieniu od IRM i SuperEBA, zapewniają dobre gojenie tkanek okołowierzchołkowych z wytworzeniem szpary ozębnej.
+
+A. 1, 2, 3 i 5
+B. tylko 4
+C. 1, 3 i 4
+D. 2, 4 i 5
+E. 4 i 5
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+**IRM** to cement tlenkowo-cynkowo-eugenolowy **wzmocniony żywicą**, a **SuperEBA** zawiera dość dużo **tlenku aluminium**, przy czym jego płyn zawiera **kwas ortobenzoesowy**. Materiały na bazie mineralnych aglomeratów trójtlenków metali, w odróżnieniu od tych i wszystkich wcześniej stosowanych preparatów, zapewniają dobre gojenie tkanek okołowierzchołkowych, **włącznie z wytworzeniem szpary ozębnej**. Fałszywe jest wyłącznie stwierdzenie 4: mimo że obecnie zaleca się przede wszystkim materiały na bazie MTA, preparaty IRM i SuperEBA są nadal **dość powszechnie używane**, a nie całkowicie wyparte.
+
+PROJEKT:
+encja: skład preparatów IRM i SuperEBA oraz ich aktualny status kliniczny wobec materiałów na bazie MTA
+prawda: 1, 2, 3, 5
+fałsz: 4 — [4.4] "choć nadal dość powszechnie używane są preparaty IRM (Dentsplay DeTrey)... i SuperEBA"
+dowód: [4.4] "Materiały na bazie mineralnego aglomeratu trójtlenków metali, w odróżnieniu od wszystkich do tej pory stosowanych preparatów zapewniają dobre gojenie się tkanek okołowierzchołkowych, włącznie z wytworzeniem szpary ozębnej."
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 2, 3, 5 | kotwica=izoluje jedyne fałszywe stwierdzenie jako całość zestawu | granica=preparaty IRM i SuperEBA są nadal dość powszechnie używane, nie całkowicie wyparte
+C: mutacja=podmiana pozycji 2, 5 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej o całkowitym wyparciu | granica=oba preparaty są nadal stosowane w praktyce klinicznej
+D: mutacja=podmiana pozycji 1, 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje przy jednej fałszywej | granica=preparaty te nie zostały całkowicie wyparte z użycia klinicznego
+E: mutacja=podmiana pozycji 1, 2, 3 na 4 | kotwica=zachowuje jedną prawdziwą pozycję przy jednej fałszywej | granica=IRM i SuperEBA są nadal dość powszechnie stosowane
+
+---

@@ -1,0 +1,343 @@
+ID: ZAC09-009
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących mechanizmu rozwoju próchnicy i
+kierunków jej zapobiegania:
+
+1) Zapobieganie próchnicy zmierza przede wszystkim w kierunku całkowitego wyeliminowania bakterii z jamy ustnej.
+2) Jednym z kierunków zapobiegania jest zwiększenie odporności powierzchni szkliwa na rozpuszczanie w kwasach.
+3) Rozwój zmiany próchniczej warunkowany jest trzema zasadniczymi czynnikami.
+4) Wrażliwość powierzchni szkliwa na demineralizację wynika ze składu chemicznego tej powierzchni.
+5) Zapobieganie próchnicy dzieli się na zbiorowe, grupowe oraz indywidualne, które może być domowe lub profesjonalne.
+
+A. 1, 2 i 4
+B. 2, 4 i 5
+C. tylko 5
+D. 2, 3, 4 i 5
+E. 2, 3 i 5
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Zapobieganie próchnicy nie może całkowicie wyeliminować bakterii ani
+cukrów — to niemożliwe, więc opiera się na wielu częściowych sposobach
+naraz. Rozwój próchnicy warunkują **cztery**, a nie trzy czynniki. Prawdziwe
+są natomiast: zwiększanie odporności szkliwa na kwasy jako jeden z kierunków
+zapobiegania, chemiczne podłoże wrażliwości szkliwa na demineralizację oraz
+trójstopniowy podział zapobiegania na zbiorowe, grupowe i indywidualne.
+
+PROJEKT:
+encja: mechanizm próchnicy i kierunki zapobiegania (9.1)
+dowód: [9.1] "zwiększenia odporności powierzchni szkliwa na rozpuszczanie w kwasach"
+prawda: 2, 4, 5
+fałsz: 1 — [9.1] "Wyeliminowanie dwóch najważniejszych ogniw w mechanizmie próchnicy, które w największym stopniu wpływają na środowisko jamy ustnej, tj. cukrów i bakterii, jest bowiem niemożliwe."; 3 — [9.1] "rozwój zmiany próchniczej uwarunkowany jest czterema zasadniczymi czynnikami"
+A: mutacja=podmiana pozycji 5 na 1 | kotwica=obie brzmią jak realne cele profilaktyki | granica=pozycja 1 jest fałszywa wobec cytatu w wierszu fałsz
+B: KLUCZ
+C: mutacja=usunięcie pozycji 2, 4 | kotwica=pozycja 5 sama w sobie jest prawdziwa | granica=pomija dwie dodatkowe prawdziwe pozycje
+D: mutacja=dodanie pozycji 3 | kotwica=liczba czynników brzmi jak szczegół techniczny łatwy do pomylenia | granica=pozycja 3 jest fałszywa — czynniki są cztery, nie trzy
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=jw. | granica=jw.
+długości opcji: [1, 3, 3, 3, 4]
+
+---
+
+ID: ZAC09-010
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Nieprawidłową oceną zależności między zapobieganiem próchnicy zbiorowym a
+osobniczym jest stwierdzenie, że:
+
+A. obie formy zapobiegania wymagają czynnego, systematycznego udziału zainteresowanej osoby
+B. zapobieganie zbiorowe polega głównie na stosowaniu związków fluoru w wodzie do picia lub w produktach masowego użytku
+C. zapobieganie zbiorowe jest metodą profilaktyki biernej, niewymagającą aktywnego udziału mieszkańców po jego wdrożeniu
+D. zapobieganie osobnicze jest metodą profilaktyki czynnej, wymagającą współdziałania zainteresowanej osoby
+E. zapobieganie osobnicze obejmuje dbanie o higienę jamy ustnej, dietę, preparaty fluorkowe w postaci tabletek lub aplikacji miejscowej oraz stosowanie laków szczelinowych
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Zapobieganie zbiorowe jest metodą **profilaktyki biernej** — po jego
+wdrożeniu nie jest już potrzebny aktywny udział mieszkańców, więc teza, że
+**obie** formy wymagają czynnego udziału, jest fałszywa. Zapobieganie
+osobnicze rzeczywiście jest metodą **profilaktyki czynnej**, wymagającą
+współdziałania zainteresowanej osoby, i obejmuje pełny zestaw działań: od
+higieny, przez dietę, po preparaty fluorkowe i laki szczelinowe. Opis
+sposobu realizacji zapobiegania zbiorowego przez fluorowanie wody i
+produktów masowego użytku jest zgodny ze źródłem.
+
+PROJEKT:
+encja: relacja zapobieganie zbiorowe (bierne) ↔ osobnicze (czynne)
+dowód: [9.2] "W przypadku zapobiegania masowego nie jest już potem potrzebny aktywny udział mieszkańców. Jest to zatem metoda profilaktyki biernej."
+A: KLUCZ (fałszywe) | mutacja=fałszywa-tożsamość mechanizmu, przypisanie cechy „czynne” obu formom | kotwica=zapobieganie osobnicze faktycznie jest czynne | granica=[9.2] zapobieganie zbiorowe jest bierne, nie wymaga aktywnego udziału
+B: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+C: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+D: mutacja=brak (prawdziwe) | kotwica=zgodne ze źródłem | granica=nie dotyczy
+E: mutacja=brak (prawdziwe, długa-pułapka) | kotwica=zgodne ze źródłem, pełne wyliczenie | granica=[9.3] "Zapobieganie osobnicze polega na: dbaniu o higienę uzębienia i jamy ustnej, stosowaniu odpowiedniej diety, stosowaniu preparatów fluorkowych (tabletki fluorkowe, metody kontaktowe – miejscowa aplikacja), stosowaniu laków szczelinowych."
+
+---
+
+ID: ZAC09-011
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: średnie
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących fizjologii jamy ustnej i higieny
+jamy ustnej:
+
+1) Częste ruchy połykania ułatwiają oczyszczanie jamy ustnej, gdyż resztki pokarmowe i bakterie zostają połknięte razem ze śliną.
+2) Nabyta błonka nazębna ma początkowo grubość ok. 1 µm.
+3) Drobne gruczoły śluzowe błony śluzowej jamy ustnej pracują bez przerwy, pokrywając ją warstwą śluzu.
+4) Nieprawidłowo ustawione zęby w łuku zębowym nie mają wpływu na warunki higieniczne jamy ustnej.
+5) Stan higieny jamy ustnej zależy przede wszystkim od resztek pokarmowych, a nie od złogów nazębnych.
+
+A. 1, 3 i 4
+B. 2, 3 i 5
+C. żadne z wymienionych
+D. 2 i 3
+E. 1, 2 i 3
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Trzy pierwsze stwierdzenia opisują fizjologię jamy ustnej zgodnie ze
+źródłem: rolę połykania w oczyszczaniu, grubość błonki nazębnej i
+nieprzerwaną pracę gruczołów śluzowych. Nieprawidłowo ustawione zęby w
+rzeczywistości **utrudniają** utrzymanie higieny, więc stwierdzenie o braku
+wpływu jest fałszywe. Stan higieny zależy nie tylko od resztek pokarmowych,
+ale **przede wszystkim od złogów nazębnych** — stwierdzenie odwraca tę
+hierarchię.
+
+PROJEKT:
+encja: fizjologia jamy ustnej i czynniki higieny (9.4)
+dowód: [9.4] "Częste ruchy połykania ułatwiają oczyszczanie jamy ustnej, gdyż resztki pokarmowe, bakterie i złuszczone nabłonki zostają połknięte razem ze śliną i dostają się do żołądka."
+prawda: 1, 2, 3
+fałsz: 4 — [9.4] "Złe warunki higieniczne stwarzają również nieprawidłowo ustawione zęby w łuku zębowym."; 5 — [9.4] "Stan higieny jamy ustnej zależy jednak nie tylko od resztek pokarmowych gromadzących się w okolicy zębów, ale przede wszystkim od złogów nazębnych przylepiających się do zębów."
+A: mutacja=podmiana pozycji 2 na 4 | kotwica=1 i 3 są prawdziwe, więc kombinacja brzmi wiarygodnie | granica=pozycja 4 fałszywa wobec cytatu w wierszu fałsz
+B: mutacja=podmiana pozycji 1 na 5 | kotwica=2 i 3 są prawdziwe | granica=pozycja 5 fałszywa wobec cytatu w wierszu fałsz
+C: mutacja=usunięcie pozycji 1, 2, 3 | kotwica=zestaw „żadne” bywa kluczem w tym batchu | granica=trzy pierwsze pozycje są prawdziwe wobec dowodu i cytatów
+D: mutacja=usunięcie pozycji 1 | kotwica=2 i 3 są prawdziwe | granica=pomija prawdziwą pozycję 1
+E: KLUCZ
+długości opcji: [0, 2, 3, 3, 3]
+
+---
+
+ID: ZAC09-012
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących szczoteczek elektrycznych i
+zużycia szczoteczek do zębów:
+
+1) Najbardziej skuteczne okazały się szczoteczki elektryczne rotacyjne o ruchach wibrujących.
+2) Ścieralność szkliwa przy stosowaniu szczoteczki elektrycznej jest ok. 5 razy większa niż przy szczoteczce ręcznej.
+3) Szczoteczki elektryczne skuteczniej niż ręczne usuwają płytkę nazębną z przestrzeni międzyzębowych.
+4) Szczoteczka do zębów ulega zwykle zużyciu w okresie od 2 tygodni do 4 miesięcy, zależnie od jakości i sposobu szczotkowania.
+5) Zużytą szczoteczkę rozpoznaje się wyłącznie po zniekształceniu całych pęczków, nigdy po zmianie ich koloru.
+
+A. 1, 3, 4 i 5
+B. 1, 3 i 4
+C. tylko 5
+D. 2, 3 i 4
+E. 1, 2 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Szczoteczki elektryczne rotacyjne o ruchach wibrujących są rzeczywiście
+najskuteczniejsze i lepiej niż ręczne usuwają płytkę z przestrzeni
+międzyzębowych, a typowy czas zużycia szczoteczki to 2 tygodnie do 4
+miesięcy — te trzy stwierdzenia są prawdziwe. Ścieralność szkliwa przy
+szczoteczce elektrycznej jest w rzeczywistości **5 razy mniejsza**, nie
+większa, więc kierunek w stwierdzeniu 2 jest odwrócony. Zużycie sygnalizuje
+też **zmiana barwy włosia**, nie tylko zniekształcenie pęczków, więc
+stwierdzenie 5 fałszywie zawęża listę sygnałów.
+
+PROJEKT:
+encja: skuteczność szczoteczek elektrycznych i sygnały zużycia (9.4)
+dowód: [9.4] "Najbardziej skuteczne okazały się szczoteczki elektryczne rotacyjne o ruchach wibrujących."
+prawda: 1, 3, 4
+fałsz: 2 — [9.4] "ścieralność szkliwa przy stosowaniu szczoteczki elektrycznej jest ok. 5 razy mniejsza niż przy stosowaniu szczoteczki ręcznej"; 5 — [9.4] "Włosie niektórych szczoteczek w momencie zużycia zmienia swoją barwę, co oznacza, że należy wymienić szczoteczkę na nową."
+A: mutacja=dodanie pozycji 5 | kotwica=1, 3, 4 są prawdziwe | granica=pozycja 5 fałszywa wobec cytatu w wierszu fałsz
+B: KLUCZ
+C: mutacja=podmiana pozycji 1, 3, 4 na 5 | kotwica=pozycja 5 brzmi jak realny, konkretny szczegół | granica=pozycja 5 fałszywa wobec cytatu w wierszu fałsz
+D: mutacja=podmiana pozycji 1 na 2 | kotwica=liczba „5 razy” pojawia się realnie w źródle, tylko z odwróconym kierunkiem | granica=pozycja 2 fałszywa — kierunek odwrócony
+E: mutacja=podmiana pozycji 3 na 2 | kotwica=jw. | granica=jw.
+długości opcji: [1, 3, 3, 3, 4]
+
+---
+
+ID: ZAC09-013
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących częstości i pory szczotkowania
+zębów:
+
+1) Ranne czyszczenie zębów ma większe znaczenie dla estetyki, a wieczorne — podstawowe znaczenie profilaktyczne.
+2) Płytka nazębna musi mieć co najmniej 2 dni, zanim atak kwasów z zawartych w niej węglowodanów spowoduje spadek pH.
+3) W polskich warunkach zaleca się powszechne upowszechnianie zasady szczotkowania zębów raz dziennie, bardzo dokładnego.
+4) Postulat szczotkowania zębów po każdym posiłku jest założeniem nowoczesnej profilaktyki chorób zębów i przyzębia.
+5) Pasty do zębów skracają czas czyszczenia zębów o 1/3, a nawet o 1/2.
+
+A. 1, 2, 4 i 5
+B. tylko 4
+C. 1, 2, 3 i 5
+D. 1, 3, 4 i 5
+E. 1 i 2
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Cztery z pięciu stwierdzeń są prawdziwe: podział ról porannego i
+wieczornego szczotkowania, dwudniowy margines płytki przed spadkiem pH,
+nowoczesny postulat szczotkowania po każdym posiłku i realna oszczędność
+czasu dzięki paście. Fałszywe jest tylko stwierdzenie 3 — źródło wyraźnie
+odradza **upowszechnianie** zasady szczotkowania raz dziennie w polskich
+warunkach, dopuszczając ją jedynie w uzasadnionych, pojedynczych
+przypadkach.
+
+PROJEKT:
+encja: częstość i pora szczotkowania zębów (9.4)
+dowód: [9.4] "Ranne czyszczenie ma większe znaczenie dla estetyki człowieka, a wieczorne, przed spaniem, ma podstawowe znaczenie profilaktyczne."
+prawda: 1, 2, 4, 5
+fałsz: 3 — [9.4] "W polskich warunkach raczej nie należy upowszechniać tej zasady, zalecając dokładne czyszczenie zębów raz dziennie tylko w uzasadnionych przypadkach"
+A: KLUCZ
+B: mutacja=usunięcie pozycji 1, 2, 5 | kotwica=pozycja 4 sama w sobie jest prawdziwa | granica=pomija trzy dodatkowe prawdziwe pozycje
+C: mutacja=podmiana pozycji 4 na 3 | kotwica=1, 2, 5 są prawdziwe | granica=pozycja 3 fałszywa wobec cytatu w wierszu fałsz
+D: mutacja=podmiana pozycji 2 na 3 | kotwica=1, 4, 5 są prawdziwe | granica=pozycja 3 fałszywa wobec cytatu w wierszu fałsz
+E: mutacja=usunięcie pozycji 4, 5 | kotwica=1, 2 są prawdziwe | granica=pomija dwie dodatkowe prawdziwe pozycje
+
+---
+
+ID: ZAC09-014
+TEMAT: ZAC-09
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących metody roll i porannego
+szczotkowania zębów:
+
+1) Metoda roll jest najskuteczniejsza spośród metod szczotkowania w przypadku chorób przyzębia.
+2) Metodę roll wprowadza się dodatkowo u dzieci już od 5. roku życia.
+3) Metoda roll polega na wykonywaniu szczoteczką ruchów obrotowo-wymiatających.
+4) Szczotkowanie po śniadaniu pozwala usunąć resztki i tworzącą się płytkę bezpośrednio po jedzeniu, eliminując produkcję kwasów, enzymów i toksyn.
+5) Zaleca się szczotkowanie zębów co najmniej 2 razy dziennie, po śniadaniu i przed spaniem.
+
+A. wszystkie wymienione
+B. 1, 3 i 5
+C. 2, 4 i 5
+D. 3, 4 i 5
+E. tylko 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Metoda roll jest opisywana jako **mało skuteczna** w chorobach przyzębia,
+choć najmniej szkodliwa — stwierdzenie 1 odwraca tę ocenę. Wprowadza się ją
+dodatkowo u dzieci **10–11-letnich**, nie od 5. roku życia, co obala
+stwierdzenie 2. Prawdziwe są: opis ruchu roll jako obrotowo-wymiatającego,
+znaczenie porannego szczotkowania dla usunięcia świeżej płytki oraz
+zalecenie szczotkowania co najmniej dwa razy dziennie.
+
+PROJEKT:
+encja: metoda roll i harmonogram szczotkowania (9.4)
+dowód: [9.4] "Polega ona na wykonywaniu szczoteczką ruchów obrotowo-wymiatających"
+prawda: 3, 4, 5
+fałsz: 1 — [9.4] "Jest to metoda „dziąsło–zęby” – nie bardzo skuteczna w przypadku chorób przyzębia, ale najmniej szkodliwa ze wszystkich sposobów szczotkowania zębów."; 2 — [9.4] "Metodę tę należy wprowadzać u dzieci 10–11-letnich"
+A: mutacja=dodanie pozycji 1, 2 | kotwica=3, 4, 5 są prawdziwe, więc „wszystkie” brzmi kusząco | granica=pozycje 1 i 2 fałszywe wobec cytatów w wierszu fałsz
+B: mutacja=podmiana pozycji 4 na 1 | kotwica=3 i 5 są prawdziwe | granica=pozycja 1 fałszywa — metoda roll nie jest najskuteczniejsza w chorobach przyzębia
+C: mutacja=podmiana pozycji 3 na 2 | kotwica=4 i 5 są prawdziwe | granica=pozycja 2 fałszywa — właściwy wiek to 10–11 lat
+D: KLUCZ
+E: mutacja=usunięcie pozycji 3, 5 | kotwica=pozycja 4 sama w sobie jest prawdziwa | granica=pomija dwie dodatkowe prawdziwe pozycje
+
+---
+
+ID: ZAC09-015
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną zależności między płytką nazębną a miękkim, białym
+nalotem przylegającym luźno do powierzchni zęba jest stwierdzenie, że:
+
+A. oba typy złogów przylegają jednakowo mocno i wymagają identycznej metody usuwania
+B. w przeciwieństwie do płytki nazębnej, biały nalot przylega luźno i można go usunąć całkowicie sprayem wodnym
+C. biały nalot, podobnie jak płytka nazębna, jest produktem wyłącznie bakteryjnym i nie można go usunąć płukaniem
+D. płytka nazębna przylega luźno do powierzchni zęba i ustępuje pod wpływem prostego płukania, podobnie jak biały nalot
+E. biały nalot i płytka nazębna różnią się jedynie barwą, a oba mogą zwapnieć w kamień nazębny po trzech dniach, jeśli nie zostaną usunięte przez płukanie ani szczotkowanie
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Miękki, biały nalot przylega **luźno** i daje się usunąć całkowicie
+sprayem wodnym, w przeciwieństwie do dojrzałej **płytki nazębnej**, która
+jest produktem bakteryjnym i nie ustępuje pod wpływem płukania. Dlatego
+teza o jednakowej sile przylegania i identycznej metodzie usuwania jest
+błędna, podobnie jak przypisanie białemu nalotowi pochodzenia bakteryjnego
+czy odporności na płukanie. Kusząca jest wersja o wspólnym zwapnieniu w
+kamień — to prawda dotycząca dojrzałej płytki, ale nie białego nalotu, a
+szczotkowanie skutecznie usuwa płytkę, więc twierdzenie o odporności na oba
+zabiegi jest fałszywe.
+
+PROJEKT:
+encja: relacja płytka nazębna ↔ biały (miękki) nalot (9.4)
+dowód: [9.4] "W przeciwieństwie do płytki nazębnej, biały nalot można usunąć całkowicie sprayem wodnym."
+A: mutacja=fałszywa-tożsamość siły przylegania | kotwica=oba złogi pokrywają ząb i bywają mylone | granica=[9.4] biały nalot przylega luźno, w przeciwieństwie do płytki
+B: KLUCZ
+C: mutacja=mechanizm, fałszywe przypisanie pochodzenia bakteryjnego białemu nalotowi | kotwica=płytka faktycznie jest produktem bakteryjnym | granica=[9.4] "przylegająca luźno do powierzchni zęba, płytki nazębnej i dziąsła" (dot. białego nalotu, nie bakteryjnego pochodzenia)
+D: mutacja=odwrócenie ról, przypisanie łatwego usuwania płytce zamiast nalotowi | kotwica=oba złogi bywają mylone co do metody usuwania | granica=[9.4] "Nie można jej usunąć przez płukanie jamy ustnej." (dot. płytki)
+E: mutacja=zakres, fałszywe rozszerzenie zwapnienia na biały nalot i odporności na szczotkowanie | kotwica=zwapnienie płytki w kamień po 3 dniach jest prawdziwe | granica=[9.4] "Po 3 dniach może się rozpocząć wapnienie płytki, czyli tworzenie się z niej kamienia nazębnego" — dotyczy płytki, nie białego nalotu
+
+---
+
+ID: ZAC09-016
+TEMAT: ZAC-09
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną zależności między przytwierdzeniem kamienia
+naddziąsłowego a kamienia poddziąsłowego do powierzchni zęba jest
+stwierdzenie, że:
+
+A. kamień poddziąsłowy jest zawsze słabiej przymocowany niż naddziąsłowy, ponieważ powstaje w środowisku wilgotnym
+B. oba rodzaje kamienia przytwierdzają się do zęba z jednakową siłą, niezależnie od lokalizacji
+C. kamień naddziąsłowy, tworzący się na gładkich powierzchniach koron, jest słabiej przymocowany niż kamień poddziąsłowy, silniej zazębiony w powierzchni cementu korzeniowego
+D. kamień naddziąsłowy tworzy się wyłącznie na powierzchni cementu korzeniowego, tak jak kamień poddziąsłowy
+E. kamień naddziąsłowy jest słabiej przymocowany niż poddziąsłowy, ale oba rodzaje zawierają identyczny, niezmienny w czasie odsetek apatytów, niezależny od wieku złogu
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Kamień **naddziąsłowy** tworzy się na gładkich powierzchniach koron i jest
+wtedy **słabiej przymocowany**, natomiast kamień **poddziąsłowy** jest
+**mocniej zazębiony** w mikroskopijnych przestrzeniach powierzchni cementu
+korzeniowego — to prawidłowy kierunek zależności. Odwrócenie kierunku,
+przypisanie obu rodzajom jednakowej siły przytwierdzenia oraz fałszywe
+ograniczenie lokalizacji obu do cementu korzeniowego są sprzeczne z tym
+opisem. Kusząca jest wersja z poprawnym kierunkiem siły przytwierdzenia, bo
+trafnie opisuje pierwszą część zależności, ale dokłada fałszywy szczegół —
+udział apatytów w kamieniu **rośnie wraz z wiekiem złogu**, nie jest stały.
+
+PROJEKT:
+encja: relacja siły przytwierdzenia kamienia nad- i poddziąsłowego (9.4)
+dowód: [9.4] "Złogi kamienia naddziąsłowego tworzą się zwykle na gładkich powierzchniach koron zębów i są wtedy słabiej przymocowane do tych powierzchni; złogi poddziąsłowe są mocniej zazębione w mikroskopijnych przestrzeniach powierzchni cementu korzeniowego."
+A: mutacja=kierunek, odwrócona siła przytwierdzenia | kotwica=środowisko poddziąsłowe faktycznie różni się wilgotnością | granica=[9.4] to naddziąsłowy jest słabiej przymocowany, nie poddziąsłowy
+B: mutacja=fałszywa-tożsamość siły przytwierdzenia | kotwica=oba złogi to ten sam materiał mineralny | granica=[9.4] naddziąsłowy jest słabiej, poddziąsłowy mocniej przymocowany
+C: KLUCZ
+D: mutacja=lokalizacja, fałszywe ograniczenie obu do cementu korzeniowego | kotwica=cement korzeniowy faktycznie pojawia się w opisie | granica=[9.4] naddziąsłowy tworzy się na gładkich powierzchniach koron, nie na cemencie
+E: mutacja=dodany fałszywy warunek o stałości odsetka apatytów | kotwica=pierwsza część zdania o sile przytwierdzenia jest prawdziwa | granica=[9.4] "W miarę starzenia się kamienia zwiększa się odsetek apatytów."
+
+---

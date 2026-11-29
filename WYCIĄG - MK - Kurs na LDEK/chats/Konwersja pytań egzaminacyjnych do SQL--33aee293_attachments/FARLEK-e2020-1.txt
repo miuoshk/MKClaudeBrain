@@ -1,0 +1,1686 @@
+ID: FARLEK-e2020-1-1462
+NR_LOKALNY: 1
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: antagoniści witaminy K
+PYTANIE: Proszę zaznaczyć FAŁSZYWE zdanie na temat antagonistów witaminy K (VKA).
+A: Są przeciwwskazane w okresie laktacji.
+B: Stanowią aktualnie jedyną grupę leków stosowaną w profilaktyce przeciwzakrzepowej u pacjentów z migotaniem przedsionków oraz współistniejącym umiarkowanym lub ciężkim zwężeniem zastawki mitralnej.
+C: Do monitorowania efektu przeciwkrzepliwego służy oznaczanie wskaźnika INR.
+D: Do tej grupy należy warfaryna, acenokumarol oraz fenprokumon, z czego w Polsce dostępne są warfaryna i acenokumarol.
+E: Cechują się dużym potencjałem do wchodzenia w interakcje z innymi lekami, między innymi z ryfampicyną, fenobarbitalem, ciprofloksacyną, fenylobutazonem.
+POPRAWNA: A
+WYJAŚNIENIE:
+Fałszywe jest **A** — VKA (warfaryna, acenokumarol) są **dopuszczone w laktacji**, bo nie przenikają istotnie do mleka (silnie wiążą się z białkami osocza). B prawdziwe: u pacjentów z **AF + umiarkowaną/ciężką stenozą mitralną** lub mechanicznymi zastawkami VKA pozostają jedyną opcją (DOAC przeciwwskazane). INR (cel 2-3) to standardowe monitorowanie. Warfaryna, acenokumarol, fenprokumon to klasyczna trójka. VKA są **metabolizowane przez CYP2C9**, stąd interakcje z induktorami i inhibitorami CYP.
+---
+ID: FARLEK-e2020-1-1463
+NR_LOKALNY: 2
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: DOAC - dabigatran
+PYTANIE: Dabigatran jest przeciwwskazany u pacjentów z niewydolnością nerek, gdy wartość eGFR wynosi poniżej:
+A: 60 ml/min/1.73 m² powierzchni ciała
+B: 45 ml/min/1.73 m² powierzchni ciała
+C: 30 ml/min/1.73 m² powierzchni ciała
+D: 15 ml/min/1.73 m² powierzchni ciała
+E: 10 ml/min/1.73 m² powierzchni ciała
+POPRAWNA: C
+WYJAŚNIENIE:
+**Dabigatran** (bezpośredni inhibitor **trombiny**, IIa) jest w **~80% wydalany przez nerki** w postaci niezmienionej, dlatego najbardziej z DOAC zależy od funkcji nerek. Bezwzględne przeciwwskazanie: **eGFR <30 ml/min**. Inhibitory Xa (rywaroksaban, apiksaban, edoksaban) eliminowane są nerkowo w mniejszym stopniu (~25-35%) i można je ostrożnie stosować przy niższym eGFR. Antidotum: **idarucyzumab** (przeciwciało odwracające działanie dabigatranu).
+---
+ID: FARLEK-e2020-1-1464
+NR_LOKALNY: 3
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: leki przeciwpłytkowe - ASA
+PYTANIE: Lekiem przeciwpłytkowym, którego mechanizm działania polega na zahamowaniu syntezy tromboksanu, jest:
+A: Klopidogrel
+B: Kwas acetylosalicylowy
+C: Cilostazol
+D: Dipirydamol
+E: Eptifibatyd
+POPRAWNA: B
+WYJAŚNIENIE:
+**ASA** w niskich dawkach (75-150 mg) **nieodwracalnie acetyluje COX-1** w płytkach, blokując syntezę **TXA₂** (tromboksanu) — silnego aktywatora i agregatora płytek. Efekt utrzymuje się przez cały okres życia płytki (~7-10 dni). **Klopidogrel** to bloker P2Y12, **dipirydamol** hamuje PDE i wychwyt adenozyny, **cilostazol** jest inhibitorem PDE-3, **eptifibatyd** blokuje receptor **GP IIb/IIIa**.
+---
+ID: FARLEK-e2020-1-1465
+NR_LOKALNY: 4
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: heparyna - działania niepożądane
+PYTANIE: Zaburzeniem gospodarki wodno-elektrolitowej, które może wystąpić w przebiegu leczenia heparyną niefrakcjonowaną, jest:
+A: Hiponatremia
+B: Hipernatremia
+C: Hipokaliemia
+D: Hiperkaliemia
+E: Brak poprawnej odpowiedzi
+POPRAWNA: D
+WYJAŚNIENIE:
+**Heparyna** (zwłaszcza niefrakcjonowana, ale też LMWH) hamuje syntezę **aldosteronu** w korze nadnerczy poprzez zmniejszenie liczby receptorów angiotensyny II w warstwie kłębkowatej. Niedobór aldosteronu → retencja K⁺ → **hiperkaliemia**. Ryzyko rośnie u pacjentów z cukrzycą, niewydolnością nerek lub przyjmujących ACEI/ARB/spironolakton. Inne działania niepożądane heparyny: **HIT** (małopłytkowość immunologiczna), osteoporoza przy długotrwałym stosowaniu, krwawienia.
+---
+ID: FARLEK-e2020-1-1466
+NR_LOKALNY: 5
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: leczenie trombolityczne - wskazania
+PYTANIE: Proszę wskazać wariant odpowiedzi, w którym prawidłowo wymieniono stany chorobowe, w których przy spełnieniu określonych warunków bywa stosowane leczenie trombolityczne. Oznaczenia: 1 - udar niedokrwienny mózgu, 2 - zatorowość płucna, 3 - OZW bez uniesienia ST (NSTEMI), 4 - OZW z uniesieniem ST (STEMI), 5 - niestabilna dławica piersiowa, 6 - obrzęk płuc.
+A: 1,2,3
+B: 1,2,4
+C: 2,3,5
+D: 2,3,6
+E: 1,3,6
+POPRAWNA: B
+WYJAŚNIENIE:
+Tromboliza (alteplaza, tenekteplaza, streptokinaza) ma trzy główne wskazania: **udar niedokrwienny mózgu** (do 4,5 h od początku objawów), **zatorowość płucna** wysokiego ryzyka (z hipotensją/wstrząsem) oraz **STEMI**, gdy PCI nie jest dostępne w ciągu 120 min. **NSTEMI i niestabilna dławica** są przeciwwskazaniem do trombolizy (brak korzyści, ryzyko krwawień). Obrzęk płuc nie jest wskazaniem. Mnemonik: tromboliza działa na **świeży, dobrze widoczny zakrzep**.
+---
+ID: FARLEK-e2020-1-1467
+NR_LOKALNY: 6
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: rzekomobłoniaste zapalenie jelita grubego
+PYTANIE: W leczeniu rzekomobłoniastego zapalenia jelita grubego znajduje zastosowanie:
+A: Fosfomycyna
+B: Fidaksomycyna
+C: Furazydyna
+D: Flukonazol
+E: Faropenem
+POPRAWNA: B
+WYJAŚNIENIE:
+Rzekomobłoniaste zapalenie jelit wywołuje **Clostridioides difficile**. Lekami z wyboru są: **wankomycyna doustna** (nie wchłania się z przewodu pokarmowego, działa lokalnie) oraz **fidaksomycyna** (makrocykliczny antybiotyk, wąskie spektrum, mała częstość nawrotów). Metronidazol stosuje się obecnie tylko w łagodnych przypadkach lub gdy inne niedostępne. Fosfomycyna - ZUM, furazydyna - ZUM, flukonazol - grzybice, faropenem - karbapenem doustny.
+---
+ID: FARLEK-e2020-1-1468
+NR_LOKALNY: 7
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: chloramfenikol
+PYTANIE: Lek został odkryty jako produkt bakterii Streptomyces venezuelae. Jego mechanizm działania polega na hamowaniu syntezy białek poprzez wiązanie z podjednostką 50S rybosomu bakteryjnego. Mowa o:
+A: Streptomycyna
+B: Wankomycyna
+C: Kwas fusydowy
+D: Chloramfenikol
+E: Roksytromycyna
+POPRAWNA: D
+WYJAŚNIENIE:
+**Chloramfenikol** pochodzi ze **Streptomyces venezuelae**, hamuje **peptydylotransferazę** podjednostki **50S**. Działania niepożądane: dawkozależne zahamowanie szpiku (odwracalne) i **idiosynkratyczna niedokrwistość aplastyczna** (1:25000-40000, nieodwracalna) oraz **zespół szarego noworodka** (brak UDP-glukuronylotransferazy). Streptomycyna - aminoglikozyd (30S), wankomycyna - hamuje syntezę ściany, roksytromycyna - makrolid (50S, ale Saccharopolyspora).
+---
+ID: FARLEK-e2020-1-1469
+NR_LOKALNY: 8
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: cefuroksym - postać doustna
+PYTANIE: Prolekiem cefuroksymu, przeznaczonym do podawania doustnego, jest:
+A: Aksetyl
+B: Proksetyl
+C: Piwoksyl
+D: Eteksylan
+E: Enantan
+POPRAWNA: A
+WYJAŚNIENIE:
+**Cefuroksym aksetyl** to estrowy prolek **cefuroksymu** (cefalosporyna II generacji) — sam cefuroksym sól sodowa jest słabo wchłaniany z przewodu pokarmowego, dlatego do podawania doustnego stosuje się aksetyl, hydrolizowany w błonie jelitowej do aktywnej postaci. **Proksetyl** to prolek cefpodoksymu, **piwoksyl** - cefditorenu/pivampicyliny, **eteksylan** - dabigatranu, **enantan** - prolekowe estry kwasu enantowego (np. testosteronu).
+---
+ID: FARLEK-e2020-1-1470
+NR_LOKALNY: 9
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: karbapenemy - imipenem
+PYTANIE: Lekiem z grupy karbapenemów, który jest stosowany zawsze z cylastatyną, jest:
+A: Meropenem
+B: Imipenem
+C: Ertapenem
+D: Dorypenem
+E: Faropenem
+POPRAWNA: B
+WYJAŚNIENIE:
+**Imipenem** jest hydrolizowany w cewkach nerkowych przez **dehydropeptydazę I (DHP-I)**, co skraca jego czas półtrwania i powoduje nefrotoksyczność. **Cylastatyna** to inhibitor DHP-I — chroni imipenem przed degradacją i nerki przed uszkodzeniem. Pozostałe karbapenemy (meropenem, ertapenem, dorypenem) są oporne na DHP-I i nie wymagają cylastatyny. Faropenem to penem doustny, nie klasyczny karbapenem. Karbapenemy mają najszersze spektrum z β-laktamów.
+---
+ID: FARLEK-e2020-1-1471
+NR_LOKALNY: 10
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: wankomycyna - red man syndrome
+PYTANIE: „Zespół czerwonego dziecka" („red man syndrome") jest działaniem niepożądanym charakterystycznym dla:
+A: Amoksycylina
+B: Doksycyklina
+C: Gentamycyna
+D: Wankomycyna
+E: Trimetoprim
+POPRAWNA: D
+WYJAŚNIENIE:
+**Zespół czerwonego człowieka/dziecka** to **niealergiczna**, anafilaktoidalna reakcja związana ze **zbyt szybkim wlewem dożylnym wankomycyny** — bezpośrednia degranulacja **mastocytów** z uwolnieniem **histaminy**, dająca rumień twarzy, szyi i klatki piersiowej, świąd, hipotensję. Profilaktyka: wlew przez **≥60 min**, ewentualnie premedykacja H1-blokerem. Inne typowe NDP wankomycyny: nefrotoksyczność, ototoksyczność, neutropenia. Nie mylić z prawdziwą alergią IgE-zależną.
+---
+ID: FARLEK-e2020-1-1472
+NR_LOKALNY: 11
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: pochodne nitroimidazolu
+PYTANIE: Do pochodnych nitroimidazolu należy:
+A: Nitrofurantoina
+B: Furazydyna
+C: Tynidazol
+D: Nifuroksazyd
+E: Fosfomycyna
+POPRAWNA: C
+WYJAŚNIENIE:
+**Pochodne nitroimidazolu**: **metronidazol, tynidazol, ornidazol, seknidazol**. Mechanizm: w warunkach beztlenowych grupa nitrowa jest redukowana do reaktywnych metabolitów uszkadzających DNA. Stosowane przeciwko **bakteriom beztlenowym** (Bacteroides, C. difficile) i **pierwotniakom** (Trichomonas, Giardia, Entamoeba). Nitrofurantoina, furazydyna, nifuroksazyd to **pochodne nitrofuranu** (inna grupa!). Fosfomycyna - inhibitor MurA. Klasyczna interakcja metronidazolu: **reakcja disulfiramopodobna** z alkoholem.
+---
+ID: FARLEK-e2020-1-1473
+NR_LOKALNY: 12
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: tolerancja - definicja
+PYTANIE: Zmniejszenie efektu terapeutycznego kolejnych dawek, na skutek zmniejszenia liczby receptorów lub zwiększenia aktywności enzymów metabolizujących lek (zachodzące powoli, w ciągu dni-tygodni), to:
+A: Tachyfilaksja
+B: Tolerancja
+C: Antagonizm
+D: Kumulacja
+E: Wszystkie odpowiedzi błędne
+POPRAWNA: B
+WYJAŚNIENIE:
+**Tolerancja** to powolne (dni-tygodnie) zmniejszenie efektu leku przy powtarzanym podawaniu — mechanizmy: **down-regulacja receptorów**, indukcja enzymów (np. CYP), zmiany sygnalizacji wewnątrzkomórkowej. **Tachyfilaksja** to szybka tolerancja (minuty-godziny, np. efedryna - wyczerpanie magazynów NA). **Antagonizm** - przeciwdziałanie efektowi innego leku. **Kumulacja** - narastanie stężenia przy szybszym podawaniu niż eliminacji. Tolerancja krzyżowa: między lekami tej samej grupy (np. opioidy).
+---
+ID: FARLEK-e2020-1-1474
+NR_LOKALNY: 13
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: działanie uboczne - definicja
+PYTANIE: Działanie uboczne leku to:
+A: Przewidywalny i pożądany efekt występujący w zakresie dawek leczniczych
+B: Przewidywalny lecz niepożądany efekt terapeutyczny występujący w dawkach wyższych niż lecznicze
+C: Przewidywalny lecz niepożądany efekt terapeutyczny występujący w zakresie dawek leczniczych
+D: Brak prawidłowej
+E: Przewidywalny lecz niepożądany efekt terapeutyczny występujący w dawkach niższych niż lecznicze
+POPRAWNA: C
+WYJAŚNIENIE:
+**Działanie uboczne** to efekt **przewidywalny, niepożądany**, wynikający z mechanizmu działania leku, występujący w **dawkach terapeutycznych** (np. suchość w ustach po atropinie, suchy kaszel po ACEI). Różni się od **działania toksycznego** (dawki ponadterapeutyczne) i **idiosynkrazji** (nieprzewidywalna reakcja, zwykle genetycznie uwarunkowana). Termin **działanie niepożądane (NDP)** jest szerszy - obejmuje wszystkie szkodliwe efekty. Klasyfikacja Rawlins-Thompson: A (augmented), B (bizarre), C-F.
+---
+ID: FARLEK-e2020-1-1475
+NR_LOKALNY: 14
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: rzęsistkowica w ciąży
+PYTANIE: Leczenie rzęsistkowicy u ciężarnej polega na:
+A: Doustnym podaniu metronidazolu oraz dopochwowym klotrimazolu
+B: Doustnym podaniu metronidazolu oraz dopochwowym natamycyny
+C: Doustnym podaniu metronidazolu oraz dopochwowym nystatyny
+D: Doustnym podaniu metronidazolu oraz dopochwowym metronidazolu
+E: Wyłącznie dopochwowym podaniu klotrimazolu lub natamycyny
+POPRAWNA: E
+WYJAŚNIENIE:
+**Rzęsistkowica** (*Trichomonas vaginalis*) wymaga standardowo leczenia **doustnym metronidazolem**, ale w **I trymestrze ciąży** lek ten jest **przeciwwskazany** (ryzyko teratogenne wg klasycznych podręczników). Stosuje się wtedy **klotrimazol** lub **natamycynę** dopochwowo - leki te działają objawowo (klotrimazol ma słabe działanie na T. vaginalis, ale zmniejsza objawy). Od II trymestru można rozważyć metronidazol doustnie. Partnera leczy się równolegle. Autor i podręcznik Korbut: w ciąży **wyłącznie miejscowo**.
+---
+ID: FARLEK-e2020-1-1476
+NR_LOKALNY: 15
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: filariozy - leczenie
+PYTANIE: Lekiem skutecznym wobec filarii jest:
+A: Prymachina
+B: Karbamazepina
+C: Dietylokarbamazyna (DEC) z GKS lub iwermektyna z albendazolem, lub doksycyklina
+D: Mebendazol w monoterapii
+E: Tinidazol
+POPRAWNA: C
+WYJAŚNIENIE:
+**Filariozy** (Wuchereria, Brugia, Onchocerca, Loa loa) leczy się: **dietylokarbamazyną (DEC)** — uszkadza mikrofilarie i częściowo dorosłe formy, GKS osłaniają przed reakcją Mazzottiego; **iwermektyną** (lek z wyboru w onchocerkozie) — często z albendazolem; **doksycykliną** — działa na endosymbionta **Wolbachia**, niezbędną dla płodności dorosłych nicieni. Prymachina - malaria (postacie wątrobowe), karbamazepina - padaczka, mebendazol - nicienie jelitowe (owsica, glistnica).
+---
+ID: FARLEK-e2020-1-1477
+NR_LOKALNY: 16
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: owsica - leczenie
+PYTANIE: Lekiem przeciwowsiczym NIE jest:
+A: Pirwinium
+B: Pyrantel
+C: Mebendazol
+D: Iwermektyna
+E: Odpowiedzi A i D
+POPRAWNA: D
+WYJAŚNIENIE:
+Klasyczne leki w **owsicy** (*Enterobius vermicularis*): **pyrantel**, **mebendazol**, **albendazol**, **pirwinium** (embonian pirwiniowy - obecnie rzadko). **Iwermektyna** ma spektrum głównie wobec mikrofilarii (onchocerkoza, strongyloidoza, świerzb) - nie jest standardowym lekiem przeciwowsiczym. Pirwinium nadal figuruje w podręcznikach polskich (Korbut) jako lek przeciwowsiczy. Autor wskazał odpowiedź E (A i D), ale pirwinium to klasyczny lek przeciwowsiczy — poprawna jest **D** (sama iwermektyna).
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2020-1-1478
+NR_LOKALNY: 17
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: kotrimoksazol - skład
+PYTANIE: W stosowanych preparatach farmaceutycznych kotrimoksazolu występuje następująca proporcja dawki sulfametoksazolu i trimetoprimu:
+A: 5:1
+B: 20:1
+C: 50:1
+D: 1:200
+E: 1:500
+POPRAWNA: A
+WYJAŚNIENIE:
+**Kotrimoksazol** = **sulfametoksazol + trimetoprim** w proporcji **5:1** (np. 400 mg + 80 mg lub 800 mg + 160 mg). Proporcja dobrana tak, by w surowicy uzyskać optymalne stężenia **20:1** zapewniające **synergizm** (sekwencyjna blokada syntezy kwasu foliowego: sulfonamidy hamują **syntetazę dihydropteroinianową**, trimetoprim — **reduktazę dihydrofolianową**). Wskazania: ZUM, PCP (*Pneumocystis*), nokardioza, toksoplazmoza. NDP: hiperkaliemia, agranulocytoza, zespół Stevensa-Johnsona.
+---
+ID: FARLEK-e2020-1-1479
+NR_LOKALNY: 18
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: leki przeciwgruźlicze - etambutol
+PYTANIE: Pozagałkowe zapalenie nerwu wzrokowego jest działaniem niepożądanym charakterystycznym dla:
+A: Izoniazyd
+B: Ryfampicyna
+C: Etambutol
+D: Pirazynamid
+E: Streptomycyna
+POPRAWNA: C
+WYJAŚNIENIE:
+**Etambutol** powoduje **pozagałkowe zapalenie nerwu wzrokowego** — zaburzenia widzenia barw (zwłaszcza zielono-czerwonego), zwężenie pola widzenia, spadek ostrości. Efekt zwykle odwracalny po odstawieniu, ale wymaga regularnej kontroli okulistycznej. Mnemonik dla NDP leków przeciwgruźliczych (**RIPE**): **R**yfampicyna — pomarańczowe wydzieliny, indukcja CYP; **I**zoniazyd — neuropatia obwodowa (B6), hepatotoksyczność; **P**irazynamid — hiperurykemia, hepatotoksyczność; **E**tambutol — neuritis optica. Streptomycyna — ototoksyczność.
+---
+ID: FARLEK-e2020-1-1480
+NR_LOKALNY: 19
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: fosfomycyna - mechanizm
+PYTANIE: Inhibitorem transferazy fosfoenolopirogronianowej jest:
+A: Cykloseryna
+B: Bacytracyna
+C: Gramicydyna
+D: Fosfomycyna
+E: Kwas fusydowy
+POPRAWNA: D
+WYJAŚNIENIE:
+**Fosfomycyna** nieodwracalnie hamuje **MurA** (transferaza UDP-N-acetyloglukozamino-enolopirogronianowa) — pierwszy enzym syntezy **peptydoglikanu** ściany komórkowej. Wnika do bakterii przez transportery G6P i glicerolo-3-P. Stosowana głównie w **niepowikłanym ZUM** (pojedyncza dawka doustna 3 g). **Cykloseryna** hamuje alanino-racemazę i ligazę D-Ala-D-Ala (leki II rzutu w gruźlicy), **bacytracyna** — defosforylację bactoprenolu, **gramicydyna** — tworzy pory błonowe, **kwas fusydowy** — blokuje EF-G na rybosomie.
+---
+ID: FARLEK-e2020-1-1481
+NR_LOKALNY: 21
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: przedawkowanie TLPD
+PYTANIE: Objawem przedawkowania trójpierścieniowych leków przeciwdepresyjnych (TLPD) są: I. śpiączka, II. hipertermia, III. drgawki, IV. niemiarowość akcji serca i tachykardia. Poprawne objawy to:
+A: I i II
+B: I i III
+C: II i IV
+D: I, III i IV
+E: I, II, III i IV
+POPRAWNA: E
+WYJAŚNIENIE:
+Przedawkowanie **TLPD** (amitryptylina, imipramina, klomipramina) to klasyczna toksykologia: **3 C's** — **C**oma, **C**onvulsions, **C**ardiotoxicity. Mechanizmy: blokada **kanałów Na⁺** (poszerzenie QRS, arytmie komorowe), działanie **antycholinergiczne** (hipertermia, suchość, midriaza, splątanie), **antyhistaminowe** (śpiączka), **α1-adrenolityczne** (hipotensja). Drgawki przez blokadę GABA-A. **Antidotum: NaHCO₃** (alkalizacja → mniej wolnej frakcji + odblokowanie kanałów Na⁺). Wszystkie wymienione objawy są typowe — odpowiedź E.
+---
+ID: FARLEK-e2020-1-1482
+NR_LOKALNY: 22
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: TLPD - mechanizm
+PYTANIE: Zaznacz zdanie FAŁSZYWE dotyczące trójpierścieniowych leków przeciwdepresyjnych (TLPD):
+A: Hamują wychwyt zwrotny noradrenaliny i serotoniny
+B: Hamują wychwyt zwrotny adrenaliny i noradrenaliny
+C: Mogą wykazywać różny wpływ psychoruchowy
+D: Działają cholinolitycznie
+E: Wchodzą w interakcje z alkoholem, inhibitorami MAO
+POPRAWNA: B
+WYJAŚNIENIE:
+Fałszywe jest **B** — TLPD hamują wychwyt zwrotny **noradrenaliny i serotoniny** (nie adrenaliny). Adrenalina nie jest klasycznym substratem dla NET/SERT w OUN. TLPD blokują też receptory: **M (cholinolityczne)** — suchość, zaparcia, midriaza; **H1** — sedacja, przyrost masy; **α1** — hipotensja ortostatyczna. Profil różnicuje wpływ psychoruchowy: amitryptylina, doksepina — sedacyjne; dezypramina, nortryptylina — bardziej aktywizujące. Z **iMAO** — ryzyko zespołu serotoninowego, z alkoholem — nasilona sedacja.
+---
+ID: FARLEK-e2020-1-1483
+NR_LOKALNY: 23
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: neuroleptyki - klasyfikacja
+PYTANIE: Który neuroleptyk zaliczany jest do pochodnych butyrofenonu?
+A: Chlorpromazyna
+B: Protypendyl
+C: Flupentyksol
+D: Pimozyd
+E: Haloperidol
+POPRAWNA: E
+WYJAŚNIENIE:
+**Butyrofenony**: **haloperidol, droperidol** — silne, klasyczne (typowe) neuroleptyki z dominującym działaniem **antydopaminergicznym (D2)**, słabym antycholinergicznym i antyhistaminowym. Wysokie ryzyko **objawów pozapiramidowych (EPS)**, hiperprolaktynemii, NMS. Chlorpromazyna — **fenotiazyna**, protypendyl — **azafenotiazyna**, flupentyksol — **tioksanten**, pimozyd — **difenylobutylopiperydyna**. Autor w kluczu wskazał odpowiedź E (oryginalna treść opcji E w pliku zniekształcona) — poprawnym przedstawicielem butyrofenonów jest haloperidol.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2020-1-1484
+NR_LOKALNY: 24
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: oporność krzyżowa
+PYTANIE: Oporność krzyżowa to oporność na jeden lub więcej chemioterapeutyków, które są pokrewne ze sobą pod względem chemicznym i/lub cechują się takim samym mechanizmem działania.
+A: Twierdzenie jest prawdziwe i przesłanka też
+B: Twierdzenie jest fałszywe i przesłanka też
+C: Twierdzenie jest nieprawdziwe lecz przesłanka jest prawdziwa
+D: Twierdzenie jest nieprawdziwe i przesłanka fałszywa
+E: Brak poprawnej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Oporność krzyżowa** to zjawisko, w którym oporność bakterii na jeden lek powoduje oporność na inne **strukturalnie podobne** leki lub leki o **tym samym mechanizmie działania**. Klasyczne przykłady: oporność krzyżowa w obrębie **makrolidów** (metylacja 23S rRNA — MLSB), oporność na wszystkie **tetracykliny** (pompy efflux), wszystkie **β-laktamy** (β-laktamazy o szerokim spektrum **ESBL**). Definicja i uzasadnienie są zgodne — odpowiedź A. Różni się od **oporności wielolekowej (MDR)**, gdzie mechanizmy oporności są niezależne.
+---
+ID: FARLEK-e2020-1-1485
+NR_LOKALNY: 25
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: metronidazol - wskazania
+PYTANIE: Wybierz prawidłową odpowiedź dotyczącą metronidazolu:
+A: Może być stosowany w ciąży
+B: Może być stosowany w leczeniu amebozy, lecz nie w rzęsistkowicy
+C: Może być stosowany w leczeniu amebozy i rzęsistkowicy
+D: Jest nieskuteczny wobec H. pylori
+E: Jest lekiem pierwszego wyboru w leczeniu toksoplazmozy
+POPRAWNA: C
+WYJAŚNIENIE:
+**Metronidazol** działa na pierwotniaki beztlenowe i bakterie beztlenowe: **amebowa** (*Entamoeba histolytica*), **rzęsistkowica** (*Trichomonas vaginalis*), **giardioza** (*Giardia*), zakażenia *Bacteroides*, *C. difficile*. Jest składnikiem terapii potrójnej **H. pylori** (PPI + amoksycylina + klarytromycyna lub metronidazol). W **I trymestrze ciąży przeciwwskazany** (potencjalna teratogenność wg klasycznych podręczników). Toksoplazmoza — leczeniem I rzutu jest **pirymetamina + sulfadiazyna + folinian wapnia**, nie metronidazol.
+---
+ID: FARLEK-e2020-1-1486
+NR_LOKALNY: 26
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: pyrantel - wskazania
+PYTANIE: Pyrantel NIE jest wskazany w:
+A: Glistnicy
+B: Owsicy
+C: Zakażeniu tęgoryjcem dwunastnicy
+D: Zakażeniu tęgoryjcem amerykańskim
+E: Zakażeniu przywrami (leczenie - prazykwantel)
+POPRAWNA: E
+WYJAŚNIENIE:
+**Pyrantel** (depolaryzujący nikotynowy agonista n-ACh u nicieni → spastyczne porażenie) działa wobec **nicieni jelitowych**: owsica (*Enterobius*), glistnica (*Ascaris*), tęgoryjce (*Ancylostoma*, *Necator*). **Nie działa** na **przywry** (trematody — *Schistosoma*, *Fasciola*, *Opisthorchis*) — lekiem z wyboru jest **prazykwantel** (zwiększa przepuszczalność błon dla Ca²⁺, paraliż mięśniowy + uszkodzenie tegumentu). Na tasiemce również prazykwantel lub niklozamid.
+---
+ID: FARLEK-e2020-1-1487
+NR_LOKALNY: 27
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: HSV - leczenie u immunoniekompetentnych
+PYTANIE: Prawidłowy schemat leczenia pacjenta z zaburzeniami odporności zakażonego wirusem Herpes simplex z rozsiewem i ze zmianami zapalnymi w okolicach jamy ustnej i dziąseł to:
+A: Acyklowir stosowany miejscowo
+B: Acyklowir stosowany doustnie przez 5 dni
+C: Wyłącznie gancyklowir, acyklowir nie jest skuteczny
+D: Famcyklowir stosowany miejscowo
+E: Brak prawidłowej (acyklowir IV przez 7-14 dni)
+POPRAWNA: E
+WYJAŚNIENIE:
+U pacjenta z **immunosupresją** i **HSV z rozsiewem** (postać ciężka) standardem jest **acyklowir dożylnie 5-10 mg/kg co 8 h przez 7-14 dni**, nie miejscowo i nie doustnie. Leczenie miejscowe i krótka terapia doustna są skuteczne tylko w nawrotach u immunokompetentnych. Acyklowir jest aktywny wobec HSV — twierdzenie z C błędne. Famcyklowir to prolek pencyklowiru, stosowany p.o. Gancyklowir jest lekiem z wyboru w **CMV**, nie HSV. Brak prawidłowej opcji wśród A-D → odpowiedź E.
+---
+ID: FARLEK-e2020-1-1488
+NR_LOKALNY: 28
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: HIV - marawirok
+PYTANIE: Marawirok jest lekiem stosowanym w:
+A: Terapii HIV-1
+B: Terapii HIV-2
+C: Terapii HIV-1 i HIV-2
+D: Terapii opryszczki
+E: Terapii półpaśca
+POPRAWNA: A
+WYJAŚNIENIE:
+**Marawirok** to **antagonista koreceptora CCR5** — blokuje wnikanie HIV do limfocytów CD4+. Działa wyłącznie wobec **HIV-1 o tropizmie CCR5-zależnym** (R5). Przed włączeniem konieczny **test tropizmu** (jeśli wirus używa CXCR4 — lek nieskuteczny). **HIV-2** preferencyjnie używa CXCR4 i alternatywnych koreceptorów → marawirok **nieskuteczny**. Inne klasy leków anty-HIV: NRTI (tenofowir, abakawir), NNRTI (efawirenz), inhibitory proteazy (lopinawir), inhibitory integrazy (raltegrawir, dolutegrawir), inhibitory fuzji (enfuwirtyd).
+---
+ID: FARLEK-e2020-1-1489
+NR_LOKALNY: 29
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: leki przeciwgrypowe
+PYTANIE: Zaznacz zdanie FAŁSZYWE dotyczące terapii grypy:
+A: Oseltamiwir jest skuteczny w pierwszych dwóch dobach od zakażenia wirusem grypy
+B: Oseltamiwir występuje w postaci tabletek doustnych
+C: Zanamiwir występuje w postaci roztworu do inhalacji
+D: Stosowanie inhibitorów neuraminidazy skraca czas trwania zakażenia oraz zmniejsza objawy grypy
+E: Brak zdania fałszywego, wszystkie są prawdziwe
+POPRAWNA: E
+WYJAŚNIENIE:
+Wszystkie stwierdzenia są prawdziwe. **Oseltamiwir** (Tamiflu) i **zanamiwir** to **inhibitory neuraminidazy** (NA) — blokują uwalnianie wirionów z zakażonej komórki. Skuteczne tylko w ciągu **48 h od początku objawów**, skracają chorobę o ~1 dzień i łagodzą objawy. Oseltamiwir — postać doustna (kapsułki, zawiesina), zanamiwir — proszek do inhalacji (wziewnie ze względu na biodostępność). Peramiwir — postać IV. Mechanizm: NA odcina kwas sjalowy → bez NA wirion nie odłącza się od błony.
+---
+ID: FARLEK-e2020-1-1490
+NR_LOKALNY: 30
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: szczepionki - dostępność
+PYTANIE: Obecnie NIE posiadamy szczepionki przeciwko:
+A: Różyczce
+B: Odrze
+C: Żółtej febrze
+D: Grypie
+E: Gorączce Zachodniego Nilu
+POPRAWNA: E
+WYJAŚNIENIE:
+Szczepionki dostępne dla ludzi: **różyczka** (MMR), **odra** (MMR), **żółta febra** (atenuowana, jednorazowa, wymóg WHO przy podróżach), **grypa** (sezonowa, inaktywowana lub żywa). **Gorączka Zachodniego Nilu** (WNV) — wirus z rodziny **Flaviviridae** (jak żółta febra, denga, ZIKV) — dotąd brak zarejestrowanej szczepionki dla ludzi (są dla koni). Profilaktyka opiera się na ochronie przed komarami. W medycynie podróży WNV ma znaczenie zwłaszcza w USA, basenie Morza Śródziemnego.
+---
+ID: FARLEK-e2020-1-1491
+NR_LOKALNY: 31
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: grzybica skóry - leczenie
+PYTANIE: Leczenie grzybicy skóry polega na:
+A: Stosowaniu roztworu terbinafiny na skórę
+B: Stosowaniu azolowych leków przeciwgrzybiczych na skórę
+C: Terapii doustnej lekami przeciwgrzybiczymi, gdy leczenie miejscowe nie przynosi oczekiwanego efektu
+D: Stosowaniu cyklopiroksu na skórę
+E: Wszystkie odpowiedzi prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+**Grzybica skóry** (dermatofitozy — *Trichophyton*, *Microsporum*, *Epidermophyton*) leczy się przede wszystkim **miejscowo**: **terbinafina** (alliloamina, hamuje skwalen-epoksydazę), **azole** (klotrimazol, mikonazol, ketokonazol — hamują 14α-demetylazę), **cyklopiroks** (hydroksypirydon, chelator metali). Przy zajęciu paznokci, włosów lub rozległych zmianach — leczenie **doustne** (terbinafina, itrakonazol, flukonazol, gryzeofulwina). Wszystkie wymienione opcje to prawidłowe strategie — odpowiedź E.
+---
+ID: FARLEK-e2020-1-1492
+NR_LOKALNY: 32
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: interakcje z VKA
+PYTANIE: Lekiem osłabiającym działanie antagonistów witaminy K jest:
+A: Allopurinol
+B: Fluwastatyna
+C: Kwas acetylosalicylowy
+D: Ryfampicyna
+E: Amiodaron
+POPRAWNA: D
+WYJAŚNIENIE:
+**Ryfampicyna** to silny **induktor CYP** (zwłaszcza **CYP2C9, CYP3A4**) — przyspiesza metabolizm warfaryny/acenokumarolu, **osłabiając efekt przeciwkrzepliwy** (INR spada, ryzyko zakrzepów). Allopurinol, fluwastatyna, amiodaron — **inhibitory CYP** → **nasilają** efekt VKA. ASA nasila ryzyko krwawień przez działanie przeciwpłytkowe (nie wpływa na INR, ale farmakodynamicznie sumuje efekt). Mnemonik induktorów CYP — **CRAP GPS**: **C**arbamazepina, **R**yfampicyna, **A**lkohol (przewlekle), **P**henytoina, **G**ryzeofulwina, **P**henobarbital, **S**ulfonylomoczniki.
+---
+ID: FARLEK-e2020-1-1493
+NR_LOKALNY: 33
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: β-blokery w POChP
+PYTANIE: U pacjentów chorych na POChP zastosowanie którego leku może wywołać skurcz oskrzeli?
+A: Karwedilol i nebiwolol
+B: Nikardypina
+C: Dopamina
+D: Noradrenalina
+E: Formoterol
+POPRAWNA: A
+WYJAŚNIENIE:
+**Karwedilol** to **nieselektywny β-bloker** (β1+β2) z α1-blokadą — blokada β2 w oskrzelach może wywołać skurcz oskrzeli u chorych na **POChP/astmę**. **Nebiwolol** jest formalnie **β1-selektywny**, ale selektywność jest **względna** — w dużych dawkach i u osób wrażliwych nasila bronchokonstrykcję. U chorych z POChP preferuje się **wysoce kardioselektywne β1** (bisoprolol, metoprolol). Nikardypina (CCB) — bezpieczna. Dopamina, NA — bez działania bronchospastycznego. Formoterol to β2-mimetyk LABA — **rozszerza** oskrzela.
+---
+ID: FARLEK-e2020-1-1494
+NR_LOKALNY: 34
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy - różnice
+PYTANIE: Opioidy różnią się między sobą w zakresie:
+A: Powinowactwa do receptorów
+B: Siły działania
+C: Czasu działania
+D: ABC prawidłowe
+E: Brak poprawnej odpowiedzi
+POPRAWNA: D
+WYJAŚNIENIE:
+**Opioidy** różnią się między sobą wszystkimi wymienionymi parametrami: **powinowactwo** (różny profil aktywności wobec receptorów **μ, κ, δ** — np. morfina jest pełnym agonistą μ, buprenorfina częściowym, naltrekson antagonistą), **siła działania** (fentanyl ~100× silniejszy od morfiny, tramadol słabszy), **czas działania** (morfina 4 h, fentanyl IV ~30 min, metadon 24-48 h, plastry fentanylowe 72 h). Różnice te decydują o wskazaniach (ból przewlekły vs ostry, analgosedacja, leczenie uzależnień).
+---
+ID: FARLEK-e2020-1-1495
+NR_LOKALNY: 35
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: leki antyfibrynolityczne
+PYTANIE: Który lek działa antyfibrynolitycznie?
+A: Alteplaza
+B: Streptokinaza
+C: Kwas traneksamowy
+D: Abciksymab
+E: Etamsylat
+POPRAWNA: C
+WYJAŚNIENIE:
+**Kwas traneksamowy** to syntetyczny analog **lizyny** blokujący miejsca wiązania plazminogenu z fibryną → **hamowanie fibrynolizy**. Stosowany w krwawieniach (chirurgicznych, miesiączkowych, urazowych — protokoły CRASH-2, MATTERs), hemofilii (przy zabiegach). Alteplaza i streptokinaza — **leki trombolityczne** (rozpuszczają skrzep). Abciksymab — bloker **GP IIb/IIIa** (przeciwpłytkowy). **Etamsylat** poprawia adhezję płytek i stabilizuje śródbłonek (nie jest antyfibrynolitykiem sensu stricto). Antidotum: kwas aminokapronowy działa podobnie.
+---
+ID: FARLEK-e2020-1-1496
+NR_LOKALNY: 36
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: odtrutki - pary trucizna/antidotum
+PYTANIE: Nieprawidłowy zestaw odtrutki i trucizny:
+A: Atropina i związki fosfoorganiczne
+B: N-acetylocysteina i benzodiazepiny
+C: Azotyny i cyjanek
+D: Hydroksykobalamina i cyjanek
+E: Nalokson i opioidy
+POPRAWNA: B
+WYJAŚNIENIE:
+Nieprawidłowy zestaw to **B**: **N-acetylocysteina (NAC)** to antidotum w zatruciu **paracetamolem** (uzupełnia glutation, neutralizuje NAPQI), **nie benzodiazepinami**. W zatruciu **BZD** odtrutką jest **flumazenil** (antagonista miejsca BZD na GABA-A). Pozostałe pary prawidłowe: **atropina + obidoksym/pralidoksym** w zatruciu OF (organofosforany), **azotyny (NaNO₂) + tiosiarczan sodu** lub **hydroksykobalamina** w zatruciu cyjankami, **nalokson** w opioidach.
+---
+ID: FARLEK-e2020-1-1497
+NR_LOKALNY: 37
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: digoksyna - hipokaliemia
+PYTANIE: U pacjentów z hipokaliemią NIE należy stosować:
+A: Antagonistów aldosteronu
+B: Digoksyny
+C: Amiodaronu
+D: β-blokerów
+E: α-blokerów
+POPRAWNA: B
+WYJAŚNIENIE:
+**Digoksyna** hamuje **Na⁺/K⁺-ATPazę** — **K⁺ konkuruje** z digoksyną o to samo miejsce wiązania. W **hipokaliemii** efekt digoksyny jest **nasilony** → wzrasta ryzyko **kardiotoksyczności** (komorowe zaburzenia rytmu, blok AV, nudności, zaburzenia widzenia barw — żółto-zielone). Przed włączeniem digoksyny należy wyrównać K⁺ (cel 4-5 mmol/l). **Antagonisty aldosteronu** (spironolakton) — wręcz wskazane (oszczędzają K⁺). Amiodaron, β/α-blokery — bez istotnego wpływu na K⁺. Hipokaliemia + diuretyki + digoksyna = klasyczne wskazanie do monitorowania.
+---
+ID: FARLEK-e2020-1-1498
+NR_LOKALNY: 38
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: nadciśnienie + BPH
+PYTANIE: U chorego z przerostem prostaty (BPH) lekiem I rzutu w leczeniu nadciśnienia jest:
+A: Eplerenon
+B: Doksazosyna
+C: Metyldopa
+D: Amlodypina
+E: Nebiwolol
+POPRAWNA: B
+WYJAŚNIENIE:
+**Doksazosyna** to **α1-bloker** — działa rozkurczowo na mięśniówkę gładką naczyń (obniża RR) i jednocześnie na **zwieracz cewki moczowej i szyję pęcherza** (zmniejsza objawy LUTS w **BPH**). Klasyczny lek "dwa w jednym" przy współistnieniu nadciśnienia i BPH. Inne α1-blokery używane w BPH: tamsulosyna, alfuzosyna, sylodosyna (urologiczne, mniejszy efekt hipotensyjny). Uwaga: ALLHAT — α-blokery jako monoterapia nadciśnienia ustępują tiazydom/ACEI (ryzyko HF), ale przy BPH są bardzo praktyczne. Pamiętać o **first-dose hypotension**.
+---
+ID: FARLEK-e2020-1-1499
+NR_LOKALNY: 39
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Autakoidy (aminowe, peptydowe, purynowe, gazowe, lipidowe)
+PODTEMAT: H1-blokery I generacji - NDP
+PYTANIE: Do działań niepożądanych, które wywierają antagoniści receptora H1 I generacji, należą: 1. Senność, 2. Suchość w jamie ustnej, 3. Rozszerzenie źrenicy, 4. Trudność w oddawaniu moczu, 5. Zwiększone wydzielanie w drzewie oskrzelowym.
+A: 1,2,4
+B: 1,3,5
+C: 1,4,5
+D: 1,2,3,4
+E: 1,2,3,4,5
+POPRAWNA: D
+WYJAŚNIENIE:
+**H1-blokery I generacji** (difenhydramina, klemastyna, prometazyna, hydroksyzyna) są **lipofilne** i przechodzą BBB → **sedacja, senność**. Mają silne działanie **antymuskarynowe** (cholinolityczne) → suchość błon śluzowych, midriaza, retencja moczu, zaparcia, tachykardia. Mnemonik anty-M: **"hot, dry, red, blind, mad"**. Wydzielanie w drzewie oskrzelowym jest **zmniejszone**, nie zwiększone (działanie wysuszające — stąd dawniej w przeziębieniach). II generacja (cetyryzyna, loratadyna) nie przechodzi BBB i ma znikome NDP cholinolityczne.
+---
+ID: FARLEK-e2020-1-1500
+NR_LOKALNY: 40
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: benzodiazepiny - tolerancja
+PYTANIE: Wskaż zdanie FAŁSZYWE dotyczące benzodiazepin (BZD):
+A: Ryzyko uzależnienia można zmniejszyć, jeśli stosuje się benzodiazepiny krótko działające
+B: Leków nasennych typu benzodiazepiny nie powinno stosować się długotrwale, ponieważ może rozwijać się na nie tolerancja i uzależnienie
+C: Benzodiazepiny mają swój punkt uchwytu w układzie GABA-ergicznym
+D: Benzodiazepiny zaburzają fazę III i IV snu NREM
+E: Benzodiazepiny nasilają działanie leków przeciwhistaminowych
+POPRAWNA: A
+WYJAŚNIENIE:
+Fałszywe jest **A** — **BZD krótko działające** (np. **midazolam, triazolam, alprazolam**) mają **WIĘKSZE** ryzyko uzależnienia niż długo działające (diazepam, klonazepam), bo szybciej dochodzi do efektu "z odbicia" między dawkami i objawów odstawiennych. Pozostałe: B prawdziwe — tolerancja i uzależnienie po >4 tygodniach; C — BZD wiążą miejsce allosteryczne na **receptorze GABA-A**, zwiększając częstotliwość otwarć kanału Cl⁻; D — BZD skracają fazy snu **głębokiego (N3)** i REM; E — nasilona sedacja przy lekach OUN.
+---
+ID: FARLEK-e2020-1-1501
+NR_LOKALNY: 41
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: padaczka w ciąży
+PYTANIE: Wskaż zdanie FAŁSZYWE dotyczące terapii padaczki:
+A: W padaczce leki stosuje się długotrwale, bo głównym celem terapii jest zapobieganie napadom
+B: W ciąży należy przerwać podawanie leków przeciwpadaczkowych
+C: Stan padaczkowy stanowi zagrożenie życia i lekiem pierwszego wyboru jest diazepam
+D: Przy zmianie terapii należy stopniowo odstawiać lek, jednocześnie wprowadzając inny
+E: Brak fałszywego, wszystkie są prawdziwe
+POPRAWNA: B
+WYJAŚNIENIE:
+Fałszywe **B** — **w ciąży NIE wolno przerywać leczenia padaczki** bez konsultacji. Napady są **bardziej szkodliwe** dla płodu (niedotlenienie, kwasica, urazy) niż większość leków. Strategia: monoterapia, najmniejsza skuteczna dawka, najbezpieczniejsze leki (**lamotrygina, lewetiracetam**), suplementacja **kwasem foliowym** 4-5 mg/dobę. **Walproinian** jest **silnie teratogenny** (wady cewy nerwowej, FVS) — przeciwwskazany. Stan padaczkowy: **diazepam/lorazepam IV** I rzut, potem fenytoina/lewetiracetam. Cross-titration przy zmianie leku — prawidłowo.
+---
+ID: FARLEK-e2020-1-1502
+NR_LOKALNY: 42
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: leki przeciwpadaczkowe - kanał Na+
+PYTANIE: Które leki hamują funkcję kanału sodowego? 1. Fenytoina, 2. Diazepam, 3. Okskarbazepina, 4. Lamotrygina, 5. Fenobarbital.
+A: 1,2,4
+B: 1,3,4
+C: Tylko 3
+D: 1,3,5
+E: 3,4
+POPRAWNA: B
+WYJAŚNIENIE:
+Blokery kanałów **Na⁺ zależnych od potencjału** stabilizują nieaktywny stan kanału w neuronach, zmniejszając pobudzenie: **fenytoina, karbamazepina, okskarbazepina, lamotrygina, lakozamid**, częściowo **walproinian** i **topiramat**. **Diazepam** (BZD) działa przez GABA-A (zwiększa częstość otwarć kanału Cl⁻). **Fenobarbital** (barbituran) — głównie przez GABA-A (zwiększa czas otwarcia kanału Cl⁻). Klasyczne wskazania blokerów Na⁺: napady ogniskowe, częściowe wtórnie uogólnione, neuralgia trójdzielna (karbamazepina). Mnemonik blokerów Na⁺: **"PCOL"** — fenytoina, karbamazepina, okskarbazepina, lamotrygina.
+---
+ID: FARLEK-e2020-1-1503
+NR_LOKALNY: 43
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: walproinian - wskazania
+PYTANIE: Wskazania do stosowania kwasu walproinowego to:
+A: Padaczka, atak migreny
+B: Padaczka, choroba afektywna dwubiegunowa
+C: Padaczka, choroba Parkinsona
+D: Padaczka, kinetozy
+E: Padaczka, bezsenność
+POPRAWNA: B
+WYJAŚNIENIE:
+**Kwas walproinowy** (VPA) — szerokospektrowy lek przeciwpadaczkowy (napady toniczno-kloniczne, miokloniczne, nieświadomości). Drugie kluczowe wskazanie: **stabilizator nastroju** w **chorobie afektywnej dwubiegunowej** (epizody manii, profilaktyka), używany też w **profilaktyce migreny** (nie ostry atak — to NLPZ/tryptany). Mechanizm: blokada kanałów Na⁺ i T-Ca²⁺, zwiększenie GABA, hamowanie HDAC. NDP: **hepatotoksyczność**, trombocytopenia, **hiperamonemia**, ZSE encefalopatia, przyrost masy, łysienie, **silna teratogenność** (FVS, wady cewy nerwowej).
+---
+ID: FARLEK-e2020-1-1504
+NR_LOKALNY: 44
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: leczenie DM2 z HF i CKD
+PYTANIE: U chorego z niewydolnymi nerkami i zaburzeniami krążeniowo-sercowymi (HF/PChN) poza pochodną biguanidu (metformina) podajemy:
+A: Analogi GLP-1, inhibitory SGLT-2
+B: Insulina + pochodne PPAR-γ (glitazony)
+C: Inhibitory DPP-4
+D: Inhibitory α-glukozydazy
+E: Biguanidy + glitazony
+POPRAWNA: A
+WYJAŚNIENIE:
+W cukrzycy typu 2 z **HF** i/lub **PChN** wytyczne preferują dodatkowo **inhibitory SGLT-2** (empagliflozyna, dapagliflozyna, kanagliflozyna) i **agonistów GLP-1** (semaglutyd, liraglutyd, dulaglutyd) — udowodnione korzyści sercowo-naczyniowe (EMPA-REG, LEADER, DAPA-HF) i nerkowe (CREDENCE, DAPA-CKD). **Glitazony** — przeciwwskazane w HF (retencja płynów). DPP-4 — bezpieczne ale neutralne. α-glukozydaza — niska skuteczność i GI NDP. Metformina pozostaje I rzutem (jeśli eGFR >30).
+---
+ID: FARLEK-e2020-1-1505
+NR_LOKALNY: 45
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: HIT - leczenie
+PYTANIE: Pacjent leczony heparyną niefrakcjonowaną we wlewie. Stan się pogorszył. W badaniach rozpoznano HIT. Odstawiono heparynę. Co podasz w kontynuacji leczenia przeciwkrzepliwego?
+A: Rywaroksaban
+B: Dabigatran
+C: Biwalirudyna
+D: Enoksaparyna
+E: Warfaryna
+POPRAWNA: C
+WYJAŚNIENIE:
+**HIT** (heparin-induced thrombocytopenia, typ II) to immunologiczna małopłytkowość z reakcją na kompleksy heparyna-PF4 — paradoksalnie indukuje **zakrzepicę**. Leczenie: **natychmiastowe odstawienie wszystkich heparyn** (w tym LMWH!) i włączenie **bezpośredniego inhibitora trombiny IV**: **argatroban, biwalirudyna, lepirudyna** lub **fondaparynuks** (selektywny inhibitor Xa, pentasacharyd — nie reaguje krzyżowo z przeciwciałami anty-PF4). **VKA dopiero po wzroście płytek >150 tys.** (ryzyko gangrene venosa). DOAC (rywaroksaban, dabigatran) — alternatywa po stabilizacji.
+---
+ID: FARLEK-e2020-1-1506
+NR_LOKALNY: 46
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 10
+TEMAT: Leki przeciwpadaczkowe, zespoły otępienne, choroba Parkinsona
+PODTEMAT: choroba Parkinsona - lewodopa
+PYTANIE: Wskaż FAŁSZYWE stwierdzenie dotyczące terapii choroby Parkinsona:
+A: W przebiegu choroby Parkinsona stosuje się leki dopaminergiczne, ponieważ stwierdza się niedobór dopaminy w układzie pozapiramidowym
+B: W ciężkiej postaci choroby podaje się wlewy dopaminy (lewodopy), ponieważ jest katecholaminą, która pobudza receptory dopaminergiczne
+C: Leczenie polega na pobudzeniu czynności neuronów dopaminergicznych lub tłumieniu przewodnictwa cholinergicznego
+D: W zastosowaniu doustnym około 1% lewodopy przechodzi do OUN, bo lek na obwodzie jest rozkładany enzymatycznie
+E: Stwierdzenia A i C są fałszywe
+POPRAWNA: B
+WYJAŚNIENIE:
+Fałszywe **B** — **dopaminy nie podaje się i.v.** w chorobie Parkinsona, bo **nie przechodzi BBB** (jest hydrofilna). Podaje się **lewodopę** (L-DOPA, prekursor), która jest aktywnie transportowana do OUN i tam dekarboksylowana do dopaminy. Lewodopę łączy się z inhibitorem dekarboksylazy obwodowej (**karbidopa, benserazyd**) — bez nich tylko ~1% L-DOPA dociera do OUN, reszta jest metabolizowana obwodowo (stąd NDP: nudności, hipotensja). Również stosowane: agoniści DA (pramipeksol, ropinirol), iMAO-B (selegilina, rasagilina), iCOMT (entakapon), antycholinergiki (triheksyfenidyl).
+---
+ID: FARLEK-e2020-1-1507
+NR_LOKALNY: 47
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 8
+TEMAT: Leki psychotropowe - przeciwdepresyjne, anksjolityczne, neuroleptyczne
+PODTEMAT: lit - wskazania
+PYTANIE: Które twierdzenia są prawdziwe dla węglanu litu?
+A: Stosowany jest w chorobie afektywnej dwubiegunowej
+B: Stosowany jest w schizofrenii
+C: Jest pozbawiony działania sedatywnego, działa psychostymulująco
+D: Wszystkie prawidłowe
+E: Brak prawidłowej
+POPRAWNA: A
+WYJAŚNIENIE:
+**Lit** to klasyczny **stabilizator nastroju** I rzutu w **chorobie afektywnej dwubiegunowej (CHAD)** — skuteczny zarówno w manii, jak i w profilaktyce nawrotów; redukuje **ryzyko samobójstw**. Mechanizm: hamowanie **inozytolomonofosfatazy (IMPase)** i **GSK-3β**, modulacja sygnalizacji wewnątrzkomórkowej. **Wąski indeks terapeutyczny** (litemia 0,6-1,2 mmol/l — konieczne monitorowanie). NDP: drżenie, polimoczenie (DI nefrogenny), niedoczynność tarczycy, niedoczynność przytarczyc, teratogenny (Ebstein), nudności. Schizofrenia — neuroleptyki, nie lit.
+---
+ID: FARLEK-e2020-1-1508
+NR_LOKALNY: 48
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: czasowa insulinoterapia w DM2
+PYTANIE: Wskazania do czasowego stosowania insuliny u pacjenta z rozpoznaną cukrzycą typu 2:
+A: Kwasica ketonowa, cholecystektomia, OZW
+B: Zaostrzenie choroby wrzodowej, retinopatia nieproliferacyjna
+C: Cukrzyca noworodkowa, dusznica bolesna
+D: Glikemia przygodna 200 mg/dl, niestabilne nadciśnienie tętnicze
+E: Hipotonia ortostatyczna u pacjentów z cukrzycą T2
+POPRAWNA: A
+WYJAŚNIENIE:
+**Czasowa insulinoterapia w DM2** wskazana w sytuacjach **dekompensacji metabolicznej** lub **dużego stresu**: ostre powikłania (**kwasica ketonowa**, stan hiperosmolarny), **OZW** (zalecane zwłaszcza dla utrzymania glikemii <180 mg/dl), **ciężkie infekcje, sepsa**, **operacje** (cholecystektomia, większe zabiegi), **ciąża**, GKS systemowe w dużych dawkach. Po ustąpieniu stresu — powrót do doustnych leków. Glikemia 200 mg/dl czy retinopatia nie są same w sobie wskazaniami do czasowej insuliny. Cukrzyca noworodkowa — odrębna jednostka (DM1/MODY).
+---
+ID: FARLEK-e2020-1-1509
+NR_LOKALNY: 49
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: leki hipoglikemizujące - ryzyko hipoglikemii
+PYTANIE: Do leków, które szczególnie predysponują do hipoglikemii, zaliczamy:
+A: Glimepiryd, pochodna biguanidu
+B: Analog GLP-1, glimepiryd
+C: Flozyna, inhibitor α-glukozydazy
+D: Insulina o pośrednim czasie działania NPH, glinid (repaglinid)
+E: Glinid, pochodna biguanidu
+POPRAWNA: D
+WYJAŚNIENIE:
+Najwyższe ryzyko **hipoglikemii**: leki **insulinozależne** od stężenia glukozy → **insulina** (zwłaszcza NPH ze szczytem działania), **pochodne sulfonylomocznika** (glimepiryd, gliklazyd, glipizyd) i **glinidy** (repaglinid, nateglinid). Mechanizm: zamykanie kanału K-ATP w komórkach β niezależnie od glikemii. **Metformina, akarbozа, glitazony, DPP-4, GLP-1, SGLT-2** mają **niskie ryzyko hipoglikemii** w monoterapii (działają glukozozależnie lub bez wpływu na sekrecję insuliny). Stąd najbezpieczniejsza para w DM2 z ryzykiem hipoglikemii: metformina + GLP-1/SGLT-2.
+---
+ID: FARLEK-e2020-1-1510
+NR_LOKALNY: 50
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: SGLT-2 - efekty pozaglukozowe
+PYTANIE: Inhibitory SGLT-2 oprócz redukcji glikemii prowadzą do:
+A: Redukcji masy ciała, nasilenia infekcji grzybiczych, wzrostu RR w mechanizmie pobudzenia osi RAAS
+B: Nasilenia częstości infekcji grzybiczych, wielomoczu, ze spadkiem ryzyka sercowo-naczyniowego w randomizowanych badaniach
+C: Nasilenia retencji sodu i obrzęków obwodowych oraz ryzyka rozwoju kwasicy hipermolarnej
+D: Zmniejszenia hematokrytu, kreatyniny, mocznika i potasu, wzrostu ciśnienia tętniczego, poprawy parametrów lipidowych
+E: Zwiększenia ryzyka raka pęcherza moczowego, hipernatremii i hiperchloremii oraz kardiomiopatii rozstrzeniowej
+POPRAWNA: B
+WYJAŚNIENIE:
+**Inhibitory SGLT-2** (gliflozyny) blokują reabsorpcję glukozy w cewce bliższej → glukozuria. Konsekwencje: **diureza osmotyczna** (wielomocz, spadek RR, redukcja obciążenia wstępnego), **utrata kalorii** (~300 kcal/dobę → spadek masy ciała), **redukcja ryzyka SN** udowodniona w **EMPA-REG, DECLARE, CANVAS**, **nefroprotekcja** (CREDENCE, DAPA-CKD). NDP: **infekcje grzybicze narządów płciowych i ZUM** (cukier w moczu), euglikemiczna **kwasica ketonowa**, odwodnienie. Mit raka pęcherza dotyczył pioglitazonu, nie SGLT-2.
+---
+ID: FARLEK-e2020-1-1511
+NR_LOKALNY: 51
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 13
+TEMAT: Leki przeciwnowotworowe
+PODTEMAT: bleomycyna - toksyczność płucna
+PYTANIE: Który z podanych leków prowadzi najczęściej do uszkodzenia płuc?
+A: Doksorubicyna
+B: Bleomycyna
+C: 5-fluorouracyl
+D: Metotreksat
+E: Winkrystyna
+POPRAWNA: B
+WYJAŚNIENIE:
+**Bleomycyna** to klasyczny lek z **toksycznością płucną** — śródmiąższowe zapalenie i włóknienie (do 10% chorych, dawkozależne, >400 j.). Mechanizm: generacja **wolnych rodników tlenowych**, zwłaszcza w tkance z małą ilością bleomycyno-hydrolazy (płuca, skóra). Ryzyko rośnie z tlenoterapią. **Doksorubicyna** — **kardiotoksyczność** (dawkozależna, kumulacyjna), antidotum: **deksrazoksan**. **5-FU** — kardiotoksyczność, biegunka, mukozyt. **Metotreksat** — hepato/nefro/pneumotoksyczność (też możliwa, ale rzadziej niż bleomycyna). **Winkrystyna** — neuropatia obwodowa.
+---
+ID: FARLEK-e2020-1-1512
+NR_LOKALNY: 52
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: szczepienie przeciw grypie
+PYTANIE: Wskaż FAŁSZYWE stwierdzenie dotyczące szczepień przeciw grypie:
+A: Przeciwwskazane w ciąży
+B: Zalecane powyżej 55 r.ż.
+C: Zalecane u pracowników ochrony zdrowia
+D: Uczulenie na białko jaja kurzego nie jest bezwzględnym przeciwwskazaniem
+E: Można szczepić dzieci od 6. m.ż.
+POPRAWNA: A
+WYJAŚNIENIE:
+Fałszywe **A** — szczepienie inaktywowane przeciw grypie jest **zalecane w ciąży** w każdym trymestrze (chroni matkę i noworodka przez przeciwciała przezłożyskowe; ciąża to stan zwiększonego ryzyka ciężkiego przebiegu grypy). Wskazania szczepienia: **≥55 r.ż.** (PL) lub **≥65 r.ż.** (USA), dzieci 6 m.ż. - 18 r.ż., osoby z chorobami przewlekłymi, **pracownicy ochrony zdrowia**, kobiety w ciąży. Uczulenie na białko jaja — względne; nowsze szczepionki rekombinowane (Flublok) lub hodowane na komórkach (Flucelvax) są bezpieczne nawet przy ciężkiej alergii.
+---
+ID: FARLEK-e2020-1-1513
+NR_LOKALNY: 53
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: astma - kontrola objawów
+PYTANIE: Za najlepiej kontrolujący objawy astmy lek uważa się:
+A: β-mimetyki krótko działające (SABA)
+B: β-mimetyki długo działające (LABA)
+C: GKS wziewne (ICS)
+D: GKS doustne
+E: Teofilina
+POPRAWNA: C
+WYJAŚNIENIE:
+**Wziewne glikokortykosteroidy (ICS)** — budezonid, flutikazon, beklometazon, cyklezonid — to **lek pierwszego rzutu** w kontroli astmy (controller). Tłumią przewlekły **stan zapalny dróg oddechowych**, zmniejszają nadreaktywność oskrzeli, redukują zaostrzenia i hospitalizacje. **SABA** (salbutamol) i **LABA** (formoterol, salmeterol) **tylko łagodzą skurcz oskrzeli** — LABA **nigdy w monoterapii** (zwiększa śmiertelność, badanie SMART). Aktualnie GINA: ICS+formoterol jako MART (maintenance and reliever therapy). GKS doustne — tylko w zaostrzeniach lub ciężkiej astmie. Teofilina — lek dodatkowy, wąski TI.
+---
+ID: FARLEK-e2020-1-1514
+NR_LOKALNY: 54
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 12
+TEMAT: Układ oddechowy - wykrztuśne, przeciwkaszlowe, astma, POChP
+PODTEMAT: teofilina - NDP
+PYTANIE: Do działań niepożądanych teofiliny należy:
+A: Świąd skóry
+B: Pokrzywka skórna
+C: Zaburzenia orientacji
+D: Tachykardia, hipokaliemia
+E: Bradykardia, hipomagnezemia
+POPRAWNA: D
+WYJAŚNIENIE:
+**Teofilina** to **nieselektywny inhibitor fosfodiesterazy (PDE)** i **antagonista receptora adenozynowego**. Zwiększa cAMP → relaksacja oskrzeli, ale też **stymulacja sercowo-naczyniowa** (**tachykardia**, arytmie), **pobudzenie OUN** (bezsenność, drżenie, drgawki przy przedawkowaniu), **hipokaliemia** (przesunięcie K⁺ do komórek), nudności, wymioty (NDP żołądkowo-jelitowe). **Bardzo wąski indeks terapeutyczny** (10-20 μg/ml). Liczne interakcje (CYP1A2): fluwoksamina, cyprofloksacyna, makrolidy — zwiększają stężenie. Palenie tytoniu przyspiesza metabolizm.
+---
+ID: FARLEK-e2020-1-1515
+NR_LOKALNY: 55
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 4
+TEMAT: Leki autonomicznego układu nerwowego
+PODTEMAT: katecholaminy - interakcja z β-blokerami
+PYTANIE: U pacjenta z niewydolnością serca, który wymaga podania amin katecholowych celem uniknięcia interakcji należy odstawić:
+A: Sok grejpfrutowy
+B: Diuretyki
+C: ACEI
+D: Statyny
+E: β-blokery
+POPRAWNA: E
+WYJAŚNIENIE:
+**β-blokery** blokują receptory β1 (i β2 w mniejszym stopniu), więc **antagonizują** efekt **katecholamin** (adrenalina, NA, dobutamina, dopamina w wyższych dawkach). Aby uzyskać pełny efekt inotropowy/presyjny katecholamin w stanach krytycznych (wstrząs, dekompensacja HF) — należy je odstawić lub zwiększyć dawkę katecholamin. Wyjątek: **glukagon** jako antidotum w przedawkowaniu β-blokerów (omija receptor β, działa przez cyklazę adenylanową bezpośrednio). ACEI, statyny, diuretyki, grejpfrut — nie wpływają na efekt katecholamin.
+---
+ID: FARLEK-e2020-1-1516
+NR_LOKALNY: 56
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: HIT i zatorowość płucna
+PYTANIE: W trombocytopenii indukowanej heparyną (HIT) w ostrej zatorowości płucnej należy zmienić lek na:
+A: Pentasacharyd (fondaparynuks)
+B: Heparyna drobnocząsteczkowa
+C: Rywaroksaban
+D: Dabigatran
+E: Antagonista wit. K
+POPRAWNA: C
+WYJAŚNIENIE:
+W **HIT** wszystkie heparyny są przeciwwskazane (też LMWH — reakcja krzyżowa z anty-PF4). Antagoniści wit. K przeciwwskazani w ostrej fazie (ryzyko gangrene venosa). W ostrej **zatorowości płucnej** z HIT można zastosować: parenteralnie — **argatroban, biwalirudyna, fondaparynuks** (pentasacharyd, niski krzyż), doustnie **DOAC** — **rywaroksaban** lub **apiksaban** (dane z badań i wytyczne ASH/ISTH). Autor wskazuje rywaroksaban (C); fondaparynuks (A) byłby też dopuszczalny — w pytaniu chodzi prawdopodobnie o doustną kontynuację po ostrej stabilizacji.
+FLAGA: weryfikacja merytoryczna
+---
+ID: FARLEK-e2020-1-1517
+NR_LOKALNY: 57
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: STEMI + ciężka anemia
+PYTANIE: W zawale m. sercowego z uniesieniem ST, Hb 7,0 g/dl, z niskim poziomem żelaza i obecnością krwi utajonej w stolcu, lekiem pierwszego rzutu jest:
+A: Heparyna we wlewie
+B: Koncentrat krwinek czerwonych (KKCz)
+C: Świeżo mrożone osocze (FFP)
+D: Kwas acetylosalicylowy
+E: Preparaty żelaza dożylnie
+POPRAWNA: B
+WYJAŚNIENIE:
+Pacjent z **STEMI** i **ciężką anemią (Hb 7 g/dl)** z aktywnym krwawieniem z GI (krew utajona +) — priorytetem jest **przetoczenie KKCz**. W ostrym zespole wieńcowym próg transfuzji jest **wyższy niż standardowo**: zaleca się utrzymanie **Hb >8-10 g/dl** (badanie REALITY, MINT). Standardowe leczenie STEMI (ASA, heparyna, klopidogrel/tikagrelor, PCI) zwiększa ryzyko nasilenia krwawienia z GI — najpierw stabilizacja hemodynamiczna i transfuzja, równolegle diagnostyka źródła krwawienia. Żelazo i.v. — później, w okresie rekonwalescencji.
+---
+ID: FARLEK-e2020-1-1518
+NR_LOKALNY: 58
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: biwalirudyna - bezpośredni inhibitor trombiny IV
+PYTANIE: Bezpośrednim inhibitorem trombiny stosowanym dożylnie jest:
+A: Tirofiban
+B: Dabigatran
+C: Biwalirudyna
+D: Enoksaparyna
+E: Apiksaban
+POPRAWNA: C
+WYJAŚNIENIE:
+**Bezpośrednie inhibitory trombiny (IIa) dożylne**: **biwalirudyna, argatroban, lepirudyna** (hirudyna i analogi). Stosowane w **HIT**, podczas **PCI** (alternatywa do heparyny), w niektórych OZW. **Dabigatran** to bezpośredni inhibitor trombiny ale **doustny** (DOAC). **Apiksaban, rywaroksaban, edoksaban** — DOAC, ale inhibitory **Xa** (nie IIa). **Enoksaparyna** — LMWH (pośrednio przez antytrombinę, głównie Xa). **Tirofiban** — bloker **GP IIb/IIIa**, lek przeciwpłytkowy (eptifibatyd, abciksymab). Antidotum dabigatranu — **idarucyzumab**.
+---
+ID: FARLEK-e2020-1-1519
+NR_LOKALNY: 59
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: idarucyzumab - antidotum
+PYTANIE: Idarucyzumab pozwala na szybkie odwrócenie efektu przeciwkrzepliwego wywoływanego przez stosowanie:
+A: Dabigatran
+B: Rywaroksaban
+C: Apiksaban
+D: Klopidogrel
+E: Warfaryna
+POPRAWNA: A
+WYJAŚNIENIE:
+**Idarucyzumab** to humanizowany fragment **Fab przeciwciała monoklonalnego** wiążący **dabigatran** z ~350× większym powinowactwem niż dabigatran do trombiny. Odwraca efekt w ciągu minut. Wskazania: nagłe operacje, zagrażające życiu krwawienia u pacjentów leczonych dabigatranem. **Andeksanet alfa** — antidotum dla **inhibitorów Xa** (rywaroksaban, apiksaban) — rekombinowany "decoy" Xa. **Witamina K + PCC** (koncentrat czynników protrombiny) — antidotum **warfaryny/VKA**. **Klopidogrel** — brak specyficznego antidotum (transfuzja płytek).
+---
+ID: FARLEK-e2020-1-1520
+NR_LOKALNY: 60
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 5
+TEMAT: Płytki krwi, leki przeciwkrzepliwe, leczenie niedokrwistości
+PODTEMAT: HIT - biwalirudyna
+PYTANIE: U chorego otrzymującego heparynę niefrakcjonowaną w ciągłej infuzji dożylnej dochodzi do pogorszenia stanu klinicznego, na podstawie całokształtu obrazu klinicznego i dodatkowych badań rozpoznano HIT i zdecydowano o natychmiastowym odstawieniu heparyny niefrakcjonowanej. Celem kontynuacji leczenia przeciwkrzepliwego chory powinien otrzymać następujący lek:
+A: Dabigatran
+B: Rywaroksaban
+C: Biwalirudyna
+D: Warfaryna
+E: Enoksaparyna
+POPRAWNA: C
+WYJAŚNIENIE:
+**HIT** wymaga w ostrej fazie **parenteralnej alternatywy** do heparyny — bezpośrednie inhibitory trombiny IV: **biwalirudyna, argatroban**, lub **fondaparynuks** (pentasacharyd). **Enoksaparyna** (LMWH) — przeciwwskazana (reakcja krzyżowa z anty-PF4). **Warfaryna** — nie w ostrej fazie HIT (ryzyko **martwicy skóry** i **gangrene venosa** przez spadek białka C zanim spadnie cz. II). DOAC (dabigatran, rywaroksaban) — dopiero po stabilizacji i wzroście płytek >150 tys. W stanie ostrym z migrenowym rozpoznaniem HIT — biwalirudyna jest klasycznym wyborem.
+---
+ID: FARLEK-e2020-1-1521
+NR_LOKALNY: 61
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: leki diabetogenne
+PYTANIE: Do leków potencjalnie diabetogennych należą:
+A: Tiazydy
+B: IPP (inhibitory pompy protonowej)
+C: Antybiotyki makrolidowe
+D: Karbamazepina
+E: Kalcytonina
+POPRAWNA: A
+WYJAŚNIENIE:
+Klasyczne **leki diabetogenne** — pogarszają tolerancję glukozy: **tiazydy** (hipokaliemia → upośledzenie sekrecji insuliny + insulinooporność), **GKS systemowe** (najsilniejsze, nasilenie glukoneogenezy, insulinooporność), **β-blokery** nieselektywne (hamowanie sekrecji insuliny przez β2), **statyny** (nieznacznie), **atypowe neuroleptyki** (olanzapina, klozapina), **inhibitory kalcyneuryny** (takrolimus, cyklosporyna), **niacyna**, **interferon**, niektóre **antyretrowirusowe** (PI). IPP, makrolidy, karbamazepina, kalcytonina — nie są klasycznie diabetogenne.
+---
+ID: FARLEK-e2020-1-1522
+NR_LOKALNY: 62
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: DM2 - alternatywy dla metforminy
+PYTANIE: W przypadku nietolerancji lub przeciwwskazań do stosowania pochodnych biguanidu (metforminy) leczenie cukrzycy T2 można rozpocząć od:
+A: Pochodnych sulfonylomocznika
+B: Inhibitorów DPP-4
+C: Inhibitorów SGLT-2
+D: Agonistów GLP-1
+E: Wszystkich powyższych
+POPRAWNA: E
+WYJAŚNIENIE:
+**Metformina** to lek I rzutu w DM2 (skuteczność, koszt, niskie ryzyko hipoglikemii, korzystne efekty SN). Przy nietolerancji (GI) lub przeciwwskazaniach (eGFR <30, kwasica) można rozpocząć od dowolnej klasy alternatywnej, dobierając ją do profilu chorego: **SGLT-2** i **GLP-1** preferowane przy współistniejących ASCVD/HF/CKD; **DPP-4** — neutralne, dobrze tolerowane; **SU** — tanie, ale ryzyko hipoglikemii i wzrost masy ciała. Wybór indywidualizowany. Glitazony — przeciwwskazane w HF i osteoporozie.
+---
+ID: FARLEK-e2020-1-1523
+NR_LOKALNY: 63
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: metformina poza cukrzycą - PCOS
+PYTANIE: W jakim innym schorzeniu oprócz cukrzycy stosujemy pochodną biguanidu (metforminę)?
+A: PCOS (zespół policystycznych jajników), stany przedcukrzycowe
+B: Niedoczynność przysadki, niewydolność ciałka żółtego
+C: Umiarkowana niewydolność nerek, kardiomiopatia przerostowa
+D: Choroba Crohna, akromegalia
+E: Zespół Fanconiego i zespoły lipodystrofii
+POPRAWNA: A
+WYJAŚNIENIE:
+**Metformina** poza DM2 stosowana jest w: **PCOS** (poprawia insulinowrażliwość, regulację cykli i płodność, redukuje hiperandrogenizm), **stanach przedcukrzycowych/insulinooporności** (zwłaszcza z otyłością, ryzykiem progresji), **lipodystrofii związanej z HIV/ART**, **profilaktyce DM2** u osób wysokiego ryzyka (badanie DPP). Off-label: wspomaganie redukcji masy ciała. Niewydolność nerek (eGFR <30) — **przeciwwskazanie** (ryzyko kwasicy mleczanowej). Akromegalia, niedoczynność przysadki — nie są wskazaniami.
+---
+ID: FARLEK-e2020-1-1524
+NR_LOKALNY: 64
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: czynniki ryzyka hipoglikemii
+PYTANIE: Do przyczyn wywołujących groźne incydenty hipoglikemii należą:
+A: Podeszły wiek, politerapia cukrzycy, alkoholizm
+B: Niedokrwistość hemolityczna, nadczynność tarczycy
+C: Otyłość (BMI 35), zaburzenia czynności wątroby i nerek
+D: Gastropareza, hemochromatoza
+E: Hipercholesterolemia, wysiłek fizyczny
+POPRAWNA: A
+WYJAŚNIENIE:
+Czynniki ryzyka **ciężkiej hipoglikemii** u chorych na cukrzycę: **podeszły wiek** (zmniejszone kontrregulacje, niedowidzenie, polipragmazja), **politerapia** (insulina + SU + inne), **alkoholizm** (hamowanie glukoneogenezy wątrobowej), niewydolność nerek (kumulacja insuliny i SU), niedożywienie, zaburzenia funkcji poznawczych, **nieświadomość hipoglikemii** (hypoglycemia unawareness), nieregularne posiłki, intensywny wysiłek bez korekty insuliny. Otyłość sama w sobie zwiększa insulinooporność, nie hipoglikemię. Gastropareza utrudnia synchronizację insulin/posiłków, ale nie jest klasycznym czynnikiem ryzyka.
+---
+ID: FARLEK-e2020-1-1525
+NR_LOKALNY: 65
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 2
+TEMAT: Autakoidy (aminowe, peptydowe, purynowe, gazowe, lipidowe)
+PODTEMAT: mediatory zapalenia z uszkodzonych komórek
+PYTANIE: Po ostrym uszkodzeniu tkanek ze zniszczonych komórek zaczynają się uwalniać:
+A: ATP
+B: Jony wodorowe
+C: Serotonina z płytek krwi
+D: Wszystkie A, B, C
+E: A i B
+POPRAWNA: D
+WYJAŚNIENIE:
+Z uszkodzonych komórek uwalniają się **DAMP-y** (damage-associated molecular patterns) oraz mediatory zapalenia: **ATP** (sygnał "danger" — aktywuje receptory P2X/P2Y), **jony H⁺** (kwasica miejscowa, aktywuje ASIC, kanały TRPV), **K⁺**, **HMGB1**, **histamina** z mastocytów, **serotonina (5-HT)** z płytek krwi i mastocytów, **bradykinina** z aktywacji prekalikreiny, **prostaglandyny** (PGE2, PGI2 z COX), leukotrieny, NO. Wszystkie te mediatory aktywują **nocyceptory** → ból, zapalenie. Klasyczna kaskada zapalenia ostrego.
+---
+ID: FARLEK-e2020-1-1526
+NR_LOKALNY: 66
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: opioidy - NDP wczesne
+PYTANIE: Do działań niepożądanych terapii za pomocą leków opioidowych na początku terapii należą:
+A: Nudności
+B: Wymioty
+C: Poczucie zmęczenia i znużenia (sedacja)
+D: Zaparcia
+E: Wszystkie powyższe
+POPRAWNA: E
+WYJAŚNIENIE:
+**Opioidy** (morfina, oksykodon, fentanyl, tramadol) — typowe NDP na początku terapii: **nudności i wymioty** (stymulacja CTZ przez μ-receptory; ustępuje po kilku dniach), **sedacja, senność** (tolerancja po ~1 tygodniu), **zaparcia** (działanie na μ w ścianie jelita — tu **nie rozwija się tolerancja**, wymagają profilaktyki laktulozą/makrogolami), świąd, retencja moczu, zawroty głowy. **Depresja oddechowa** (najgroźniejsza) — głównie przy przedawkowaniu. **Mioza** — charakterystyczna (z wyjątkiem petidyny). Mnemonik: **CRAMPS** lub **"morfina powoduje zaparcia ZAWSZE"**.
+---
+ID: FARLEK-e2020-1-1527
+NR_LOKALNY: 67
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: flumazenil - antagonista BZD
+PYTANIE: Antagonistą benzodiazepin jest:
+A: Metamizol sodowy
+B: Flumazenil
+C: Paracetamol
+D: Orcyprenalina
+E: Wszystkie
+POPRAWNA: B
+WYJAŚNIENIE:
+**Flumazenil** to **kompetycyjny antagonista** miejsca BZD na receptorze **GABA-A**. Wskazania: zatrucie BZD (rzadko stosowany — ryzyko drgawek u uzależnionych), odwracanie sedacji po zabiegach. **Krótki t½ (ok. 1 h)** — krótszy niż BZD, więc po jednorazowej dawce możliwy nawrót sedacji; może wymagać powtarzania lub wlewu. Przeciwwskazany u pacjentów leczonych BZD przewlekle z powodu padaczki (ryzyko stanu padaczkowego) oraz w mieszanym zatruciu z TLPD (ryzyko drgawek). Metamizol/paracetamol — analgetyki. Orcyprenalina — β-mimetyk.
+---
+ID: FARLEK-e2020-1-1528
+NR_LOKALNY: 68
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 9
+TEMAT: OUN i ObUN - znieczulenie miejscowe i ogólne, miorelaksacja, leki nasenne
+PODTEMAT: leki zwiotczające - niedepolaryzujące
+PYTANIE: Niedepolaryzujące środki zwiotczające mięśnie to związki blokujące przewodnictwo nerwowo-mięśniowe:
+A: Przez kompetycyjne hamowanie acetylocholiny na receptorze nikotynowym płytki motorycznej; blokada ta może być zniesiona przez inhibitory cholinoesterazy
+B: Ich czas działania zależy od metabolizmu i drogi wydalania
+C: Najpierw powodują osłabienie mięśni, następnie ich zwiotczenie aż do braku reakcji na pobudzenia
+D: Wszystkie prawidłowe
+E: A i B
+POPRAWNA: D
+WYJAŚNIENIE:
+**Niedepolaryzujące zwiotczające** (kuraryny — **wekuronium, rokuronium, pankuronium, atrakurium, cisatrakurium, miwakurium**) — **kompetycyjnie blokują nikotynowy receptor Nm** na płytce nerwowo-mięśniowej. Efekt można **odwrócić inhibitorami AChE** (**neostygmina** + atropina/glikopyrolat) lub specyficznie — **sugammadeksem** (selektywne wiązanie rokuronium/wekuronium). Sekwencja zwiotczenia: oczy → twarz/szyja → kończyny → tułów → przepona. Czas działania zależy od metabolizmu: atrakurium — eliminacja Hofmanna (niezależna od wątroby/nerek), pankuronium — nerki, wekuronium — wątroba.
+---
+ID: FARLEK-e2020-1-1529
+NR_LOKALNY: 69
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: metabolizm leków - definicja
+PYTANIE: Wskaż zdanie FAŁSZYWE dotyczące metabolizmu leków:
+A: Są to przemiany syntetyczne i niesyntetyczne leków, których rezultatem jest ułatwienie eliminacji
+B: 100% dawki ulega przekształceniom w wątrobie
+C: To przekształcenia niepolarnej, lipofilnej formy leku w postać polarną i hydrofilową
+D: Jest jedną z faz biotransformacji leku
+E: Wszystkie odpowiedzi prawidłowe
+POPRAWNA: B
+WYJAŚNIENIE:
+Fałszywe **B** — nie 100% dawki ulega metabolizmowi wątrobowemu. Część leków jest **wydalana w postaci niezmienionej** (głównie nerki: aminoglikozydy, digoksyna, lit) lub przez **inne narządy** (płuca dla anestetyków lotnych, jelito, skóra). Wątroba to **główne** miejsce metabolizmu, ale nie jedyne (jelito, nerki, płuca, krew). Klasycznie metabolizm dzieli się na **fazę I** (niesyntetyczna: utlenianie przez **CYP450**, redukcja, hydroliza) i **fazę II** (syntetyczna: sprzęganie z glukuronianem, siarczanem, glutationem, acetylacja, metylacja) — daje formy hydrofilne łatwiejsze do wydalenia.
+---
+ID: FARLEK-e2020-1-1530
+NR_LOKALNY: 70
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: wchłanianie - drogi podania
+PYTANIE: Wskaż postać leku, z której lek jest wchłaniany przez błony śluzowe:
+A: Tabletki podjęzykowe
+B: Czopki
+C: Aerozole
+D: Gazy
+E: Wszystkie prawidłowe
+POPRAWNA: E
+WYJAŚNIENIE:
+Wszystkie wymienione drogi wykorzystują wchłanianie przez **błony śluzowe**: **tabletki podjęzykowe** — śluzówka jamy ustnej (omija efekt I przejścia, szybkie wchłanianie, np. **nitrogliceryna** w napadzie dławicy), **czopki** — śluzówka odbytnicy (część omija wątrobę), **aerozole** — śluzówka oskrzeli/nosa (β-mimetyki, GKS wziewne), **gazy/lotne anestetyki** — pęcherzyki płucne (bardzo szybkie wchłanianie). Wchłanianie z błon śluzowych jest **szybkie** (duża powierzchnia, duże unaczynienie) i często **omija pierwszy pasaż wątrobowy**, co zwiększa biodostępność.
+---
+ID: FARLEK-e2020-1-1531
+NR_LOKALNY: 71
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: receptory - klasyfikacja
+PYTANIE: Do receptorów jonowych (jonotropowych) regulowanych ligandem NIE należy receptor:
+A: GABA-A
+B: Histaminowy
+C: NMDA
+D: 5-HT3
+E: Nikotynowy
+POPRAWNA: B
+WYJAŚNIENIE:
+**Receptory jonotropowe** (jon-channel-linked) to kanały jonowe otwierane przez ligand. Klasyczne przykłady: **nikotynowy nACh** (kation, Na/Ca), **GABA-A** (Cl⁻), **glicynowy** (Cl⁻), **NMDA, AMPA, kainowy** (kation, glutaminian), **5-HT3** (kation). **Receptory histaminowe (H1, H2, H3, H4)** są wszystkie **metabotropowe** (sprzężone z białkiem **G**): H1 — Gq (PLC), H2 — Gs (cAMP), H3/H4 — Gi. Receptory metabotropowe działają wolniej (s-min) niż jonotropowe (ms). Inne klasy: enzymatyczne (kinazy tyrozynowe — insulina, EGF), jądrowe (GKS, hormony tarczycy).
+---
+ID: FARLEK-e2020-1-1532
+NR_LOKALNY: 72
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: niepowikłane ZUM - leczenie
+PYTANIE: Lekiem pierwszego wyboru w niepowikłanym zapaleniu pęcherza moczowego NIE jest:
+A: Furazydyna
+B: Kotrimoksazol
+C: Amoksycylina
+D: Fosfomycyna
+E: Wszystkie są I wyboru
+POPRAWNA: C
+WYJAŚNIENIE:
+W **niepowikłanym ZUM** u kobiet leki I wyboru to: **furazydyna (nitrofurantoina)**, **fosfomycyna** (pojedyncza dawka 3 g), **trimetoprim/kotrimoksazol** (jeśli oporność <20% — w Polsce kłopot). **Amoksycylina** — **NIE jest lekiem I rzutu** ze względu na **wysoką oporność E. coli** (>30%) i selekcję flory; ewentualnie amoksycylina z klawulanianem w wybranych sytuacjach. Fluorochinolony — rezerwa (ESBL, odmiedniczkowe). U kobiet w ciąży: fosfomycyna, amoksycylina (mimo oporności w wybranych sytuacjach), cefaleksyna.
+---
+ID: FARLEK-e2020-1-1533
+NR_LOKALNY: 73
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: ZUM w ciąży
+PYTANIE: W zapaleniu pęcherza moczowego u kobiet w ciąży zastosujesz:
+A: Cyprofloksacyna
+B: Amoksycylina
+C: Doksycyklina
+D: Fosfomycyna
+E: B i D
+POPRAWNA: E
+WYJAŚNIENIE:
+W **ZUM w ciąży** bezpieczne leki: **fosfomycyna** (pojedyncza dawka 3 g, klasa B), **amoksycylina** lub amoksycylina/klawulanian (uwaga na oporność — wybór po antybiogramie), **cefaleksyna/cefuroksym aksetyl**, **nitrofurantoina/furazydyna** (unikać w I trymestrze i pod koniec III — ryzyko hemolizy u noworodka). **Przeciwwskazane**: **fluorochinolony** (uszkodzenie chrząstek), **tetracykliny/doksycyklina** (przebarwienia zębów, hamowanie wzrostu kości), **kotrimoksazol** (antyfolian — wady cewy nerwowej, kernicterus). Bakteriomocz bezobjawowy w ciąży **wymaga leczenia**.
+---
+ID: FARLEK-e2020-1-1534
+NR_LOKALNY: 74
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: borelioza - leczenie
+PYTANIE: Antybiotykiem przeciwwskazanym w leczeniu boreliozy u dzieci do 10. r.ż. (8. r.ż.) jest:
+A: Amoksycylina
+B: Azytromycyna
+C: Doksycyklina
+D: Klarytromycyna
+E: Wszystkie można stosować
+POPRAWNA: C
+WYJAŚNIENIE:
+**Doksycyklina** (tetracyklina) jest **przeciwwskazana u dzieci <8 r.ż.** (dawniej <12) ze względu na **trwałe przebarwienia zębów** (chelacja z Ca²⁺, odkładanie w zębinie i kościach), **hipoplazję szkliwa** i hamowanie wzrostu kości. **Borelioza u dzieci <8 r.ż.**: lekiem I rzutu jest **amoksycylina** (rumień wędrujący), alternatywnie **cefuroksym aksetyl**, **azytromycyna**. U dzieci >8 r.ż. i dorosłych — **doksycyklina** I rzutu. W neuroboreliozie i Lyme carditis — **ceftriakson IV**. WHO zaleca aktualnie doksycyklinę krótko (<3 tyg.) nawet u młodszych dzieci, ale w PL klasycznie >8 r.ż.
+---
+ID: FARLEK-e2020-1-1535
+NR_LOKALNY: 75
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: glikopeptydy - NDP
+PYTANIE: Do działań niepożądanych glikopeptydów NIE zaliczamy:
+A: Ototoksyczności
+B: Uszkodzenia nerek
+C: Reakcji Jarischa-Herxheimera
+D: Skórnych reakcji alergicznych
+E: Wydłużenia QT
+POPRAWNA: C
+WYJAŚNIENIE:
+**Glikopeptydy** (wankomycyna, teikoplanina, telawancyna, oritawancyna) — hamują syntezę ściany komórkowej Gram(+) wiążąc się z D-Ala-D-Ala. NDP: **nefrotoksyczność**, **ototoksyczność**, **red man syndrome** (niealergiczna reakcja przy szybkim wlewie), reakcje alergiczne, neutropenia, **wydłużenie QT** (zwłaszcza telawancyna). **Reakcja Jarischa-Herxheimera** to **odpowiedź zapalna na masowy rozpad krętków** po antybiotykoterapii **kiły**, leptospirozy, boreliozy (penicylina, doksycyklina) — **nie dotyczy glikopeptydów** ani ich celów (Gram+ ziarniaki, C. difficile). Reakcja JH: gorączka, dreszcze, hipotensja w ciągu kilku godzin od I dawki.
+---
+ID: FARLEK-e2020-1-1536
+NR_LOKALNY: 76
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: zatrucia grzybami - α-amanityna
+PYTANIE: Który z grzybów zawiera α-amanitynę?
+A: Muchomor czerwony
+B: Muchomor sromotnikowy
+C: Krowiak podwinięty
+D: Gąska zielona
+E: Zasłonak rudy
+POPRAWNA: B
+WYJAŚNIENIE:
+**Muchomor sromotnikowy** (*Amanita phalloides*) zawiera **α-amanitynę** — bicykliczny oktapeptyd hamujący **polimerazę RNA II** → blokada syntezy mRNA → martwica hepatocytów. Klasyczny **trójfazowy przebieg**: gastryczna (6-24 h: wymioty, biegunka), pozorna poprawa (24-72 h), niewydolność wątroby (72-96 h). Leczenie: **sylibinina (Legalon SIL), N-acetylocysteina, penicylina G, węgiel aktywowany, hemoperfuzja, ew. przeszczep wątroby**. Muchomor czerwony — muskaryna/ibotenowa (delirium, anty-Mc). Krowiak — niedokrwistość hemolityczna immunologiczna. Zasłonak rudy — orelanina, nefrotoksyczność opóźniona.
+---
+ID: FARLEK-e2020-1-1537
+NR_LOKALNY: 77
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: PDE-5 + azotany - interakcja
+PYTANIE: Choremu, który przyjął sildenafil (inhibitor fosfodiesterazy 5), można podać lek z grupy azotanów po upływie:
+A: 12 h
+B: 24 h
+C: 36 h
+D: 48 h
+E: 60 h
+POPRAWNA: B
+WYJAŚNIENIE:
+**Inhibitory PDE-5** (sildenafil, wardenafil — krótko działające; **tadalafil** — długo działający, t½ 17,5 h) + **azotany** = **groźna hipotensja**, śmierć. Mechanizm: oba leki zwiększają **cGMP** (azotany przez NO/cyklazę guanylanową, iPDE-5 przez hamowanie degradacji cGMP) → silne rozkurczanie naczyń. **Sildenafil/wardenafil**: bezpieczny odstęp od azotanów to **24 h**. **Tadalafil** wymaga **48 h** przerwy ze względu na długi t½. To absolutne przeciwwskazanie — wymaga pytania o iPDE-5 u każdego pacjenta z bólem zawałowym przed podaniem NTG/ISDN.
+---
+ID: FARLEK-e2020-1-1538
+NR_LOKALNY: 78
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: terapia skojarzona nadciśnienia
+PYTANIE: Najbardziej racjonalnym zestawem trzech leków hipotensyjnych w terapii pierwotnego nadciśnienia tętniczego bez chorób współistniejących jest:
+A: ARB + ACEI + diuretyk pętlowy
+B: β-bloker + ARB + niedyhydropirydynowy bloker kanału wapniowego
+C: β-bloker + ACEI + niedyhydropirydynowy bloker kanału wapniowego
+D: ACEI/ARB + diuretyk tiazydowy lub tiazydopodobny + bloker kanału wapniowego (dyhydropirydyna)
+E: α-bloker + β-bloker + klonidyna
+POPRAWNA: D
+WYJAŚNIENIE:
+Wytyczne **ESC/ESH/PTNT** zalecają w nadciśnieniu pierwotnym terapię **A+C+D**: **ACEI lub ARB** + **dyhydropirydynowy bloker kanału wapniowego** (amlodypina, lerkanidypina) + **diuretyk tiazydowy/tiazydopodobny** (indapamid, hydrochlorotiazyd). Synergia, działanie na różne mechanizmy patogenetyczne, dobra tolerancja. **ACEI + ARB nigdy razem** (badanie ONTARGET — wzrost NDP). β-blokery — gdy są dodatkowe wskazania (HF, OZW, arytmia). Diuretyki pętlowe — głównie HF, nie standard w nadciśnieniu. Tabletka SPC (single pill combination) poprawia compliance.
+---
+ID: FARLEK-e2020-1-1539
+NR_LOKALNY: 79
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: wskaźnik terapeutyczny
+PYTANIE: Wskaźnik bezpieczeństwa leku (wskaźnik terapeutyczny):
+A: Ze wzrostem wskaźnika zmniejsza się bezpieczeństwo terapii
+B: Jest stosunkowo wysoki dla teofiliny
+C: Określa się badając stosunek ED50 do LD50
+D: Określa się badając stosunek LD50/ED50
+E: B i D prawidłowe
+POPRAWNA: D
+WYJAŚNIENIE:
+**Wskaźnik terapeutyczny (TI)** = **LD50/ED50** (lub TD50/ED50). **Im wyższy TI, tym bezpieczniejszy lek**. Leki o **wąskim TI**: **digoksyna, teofilina, fenytoina, warfaryna, lit, aminoglikozydy** — wymagają monitorowania stężeń terapeutycznych (TDM). Leki o szerokim TI: penicyliny, NLPZ. **ED50** to dawka skuteczna u 50% populacji, **LD50** — dawka śmiertelna u 50% (u zwierząt). Współcześnie używa się też **terapeutycznego okna** lub **MSI** (margin of safety = LD1/ED99). Teofilina ma **wąski** TI, nie wysoki — odpowiedź B błędna.
+---
+ID: FARLEK-e2020-1-1540
+NR_LOKALNY: 80
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: biotransformacja - faza I vs II
+PYTANIE: Do przemian niesyntetycznych w pierwszym etapie biotransformacji leków NIE należy:
+A: Deaminacja
+B: Deacetylacja
+C: Hydroksylacja pierścieni aromatycznych
+D: Redukcja grup nitrowych
+E: Hydroliza
+POPRAWNA: B
+WYJAŚNIENIE:
+**Faza I biotransformacji** (niesyntetyczna, "funkcjonalizacja" — wprowadzanie grup polarnych przez CYP450 i inne enzymy): **utlenianie** (hydroksylacja, dealkilacja, **deaminacja**), **redukcja** (np. grup nitrowych, azowych), **hydroliza** (estrów, amidów). **Faza II** (syntetyczna, "sprzęganie"): **glukuronidacja** (UGT), **siarczanowanie**, **acetylacja** (NAT — N-acetylotransferaza), **metylacja**, sprzęganie z **glutationem** (GST), z **glicyną**. **Deacetylacja** to **odwrotność acetylacji**, czyli rozszczepianie wiązania amidowego — nie standardowa reakcja fazy I (acetylacja to faza II, jej odwrotność też nie jest klasyczna).
+---
+ID: FARLEK-e2020-1-1541
+NR_LOKALNY: 81
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: transport lipidów
+PYTANIE: Lipidy nie są rozpuszczalne w wodzie, dlatego przede wszystkim są transportowane we krwi w połączeniu z białkami transportującymi.
+A: Obydwa zdania prawdziwe i istnieje między nimi związek przyczynowo-skutkowy
+B: Oba prawdziwe, bez związku
+C: Pierwsze fałszywe, drugie prawdziwe
+D: Pierwsze prawdziwe, drugie fałszywe
+E: Obydwa fałszywe
+POPRAWNA: A
+WYJAŚNIENIE:
+**Lipidy są hydrofobowe** (nierozpuszczalne w wodzie) — to fakt. Z tej przyczyny we krwi transportowane są w **kompleksach z białkami**: **lipoproteiny** (CM, VLDL, IDL, LDL, HDL) — białkową otoczkę stanowią **apolipoproteiny** (apoA, apoB, apoC, apoE) — oraz wolne kwasy tłuszczowe związane z **albuminą**. Białka osłaniają hydrofobowy rdzeń lipidowy i umożliwiają transport w środowisku wodnym osocza. Związek przyczynowo-skutkowy między hydrofobowością a koniecznością transportu z białkami jest oczywisty — odpowiedź A.
+---
+ID: FARLEK-e2020-1-1542
+NR_LOKALNY: 82
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: NPC1L1 - wchłanianie cholesterolu
+PYTANIE: Wchłanianie cholesterolu może zostać kompetycyjnie zahamowane przez sterole roślinne (fitosterole), ponieważ oba związki są rozpoznawane i absorbowane przez transporter NPC1L1.
+A: Oba zdania prawdziwe, istnieje związek przyczynowo-skutkowy
+B: Oba zdania prawdziwe, brak związku
+C: Pierwsze fałszywe, drugie prawdziwe
+D: Pierwsze prawdziwe, drugie fałszywe
+E: Oba zdania fałszywe
+POPRAWNA: A
+WYJAŚNIENIE:
+**NPC1L1** (Niemann-Pick C1-Like 1) to transporter błonowy w enterocytach jelita cienkiego, odpowiedzialny za **wchłanianie cholesterolu i fitosteroli** z światła jelita. Fitosterole (β-sitosterol, kampesterol) **konkurują z cholesterolem** o ten transporter — stąd produkty wzbogacane sterolami roślinnymi (margaryny "obniżające cholesterol") zmniejszają wchłanianie LDL-C o ~10%. **Ezetymib** jest selektywnym inhibitorem NPC1L1, blokuje wchłanianie cholesterolu z jelita o ~50% (lek hipolipemizujący, dodatek do statyn).
+---
+ID: FARLEK-e2020-1-1543
+NR_LOKALNY: 83
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: lomitapid - MTP
+PYTANIE: Lekiem, którego punktem uchwytu jest białko MTP, jest:
+A: Symwastatyna
+B: Ezetymib
+C: Fenofibrat
+D: Lomitapid
+E: C i D
+POPRAWNA: D
+WYJAŚNIENIE:
+**Lomitapid** to inhibitor **MTP (mikrosomalne białko transferowe trójglicerydów)** — enzymu niezbędnego do montażu **VLDL** w wątrobie i **chylomikronów** w jelicie. Hamowanie MTP → spadek wytwarzania VLDL → spadek **LDL-C** o ~40-50%. Wskazanie: **homozygotyczna rodzinna hipercholesterolemia (HoFH)** — rzadka, ciężka. NDP: stłuszczenie wątroby, biegunka. **Symwastatyna** — inhibitor **HMG-CoA reduktazy**. **Ezetymib** — inhibitor **NPC1L1**. **Fenofibrat** — agonista **PPAR-α** (fibraty). Inne nowe leki: **PCSK9-inhibitory** (alirokumab, ewolokumab), **bempedoinian** (ACL).
+---
+ID: FARLEK-e2020-1-1544
+NR_LOKALNY: 84
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 7
+TEMAT: Układ krążenia cz. II - HF, dławica, OZW, antyarytmiczne, hipolipemizujące
+PODTEMAT: fibraty
+PYTANIE: Do fibratów należy:
+A: Włóknik
+B: Klopidogrel
+C: Gemfibrozyl
+D: A i B
+E: B i C
+POPRAWNA: C
+WYJAŚNIENIE:
+**Fibraty** (pochodne kwasu fibrowego): **gemfibrozyl, fenofibrat, bezafibrat, cyprofibrat, ciprofibrat**. Mechanizm: agoniści **PPAR-α** → ↑aktywność LPL, ↑oksydacja kwasów tłuszczowych, ↑synteza apoA-I → **silny spadek TG (30-50%)**, **wzrost HDL (10-20%)**, niewielki spadek LDL. Wskazania: **hipertriglicerydemia**, mieszana hiperlipidemia, profilaktyka pancreatitis przy TG >500 mg/dl. NDP: miopatia (zwłaszcza gemfibrozyl + statyny — przeciwwskazane), kamica żółciowa, hepatotoksyczność. Klopidogrel — przeciwpłytkowy (P2Y12). "Włóknik" — fibryna lub artefakt.
+---
+ID: FARLEK-e2020-1-1545
+NR_LOKALNY: 85
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: β-laktamy + aminoglikozydy - synergizm
+PYTANIE: Antybiotyki β-laktamowe i aminoglikozydowe bywają stosowane w leczeniu skojarzonym, ale ze względu na możliwość reakcji farmaceutycznych nie mogą być stosowane w jednym roztworze.
+A: Oba zdania prawdziwe, istnieje związek przyczynowo-skutkowy
+B: Oba zdania prawdziwe, brak związku
+C: Pierwsze prawdziwe, drugie fałszywe
+D: Pierwsze fałszywe, drugie prawdziwe
+E: Oba zdania fałszywe
+POPRAWNA: A
+WYJAŚNIENIE:
+**β-laktamy + aminoglikozydy** wykazują klasyczny **synergizm** — β-laktam (np. ampicylina, piperacylina) zaburza syntezę ściany komórkowej, ułatwiając penetrację aminoglikozydu (np. gentamycyna) do wnętrza bakterii. Zastosowania: **endokarditis enterokokowe** (ampicylina + gentamycyna), ciężka sepsa Gram(-). Jednak **NIE WOLNO mieszać ich w jednej strzykawce/wlewie** — β-laktamy **inaktywują aminoglikozydy** chemicznie (acylacja grupy aminowej), zwłaszcza w wysokich stężeniach. Dlatego wlewy zawsze **oddzielnie**, najlepiej różnymi dostępami żylnymi.
+---
+ID: FARLEK-e2020-1-1546
+NR_LOKALNY: 86
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: aminoglikozydy - dawkowanie
+PYTANIE: Proszę zaznaczyć FAŁSZYWE zdanie na temat antybiotyków aminoglikozydowych:
+A: Mechanizm działania polega na hamowaniu biosyntezy białka
+B: Działają bakteriobójczo zależnie od stężenia
+C: W populacji ogólnej stosowanie w 2-3 dawkach podzielonych cechuje się większą skutecznością i bezpieczeństwem niż podanie takiej samej dawki dobowej w jednym podaniu
+D: Przedstawicielem aminoglikozydów zarejestrowanym w leczeniu gruźlicy, dżumy, tularemii i brucelozy jest streptomycyna
+E: Pierwszym aminoglikozydem była streptomycyna odkryta przez zespół Selmana Waksmana (Nagroda Nobla 1952)
+POPRAWNA: C
+WYJAŚNIENIE:
+Fałszywe **C** — aminoglikozydy mają **bakteriobójczość zależną od stężenia** (concentration-dependent killing) oraz **efekt poantybiotykowy (PAE)**. Dlatego **standardem jest podanie raz dziennie (extended interval dosing)** — wyższe Cmax (lepsza skuteczność) i niższe stężenia w dolinie (mniej toksyczności nerkowej, ototoksyczności — kumulacja w komórkach wewnętrznych ucha i cewek nerkowych). Wyjątki: zapalenie wsierdzia, ciąża, neutropenia, niemowlęta. Mechanizm: wiązanie do **30S** rybosomu → niewłaściwy odczyt mRNA, niefunkcjonalne białka. Streptomycyna — pierwszy lek na gruźlicę.
+---
+ID: FARLEK-e2020-1-1547
+NR_LOKALNY: 87
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: eradykacja H. pylori
+PYTANIE: Wskazaniem do eradykacji H. pylori są:
+A: H. pylori + wrzody trawienne
+B: Zapalenie błony śluzowej żołądka wywołane H. pylori
+C: Chłoniak MALT
+D: A i B
+E: Wszystkie
+POPRAWNA: E
+WYJAŚNIENIE:
+Wskazania do **eradykacji H. pylori** (wytyczne Maastricht VI): choroba wrzodowa **żołądka i dwunastnicy** (czynna lub przebyta), **chłoniak MALT żołądka** (regresja po eradykacji), **rak żołądka po resekcji**, krewni I stopnia chorych na raka żołądka, **ITP** (małopłytkowość immunologiczna), **niewyjaśniona niedokrwistość z niedoboru żelaza**, **niedobór B12**, **dyspepsja czynnościowa**, **przewlekłe leczenie NLPZ/ASA** (zmniejsza ryzyko wrzodów). Schemat terapii: **PPI + 2 antybiotyki** (klarytromycyna + amoksycylina lub metronidazol) przez 14 dni, lub kwadroterapia z bizmutem.
+---
+ID: FARLEK-e2020-1-1548
+NR_LOKALNY: 88
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: metoklopramid - mechanizm
+PYTANIE: Działanie przeciwwymiotne metoklopramidu związane jest z jego właściwościami:
+A: Antagonizmu receptorów muskarynowych
+B: Hamowania acetylocholinesterazy
+C: Stymulacji receptorów motyliny
+D: Antagonizmu receptorów D2
+E: Hamowania uwalniania ACh
+POPRAWNA: D
+WYJAŚNIENIE:
+**Metoklopramid** to **antagonista D2** (w CTZ — chemoreceptor trigger zone w obszarze postrema) → działanie **przeciwwymiotne**. Dodatkowo: **antagonista 5-HT3** (w wyższych dawkach), **agonista 5-HT4** → **prokinetyczne** działanie na górny GI (przyspiesza opróżnianie żołądka). Wskazania: nudności, refluks, gastropareza cukrzycowa. NDP: **objawy pozapiramidowe** (zwłaszcza u dzieci i młodych dorosłych — dystonia, akatyzja), **hiperprolaktynemia, NMS**, drgawki. Stymulator motyliny — **erytromycyna** (w gastroparezie off-label). Antagoniści 5-HT3 — **ondansetron, granisetron**.
+---
+ID: FARLEK-e2020-1-1549
+NR_LOKALNY: 89
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: leki zobojętniające - związki glinu
+PYTANIE: 65-letnia kobieta przyjmuje od kilku lat preparaty zawierające związki glinu, neutralizujące HCl. Poważnym efektem ubocznym wywołanym długotrwałym ich stosowaniem jest:
+A: Biegunka
+B: Zasadowica ogólnoustrojowa
+C: Hipofosfatemia
+D: Kamica nerkowa
+E: Demencja
+POPRAWNA: C
+WYJAŚNIENIE:
+**Sole glinu** (wodorotlenek, fosforan) **wiążą fosforany** w przewodzie pokarmowym → **hipofosfatemia** przy długim stosowaniu (osłabienie mięśni, osteomalacja). Klasyczne NDP soli glinu: **zaparcia** (vs sole magnezu → biegunka — stąd preparaty łączone Al+Mg). Inne: **toksyczność OUN** u chorych z PChN (encefalopatia, demencja dializowanych — historycznie z dializatów), osteomalacja, mikrocytarna niedokrwistość. **Antagonizm fosforanów** wykorzystywany w przewlekłej PChN — Al jako "phosphate binder" (obecnie zastąpiony sewelamerem, węglanem lantanu). Demencja jako efekt długotrwały — rzadko, ale opisywana.
+---
+ID: FARLEK-e2020-1-1550
+NR_LOKALNY: 90
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 16
+TEMAT: Leki układu pokarmowego
+PODTEMAT: symetykon
+PYTANIE: Symetykon zawarty jest w wielu produktach leczniczych dla przewodu pokarmowego ze względu na jego rzekomą zdolność do:
+A: Neutralizowania kwasów żołądkowych
+B: Zapobiegania tworzeniu się kamieni żółciowych
+C: Wywoływania delikatnego efektu przeczyszczającego
+D: Zapobiegania wzdęciom (działanie wiatropędne)
+E: Zwiększania wchłaniania niezbędnych minerałów
+POPRAWNA: D
+WYJAŚNIENIE:
+**Symetykon** (dimetikon) to **silikonowy** związek o właściwościach **przeciwpieniących** — zmniejsza napięcie powierzchniowe pęcherzyków gazu w przewodzie pokarmowym → łączenie się pęcherzyków → łatwiejsze wydalenie. Stosowany w **wzdęciach, kolce niemowlęcej**, jako adjuwant w endoskopii (poprawa widoczności). **Nie wchłania się** z GI → bardzo bezpieczny, brak istotnych interakcji. Dowody na skuteczność słabe (stąd "rzekoma zdolność"). Nie neutralizuje HCl (leki zobojętniające — Al, Mg), nie wpływa na żółć, nie przeczyszcza, nie wpływa na wchłanianie minerałów.
+---
+ID: FARLEK-e2020-1-1551
+NR_LOKALNY: 91
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: synergizm - typy
+PYTANIE: Synergizm addycyjny oznacza, że:
+A: Efekt wspólnego działania leków jest większy od sumy efektów działania ich osobno
+B: Jeden lek potęguje działanie innego leku
+C: Efekt wspólnego działania leków jest sumą efektów działania każdego leku
+D: Jeden lek spowalnia metabolizm drugiego
+E: C i D
+POPRAWNA: C
+WYJAŚNIENIE:
+Typy synergizmu: **addycyjny (sumacyjny)** — efekt łączny **równy sumie** efektów osobnych (1+1=2), typowy dla leków o tym samym mechanizmie; **hiperaddycyjny (potencjalizacja)** — efekt łączny **większy niż suma** (1+1>2, np. β-laktam + aminoglikozyd, kotrimoksazol); **subaddycyjny** — efekt mniejszy niż suma; **antagonizm** — leki znoszą się (np. nalokson vs opioidy, atropina vs OF). Spowolnienie metabolizmu drugiego leku to **interakcja farmakokinetyczna** (np. inhibitor CYP), nie synergizm farmakodynamiczny.
+---
+ID: FARLEK-e2020-1-1552
+NR_LOKALNY: 92
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: interakcje - FK vs FD
+PYTANIE: Do interakcji farmakokinetycznych NIE należy:
+A: Wypieranie leków z połączeń z białkami
+B: Indukcja enzymów mikrosomalnych w wątrobie
+C: Inhibicja enzymów mikrosomalnych w wątrobie
+D: Zmiana stopnia dysocjacji leku przez inny lek
+E: Agonistyczne działanie dwóch leków na receptor jonotropowy
+POPRAWNA: E
+WYJAŚNIENIE:
+**Interakcje farmakokinetyczne (FK)** — wpływ na **ADME** (wchłanianie, dystrybucja, metabolizm, eliminacja): wypieranie z białek (warfaryna + NLPZ, sulfonamidy), indukcja CYP (ryfampicyna, fenytoina), inhibicja CYP (makrolidy, ketokonazol, sok grejpfrutowy), zmiana pH moczu/zmiana dysocjacji (NaHCO₃ alkalizuje mocz → szybsze wydalanie ASA). **Interakcje farmakodynamiczne (FD)** — wpływ na **efekt** w miejscu docelowym (receptor, enzym): **agonizm/antagonizm** receptorowy, sumowanie efektów (BZD + alkohol = sedacja). Działanie dwóch leków na ten sam receptor — FD, nie FK.
+---
+ID: FARLEK-e2020-1-1553
+NR_LOKALNY: 93
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 18
+TEMAT: Metabolizm wapnia, homeostaza węglowodanowa, leczenie otyłości
+PODTEMAT: insulinoterapia u dzieci
+PYTANIE: Terapia cukrzycy typu 1 u dzieci do 10. r.ż.:
+A: Wielokrotne wstrzyknięcia (intensywna insulinoterapia metodą MDI)
+B: Pompa insulinowa (CSII)
+C: Długo działająca insulina 2× dziennie
+D: Krótko działające insuliny przed posiłkami
+E: Mieszanki insulinowe
+POPRAWNA: B
+WYJAŚNIENIE:
+U **dzieci** (zwłaszcza **<10 r.ż.**) z DM1 standardem opieki jest **osobista pompa insulinowa (CSII — continuous subcutaneous insulin infusion)** z analogami szybko działającymi (aspart, lispro, glulizyna). Zalety: precyzyjne dawki (do 0,025 j.), eliminacja wielu wkłuć, lepsze wyrównanie (niższe HbA1c, mniej hipoglikemii, mniej epizodów ciężkich), elastyczność. Polska refundacja pomp dla dzieci do 26 r.ż. **MDI (intensywna)** to alternatywa, ale u małych dzieci dokładność dawkowania w pompie jest decydująca. Mieszanki — stara opcja, mało elastyczna. SAP (CSII + CGM) — kolejna ewolucja.
+---
+ID: FARLEK-e2020-1-1554
+NR_LOKALNY: 94
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 14
+TEMAT: Leki przeciwbakteryjne i środki odkażające. Farmakologia infekcji
+PODTEMAT: pozaszpitalne zapalenie płuc - leczenie
+PYTANIE: Do leczenia niepowikłanego pozaszpitalnego zapalenia płuc (CAP) NIE stosujemy:
+A: Biseptol (kotrimoksazol)
+B: Amoksycylina
+C: Klarytromycyna
+D: Doksycyklina
+E: Cefuroksym aksetyl
+POPRAWNA: A
+WYJAŚNIENIE:
+W **niepowikłanym CAP** u ambulatoryjnych pacjentów lekiem I rzutu jest **amoksycylina** (lub amoksycylina/klawulanian), alternatywą — **makrolidy** (klarytromycyna, azytromycyna — wobec patogenów atypowych: *Mycoplasma, Chlamydia, Legionella*), **doksycyklina** (obejmuje też atypowe), **cefuroksym aksetyl**. **Kotrimoksazol (Biseptol)** NIE jest standardem w CAP — wąskie spektrum wobec typowych patogenów (S. pneumoniae — wysoka oporność), nie obejmuje atypowych. Wskazania kotrimoksazolu: ZUM, PCP, nokardioza, stenotrofomonas. W ciężkim CAP — β-laktam + makrolid lub fluorochinolon.
+---
+ID: FARLEK-e2020-1-1555
+NR_LOKALNY: 95
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 19
+TEMAT: Toksykologia
+PODTEMAT: zatrucie metanolem - fomepizol
+PYTANIE: W zatruciu metanolem i glikolem etylenowym jedną substancją w leczeniu jest etanol, a drugą:
+A: Fomepizol
+B: N-acetylocysteina
+C: Flumazenil
+D: Nalokson
+E: Atropina
+POPRAWNA: A
+WYJAŚNIENIE:
+**Metanol** i **glikol etylenowy** są metabolizowane przez **dehydrogenazę alkoholową (ADH)** do toksycznych metabolitów: metanol → **formaldehyd → kwas mrówkowy** (uszkodzenie nerwu wzrokowego, kwasica), glikol → kwas glikolowy → **szczawiany** (kamica, ANN). Leczenie: **blokada ADH**. **Etanol** — kompetycyjny substrat ADH, klasyczny "ubogi człowieka antidotum". **Fomepizol (4-MP)** — **bezpośredni inhibitor ADH**, lek z wyboru, podawany IV. Dodatkowo: hemodializa (usunięcie trucizny i metabolitów), bikarbonat (kwasica), **kwas folinowy** w zatruciu metanolem, **tiamina + pirydoksyna** w glikolu.
+---
+ID: FARLEK-e2020-1-1556
+NR_LOKALNY: 96
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 1
+TEMAT: Farmakodynamika, farmakokinetyka i interakcje leków
+PODTEMAT: dostępność biologiczna
+PYTANIE: Dostępność biologiczna (F) to:
+A: Ilość i szybkość, z jaką terapeutycznie aktywna składowa zostaje uwolniona z postaci leku, wchłonięta i ostatecznie może osiągnąć miejsce działania
+B: Stężenie leku w surowicy po dożylnym podaniu
+C: Stosunek dawki niezmienionej do dawki całkowitej w moczu
+D: Czas, po którym lek osiąga maksymalne stężenie (Tmax)
+E: Objętość dystrybucji leku w ustroju
+POPRAWNA: A
+WYJAŚNIENIE:
+**Dostępność biologiczna (F, bioavailability)** — frakcja podanej dawki leku, która **w postaci niezmienionej dociera do krążenia ogólnego**. Dla leku podanego **i.v. F = 100%** (definicyjnie). Dla leku doustnego F = AUC_po / AUC_iv × (dawka_iv / dawka_po). Wpływ: wchłanianie z GI, **efekt pierwszego przejścia** przez wątrobę (CYP3A4, glukuronidacja). Leki o niskiej F: morfina (~30%), nitrogliceryna (~1% p.o. — stąd s.l./i.v.), propranolol. Leki o wysokiej F: digoksyna, fenytoina. Pojęcie kluczowe dla projektowania dawek i porównywania postaci leku (bioekwiwalencja generyków).
+---
+ID: FARLEK-e2020-1-1557
+NR_LOKALNY: 97
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: inhibitor COX - ASA
+PYTANIE: Inhibitorem cyklooksygenazy (COX) jest:
+A: Kwas acetylosalicylowy
+B: Morfina
+C: Paracetamol w typowych dawkach działa wyłącznie ośrodkowo
+D: Klopidogrel
+E: Heparyna
+POPRAWNA: A
+WYJAŚNIENIE:
+**Kwas acetylosalicylowy (ASA)** to **nieodwracalny inhibitor COX-1 i COX-2** (acetylacja seryny w miejscu aktywnym). Inne klasyczne **NLPZ** to odwracalne inhibitory COX: nieselektywne (ibuprofen, naproksen, diklofenak, indometacyna) i selektywne **COX-2** (koksyby — celekoksyb, etorykoksyb). **Paracetamol** — słaby inhibitor COX, działa głównie ośrodkowo (COX-3?), brak działania p-zapalnego i przeciwpłytkowego. **Klopidogrel** — bloker P2Y12 (płytkowy). **Heparyna** — przeciwkrzepliwa przez AT. **Morfina** — μ-opioid. ASA w małych dawkach (75-150 mg) — przeciwpłytkowo, w wyższych — p-bólowo i p-zapalnie.
+---
+ID: FARLEK-e2020-1-1558
+NR_LOKALNY: 98
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 3
+TEMAT: NLPZ, leczenie RZS i dny moczanowej. Opioidowe leki przeciwbólowe
+PODTEMAT: interakcja ibuprofen-ASA
+PYTANIE: Co inhibuje (znosi) działanie przeciwpłytkowe ASA?
+A: Ibuprofen
+B: Paracetamol
+C: Celekoksyb
+D: Diklofenak
+E: B i C
+POPRAWNA: A
+WYJAŚNIENIE:
+**Ibuprofen** (i inne klasyczne NLPZ z dużym powinowactwem do COX-1) **odwracalnie zajmuje miejsce aktywne COX-1** w płytkach — to **blokuje dostęp ASA do seryny**, której acetylacja jest konieczna dla nieodwracalnej inhibicji. Ponieważ ASA ma krótki t½ (~15 min), a NLPZ utrzymuje się w płytkach dłużej — efekt **kardioprotekcyjny ASA znika**. FDA: ibuprofen należy przyjmować **min. 30 min PO ASA** lub **8 h PRZED ASA**. **Paracetamol** i selektywne COX-2 (celekoksyb) — minimalny wpływ na COX-1 płytkową, nie zakłócają ASA. Diklofenak — mniej istotny efekt niż ibuprofen.
+---
+ID: FARLEK-e2020-1-1559
+NR_LOKALNY: 99
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 15
+TEMAT: Leki przeciwwirusowe, przeciwgrzybiczne i przeciwpasożytnicze. Medycyna podróży
+PODTEMAT: echinokandyny - mechanizm
+PYTANIE: Syntezę β-(1,3)-D-glukanu hamuje:
+A: Anidulafungina
+B: Flukonazol
+C: Amfoterycyna B
+D: Terbinafina
+E: Gryzeofulwina
+POPRAWNA: A
+WYJAŚNIENIE:
+**Echinokandyny** (**anidulafungina, kaspofungina, mikafungina**) hamują **β-(1,3)-D-glukan syntazę** — enzym syntezy kluczowego składnika **ściany komórkowej grzybów** (drożdżakopodobnych, *Aspergillus*). Selektywne wobec grzybów (człowiek nie posiada glukanów), bezpieczne, niewielka liczba interakcji. Stosowane w inwazyjnej kandydozie, kandydemii, aspergilozie opornej. **Azole** (flukonazol, itrakonazol, worykonazol) — inhibitory 14α-demetylazy (synteza ergosterolu). **Amfoterycyna B** — wiąże ergosterol → pory błonowe. **Terbinafina** — inhibitor skwalen-epoksydazy. **Gryzeofulwina** — zakłóca mikrotubule (mitoza).
+---
+ID: FARLEK-e2020-1-1560
+NR_LOKALNY: 100
+BATCH: e2020-1
+KIERUNEK: LEK
+TEMAT_NR: 6
+TEMAT: Leki moczopędne. Układ krążenia cz. I - nadciśnienie tętnicze i płucne
+PODTEMAT: nadciśnienie płucne - sildenafil
+PYTANIE: W nadciśnieniu płucnym stosuje się:
+A: Flumazenil
+B: Sildenafil
+C: Amlodypina
+D: Kaptopril
+E: Klonidyna
+POPRAWNA: B
+WYJAŚNIENIE:
+**Tętnicze nadciśnienie płucne (PAH)** — leki działające selektywnie na krążenie płucne. Klasy: **inhibitory PDE-5** (**sildenafil, tadalafil**) — wzrost cGMP → rozszerzenie naczyń płucnych; **antagoniści receptora endoteliny** (bosentan, ambrisentan, macitentan); **analogii prostacykliny** (epoprostenol, iloprost, treprostinil); **stymulatory cyklazy guanylanowej** (riocyguat); **antagoniści kanałów wapniowych** (nifedypina, amlodypina — tylko u pacjentów z dodatnim testem reaktywności naczyniowej, mała grupa). **Kaptopril, klonidyna** — nadciśnienie systemowe, nie płucne. **Flumazenil** — antagonista BZD.
+---

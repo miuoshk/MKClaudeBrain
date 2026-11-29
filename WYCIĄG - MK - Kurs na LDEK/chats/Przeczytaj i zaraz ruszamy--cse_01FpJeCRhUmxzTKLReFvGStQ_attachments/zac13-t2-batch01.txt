@@ -1,0 +1,743 @@
+ID: ZAC13-020
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który z wymienionych aparatów diagnostycznych emituje czerwone światło lasera diodowego o długości fali 655 nm i przedstawia wynik pomiaru jako niemianowaną wartość liczbową od 0 do 99?
+
+A. Aparat QLF
+B. Elektroniczny miernik ECM
+C. Aparat Diagnodent
+D. Urządzenie CarieScan Pro
+E. Aparat wykorzystujący cyfrową radiografię subtrakcyjną
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Diagnodent** wykorzystuje czerwone światło lasera diodowego o długości fali **655 nm**, kierowane na ząb za pomocą sondy dobranej do badanej powierzchni, a wynik pomiaru przedstawiany jest cyfrowo jako niemianowana wartość od 0 do 99, obejmująca zarówno odczyt bieżący, jak i wartość maksymalną. Aparat **QLF** działa na innej zasadzie fluorescencyjnej — wykorzystuje niebieskie światło o długości fali 488 nm, natomiast **ECM** i **CarieScan** opierają się na pomiarze elektrycznym, a nie optycznym, więc żaden z nich nie odpowiada opisanym parametrom.
+
+PROJEKT:
+encja: identyfikacja aparatu Diagnodent na podstawie parametrów technicznych (długość fali światła, sposób prezentacji wyniku)
+dowód: [13.10] "Emitowane przez urządzenie czerwone światło lasera diodowego (655 nm) jest kierowane na ząb za pomocą odpowiedniej dla danej powierzchni sondy."
+A: mutacja=podmiana identyfikowanego aparatu na QLF | kotwica=QLF jest też metodą fluorescencyjną, więc łatwo pomylić oba aparaty | granica=[13.10] QLF wykorzystuje niebieskie światło 488 nm, nie czerwone 655 nm
+B: mutacja=podmiana identyfikowanego aparatu na ECM | kotwica=ECM jest równie znanym urządzeniem diagnostycznym z tego rozdziału | granica=[13.11] ECM wykorzystuje pomiar elektryczny, nie światło lasera
+C: KLUCZ
+D: mutacja=podmiana identyfikowanego aparatu na CarieScan Pro | kotwica=CarieScan Pro jest opisany jako nowoczesne urządzenie diagnostyczne o wysokiej dokładności | granica=[13.11] CarieScan opiera się na pomiarze impedancji elektrycznej, nie na świetle lasera
+E: mutacja=podmiana identyfikowanego aparatu na metodę radiografii subtrakcyjnej | kotwica=obie metody dają wynik w postaci cyfrowej, co brzmi podobnie | granica=[13.11] radiografia subtrakcyjna porównuje piksele dwóch radiogramów, nie emituje światła lasera
+
+---
+ID: ZAC13-021
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Wskaż prawidłowo dobraną parę metoda diagnostyczna – parametr techniczny:
+
+A. ECM – prąd o natężeniu poniżej 0,3 μA i częstotliwości 23,3 Hz
+B. EIS – prąd stały o natężeniu poniżej 0,3 μA
+C. QLF – czerwone światło lasera o długości fali 655 nm
+D. Diagnodent – niebieskie światło o długości fali 488 nm
+E. FOTI – światłowód o średnicy 2 mm i światło o natężeniu ok. 500 luksów, a więc parametry wyraźnie odbiegające od wartości standardowo stosowanych w klasycznej metodzie transiluminacji światłowodowej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Aparat **ECM (Electronic Caries Monitor)** pracuje przy ściśle określonych parametrach prądu — natężeniu poniżej **0,3 μA** i częstotliwości **23,3 Hz**. Metoda **EIS** opiera się na prądzie zmiennym o zmiennej częstotliwości, a nie na prądzie stałym, natomiast długości fal 655 nm i 488 nm są przypisane odpowiednio do **Diagnodentu** i **QLF** — w opcjach C i D wartości te zostały celowo zamienione miejscami. Parametry światłowodu w metodzie **FOTI** (średnica 0,5 mm, ok. 2000 luksów) również nie odpowiadają wartościom podanym w dystraktorze E.
+
+PROJEKT:
+encja: dopasowanie metody diagnostycznej do jej rzeczywistego parametru technicznego (prąd, długość fali światła, parametry światłowodu)
+dowód: [13.11] "wykorzystujący prąd o natężeniu < 0,3 μA i częstotliwości 23,3 Hz"
+A: KLUCZ
+B: mutacja=podmiana EIS na prąd stały o tym samym natężeniu co ECM | kotwica=natężenie 0,3 μA rzeczywiście pojawia się w tym rozdziale, więc brzmi znajomo | granica=[13.11] EIS opiera się na prądzie zmiennym o zmiennej częstotliwości, nie na prądzie stałym, a wartość 0,3 μA dotyczy aparatu ECM
+C: mutacja=zamiana długości fali między QLF a Diagnodentem | kotwica=obie wartości (655 nm, 488 nm) pochodzą z tego samego akapitu, więc łatwo je pomylić | granica=[13.10] 655 nm jest parametrem Diagnodentu, nie QLF
+D: mutacja=zamiana długości fali między Diagnodentem a QLF | kotwica=jak wyżej, odwrotne przypisanie tej samej pary wartości | granica=[13.10] 488 nm jest parametrem QLF, nie Diagnodentu
+E: mutacja=podmiana parametrów FOTI na inne liczby | kotwica=światłowód i luksy to rzeczywiste parametry FOTI, więc konkretne liczby brzmią wiarygodnie | granica=[13.10] FOTI wykorzystuje światłowód o średnicy 0,5 mm i światło ok. 2000 luksów, nie wartości podane w opcji E
+
+---
+ID: ZAC13-022
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Cecha, która błędnie opisuje różnicę między aktywną a zatrzymaną próchnicą korzenia, to stwierdzenie, że:
+
+A. barwa zmiany decyduje o jej aktywności
+
+B. aktywna próchnica korzenia ma szorstką, matową powierzchnię
+
+C. aktywna zmiana cechuje się umiejscowieniem przydziąsłowym
+
+D. zatrzymana próchnica korzenia ma gładką, błyszczącą powierzchnię
+
+E. tekstura aktywnej zmiany bywa skórzasta lub miękka, co odróżnia ją od zmiany zatrzymanej niezależnie od jej umiejscowienia względem brzegu dziąsłowego
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+O aktywności próchnicy korzenia rozstrzygają cechy **teksturalne i lokalizacyjne** powierzchni — szorstkość, matowość, konsystencja skórzasta lub miękka oraz umiejscowienie przydziąsłowe, a nie sama **barwa** zmiany, która może być identyczna w obu stanach. Zmiana zatrzymana ma natomiast **gładką, błyszczącą** powierzchnię. Dlatego przypisywanie barwie roli wyznacznika aktywności jest błędem klinicznym — kolor pomaga opisać zmianę, ale nie rozstrzyga o jej stanie.
+
+PROJEKT:
+encja: cechy różnicujące aktywną i zatrzymaną próchnicę korzenia, w tym błędne przypisanie roli rozstrzygającej barwie zmiany
+dowód: [13.9] "Kolor zmiany nie decyduje o jej aktywności."
+A: KLUCZ
+B: mutacja=brak, stwierdzenie prawdziwe wprost | kotwica=(nie dotyczy — stwierdzenie prawdziwe) | granica=(nie dotyczy)
+C: mutacja=brak, stwierdzenie prawdziwe wprost | kotwica=(nie dotyczy — stwierdzenie prawdziwe) | granica=(nie dotyczy)
+D: mutacja=brak, stwierdzenie prawdziwe wprost | kotwica=(nie dotyczy — stwierdzenie prawdziwe) | granica=(nie dotyczy)
+E: mutacja=brak, stwierdzenie prawdziwe wprost, rozbudowane o kontrast z lokalizacją | kotwica=(nie dotyczy — stwierdzenie prawdziwe) | granica=(nie dotyczy)
+
+---
+ID: ZAC13-023
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż minimalny ubytek substancji mineralnej szkliwa, jaki musi wystąpić, aby zmiana próchnicowa była dostrzegalna na radiogramie:
+
+A. 5–10%, czyli poziom odpowiadający dopiero najwcześniejszej, przedklinicznej fazie demineralizacji podpowierzchniowej niewidocznej żadną inną metodą diagnostyczną
+B. 10–15%
+C. 15–20%
+D. 20–30%
+E. 30–50%
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Zmiana demineralizacyjna staje się widoczna na zdjęciu rentgenowskim dopiero, gdy utrata substancji mineralnych sięgnie co najmniej **20–30%** — dopiero wówczas zwiększona przepuszczalność promieni rentgenowskich daje dostrzegalne zaciemnienie na filmie. Oznacza to, że rzeczywisty zasięg zmiany stwierdzanej radiologicznie jest w praktyce **większy**, niż sugeruje sam obraz, ponieważ wcześniejsze, mniej zaawansowane stadia demineralizacji pozostają radiologicznie nieme.
+
+PROJEKT:
+encja: minimalny procentowy ubytek substancji mineralnej wymagany do radiologicznej widoczności zmiany próchnicowej
+dowód: [13.10] "aby zmiana była dostrzegalna radiologicznie, utrata substancji mineralnych musi wynosić przynajmniej 20–30%"
+A: mutacja=podmiana wartości na znacznie niższy zakres | kotwica=niska wartość brzmi wiarygodnie jako próg „wczesnego wykrycia” | granica=[13.10] przyjęty próg to 20–30%, nie 5–10%
+B: mutacja=podmiana wartości na sąsiedni niższy zakres | kotwica=wartość bliska poprawnej, więc łatwa do pomylenia | granica=[13.10] przyjęty próg to 20–30%, nie 10–15%
+C: mutacja=podmiana wartości na sąsiedni niższy zakres | kotwica=wartość bezpośrednio sąsiadująca z poprawną | granica=[13.10] przyjęty próg to 20–30%, nie 15–20%
+D: KLUCZ
+E: mutacja=podmiana wartości na sąsiedni wyższy zakres | kotwica=wartość bezpośrednio sąsiadująca z poprawną od góry | granica=[13.10] przyjęty próg to 20–30%, nie 30–50%
+
+---
+ID: ZAC13-024
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych ciągów poprawnie opisuje kolejność weryfikacji, czy przejaśnienie widoczne na radiogramie w okolicy szyjkowej zęba jest artefaktem pasma Macha, czy rzeczywistą zmianą próchnicową?
+
+1) zauważenie przejaśnienia przy połączeniu szkliwno-zębinowym
+2) zakrycie szkliwa, np. palcem
+3) ocena, czy przepuszczalność zniknęła, czy się utrzymała
+4) rozpoznanie: zniknięcie oznacza pasmo Macha, utrzymanie się — zmianę próchnicową
+
+A. 2 → 1 → 3 → 4
+B. 1 → 3 → 2 → 4
+C. 3 → 2 → 1 → 4
+D. 2 → 3 → 1 → 4, ponieważ zakrycie szkliwa powinno zgodnie z procedurą różnicowania poprzedzać samo zauważenie przejaśnienia, aby wyeliminować błąd obserwatora już na etapie wstępnej oceny radiogramu
+E. 1 → 2 → 3 → 4
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Różnicowanie pasma Macha od rzeczywistej zmiany próchnicowej zaczyna się od **zauważenia przejaśnienia** na radiogramie, po czym zakrywa się szkliwo (np. palcem) i obserwuje, czy złudzenie **zniknie** — co świadczy o artefakcie — czy się **utrzyma**, co wskazuje na prawdziwą zmianę. Kolejność jest logiczna i nieodwracalna: nie można ocenić zaniku przepuszczalności (krok 3), zanim się jej nie zasłoni (krok 2), a zasłonięcia nie da się wykonać, zanim przejaśnienia się w ogóle nie zauważy (krok 1).
+
+PROJEKT:
+encja: kolejność postępowania różnicującego artefakt pasma Macha od rzeczywistej zmiany próchnicowej na radiogramie
+dowód: [13.10] "Jeśli po zakryciu szkliwa (np. za pomocą palca) ta przepuszczalność zniknie, znaczy to, że jest wywołana efektem pasma Macha, a gdy pozostanie – że jej przyczyną jest zmiana próchnicowa."
+A: mutacja=przestawienie kroku 2 przed 1 | kotwica=brzmi jak logiczna, uporządkowana sekwencja czterech kroków | granica=[13.10] zakrycie szkliwa jest reakcją na zauważone przejaśnienie, więc musi je poprzedzać zauważenie, nie odwrotnie
+B: mutacja=przestawienie kroku 3 przed 2 | kotwica=ocena i zakrycie brzmią jak czynności bliskie sobie w czasie | granica=[13.10] ocenić zanik przepuszczalności można dopiero po zakryciu szkliwa, nie przed nim
+C: mutacja=rozpoczęcie od kroku 3 | kotwica=brzmi jak wersja zaczynająca się od razu od oceny wyniku | granica=[13.10] ocena (krok 3) wymaga wcześniejszego zakrycia szkliwa (krok 2) i zauważenia przejaśnienia (krok 1)
+D: mutacja=przestawienie kroku 2 przed 3 z dodanym uzasadnieniem odwracającym logikę procedury | kotwica=dodane uzasadnienie brzmi na pierwszy rzut oka fachowo i metodycznie | granica=[13.10] zakrycie szkliwa jest reakcją na zauważone przejaśnienie, nie krokiem poprzedzającym jego zauważenie
+E: KLUCZ
+
+---
+ID: ZAC13-025
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: łatwe
+
+PYTANIE:
+W jakiej dekadzie XX wieku podjęto pierwsze próby wykorzystania pomiarów elektrycznych w diagnostyce próchnicy, korzystając wówczas z prądu stałego, który powodował artefakty polaryzacyjne?
+
+A. lata 30.
+B. lata 40.
+C. lata 60.
+D. lata 70.
+E. lata 50.
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Pierwsze próby zastosowania pomiarów **elektrycznych** w diagnostyce próchnicy sięgają **lat 50. XX wieku**, jednak stosowany wówczas prąd stały powodował powstawanie **artefaktów polaryzacyjnych**, co uniemożliwiało wykorzystanie wyników w praktyce klinicznej. Dopiero zastosowanie prądu **zmiennego** przyniosło wiarygodne rezultaty, a w latach 80. powstały pierwsze urządzenia oparte na stałym przedziale częstotliwości, z których wywodzi się późniejszy aparat ECM.
+
+PROJEKT:
+encja: dekada, w której podjęto pierwsze próby elektrycznej diagnostyki próchnicy prądem stałym
+dowód: [13.11] "Pierwsze próby wykorzystania pomiarów elektrycznych w diagnostyce próchnicy datują się na lata 50. XX wieku."
+A: mutacja=podmiana dekady na wcześniejszą | kotwica=brzmi jak wiarygodna, wczesna dekada rozwoju techniki medycznej | granica=[13.11] pierwsze próby datuje się na lata 50., nie lata 30.
+B: mutacja=podmiana dekady na wcześniejszą, bliższą poprawnej | kotwica=dekada bezpośrednio sąsiadująca z poprawną | granica=[13.11] pierwsze próby datuje się na lata 50., nie lata 40.
+C: mutacja=podmiana dekady na późniejszą, bliższą poprawnej | kotwica=dekada bezpośrednio sąsiadująca z poprawną | granica=[13.11] pierwsze próby datuje się na lata 50., nie lata 60.
+D: mutacja=podmiana dekady na późniejszą | kotwica=dekada myląca z okresem powstania urządzeń opartych na stałej częstotliwości (lata 80.) | granica=[13.11] pierwsze próby datuje się na lata 50., a nie na lata 70.
+E: KLUCZ
+
+---
+ID: ZAC13-026
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Do gabinetu zgłasza się ciężarna pacjentka ze stłoczeniem zębów przednich w szczęce. Lekarz chce ocenić powierzchnie styczne pod kątem wczesnej próchnicy, chce uniknąć promieniowania rentgenowskiego, a jednocześnie zdjęcia skrzydłowo-zgryzowe u tej pacjentki dawałyby obraz zachodzących na siebie koron zębów stłoczonych. Którą metodę powinien zastosować?
+
+A. Zdjęcie skrzydłowo-zgryzowe wykonane techniką kąta prostego
+B. Elektroniczny pomiar oporności (ECM)
+C. Metodę transiluminacji światłowodowej (FOTI)
+D. Cyfrową radiografię subtrakcyjną
+E. Separator ortodontyczny z oceną wzrokową wycisku po kilku dniach
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Metoda **FOTI** (transiluminacja światłowodowa) ma szczególne zastosowanie właśnie przy **stłoczeniach zębów**, ponieważ zdjęcia skrzydłowo-zgryzowe dają w takich przypadkach obraz zachodzących na siebie koron, oraz u **kobiet w ciąży**, gdzie zależy nam na uniknięciu promieniowania rentgenowskiego. Pozostałe metody albo nadal wykorzystują promieniowanie (A, D), albo nie są dedykowane ocenie powierzchni stycznych w tym kontekście klinicznym (B), albo są znacznie wolniejsze i mniej praktyczne niż transiluminacja (E).
+
+PROJEKT:
+encja: dobór metody diagnostycznej powierzchni stycznych u pacjentki w ciąży ze stłoczeniem zębów przednich, z wykluczeniem promieniowania rentgenowskiego
+dowód: [13.12] "Ma szczególne zastosowanie przy stłoczeniach zębów, gdyż zdjęcia skrzydłowo-zgryzowe dają obraz zachodzących na siebie koron zębów, oraz u kobiet w ciąży."
+A: mutacja=podmiana metody na inny wariant radiogramu | kotwica=technika kąta prostego brzmi jak metoda precyzyjniejsza od standardowego zdjęcia | granica=[13.12] każde zdjęcie rentgenowskie wiąże się z promieniowaniem, którego u ciężarnej należy unikać
+B: mutacja=podmiana metody na pomiar elektryczny | kotwica=ECM jest metodą nieinwazyjną, więc brzmi jak rozsądna alternatywa | granica=[13.11] ECM nie jest dedykowany ocenie powierzchni stycznych ani sytuacjom ze stłoczeniem zębów
+C: KLUCZ
+D: mutacja=podmiana metody na radiografię subtrakcyjną | kotwica=metoda cyfrowa brzmi nowocześnie i bezpiecznie | granica=[13.11] radiografia subtrakcyjna nadal wykorzystuje promieniowanie rentgenowskie
+E: mutacja=podmiana metody na separator ortodontyczny | kotwica=separacja zębów jest realną metodą oceny powierzchni stycznych opisaną w tym rozdziale | granica=[13.12] separacja wymaga kilku dni oczekiwania, co nie odpowiada potrzebie szybkiej oceny bez promieniowania
+
+---
+ID: ZAC13-027
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących aktywności próchnicy w koronie (kody CARS) oraz próchnicy korzenia:
+
+1) Zmiany próchnicowe w koronie z kodami 1, 2 lub 3 są uznawane za aktywne, gdy szkliwo jest nieprzezierne, białawe/żółtawe, matowe i szorstkie, a zmiana znajduje się w miejscu zalegania płytki.
+2) Zmiana z kodem 4 jest na ogół zawsze aktywna.
+3) Aktywna próchnica korzenia cechuje się szorstką, matową powierzchnią o teksturze skórzastej lub miękkiej i umiejscowieniem przydziąsłowym.
+4) O aktywności zmiany próchnicowej korzenia nie decyduje jej barwa.
+5) Zatrzymana próchnica korzenia ma matową, szorstką powierzchnię podobną do zmiany aktywnej.
+
+A. 2, 4 i 5
+B. 2, 3, 4 i 5
+C. 3 i 4
+D. 1, 2, 3 i 4
+E. 1, 2, 3 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Aktywność zmiany próchnicowej — czy to w **koronie**, czy w **korzeniu** — rozpoznaje się po zestawie cech wizualnych i teksturalnych: nieprzezierność, matowość i szorstkość szkliwa dla kodów 1–3, niemal stała aktywność kodu 4, a dla korzenia szorstka, skórzasta lub miękka powierzchnia przy dziąśle. Kluczowe jest to, że **barwa** zmiany nie rozstrzyga o jej aktywności, w przeciwieństwie do tekstury i błyszczenia powierzchni. Zmiana zatrzymana ma powierzchnię **gładką i błyszczącą**, a nie matową, dlatego stwierdzenie 5 jest fałszywe.
+
+PROJEKT:
+encja: cechy różnicujące aktywną i nieaktywną (zatrzymaną) próchnicę w koronie (kody CARS) i w korzeniu
+dowód: [13.8] "Zmiany próchnicowe w koronie z kodami 1, 2 lub 3 są aktywne, gdy szkliwo jest nieprzezierne, białawe/żółtawe, z utratą połysku i szorstkie, i gdy zmiany znajdują się w miejscu zalegania płytki."
+prawda: 1, 2, 3, 4
+fałsz: 5 — [13.9] "Natomiast zatrzymana ma gładką, błyszczącą powierzchnię."
+A: mutacja=usunięcie pozycji 1, 3 i dodanie pozycji 5 | kotwica=pozostawione pozycje 2 i 4 same w sobie brzmią wiarygodnie i kompletnie | granica=[13.8] pominięte pozycje 1 i 3 są równie prawdziwe, a dodana pozycja 5 jest fałszywa
+B: mutacja=usunięcie pozycji 1 i dodanie pozycji 5 | kotwica=cztery z pięciu pozycji tworzą pozornie spójny, obszerny zestaw | granica=[13.8] pominięta pozycja 1 jest równie prawdziwa, a dodana pozycja 5 jest fałszywa
+C: mutacja=usunięcie pozycji 1, 2 | kotwica=pozostałe dwie pozycje dotyczą korzenia i brzmią spójnie razem | granica=[13.8] pominięte pozycje 1 i 2 są równie prawdziwe wobec źródła
+D: KLUCZ
+E: mutacja=podmiana pozycji 4 na 5 | kotwica=pozycja 5 brzmi wiarygodnie, bo opisuje próchnicę korzenia podobnym językiem co pozycja 3 | granica=[13.9] zatrzymana zmiana ma powierzchnię gładką i błyszczącą, nie matową i szorstką
+
+---
+ID: ZAC13-028
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących interpretacji radiogramów w diagnostyce próchnicy:
+
+1) Przejaśnienie przyszyjkowe jest zawsze objawem rzeczywistej próchnicy korzenia i nie ustępuje przy zmianie kąta ekspozycji zdjęcia.
+2) Pasmo Macha jest złudzeniem optycznym powstającym na granicy tkanek o różnej gęstości, np. szkliwa i zębiny, mogącym imitować próchnicę.
+3) Radiografia cyfrowa zwiększa dawkę napromieniowania pacjenta w porównaniu z klasycznym zdjęciem RTG.
+4) W systemach radiografii cyfrowej, takich jak Digora czy Denoptix, tradycyjny film zastępuje się fotoczułymi płytkami fosforowymi lub przyrządami ze sprzężeniem ładunkowym.
+5) Aby zmiana próchnicowa była dostrzegalna radiologicznie, utrata substancji mineralnych musi wynosić co najmniej 20–30%.
+
+A. 1 i 2
+B. 1, 4 i 5
+C. 2 i 5
+D. 2 i 3
+E. 1, 2, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Interpretację radiogramu komplikują dwa zjawiska: **przejaśnienie przyszyjkowe**, będące artefaktem eliminowanym przez zmianę kąta ekspozycji, oraz **pasmo Macha** — złudzenie optyczne na granicy tkanek o różnej gęstości, które może imitować próchnicę. Do widoczności zmiany radiologicznie potrzeba co najmniej **20–30%** utraty substancji mineralnej. Radiografia cyfrowa nie zwiększa, lecz **zmniejsza** dawkę napromieniowania, dlatego stwierdzenie 3 jest fałszywe, mimo że opis systemów Digora i Denoptix (stwierdzenie 4) jest prawdziwy.
+
+PROJEKT:
+encja: interpretacja artefaktów radiologicznych (pasmo Macha, przejaśnienie przyszyjkowe) oraz cechy radiografii cyfrowej i progu widoczności zmiany
+dowód: [13.10] "Pasmo Macha jest optyczną iluzją dającą wrażenie wzrostu przepuszczalności na promieniowanie przy połączeniu tkanek o różnej gęstości, takich jak szkliwo i zębina."
+prawda: 2, 5
+fałsz: 1 — [13.10] "Wykonanie zdjęcia RTG pod innym kątem eliminuje to zjawisko."; 3 — [13.10] "została zmniejszona dawka napromieniowania i zniknęły błędy wynikające z technicznej obróbki filmu"
+A: mutacja=usunięcie pozycji 5 | kotwica=pozycje 1 i 2 dotyczą tych samych dwóch artefaktów radiologicznych, więc brzmią jak spójna para | granica=[13.10] pozycja 1 jest fałszywa, a pominięta pozycja 5 jest prawdziwa
+B: mutacja=podmiana pozycji 2 na 1, dodanie pozycji 4 | kotwica=pozycje 1, 4 i 5 wszystkie dotyczą techniki radiologicznej, więc brzmią spójnie razem | granica=[13.10] pozycja 1 jest fałszywa, a pozycja 4, choć prawdziwa, nie jest częścią poprawnego zestawu
+C: KLUCZ
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=pozycje 2 i 3 obie dotyczą technicznych aspektów radiografii, więc brzmią spójnie | granica=[13.10] pozycja 3 jest fałszywa — radiografia cyfrowa zmniejsza, nie zwiększa dawkę
+E: mutacja=dodanie pozycji 1 i 4 do prawdziwej pary | kotwica=cztery z pięciu pozycji tworzą pozornie obszerny, wiarygodny zestaw | granica=[13.10] pozycja 1 jest fałszywa, a pozycja 4, choć prawdziwa, nie należy do poprawnego zestawu
+
+---
+ID: ZAC13-029
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących metod FOTI, DI-FOTI, QLF i Diagnodent:
+
+1) Metoda FOTI wykorzystuje światłowód o średnicy 0,5 mm i światło o natężeniu ok. 2000 luksów.
+2) W metodzie DI-FOTI brak jest oceny ilościowej obrazu, dlatego ocena pozostaje subiektywna.
+3) Aparat QLF wykorzystuje czerwone światło lasera diodowego o długości fali 655 nm.
+4) Diagnodent wykrywa zmiany próchnicowe na głębokości do 400 μm.
+5) Wykrycie zmiany próchnicowej metodą DI-FOTI sięga 92% na powierzchni żującej i 80% na powierzchni stycznej, sygnalizowane sygnałem dźwiękowym i wizualnym.
+
+A. 3, 4 i 5
+B. tylko 1
+C. 1 i 5
+D. 2, 3 i 5
+E. 1, 2 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Metoda **FOTI** wykorzystuje cienki światłowód (0,5 mm) i światło o natężeniu ok. 2000 luksów, a jej cyfrowa odmiana **DI-FOTI** nie daje oceny ilościowej, więc pozostaje subiektywna, choć skutecznie sygnalizuje zmianę dźwiękiem i obrazem z czułością 92% na powierzchni żującej i 80% na stycznej. Parametry światła bywają jednak mylone między aparatami fluorescencyjnymi: to **QLF** korzysta z niebieskiego światła 488 nm, a nie czerwonego 655 nm, które jest domeną **Diagnodentu**, natomiast to właśnie QLF, a nie Diagnodent, sięga głębokości 400 μm.
+
+PROJEKT:
+encja: parametry techniczne i skuteczność diagnostyczna metod transiluminacyjnych (FOTI, DI-FOTI) oraz fluorescencyjnych (QLF, Diagnodent)
+dowód: [13.10] "W metodzie FOTI wykorzystuje się światłowód o średnicy 0,5 mm i światło o natężeniu ok. 2000 luksów."
+prawda: 1, 2, 5
+fałsz: 3 — [13.10] "niebieskie światło o długości fali 488 nm"; 4 — [13.10] "Wykrywa się początkowe zmiany próchnicowe (o głębokości do 400 μm)"
+A: mutacja=usunięcie pozycji 1, 2, dodanie pozycji 3, 4 | kotwica=pozycje 3, 4 i 5 wszystkie dotyczą aparatów fluorescencyjnych, więc brzmią spójnie razem | granica=[13.10] pozycje 3 i 4 są fałszywe wobec przypisania parametrów innym aparatom
+B: mutacja=usunięcie pozycji 2, 5 | kotwica=pozostawiona pojedyncza pozycja o parametrach FOTI brzmi jak bezpiecznie ograniczony wybór | granica=[13.10] pominięte pozycje 2 i 5 są równie prawdziwe wobec źródła
+C: mutacja=usunięcie pozycji 2 | kotwica=pozycje 1 i 5 obie dotyczą skuteczności metody FOTI/DI-FOTI, więc brzmią spójnie | granica=[13.10] pominięta pozycja 2 jest równie prawdziwa wobec źródła
+D: mutacja=usunięcie pozycji 1, dodanie pozycji 3 | kotwica=pozycja 3 brzmi wiarygodnie, bo dotyczy realnego parametru technicznego, tylko przypisanego złemu aparatowi | granica=[13.10] pozycja 3 jest fałszywa, a pominięta pozycja 1 jest prawdziwa
+E: KLUCZ
+
+---
+ID: ZAC13-030
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Dlaczego zastosowanie prądu stałego w pierwszych próbach elektrycznej diagnostyki próchnicy nie znalazło zastosowania w praktyce klinicznej?
+
+A. Ponieważ prąd stały powodował powstawanie artefaktów polaryzacyjnych
+B. Ponieważ prąd stały nie przenikał przez zmineralizowane szkliwo
+C. Ponieważ prąd stały wymagał zastosowania częstotliwości powyżej 100 Hz, niedostępnej ówcześnie technicznie
+D. Ponieważ prąd stały uszkadzał elektrody pomiarowe już po pojedynczym badaniu
+E. Ponieważ prąd stały dawał wynik identyczny niezależnie od stopnia demineralizacji szkliwa
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wczesne próby elektrycznej diagnostyki próchnicy wykorzystywały **prąd stały**, który powodował powstawanie **artefaktów polaryzacyjnych**, uniemożliwiając wiarygodne wykorzystanie wyników w praktyce klinicznej. Dopiero zastosowanie **prądu zmiennego** dało dobre rezultaty, co doprowadziło w latach 80. do powstania pierwszych urządzeń o stałej częstotliwości, a następnie aparatu ECM. Problem leżał więc w samej naturze zastosowanego prądu, nie w rzekomym braku przenikania przez szkliwo czy w niedostępności odpowiedniej częstotliwości.
+
+PROJEKT:
+encja: przyczyna nieprzydatności klinicznej prądu stałego w pierwszych elektrycznych próbach diagnostyki próchnicy
+dowód: [13.11] "Stosowany w nich prąd stały powodował powstanie artefaktów polaryzacyjnych i uniemożliwiał wykorzystanie wyników w praktyce klinicznej."
+A: KLUCZ
+B: mutacja=podmiana przyczyny na brak przenikania przez szkliwo | kotwica=szkliwo jako dobry izolator elektryczny brzmi jak wiarygodne uzasadnienie problemów pomiarowych | granica=[13.11] rzeczywistą przyczyną były artefakty polaryzacyjne, nie brak przenikania prądu
+C: mutacja=podmiana przyczyny na wymóg wysokiej częstotliwości | kotwica=konkretna liczba (100 Hz) brzmi technicznie wiarygodnie | granica=[13.11] rzeczywistą przyczyną były artefakty polaryzacyjne, nie ograniczenia częstotliwości
+D: mutacja=podmiana przyczyny na uszkodzenie elektrod | kotwica=uszkodzenie sprzętu brzmi jak praktyczny, łatwo wyobrażalny problem techniczny | granica=[13.11] źródło opisuje artefakty polaryzacyjne, nie uszkodzenia elektrod
+E: mutacja=podmiana przyczyny na brak czułości pomiaru | kotwica=brak różnicowania wyniku brzmi jak typowy problem wczesnych urządzeń diagnostycznych | granica=[13.11] rzeczywistą przyczyną były artefakty polaryzacyjne, nie brak czułości na demineralizację
+
+---
+ID: ZAC13-031
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż zdanie poprawnie opisujące zależność między demineralizacją szkliwa a jego oporem elektrycznym, wykorzystywaną w elektrycznych metodach diagnostyki próchnicy:
+
+A. Wzrost porowatości szkliwa na skutek demineralizacji powoduje wzrost jego oporu elektrycznego
+B. Wzrost porowatości szkliwa na skutek demineralizacji powoduje zmniejszenie jego oporu elektrycznego
+C. Zmniejszenie porowatości szkliwa na skutek remineralizacji powoduje zmniejszenie jego oporu elektrycznego
+D. Opór elektryczny szkliwa jest niezależny od stopnia jego porowatości
+E. Wzrost oporu elektrycznego szkliwa świadczy o toczącym się procesie demineralizacji
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Szkliwo jest dobrym **izolatorem elektrycznym**, ale w miarę **demineralizacji** rośnie jego porowatość, co prowadzi do **zmniejszenia oporu elektrycznego** — właśnie na tej zależności opierają się aparaty takie jak ECM czy CarieScan. Odwrócenie tej relacji (opcje A, C, E) albo zaprzeczenie jej istnienia (opcja D) prowadzi do wniosków sprzecznych z zasadą działania elektrycznych metod diagnostycznych, bo to spadek, a nie wzrost oporu, jest sygnałem demineralizacji.
+
+PROJEKT:
+encja: kierunek zależności między demineralizacją (porowatością) szkliwa a jego oporem elektrycznym, będący podstawą elektrycznych metod diagnostycznych
+dowód: [13.11] "W następstwie demineralizacji dochodzi do wzrostu porowatości szkliwa i zmniejszenia oporu elektrycznego."
+A: mutacja=odwrócenie kierunku zależności | kotwica=brzmi jak logiczna, uporządkowana zależność przyczynowo-skutkowa | granica=[13.11] demineralizacja zmniejsza, a nie zwiększa opór elektryczny szkliwa
+B: KLUCZ
+C: mutacja=podmiana demineralizacji na remineralizację przy zachowaniu błędnego kierunku | kotwica=remineralizacja jest realnym procesem klinicznym, więc brzmi wiarygodnie w innym kontekście | granica=[13.11] to demineralizacja, a nie remineralizacja, jest procesem opisanym jako zmniejszający opór elektryczny szkliwa
+D: mutacja=zaprzeczenie istnienia zależności | kotwica=brzmi jak ostrożne, sceptyczne stwierdzenie unikające jednoznacznego związku | granica=[13.11] zależność między porowatością a oporem elektrycznym jest podstawą działania elektrycznych metod diagnostycznych
+E: mutacja=odwrócenie kierunku wnioskowania | kotwica=brzmi jak logiczna interpretacja wyniku pomiaru w kontekście diagnostyki | granica=[13.11] to spadek, a nie wzrost oporu elektrycznego świadczy o demineralizacji
+
+---
+ID: ZAC13-032
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: średnie
+
+PYTANIE:
+Wskaż prawidłowo dobraną parę system radiografii cyfrowej – producent:
+
+A. Digora – Soredex
+B. Digora – Gendex
+C. Denoptix – Soredex
+D. Denoptix – Dentsply Sirona
+E. Digora – Kodak, przy czym Kodak był opisywany jako jeden z pierwszych producentów radiografii cyfrowej stosowanej powszechnie w stomatologii zachowawczej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Wśród systemów radiografii cyfrowej wymienia się **Digorę** produkowaną przez firmę **Soredex** oraz **Denoptix** produkowany przez firmę **Gendex** — obie pary są przypisane sobie jednoznacznie i nie powinny być mylone ani zamieniane miejscami. Pozostałe kombinacje (B, C) zamieniają te przypisania, a opcje D i E wprowadzają producentów, którzy w tym kontekście w ogóle nie zostali wymienieni.
+
+PROJEKT:
+encja: prawidłowe przyporządkowanie systemu radiografii cyfrowej do jego producenta
+dowód: [13.10] "takich jak Digora (Soredex) i Denoptix (Gendex)"
+A: KLUCZ
+B: mutacja=zamiana producenta Digory na producenta Denoptix | kotwica=obaj producenci pojawiają się w tym samym zdaniu, więc łatwo ich pomylić | granica=[13.10] Digora jest przypisana firmie Soredex, nie Gendex
+C: mutacja=zamiana producenta Denoptix na producenta Digory | kotwica=jak wyżej, odwrotne przypisanie tej samej pary | granica=[13.10] Denoptix jest przypisany firmie Gendex, nie Soredex
+D: mutacja=podmiana producenta na firmę spoza źródła | kotwica=Dentsply Sirona to realna, znana firma stomatologiczna, więc brzmi wiarygodnie | granica=[13.10] producentem Denoptix jest Gendex, nie Dentsply Sirona
+E: mutacja=podmiana producenta na firmę spoza źródła, z rozbudowanym uzasadnieniem historycznym | kotwica=Kodak kojarzy się powszechnie z fotografią i obrazowaniem, więc brzmi wiarygodnie w kontekście radiografii | granica=[13.10] producentem Digory jest Soredex, nie Kodak
+
+---
+ID: ZAC13-033
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Który z poniższych ciągów poprawnie opisuje kolejność postępowania podczas czasowej separacji zębów materiałem elastomerowym w diagnostyce próchnicy powierzchni stycznej?
+
+1) wstrzyknięcie niewielkiej ilości materiału elastomerowego między zęby
+2) stwardnienie materiału po kilku minutach
+3) usunięcie stwardniałego materiału
+4) obejrzenie wycisku pod kątem nierówności wskazującej na ubytek
+
+A. 1 → 3 → 2 → 4
+B. 2 → 1 → 3 → 4
+C. 1 → 4 → 2 → 3
+D. 1 → 2 → 3 → 4
+E. 3 → 1 → 2 → 4, gdyż przed wstrzyknięciem nowej porcji materiału elastomerowego należy najpierw usunąć poprzednio założony separator ortodontyczny, jeśli był wcześniej zastosowany u tego samego pacjenta
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Czasowa separacja materiałem elastomerowym przebiega w naturalnej, nieodwracalnej kolejności: najpierw **wstrzykuje się** niewielką ilość materiału między zęby, następnie odczekuje się, aż **stwardnieje** (kilka minut), potem się go **usuwa**, a na końcu **ogląda się wycisk** pod kątem nierówności wskazującej na ubytek. Żadnego z tych kroków nie da się wykonać przed poprzednim — nie można usunąć materiału, który jeszcze nie stwardniał, ani ocenić wycisku, którego jeszcze nie usunięto.
+
+PROJEKT:
+encja: kolejność postępowania podczas czasowej separacji zębów materiałem elastomerowym w diagnostyce powierzchni stycznych
+dowód: [13.12] "Po kilku minutach stwardniały materiał usuwa się i ogląda wycisk pod kątem nierówności wskazującej na ubytek."
+A: mutacja=przestawienie kroku 3 przed 2 | kotwica=brzmi jak logiczna, czterokrokowa sekwencja czynności | granica=[13.12] materiał musi najpierw stwardnieć (krok 2), zanim zostanie usunięty (krok 3)
+B: mutacja=przestawienie kroku 2 przed 1 | kotwica=brzmi jak wersja zaczynająca się od etapu oczekiwania | granica=[13.12] materiał musi zostać najpierw wstrzyknięty (krok 1), zanim zacznie twardnieć (krok 2)
+C: mutacja=przestawienie kroku 4 przed 2 i 3 | kotwica=brzmi jak wersja skracająca procedurę o etap oczekiwania | granica=[13.12] wycisk można ocenić (krok 4) dopiero po usunięciu stwardniałego materiału (krok 3)
+D: KLUCZ
+E: mutacja=rozpoczęcie od kroku 3 z dodanym fałszywym uzasadnieniem dotyczącym separatora ortodontycznego | kotwica=dodane uzasadnienie brzmi na pierwszy rzut oka fachowo i proceduralnie | granica=[13.12] procedura opisana w źródle zaczyna się od wstrzyknięcia materiału elastomerowego, nie od usuwania wcześniejszego separatora
+
+---
+ID: ZAC13-034
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących diagnostyki próchnicy na powierzchniach stycznych:
+
+1) Wczesna zmiana próchnicowa na powierzchni stycznej rozwija się przyszyjkowo, w pobliżu punktu stycznego, a dostęp wzrokowy do niej utrudnia sąsiedni ząb.
+2) Wizualnie zmianę na powierzchni stycznej wykrywa się dopiero w późniejszym stadium, gdy doszło już do progresji do zębiny, widoczną jako różowawoszare pole przeświecające przez krawędź brzeżną.
+3) Przed oceną wzrokową powierzchni stycznych zęby należy oczyścić, odizolować od dostępu śliny i osuszyć.
+4) Zastosowanie zdjęć skrzydłowo-zgryzowych pozwala wykryć wszystkie wczesne, podpowierzchniowe zmiany demineralizacyjne na powierzchniach stycznych.
+5) Zastosowanie czasowej separacji zębów przed oceną wzrokową zwiększa dokładność rozpoznania zmiany na powierzchni stycznej.
+
+A. 2, 3, 4 i 5
+B. 1, 2, 3 i 5
+C. 3 i 5
+D. 1, 2, 4 i 5
+E. tylko 1
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Wczesna próchnica powierzchni stycznej rozwija się **przyszyjkowo**, jest trudno dostępna wzrokowo z powodu sąsiedniego zęba i ujawnia się dopiero w zaawansowanym stadium jako **różowawoszare pole** przeświecające przez krawędź brzeżną. Prawidłowa ocena wzrokowa wymaga wcześniejszego **oczyszczenia, izolacji od śliny i osuszenia** zęba, a jej dokładność zwiększa dodatkowo **czasowa separacja zębów**. Zdjęcia skrzydłowo-zgryzowe, mimo swojej użyteczności, mają ograniczenia i **nie wykrywają** wczesnej, podpowierzchniowej demineralizacji, dlatego stwierdzenie 4 jest fałszywe.
+
+PROJEKT:
+encja: charakterystyka wczesnej próchnicy powierzchni stycznej oraz warunki i metody zwiększające dokładność jej rozpoznania
+dowód: [13.12] "Spowodowane jest to rozwijaniem się zmiany przyszyjkowo, tuż przy punkcie stycznym, i utrudnionym dostępem wzrokowym przez sąsiedni ząb."
+prawda: 1, 2, 3, 5
+fałsz: 4 — [13.12] "mają one pewne ograniczenia, np. nie wykryją wczesnej podpowierzchniowej demineralizacji"
+A: mutacja=usunięcie pozycji 1, dodanie pozycji 4 | kotwica=pozycje 2, 3, 4 i 5 wszystkie dotyczą procedury oceny powierzchni stycznej, więc brzmią spójnie razem | granica=[13.12] pominięta pozycja 1 jest prawdziwa, a dodana pozycja 4 jest fałszywa
+B: KLUCZ
+C: mutacja=usunięcie pozycji 1, 2 | kotwica=pozostałe dwie pozycje dotyczą warunków badania i brzmią spójnie razem | granica=[13.12] pominięte pozycje 1 i 2 są równie prawdziwe wobec źródła
+D: mutacja=podmiana pozycji 3 na 4 | kotwica=pozycja 4 brzmi wiarygodnie, bo dotyczy realnej, powszechnie stosowanej metody obrazowej | granica=[13.12] zdjęcia skrzydłowo-zgryzowe nie wykrywają wczesnej podpowierzchniowej demineralizacji, więc pozycja 4 jest fałszywa
+E: mutacja=usunięcie pozycji 2, 3, 5 | kotwica=pozostawiona pojedyncza pozycja o mechanizmie rozwoju zmiany brzmi jak bezpiecznie ograniczony wybór | granica=[13.12] pominięte pozycje 2, 3 i 5 są równie prawdziwe wobec źródła
+
+---
+ID: ZAC13-035
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących diagnostyki próchnicy powierzchni żującej:
+
+1) Bruzda, która klinicznie wygląda na wolną od próchnicy, histologicznie może wykazywać różnego stopnia demineralizację.
+2) Zahaczanie zgłębnika w bruździe zawsze świadczy o obecności histologicznej zmiany próchnicowej.
+3) Zdjęcia skrzydłowo-zgryzowe są niedokładne w ocenie zmian próchnicowych powierzchni żującej sięgających do granicy szkliwno-zębinowej.
+4) Aparaty takie jak Diagnodent, QLF, ECM i CarieScan nie nadają się do powtarzania pomiarów na kolejnych wizytach kontrolnych.
+5) Zmiana próchnicowa powierzchni żującej widoczna radiologicznie ma postać ciemnego, rozlanego obszaru umiejscowionego centralnie pod bruzdą.
+
+A. tylko 5
+B. 1, 3 i 5
+C. 1, 2 i 5
+D. 1 i 3
+E. 1, 3 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Bruzda klinicznie oceniana jako zdrowa może **histologicznie** kryć demineralizację, a samo **zahaczanie zgłębnika** nie jest wiarygodnym dowodem próchnicy, bo może wynikać z kształtu bruzdy lub nacisku narzędzia. Zdjęcia skrzydłowo-zgryzowe są **niedokładne** przy zmianach sięgających granicy szkliwno-zębinowej, choć zmiana widoczna radiologicznie ma charakterystyczną postać ciemnego, rozlanego obszaru pod bruzdą. Aparaty takie jak Diagnodent czy CarieScan wręcz **umożliwiają** powtarzanie pomiarów na kolejnych wizytach, więc stwierdzenie 4 jest fałszywe.
+
+PROJEKT:
+encja: ograniczenia klinicznej i radiologicznej oceny próchnicy powierzchni żującej oraz wartość powtarzalnych pomiarów instrumentalnych
+dowód: [13.13] "Bruzda, która wygląda klinicznie na wolną od próchnicy, histologicznie może wykazywać różnego stopnia demineralizację."
+prawda: 1, 3, 5
+fałsz: 2 — [13.13] "Zahaczanie może być spowodowane kształtem bruzdy lub wywieraniem nacisku, a nie próchnicą"; 4 — [13.13] "które dają możliwość powtarzania pomiarów na kolejnych wizytach i ich porównanie"
+A: mutacja=usunięcie pozycji 1, 3 | kotwica=pozostawiona pojedyncza pozycja o obrazie radiologicznym brzmi jak bezpiecznie ograniczony wybór | granica=[13.13] pominięte pozycje 1 i 3 są równie prawdziwe wobec źródła
+B: KLUCZ
+C: mutacja=podmiana pozycji 3 na 2 | kotwica=pozycja 2 brzmi wiarygodnie, bo nawiązuje do tradycyjnej, intuicyjnej roli zgłębnika w diagnostyce | granica=[13.13] zahaczanie zgłębnika nie zawsze świadczy o zmianie, więc pozycja 2 jest fałszywa
+D: mutacja=usunięcie pozycji 5 | kotwica=pozycje 1 i 3 obie dotyczą ograniczeń metod klasycznych, więc brzmią spójnie razem | granica=[13.13] pominięta pozycja 5 jest równie prawdziwa wobec źródła
+E: mutacja=podmiana pozycji 5 na 4 | kotwica=pozycja 4 brzmi wiarygodnie, bo dotyczy realnych aparatów wymienionych w tym samym akapicie | granica=[13.13] aparaty te wręcz umożliwiają powtarzanie pomiarów, więc pozycja 4 jest fałszywa
+
+---
+ID: ZAC13-036
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Lekarz prowadzi obserwację pacjenta z licznymi ogniskami wczesnej demineralizacji na powierzchniach korzeni i chce w trakcie kolejnych wizyt kontrolnych porównywać dwa zdjęcia rentgenowskie wykonane w odstępie czasu, aby ocenić, czy zmiany ulegają progresji czy gojeniu. Którą metodę powinien zastosować?
+
+A. Metodę DI-FOTI
+B. Aparat Diagnodent Pen
+C. Cyfrową radiografię subtrakcyjną
+D. Ultradźwiękowy detektor próchnicy
+E. Elektryczny pomiar impedancji spektroskopowej za pomocą aparatu CarieScan Pro
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+**Cyfrowa radiografia subtrakcyjna** opiera się dokładnie na porównaniu wartości pikseli **dwóch radiogramów** wykonanych w odstępie czasu, co dostarcza informacji o **progresji lub gojeniu** zmiany — to jedyna z wymienionych metod zaprojektowana specyficznie do takiego porównania kolejnych zdjęć rentgenowskich. DI-FOTI, Diagnodent Pen, ultradźwiękowy detektor i CarieScan Pro są użytecznymi metodami monitorowania, ale żadna z nich nie opiera się na subtrakcji pikseli dwóch radiogramów.
+
+PROJEKT:
+encja: dobór metody do porównania dwóch radiogramów wykonanych w odstępie czasu w celu oceny progresji lub gojenia zmiany próchnicowej korzenia
+dowód: [13.11] "Cyfrowa radiografia subtrakcyjna oparta jest na porównaniu wartości pikseli dwóch radiogramów, które wykonane w odstępie czasu dają informacje o progresji lub gojeniu zmiany."
+A: mutacja=podmiana metody na DI-FOTI | kotwica=DI-FOTI też jest metodą obrazową wykorzystującą archiwizację i porównanie obrazów | granica=[13.10] DI-FOTI wykorzystuje transiluminację, nie porównanie pikseli dwóch radiogramów
+B: mutacja=podmiana metody na Diagnodent Pen | kotwica=Diagnodent umożliwia powtarzanie pomiarów, więc brzmi jak metoda monitorująca | granica=[13.10] Diagnodent Pen mierzy fluorescencję, nie porównuje radiogramów
+C: KLUCZ
+D: mutacja=podmiana metody na ultradźwiękowy detektor próchnicy | kotwica=detektor ultradźwiękowy jest realną metodą porównawczą wymienioną w tym samym akapicie | granica=[13.11] detektor ultradźwiękowy nie opiera się na subtrakcji dwóch radiogramów
+E: mutacja=podmiana metody na EIS (CarieScan Pro) | kotwica=CarieScan Pro cechuje się wysoką dokładnością, więc brzmi jak metoda odpowiednia do monitorowania | granica=[13.11] CarieScan Pro opiera się na pomiarze impedancji elektrycznej, nie na porównaniu dwóch radiogramów
+
+---
+ID: ZAC13-037
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Wskaż prawidłową wartość czułości metody impedancji spektroskopowej (EIS) przy użyciu aparatu CarieScan w wykrywaniu początkowych zmian próchnicowych w szkliwie (poziom D1):
+
+A. 81,3%, wartość zbliżona do czułości metod czysto wizualnych stosowanych w rutynowej praktyce klinicznej bez wspomagania instrumentalnego
+B. 85,7%
+C. 88,4%
+D. 90,1%
+E. 91,3%
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+Aparaty z rodziny **CarieScan**, wykorzystujące metodę impedancji spektroskopowej (**EIS**), cechują się wysoką dokładnością wykrywania początkowych zmian próchnicowych — dla szkliwa na poziomie D1 czułość wynosi **91,3%**, a swoistość 93,4%. Wartości sąsiednie, wyraźnie niższe, mogłyby sugerować metodę mniej dokładną, co nie odpowiada rzeczywistym parametrom tego urządzenia opisanym w rozdziale.
+
+PROJEKT:
+encja: dokładna wartość czułości metody EIS (CarieScan) dla początkowych zmian szkliwnych na poziomie D1
+dowód: [13.11] "w szkliwie na poziomie D1 czułość wynosi 91,3%, a specyficzność – 93,4%"
+A: mutacja=podmiana wartości na znacznie niższą, z dodanym fałszywym porównaniem do metody wizualnej | kotwica=dodane porównanie do metody wizualnej brzmi na pierwszy rzut oka fachowo | granica=[13.11] rzeczywista czułość CarieScan na poziomie D1 wynosi 91,3%, nie 81,3%, a metody wizualne mają znacznie niższą czułość niż 81,3%
+B: mutacja=podmiana wartości na sąsiednią niższą | kotwica=wartość zbliżona liczbowo do poprawnej, więc łatwa do pomylenia | granica=[13.11] rzeczywista czułość wynosi 91,3%, nie 85,7%
+C: mutacja=podmiana wartości na sąsiednią niższą | kotwica=wartość bezpośrednio sąsiadująca z poprawną | granica=[13.11] rzeczywista czułość wynosi 91,3%, nie 88,4%
+D: mutacja=podmiana wartości na sąsiednią niższą | kotwica=wartość najbliższa poprawnej, więc najtrudniejsza do odróżnienia | granica=[13.11] rzeczywista czułość wynosi 91,3%, nie 90,1%
+E: KLUCZ
+
+---
+ID: ZAC13-038
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących pomiarów elektrycznych w diagnostyce próchnicy:
+
+1) Metoda ECM wykorzystuje prąd stały o natężeniu poniżej 0,3 μA.
+2) Metodą ECM można wykonać pomiar miejsca za pomocą sondy punktowej w bruździe lub pomiar powierzchni poprzez jej skanowanie.
+3) Metoda EIS opiera się na prądzie stałym o zmiennym natężeniu.
+4) Ultradźwiękowy detektor próchnicy cechuje się większą swoistością, ale mniejszą czułością niż zdjęcie RTG.
+5) Za pomocą urządzeń elektrycznych można rozpoznać w szkliwie próchnicę początkową oraz sięgającą do granicy szkliwno-zębinowej, odróżniając ją od zmiany obejmującej zewnętrzną część zębiny.
+
+A. 1 i 2
+B. 1, 4 i 5
+C. 2 i 5
+D. 2 i 3
+E. 1, 2, 4 i 5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Aparat **ECM** umożliwia dwa rodzaje pomiaru — punktowy (sondą w bruździe) i powierzchniowy (przez skanowanie) — i pozwala rozpoznać w szkliwie próchnicę początkową oraz sięgającą do granicy szkliwno-zębinowej. ECM pracuje jednak na prądzie **zmiennym**, nie stałym, a metoda **EIS** opiera się na prądzie zmiennym o **zmiennej częstotliwości**, nie na prądzie stałym. Ultradźwiękowy detektor próchnicy ma odwrotny profil, niż sugeruje stwierdzenie 4 — cechuje się większą **czułością**, ale mniejszą **swoistością** niż zdjęcie RTG.
+
+PROJEKT:
+encja: parametry techniczne i możliwości diagnostyczne metod elektrycznych (ECM, EIS) oraz profil czułości/swoistości ultradźwiękowego detektora próchnicy
+dowód: [13.11] "Wykonuje się dwa rodzaje pomiarów – miejsca (stosuje się sondę – elektrodę punktowo w bruździe) i powierzchni (przez jej skanowanie)."
+prawda: 2, 5
+fałsz: 1 — [13.11] "Dobre rezultaty uzyskano dopiero przy zastosowaniu prądu zmiennego"; 3 — [13.11] "metoda impedancji spektroskopowej wykorzystująca prąd zmienny o zmiennej częstotliwości"; 4 — [13.11] "cechuje się większą czułością, ale mniejszą specyficznością wykrywania zmian próchnicowych niż zdjęcie RTG"
+A: mutacja=usunięcie pozycji 5 | kotwica=pozycje 1 i 2 dotyczą tego samego aparatu ECM, więc brzmią jak spójna para | granica=[13.11] pozycja 1 jest fałszywa — ECM opiera się na prądzie zmiennym, nie stałym
+B: mutacja=podmiana pozycji 2 na 1, dodanie pozycji 4 | kotwica=pozycje 1, 4 i 5 wszystkie dotyczą parametrów i skuteczności metod elektrycznych, więc brzmią spójnie | granica=[13.11] pozycje 1 i 4 są fałszywe wobec rzeczywistych parametrów opisanych w źródle
+C: KLUCZ
+D: mutacja=podmiana pozycji 5 na 3 | kotwica=pozycje 2 i 3 obie dotyczą technicznych aspektów metod elektrycznych, więc brzmią spójnie | granica=[13.11] pozycja 3 jest fałszywa — EIS opiera się na prądzie zmiennym, nie stałym
+E: mutacja=dodanie pozycji 1 i 4 do prawdziwej pary | kotwica=cztery z pięciu pozycji tworzą pozornie obszerny, wiarygodny zestaw | granica=[13.11] pozycje 1 i 4 są fałszywe wobec rzeczywistych parametrów opisanych w źródle
+
+---
+ID: ZAC13-039
+TEMAT: ZAC-13
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Podczas badania powierzchni żującej zęba trzonowego lekarz zauważa, że zgłębnik „zahacza” w bruździe. Pacjent nie zgłasza dolegliwości, a badanie wzrokowe po oczyszczeniu bruzdy nie wykazuje przebarwienia ani ubytku tkanki. Jak należy zinterpretować to zahaczanie zgłębnika?
+
+A. Jako jednoznaczny dowód obecności próchnicy zębiny pod bruzdą, wymagający natychmiastowego opracowania ubytku
+B. Jako objaw, który nie musi świadczyć o próchnicy, ponieważ może wynikać z kształtu bruzdy lub nacisku zgłębnika
+C. Jako wskazanie do wykonania zdjęcia skrzydłowo-zgryzowego w trybie pilnym, bez dalszej oceny wzrokowej
+D. Jako dowód na to, że próchnica na pewno już objęła zębinę, niezależnie od wyniku badania wzrokowego
+E. Jako sygnał do natychmiastowego zastosowania ostrego zgłębnika z większym naciskiem w celu potwierdzenia rozpoznania, co zgodnie z klasycznymi zaleceniami diagnostycznymi miało dawniej ułatwiać różnicowanie zmian aktywnych od nieaktywnych
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Samo **zahaczanie zgłębnika** w bruździe nie jest wiarygodnym dowodem próchnicy — może wynikać z **kształtu bruzdy** lub **nacisku** wywieranego przez badającego, a nie z rzeczywistej zmiany histologicznej. Przy braku przebarwienia i ubytku po oczyszczeniu bruzdy nie ma podstaw do rozpoznania próchnicy zębiny ani do pilnej interwencji. Co więcej, energiczne stosowanie ostrego zgłębnika z naciskiem jest wręcz **szkodliwe** dla wczesnych zmian, więc nie powinno być stosowane jako metoda potwierdzająca.
+
+PROJEKT:
+encja: interpretacja kliniczna zahaczania zgłębnika w bruździe przy braku innych klinicznych oznak próchnicy
+dowód: [13.13] "bruzda, w której „haczy” zgłębnik, może nie mieć zmian histologicznych. Zahaczanie może być spowodowane kształtem bruzdy lub wywieraniem nacisku, a nie próchnicą albo uszkodzeniem powierzchni początkowej zmiany w trakcie zgłębnikowania."
+A: mutacja=nadinterpretacja objawu jako jednoznacznego dowodu próchnicy zębiny | kotwica=zahaczanie zgłębnika intuicyjnie kojarzy się z ubytkiem, więc brzmi wiarygodnie jako pewny objaw | granica=[13.13] zahaczanie nie musi świadczyć o zmianie histologicznej
+B: KLUCZ
+C: mutacja=podmiana interpretacji na wskazanie do pilnego zdjęcia rentgenowskiego z pominięciem oceny wzrokowej | kotwica=zdjęcie rentgenowskie brzmi jak rozsądny, obiektywny krok diagnostyczny | granica=[13.13] samo zahaczanie bez innych objawów nie uzasadnia pominięcia dalszej oceny wzrokowej na rzecz natychmiastowego napromieniowania
+D: mutacja=nadinterpretacja objawu jako pewnego dowodu zajęcia zębiny | kotwica=brzmi jak stanowcze, jednoznaczne rozpoznanie kliniczne | granica=[13.13] zahaczanie może być spowodowane kształtem bruzdy lub naciskiem, a nie próchnicą sięgającą zębiny
+E: mutacja=podmiana zalecenia na szkodliwe postępowanie z ostrym zgłębnikiem, z dodanym fałszywym uzasadnieniem historycznym | kotwica=dodane uzasadnienie brzmi na pierwszy rzut oka fachowo i tradycyjnie | granica=[13.4] energiczne stosowanie ostrego zgłębnika z naciskiem jest szkodliwe dla wczesnej zmiany i nie jest zalecane
+
+---
+ID: ZAC13-040
+TEMAT: ZAC-13
+TYP: T-OCEN
+POZIOM: średnie
+
+PYTANIE:
+Który z poniższych opisów poprawnie identyfikuje aparat QLF?
+
+A. Urządzenie wykorzystujące niebieskie światło o długości fali 488 nm emitowane przez ksenonową mikrolampę, dające zieloną fluorescencję zęba i ciemną plamę w miejscu demineralizacji
+B. Urządzenie emitujące czerwone światło lasera diodowego o długości fali 655 nm i przedstawiające wynik jako wartość liczbową od 0 do 99
+C. Urządzenie wykorzystujące światłowód o średnicy 0,5 mm i światło o natężeniu ok. 2000 luksów do oceny transmisji światła przez powierzchnię styczną
+D. Urządzenie mierzące opór elektryczny szkliwa za pomocą prądu o natężeniu poniżej 0,3 μA i częstotliwości 23,3 Hz
+E. Urządzenie porównujące wartości pikseli dwóch radiogramów wykonanych w odstępie czasu w celu oceny progresji lub gojenia zmiany, stosowane zarówno w diagnostyce próchnicy pierwotnej, jak i wtórnej
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Aparat **QLF** wykorzystuje niebieskie światło o długości fali **488 nm**, emitowane przez ksenonową mikrolampę wyładowczą, dając zdrowemu zębowi zieloną fluorescencję, a miejscu demineralizacji — ciemną plamę widoczną w analizie komputerowej obrazu. Pozostałe opisy odpowiadają innym aparatom: **Diagnodentowi** (B), metodzie **FOTI** (C), aparatowi **ECM** (D) oraz **cyfrowej radiografii subtrakcyjnej** (E) — żaden z nich nie wykorzystuje niebieskiego światła i zielonej fluorescencji.
+
+PROJEKT:
+encja: identyfikacja aparatu QLF na podstawie parametrów technicznych (długość fali światła, rodzaj fluorescencji)
+dowód: [13.10] "niebieskie światło o długości fali 488 nm"
+A: KLUCZ
+B: mutacja=podmiana identyfikowanego aparatu na Diagnodent | kotwica=Diagnodent jest też opisany w tym rozdziale jako aparat fluorescencyjny, więc łatwo go pomylić z QLF | granica=[13.10] Diagnodent wykorzystuje czerwone światło lasera 655 nm, nie niebieskie 488 nm
+C: mutacja=podmiana identyfikowanego aparatu na FOTI | kotwica=FOTI też jest metodą świetlną opisaną w tym samym akapicie | granica=[13.10] FOTI wykorzystuje transiluminację światłowodową, nie fluorescencję
+D: mutacja=podmiana identyfikowanego aparatu na ECM | kotwica=ECM jest równie znanym urządzeniem diagnostycznym z tego rozdziału | granica=[13.11] ECM opiera się na pomiarze elektrycznym, nie na świetle fluorescencyjnym
+E: mutacja=podmiana identyfikowanego aparatu na radiografię subtrakcyjną, z rozbudowanym opisem zastosowania | kotwica=rozbudowany opis zastosowania brzmi na pierwszy rzut oka precyzyjnie i fachowo | granica=[13.11] radiografia subtrakcyjna porównuje piksele dwóch radiogramów, nie emituje światła fluorescencyjnego
+
+---
+ID: ZAC13-041
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących radiografii cyfrowej i metod komputerowo wspomaganych w diagnostyce próchnicy:
+
+1) Obraz uzyskany w systemach radiografii cyfrowej nie może być poddany dalszej obróbce, takiej jak obracanie czy rozjaśnianie.
+2) W radiowizjografii obraz z jamy ustnej jest najpierw zapisywany na płytce fosforowej, a dopiero potem przekazywany na ekran monitora.
+3) Metoda radiograficzna wspomagana komputerowo nie pozwala na wizualizację rozmiaru ani progresji zmiany próchnicowej.
+4) Metoda DI-FOTI w porównaniu z badaniem radiologicznym wykazuje ponad dwukrotnie wyższą czułość w wykrywaniu zmian na powierzchniach stycznych i żujących, przy nieco niższej swoistości.
+5) Zdrowa powierzchnia zęba jest bardziej translucentna niż powierzchnia odwapniona, która silniej rozprasza światło.
+
+A. 1,2,4 i 5
+B. 4 i 5
+C. 3,4 i 5
+D. 2 i 5
+E. 1 i 4
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Metoda **DI-FOTI** wykazuje ponad dwukrotnie wyższą czułość niż badanie radiologiczne, przy nieco niższej swoistości, a zdrowa powierzchnia zęba jest bardziej **translucentna** niż powierzchnia odwapniona, która silniej rozprasza światło — te dwa fakty są prawdziwe. Obraz radiografii cyfrowej **może** być przetwarzany (obracany, rozjaśniany, wybarwiany), radiowizjografia przekazuje obraz **bezpośrednio** na ekran monitora bez pośredniej płytki fosforowej, a metoda komputerowo wspomagana **umożliwia** wizualizację rozmiaru i progresji zmiany — dlatego stwierdzenia 1, 2 i 3 są fałszywe.
+
+PROJEKT:
+encja: możliwości przetwarzania obrazu w radiografii cyfrowej, sposób przekazywania obrazu w radiowizjografii oraz porównanie czułości metody DI-FOTI z badaniem radiologicznym
+dowód: [13.10] "W porównaniu z badaniem radiologicznym wykazuje ponad 2-krotnie wyższą czułość w wykrywaniu zmian na powierzchniach stycznych i żujących przy nieco niższej swoistości."
+prawda: 4, 5
+fałsz: 1 — [13.10] "może być przetwarzany (np. obracany, ściemniany, rozjaśniany, wybarwiany, przedstawiany w formie przestrzennej)"; 2 — [13.10] "obraz z jamy ustnej za pomocą specjalnego czujnika jest przekazywany bezpośrednio na ekran monitora"; 3 — [13.10] "pozwala na wizualizację rozmiaru i progresji zmiany"
+A: mutacja=dodanie pozycji 1 i 2 do prawdziwej pary | kotwica=cztery z pięciu pozycji tworzą pozornie obszerny, wiarygodny zestaw dotyczący radiografii cyfrowej | granica=[13.10] pozycje 1 i 2 są fałszywe wobec rzeczywistych możliwości opisanych w źródle
+B: KLUCZ
+C: mutacja=podmiana pozycji 1, 2 na 3, przy zachowaniu prawdziwej pary | kotwica=pozycja 3 brzmi wiarygodnie, bo dotyczy realnej, zaawansowanej metody komputerowej | granica=[13.10] metoda komputerowo wspomagana pozwala na wizualizację rozmiaru i progresji zmiany, więc pozycja 3 jest fałszywa
+D: mutacja=usunięcie pozycji 4, dodanie pozycji 2 | kotwica=pozycja 2 dotyczy realnej techniki radiowizjografii, więc brzmi wiarygodnie w tym kontekście | granica=[13.10] pozycja 2 jest fałszywa, a pominięta pozycja 4 jest prawdziwa
+E: mutacja=usunięcie pozycji 5, dodanie pozycji 1 | kotwica=pozycja 1 dotyczy realnej cechy technicznej radiografii cyfrowej, więc brzmi wiarygodnie | granica=[13.10] pozycja 1 jest fałszywa, a pominięta pozycja 5 jest prawdziwa
+
+---
+ID: ZAC13-042
+TEMAT: ZAC-13
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących kodów ICDAS II próchnicy związanej z wypełnieniami/lakami (CARS) oraz próchnicy korzenia:
+
+1) Kod E w klasyfikacji próchnicy korzenia oznacza powierzchnię korzenia niewykazującą żadnego przebarwienia ani ubytku.
+2) Kod 1 w klasyfikacji CARS próchnicy związanej z wypełnieniami oznacza rozległy ubytek z dostrzegalną wizualnie zębiną.
+3) Kod 2 w klasyfikacji próchnicy korzenia oznacza wyraźnie odgraniczone, przebarwione pole przy połączeniu szkliwno-cementowym z ubytkiem ≥ 0,5 mm.
+4) Radiologiczne zaawansowanie zmian próchnicowych ocenia się według kryteriów wskaźnika radiologicznego opracowanego przez Grondahla i współpracowników w 1977 roku.
+5) Zdjęcia przywierzchołkowe wykonywane techniką kąta prostego są głównym, najczęściej stosowanym narzędziem radiologicznym w diagnostyce próchnicy.
+
+A. 4 i 5
+B. wszystkie wymienione
+C. 1 i 3
+D. 3 i 4
+E. 2,3 i 4
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+Kod **2** w klasyfikacji próchnicy korzenia oznacza wyraźnie odgraniczone, przebarwione pole przy połączeniu szkliwno-cementowym z ubytkiem co najmniej 0,5 mm, a radiologiczne zaawansowanie zmian ocenia się według kryteriów wskaźnika opracowanego przez **Grondahla i współpracowników w 1977 roku** — oba stwierdzenia są prawdziwe. Kod **E** oznacza natomiast powierzchnię **wykluczoną** z badania z powodu kamienia nazębnego, a nie brak zmian, kod **1** w skali CARS to dopiero pierwsza, najwcześniejsza zmiana w szkliwie, nie rozległy ubytek, a głównym narzędziem radiologicznym są zdjęcia **skrzydłowo-zgryzowe**, nie przywierzchołkowe.
+
+PROJEKT:
+encja: prawidłowe znaczenie kodów granicznych ICDAS II (kod E i kod 2 dla korzenia, kod 1 dla CARS) oraz fakty dotyczące wskaźnika radiologicznego i podstawowego narzędzia radiologicznego
+dowód: [13.9] "Kod 2 – wyraźnie odgraniczone pole na powierzchni korzenia lub przy połączeniu szkliwno-cementowym (CEJ), które jest przebarwione na kolor jasno- lub ciemnobrązowy albo czarny z ubytkiem ≥ 0,5 mm."
+prawda: 3, 4
+fałsz: 1 — [13.9] "Kod E – powierzchnia wykluczona z badania; gdy nie można jej ocenić bezpośrednio z powodu obecności kamienia nazębnego"; 2 — [13.8] "Kod 1 – pierwsza dostrzegalna wizualnie zmiana w szkliwie:"; 5 — [13.10] "rzadziej zdjęcia przywierzchołkowe wykonywane techniką kąta prostego"
+A: mutacja=usunięcie pozycji 3, dodanie pozycji 5 | kotwica=pozycje 4 i 5 obie dotyczą metod radiologicznych, więc brzmią spójnie razem | granica=[13.10] główną, częściej stosowaną metodą są zdjęcia skrzydłowo-zgryzowe, nie przywierzchołkowe, więc pozycja 5 jest fałszywa
+B: mutacja=uznanie wszystkich pięciu pozycji za prawdziwe | kotwica=pełny zestaw brzmi jak bezpieczny, kompletny wybór obejmujący wszystkie kody | granica=[13.9] pozycje 1 i 2 błędnie przypisują znaczenie kodom E i 1, a pozycja 5 błędnie wskazuje główne narzędzie radiologiczne
+C: mutacja=podmiana pozycji 4 na 1 | kotwica=pozycja 1 dotyczy realnego kodu ICDAS II, więc brzmi wiarygodnie, mimo błędnego opisu | granica=[13.9] kod E oznacza powierzchnię wykluczoną z badania, nie powierzchnię bez zmian, więc pozycja 1 jest fałszywa
+D: KLUCZ
+E: mutacja=dodanie pozycji 2 do prawdziwej pary | kotwica=pozycja 2 dotyczy realnego kodu CARS, więc brzmi wiarygodnie, mimo błędnego opisu | granica=[13.8] kod 1 w skali CARS oznacza pierwszą, najwcześniejszą zmianę w szkliwie, nie rozległy ubytek, więc pozycja 2 jest fałszywa

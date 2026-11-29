@@ -1,0 +1,18 @@
+P = [
+("Uważa się, że jego zahamowanie, np. bortezomibem, wydłuża czas działania swoistych białek antyapoptotycznych (tak w źródle; przy samym bortezomibie Olszanecki opisuje nasilenie apoptozy, s. 564) (s. 530).",
+ "Zahamowanie proteasomu bortezomibem nasila apoptozę komórki nowotworowej (s. 530, 564)."),
+("> W rozdziałach o lekach przeciwnowotworowych Olszanecki nie wymienia łuszczycy wśród wskazań metotreksatu. Opisuje go w rozdziale o lekach dermatologicznych (rozdz. 46, strona 681) jako doustny lek cytostatyczny i immunosupresyjny, antagonistę kwasu foliowego, stosowany w ciężkiej łuszczycy opornej na inne leki. Jest skuteczny, ale bardziej toksyczny od pozostałych leków tej grupy (supresja szpiku, hepatotoksyczność). Źródło: Olszanecki R., Wołkow P., Jawień J., Farmakologia, t. 2, PZWL 2023, rozdz. 46.",
+ "> W ciężkiej łuszczycy opornej na inne leki metotreksat stosuje się doustnie jako lek cytostatyczny i immunosupresyjny (antagonista kwasu foliowego). Jest skuteczny, ale bardziej toksyczny od pozostałych leków tej grupy (supresja szpiku, hepatotoksyczność) (s. 681)."),
+("dawka powyżej 400 j. (wartość wg Olszaneckiego) i wcześniejsza radioterapia",
+ "dawka powyżej 400 j. i wcześniejsza radioterapia"),
+("Tylko część preparatów spełnia ścisłą definicję leku biologicznego, dlatego Olszanecki ujmuje nazwę w cudzysłów. Grupę wydzielono,",
+ "Tylko część preparatów spełnia ścisłą definicję leku biologicznego, dlatego nazwa grupy bywa zapisywana w cudzysłowie. Grupę wydzielono,"),
+("Olszanecki dzieli leki biologiczne arbitralnie na interferony i cytokiny, przeciwciała, adjuwanty bakteryjne, inhibitory kinaz tyrozynowych i inne środki o mechanizmach zbliżonych do „biologicznych” (s. 553).",
+ "Leki biologiczne dzieli się tu arbitralnie na interferony i cytokiny, przeciwciała, adjuwanty bakteryjne, inhibitory kinaz tyrozynowych oraz inne środki o mechanizmach zbliżonych do „biologicznych” (s. 553)."),
+("Olszanecki wymienia w tym wierszu tabeli także retifanlimab. To przeciwciało anty-PD-1 zarejestrowane",
+ "W tym wierszu tabeli mieści się także retifanlimab: przeciwciało anty-PD-1 zarejestrowane"),
+("> Olszanecki pisze, że mutacja FLT3-ITD jest bardzo częsta w „ostrej białaczce limfatycznej”, i tam umieszcza wskazania midostauryny, gilterytynibu i kwizartynibu. W charakterystyce",
+ "> Mutacja FLT3-ITD dotyczy ostrej białaczki **szpikowej**, i to ona jest wskazaniem dla midostauryny, gilterytynibu i kwizartynibu. W charakterystyce"),
+("W części o biologii nowotworu Olszanecki nazywa palbocyklib inhibitorem „CDK 4 i 5”; w tabeli leków podaje CDK4 i 6 (s. 530, 563).",
+ "Palbocyklib jest inhibitorem **CDK4 i CDK6** (s. 530, 563)."),
+]

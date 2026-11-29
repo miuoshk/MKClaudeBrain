@@ -1,0 +1,1361 @@
+# Arkusz do ślepej recenzji
+
+Rozwiąż poniższe pytania, korzystając **wyłącznie** z załączonego materiału
+źródłowego. Nie znasz klucza odpowiedzi i nie próbuj go odgadywać z konstrukcji
+pytania — chodzi o to, co wynika z materiału.
+
+Dla każdego pytania podaj jedną linię w formacie:
+
+```
+ID | litera | pewność(1-5) | uwaga
+```
+
+W polu `uwaga` zaznacz koniecznie, jeśli:
+- **DWIE**: więcej niż jedna opcja daje się obronić na podstawie materiału
+  (napisz które),
+- **BRAK**: żadna opcja nie jest poprawna albo materiał nie rozstrzyga,
+- **NIEJASNE**: trzon jest dwuznaczny lub brakuje w nim danych do decyzji,
+- **SPRZECZNE**: odpowiedź, którą uważasz za poprawną, jest sprzeczna z tym,
+  co mówi materiał w innym miejscu.
+
+Jeśli nie masz zastrzeżeń, zostaw `uwaga` puste. Nie pisz uzasadnień poza
+tabelą — porównanie jest maszynowe.
+
+Przykład formatu (identyfikatory fikcyjne):
+```
+XXX-001 | c | 4 |
+XXX-002 | a | 2 | DWIE: a i b opisują to samo zjawisko
+```
+
+---
+
+
+### ZAC15-001
+
+Oceń poprawność stwierdzeń dotyczących zakończenia miazgi w okolicy wierzchołka korzenia:
+
+1) Otwór fizjologiczny jest przewężeniem kanału leżącym 3–5 mm od wierzchołka korzenia.
+2) Przewężenie tworzące otwór fizjologiczny powstaje wskutek odkładania się zębiny wtórnej w świetle kanału.
+3) Otwór anatomiczny leży na wierzchołku korzenia w około 70% zębów.
+4) Tkanka miazgowo-ozębnowa ma znikome właściwości regeneracyjne.
+5) Tkanka mieszana znajduje się między otworem fizjologicznym a otworem anatomicznym.
+
+A. tylko 1
+B. tylko 5
+C. tylko 4
+D. 1, 2, 3 i 5
+E. 1, 3 i 5
+
+### ZAC15-002
+
+Oceń poprawność stwierdzeń dotyczących warstw i komórek miazgi:
+
+1) Warstwa ubogokomórkowa, zwana warstwą Weila, leży na zewnątrz warstwy środkowej.
+2) Podstawowym zadaniem fibroblastów miazgi jest tworzenie włókien elastycznych.
+3) Odontoblasty w warunkach fizjologicznych podlegają stałej odnowie.
+4) Komórki mezenchymatyczne przekształcają się w odontoblasty przez formę przejściową, czyli preodontoblasty.
+5) Włókna elastyczne miazgi otaczają ściany większych naczyń krwionośnych.
+
+A. tylko 5
+B. 1, 2 i 5
+C. 1, 3 i 4
+D. żadne z wymienionych
+E. 1, 4 i 5
+
+### ZAC15-003
+
+Cechą warstwy ubogokomórkowej miazgi nie jest:
+
+A. obecność wypustek fibroblastów oraz włókien kolagenowych
+B. obecność zwartej warstwy ściśle przylegających komórek zębinotwórczych
+C. położenie na zewnątrz warstwy środkowej miazgi
+D. obecność włókien elastycznych otaczających ściany większych naczyń krwionośnych
+E. obecność części naczyń splotu pododontoblastycznego
+
+### ZAC15-004
+
+U pacjenta 62-letniego ząb trzonowy bez próchnicy i bez wypełnień reaguje prawidłowo na bodźce termiczne, a na zdjęciu rentgenowskim komora zęba jest wyraźnie zmniejszona. Przyczyną tego obrazu jest:
+
+A. tworzenie zębiny trzeciorzędowej reakcyjnej w odpowiedzi na bodźce bakteryjne i chemiczne
+B. powstawanie zębiniaków rzekomych zbudowanych z koncentrycznych blaszek wapniowych
+C. odkładanie złogów soli wapniowych uciskających włókna nerwowe miazgi
+D. fizjologiczne odkładanie zębiny wtórnej na ścianach jamy zęba
+E. wnikanie cementu korzeniowego do światła kanału korzeniowego
+
+### ZAC15-005
+
+Oceń poprawność stwierdzeń dotyczących zębiny i jej odmian:
+
+1) Zębina okołokanalikowa jest silniej zmineralizowana niż zębina międzykanalikowa.
+2) Zębina wtórna fizjologiczna odkłada się równomiernie na wszystkich ścianach jamy zęba.
+3) Zębina trzeciorzędowa reakcyjna ma budowę bardziej nieregularną niż zębina wtórna fizjologiczna.
+4) Zębiniaki rzekome mają budowę zębiny.
+5) Substancje organiczne stanowią 70% masy zębiny.
+
+A. 1 i 4
+B. 1, 3, 4 i 5
+C. tylko 1
+D. 1 i 3
+E. 2 i 3
+
+### ZAC15-006
+
+Wzajemne położenie wierzchołka radiologicznego, otworu anatomicznego i otworu fizjologicznego charakteryzuje się tym, że:
+
+A. są to trzy różne punkty w obrębie wierzchołka korzenia
+B. otwór anatomiczny pokrywa się z wierzchołkiem radiologicznym w większości zębów
+C. otwór fizjologiczny i otwór anatomiczny to dwie nazwy tego samego miejsca
+D. tkanka miazgowo-ozębnowa wypełnia odcinek między wierzchołkiem radiologicznym a otworem fizjologicznym
+E. otwór fizjologiczny powstaje wskutek zaniku cementu korzeniowego w świetle kanału
+
+### ZAC15-007
+
+Pacjentka zgłasza krótkotrwały ostry ból zęba przedtrzonowego przy piciu zimnych napojów i przy nadmuchu powietrza; ząb jest żywy, bez próchnicy, z odsłoniętą zębiną w okolicy przyszyjkowej. Bezpośrednim mechanizmem tej dolegliwości jest:
+
+A. bezpośrednie drażnienie splotu Raszkowa przez bodziec przewodzony przez szkliwo
+B. ucisk złogów soli wapniowych na włókna nerwowe miazgi
+C. przepływ płynu tkankowego w kanalikach odkształcający błonę wypustki odontoblastu
+D. pobudzenie włókien naczynioruchowych układu wegetatywnego zaopatrujących miazgę
+E. odkładanie zębiny trzeciorzędowej reakcyjnej zwężającej światło kanalików zębinowych w odpowiedzi na bodźce chemiczne
+
+### ZAC15-008
+
+Stosunek zębiny okołokanalikowej do międzykanalikowej pod względem mineralizacji i twardości przedstawia się następująco:
+
+A. zębina okołokanalikowa jest silniej zmineralizowana i twardsza od międzykanalikowej
+B. obie odmiany mają ten sam stopień mineralizacji i tę samą twardość
+C. zębina międzykanalikowa jest twardsza dzięki zawartości zmineralizowanego kolagenu
+D. zębina okołokanalikowa zawiera więcej substancji organicznych niż międzykanalikowa
+E. zębina okołokanalikowa występuje w części koronowej, a w korzeniowej zastępuje ją międzykanalikowa
+
+### ZAC15-009
+
+W młodym zębie liczba kanalików zębinowych w pobliżu miazgi oraz średnica kanalika w części obwodowej zębiny wynoszą odpowiednio:
+
+A. ok. 8000/mm² i ok. 4 µm
+B. 50 000–60 000/mm² i ok. 4 µm
+C. 50 000–60 000/mm² i do ok. 1 µm
+D. ok. 8000/mm² i do ok. 1 µm
+E. 50 000–60 000/mm² i taka sama średnica jak przy miazdze
+
+### ZAC15-010
+
+Które stwierdzenie prawidłowo opisuje relację między kamieniami miazgi a zębiniakami:
+
+A. kamienie miazgi leżą w miazdze, a zębiniaki powstają w obrębie zębiny
+B. kamienie miazgi i zębiniaki to określenia tego samego złogu w komorze zęba
+C. zębiniaki to złogi soli wapniowych uciskające włókna nerwowe, a kamienie miazgi to blaszki wapniowe wokół jądra
+D. kamienie miazgi dzieli się na wolne, przylegające i śródmiąższowe, a zębiniaki na prawdziwe i rzekome
+E. zębiniaki występują w miazdze i uwypuklają jej powierzchnię ku zębinie
+
+### ZAC15-011
+
+Oceń poprawność stwierdzeń dotyczących unaczynienia i unerwienia miazgi:
+
+1) Splot Raszkowa tworzy się w warstwie odontoblastów.
+2) Włókna sympatyczne miazgi biorą początek od zwoju szyjnego górnego.
+3) Naczynia żylne miazgi biegną obwodowo, a tętnicze centralnie.
+4) Największa sieć naczyń chłonnych miazgi znajduje się w strefie odontoblastycznej.
+5) Zespolenia tętniczo-żylne wyrównują ciśnienie naczyń odprowadzających w przebiegu procesu zapalnego.
+
+A. 1, 3 i 5
+B. tylko 2
+C. 2, 4 i 5
+D. 3, 4 i 5
+E. 2, 3, 4 i 5
+
+### ZAC15-012
+
+Wskaż prawidłową ocenę zależności między stanem miazgi a wrażliwością zębiny:
+
+A. reakcje miazgi pozostają niezależne od zmian zachodzących w zębinie
+B. wrażliwość zębiny wynika z liczby otwartych kanalików, a nie ze stanu miazgi
+C. stan miazgi i wrażliwość zębiny są od siebie całkowicie niezależne
+D. wrażliwość zębiny w dużym stopniu zależy od stanu miazgi
+E. miazga wpływa na zębinę, ale zmiany w zębinie nie zmieniają reakcji miazgi
+
+### ZAC15-013
+
+Oceń poprawność stwierdzeń dotyczących funkcji endodontium:
+
+1) Wypustki komórek zębinotwórczych biegnące w kanalikach zębinowych są receptorami czuciowymi.
+2) Splot pododontoblastyczny ma szczególne znaczenie w dostarczaniu składników pokarmowych odontoblastom.
+3) Wymiana płynów tkankowych od strony ozębnej i cementu w pełni pokrywa zapotrzebowanie odżywcze zęba.
+4) Rejestrowanie czucia bólu przez miazgę zależy od rodzaju bodźca.
+5) Przyspieszony przepływ płynu w kanalikach zębinowych zmniejsza pobudliwość zakończeń nerwowych.
+
+A. żadne z wymienionych
+B. 2 i 3
+C. 1 i 2
+D. 2, 3, 4 i 5
+E. 1 i 5
+
+### ZAC15-014
+
+Zależnością, która nie występuje w unerwieniu miazgi, jest:
+
+A. pochodzenie włókien czuciowych z drugiej i trzeciej gałęzi nerwu trójdzielnego
+B. powstawanie splotu Raszkowa w warstwie Weila
+C. utrata osłonki mielinowej przez włókna czuciowe przed wejściem między odontoblasty
+D. zakończenie największej liczby włókien czuciowych w warstwie odontoblastów
+E. pochodzenie włókien sympatycznych od zwoju usznego
+
+### ZAC15-015
+
+Przyczyną uznawania zęba pozbawionego żywej miazgi za ząb martwy jest:
+
+A. zamknięcie otworu fizjologicznego przez wnikający cement korzeniowy
+B. całkowite wypełnienie jamy zęba przez odkładającą się zębinę wtórną fizjologiczną
+C. minimalna wymiana płynów tkankowych od strony ozębnej i cementu
+D. przerwanie dopływu chłonki z węzłów podżuchwowych i szyjnych
+E. utrata kontaktu miazgi z przyzębiem przez kanały boczne
+
+### ZAC15-016
+
+Udział związków nieorganicznych w masie zębiny wynosi:
+
+A. ok. 30% masy zębiny
+B. ok. 70% w zębinie okołokanalikowej i mniej w międzykanalikowej
+C. ok. 30%, a resztę stanowi kolagen z wodą
+D. ok. 70%, licząc łącznie hydroksyapatyty i kolagen
+E. ok. 70% masy zębiny
+
+### ZAC15-017
+
+Która cecha nie odpowiada zębinie trzeciorzędowej reakcyjnej:
+
+A. prawidłowe rozmieszczenie licznych kanalików zębinowych
+B. odkładanie się w miejscu zadziałania bodźca
+C. brązowe zabarwienie odłożonej tkanki
+D. większa twardość i bardziej nieregularna budowa niż zębiny fizjologicznej
+E. zmniejszanie światła jamy zęba
+
+### ZAC15-018
+
+Oceń poprawność stwierdzeń dotyczących obronnych odczynów zębinowych w przebiegu próchnicy:
+
+1) Zębina sklerotyczna powstaje przez odkładanie soli mineralnych w świetle kanalików zębiny pierwotnej.
+2) Warstwa sklerotyczna leży między ogniskiem próchnicowym a miazgą.
+3) Zębina wtórna patologiczna odkłada się w jamie zęba na ścianie sąsiadującej z ogniskiem próchnicowym.
+4) Tworzeniu zębiny wtórnej i sklerotycznej może towarzyszyć powstawanie martwych przestrzeni.
+5) W martwych przestrzeniach proces próchnicowy przebiega wolniej niż w otaczającej zębinie.
+
+A. 1, 2, 3 i 4
+B. 1 i 2
+C. tylko 1
+D. 1, 2, 3 i 5
+E. 2, 3, 4 i 5
+
+### ZAC15-019
+
+Którą tkankę wytwarzają fibroblasty w pierwszej fazie naprawy zranionej miazgi:
+
+A. zębinę wtórną fizjologiczną
+B. zębinę sklerotyczną w obrębie zębiny pierwotnej
+C. zębinę kanalikową z odkładającymi się solami mineralnymi
+D. zębinę włóknistą bezkanalikową
+E. zębinę trzeciorzędową reakcyjną odkładaną w miejscu zadziałania bodźca
+
+### ZAC15-020
+
+Wskaż prawidłowe powiązanie odczynu obronnego z miejscem jego odkładania:
+
+A. zębina sklerotyczna powstająca w obrębie zębiny pierwotnej
+B. zębina sklerotyczna powstająca w obrębie zębiny wtórnej fizjologicznej
+C. most zębinowy powstający na ścianie jamy zęba sąsiadującej z ogniskiem próchnicowym
+D. zębina wtórna patologiczna powstająca między ogniskiem próchnicowym a miazgą
+E. zębina wtórna patologiczna odkładana w rozpadłej warstwie zębiny próchnicowej
+
+### ZAC15-021
+
+Oceń poprawność stwierdzeń dotyczących termicznych czynników uszkadzających miazgę:
+
+1) Miazga zębów z obnażoną zębiną reaguje żywo na niskie i wysokie temperatury.
+2) Ilość wytwarzanego ciepła zależy od szybkości obrotów wiertła oraz od intensywności i rodzaju chłodzenia.
+3) Bodźce cieplne wpływają na nerwy naczynioruchowe, doprowadzając do gwałtownego przekrwienia lub niedokrwienia.
+4) Dobre przewodnictwo wypełnień ze złota i amalgamatu sprzyja drażnieniu termicznemu.
+5) Odwodnienie zębiny bywa uznawane za bardziej niekorzystne niż samo działanie ciepła.
+
+A. 1, 2 i 4
+B. 1, 2, 3 i 4
+C. 1, 3, 4 i 5
+D. żadne z wymienionych
+E. wszystkie wymienione
+
+### ZAC15-022
+
+Pacjentka 22 lat zgłasza się w drugiej dobie po urazie zęba 21: korona złamana z punktowym obnażeniem miazgi, ząb nierozchwiany i nieprzemieszczony, reaguje na zimno, na radiogramie bez cech złamania korzenia. Postępowaniem z wyboru jest:
+
+A. obserwacja zęba w oczekiwaniu na samowyleczenie stanu zapalnego miazgi
+B. usunięcie całej miazgi i wypełnienie kanału
+C. jak najwcześniejsze biologiczne zaopatrzenie obnażonej miazgi
+D. odroczenie zaopatrzenia miazgi o tydzień od urazu
+E. przeciwzapalne leczenie przyzębia i kieszonki przyzębnej
+
+### ZAC15-023
+
+Oceń poprawność stwierdzeń dotyczących następstw urazowego uszkodzenia zęba dla miazgi:
+
+1) Po złamaniu korony z obnażeniem miazgi zapalenie rozwija się dopiero po tygodniu od urazu.
+2) Podwichnięcie i zwichnięcie zęba najczęściej powodują zranienie miazgi.
+3) Złamanie poprzeczne korzenia bez przemieszczenia odłamów i bez kontaktu ze środowiskiem jamy ustnej rokuje dość dobrze.
+4) Warunkiem samowyleczenia stanu zapalnego miazgi po złamaniu korzenia jest uszkodzenie pęczka naczyniowo-nerwowego.
+5) Przypadkowe obnażenie miazgi zdarza się najczęściej podczas opracowania ubytku próchnicowego.
+
+A. 3 i 5
+B. 4 i 5
+C. żadne z wymienionych
+D. 2 i 5
+E. wszystkie wymienione
+
+### ZAC15-024
+
+Następstwem zranienia miazgi zaopatrzonej preparatem odontotropowym jest sekwencja przemian:
+
+A. uszkodzenie warstwy odontoblastów, wyróżnicowanie nowych odontoblastów, udział fibroblastów, powstanie zębiny włóknistej
+B. udział fibroblastów, uszkodzenie warstwy odontoblastów, powstanie zębiny kanalikowej, powstanie zębiny włóknistej
+C. uszkodzenie warstwy odontoblastów, udział fibroblastów, powstanie zębiny włóknistej bezkanalikowej, powstanie zębiny kanalikowej
+D. uszkodzenie warstwy odontoblastów, powstanie zębiny kanalikowej, udział fibroblastów, powstanie zębiny włóknistej
+E. uszkodzenie warstwy odontoblastów, udział fibroblastów, powstanie zębiny kanalikowej z solami mineralnymi, wyróżnicowanie nowych odontoblastów, powstanie zębiny włóknistej
+
+### ZAC15-025
+
+Zależność między powstawaniem martwych przestrzeni w zębinie a przebiegiem próchnicy polega na tym, że:
+
+A. całkowite zamknięcie światła kanalika odcina dopływ substancji pokarmowych i spowalnia próchnicę
+B. w martwych przestrzeniach próchnica drąży szybciej, bo zębina jest słabiej zmineralizowana
+C. martwe przestrzenie powstają dopiero po całkowitym obumarciu miazgi i nie wpływają na tempo próchnicy
+D. zwyrodnienie wypustek odontoblastów uszczelnia kanaliki i zatrzymuje postęp ogniska próchnicowego
+E. martwe przestrzenie tworzą się w miejscu odkładania soli mineralnych, więc próchnica zatrzymuje się na granicy warstwy sklerotycznej, a miazga pozostaje chroniona
+
+### ZAC15-026
+
+Oceń poprawność stwierdzeń dotyczących etiologii zakaźnej chorób miazgi:
+
+1) Zakażenie miazgi od strony kieszonki przyzębnej dokonuje się przez kanał główny, deltę korzeniową i kanały miazgowo-ozębnowe.
+2) Zapalenie krwiopochodne miazgi należy do najczęstszych postaci zapalenia miazgi.
+3) Przyczyny pochodzenia wewnętrznego stanowią największą grupę czynników etiologicznych chorób miazgi.
+4) Choroby miazgi działają zapaleniotwórczo na tkanki przyzębia wierzchołkowego.
+5) Znacznie rozchwiane zęby mogą wywoływać ucisk na pęczek naczyniowy w okolicy wierzchołka korzenia.
+
+A. 2 i 3
+B. 1, 2, 4 i 5
+C. 3, 4 i 5
+D. 1, 3 i 4
+E. 1, 4 i 5
+
+### ZAC15-027
+
+Wskaż stwierdzenie, które nie odpowiada obronnej roli miazgi i tkanki miazgowo-ozębnowej:
+
+A. martwa miazga stanowi szczelną barierę odcinającą tkanki okołowierzchołkowe od zakażenia
+B. żywa i zdrowa miazga chroni przed wtargnięciem drobnoustrojów przez jamę zęba do organizmu
+C. miazga zwalcza zakażenie na drodze fagocytarnej i immunologicznej
+D. tkanka miazgowo-ozębnowa odpowiednio zaopatrzona preparatami odontotropowymi może ulec mineralizacji i zamknąć wrota zakażenia z jamy zęba do ustroju
+E. tkanka miazgowo-ozębnowa wymaga szczególnej ochrony w czasie leczenia endodontycznego
+
+### ZAC15-028
+
+Wpływ odwodnienia zębiny i wpływ samego ciepła na miazgę pozostają w takiej relacji, że:
+
+A. odwodnienie zębiny działa słabiej niż ciepło, ponieważ zębina przewodzi temperaturę lepiej niż izoluje
+B. oba czynniki działają na miazgę w równym stopniu, niezależnie od chłodzenia
+C. odwodnienie zębiny wywołuje wyłącznie przekrwienie, a ciepło wyłącznie niedokrwienie
+D. odwodnienie zębiny bywa oceniane jako bardziej niekorzystne niż samo działanie ciepła
+E. preparowanie zębiny bez dostępu wilgoci podnosi temperaturę o kilkanaście stopni, dlatego to właśnie wzrost ciepła odpowiada za resorpcję wewnętrzną i martwicę
+
+### ZAC15-029
+
+Oceń poprawność stwierdzeń dotyczących mechanicznych i jatrogennych przyczyn chorób miazgi:
+
+1) Bodźce niezakaźne w przeważającej większości należą do bodźców jatrogennych.
+2) Choroby miazgi są zwykle wywoływane działaniem jednego, izolowanego czynnika.
+3) Szlifowanie zębów pod uzupełnienia protetyczne prowadzi do cięcia wypustek odontoblastów i wypływania ich płynnej zawartości.
+4) Zbyt wysokie wypełnienie chroni okolicę wierzchołka korzenia przed uciskiem na wnikające do miazgi naczynia.
+5) Uszkodzenie miazgi przy opracowywaniu zęba zależy między innymi od szybkości obrotów i ostrości narzędzia oraz od chłodzenia.
+
+A. 1, 3 i 5
+B. 3, 4 i 5
+C. 1 i 4
+D. 1, 3 i 4
+E. 1, 2, 3 i 5
+
+### ZAC15-030
+
+Po tygodniu od urazu z obnażeniem miazgi należy liczyć się z:
+
+A. objęciem całej miazgi procesem martwiczym
+B. przekrwieniem ograniczonym do okolicy obnażenia
+C. samowyleczeniem zapalenia przy nieuszkodzonym pęczku naczyniowym
+D. odczynem obronnym w postaci mostu zębinowego
+E. mineralizacją światła kanalików zębinowych odgraniczającą ognisko zapalne od zdrowej części miazgi
+
+### ZAC15-031
+
+Pacjent 34 lat zgłasza się z powodu narastających dolegliwości zęba 46, wypełnionego przed dwoma laty materiałem złożonym: brzeg wypełnienia jest nieszczelny, pozostałe powierzchnie bez ubytków, przyzębie bez kieszonek, w wywiadzie bez urazu i bez chorób ogólnych. Najbardziej prawdopodobną przyczyną zmian w miazdze jest:
+
+A. zakażenie krwiopochodne w przebiegu przebytej choroby zakaźnej
+B. wnikanie bakterii przez nieszczelny brzeg wypełnienia
+C. przejście procesu zapalnego z kieszonki przyzębnej przez odgałęzienia boczne i kanały miazgowo-ozębnowe
+D. jednorazowy ostry uraz prowadzący do przerwania pęczka naczyniowo-nerwowego
+E. drażnienie termiczne przewodzone przez wypełnienie z amalgamatu
+
+### ZAC15-032
+
+Która zależność opisuje rozmieszczenie bakterii w ognisku próchnicowym zębiny:
+
+A. liczba bakterii rośnie dokomorowo i jest największa przy granicy z miazgą
+B. bakterie występują tylko w warstwie rozpadłej i nie wnikają do kanalików zdrowej zębiny
+C. bakterie rozmieszczone są równomiernie w całej grubości zębiny próchnicowej
+D. najwięcej bakterii jest w warstwie powierzchownej, a dokomorowo ich liczba maleje
+E. liczba bakterii jest największa w warstwie sklerotycznej odgraniczającej ognisko od miazgi
+
+### ZAC15-033
+
+Pacjentka 46 lat: w zębie 15 głęboki ubytek próchnicowy sięgający blisko komory, ząb bez dolegliwości samoistnych, reaguje prawidłowo na zimno, na radiogramie widoczne zwężenie światła komory od strony ubytku. Zmiana widoczna na radiogramie odpowiada:
+
+A. zębinie sklerotycznej wypełniającej światło kanalików zębiny pierwotnej
+B. mostowi zębinowemu powstałemu po zranieniu miazgi
+C. zębinie wtórnej patologicznej odkładanej w jamie zęba
+D. zębinie wtórnej fizjologicznej zamykającej jamę zęba w starszym wieku
+E. martwym przestrzeniom powstałym po zwyrodnieniu wypustek odontoblastów
+
+### ZAC15-034
+
+Oceń poprawność stwierdzeń dotyczących chemicznego uszkodzenia miazgi:
+
+1) Pod wpływem szkodliwego działania chemicznego jądra odontoblastów przemieszczają się do ich wypustek.
+2) Wytwarzanie zębiny wtórnej zostaje zahamowane.
+3) Chemiczne uszkodzenie miazgi na ogół przebiega powoli i nie wywołuje bólów samoistnych.
+4) Płukanie ubytku wodą destylowaną lub roztworem fizjologicznym NaCl o temperaturze ok. 37°C daje pożądane wyniki.
+5) Alkoholowe roztwory leków do wyjaławiania ubytku są dla miazgi obojętne, a ich skuteczność antyseptyczna jest pewna.
+
+A. 1, 2, 3 i 5
+B. 2, 3, 4 i 5
+C. 1, 2 i 3
+D. 1, 2, 3 i 4
+E. żadne z wymienionych
+
+### ZAC15-035
+
+Którą ocenę zależności między rozległością obnażenia miazgi a bólem samoistnym należy uznać za prawidłową:
+
+A. bóle samoistne narastają wraz ze zwiększaniem się przestrzeni obnażenia miazgi
+B. bóle samoistne występują z jednakowym nasileniem niezależnie od tego, czy komora jest zamknięta, czy obnażona
+C. bóle samoistne pojawiają się dopiero po całkowitym obnażeniu miazgi, a przy komorze zamkniętej nie występują
+D. bóle samoistne są słabsze i rzadsze, gdy miazga jest obnażona na większej przestrzeni
+E. bóle samoistne są najsilniejsze przy komorze nieznacznie sperforowanej, a przy komorze całkowicie zamkniętej zanikają
+
+### ZAC15-036
+
+Który obraz jest typowym późnym następstwem przewlekłego chemicznego drażnienia miazgi:
+
+A. nagły ból samoistny pojawiający się w ciągu kilku dni od założenia wypełnienia
+B. przemijająca nadwrażliwość zębiny ustępująca zaraz po ustąpieniu działania bodźca
+C. ostre lub zaostrzone przewlekłe zapalenie tkanek okołowierzchołkowych
+D. wzmożone wytwarzanie zębiny wtórnej odgraniczającej miazgę od ogniska drażnienia
+E. polip miazgi pokryty nabłonkiem przeszczepionym z błony śluzowej jamy ustnej, powstający wskutek powtarzających się urazów miazgi obnażonej
+
+### ZAC15-037
+
+W trakcie radioterapii okolicy głowy i szyi w miazdze zębów objętych polem napromieniania dochodzi do:
+
+A. przyspieszonego odkładania zębiny wtórnej przez pobudzone odontoblasty
+B. uszkodzenia odontoblastów, zapalenia, martwicy i zwapnienia miazgi
+C. przemijającego przekrwienia ustępującego po zakończeniu cyklu naświetlań
+D. uszkodzenia odontoblastów ograniczonego do zębów z niezakończonym rozwojem korzenia, przy zachowanej miazdze zębów dojrzałych
+E. odczynu immunologicznego typu opóźnionego z naciekiem z limfocytów T
+
+### ZAC15-038
+
+Cechą bólu dawnego nie jest:
+
+A. ponowne pojawienie się bólu, niekiedy po długiej przerwie
+B. wskazywanie na zaostrzenie przewlekłego procesu zapalnego
+C. utrzymywanie się nie dłużej niż 2 dni od pierwszego wystąpienia
+D. towarzyszenie rozległym ogniskom martwicy i najczęstsze występowanie w zaawansowanych stanach zapalnych miazgi
+E. poprzedzenie ostrym procesem zapalnym, który przeszedł w przewlekły
+
+### ZAC15-039
+
+Oceń poprawność stwierdzeń dotyczących rozwoju procesu zapalnego w miazdze:
+
+1) Drobnoustroje ogniska próchnicowego są pierwotnym czynnikiem zapaleniotwórczym.
+2) Na etapie, na którym granulocyty i monocyty rozpoczynają działanie fagocytarne, zapalenie miazgi jest jeszcze odwracalne.
+3) Bakterie osiedlają się w żywej miazdze i to one bezpośrednio wywołują jej zapalenie.
+4) Mikroropnie powstające w miazdze nie mają zdolności do otorbienia się ani do zwapnienia.
+5) Powstający wysięk ropny jest widoczny po otwarciu komory zęba.
+
+A. żadne z wymienionych
+B. 2, 4 i 5
+C. 1, 2, 3 i 5
+D. 1, 2 i 3
+E. 1, 2 i 5
+
+### ZAC15-040
+
+Pacjentka zgłasza, że ból zęba pojawia się przy piciu zimnych napojów i utrzymuje się jeszcze przez kilka minut po odstawieniu szklanki, natomiast bólów bez uchwytnej przyczyny nie miewa. Taki obraz wskazuje na:
+
+A. prawidłową reakcję zdrowej miazgi, ustępującą wraz z zakończeniem działania bodźca
+B. ostre zapalenie miazgi przebiegające przy zamkniętej komorze zęba
+C. martwicę miazgi obejmującą całą tkankę, w której ból maleje lub znika
+D. toczący się proces zapalny w miazdze badanego zęba
+E. zaostrzenie przewlekłego zapalenia miazgi po kilkutygodniowej przerwie w dolegliwościach
+
+### ZAC15-041
+
+Które czynniki bezpośrednio wywołują zapalenie miazgi w przebiegu procesu próchnicowego:
+
+A. żywe bakterie osiedlające się w tkance miazgi
+B. enzymy, hemotoksyny i endotoksyny bakteryjne
+C. enzymy lizosomalne uwalniane z granulocytów obojętnochłonnych
+D. kompleksy immunologiczne aktywujące komplement
+E. limfokiny wytwarzane przez uczulone limfocyty T
+
+### ZAC15-042
+
+Chory od trzech dni skarży się na ciągły ból zęba, którego nasilenie tylko okresowo słabnie, a od wczoraj ból tętni równomiernie z czynnością serca; ząb nie jest tkliwy na opuk pionowy. Taki zespół objawów przemawia za:
+
+A. zaawansowanym, rozległym zapaleniem miazgi z wysiękiem ropnym
+B. początkową fazą zapalenia z długimi przerwami między bólami
+C. zapaleniem odwracalnym o ostrym przebiegu z bólem świeżym
+D. martwicą obejmującą całą miazgę, w której ból maleje lub znika
+E. zapaleniem tkanek okołowierzchołkowych po chemicznym uszkodzeniu miazgi
+
+### ZAC15-043
+
+Oceń poprawność stwierdzeń dotyczących odczynów immunologicznych w miazdze:
+
+1) Przeciwciała zmniejszają biologiczną aktywność enzymów bakteryjnych i toksyn, stanowiąc pierwszy mechanizm obronny.
+2) Kompleksy immunologiczne powstające w miazdze hamują aktywację komplementu i chronią tkankę przed destrukcją.
+3) Przeciwciała syntetyzują przede wszystkim uczulone limfocyty T.
+4) Reakcje obronne miazgi są dla samej tkanki obojętne i nie powodują jej uszkodzenia.
+5) Nasilenie zapalenia i stopień destrukcji miazgi zależą od aktywności enzymów lizosomalnych uwalnianych z makrofagów.
+
+A. 3 i 5
+B. 1 i 3
+C. 3, 4 i 5
+D. 1 i 5
+E. 1, 2, 3 i 5
+
+### ZAC15-044
+
+Pacjent od dwóch dni skarży się na silne bóle samoistne zęba trzonowego; w badaniu widoczny głęboki ubytek próchnicowy wypełniony resztkami pokarmowymi, sklepienie komory zachowane. Za nasilenie dolegliwości odpowiada przede wszystkim:
+
+A. całkowite obumarcie miazgi znoszące jej reaktywność
+B. bezpośrednie drażnienie obnażonej miazgi przez resztki pokarmowe
+C. niemożność zwiększania objętości miazgi i ucisk na zakończenia nerwów czuciowych
+D. uwalnianie bradykininy i pokrewnych mediatorów w pierwszych godzinach zapalenia, przed pojawieniem się wysięku
+E. działanie limfokin uczulonych limfocytów T na włókna kolagenowe
+
+### ZAC15-045
+
+Zależność między odpowiedzią immunologiczną miazgi a zaostrzeniem toczącego się w niej procesu przewlekłego przedstawia się następująco:
+
+A. odpowiedź immunologiczna wygasza chemotaksję i kończy napływ komórek zapalnych
+B. niszczenie tkanki nasila chemotaksję i sprowadza do miazgi kolejne granulocyty
+C. zaostrzenie procesu przewlekłego wynika z ponownego wniknięcia bakterii do miazgi
+D. uczulone limfocyty T po powtórnym kontakcie z antygenem bakteryjnym wytwarzają limfokiny chroniące włókna kolagenowe miazgi przed rozpuszczeniem
+E. przejście zapalenia przewlekłego w zaostrzenie zachodzi bez udziału granulocytów
+
+### ZAC15-046
+
+Prawidłowej oceny obrazu zapalnie zmienionej miazgi nie oddaje stwierdzenie, że:
+
+A. w miazdze najczęściej współwystępują różne stadia rozwoju procesu chorobowego
+B. zapalenie obejmuje całą miazgę jednolitym odczynem o jednakowym nasileniu
+C. ognisko martwicy powstaje w miejscu, w którym rozpoczął się proces zapalny
+D. obwodowo od ogniska martwicy może toczyć się przewlekłe zapalenie z mikroropniami, a okolica przywierzchołkowa bywa niezmieniona lub przekrwiona
+E. nieleczone zapalenie rozszerza się wraz z martwicą na całą miazgę
+
+### ZAC15-047
+
+Oceń poprawność stwierdzeń dotyczących nasilenia i czasu trwania bólu w chorobach miazgi:
+
+1) Silne i długotrwałe ataki bólu są charakterystyczne dla początkowych faz zapalenia.
+2) Długie przerwy między bólami przypisuje się zaawansowanym stanom zapalnym.
+3) Gdy martwica obejmuje całą miazgę, ból maleje lub znika.
+4) Ból nocny powstaje lub nasila się przy pionowym ułożeniu ciała.
+5) Zapalenie miazgi przebiegające z dolegliwościami bólowymi jest znacznie częściej zapaleniem przewlekłym zaostrzonym niż ostrym.
+
+A. 2 i 4
+B. żadne z wymienionych
+C. 1, 3 i 5
+D. 1 i 5
+E. 3 i 5
+
+### ZAC15-048
+
+Oceń poprawność stwierdzeń dotyczących pozapróchnicowych czynników uszkadzających miazgę:
+
+1) Uszkodzenie gruczołów ślinowych po naświetlaniu głowy i szyi prowadzi do zmniejszonego wydzielania śliny, co sprzyja powstawaniu próchnicy.
+2) Choroby ogólne wpływają na powstawanie zmian patologicznych w miazdze silniej niż czynniki pochodzenia zewnętrznego.
+3) Promieniowanie nadfioletowe stosowane jest również w niektórych metodach wybielania zębów.
+4) Niedobory pokarmowe, głównie witamin A, C i D, mogą wywołać zmiany histopatologiczne w miazdze.
+5) Zęby z żywą miazgą nie wymagają osłaniania w czasie zabiegów z użyciem promieniowania nadfioletowego.
+
+A. tylko 3
+B. 1, 4 i 5
+C. 1, 3 i 4
+D. 3 i 4
+E. 1, 2 i 4
+
+### ZAC15-049
+
+Którą ocenę wartości diagnostycznej bólu w chorobach miazgi należy uznać za prawidłową:
+
+A. spośród podstawowych objawów zapalenia ból jest dla badającego objawem najmniej obiektywnym
+B. ból jest objawem obiektywnym, ponieważ jego nasilenie odpowiada rozległości zmian w miazdze
+C. odczuwanie bólu zależy od percepcji, ale pozostaje niezależne od stanu psychicznego pacjenta
+D. ból pozwala rozpoznać postać zapalenia miazgi bez badania reakcji na bodźce termiczne
+E. wartość diagnostyczną ma ból samoistny, natomiast ból sprowokowany nie wnosi informacji o stanie miazgi
+
+### ZAC15-050
+
+Zależność między charakterem przerw w dolegliwościach bólowych a zaawansowaniem zapalenia miazgi przedstawia się następująco:
+
+A. długie przerwy między bólami przemawiają za zaawansowanym stanem zapalnym
+B. bóle ciągłe z okresowym zmniejszeniem nasilenia przypisuje się zaawansowanym stanom zapalnym
+C. bóle ciągłe, w czasie których zmniejsza się tylko ich nasilenie, przemawiają za początkową fazą zapalenia
+D. charakter przerw między bólami nie różnicuje faz zapalenia miazgi
+E. długie przerwy między bólami wskazują na dokonaną martwicę całej miazgi
+
+### ZAC15-051
+
+Prawidłowa ocena progu pobudliwości elektrycznej miazgi w ostrym i w przewlekłym zapaleniu to:
+
+A. w obu postaciach próg jest obniżony, a postacie różni nasilenie reakcji
+B. w ostrym próg jest obniżony, a w przewlekłym podwyższony
+C. w ostrym próg jest podwyższony, a w przewlekłym obniżony
+D. w ostrym próg pozostaje prawidłowy, a w przewlekłym podwyższony
+E. w obu postaciach próg jest podwyższony, a reakcja obniżona
+
+### ZAC15-052
+
+Reakcję miazgi na ciepło sprawdza się przy użyciu:
+
+A. kuleczki waty nasączonej chlorkiem etylu
+B. sondy laserowego przepływomierza Dopplera
+C. wiertła nawiercającego zębinę na dnie ubytku
+D. rozgrzanej gutaperki w pałeczkach
+E. prądu o stopniowo rosnącym natężeniu, podawanego do wystąpienia progu pobudliwości
+
+### ZAC15-053
+
+Oceń poprawność stwierdzeń dotyczących bólu promieniującego i różnicowania bólów twarzoczaszki:
+
+1) Ból promieniujący jest charakterystyczny dla odwracalnych stanów zapalnych miazgi.
+2) Ból pochodzący od zęba górnego promieniuje typowo do ucha i potylicy.
+3) W zapaleniu zatok szczękowych ból przenosi się na zęby przedtrzonowe i trzonowe, które mogą reagować na opukiwanie.
+4) Napad neuralgii nerwu trójdzielnego osiąga maksymalne nasilenie od razu i nie pojawia się w nocy.
+5) Zapalenie nerwu trójdzielnego przebiega z napadami bólu o bardzo dużym nasileniu.
+
+A. 1 i 3
+B. 4 i 5
+C. tylko 3
+D. 2, 3, 4 i 5
+E. 3 i 4
+
+### ZAC15-054
+
+Po wykonaniu znieczulenia przewodowego w żuchwie u pacjenta z bólem promieniującym dolegliwości utrzymują się nadal, co wskazuje, że:
+
+A. przyczyną dolegliwości jest ząb dolny, a znieczulenie okazało się nieskuteczne
+B. źródłem bólu są tkanki okołowierzchołkowe zęba dolnego
+C. ból ma charakter neuralgiczny i nie pochodzi od zęba
+D. ząb z chorą miazgą znajduje się w szczęce
+E. test znieczulenia został wykonany zbyt wcześnie, by rozstrzygnąć lokalizację
+
+### ZAC15-055
+
+Zdjęcie rentgenowskie zęba nie pozwala stwierdzić:
+
+A. obecności zębiniaków i rozległych zwapnień miazgi
+B. resorpcji wewnętrznej i zewnętrznej korzenia
+C. braku podkładu pod wypełnieniem i próchnicy wtórnej
+D. złamania korzenia w zębie z zachowaną żywą miazgą
+E. rodzaju zapalenia toczącego się w miazdze
+
+### ZAC15-056
+
+Oceń poprawność stwierdzeń dotyczących badania żywotności miazgi:
+
+1) Reakcja prawidłowa to ból nasilający się wraz ze wzrostem siły bodźca i ustępujący po jego przerwaniu.
+2) Wzmożona i przedłużająca się reakcja na ciepło jest objawem charakterystycznym dla zapalenia ropnego.
+3) Badanie elektropobudliwości pozwala określić rodzaj zapalenia toczącego się w miazdze.
+4) Badania elektropobudliwości nie należy wykonywać u pacjenta z rozrusznikiem serca.
+5) Laserowy przepływomierz Dopplera ocenia żywotność, wykrywając bezinwazyjnie krążenie krwi w miazdze.
+
+A. 1 i 4
+B. 1, 4 i 5
+C. 1, 2 i 5
+D. tylko 4
+E. 1, 2 i 3
+
+### ZAC15-057
+
+Oceń poprawność stwierdzeń dotyczących badania wzrokiem i dotykiem w chorobach miazgi:
+
+1) Polip miazgi daje się okrążyć zgłębnikiem dookoła, a przy rozroście dziąsła zgłębnik zahacza o szypułę.
+2) Niebolesne cuchnące masy w komorze przemawiają za rozpadem zgorzelinowym martwej miazgi.
+3) Obfita wydzielina z jamy zęba cechuje zapalenia ostre, a skąpa przewlekłe.
+4) Wysięk wydostający się po sperforowaniu jamy zęba wskazuje miejsce toczącego się zapalenia.
+5) Głęboki ubytek z twardą zębiną na ścianie dokomorowej wyklucza rozpoczynający się proces zapalny miazgi.
+
+A. 1, 2 i 3
+B. 1, 2 i 4
+C. 2 i 3
+D. 1, 2 i 5
+E. tylko 4
+
+### ZAC15-058
+
+Dodatnia reakcja na bodziec elektryczny w zębie ze zgorzelą miazgi wynika z tego, że:
+
+A. wilgotne masy zgorzelinowe przewodzą bodziec na tkanki okołowierzchołkowe
+B. próg pobudliwości miazgi ulega w zgorzeli znacznemu obniżeniu
+C. resztki żywej miazgi zachowane w kanałach bocznych odbierają bodziec
+D. ozębna zęba martwego przejmuje czuciową funkcję miazgi
+E. suche masy zgorzelinowe podnoszą opór zębiny i wymuszają podanie prądu o wyższym natężeniu
+
+### ZAC15-059
+
+Kobieta 55 lat zgłasza bardzo silne ataki bólu prawej okolicy podoczodołowej, trwające kilkadziesiąt sekund i od pierwszej chwili maksymalnie nasilone; dolegliwość wyzwala dotknięcie policzka, nie pojawia się ona w nocy, a zęby szczęki są bez ubytków i reagują prawidłowo na zimno. Rozpoznaniem jest:
+
+A. zapalenie nerwu trójdzielnego
+B. nieodwracalne zapalenie miazgi zęba trzonowego
+C. zapalenie zatoki szczękowej
+D. neuralgia nerwu trójdzielnego
+E. zapalenie stawu skroniowo-żuchwowego
+
+### ZAC15-060
+
+Który wniosek z ilości wysięku wydostającego się z jamy zęba po jej sperforowaniu jest prawidłowy:
+
+A. obfita wydzielina cechuje zapalenia przewlekłe, a skąpa ostre
+B. ilość wydzieliny wskazuje miejsce, z którego pochodzi wysięk
+C. obfita wydzielina cechuje zapalenia ostre, a skąpa przewlekłe
+D. obfitość wydzieliny odpowiada głębokości perforacji dna ubytku
+E. ilość wydzieliny pozwala odróżnić zapalenie ropne od surowiczego, a jej zapach rozstrzyga o obecności ogniska zgorzeli
+
+### ZAC15-061
+
+Oceń poprawność stwierdzeń dotyczących badania tkanek okołowierzchołkowych i badania radiologicznego:
+
+1) Test opukiwania ocenia reaktywność miazgi na bodźce mechaniczne.
+2) Dotykowa bolesność błony śluzowej w okolicy wierzchołka przemawia za odwracalnym stanem zapalnym miazgi.
+3) Kontrolne zdjęcie po amputacji przyżyciowej nie pozwala ocenić powstania mostu zębinowego.
+4) Drżenie wierzchołka korzenia w teście Smrekera wynika ze zniszczenia blaszki zewnętrznej wyrostka zębowego.
+5) Zdjęcie z ćwiekiem gutaperkowym wprowadzonym do kanału przetoki pozwala ustalić położenie ogniska zapalnego.
+
+A. 2 i 4
+B. 3 i 4
+C. tylko 5
+D. 1, 2, 3 i 4
+E. 4 i 5
+
+### ZAC15-062
+
+Relacja między rozpoznaniem klinicznym a histopatologicznym w chorobach miazgi przedstawia się tak, że:
+
+A. rozpoznania kliniczne wyprzedzają obraz histopatologiczny, dając zwykle hiperdiagnozę
+B. zgodność obu rozpoznań, czyli ortodiagnoza, dotyczy większości przypadków
+C. rozpoznania kliniczne w dużym odsetku okazują się hipodiagnozą
+D. oba rozpoznania są równoważne, więc wybór leczenia opiera się na obrazie mikroskopowym
+E. błąd rozpoznawczy nie przekracza kilkunastu procent, a rozbieżność dotyczy głównie zapaleń przewlekłych o obrazie włóknistym
+
+### ZAC15-063
+
+Mężczyzna 42 lata skarży się na samoistny ból zęba trzonowego żuchwy; ciepło gwałtownie nasila dolegliwość, próba na zimno pozostaje bez wyraźnej odpowiedzi, a dno głębokiego ubytku jest sperforowane zębiną próchnicową. Taki układ objawów przemawia za:
+
+A. odwracalnym zapaleniem miazgi we wczesnej fazie
+B. całkowitą martwicą miazgi bez odczynu okołowierzchołkowego
+C. przewlekłym zapaleniem miazgi o obrazie włóknistym
+D. zapaleniem zatoki szczękowej z bólem przeniesionym na zęby trzonowe i przedtrzonowe
+E. rozległym zapaleniem ropnym z ogniskami martwicy
+
+### ZAC15-064
+
+Porównanie rozpoznań klinicznych z histopatologicznymi w badaniach Baume'a wypadło najkorzystniej dla:
+
+A. hyperaemii, potwierdzonej w 23% przypadków
+B. pulpitis serosa, potwierdzonego w 20% przypadków
+C. pulpitis chronica, potwierdzonego w 11% przypadków
+D. pulpitis purulenta, potwierdzonego w 30% przypadków
+E. hyperaemii i pulpitis serosa, które objęły łącznie najliczniejszą grupę przypadków
+
+### ZAC15-065
+
+Oceń poprawność stwierdzeń dotyczących diagnostyki klinicznej chorób miazgi:
+
+1) Podział zapaleń miazgi według Wilgi oparty był na przesłankach histopatologicznych.
+2) Błąd rozpoznawczy między obrazem klinicznym a histopatologicznym wahał się od 20 do 40%.
+3) Ortodiagnozą nazywa się rozbieżność rozpoznania klinicznego i histopatologicznego.
+4) Badanie radiologiczne nie wchodzi w skład badania przedmiotowego zęba.
+5) Hipodiagnoza kliniczna prowadzi do złego wyboru metody leczenia i niepomyślnych wyników.
+
+A. 1 i 5
+B. 2 i 5
+C. 1, 3, 4 i 5
+D. tylko 4
+E. 4 i 5
+
+### ZAC15-066
+
+Przyczyną bólu odczuwanego w zębach szczęki nie jest:
+
+A. zapalenie zatoki szczękowej
+B. zapalenie stawu skroniowo-żuchwowego
+C. stenokardia lub zawał serca
+D. nietypowy ból szczęk o podłożu psychicznym
+E. nieodwracalne zapalenie miazgi zęba górnego
+
+### ZAC15-067
+
+Pacjent lat 34 zgłosił się z próchnicą głęboką drążącą do miazgi; po doszczętnym usunięciu chorobowo zmienionej zębiny miazga została punktowo odsłonięta na przestrzeni około 1 mm², a ból ustąpił po kilkudziesięciu sekundach. Rozpoznaniem i rokowaniem bezpośredniego przykrycia miazgi jest:
+
+A. przypadkowe obnażenie miazgi, w którym przykrycie bezpośrednie preparatami odontotropowymi daje dobre wyniki w 90% przypadków
+B. przypadkowe zranienie miazgi, w którym krwawienie z miejsca uszkodzenia jest objawem rozstrzygającym
+C. pulpopatia nieodwracalna z żywą miazgą, wymagająca wyłuszczenia miazgi i wypełnienia kanałów
+D. próchnicowe obnażenie miazgi, w którym przykrycie bezpośrednie daje dobre wyniki w 30–40% przypadków
+E. miazga zdrowa, w której obnażenie powstało wskutek zabiegu i nie zmienia rokowania
+
+### ZAC15-068
+
+Porównanie rokowania bezpośredniego przykrycia miazgi w przypadkowym i w próchnicowym jej obnażeniu wypada następująco:
+
+A. rokowanie jest zbliżone, ponieważ w obu sytuacjach miazga pozostaje niezakażona
+B. lepsze rokowanie ma obnażenie próchnicowe, bo powstaje jako zabieg zamierzony i kontrolowany
+C. w obu postaciach rokowanie jest złe, dlatego postępowaniem z wyboru pozostaje wyłuszczenie miazgi
+D. lepsze rokowanie ma obnażenie próchnicowe, ponieważ pozostawiona częściowo zdemineralizowana zębina ulega wtórnej mineralizacji, a miazga odkłada dokomorowo zębinę wtórną obronną
+E. lepsze rokowanie ma obnażenie przypadkowe, z dobrymi wynikami w 90% wobec 30–40% w próchnicowym
+
+### ZAC15-069
+
+Pacjentka lat 47 nie zgłasza dolegliwości bólowych; w zębie trzonowym stwierdza się głęboki ubytek próchnicowy ze sperforowaną ścianą dokomorową, wydobywający się z komory wysięk surowiczo-krwisto-ropny, nieprawidłową reakcję miazgi na bodźce, ujemną reakcję na opukiwanie oraz prawidłowy obraz radiologiczny okolicy okołowierzchołkowej. Postępowaniem z wyboru jest:
+
+A. wyłuszczenie miazgi w znieczuleniu i niezwłoczne wypełnienie kanałów
+B. leczenie biologiczne metodą przykrycia pośredniego z zastosowaniem preparatu odontotropowego
+C. antyseptyczne leczenie kanałowe poprzedzone opracowaniem komory
+D. bezpośrednie przykrycie miazgi preparatem opartym na wodorotlenku wapnia
+E. amputacja przyżyciowa miazgi z pozostawieniem miazgi korzeniowej
+
+### ZAC15-070
+
+Oceń poprawność stwierdzeń dotyczących klasyfikacji chorób miazgi według Tronstada:
+
+1) Zapalenie bezobjawowe dotyczy miazgi martwej, niewykazującej reakcji na bodźce.
+2) Miazga zdrowa obejmuje miazgę odsłoniętą wskutek powikłanego złamania korony w pierwszych godzinach po urazie.
+3) Zapalenie objawowe może występować w zapaleniach ostrych lub przewlekłych zaostrzonych.
+4) Martwica miazgi ma w tym podziale zawsze charakter całkowity.
+5) Objawy bólowe towarzyszą zaledwie niewielkiemu odsetkowi zapaleń miazgi.
+
+A. 2, 3 i 4
+B. 2, 4 i 5
+C. 1 i 3
+D. 2, 3, 4 i 5
+E. 2, 3 i 5
+
+### ZAC15-071
+
+Oceń poprawność stwierdzeń dotyczących podziału chorób miazgi według Seltzera i Bednera:
+
+1) Do grupy A zalicza się zęby z miazgą obnażoną.
+2) O zaliczeniu zęba do grupy B rozstrzyga wynik badania histopatologicznego miazgi.
+3) Ubytek próchnicowy różnej głębokości wyklucza zaliczenie zęba do grupy A.
+4) Dodatnia reakcja tkanek okołowierzchołkowych na opukiwanie przemawia za zaliczeniem zęba do grupy B.
+5) Podział ten sprowadza rozstrzygnięcie do pytania, czy miazgę można zachować przy życiu, czy należy ją usunąć.
+
+A. 3 i 4
+B. 2, 4 i 5
+C. 2, 3, 4 i 5
+D. 4 i 5
+E. 1 i 5
+
+### ZAC15-072
+
+Który czas trwania nieznacznych bólów samoistnych odpowiada pulpopatiom odwracalnym:
+
+A. 2–3 dni, z długimi przerwami między epizodami bólu
+B. kilkadziesiąt sekund od zadziałania bodźca termicznego
+C. 2–3 godziny w ciągu doby, głównie w porze nocnej
+D. kilka tygodni, z bólem narastającym w sposób ciągły
+E. 2–3 dni z bólem utrzymującym się po usunięciu bodźca i dodatnią reakcją na opukiwanie
+
+### ZAC15-073
+
+Wskaż cechę, która nie odpowiada obrazowi klinicznemu pulpopatii nieodwracalnej z miazgą martwą:
+
+A. ciemne zabarwienie korony zęba
+B. głęboki ubytek próchnicowy z częściowym zniszczeniem sklepienia komory
+C. prawidłowa reakcja miazgi na bodźce termiczne
+D. bóle występujące przy spożywaniu gorących pokarmów
+E. masy o brunatnym zabarwieniu w jamie zęba, o przykrym gnilnym zapachu
+
+### ZAC15-074
+
+Pacjent lat 19 zgłosił się dwie godziny po urazie z powikłanym złamaniem korony siekacza przyśrodkowego; ząb nie był wcześniej leczony, ma w pełni ukształtowany korzeń, miazga jest odsłonięta, a reakcja żywotności prawidłowa. Postępowaniem z wyboru jest:
+
+A. antyseptyczne leczenie kanałowe z wypełnieniem kanału
+B. bezpośrednie przykrycie miazgi preparatami odontotropowymi i odbudowa korony zęba
+C. wyłuszczenie miazgi w znieczuleniu i niezwłoczne wypełnienie kanałów
+D. przykrycie pośrednie preparatem odontotropowym i wypełnienie ostateczne
+E. amputacja przyżyciowa miazgi ze względu na ryzyko powikłań po przykryciu bezpośrednim
+
+### ZAC15-075
+
+Wskaż prawidłową kolejność zmian zachodzących w miazdze pod wpływem miejscowego czynnika patogennego:
+
+A. przekrwienie zapalne i uszkodzenie ścian naczyń → przechodzenie elementów krwi do miazgi → obrzęk i wysięk → naciek z nielicznych granulocytów i makrofagów
+B. przechodzenie elementów krwi do miazgi → przekrwienie zapalne i uszkodzenie ścian naczyń → naciek z nielicznych granulocytów i makrofagów → obrzęk i wysięk
+C. obrzęk i wysięk → przekrwienie zapalne i uszkodzenie ścian naczyń → przechodzenie elementów krwi do miazgi → naciek z nielicznych granulocytów i makrofagów
+D. przekrwienie zapalne i uszkodzenie ścian naczyń → obrzęk i wysięk → naciek z nielicznych granulocytów i makrofagów → przechodzenie elementów krwi do miazgi
+E. naciek z nielicznych granulocytów i makrofagów → przekrwienie zapalne i uszkodzenie ścian naczyń → przechodzenie elementów krwi do miazgi → obrzęk i wysięk
+
+### ZAC15-076
+
+Oceń poprawność stwierdzeń dotyczących przypadkowego obnażenia miazgi:
+
+1) Polega ono na niezamierzonym uszkodzeniu zdrowej zębiny oddzielającej dno ubytku od miazgi, bez naruszenia jej ciągłości.
+2) Ból powstający w chwili obnażenia utrzymuje się przez kilka godzin.
+3) U osób starszych odczucia bólowe są silniejsze niż u pacjentów młodych.
+4) W miejscu obnażenia miazga ma sinawe zabarwienie i zapada się w głąb ubytku.
+5) Duża komora zęba i nadmiernie rozwinięte rogi miazgi zmniejszają ryzyko takiego uszkodzenia.
+
+A. tylko 3
+B. tylko 4
+C. 2, 3, 4 i 5
+D. 1, 4 i 5
+E. tylko 1
+
+### ZAC15-077
+
+Oceń poprawność stwierdzeń dotyczących zmian w miazdze w zaawansowanym zapaleniu nieodwracalnym:
+
+1) Z naczyń wędrują bardzo liczne granulocyty obojętnochłonne i makrofagi, tworzące nacieki zapalne.
+2) Powstające ropnie lub ogniska martwicy mogą ulec otorbieniu, a nawet kalcyfikacji.
+3) Zębniaki mają strukturę zębiny i mogą zespalać się z zębiną tworzącą wewnętrzną ścianę komory lub kanału.
+4) Powierzchnia polipa miazgi jest zwykle pokryta nabłonkiem przeszczepionym z błony śluzowej jamy ustnej.
+5) W przewlekłych zapaleniach miazgi nacieki składają się z limfocytów, makrofagów i komórek plazmatycznych.
+
+A. tylko 2
+B. wszystkie wymienione
+C. 1, 2, 3 i 5
+D. 1, 3 i 5
+E. 2, 3, 4 i 5
+
+### ZAC15-078
+
+Które uzasadnienie leczenia zmian zapalnych miazgi przebiegających bez bólów samoistnych jest prawidłowe:
+
+A. brak bólu oznacza, że proces jest już nieodwracalny i wymaga wyłuszczenia miazgi
+B. zapalenie ograniczone do miejsca działania bodźca ustępuje samoistnie, więc leczenie sprowadza się do odbudowy ubytku
+C. stałe działanie bodźców na obnażone kanaliki może przekroczyć próg tolerancji miazgi i uniemożliwić odkładanie zębiny wtórnej
+D. obnażone kanaliki zębinowe zostają uszczelnione zębiną wtórną niezależnie od czasu działania bodźca, dlatego leczenie odracza się do chwili pojawienia się bólów samoistnych
+E. reakcja miazgi na bodźce jest w tych stanach zniesiona, co uzasadnia leczenie kanałowe
+
+### ZAC15-079
+
+Wskaż objaw, którego nie stwierdza się w pulpopatiach odwracalnych:
+
+A. przemijające dolegliwości po przyjmowaniu pokarmów
+B. nieco przedłużona reakcja miazgi na bodźce termiczne
+C. ubytek próchnicowy lub niepróchnicowego pochodzenia o różnej głębokości
+D. punktowe odsłonięcie miazgi w dnie ubytku po usunięciu zębiny próchnicowej
+E. dodatnia reakcja tkanek okołowierzchołkowych na opukiwanie
+
+### ZAC15-080
+
+Przyczyną znacznie gorszego rokowania przykrycia bezpośredniego w próchnicowym obnażeniu miazgi niż w obnażeniu przypadkowym jest:
+
+A. większa powierzchnia obnażenia, przekraczająca 1 mm²
+B. wykonanie zabiegu poza warunkami aseptycznymi, obniżające skuteczność do 90%
+C. dłuższe utrzymywanie się bólu, przekraczające kilkadziesiąt sekund
+D. utrata zdolności miazgi do odkładania dokomorowo zębiny wtórnej obronnej, przez co pozostawiona zdemineralizowana zębina nie ulega wtórnej mineralizacji
+E. zakażenie odsłoniętej miazgi, przy którym dobre wyniki uzyskuje się w 30–40% przypadków
+
+### ZAC15-081
+
+Oceń poprawność stwierdzeń dotyczących zmian w miazdze w ubytkach niepróchnicowego i próchnicowego pochodzenia:
+
+1) Do ubytków niepróchnicowego pochodzenia zalicza się abrazję, atrycję, abfrakcję i erozję.
+2) Bakterie wnikają do kanalików zębinowych dopiero po zniszczeniu klinicznie zdrowej zębiny.
+3) Leczenie zachowawcze metodą przykrycia pośredniego daje w tych ubytkach dobre wyniki.
+4) Bóle występujące podczas szczotkowania zębów są wywołane bodźcami chemicznymi.
+5) Toksyny bakteryjne działają cytotoksycznie na miazgę, wywołując w niej miejscowe stany zapalne.
+
+A. 2, 3 i 5
+B. 2, 3 i 4
+C. tylko 1
+D. 1, 3 i 5
+E. 1 i 3
+
+### ZAC15-082
+
+Podział chorób miazgi według Ingle'a i wsp., w odróżnieniu od podziału Cohena i Burnsa, obejmuje dodatkowo:
+
+A. odwracalne pulpopatie
+B. nieodwracalne pulpopatie
+C. martwicę miazgi
+D. rozrostowe pulpopatie
+E. zapalenie przy komorze otwartej
+
+### ZAC15-083
+
+Oceń poprawność stwierdzeń dotyczących podziałów chorób miazgi według Barańskiej-Gachowskiej i Arabskiej-Przedpełskiej:
+
+1) W podziale Barańskiej-Gachowskiej zapalenie nieodwracalne dzieli się na przebiegające przy komorze zamkniętej i przy komorze otwartej.
+2) W podziale Arabskiej-Przedpełskiej pulpopatie nieodwracalne ograniczono do przypadków z miazgą żywą.
+3) Zapalenie odwracalne bezobjawowe w podziale Barańskiej-Gachowskiej obejmuje postać z przypadkowym i z próchnicowym obnażeniem miazgi.
+4) W podziale Arabskiej-Przedpełskiej pominięto kategorię miazgi zdrowej bez objawów zapalnych.
+5) Oba podziały opierają się na rozpoznaniach histopatologicznych ustalanych na podstawie objawów klinicznych.
+
+A. tylko 5
+B. 3 i 4
+C. 1 i 3
+D. 2 i 3
+E. żadne z wymienionych
+
+### ZAC15-084
+
+Która ocena relacji między przypadkowym obnażeniem a przypadkowym zranieniem miazgi jest prawidłowa:
+
+A. oba pojęcia są tożsame, ponieważ każdą odsłoniętą miazgę uznaje się za obnażoną
+B. zranienie narusza strukturę miazgi i daje częściej powikłania niż typowe obnażenie
+C. obnażenie polega na przerwaniu ciągłości zębiny i uszkodzeniu struktury miazgi, a zranienie jej nie narusza
+D. różnią się tylko nasileniem bólu, który w obu przypadkach mija w ciągu kilkudziesięciu sekund, a leczenie w obu polega na przykryciu bezpośrednim
+E. zranienie zdarza się bardzo rzadko, dlatego nie wyróżnia się go jako osobnej postaci
+
+### ZAC15-085
+
+Oceń poprawność stwierdzeń dotyczących martwicy miazgi:
+
+1) Miazga martwicza ma najczęściej konsystencję płynną i daje się usunąć z kanału wyłącznie we fragmentach.
+2) Badanie chlorkiem etylu i badanie prądem elektrycznym nie wywołują reakcji.
+3) Zdjęcie rentgenowskie wykazuje poszerzenie szpary ozębnej wokół wierzchołka korzenia.
+4) Przyczyną może być przerwanie pęczka naczyniowo-nerwowego.
+5) W zębach pokrytych koronami wiarygodnym sposobem oceny żywotności jest badanie chlorkiem etylu.
+
+A. 1, 2 i 4
+B. 2 i 4
+C. 2 i 5
+D. 2 i 3
+E. 1, 3, 4 i 5
+
+### ZAC15-086
+
+Pacjent 41 lat, ząb trzonowy żuchwy z głębokim ubytkiem próchnicowym i częściowo zniszczonym sklepieniem komory; w komorze płynna zawartość barwy brunatnej o gnilnym zapachu, przesuwanie zgłębnika przez rozpadłą tkankę jest niebolesne, ból pojawia się dopiero przy nakłuciu tkanki w głębi kanału, zdjęcie rentgenowskie nie wykazuje zmian okołowierzchołkowych. Rozpoznanie to:
+
+A. zgorzel częściowa (gangraena pulpae partialis)
+B. martwica miazgi (necrosis pulpae)
+C. pulpopatia nieodwracalna z żywą miazgą
+D. przewlekłe zapalenie tkanek okołowierzchołkowych na tle zgorzeli miazgi
+E. zgorzel całkowita (gangraena pulpae totalis)
+
+### ZAC15-087
+
+Oceń poprawność stwierdzeń dotyczących zgorzeli miazgi:
+
+1) Beztlenowce zakażające wtórnie martwą miazgę stanowią około połowy jej flory bakteryjnej.
+2) Istotą procesów chemicznych prowadzących do zgorzeli jest fermentacja węglowodanów, dająca kwaśne środowisko.
+3) Do najważniejszych beztlenowców gnilnych należą Gram-dodatnie Prevotella i Porphyromonas.
+4) Wśród ostatecznych produktów rozpadu zgorzelinowego znajduje się kwas mlekowy.
+5) Gazy powstające przy zamkniętej komorze mogą przepchnąć produkty rozpadu przez otwór wierzchołkowy.
+
+A. 2 i 3
+B. 2 i 5
+C. 2 i 4
+D. 1, 2, 3 i 5
+E. tylko 1
+
+### ZAC15-088
+
+Relację między martwicą a zgorzelą miazgi prawidłowo opisuje stwierdzenie, że:
+
+A. martwica i zgorzel wymagają odmiennego postępowania leczniczego, zależnego od wyniku badania żywotności
+B. martwa miazga w środowisku jamy ustnej nie zawsze ulega rozpadowi gnilnemu
+C. moment przejścia martwicy w zgorzel można uchwycić na podstawie reakcji na opukiwanie
+D. gnilny zapach jest jedynym klinicznym wskaźnikiem pozwalającym odróżnić oba stany
+E. zgorzel nigdy nie daje odczynów w tkankach okołowierzchołkowych, a martwica daje je najczęściej
+
+### ZAC15-089
+
+Oceń poprawność stwierdzeń dotyczących zgorzeli całkowitej:
+
+1) Proces obejmuje wyłącznie miazgę korzeniową, oszczędzając miazgę komorową.
+2) Brak objawów ze strony tkanek okołowierzchołkowych zdarza się najczęściej wtedy, gdy proces toczy się przy komorze otwartej.
+3) Określenie gangraena pulpae odnosi się do stanu miazgi, a nie do rozpoznania.
+4) Zawartość komory jest krwisto-ropna, a korona zęba zachowuje prawidłowe zabarwienie.
+5) Rozpoznanie zapalenia tkanek okołowierzchołkowych na tle zgorzeli stawia się po wykonaniu zdjęcia rentgenowskiego.
+
+A. tylko 2
+B. 2, 3 i 4
+C. 1, 2 i 4
+D. 3 i 5
+E. 2, 3 i 5
+
+### ZAC15-090
+
+Oceń poprawność stwierdzeń dotyczących pulpopatii nieodwracalnych z żywą miazgą:
+
+1) Przy komorze zamkniętej jej sklepienie stanowi zdemineralizowana zębina próchnicowa.
+2) Miazga w tych stanach pozostaje wolna od zakażenia bakteryjnego.
+3) Ubytek bywa wypełniony polipem wyrastającym z komory zęba.
+4) Reakcja na opukiwanie jest w tej grupie zawsze ujemna.
+5) Przy znacznym wysięku ropnym rozpadłą miazgę usuwa się po podaniu znieczulenia nasiękowego.
+
+A. 1 i 3
+B. 1, 2 i 4
+C. 3 i 5
+D. 1 i 5
+E. 1, 2, 3 i 5
+
+### ZAC15-091
+
+Czas trwania ostrej fazy zapalenia miazgi, po którym odczyn naczyniowy ustępuje miejsca zmianom zwyrodnieniowym, rozplemowi lub zanikowi, wynosi:
+
+A. 48 godzin
+B. 2 tygodnie
+C. 7 dni
+D. 4 tygodnie
+E. 3 miesiące
+
+### ZAC15-092
+
+Oceń poprawność stwierdzeń dotyczących warunków anatomicznych gojenia miazgi:
+
+1) W naczyniach miazgi występują mnogie anastomozy tętniczo-żylne, pozwalające wyrównywać ciśnienie.
+2) Zaopatrzenie miazgi w krew przypadające na jednostkę masy jest niskie w porównaniu z narządami ważnymi dla życia.
+3) Miazga otoczona tkankami twardymi wyrównuje gromadzący się wysięk obrzękiem tkanki.
+4) Warunkiem samoistnego ustąpienia niewielkiego procesu zapalnego po urazie jest brak kontaktu miazgi ze środowiskiem jamy ustnej.
+5) Miazga żywa nie ulega zakażeniu.
+
+A. 1, 4 i 5
+B. 2, 4 i 5
+C. 1, 3 i 4
+D. 1, 2, 4 i 5
+E. żadne z wymienionych
+
+### ZAC15-093
+
+Chory 22 lata zgłasza się z powodu przyciemnienia korony siekacza przyśrodkowego szczęki, urażonego przed dwoma laty; ząb nie ma ubytku próchnicowego ani wypełnienia i nie boli, badanie chlorkiem etylu oraz prądem elektrycznym nie wywołuje reakcji, opukiwanie i obmacywanie okolicy wierzchołka są niebolesne, zdjęcie rentgenowskie nie wykazuje zmian okołowierzchołkowych. Rozpoznanie to:
+
+A. zgorzel częściowa (gangraena pulpae partialis)
+B. przewlekłe ziarninowe zapalenie tkanek okołowierzchołkowych na tle zgorzeli miazgi
+C. zgorzel całkowita (gangraena pulpae totalis)
+D. martwica miazgi (necrosis pulpae)
+E. pulpopatia nieodwracalna z żywą miazgą
+
+### ZAC15-094
+
+Wynikiem diagnozy odroczonej przemawiającym za nieodwracalnością pulpopatii jest:
+
+A. ustąpienie dolegliwości bólowych po usunięciu czynników drażniących
+B. prawidłowa reakcja na bodźce po szczelnym zamknięciu ubytku
+C. brak reakcji na chlorek etylu i na badanie prądem elektrycznym przy niebolesnym opukiwaniu zęba
+D. wzmożona reakcja na ciepło przy zachowanej prawidłowej reakcji na zimno
+E. nasilenie objawów klinicznych i nieprawidłowa reakcja na bodźce
+
+### ZAC15-095
+
+Który mechanizm zapewnia miazdze zdolność wytwarzania zębiny wtórnej mimo zniszczenia pierwotnych odontoblastów:
+
+A. mnogie anastomozy tętniczo-żylne wyrównujące ciśnienie w naczyniach miazgi
+B. udział naczyń tkanki miazgowo-ozębnowej w regulacji ukrwienia wierzchołka korzenia
+C. samowyleczenie mikroropni powstających przy zamkniętej komorze przez ziarninowanie, zwłóknienie lub zwapnienie
+D. odkładanie zębiny wtórnej przez zachowane pierwotne odontoblasty korony
+E. przekształcanie się niezróżnicowanych komórek tkanki łącznej w odontoblasty
+
+### ZAC15-096
+
+Określenie zgorzelinowe zapalenie miazgi (pulpitis gangraenosa) odnosi się do stanu, w którym:
+
+A. zgorzel obejmuje część miazgi, a pozostała jej część jest żywa, przeważnie zapalnie zmieniona
+B. cała miazga koronowa i korzeniowa uległa rozpadowi gnilnemu, a tkanki okołowierzchołkowe pozostają bez zmian
+C. zgorzel obejmuje część miazgi, a pozostała jej część jest prawidłowa i niezmieniona zapalnie
+D. rozpad gnilny szerzy się od strony wierzchołka korzenia w kierunku komory zęba
+E. zapalenie miazgi przebiega z ogniskami martwicy, które nie uległy jeszcze rozpadowi gnilnemu
+
+### ZAC15-097
+
+Przyczyną pozostawania martwiczej miazgi w jamie zęba, mimo ogólnej zdolności ustroju do usuwania tkanek martwiczych, jest:
+
+A. słabe unaczynienie chłonne miazgi korzeniowej uniemożliwiające odprowadzenie produktów rozpadu
+B. zamknięcie otworu wierzchołkowego przez odkładającą się zębinę wtórną patologiczną
+C. zbita konsystencja martwiczej miazgi, oporna na działanie enzymów proteolitycznych
+D. umiejscowienie miazgi w komorze o ścianach utworzonych przez zębinę
+E. kwaśne środowisko powstające w miazdze wskutek fermentacji węglowodanów
+
+### ZAC15-098
+
+Pacjentka 26 lat, ząb trzonowy z rozległym ubytkiem próchnicowym wypełnionym miękką, łatwo krwawiącą tkanką wyrastającą z komory; badanie żywotności dodatnie, z komory nie wydobywa się wysięk ropny, zdjęcie rentgenowskie bez zmian okołowierzchołkowych. Postępowaniem z wyboru jest:
+
+A. usunięcie rozpadłej miazgi bez znieczulenia i antyseptyczne leczenie kanałowe
+B. przykrycie miazgi opatrunkiem biologicznym i szczelne zamknięcie ubytku
+C. antyseptyczne leczenie kanałowe bez wyłuszczania miazgi komorowej
+D. odroczenie decyzji terapeutycznej do czasu ponownej oceny reakcji na bodźce
+E. wyłuszczenie miazgi w znieczuleniu i wypełnienie jamy zęba
+
+### ZAC15-099
+
+Oceń poprawność stwierdzeń dotyczących zgorzeli częściowej:
+
+1) Przesuwanie ostrza zgłębnika przez warstwę rozpadłej tkanki jest niebolesne.
+2) Proces szerzy się od strony komory w kierunku kanału.
+3) Zdjęcie rentgenowskie wykazuje przejaśnienie w tkankach okołowierzchołkowych.
+4) Badanie żywotności miazgi może dać wynik dodatni lub ujemny, zależnie od rozległości procesu.
+5) Bolesną, zapalnie zmienioną miazgę usuwa się bez znieczulenia.
+
+A. 1, 4 i 5
+B. 1, 2 i 4
+C. 1, 2 i 5
+D. tylko 4
+E. 1, 3, 4 i 5
+
+### ZAC15-100
+
+Do warunków niezbędnych do powstania rozpadu gnilnego miazgi nie należy:
+
+A. dostęp tlenu umożliwiający rozwój drobnoustrojów
+B. obecność martwej tkanki
+C. dostęp drobnoustrojów gnilnych
+D. wilgoć niezbędna do życia i rozmnażania bakterii
+E. odpowiednia temperatura umożliwiająca rozwój drobnoustrojów
+
+### ZAC15-101
+
+Po obumarciu miazgi bez rozpadu gnilnego w badaniu zęba nie stwierdza się:
+
+A. ciemniejszej barwy korony i matowego szkliwa
+B. ujemnego wyniku badania chlorkiem etylu i prądem elektrycznym
+C. przejaśnienia w tkankach okołowierzchołkowych w zdjęciu rentgenowskim
+D. niebolesnego opukiwania i obmacywania okolicy wierzchołka korzenia zęba
+E. dodatniej reakcji na badanie rozgrzaną gutaperką
+
+### ZAC15-102
+
+Kolejność następstw długotrwałego działania silnego czynnika drażniącego na miazgę jest następująca:
+
+A. zapalenie ostre → martwica miazgi → faza nieodwracalna → zasiedlenie tkanki przez drobnoustroje
+B. zapalenie ostre → zasiedlenie tkanki przez drobnoustroje → faza nieodwracalna → martwica miazgi
+C. faza nieodwracalna → zapalenie ostre → martwica miazgi → zasiedlenie tkanki przez drobnoustroje
+D. zapalenie ostre → faza nieodwracalna → martwica miazgi → zasiedlenie tkanki przez drobnoustroje
+E. zapalenie ostre → faza nieodwracalna → zasiedlenie tkanki przez drobnoustroje → martwica miazgi
+
+### ZAC15-103
+
+Relację między tempem odkładania zębiny a etapem życia zęba opisuje prawidłowo stwierdzenie:
+
+A. tworzenie zębiny ustaje wraz z ukończeniem rozwoju zęba i wznawia się dopiero pod wpływem bodźców patologicznych
+B. zębina odkładana po ukończeniu rozwoju przyrasta szybciej niż zębina powstająca w okresie rozwoju
+C. główną masę zęba stanowi zębina odkładana już po ukończeniu jego rozwoju
+D. zwolnienie tempa odkładania zębiny po ukończeniu rozwoju dotyczy zębiny obronnej, a nie tej powstającej bez bodźców patologicznych
+E. tworzenie zębiny trwa przez całe życie miazgi, lecz po ukończeniu rozwoju zęba ulega zwolnieniu
+
+### ZAC15-104
+
+Wskaż stwierdzenie, które nie jest prawdziwe w odniesieniu do etiologii chorób miazgi:
+
+A. zmiany chorobowe miazgi spotyka się czasem w zębach pozornie zdrowych
+B. w większości przypadków choroby miazgi rozwijają się na tle drażniącego procesu próchnicowego
+C. choroby miazgi w zębach wolnych od próchnicy są następstwem przyczyn pochodzenia wewnętrznego
+D. największą grupę czynników etiologicznych stanowią przyczyny zakaźne
+E. do czynników niezakaźnych zalicza się bodźce mechaniczne, termiczne i chemiczne, a efekt ich działania zależy od czasu, siły i rozległości powierzchni objętej ich wpływem
+
+### ZAC15-105
+
+Oceń poprawność stwierdzeń dotyczących polipa miazgi:
+
+1) Polip powstaje wtedy, gdy miazga mimo działania bodźca nie obumiera, lecz zaczyna proliferować.
+2) Polip miazgi wyłania się z ujścia kanału korzeniowego.
+3) Jego podłożem jest rozrost ziarniny z dużą ilością młodych naczyń.
+4) W obrębie ziarniny powstają nacieki zapalne zawierające także komórki tuczne.
+5) Mimo długiego utrzymywania się polipa miazga po jakimś czasie obumiera.
+
+A. 3 i 4
+B. 1, 4 i 5
+C. 1, 2, 3 i 5
+D. 2, 3, 4 i 5
+E. 1, 3, 4 i 5
+
+### ZAC15-106
+
+Zależność między funkcjami miazgi a rolą zębiny przedstawia się następująco:
+
+A. funkcje miazgi dają się wyodrębnić i opisać niezależnie od roli zębiny
+B. funkcji miazgi nie da się oddzielić od roli zębiny — są ściśle połączone i uzupełniają się wzajemnie
+C. miazga wpływa na procesy zachodzące w zębinie, natomiast nie uczestniczy w procesach cementu i szkliwa
+D. miazga bierze udział w procesach fizjologicznych zębiny, lecz nie w procesach patologicznych
+E. miazga uczestniczy w procesach zębiny, cementu i szkliwa przez cały okres żywotności zęba, natomiast w procesach tkanek okołowierzchołkowych dopiero po jej obumarciu
+
+### ZAC15-107
+
+Oceń poprawność stwierdzeń dotyczących zębiny odkładanej po ukończeniu rozwoju zęba:
+
+1) Zębiną pierwotną nazywamy zębinę odkładaną po całkowitym ukształtowaniu zęba.
+2) Zębina wtórna fizjologiczna jest oddzielona od zębiny pierwotnej ciemniej zabarwioną linią.
+3) Zębina wtórna fizjologiczna ma mniej kanalików niż zębina pierwotna, a ich przebieg jest kręty.
+4) Zębina wtórna fizjologiczna powstaje jako wynik fizjologicznej funkcji odontoblastów, bez udziału bodźców patologicznych.
+5) Zębina trzeciorzędowa reakcyjna odkłada się w odpowiedzi na bodźce fizjologiczne, bez udziału czynników zewnętrznych.
+
+A. tylko 1
+B. 2, 3 i 5
+C. 2, 3 i 4
+D. 1, 2, 3 i 4
+E. 1, 2 i 3
+
+### ZAC15-108
+
+Oceń poprawność stwierdzeń dotyczących zwapnień i zaostrzeń w przebiegu zapaleń miazgi:
+
+1) Drobne twory wapniowe powstające po kalcyfikacji ognisk martwicy mają nieregularną budowę z koncentrycznie układającymi się sferami wapienia.
+2) Zębniaki są mniejszymi ogniskami mineralizacji niż otorbione twory wapniowe powstałe z ognisk martwicy.
+3) Zaostrzenie przewlekłego zapalenia miazgi wiąże się z napływem limfocytów i komórek plazmatycznych.
+4) W miazdze nie toczą się nigdy jednolite procesy chorobowe.
+5) Utrzymywanie się czynnika drażniącego po początkowej fazie zapalenia prowadzi do zmian nadal odwracalnych.
+
+A. tylko 2
+B. 1 i 4
+C. 1 i 3
+D. 1, 3 i 4
+E. 1 i 5
+
+### ZAC15-109
+
+Po urazowym obnażeniu miazgi bakterie i produkty ich metabolizmu przenikają do niej:
+
+A. przez kanaliki zębiny obnażonej po starciu szkliwa
+B. bezpośrednio z jamy ustnej, bez pokonywania bariery zębinowej
+C. przez kieszonkę patologiczną i boczne odgałęzienia kanału
+D. drogą krwiobiegu, wraz z krwią docierającą przez otwór wierzchołkowy
+E. od strony ubytku próchnicowego, przez zdemineralizowaną zębinę o poszerzonym świetle kanalików
+
+### ZAC15-110
+
+Pacjentka 58 lat, ząb przedtrzonowy opracowywany wiertłem bez chłodzenia, następnie wytrawiany i wypełniony materiałem złożonym; w tym zębie stwierdzano już wcześniej niewielkie zmiany patologiczne w miazdze. O wystąpieniu zapalenia miazgi rozstrzyga w tym przypadku przede wszystkim:
+
+A. siła pojedynczego bodźca termicznego wytworzonego podczas opracowywania zębiny
+B. rozległość powierzchni zębiny odsłoniętej w trakcie preparacji ubytku
+C. kumulujące się działanie urazów mechanicznych, termicznych i chemicznych
+D. rodzaj materiału wypełniającego zastosowanego do ostatecznej odbudowy
+E. wiek pacjentki, który obok ogólnego stanu zdrowia i aktualnego stanu miazgi warunkuje jej reakcje obronne
+
+### ZAC15-111
+
+Pacjent 47 lat zgłasza nawracające, samoistne bóle zęba trzonowego bez ubytku próchnicowego i bez zmian w tkankach okołowierzchołkowych; na zdjęciu rentgenowskim widoczne są w obrębie zębiny twory o wysyceniu zbliżonym do niej, uwypuklające jej wewnętrzną powierzchnię ku miazdze. Ich obecność:
+
+A. świadczy o rozpoczynającym się procesie zapalnym w tkankach okołowierzchołkowych
+B. tłumaczy bóle uciskiem na włókna nerwowe i zapowiada utrudnione leczenie endodontyczne
+C. pozostaje bez znaczenia klinicznego i nie zmienia planu leczenia
+D. pozwala zaliczyć zmiany do zębiniaków wolnych, niezależnie od ich stosunku do zębiny
+E. przemawia za bólem odbitym i nakazuje szukać przyczyny w zębach sąsiednich, ponieważ same zwapnienia nie dają dolegliwości
+
+### ZAC15-112
+
+Ograniczenie często popełnianych błędów rozpoznawczych w chorobach miazgi zapewnia:
+
+A. oparcie rozpoznania na samym wnikliwym badaniu przedmiotowym
+B. dokładna analiza objawów subiektywnych i obiektywnych łącznie
+C. oparcie rozpoznania na dokładnie zebranym wywiadzie i zgłaszanych dolegliwościach
+D. uznanie zdjęcia rentgenowskiego za badanie rozstrzygające o rozpoznaniu
+E. ograniczenie badania przedmiotowego do oglądania i badania żywotności miazgi, uzupełnianych zdjęciem rentgenowskim przy podejrzeniu zmian okołowierzchołkowych

@@ -1,0 +1,484 @@
+ID: ORT10-031
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących następstw braku zęba dla sąsiednich struktur:
+
+1) najczęstszym problemem jest intruzja zębów przeciwstawnych
+2) zęby sąsiadujące z luką nachylają się w jej kierunku
+3) przy licznych brakach dochodzi do podwyższenia wysokości zwarcia
+4) przy licznych brakach obserwuje się szparowatość w przednim odcinku
+5) pozostała przestrzeń jest zawsze wystarczająca do odbudowy implantologicznej
+
+A. żadne z wymienionych
+B. 4 i 5
+C. 2 i 5
+D. 2 i 4
+E. 1, 3, 4 i 5
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+W wyniku braku zęba dochodzi do **nachylania się zębów sąsiadujących** z luką w jej kierunku, a przy licznych brakach — do migracji zębów pozostałych, wychylania się i **szparowatości w przednim odcinku** łuków. Najczęstszym problemem po stronie przeciwstawnej jest **ekstruzja**, nie intruzja: ząb pozbawiony antagonisty wysuwa się z zębodołu. Wysokość zwarcia ulega przy licznych brakach **zaniżeniu**, a nie podwyższeniu. Pozostała przestrzeń bywa wówczas **niewystarczająca** do odbudowy implanto-protetycznej — zarówno w wymiarze mezjalno-dystalnym, jak i wertykalnym.
+
+PROJEKT:
+encja: następstwa braku zęba dla sąsiednich struktur
+prawda: 2, 4
+fałsz: 1 — po stronie przeciwstawnej dochodzi do ekstruzji, nie intruzji; 3 — wysokość zwarcia ulega zaniżeniu; 5 — przestrzeń bywa niewystarczająca do odbudowy
+dowód: [11.5.1.1] ekstruzja zębów przeciwstawnych i nachylanie się zębów sąsiadujących
+A: mutacja=usunięcie pozycji 2, 4 | kotwica=skrajność bywa kluczem | granica=dwie pozycje są prawdziwe
+B: mutacja=podmiana pozycji 2 na 5 | kotwica=zachowuje prawdziwą pozycję o szparowatości | granica=przestrzeń bywa niewystarczająca
+C: mutacja=podmiana pozycji 4 na 5 | kotwica=zachowuje prawdziwą pozycję o nachyleniu | granica=przestrzeń bywa niewystarczająca
+D: KLUCZ
+E: mutacja=podmiana pozycji 2 na 1, 3, 5 | kotwica=zachowuje prawdziwą pozycję o szparowatości | granica=trzy dodane pozycje są odwrócone
+
+---
+
+ID: ORT10-032
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Zgodnie z zasadą złotej proporcji szerokość korony zęba siecznego bocznego górnego powinna stanowić szerokości korony zęba siecznego przyśrodkowego:
+
+A. 1/2
+B. 3/5
+C. 2/3
+D. 3/4
+E. 4/5
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Zasada złotej proporcji przyjmuje, że szerokość korony zęba siecznego **bocznego** górnego powinna stanowić **2/3** szerokości korony zęba siecznego **przyśrodkowego**. Ponieważ szerokość zęba przyśrodkowego wynosi w większości przypadków **8–10 mm**, dobrze zharmonizowana szerokość zęba bocznego wyniesie odpowiednio **5,5 mm** przy 8,0 mm, **6,0 mm** przy 9,0 mm i **6,7 mm** przy 10,0 mm. Zasada służy oszacowaniu przestrzeni potrzebnej dla odbudowy koron; gdy uzyskanie jej jest trudne, rozważa się **stripping** zębów siecznych przyśrodkowych i kłów.
+
+PROJEKT:
+encja: złota proporcja w planowaniu odbudowy siekacza bocznego
+dowód: [11.5.1.1] powinna stanowić 2/3 szerokości korony zęba siecznego przyśrodkowego
+A: mutacja=proporcja | kotwica=połowa brzmi jak prosta zależność | granica=źródło podaje 2/3
+B: mutacja=proporcja | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 2/3
+C: KLUCZ
+D: mutacja=proporcja | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 2/3
+E: mutacja=proporcja | kotwica=zbliżona szerokość brzmi estetycznie | granica=źródło podaje 2/3
+
+---
+
+ID: ORT10-033
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjentka z wrodzonym brakiem zawiązka zęba siecznego bocznego górnego. Szerokość korony zęba siecznego przyśrodkowego wynosi 9,0 mm. Zharmonizowana szerokość korony odbudowywanego zęba bocznego wynosi:
+
+A. 4,5 mm
+B. 5,5 mm
+C. 6,0 mm
+D. 6,7 mm
+E. 7,5 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Przy szerokości zęba siecznego przyśrodkowego wynoszącej **9,0 mm** dobrze zharmonizowana szerokość korony zęba bocznego wyniesie **6,0 mm** — zgodnie z zasadą **2/3**. Pozostałe wartości również pochodzą z tego samego szeregu, ale odpowiadają innym punktom wyjścia: **5,5 mm** przy zębie przyśrodkowym o szerokości 8,0 mm, a **6,7 mm** przy szerokości 10,0 mm. To najsilniejsze pułapki, bo są liczbami prawdziwymi, tylko dla innego pacjenta. Niezależnie od wyniku należy zapewnić minimum **1,0 mm** przestrzeni między implantem a zębem sąsiednim z każdej strony.
+
+PROJEKT:
+encja: obliczenie szerokości odbudowy przy złotej proporcji
+dowód: [11.5.1.1] 6,0 mm dla zęba siecznego centralnego o szerokości 9,0 mm
+A: mutacja=wartość | kotwica=połowa z 9 mm brzmi wiarygodnie | granica=proporcja wynosi 2/3, nie 1/2
+B: mutacja=punkt wyjścia | kotwica=prawdziwa wartość, ale dla zęba 8,0 mm | granica=tu ząb przyśrodkowy ma 9,0 mm
+C: KLUCZ
+D: mutacja=punkt wyjścia | kotwica=prawdziwa wartość, ale dla zęba 10,0 mm | granica=tu ząb przyśrodkowy ma 9,0 mm
+E: mutacja=wartość | kotwica=zbliżona szerokość brzmi estetycznie | granica=proporcja wynosi 2/3
+
+---
+
+ID: ORT10-034
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena przestrzeni wymaganej między implantem a zębem sąsiednim jest prawidłowa?
+
+A. wystarczy bezpośredni kontakt implantu z korzeniem zęba
+B. wymagane jest minimum 1,0 mm z każdej strony
+C. wymagane jest minimum 3,0 mm z każdej strony
+D. przestrzeń ta nie ma znaczenia dla brodawki międzyzębowej
+E. przestrzeń mierzy się wyłącznie na wysokości koron
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Szerokość przestrzeni dostępna pomiędzy sąsiednimi zębami **na wysokości grzbietu wyrostka zębodołowego** powinna zapewniać miejsce na osadzenie implantu oraz **minimum 1,0 mm** przestrzeni pomiędzy implantem a zębem sąsiednim z każdej strony. Cel jest podwójny: umożliwienie prawidłowego **wgojenia się implantu** oraz **ochrona brodawki międzyzębowej** — twierdzenie o braku znaczenia dla brodawki jest więc odwróceniem. Pomiar na wysokości koron byłby mylący, bo korzenie zębów sąsiednich mogą się zbiegać, co jest typowe przy wrodzonym braku siekaczy bocznych.
+
+PROJEKT:
+encja: przestrzeń między implantem a zębem sąsiednim
+dowód: [11.5.1.1] minimum 1,0 mm przestrzeni pomiędzy implantem a zębem sąsiednim
+A: mutacja=wymóg | kotwica=ciasne osadzenie sugeruje stabilność | granica=potrzeba minimum 1,0 mm odstępu
+B: KLUCZ
+C: mutacja=wartość | kotwica=większy margines brzmi bezpieczniej | granica=źródło podaje 1,0 mm
+D: mutacja=znaczenie | kotwica=brodawka to tkanka miękka, nie kostna | granica=odstęp służy właśnie jej ochronie
+E: mutacja=poziom pomiaru | kotwica=korony są najlepiej widoczne | granica=mierzy się na grzbiecie wyrostka
+
+---
+
+ID: ORT10-035
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących wyrostka zębodołowego przy braku zęba:
+
+1) w przypadku agenezji zęba wyrostek jest niski, wąski i klepsydrowaty
+2) rozwój wyrostka jest niezależny od obecności zęba w zębodole
+3) po ekstrakcji bezzębny odcinek wyrostka ulega przerostowi
+4) większa resorpcja zachodzi od strony wargowej niż językowej
+5) atrofia wyrostka zatrzymuje się po upływie trzech miesięcy
+
+A. 1 i 4
+B. tylko 1
+C. 1, 2 i 5
+D. 4 i 5
+E. 1 i 3
+
+KLUCZ: a
+
+WYJAŚNIENIE:
+Rozwój wyrostka zębodołowego i utrzymanie jego objętości są **nierozerwalnie związane** z rozwojem i obecnością zęba w zębodole — przy agenezji wyrostek jest **niski, wąski i klepsydrowaty**, a po ekstrakcji ulega **atrofii**, nie przerostowi. Większa resorpcja zachodzi od strony **wargowej** niż językowej, co ma bezpośrednie znaczenie estetyczne przy planowaniu implantu. Atrofia nie zatrzymuje się po trzech miesiącach: w okresie **3–12 miesięcy** po ekstrakcji następuje redukcja szerokości wyrostka o **3,9 mm** i wysokości o **1,6 mm**.
+
+PROJEKT:
+encja: wyrostek zębodołowy przy braku zęba
+prawda: 1, 4
+fałsz: 2 — rozwój wyrostka jest nierozerwalnie związany z obecnością zęba; 3 — po ekstrakcji wyrostek ulega atrofii, nie przerostowi; 5 — redukcja postępuje w okresie 3–12 miesięcy
+dowód: [11.5.1.2] jest on niski, wąski, klepsydrowaty. Po ekstrakcji zęba bezzębny
+A: KLUCZ
+B: mutacja=usunięcie pozycji 4 | kotwica=opis agenezji jest prawdziwy | granica=pomija asymetrię resorpcji
+C: mutacja=podmiana pozycji 4 na 2, 5 | kotwica=zachowuje prawdziwą pozycję o agenezji | granica=obie dodane pozycje są odwrócone
+D: mutacja=podmiana pozycji 1 na 5 | kotwica=zachowuje prawdziwą pozycję o resorpcji | granica=atrofia postępuje przez 3–12 miesięcy
+E: mutacja=podmiana pozycji 4 na 3 | kotwica=zachowuje prawdziwą pozycję o agenezji | granica=wyrostek ulega atrofii, nie przerostowi
+
+---
+
+ID: ORT10-036
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Redukcja szerokości wyrostka zębodołowego w okresie 3–12 miesięcy po ekstrakcji wynosi:
+
+A. 1,6 mm
+B. 2,5 mm
+C. 3,9 mm
+D. 5,2 mm
+E. 0,41 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W okresie **3–12 miesięcy** po ekstrakcji następuje redukcja **szerokości** wyrostka wynosząca **3,9 mm** oraz redukcja **wysokości** wynosząca 1,6 mm — pierwsza wartość dotyczy więc wymiaru poprzecznego, druga pionowego, i ich pomylenie jest tu najsilniejszą pułapką. Skala ma znaczenie praktyczne: to właśnie dlatego odbudowa implantologiczna wymaga wcześniejszego odtworzenia szerokości i wysokości wyrostka, przy czym **większym wyzwaniem jest odbudowa wysokości**. Wartość 0,41 mm pochodzi natomiast z badania Zachrissona nad głębokością kieszonek.
+
+PROJEKT:
+encja: atrofia wyrostka po ekstrakcji
+dowód: [11.5.1.2] następuje redukcja szerokości wyrostka wynosząca 3,9 mm
+A: mutacja=wymiar | kotwica=prawdziwa wartość, ale redukcji wysokości | granica=szerokość redukuje się o 3,9 mm
+B: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 3,9 mm
+C: KLUCZ
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 3,9 mm
+E: mutacja=zagadnienie | kotwica=prawdziwa wartość, ale badania Zachrissona | granica=dotyczy głębokości kieszonek
+
+---
+
+ID: ORT10-037
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+U pacjenta z agenezją drugiego zęba przedtrzonowego usunięto drugi mleczny ząb trzonowy w żuchwie. Redukcja szerokości wyrostka zębodołowego w ciągu 7 lat od ekstrakcji wynosi około:
+
+A. 5%
+B. 15%
+C. 25%
+D. 30%
+E. 45%
+
+KLUCZ: d
+
+WYJAŚNIENIE:
+U pacjentów z agenezją drugich zębów przedtrzonowych redukcja szerokości wyrostka żuchwy po ekstrakcji drugich mlecznych trzonowców wynosi **25% w ciągu pierwszych 4 lat** i **5% w ciągu kolejnych 3 lat** — łącznie daje to **30% w ciągu 7 lat**. Oba składniki są więc prawdziwymi wartościami, ale dotyczą podokresów, a nie całości: to najsilniejsza pułapka w tym pytaniu. Tempo utraty jest wyraźnie **nierównomierne** — największa resorpcja zachodzi w pierwszych latach, co przemawia za wczesnym planowaniem odbudowy.
+
+PROJEKT:
+encja: redukcja szerokości wyrostka po ekstrakcji mleczaka
+dowód: [11.5.1.2] szerokość wyrostka ulega redukcji o 30%
+A: mutacja=okres | kotwica=prawdziwa wartość, ale kolejnych 3 lat | granica=łącznie w 7 lat to 30%
+B: mutacja=wartość | kotwica=wartość pośrednia brzmi wiarygodnie | granica=źródło podaje 30%
+C: mutacja=okres | kotwica=prawdziwa wartość, ale pierwszych 4 lat | granica=łącznie w 7 lat to 30%
+D: KLUCZ
+E: mutacja=wartość | kotwica=sugeruje niemal połowiczną utratę | granica=źródło podaje 30%
+
+---
+
+ID: ORT10-038
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ortodontycznej regeneracji tkanek:
+
+1) zachodzi podczas osiowego ruchu zęba po stronie ucisku
+2) ruch zęba wykazuje potencjał osteogeniczny wyłącznie w wymiarze pionowym
+3) jest chirurgiczną alternatywą dla ruchu ortodontycznego
+
+A. 2 i 3
+B. wszystkie wymienione
+C. żadne z wymienionych
+D. tylko 1
+E. tylko 3
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Wszystkie trzy stwierdzenia są fałszywe. Proces zachodzi podczas osiowego ruchu zęba wzdłuż wyrostka zębodołowego **po stronie ciągnienia**, a nie ucisku — po stronie ucisku zachodzi resorpcja. Ortodontyczny ruch zęba wykazuje duży potencjał osteogeniczny **zarówno w wymiarze pionowym, jak i poziomym**, więc ograniczenie do jednego wymiaru jest zawężeniem. Sama regeneracja ortodontyczna jest natomiast **biologiczną alternatywą dla zabiegów chirurgicznych**, a nie odwrotnie — to ona pozwala uniknąć procedur kostnych. Efektem jest odbudowa podłoża dla implantu przez zwiększenie objętości tkanki kostnej i miękkiej.
+
+PROJEKT:
+encja: ortodontyczna regeneracja tkanek
+prawda: żadne
+fałsz: 1 — proces zachodzi po stronie ciągnienia, nie ucisku; 2 — potencjał osteogeniczny dotyczy wymiaru pionowego i poziomego; 3 — regeneracja ortodontyczna jest biologiczną alternatywą dla chirurgii, nie odwrotnie
+dowód: [11.5.1.2] podczas osiowego ruchu zęba wzdłuż wyrostka zębodołowego po stronie
+A: mutacja=dodanie pozycji 2, 3 | kotwica=oba brzmią jak fachowe doprecyzowania | granica=oba są odwrócone
+B: mutacja=dodanie pozycji 1, 2, 3 | kotwica=komplet brzmi wiarygodnie | granica=wszystkie trzy są fałszywe
+D: mutacja=dodanie pozycji 1 | kotwica=strona ucisku brzmi jak miejsce przebudowy | granica=regeneracja zachodzi po stronie ciągnienia
+E: mutacja=dodanie pozycji 3 | kotwica=chirurgia kojarzy się z odbudową kości | granica=to metoda ortodontyczna zastępuje chirurgię
+
+---
+
+ID: ORT10-039
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Prawidłową oceną stabilności kości uzyskanej ortodontycznie przez dystalizację kła jest stwierdzenie, że:
+
+A. redukcja wysokości wyrostka po leczeniu aktywnym wynosi 3,9 mm
+B. redukcja wysokości po pięciu latach obserwacji wynosi 0,38 mm
+C. redukcja szerokości jest wyraźniejsza po stronie językowej
+D. szerokość wyrostka pozostaje całkowicie niezmieniona
+E. implantację należy odroczyć o co najmniej dwa lata
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Badania wykazały **znikomą redukcję wysokości** wyrostka: 0,26 mm po leczeniu aktywnym, 0,41 mm po 2 latach i **0,38 mm po 5 latach** obserwacji. Redukcja szerokości wynosiła 4% w okresie leczenia aktywnego i była wyraźniejsza po stronie **wargowej**, nie językowej — to ta sama asymetria co po ekstrakcji. Zwiększająca się wklęsłość wyrostka i zbyt cienka blaszka po stronie wargowej mogą prowadzić do nieestetycznego prześwitywania implantu, a nawet jego utraty. Dlatego dla utrzymania uzyskanej szerokości implantację wskazuje się **bezpośrednio po** ortodontycznym wygenerowaniu luki, a nie po odroczeniu.
+
+PROJEKT:
+encja: stabilność kości po dystalizacji ortodontycznej
+dowód: [11.5.1.2] 0,38 mm po 5 latach obserwacji
+A: mutacja=zagadnienie | kotwica=prawdziwa wartość, ale atrofii poekstrakcyjnej | granica=po dystalizacji redukcja jest znikoma
+B: KLUCZ
+C: mutacja=strona | kotwica=asymetria resorpcji jest realna | granica=większa redukcja dotyczy strony wargowej
+D: mutacja=zakres zmiany | kotwica=redukcja jest rzeczywiście niewielka | granica=szerokość maleje o 4% w leczeniu aktywnym
+E: mutacja=moment implantacji | kotwica=odroczenie brzmi ostrożnie | granica=implantacja wskazana bezpośrednio po leczeniu
+
+---
+
+ID: ORT10-040
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Warstwa kości wymagana po stronie przedsionkowej implantu w strefie estetycznej wynosi:
+
+A. 0,5 mm
+B. 1,0 mm
+C. 2,0 mm
+D. 3,0 mm
+E. 4,0 mm
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+W strefie estetycznej po stronie **przedsionkowej** implantu powinna być zapewniona warstwa kości o grubości **2 mm**. Powód jest konkretny: zwiększająca się wklęsłość wyrostka i zbyt cienka blaszka kostna po stronie wargowej mogą przyczyniać się do nieestetycznego **prześwitywania implantu**, a nawet jego **utraty**. Wartość 1,0 mm dotyczy natomiast innego wymiaru — minimalnej przestrzeni **między implantem a zębem sąsiednim** z każdej strony, potrzebnej dla wgojenia i ochrony brodawki. Pomylenie obu wartości jest tu najsilniejszą pułapką.
+
+PROJEKT:
+encja: grubość blaszki przedsionkowej przy implancie
+dowód: [11.5.1.2] po stronie przedsionkowej implantu powinna być zapewniona warstwa
+A: mutacja=wartość | kotwica=cienka blaszka bywa akceptowana | granica=źródło podaje 2 mm
+B: mutacja=wymiar | kotwica=prawdziwa wartość, ale odstępu od zęba | granica=dotyczy przestrzeni międzyzębowej
+C: KLUCZ
+D: mutacja=wartość | kotwica=większy margines brzmi bezpieczniej | granica=źródło podaje 2 mm
+E: mutacja=wartość | kotwica=sugeruje pełne pokrycie kostne | granica=źródło podaje 2 mm
+
+---
+
+ID: ORT10-041
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących ortodontycznej ekstruzji poprzedzającej ekstrakcję:
+
+1) procedurze poddaje się zęby przeznaczone do zachowania
+2) przygotowanie obejmuje leczenie endodontyczne zapobiegające nadwrażliwości
+3) koronę zęba pozostawia się nienaruszoną przez cały zabieg
+4) ekstrudowany ząb pozostaje w kontakcie zwarciowym
+5) siły stosowane w ekstruzji wynoszą 150–300 g
+
+A. 4 i 5
+B. 2, 4 i 5
+C. tylko 2
+D. tylko 1
+E. tylko 3
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Prawdziwe jest wyłącznie stwierdzenie o przygotowaniu: obejmuje ono leczenie periodontologiczne stosowne do głębokości kieszonek oraz **leczenie endodontyczne zapobiegające nadwrażliwości**. Procedurze poddaje się zęby przeznaczone **do ekstrakcji**, a nie do zachowania — celem jest wytworzenie nowych tkanek przed usunięciem zęba. Korona jest **redukowana przez szlifowanie** od strony brzegu siecznego wraz z postępem ekstruzji, a ekstrudowany ząb musi być sukcesywnie **wyłączany ze zwarcia**. Siły stosowane w procesie są **małe: 15–50 g**, z 1,0-milimetrowymi stopniami doginanymi na łuku w odstępach miesięcznych.
+
+PROJEKT:
+encja: ortodontyczna ekstruzja poprzedzająca ekstrakcję
+prawda: 2
+fałsz: 1 — procedurze poddaje się zęby przeznaczone do ekstrakcji; 3 — korona jest sukcesywnie redukowana przez szlifowanie; 4 — ząb musi być wyłączany ze zwarcia; 5 — stosuje się małe siły 15–50 g
+dowód: [11.5.1.3] leczenie endodontyczne zapobiegające nadwrażliwości
+A: mutacja=podmiana pozycji 2 na 4, 5 | kotwica=obie brzmią jak parametry techniczne | granica=ząb wyłącza się ze zwarcia, siły są małe
+B: mutacja=dodanie pozycji 4, 5 | kotwica=zachowuje prawdziwą pozycję o endodoncji | granica=obie dodane pozycje są odwrócone
+C: KLUCZ
+D: mutacja=podmiana pozycji 2 na 1 | kotwica=zachowanie zęba brzmi jak cel leczenia | granica=procedura dotyczy zębów do ekstrakcji
+E: mutacja=podmiana pozycji 2 na 3 | kotwica=nienaruszona korona brzmi jak zaleta | granica=korona jest sukcesywnie szlifowana
+
+---
+
+ID: ORT10-042
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: trudne
+
+PYTANIE:
+Wydajność ortodontycznej ekstruzji dla tkanek twardych wynosi:
+
+A. 50%
+B. 65%
+C. 70%
+D. 85%
+E. 100%
+
+KLUCZ: c
+
+WYJAŚNIENIE:
+Badania wykazały, że wydajność ortodontycznej ekstruzji wynosi **70% dla tkanek twardych** oraz **65% dla tkanek miękkich** — obie wartości leżą blisko siebie, więc ich pomylenie jest najczęstszym błędem. Praktyczne znaczenie jest jednoznaczne: wymiar uzyskanej **augmentacji** tkanek jest **mniejszy** od wymiaru przeprowadzonej ekstruzji, co trzeba uwzględnić przy planowaniu zakresu zabiegu. Zależność opisuje wzór: wydajność w procentach równa się augmentacji w milimetrach pomnożonej przez 100 i podzielonej przez wielkość ekstruzji. Wartość 100% oznaczałaby przyrost równy ekstruzji, co nie występuje.
+
+PROJEKT:
+encja: wydajność ortodontycznej ekstruzji
+dowód: [11.5.1.3] wydajność ortodontycznej ekstruzji wynosi 70% dla tkanek twardych
+A: mutacja=wartość | kotwica=połowa brzmi jak ostrożne oszacowanie | granica=źródło podaje 70%
+B: mutacja=rodzaj tkanek | kotwica=prawdziwa wartość, ale tkanek miękkich | granica=dla twardych wynosi 70%
+C: KLUCZ
+D: mutacja=wartość | kotwica=sąsiaduje z prawidłową wartością | granica=źródło podaje 70%
+E: mutacja=wartość | kotwica=pełna wydajność brzmi jak cel zabiegu | granica=augmentacja jest zawsze mniejsza od ekstruzji
+
+---
+
+ID: ORT10-043
+TEMAT: ORT-10
+TYP: T-ZEST
+POZIOM: trudne
+
+PYTANIE:
+Oceń poprawność stwierdzeń dotyczących dystrakcji w obszarze środkowego piętra twarzy:
+
+1) retrognacja jest wskazaniem do osteotomii typu LeFort I
+2) wysunięcie szczęki zmniejsza wartość kąta nosowo-wargowego
+3) w wadach rozszczepowych uzyskuje się redukcję ujemnego nagryzu poziomego
+4) kraniosynostozy są wskazaniem do osteotomii typu LeFort I
+5) wysunięcie szczęki u dorosłych zmniejsza zaburzenia oddechowe
+
+A. 1, 2 i 5
+B. 1, 4 i 5
+C. 1, 3, 4 i 5
+D. tylko 4
+E. 1, 3 i 5
+
+KLUCZ: e
+
+WYJAŚNIENIE:
+**Retrognacja** — samodzielna lub związana z niedorozwojem szczęki w wadach rozszczepowych — jest wskazaniem do wysunięcia szczęki drogą niskiej lub wysokiej **osteotomii typu LeFort I**. W wadach rozszczepowych odnotowano wysunięcie i uniesienie koniuszka nosa, **redukcję ujemnego nagryzu poziomego** i korektę szkieletowej klasy III, a u dorosłych wysunięcie szczęki **zmniejsza zaburzenia oddechowe** w zespole obturacyjnego bezdechu sennego. Fałszywy jest kierunek zmiany kąta: uzyskuje się **zwiększenie** wartości kąta nosowo-wargowego. Kraniosynostozy wymagają natomiast osteotomii typu **LeFort III**, nie LeFort I.
+
+PROJEKT:
+encja: dystrakcja środkowego piętra twarzy
+prawda: 1, 3, 5
+fałsz: 2 — wysunięcie szczęki zwiększa wartość kąta nosowo-wargowego; 4 — kraniosynostozy wymagają osteotomii typu LeFort III
+dowód: [11.3.3.2] zwiększenie wartości kąta nosowo-wargowego
+A: mutacja=podmiana pozycji 3 na 2 | kotwica=zachowuje dwie prawdziwe pozycje | granica=kąt nosowo-wargowy ulega zwiększeniu
+B: mutacja=podmiana pozycji 3 na 4 | kotwica=zachowuje dwie prawdziwe pozycje | granica=kraniosynostozy to LeFort III
+C: mutacja=dodanie pozycji 4 | kotwica=zachowuje trzy prawdziwe pozycje | granica=kraniosynostozy to LeFort III
+D: mutacja=podmiana pozycji 1, 3, 5 na 4 | kotwica=kraniosynostozy są realnym wskazaniem | granica=wymagają osteotomii LeFort III
+E: KLUCZ
+
+---
+
+ID: ORT10-044
+TEMAT: ORT-10
+TYP: T-OCEN
+POZIOM: trudne
+
+PYTANIE:
+Która ocena wskazań do osteogenezy dystrakcyjnej jest prawidłowa?
+
+A. metoda dotyczy wyłącznie zaburzeń o charakterze wrodzonym
+B. metoda obejmuje zaburzenia wrodzone i nabyte, w tym po napromieniowaniu
+C. metoda nie znajduje zastosowania w pojedynczej infraokluzji zęba
+D. wskazania ograniczają się do złożonych wad czaszkowo-twarzowych
+E. zaburzenia pourazowe wyklucza się ze wskazań
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Za pomocą osteogenezy dystrakcyjnej można korygować zaburzenia zarówno o charakterze **wrodzonym, jak i nabytym** — w wyniku stanów zapalnych, urazów lub **napromieniowania**. Zakres wskazań jest bardzo szeroki: od **złożonych wad czaszkowo-twarzowo-szczękowych** po **infraokluzję pojedynczego zęba** związaną z niedoborem wzrostu wyrostka zębodołowego wokół zęba z ankylozą. Trzy pozostałe warianty zawężają ten zakres, każdy w innym kierunku — a to właśnie rozpiętość wskazań, od noworodka po późny wiek dorosły, stanowi o wartości metody.
+
+PROJEKT:
+encja: zakres wskazań do osteogenezy dystrakcyjnej
+dowód: [11.3.3] zaburzenia zarówno o charakterze wrodzonym, jak i nabytym w wyniku
+A: mutacja=zakres | kotwica=wady wrodzone dominują w opisach | granica=obejmuje też zaburzenia nabyte
+B: KLUCZ
+C: mutacja=zakres | kotwica=pojedynczy ząb wydaje się zbyt drobnym problemem | granica=infraokluzja jest wprost wymieniona
+D: mutacja=zakres | kotwica=metoda kojarzy się z chirurgią złożoną | granica=zakres sięga pojedynczego zęba
+E: mutacja=zakres | kotwica=urazy leczy się zwykle chirurgicznie | granica=zaburzenia pourazowe są wskazaniem
+
+---
+
+ID: ORT10-045
+TEMAT: ORT-10
+TYP: T-UZUP
+POZIOM: bardzo trudne
+
+PYTANIE:
+Pacjent 34 lata, ząb sieczny górny ze złamaniem poddziąsłowym, planowana odbudowa implanto-protetyczna. Ekstruzję prowadzi się z zastosowaniem sił rzędu:
+
+A. 5–10 g
+B. 15–50 g
+C. 80–120 g
+D. 150–250 g
+E. 300–400 g
+
+KLUCZ: b
+
+WYJAŚNIENIE:
+Proces ekstruzji przeprowadza się z zastosowaniem **małych sił 15–50 g** oraz **1,0-milimetrowych stopni** doginanych na łuku aparatu stałego w odstępach **miesięcznych**. Kierunek ekstruzji powinien pokrywać się z **długą osią zęba** do czasu uzyskania na kontrolnych rentgenogramach pożądanej wysokości wyrostka, po czym pozostała część zęba jest usuwana. Większe siły przyspieszyłyby ruch zęba kosztem jakości nowo tworzonych tkanek, a cel zabiegu jest odwrotny: **wytworzenie tkanek twardych i miękkich** przed ekstrakcją, aby uniknąć dodatkowego ubytku po chirurgicznym usunięciu.
+
+PROJEKT:
+encja: siły stosowane w ortodontycznej ekstruzji
+dowód: [11.5.1.3] z zastosowaniem małych sił 15–50 g i 1,0-mm stopni doginanych
+A: mutacja=wartość | kotwica=bardzo małe siły brzmią bezpiecznie | granica=źródło podaje 15–50 g
+B: KLUCZ
+C: mutacja=wartość | kotwica=sąsiaduje z prawidłowym zakresem | granica=źródło podaje 15–50 g
+D: mutacja=wartość | kotwica=siły typowe dla ruchu zębów bocznych | granica=ekstruzja wymaga sił małych
+E: mutacja=wartość | kotwica=duże siły sugerują szybszy efekt | granica=zniszczyłyby nowo tworzone tkanki
