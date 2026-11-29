@@ -2,7 +2,7 @@
 
 Kopia dokumentów z wiedzy projektu (208 plików, ~2 MB, stan 29.11.2026). Ścieżka w lustrze = ścieżka w projekcie bez prefiksu `claude/`; pliki spoza `claude/` są w `_root/`.
 
-Status: **7 skopiowane**, **21 są już w innym repo** (nie dublujemy), **180 do skopiowania**.
+Status: **10 skopiowane**, **21 są już w innym repo** (nie dublujemy), **177 do skopiowania**.
 
 Kolejność ważności przy czytaniu: `ufo3/` (karty i prompty agentów) → `cem/` → karty i stany fabryki (`KARTA-*`, `WORKFLOW-LEAN`, `STAN-SRODOWISKA-FABRYKA`) → raporty przedmiotów (`RAPORT-*`, `STAN-*`) → reszta (historia). `BRANDBOOK-KURS-NA-LDEK.md` i `STANDARD-WYJASNIEN.md` są zastąpione (brand 1.0 z 26.11.2026, UFO 3.0).
 
@@ -54,7 +54,7 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 | 25 | `claude/RAPORT-CHIRURGIA-CEM-UFO3.md` | DO SKOPIOWANIA | `RAPORT-CHIRURGIA-CEM-UFO3.md` |
 | 26 | `claude/RAPORT-PEDODONCJA-CEM.md` | DO SKOPIOWANIA | `RAPORT-PEDODONCJA-CEM.md` |
 | 27 | `claude/RAPORT-ZACH-ENDO-CEM-2.md` | DO SKOPIOWANIA | `RAPORT-ZACH-ENDO-CEM-2.md` |
-| 28 | `claude/ufo3/KARTA-ORT-AUTORSKIE.md` | DO SKOPIOWANIA | `ufo3/KARTA-ORT-AUTORSKIE.md` |
+| 28 | `claude/ufo3/KARTA-ORT-AUTORSKIE.md` | kopia | `ufo3/KARTA-ORT-AUTORSKIE.md` |
 | 29 | `claude/ufo3/narzedzia/make_apply_sql.py` | DO SKOPIOWANIA | `ufo3/narzedzia/make_apply_sql.py` |
 | 30 | `claude/ufo3/narzedzia/check_tresc.py` | DO SKOPIOWANIA | `ufo3/narzedzia/check_tresc.py` |
 | 31 | `claude/RAPORT-ORTODONCJA-AUTORSKIE-UFO3.md` | DO SKOPIOWANIA | `RAPORT-ORTODONCJA-AUTORSKIE-UFO3.md` |
@@ -85,7 +85,7 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 | 56 | `claude/mapa/partia3/build_mapa.py` | DO SKOPIOWANIA | `mapa/partia3/build_mapa.py` |
 | 57 | `claude/mapa/partia3/specs4.py` | DO SKOPIOWANIA | `mapa/partia3/specs4.py` |
 | 58 | `claude/mapa/RAPORT-PARTIA-3.md` | DO SKOPIOWANIA | `mapa/RAPORT-PARTIA-3.md` |
-| 59 | `claude/KARTA-UTWARDZANIE-FARM-UCZELNIA.md` | DO SKOPIOWANIA | `KARTA-UTWARDZANIE-FARM-UCZELNIA.md` |
+| 59 | `claude/KARTA-UTWARDZANIE-FARM-UCZELNIA.md` | kopia | `KARTA-UTWARDZANIE-FARM-UCZELNIA.md` |
 | 60 | `claude/mapa/partia2/make_all.sh` | DO SKOPIOWANIA | `mapa/partia2/make_all.sh` |
 | 61 | `claude/mapa/partia2/build_cialo.py` | DO SKOPIOWANIA | `mapa/partia2/build_cialo.py` |
 | 62 | `claude/mapa/partia2/narzedzia_servier.py` | DO SKOPIOWANIA | `mapa/partia2/narzedzia_servier.py` |
@@ -143,7 +143,7 @@ Kilka takich czatów może działać równolegle, jeśli każdy dostanie inny za
 | 114 | `claude/ufo3/skills/ldek-fabryka-v4.SKILL.md` | gdzie indziej | mózg `skills/ldek-fabryka/SKILL.md` (wersja używana w skillu) |
 | 115 | `claude/ufo3/scripts/ufo3_sql.py` | gdzie indziej | mózg `skills/ldek-fabryka/scripts/` (wersja używana w skillu) |
 | 116 | `claude/STAN-PROTETYKA-UFO3-PROD-2026-10-09.md` | DO SKOPIOWANIA | `STAN-PROTETYKA-UFO3-PROD-2026-10-09.md` |
-| 117 | `claude/ufo3/narzedzia/scal_body.py` | DO SKOPIOWANIA | `ufo3/narzedzia/scal_body.py` |
+| 117 | `claude/ufo3/narzedzia/scal_body.py` | kopia | `ufo3/narzedzia/scal_body.py` |
 | 118 | `claude/ufo3/KARTA-KOREKTORA-UTWARDZANIE.md` | kopia | `ufo3/KARTA-KOREKTORA-UTWARDZANIE.md` |
 | 119 | `claude/ufo3/KARTA-AGENTA-PRZEPISYWANIE.md` | kopia | `ufo3/KARTA-AGENTA-PRZEPISYWANIE.md` |
 | 120 | `claude/RAPORT-PROTETYKA-UFO3.md` | DO SKOPIOWANIA | `RAPORT-PROTETYKA-UFO3.md` |
