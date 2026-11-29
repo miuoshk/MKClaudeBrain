@@ -48,3 +48,31 @@ Licznik ElevenLabs po nagraniu: 70 860 z 248 302 kredytów. eleven_v3 liczy ok. 
 - Licznik ElevenLabs: 102 928 z 248 302. Koszt BCH-09: ok. 32 tys. kredytów za ok. 71 tys. znaków.
 - Ramki `:::lekarski` i „Pogłębienie” nie są nagrywane. Na kierunku lekarskim są w tekście, lektor je pomija.
 - Do odsłuchu: „fosforylaza a/b”, „kinaza białkowa A”, nazwiska McArdle i von Gierke.
+
+## Aktualizacja 30.11.2026: BCH-08 na eleven_v4 i wycena całości
+
+### BCH-08 (cykl Krebsa)
+
+- Nagrane 10/10 części (41 min, 430 zdań) na eleven_v4, zgodne z treścią w bazie. PR [#351](https://github.com/miuoshk/KursNaLDEK/pull/351).
+- v4 zwraca znaczniki czasu, kosztuje tyle co v3 (ok. 0,44 kredytu za znak), a wszystkie sekcje poszły w jednym fragmencie. Kontekst `previous_text`/`next_text` na v4 nie był więc sprawdzony.
+- Rozdziały nagrane na v3 zostają przy v3 (model z manifestu). `ELEVENLABS_MODEL` to nadpisuje i nagrywa rozdział od nowa.
+- Dwa równania `$$…$$` czytane są dzięki zamianom na to, co zostawia `stripMarkup`. Po zmianie obsługi wzorów sprawdzić je od nowa.
+
+Do weryfikacji przez redakcję. To uwagi agenta niesprawdzone w źródłach, treści nie zmieniano. Po poprawce nagrać zmienione sekcje od nowa:
+
+1. ADP „aktywuje fosfatazę PDH”: wątpliwe. ADP hamuje kinazę, a fosfatazę aktywują głównie Ca2+ i Mg2+ oraz insulina.
+2. Bursztynylo-CoA „może przejść w pirogronian w glukoneogenezie”: główna droga to jabłczan → szczawiooctan → PEP.
+3. Dwa węgle acetylo-CoA „wychodzą jako dwa CO2”: prawda tylko w bilansie netto. W pierwszym obrocie oba CO2 pochodzą ze szczawiooctanu.
+4. Karboksylaza pirogronianowa: BCH-08 podaje CO2, a BCH-09 HCO3-. Ujednolicić.
+
+### Wycena (stan przed BCH-08: 236 opublikowanych rozdziałów, 4 nagrane)
+
+- Znaki policzone z treści w bazie, tabele i wymowa doszacowane na 4 nagranych rozdziałach (błąd na nich 2–5%).
+- Cennik API: 0,08 USD za 1000 znaków dla v3, v4 i Multilingual v2; 0,04 USD dla Flash. Zgadza się to z ok. 0,44 kredytu za znak.
+- Zostało ok. 13,6 mln znaków, czyli ok. 6,0 mln kredytów albo ok. 1 090 USD. Do przerobienia na zdania jest ok. 4,5 tys. tabel.
+- LDEK i LDEW (wspólne rozdziały), tys. kredytów: chirurgia 918, dziecięca 556, protetyka 527, endodoncja 439, zachowawcza 405, ortodoncja 330, periodontologia 320, błona śluzowa 237. Razem ok. 3 730.
+- Przedmioty na studiach (wspólne dla kierunków, immunologia tylko lek.), tys. kredytów: farmakologia 1 033, immunologia 372, biochemia 343, anatomia 302, fizjologia 257. Razem ok. 2 310.
+- Promocja pokryje najwyżej ok. 1,4 mln kredytów, jeśli zostało 5 odnowień. Datę końca trzeba sprawdzić.
+- Propozycja kolejności (bez decyzji): zachowawcza, endodoncja, błona śluzowa, razem ok. 1,08 mln kredytów.
+- Łączenia kont ani kluczy innych osób nie robimy: zasady ElevenLabs zakazują skoordynowanego obchodzenia limitów.
+- Legalna opcja za darmo: ElevenLabs Startup Grants (33 mln znaków na 12 miesięcy, elevenlabs.io/startup-grants). Wniosek niezłożony. Do potwierdzenia: status startupu, limity miesięczne i zasada o odbiorcach do 18 lat.
