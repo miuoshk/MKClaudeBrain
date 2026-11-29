@@ -1,0 +1,40 @@
+# Kurs na LDEK — architektura i narzędzia
+
+## Stack
+
+- Next.js App Router, TypeScript, Tailwind CSS v4, Radix UI, Framer Motion, Recharts, Zustand, Zod, ts-fsrs.
+- Supabase (PostgreSQL + Auth + RLS), organizacja **"Zenit Labs"** (Crux jest w osobnej org "Zenit Stomatologia").
+- Vercel (preview za logowaniem Vercel), Stripe, Resend (EU, SMTP).
+- ANTARES: silnik adaptacyjny (Claude API + embeddingi Cohere + Pinecone + FSRS). Uwaga: po stronie studenta zero płatnego AI.
+- LaTeX/KaTeX renderowany w treściach (wzory, indeksy, reakcje).
+
+## Repo
+
+- GitHub: `github.com/miuoshk/KursNaLDEK`
+- Struktura feature-folder: `features/{feature}/components|server|hooks|lib|api`; zero importów między feature'ami poza `features/shared/`.
+- Max 150 linii na plik, commity atomowe.
+- Cursor: Opus do zadań wieloplikowych, Sonnet do jednoplikowych.
+
+## Baza: pułapki (pełne konwencje w `fabryka-pytan.md`)
+
+- `profiles` NIE ma kolumny `role`; operacje admina tylko przez `service_role_key` lub Dashboard.
+- `questions.difficulty` nie istnieje, nie wstawiaj.
+- `questions.content_hash` jest kolumną generowaną, nigdy jej nie przypisuj.
+- `topics.question_count` jest statyczny, synchronizuj ręcznie.
+
+## Dostępy i narzędzia Claude
+
+- Konektory do podpięcia na każdym koncie: Supabase, Vercel, GitHub, Google Drive, Resend, Stripe, Gmail.
+- Google Drive: jedyny folder dla Claude to **"Zenit Labs"** (właściciel dadik942@gmail.com). Baza wiedzy Claude: podfolder **"00_Baza Wiedzy"**. Pliki zapisuj w natywnych formatach Google (Docs/Sheets). Istniejących folderów (Kurs na LDEK/LDEW/Nauki Podstawowe, Prezentacje, Repozytorium) nie przenosimy.
+- Wbudowana przeglądarka aplikacji desktop jest zalogowana na koncie admina kursnaldek.pl. Wolno nią audytować żywą aplikację.
+- Mail: info@zenitlabs.pl (Zimbra na OVH).
+
+## Foldery na Macu (najważniejsze)
+
+- Fabryka haseł: `Desktop/kurw na ldek koncept/fabryka-hasel/` (+ `.zip`)
+- Biochemia: `Desktop/Biochemia/` (książki, rozpiski, `Egzaminy/`, log `LOG-BAZA-BIOCHEMIA-LEK.md`)
+- Fizjologia: `Desktop/physio/` (`Kolosy zbiorcze/`, `instrukcje do cw stoma/`)
+- Anatomia: `Pobrane/anatomia/` (Bochenek T1–T5 + Repetytorium, Netter PL)
+- Crawler CEM: `Pobrane/Ldeki i LDEPy/cem_ldek_tools` (+ arkusze LDEP 2008–2012)
+- Ryciny: `Pobrane/zamowienie_tura1/out/` (292 SVG), źródła `Pobrane/ryciny_zrodla/`; finalne `Desktop/RYCINKI FINAL`
+- Brandbook: `Desktop/Kurs na LDEK Brandbook/` (w tym zaparkowane landingi + `HANDOVER-nowy-czat`)

@@ -1,0 +1,33 @@
+# Log decyzji
+
+Format: `RRRR-MM-DD | domena | decyzja | (zastępuje: …)`
+Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
+
+| Data | Domena | Decyzja | Zastępuje |
+|---|---|---|---|
+| 2026-11-29 | meta | Założony `claude-brain` jako jedyne źródło prawdy dla wszystkich kont Claude | |
+| 2026-11-28 | LDEK/anatomia | ANA-OGL zlikwidowany → ANA-KON; podręcznik tylko z Bochenka, bez "Uzupełnień"; ryciny wycinane, nic od zera | |
+| 2026-11-28 | LDEK | Dedup: wyłączamy tylko duplikaty toczka w toczkę | |
+| 2026-11-28 | LDEK | Karty haseł bez cytatów/bibliografii | |
+| 2026-11-28 | LDEK/fizjo | Spory rozstrzygane wg wiedzy medycznej; duplikaty usuwamy | |
+| 2026-11-27 | LDEK | Głos autorów ("X podaje") → wiedza wprost | |
+| 2026-11-27 | LDEW | Hero "Przygotowania do LDEW i nostryfikacji"; zero em dashy w copy | |
+| 2026-11-26 | ZENIT | Kurs na LDEK = wzór wdrożenia marki na webie; stara paleta i brandbook usunięte | stary BRANDBOOK / GRAFIKA.md |
+| 2026-11-26 | LDEW | Rejestracja LDEW na kursnaldew.pl; podglądy bez słowa "CEM" | |
+| 2026-11-26 | LDEK | Usunięty /kalkulator | |
+| 2026-11-25 | LDEK | Zgłoszenia: kopiuj-wklej do czatu z Claude | autonomia ticketów w API (odłożona) |
+| 2026-11-25 | LDEW | kursnaldew.pl: host-based rewrite, własna indeksowalna strona | zwykły redirect |
+| 2026-11-24 | LDEK | Ujednolicenie post factum wszystkich podręczników (poprawiamy, nie przepisujemy) | |
+| 2026-11-21 | LDEK/biochemia | Ścisła hierarchia źródeł: Lippincott → Bańkowski → Harper → skrypt | |
+| 2026-11-17 | LDEK | Skany książek do podręcznika w pełnej jakości (prawo cytatu), podpis: co to + książka | |
+| 2026-11-16 | LDEK | Hasła krótkie, pisane z rozdziałów | pełna fabryka ~80k tok./hasło |
+| 2026-11-16 | LDEK | Zero AI dla studentów (brak "Zapytaj podręcznik") | |
+| 2026-11-16 | LDEK | Podręcznik na 100% użytkowników, bez A/B | |
+| 2026-11-15 | LDEK | GPT jako ilustrator wg reguł prawnych (70+ lat / własny opis, znak wodny); nie do technik klinicznych | "bez modelu AI" z 13.11 |
+| 2026-11-15 | LDEK | Rebrand wdraża Claude bezpośrednio na repo | prompty do Cursora |
+| 2026-11-14 | LDEK | Wordmark z wielkim K | |
+| 2026-11-13 | ZENIT | Kurs na LDEK i Zenit Labs mogą wejść pod branding zenit.stomatologia | osobna marka wizualna |
+| 2026-11-13 | LDEK | Jednostka pojęciowa = "Hasła" w "Atlasie"; perio = pilot | |
+| 2026-10 | LDEK | Wyjaśnienia bez "klucz mówi X, ale…": poprawiamy pytanie | "nigdy nie zmieniaj klucza katedry" |
+| 2026-10 | LDEK | Pliki na Drive w formatach natywnych Google, baza wiedzy w "00_Baza Wiedzy" | |
+| 2026-10 | LDEK/farma | Nazwy leków wg Olszaneckiego, nie ChPL | |

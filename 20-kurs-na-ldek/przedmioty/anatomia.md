@@ -1,0 +1,14 @@
+# Anatomia
+
+- Jeden wspólny bank dla stomy i LEK, bez podziału na tracki (egzamin praktycznie taki sam).
+- Kolokwia = zwykłe testy jednokrotnego wyboru, w zwykłym trybie tematów (bez kolos_scopes).
+- Bank uczelniany: dedup + bloki UFO; dowody z "Anatomia człowieka. Repetytorium", czego nie rozstrzyga, to wiedza powszechna. Klucz/dystraktory poprawiamy tylko przy rażących błędach, bo student ma się nauczyć tego, czego wymaga katedra.
+- Temat ANA-OGL zlikwidowany, pytania przeniesione do ANA-KON (28.11.2026). Rozdział łączący MIE+JAM: "Twarz i jama ustna".
+
+## Podręcznik
+
+- Źródło bazowe: Repetytorium; gdy nie wystarcza, pozostałe tomy Bochenka (T1–T5). Nic spoza Bochenka, zero ramek "Uzupełnienie", bez numerów stron.
+- 17 tematów (1 temat = 1 rozdział).
+- Hasła piszą agenci równolegle.
+- Ryciny: kopiujemy z przedmiotów klinicznych i wycinamy z Bochenka oraz polskiego Nettera (`Pobrane/anatomia`). Nic nie rysujemy od zera.
+- UFO i podręcznik w osobnym kroku, po skomasowaniu całości.
