@@ -10,5 +10,5 @@
 - Źródło bazowe: Repetytorium; gdy nie wystarcza, pozostałe tomy Bochenka (T1–T5). Nic spoza Bochenka, zero ramek "Uzupełnienie", bez numerów stron.
 - 17 tematów (1 temat = 1 rozdział).
 - Hasła piszą agenci równolegle.
-- Ryciny: kopiujemy z przedmiotów klinicznych i wycinamy z Bochenka oraz polskiego Nettera (`Pobrane/anatomia`). Nic nie rysujemy od zera.
+- Ryciny: kopiujemy z przedmiotów klinicznych i wycinamy z Bochenka oraz polskiego Nettera (`~/Downloads/anatomia`). Nic nie rysujemy od zera.
 - UFO i podręcznik w osobnym kroku, po skomasowaniu całości.

@@ -31,10 +31,12 @@
 
 ## Foldery na Macu (najważniejsze)
 
-- Fabryka haseł: `Desktop/kurw na ldek koncept/fabryka-hasel/` (+ `.zip`)
-- Biochemia: `Desktop/Biochemia/` (książki, rozpiski, `Egzaminy/`, log `LOG-BAZA-BIOCHEMIA-LEK.md`)
-- Fizjologia: `Desktop/physio/` (`Kolosy zbiorcze/`, `instrukcje do cw stoma/`)
-- Anatomia: `Pobrane/anatomia/` (Bochenek T1–T5 + Repetytorium, Netter PL)
-- Crawler CEM: `Pobrane/Ldeki i LDEPy/cem_ldek_tools` (+ arkusze LDEP 2008–2012)
-- Ryciny: `Pobrane/zamowienie_tura1/out/` (292 SVG), źródła `Pobrane/ryciny_zrodla/`; finalne `Desktop/RYCINKI FINAL`
-- Brandbook: `Desktop/Kurs na LDEK Brandbook/` (w tym zaparkowane landingi + `HANDOVER-nowy-czat`)
+Ścieżki od katalogu domowego (`~` = `/Users/miuoshk`). Finder pokazuje `~/Downloads` jako „Pobrane”, ale w terminalu i w Claude Code ten folder nazywa się `Downloads`.
+
+- Fabryka haseł: źródło prawdy w repo mózgu (`skills/hasla-fabryka/fabryka-hasel/`). Stara kopia: `~/Desktop/kurw na ldek koncept/fabryka-hasel/` (nazwa folderu z literówką jest prawdziwa, nie poprawiać; kolejna kopia w `~/Desktop/Biochemia/kurw na ldek koncept/`).
+- Biochemia: `~/Desktop/Biochemia/` (książki, rozpiski, `Egzaminy/`, log `LOG-BAZA-BIOCHEMIA-LEK.md`)
+- Fizjologia: `~/Desktop/physio/` (`Kolosy zbiorcze/`, `instrukcje do cw stoma/`)
+- Anatomia: `~/Downloads/anatomia/` (Bochenek T1–T5 + Repetytorium, Netter PL)
+- Crawler CEM: `~/Downloads/Ldeki i LDEPy/cem_ldek_tools` (+ arkusze LDEP 2008–2012)
+- Ryciny: `~/Downloads/zamowienie_tura1/out/` (292 SVG), źródła `~/Downloads/ryciny_zrodla/`; finalne `~/Desktop/RYCINKI FINAL`
+- Brandbook: `~/Desktop/Kurs na LDEK Brandbook/` (w tym zaparkowane landingi + `HANDOVER-nowy-czat`)

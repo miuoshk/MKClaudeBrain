@@ -6,11 +6,11 @@ Skille: `ldek-fabryka` (generowanie), `ldek-eksport` (audyt + SQL), `hasla-fabry
 
 generate → `audit_batch.py` (rozkład klucza, najdłuższa-poprawna, 16 rodzin SOURCE_VOICE) → blind review w osobnym oknie → `verify_source.py` → eksport SQL.
 
-- `fabryka.py`: lokalny runner, ~15× taniej dzięki prompt cachingowi; do naprawy idą tylko pytania, które nie przeszły.
+- `narzedzia/fabryka.py` (w repo mózgu): lokalny runner, ~15× taniej dzięki prompt cachingowi; do naprawy idą tylko pytania, które nie przeszły. Dane robocze w `$FABRYKA_DIR`, nie w repo.
 - Pętla naprawcza: lista masek → regeneracja struktur opcji skryptem → przeliczenie opisów mutacji → poprawki uników w wierszu fałszu → długości klucza → `apply_plan.py` → solver hill-climbing → ponowne przeliczenie mutacji → cytaty w `verify_source.py`.
 - `apply_plan.py` ma potwierdzony powtarzalny bug, więc obowiązkowy post-processing fix.
 - T-ZEST tylko z zestawów z `zest_builder.py`. Pisane z ręki systematycznie oblewają audyt.
-- `skan_meta_odwolan.py`: wyłapuje meta-odwołania ("zgodnie z materiałem", "materiał wymienia"). Nie mogą wystąpić.
+- `skills/ldek-fabryka/scripts/skan_meta_odwolan.py`: wyłapuje meta-odwołania ("zgodnie z materiałem", "materiał wymienia"). Nie mogą wystąpić.
 - Przy obróbce banku: tyle agentów, ile trzeba, bez pilotaży. Naprawiamy, rozstrzygamy spory, kończymy batchem do wdrożenia.
 
 ## Styl CEM
@@ -54,7 +54,7 @@ generate → `audit_batch.py` (rozkład klucza, najdłuższa-poprawna, 16 rodzin
 - Bez kolumny `difficulty`. Nie przypisuj `content_hash`.
 - Wszystkie pytania NZ → `topic_id = 'NZ-01'`.
 - Samonumerowanie (KRYTYCZNE): CTE z `COALESCE(MAX((regexp_match(id, '([0-9]+)$'))[1]::int), 0)` per topic + `ROW_NUMBER() OVER (PARTITION BY topic_id ORDER BY seq)`. Twarde numery startowe = kolizje, bo `question_count` liczy tylko aktywne.
-- Poprawki: `make_update_sql.py` (UPDATE pozycyjny). `to_sql.py` tworzy duplikaty.
+- Poprawki: `skills/ldek-eksport/scripts/make_update_sql.py` (UPDATE pozycyjny; najpierw sprawdź `count(*)` tematu, jak każe nagłówek SQL). `to_sql.py` tworzy duplikaty.
 - Dollar-quoting: `$E$…$E$` dla wyjaśnień; `$EXPL$`, gdy treść zawiera `$E$` z LaTeX.
 - Apostrofy w pojedynczych cudzysłowach: `''`.
 - Proste cudzysłowy `"` w polach JSON psują JSONB, więc zamieniaj na typograficzne.

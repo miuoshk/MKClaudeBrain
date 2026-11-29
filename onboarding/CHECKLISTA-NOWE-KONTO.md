@@ -10,9 +10,9 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 - [ ] Settings → Instructions for Claude → wklej sekcję "Preferencje" z `pamiec-import.md` (albo swój dotychczasowy tekst preferencji 1:1 ze starego konta).
 
 ## 3. Skille
-- [ ] Na STARYM koncie pobierz paczki: `ldek-fabryka`, `ldek-eksport`, `hasla-fabryka` (Settings → Capabilities/Skills → pobierz).
-- [ ] Wrzuć je do `skills/` w tym repo (to staje się źródłem prawdy).
-- [ ] Na NOWYM koncie: wgraj każdy skill.
+Źródła skilli są już w `skills/` tego repo (`ldek-fabryka`, `ldek-eksport`, `hasla-fabryka`).
+- [ ] Czat / projekty na claude.ai: spakuj folder skilla do .zip i wgraj na NOWYM koncie (Settings → Capabilities → Skills).
+- [ ] Claude Code na Macu: nic nie wgrywasz, `onboarding/podepnij-mozg.sh` podpina skille z repo symlinkami (krok 6).
 
 ## 4. Konektory (każdy od zera, OAuth)
 - [ ] GitHub (dostęp do `miuoshk/KursNaLDEK` i `MKClaudeBrain`)
@@ -29,7 +29,12 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 
 ## 6. Desktop / Claude Code
 - [ ] Zainstaluj aplikację desktop, zaloguj się NOWYM kontem, podłącz foldery na Macu (Desktop, Pobrane, Zenit Stomatologia).
-- [ ] Sklonuj `MKClaudeBrain` lokalnie (np. `~/MKClaudeBrain`). Claude Code czyta `CLAUDE.md` automatycznie, gdy pracuje w tym folderze.
+- [ ] Uruchom raz w Terminalu: `bash ~/MKClaudeBrain/onboarding/podepnij-mozg.sh` (przy pierwszym razie skrypt sam klonuje repo do `~/MKClaudeBrain`, jeśli go nie ma, uruchom go z kopii). Efekt:
+  - `~/.claude/CLAUDE.md` importuje `~/MKClaudeBrain/CLAUDE.md`, więc mózg widzi KAŻDA sesja Claude Code, w dowolnym folderze, na każdym koncie zalogowanym na tym Macu;
+  - skille z `skills/` są podpięte symlinkami w `~/.claude/skills/`;
+  - na starcie każdej sesji Code hook robi ciche `git pull` mózgu.
+- [ ] Sprawdź: w trybie Code zapytaj "jakie pliki CLAUDE.md masz wczytane?" i czy widzi skille `ldek-*`.
+- Uwaga: podfoldery (`20-kurs-na-ldek/CLAUDE.md` itd.) nie wczytują się same, główny `CLAUDE.md` każe je czytać przed pracą w domenie.
 
 ## 7. Rytuał utrzymania (najważniejsze, bez tego mózgi się rozjadą)
 - Koniec sesji z decyzjami → "zaktualizuj mózg" → Claude dopisuje do `DECISIONS.md` i plików domeny → commit.

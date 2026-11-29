@@ -11,11 +11,14 @@ Użyj tego skilla, gdy użytkownik prosi o hasła z tematu albo rozdziału ("zr�
 
 ## Krok 1: znajdź folder fabryki
 
-Cała fabryka żyje w folderze `fabryka-hasel/`. Szukaj go kolejno:
+Cała fabryka żyje w folderze `fabryka-hasel/`. Źródłem prawdy jest kopia dołączona do tego skilla (`<katalog skilla>/fabryka-hasel/`, w repo MKClaudeBrain: `skills/hasla-fabryka/fabryka-hasel/`). Szukaj kolejno:
 
-1. w repo: `docs/hasla/fabryka/` albo `fabryka-hasel/`,
-2. w folderze roboczym użytkownika (np. folder konceptu Kurs na LDEK),
-3. w paczce `fabryka-hasel.zip`.
+1. obok tego pliku SKILL.md: `fabryka-hasel/`,
+2. w repo MKClaudeBrain: `~/MKClaudeBrain/skills/hasla-fabryka/fabryka-hasel/`,
+3. w repo platformy: `docs/hasla/fabryka/`,
+4. w paczce `fabryka-hasel.zip`.
+
+Wyniki pracy (hasła, karty, raporty) zapisuj w folderze roboczym tematu, nigdy w kopii fabryki w repo.
 
 Jeśli go nie ma, poproś użytkownika o wskazanie folderu albo wgranie `fabryka-hasel.zip` i nie zaczynaj pracy. Nie odtwarzaj briefów ani skryptów z pamięci.
 
