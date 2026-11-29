@@ -16,10 +16,13 @@
 - `Zbiorcze/`: wspominki z kolokwiów 2018–2027 (klucz czasem pogrubieniem).
 - Praca robocza i narzędzia: `~/Downloads/Immunologia/_claude_praca/` (czyszczenie → tematy → dedup → UFO).
 
-## Stan (29.11.2026)
+## Stan (29.11.2026, wieczór)
 
 - Szkielet: subject + powłoka + 13 tematów na prod; PR miuoshk/KursNaLDEK#338 zmergowany.
-- **Pytania 100% na prodzie**: 2521 aktywnych (1850 katedry + 671 z fabryki) + 142 duble nieaktywne, wszystkie z UFO 3.0, weryfikacja 1:1 2663/2663. Ślepa recenzja (Opus) ~1270 pytań, rozbieżność klucza < 5% w każdym temacie; 7 paczek rozjemców. 27 odrzuconych, 25 zmian klucza.
-- Stan szczegółowy i lista spraw do decyzji: repo `docs/immunologia/STAN-IMMUNOLOGIA.md` i `docs/immunologia/DO-DECYZJI.md` (PR #342).
-- Podręcznik: STOP 1 — pilot IMM-03 w PR #342 czeka na akceptację. Hasła i ryciny (STOP 2) jeszcze nie zaczęte.
-- Ustalenia merytoryczne (do potwierdzenia przez Miłosza): NKG2A→NKG2D (lapsus Gołąba), WZJG/PBC nie są dystraktorami „układowymi”, zespół Joba = tętniaki wieńcowe i klucz „wszystkie”, gruźlica jest chorobą wskaźnikową AIDS, próg IgA 0,07 g/l, RU1 odrzucony.
+- **Pytania 100% na prodzie**: 2521 aktywnych (1850 katedry + 671 z fabryki) + 142 duble nieaktywne, UFO 3.0, weryfikacja 1:1 2663/2663, ślepa recenzja + rozjemcy.
+- **Podręcznik 13/13, hasła 634 (1144 karty, 7 szkiców), ryciny (103 wycinki Gołąba, 14 zsvg, szlak eikozanoidy, 3 algorytmy)**: wszystko w PR #343 (zawiera pilota #342), czeka na merge Miłosza i import.
+- Stan szczegółowy: repo `docs/immunologia/STAN-IMMUNOLOGIA.md`; sprawy do decyzji: `DO-DECYZJI.md` (pytania), `DO-DECYZJI-HASLA.md` + `-IMM11.md` (z recenzji haseł).
+- Prawa autorskie: rozdziały pisane z otwartym Gołąbem bywały zatrzymywane przez filtr (IMM-10, IMM-11, 2 hasła HIV w IMM-12). Działa: pisanie z wiedzy ogólnej / konspektu + wąska weryfikacja faktów (grep), bramka zbieżności ośmiogramów z `golab-all.txt` (rozdziały 0–0,5%, IMM-11 1,5% zaakceptowane). Skrypt `_blizkosc.py` (IMM-11/hasla) warto wciągnąć do fabryki haseł.
+- Strony w hasłach = numeracja PDF Gołąba (druk = PDF − 41) — do ustalenia, co widzi student.
+- Koszt haseł: ~4 mln tokenów na temat (~80 tys./hasło), recenzja kosztuje tyle co pisanie.
+- Ustalenia merytoryczne (do potwierdzenia przez Miłosza): NKG2A→NKG2D (lapsus Gołąba), WZJG/PBC nie są dystraktorami „układowymi”, zespół Joba = tętniaki wieńcowe i klucz „wszystkie”, gruźlica jest chorobą wskaźnikową AIDS, próg IgA 0,07 g/l, RU1 odrzucony, transport IgG przez łożysko IgG1 > IgG4 > IgG3 > IgG2, pisownia „alogeniczny”.
