@@ -17,6 +17,7 @@
 - Zrobione raz, porządnie, na lata. Najnowocześniejsze funkcje.
 - Mapy i atlasy wchłaniane do standardowego Podręcznika bez usuwania treści.
 - Ujednolicenie post factum wszystkich podręczników (audyt → poprawa istniejącego, nie przepisywanie).
+- Odsłuch: nagrania lektora per sekcja (ElevenLabs, głos „Piotr”), robione skryptem `npm run podrecznik:audio -- <TEMAT>`. Przed nagraniem nowego rozdziału: wersje mówione wszystkich tabel i zamiany wymowy w `content/<przedmiot>/podrecznik/.audio/<TEMAT>.json` (`--dry` pokazuje braki). Po zmianie treści sekcji nagraj ją ponownie, inaczej znika z odtwarzacza.
 
 ## Hasła (Atlas)
 

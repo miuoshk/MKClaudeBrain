@@ -6,4 +6,5 @@ Format wpisu: `| data | kto (konto / czat) | zadanie | wynik | raport |`
 
 | Data | Kto | Zadanie | Wynik | Raport |
 |---|---|---|---|---|
+| 2026-11-29 | Miłosz / Claude Code (konto 2) | Lektor do podręcznika: studium wykonalności TTS, próba VoxCPM2 na Macu, nagrania ElevenLabs i odsłuch w czytniku | ZAC-10/11/13 nagrane (30 sekcji, 3,5 h, ~71 tys. kredytów z 248 tys.), czytnik z podświetlaniem zdań, PR [#347](https://github.com/miuoshk/KursNaLDEK/pull/347) czeka na akceptację | `raporty/2026-11-29-lektor-podrecznika.md` |
 | 2026-11-29 | Darek / czat projektu | Przeniesienie 00_Baza Wiedzy i wiedzy projektu Darka do repo; repo = miejsce raportów | 43 pliki z Dysku w `drive-00-baza-wiedzy/`, 44 dokumenty projektu w `projekt-darek/dokumenty/`, historia 15 czatów, protokół sesji w `CLAUDE.md` | `raporty/2026-11-29-migracja-do-repo.md` |
