@@ -16,13 +16,14 @@
 - Zmiana skilla = commit tutaj, potem ponowne wgranie .zip na konta claude.ai.
 - Pliki `scripts/ufo3_*.py` są celowo w obu skillach (`ldek-fabryka` i `ldek-eksport`), bo każdy skill musi być samodzielną paczką. Zmieniasz jeden, kopiujesz do drugiego. Kontrola: `for f in skills/ldek-fabryka/scripts/ufo3_*.py; do cmp -s "$f" "skills/ldek-eksport/scripts/$(basename $f)" || echo "ROZJAZD: $f"; done`
 
-## Brakujące skrypty (TODO)
+## Skrypty pipeline'u (przepięte 29.11.2026)
 
-Reguły w `20-kurs-na-ldek/fabryka-pytan.md` i w `ldek-fabryka/SKILL.md` odwołują się do skryptów, których jeszcze nie ma w repo:
+- `ldek-eksport/scripts/make_update_sql.py`: poprawianie już wgranych pytań (UPDATE po pozycji w temacie). Jedyna poprawna droga, `to_sql.py` robiłby duplikaty. Wersja z `Documents/Codex/LDEK-Fabryka` (korzysta z `clean`/`dollar_quoted` z `to_sql.py`, więc poprawnie cytuje LaTeX z `$E$`).
+- `ldek-fabryka/scripts/skan_meta_odwolan.py`: skaner meta-odwołań w bazie (wymaga `SUPABASE_URL` i `SUPABASE_KEY` w zmiennych środowiskowych, nigdy w repo).
+- `ldek-fabryka/scripts/fix_meta.py`: naprawa meta-odwołań w batchu.
+- `../narzedzia/fabryka.py`: lokalny runner fabryki pytań z prompt cachingiem (opis: `narzedzia/OPTYMALIZACJA-KOSZTOW.md`). Kod z repo, dane robocze w `$FABRYKA_DIR` (domyślnie `~/fabryka-ldek-praca`).
+- `hasla-fabryka/fabryka-hasel/`: cała fabryka haseł (orkiestracja, briefy, kontrakt, skrypt `fabryka.py`, wzory PER-05).
 
-- `make_update_sql.py`: **krytyczny**, jedyna poprawna droga do poprawiania wgranych pytań (`to_sql.py` robi wtedy duplikaty)
-- `fabryka.py`: lokalny runner z prompt cachingiem
-- `skan_meta_odwolan.py`: skaner meta-odwołań
-- `extract.mjs`, `generate.mjs`: pipeline TS → SQL
+Nadal brak: `extract.mjs`, `generate.mjs` (pipeline TS → SQL). Spotlight nie znalazł ich na Macu. Jeśli leżą w repo `KursNaLDEK`, dopisz tu ścieżkę.
 
-Dopóki ich tu nie ma, konto bez dostępu do Maca ich nie użyje. `onboarding/podepnij-mozg.sh` szuka ich na dysku i wypisuje ścieżki. Docelowe miejsce: `skills/ldek-fabryka/scripts/` (lub `skills/ldek-eksport/scripts/` dla `make_update_sql.py`).
+Stare kopie na Macu (`~/Documents/Codex/LDEK-Fabryka`, `~/Documents/fabryka-ldek`, `~/Downloads/fabryka`, `~/Downloads/pkg`, `~/Desktop/kurw na ldek koncept/fabryka-hasel`) są historyczne. Nie edytuj ich, pracuj na repo.

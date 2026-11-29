@@ -9,7 +9,7 @@
 #   3. ~/.claude/CLAUDE.md importuje ~/MKClaudeBrain/CLAUDE.md (@import)
 #   4. ~/.claude/skills/{ldek-fabryka,ldek-eksport,hasla-fabryka} -> symlinki do repo
 #   5. hook SessionStart w ~/.claude/settings.json: ciche git pull na starcie sesji Code
-#   6. szuka na dysku skryptów pipeline'u, których brakuje w repo (tylko raport)
+#   6. szuka na dysku extract.mjs / generate.mjs (jedyne, których brakuje w repo; tylko raport)
 #
 # Uruchom:  bash ~/MKClaudeBrain/onboarding/podepnij-mozg.sh
 #      albo bash ~/Applications/Claude-konto2-kit/podepnij-mozg.sh
@@ -115,8 +115,8 @@ EOJ
 plutil -lint -s "$C/settings.json" 2>/dev/null; python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$C/settings.json" 2>/dev/null && ok "settings.json poprawny JSON" || info "nie sprawdzono JSON (brak python3), kopia w backupie"
 
 # ------------------------------------------------------------ 6. brakujące skrypty
-say "6. Skrypty pipeline'u, których nie ma w repo (Spotlight)"
-for f in make_update_sql.py fabryka.py skan_meta_odwolan.py extract.mjs generate.mjs; do
+say "6. Skrypty pipeline'u, których nadal nie ma w repo (Spotlight)"
+for f in extract.mjs generate.mjs; do
   HITS=$(mdfind -name "$f" 2>/dev/null | grep -v -E '/MKClaudeBrain/|/\.Trash/|/Library/' | head -5)
   if [ -n "$HITS" ]; then echo "  [znaleziono] $f:"; echo "$HITS" | sed 's/^/           /'; else echo "  [brak]       $f"; fi
 done

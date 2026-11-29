@@ -33,7 +33,7 @@
 
 Ścieżki od katalogu domowego (`~` = `/Users/miuoshk`). Finder pokazuje `~/Downloads` jako „Pobrane”, ale w terminalu i w Claude Code ten folder nazywa się `Downloads`.
 
-- Fabryka haseł: `~/Desktop/kurw na ldek koncept/fabryka-hasel/` (+ `.zip`; nazwa folderu z literówką jest prawdziwa, nie poprawiać)
+- Fabryka haseł: źródło prawdy w repo mózgu (`skills/hasla-fabryka/fabryka-hasel/`). Stara kopia: `~/Desktop/kurw na ldek koncept/fabryka-hasel/` (nazwa folderu z literówką jest prawdziwa, nie poprawiać; kolejna kopia w `~/Desktop/Biochemia/kurw na ldek koncept/`).
 - Biochemia: `~/Desktop/Biochemia/` (książki, rozpiski, `Egzaminy/`, log `LOG-BAZA-BIOCHEMIA-LEK.md`)
 - Fizjologia: `~/Desktop/physio/` (`Kolosy zbiorcze/`, `instrukcje do cw stoma/`)
 - Anatomia: `~/Downloads/anatomia/` (Bochenek T1–T5 + Repetytorium, Netter PL)

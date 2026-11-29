@@ -10,4 +10,4 @@
 - Logo: Krzyż Południa z 5 głównych gwiazd, Ginan w złocie, wszędzie to samo.
 - Do zrobienia: deck dla zespołu ("plansze") w stylu zenit.stomatologia: czym jest Crux, co wdrażamy, co daje.
 
-> TODO przy podpięciu repo: skopiuj tu (albo podlinkuj) aktualne dokumenty z folderu `crux`, żeby mózg miał spec, a nie tylko opis.
+> TODO (otwarte 29.11.2026): skopiować aktualne dokumenty `.md` z folderu `crux` do `30-zenit-stomatologia/crux/`, żeby konto bez dostępu do Maca miało spec, a nie tylko opis. Potrzebna dokładna ścieżka folderu na Macu (ścieżka „Zenit Stomatologia/crux/” jest względna i nie wiadomo, czy leży w `~/Documents`, czy na Biurku).
