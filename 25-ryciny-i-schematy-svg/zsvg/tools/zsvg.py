@@ -23,7 +23,7 @@ Użycie:
     d.write('W03', 'rycina_cox.svg')
 
 Zasady: grot ciemny = przemiana/przepływ/skutek; czerwona poprzeczka = lek hamuje/blokuje;
-czerwony grot = lek pobudza/aktywuje; linia przerywana (dashed=True) = hamowanie fizjologiczne/sprzężenie zwrotne.
+czerwony grot = lek pobudza/aktywuje; linia przerywana (dashed=True) = sprzężenie zwrotne albo droga opcjonalna; ujemne z etykietą '(−)'.
 """
 import html, os, re
 
@@ -152,7 +152,7 @@ class D:
             self.parts.append(f'<line class="lb" x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" marker-end="url(#ar)"/>')
 
     def inhib(self, x1, y1, x2, y2, label=None, lx=None, ly=None):
-        """Hamowanie FIZJOLOGICZNE (nie lek): przerywana ciemna linia z grotem; dopisz etykietę '(−)'."""
+        """Sprzężenie zwrotne / droga opcjonalna (nie lek): przerywana ciemna linia z grotem; ujemne sprzężenie i hamowanie fizjologiczne z etykietą '(−)'."""
         self.parts.append(f'<line class="ld" x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" marker-end="url(#ah)"/>')
         if label:
             self.text(lx if lx is not None else (x1 + x2) / 2 + 6, ly if ly is not None else (y1 + y2) / 2, label)

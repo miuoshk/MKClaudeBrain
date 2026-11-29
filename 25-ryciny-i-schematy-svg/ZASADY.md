@@ -12,20 +12,20 @@ Wykłady (kit_v2), schematy w podręczniku (`::schemat`) i `zsvg.py` v2 używaj�
 - postępowanie, decyzja: butelka, tekst krem (`po`);
 - strefa `#F1ECDD` z etykietą wersalikami (`zone`).
 
-Strzałka ciągła = prowadzi do, kreska poprzeczna = hamuje, przerywana = sprzężenie zwrotne. Bursztyn tylko jako złota kropka. Kontrakt formatu jest w repo KursNaLDEK: `docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md` §4.2, §5, §13.
+Strzałka ciągła = prowadzi do, kreska poprzeczna = lek albo czynnik hamuje, przerywana = sprzężenie zwrotne albo droga opcjonalna (ujemne sprzężenie / hamowanie fizjologiczne dostaje etykietę „(−)”). Bursztyn tylko jako złota kropka. Kontrakt formatu jest w repo KursNaLDEK: `docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md` §4.2, §5, §13.
 
 ## Najpierw sprawdź, czy w ogóle trzeba rysować SVG
 
 1. Blok wizualny z wykładu (łańcuch, kroki, tabela, schemat z prezentacji): `::schemat{wyklad czesc blok}`. Rysuje go aplikacja z `content/_schematy/` (`npm run podrecznik:schematy`). Nie rysujesz go.
-2. Szlak metaboliczny: `::szlak{id}` z `content/_szlaki/<id>.json`. Układ jest w danych, kolory w `szlaki.css`.
+2. Szlak metaboliczny: zawsze `::szlak{id}` z `content/_szlaki/<id>.json`, także z lekami i truciznami (warstwa „Leki i trucizny”, efektory `grupa: lek|trucizna`). Układ jest w danych, kolory w `szlaki.css`. Brakujący szlak dopisujesz jako nowy JSON, nie jako SVG.
 3. Drzewo decyzji: `::algorytm{id}` z `content/<przedmiot>/algorytmy/<id>.json`.
 4. Wzór, reakcja: KaTeX z mhchem (`$\ce{…}$`), nie SVG.
 5. Dopiero gdy nic z tego nie pasuje (mechanizm, punkt uchwytu leku, wykres, oś), rysujesz własny SVG i wstawiasz go przez `::rycina{id}`.
 
-Nowy schemat w przedmiocie klinicznym: najlepiej jako nowy slajd `schemat` (graf na siatce 12 × 6, `kit-v2/kit_v2/SCHEMA.md`) w `part*.mjs` wykładu. Dopisz go w repo `content/<przedmiot>/wyklad/<W>/` i w źródle na Macu, potem `npm run podrecznik:schematy` i `::schemat{wyklad czesc blok}`. Wtedy rysuje go ten sam silnik co resztę przedmiotu. `zsvg` zostaw dla farmakologii, biochemii i schematów z punktami uchwytu leków.
+Nowy schemat w przedmiocie klinicznym: zawsze jako nowy slajd `schemat` (graf na siatce 12 × 6, `kit-v2/kit_v2/SCHEMA.md`) w `part*.mjs` wykładu. Dopisz go w repo `content/<przedmiot>/wyklad/<W>/` i w źródle na Macu, potem `npm run podrecznik:schematy` i `::schemat{wyklad czesc blok}`. Wtedy rysuje go ten sam silnik co resztę przedmiotu. Jedyny wyjątek w klinicznych: schemat, którego sednem są punkty uchwytu leków. `zsvg` służy więc do: farmakologii, biochemii poza szlakami (wykres, oś, mechanizm, którego nie da się zapisać jako szlak) i punktów uchwytu leków.
 
 Wyjątki przedmiotowe:
-- anatomia: wycinamy z Bochenka i polskiego Nettera;
+- anatomia: wycinamy z polskiego Nettera (wyd. 7, główne źródło), z Bochenka tylko wtedy, gdy Netter nie ma czytelnej ryciny; cała tablica bez przeróbek, licencja `quote` (decyzja 29.11.2026);
 - fizjologia: wycinamy z Traczyka albo Górskiego;
 - kliniczne: najpierw schematy i skany z prezentacji Miłosza, brakujący schemat jako slajd `schemat` (wyżej).
 
@@ -50,7 +50,7 @@ Nigdy nie przerysowujemy ryciny z książki 1:1 i nie generujemy zdjęć klinicz
   - ciemny grot: przemiana, przepływ;
   - czerwona poprzeczka: lek hamuje;
   - czerwony grot: lek pobudza;
-  - linia przerywana z „(−)”: hamowanie fizjologiczne.
+  - linia przerywana: sprzężenie zwrotne albo droga opcjonalna; ujemne sprzężenie / hamowanie fizjologiczne z etykietą „(−)”.
 - Lek łączy się linią z dokładnym punktem uchwytu.
 - Wymiary: viewBox szeroki na 780–820 px, siatka 8 px, tekst co najmniej 11,5 px, linie pod kątem prostym, grot na krawędzi pudełka.
 - Język: polski, nazwy z książki bazowej, indeksy w Unicode. Każda rycina ma `title` i `desc` na 2–4 zdania.

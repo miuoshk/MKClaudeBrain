@@ -74,8 +74,8 @@ async def main(files):
         for f in files:
             f = os.path.abspath(f)
             svg = open(f, encoding='utf-8').read()
-            # jasny = biała plansza ryciny (token paper), ciemny = butelka
-            for theme, bg, style in [('jasny', '#FFFFFF', ''), ('ciemny', '#173A2A', CIEMNY)]:
+            # jasny = biała plansza ryciny (token paper), ciemny = karta ciemnego motywu (surface-card #204A37), jak plansza w aplikacji
+            for theme, bg, style in [('jasny', '#FFFFFF', ''), ('ciemny', '#204A37', CIEMNY)]:
                 html = (f'<html><head><style>{FONTFACE}</style></head><body style="margin:0;padding:10px;background:{bg};width:880px">'
                         f'<div style="{style}">{svg}</div></body></html>')
                 await pg.set_content(html)

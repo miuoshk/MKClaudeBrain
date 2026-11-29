@@ -29,7 +29,7 @@ src-farmakologia/                    17 skryptów, z których powstały 74 rycin
 
 ## Jak pracować
 
-1. Rozpakuj do `/home/claude/w` (skrypty i briefy mają tę ścieżkę na sztywno). Potrzebne: Python 3, Playwright z Chromium.
+1. Ustaw katalog roboczy `W` (w chmurze `/home/claude/w`, na Macu np. `~/w`; `/home/claude` na macOS się nie da założyć) i skopiuj do niego `tools/`. Briefy piszą `$W`. Skrypty z `src-farmakologia/` mają `/home/claude/w` na sztywno: poza chmurą podmień ścieżkę (`sed -i '' "s#/home/claude/w#$W#g" src/*.py` na Macu). Potrzebne: Python 3, Playwright z Chromium. Na Macu nie ma `timeout`: pomiń albo `gtimeout`.
 2. Przeczytaj w całości `BRIEF-RYCINY.md` i docstring `tools/zsvg.py`. Obejrzyj PNG z `wzorce/`.
 3. Jeden skrypt `src/<TEMAT>.py` na rozdział generuje wszystkie jego ryciny. Źródłem prawdy jest skrypt; SVG nigdy nie edytujesz ręcznie.
 4. `timeout 150 python3 tools/qa.py plik.svg`: ma być `OK` bez ostrzeżeń `~ UWAGA`. Potem oglądasz `plik.png` i `plik.ciemny.png` po każdej zmianie.
