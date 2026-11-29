@@ -10,7 +10,7 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 - [ ] Settings → Instructions for Claude → wklej sekcję "Preferencje" z `pamiec-import.md` (albo swój dotychczasowy tekst preferencji 1:1 ze starego konta).
 
 ## 3. Skille
-Źródła skilli są już w `skills/` tego repo (`ldek-fabryka`, `ldek-eksport`, `hasla-fabryka`).
+Źródła skilli są już w `skills/` tego repo (`ldek-fabryka`, `ldek-eksport`, `hasla-fabryka`, `diagram-design`, `anatomia-konstrukcji`; zgodne 1:1 z kontem 1, stan 29.11.2026).
 - [ ] Czat / projekty na claude.ai: spakuj folder skilla do .zip i wgraj na NOWYM koncie (Settings → Capabilities → Skills).
 - [ ] Claude Code na Macu: nic nie wgrywasz, `onboarding/podepnij-mozg.sh` podpina skille z repo symlinkami (krok 6).
 
@@ -24,7 +24,7 @@ Czas: ~30–45 min. Kolejność ma znaczenie.
 ## 5. Projekty
 - [ ] Utwórz projekt **"Kurs na LDEK"** → instrukcje projektu: wklej `instrukcje-projektu-LDEK.md`.
 - [ ] Utwórz projekt **"Zenit Stomatologia"** → instrukcje: `instrukcje-projektu-ZS.md`.
-- [ ] Do wiedzy każdego projektu wgraj pliki z odpowiedniego folderu repo (`20-…` / `30-…`) + `00-ja/` + `10-zenit/`.
+- [ ] Do wiedzy każdego projektu wgraj pliki z odpowiedniego folderu repo (`20-…` / `30-…`) + `00-ja/` + `10-zenit/`. Limit wiedzy projektu to ~2 MB, więc `20-kurs-na-ldek/wiedza-projektu/` NIE wgrywaj w całości: Claude czyta ją z GitHuba. Wgraj co najwyżej `gdzie-co-lezy.md` i karty z `wiedza-projektu/ufo3/`.
 - [ ] Ustaw pamięć projektu tak, żeby była połączona z ogólną (ustawienie na stronie projektu), chyba że chcesz je rozdzielić.
 
 ## 6. Desktop / Claude Code

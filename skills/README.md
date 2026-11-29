@@ -5,6 +5,8 @@
 - `ldek-fabryka/`: generowanie pytań w stylu CEM
 - `ldek-eksport/`: audyt techniczny + SQL do Supabase
 - `hasla-fabryka/`: hasła atlasu z rozdziałów
+- `diagram-design/`: diagramy i wykresy w pełnym brandingu (dodany 29.11.2026, 1:1 z kontem 1)
+- `anatomia-konstrukcji/`: izometryczne, interaktywne ryciny SVG wyjaśniające mechanizmy (dodany 29.11.2026, 1:1 z kontem 1)
 
 ## Instalacja
 
@@ -24,6 +26,6 @@
 - `../narzedzia/fabryka.py`: lokalny runner fabryki pytań z prompt cachingiem (opis: `narzedzia/OPTYMALIZACJA-KOSZTOW.md`). Kod z repo, dane robocze w `$FABRYKA_DIR` (domyślnie `~/fabryka-ldek-praca`).
 - `hasla-fabryka/fabryka-hasel/`: cała fabryka haseł (orkiestracja, briefy, kontrakt, skrypt `fabryka.py`, wzory PER-05).
 
-Nadal brak: `extract.mjs`, `generate.mjs` (pipeline TS → SQL). Spotlight nie znalazł ich na Macu. Jeśli leżą w repo `KursNaLDEK`, dopisz tu ścieżkę.
+Nadal brak: `extract.mjs`, `generate.mjs` (pipeline TS → SQL). Spotlight nie znalazł ich na Macu i nie ma ich w repo `KursNaLDEK` (sprawdzone 29.11.2026). Reguły pipeline'u są w `20-kurs-na-ldek/fabryka-pytan.md`, przy następnym imporcie TS skrypt trzeba napisać od nowa według nich.
 
 Stare kopie na Macu (`~/Documents/Codex/LDEK-Fabryka`, `~/Documents/fabryka-ldek`, `~/Downloads/fabryka`, `~/Downloads/pkg`, `~/Desktop/kurw na ldek koncept/fabryka-hasel`) są historyczne. Nie edytuj ich, pracuj na repo.

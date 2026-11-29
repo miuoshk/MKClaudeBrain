@@ -8,6 +8,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 | 2026-11-29 | meta | Skrypty pipeline'u (`make_update_sql`, `skan_meta_odwolan`, `fix_meta`, runner `fabryka.py`) i cała fabryka haseł przeniesione do repo; kopie na Macu są historyczne | rozrzucone kopie w Documents/Downloads/Desktop |
 | 2026-11-29 | meta | Mózg podpięty do Claude Code na Macu: `~/.claude/CLAUDE.md` importuje repo, skille przez symlinki, auto-pull na starcie sesji (`onboarding/podepnij-mozg.sh`); wspólne dla obu kont Desktop | sklonuj i otwieraj folder ręcznie |
 | 2026-11-29 | LDEK/fizjo | Doprecyzowanie: "duplikaty usuwamy" = wyłączamy (`is_active=false`), nigdy `DELETE` | brzmienie z 28.11 |
+| 2026-11-29 | meta | Mózg ma być kompletny: lustro wiedzy projektu claude.ai w `20-kurs-na-ldek/wiedza-projektu/`, mapa źródeł `gdzie-co-lezy.md`, wszystkie skille konta w `skills/` (+ `diagram-design`, `anatomia-konstrukcji`). Źródło prawdy podręcznika = repo KursNaLDEK `docs/podrecznik/` | |
 | 2026-11-29 | meta | Założony `MKClaudeBrain` jako jedyne źródło prawdy dla wszystkich kont Claude | |
 | 2026-11-28 | LDEK/anatomia | ANA-OGL zlikwidowany → ANA-KON; podręcznik tylko z Bochenka, bez "Uzupełnień"; ryciny wycinane, nic od zera | |
 | 2026-11-28 | LDEK | Dedup: wyłączamy tylko duplikaty toczka w toczkę | |

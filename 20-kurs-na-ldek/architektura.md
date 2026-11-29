@@ -13,6 +13,8 @@
 - GitHub: `github.com/miuoshk/KursNaLDEK`
 - Struktura feature-folder: `features/{feature}/components|server|hooks|lib|api`; zero importów między feature'ami poza `features/shared/`.
 - Max 150 linii na plik, commity atomowe.
+- Next 16.4.5 z breaking changes: przed kodem czytaj `AGENTS.md` i `node_modules/next/dist/docs`. Bez `cacheComponents`, `revalidateTag(tag, "max")`.
+- Dokumentacja wykonawcza w repo: `docs/` (podręcznik, hasła, UFO, ryciny, stany przedmiotów). Mapa: `gdzie-co-lezy.md`.
 - Cursor: Opus do zadań wieloplikowych, Sonnet do jednoplikowych.
 
 ## Baza: pułapki (pełne konwencje w `fabryka-pytan.md`)

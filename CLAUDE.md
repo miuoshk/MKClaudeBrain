@@ -21,10 +21,10 @@ Miłosz Krysiak, founder i CEO ZENIT (Zenit Labs, Zenit Stomatologia). Student 3
 |---|---|---|
 | `00-ja/` | profil, styl pracy | zawsze |
 | `10-zenit/` | architektura marki ZENIT, zasady wspólne | branding, strony, nazwy |
-| `20-kurs-na-ldek/` | kursnaldek.pl: produkt, stack, fabryka pytań, zasady treści, przedmioty | wszystko o Kursie na LDEK / LDEW |
+| `20-kurs-na-ldek/` | kursnaldek.pl: produkt, stack, fabryka pytań, zasady treści, przedmioty; `gdzie-co-lezy.md` (mapa źródeł), `wiedza-projektu/` (lustro projektu claude.ai) | wszystko o Kursie na LDEK / LDEW |
 | `30-zenit-stomatologia/` | przejęcie gabinetów we Wrocławiu, Crux, marka zenit.stomatologia | wszystko o gabinetach i Crux |
 | `90-decyzje/DECISIONS.md` | log decyzji z datami | przed zmianą ustalonej rzeczy |
-| `skills/` | moje skille (ldek-fabryka, ldek-eksport, hasla-fabryka) | instalacja na nowym koncie |
+| `skills/` | moje skille (ldek-fabryka, ldek-eksport, hasla-fabryka, diagram-design, anatomia-konstrukcji) | instalacja na nowym koncie |
 | `onboarding/` | jak podpiąć nowe konto / nową sesję | raz, przy starcie konta |
 
 Każdy duży folder ma własny `CLAUDE.md` z regułami domeny. Czytaj go, zanim cokolwiek tam zrobisz.
