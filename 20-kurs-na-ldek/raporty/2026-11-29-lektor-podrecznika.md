@@ -93,3 +93,38 @@ Wdrożenie:
 - bchl-0281: w `explanation` i `explanation_blocks.takeaway` było „w cyklu Krebsa jego dwa węgle odchodzą jako CO₂”, jest „w cyklu Krebsa dwa węgle wchodzą i dwa odchodzą jako CO₂”. Klucz i opcje bez zmian.
 - Nagrane od nowa: `kompleks-pdh`, `anaplerotyczne`, `powiazania-szlakow` (eleven_v4). Całość: 10/10 części aktualnych, 41 min, 433 zdania, 0 złych czasów. Licznik ElevenLabs: 122 467 z 248 302.
 - Niesprawdzone: wygląd rozdziału i odsłuch w przeglądarce.
+
+## Aktualizacja 30.11.2026: BCH-07 (łańcuch oddechowy i wolne rodniki), głos „Olusia”
+
+### Nagranie
+
+- 11/11 części, 54 min, 558 zdań, eleven_v4, zgodne z treścią w bazie. Brak błędnych czasów i plików o podejrzanej długości. Koszt ok. 21 tys. kredytów, licznik 144 221 z 248 302. Prywatna próbka przed nagraniem: 507 kredytów.
+- Głos: klon z jednej próbki, `oj58D8aicnaDFgiaxJFW`. Zwraca znaczniki czasu na v4. Miłosz zaakceptował go po próbce. Zgoda osoby: patrz `DECISIONS.md`.
+- Pierwsze podane ID (`LjFTDMUYSuIImvXYjf60`) nie działało (`voice_not_found`). Głos musi być w My Voices w tej samej przestrzeni co klucz API, tam też trzeba sprawdzić ID.
+- Próbki nowych głosów nagrywaj jako lokalny plik, nie przez `podrecznik:audio`, bo ten od razu publikuje.
+- 3 sekcje miały po 2 fragmenty (`bioenergetyka-atp`, `skladniki-lancucha`, `inhibitory-rozprzegacze`). eleven_v4 nie odrzucił `previous_text`/`next_text`. Miejsc łączenia nie odsłuchano.
+
+### Skrypt
+
+- `formulas` w `.audio/<TEMAT>.json`: wersja mówiona przypisana do treści równania `$$…$$`. W BCH-07 5 z 7 równań po zdjęciu znaczników miało ten sam tekst. Skrypt nie zacznie nagrywać, gdy zostały resztki LaTeX-a.
+- Głos, tak jak model, pochodzi z manifestu rozdziału. Nowy rozdział innym głosem: `ELEVENLABS_VOICE_ID=<id> npm run podrecznik:audio -- <TEMAT>`. Na nagranym rozdziale ta zmienna nagra wszystko od nowa.
+
+### Poprawki przed nagraniem (BCH-07 1.1.5, BCH-05 1.1.7, 8 haseł, 3 fiszki)
+
+Z 12 uwag agenta wdrożone 9. W punktach 1, 2, 7, 8 i 9 wskazane strony sprawdziła też sesja główna, w punktach 3–5 tylko agent.
+
+1. Dysmutaza zamienia anionorodnik w H₂O₂, a ten rozkładają katalaza i peroksydaza glutationowa (Lippincott s. 172, Bańkowski s. 83).
+2. 1–4% tlenu zamienia się w anionorodnik, a nie „powstaje” (Bańkowski s. 82).
+3. Jak koenzym działa hem cytochromów, a nie cytochromy (Lippincott s. 85, Bańkowski s. 59–60 i 73).
+4. Tabela podaje wartość bezwzględną ΔG⁰ hydrolizy (Bańkowski s. 67–69, Harper s. 116).
+5. Protony są pompowane przez błonę wewnętrzną, a nie na zewnątrz komórki (Lippincott s. 83–84, Bańkowski s. 70 i 78).
+6. Szczawiooctan nie ma wiązania makroergicznego (budowa związku, zgodnie z wyjaśnieniami bch-07-009, bch-07-011 i bch-07-032).
+7. Bez ATP komórka nie przenosi fosforanu bezpośrednio z donorów o bardzo wysokiej energii na akceptory o niskiej (Bańkowski s. 69).
+8. Antymycyna: b → c w kompleksie III (Bańkowski s. 77, Lippincott s. 86, klucz bchl-1468). Agent proponował sam kompleks III, ale klucz wymaga odcinka.
+9. Katalaza i większość peroksydaz mają hem, peroksydaza glutationowa selen (Lippincott s. 172).
+
+Bez zmian, uproszczone, ale według agenta w zasadzie zgodne z książkami: mostki „do macierzy”, tabela fosforylacji substratowej, wąskie użycie nazwy „oksydazy”. Niepotwierdzone zdania są w `przedmioty/biochemia.md`.
+
+Wdrożenie: PR #359 i #360 zmergowane. Import rozdziałów z przywróconym `solver_score` (0,95 i 1, wyniki sprzed poprawek). Hasła i fiszki zapisane punktowo, bez zmiany `content_hash` haseł i powiązań. Fiszka bch-07-k044 przyjmuje „cytochrom c” zamiast „c₁”. Przeszukano 2024 aktywne pytania, znalezione fragmenty nie wymagały zmian.
+
+Niesprawdzone: wygląd i odsłuch rozdziału w przeglądarce oraz brzmienie całego nagrania.

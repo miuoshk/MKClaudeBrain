@@ -17,3 +17,6 @@
   - `podrecznik:import` zeruje `notes.solver_score`, gdy brak `.solver/<TEMAT>.json` (biochemia nie ma tych plików). Zapisz wartość przed importem i przywróć ją po nim.
   - `hasla:import --topic` dla BCH-08 i BCH-13 pokazuje do aktualizacji wszystkie 82 hasła, choć ich treść w bazie była identyczna z repo. Różnią się hashe, a pełny import nadpisuje powiązania z pytaniami. Zawsze najpierw `--prod --dry-run`. Przy pojedynczych poprawkach aktualizuj tylko zmienione hasła (`md`, `card`, `search_text`).
   - Walidator rozdziałów czyta hasła stronami od PR #354. Wcześniej limit 1000 wierszy dawał fałszywe `E-ENTRY` (biochemia ma 1128 haseł).
+- Fiszki (30.11.2026): pełny import fiszek może wyłączać fiszki, których nie ma w plikach. Pojedyncze poprawki zapisuj punktowo (`back`, `keywords`, `content_hash` z `contentHash`), po kopii i próbie bez zapisu.
+- Po zmianie `[!ZAPAMIETAJ]` w haśle zaktualizuj też `summary`, `card` i `search_text` w `concept_entries` oraz `search_tokens` w `concepts`.
+- Do sprawdzenia w BCH-07 (brak źródła, treść bez zmian): „bez uwalniania wolnego rodnika tiolowego” przy peroksydazie glutationowej (lektor to czyta) oraz ramka `:::lekarski` o katalazie przy dużym, a peroksydazie przy małym stężeniu H₂O₂ (nieczytana).
