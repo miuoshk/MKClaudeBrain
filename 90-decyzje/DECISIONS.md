@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-11-30 | LDEK/biochemia | W BCH-08 ADP hamuje kinazę PDH; nie piszemy, że aktywuje fosfatazę (Bańkowski s. 101 podaje oba efekty, Lippincott s. 127 jako aktywator fosfatazy podaje tylko Ca²⁺). Węgle acetylo-CoA opisujemy jako bilans (dwa wchodzą, dwa odchodzą jako CO₂). Dawcą CO₂ dla karboksylazy pirogronianowej jest HCO₃⁻; klucze z „CO₂, ATP i biotyna” zostają | zdanie o aktywacji fosfatazy przez ADP w BCH-08 1.1.4 |
 | 2026-11-30 | LDEK/immunologia | Rycina przedmiotu = trzy granulocyty (`imm-granulocyty`), wszędzie tam, gdzie przedmiot ma swoją rycinę (karta przedmiotu, Podręcznik itd.) | `anat-thorax` i zapasowy przekrój zęba na okładce Podręcznika |
 | 2026-11-30 | LDEK/podręcznik | Nowe nagrania lektora robimy na **eleven_v4** (głos „Piotr”, zaakceptowany przez Miłosza po próbce z BCH-08). ZAC-10, ZAC-11, ZAC-13 i BCH-09 zostają na eleven_v3; skrypt bierze model z manifestu rozdziału | „eleven_v3” w decyzji o odsłuchu z 29.11.2026 |
 | 2026-11-30 | LDEK/podręcznik | PR-y z nagraniami lektora (pliki `.audio/<TEMAT>.json` i związane z nimi poprawki odsłuchu) Claude merguje sam, gdy nagranie jest gotowe i całe CI zielone | dla tych PR-ów: „merge dopiero, jak Miłosz zobaczy zmianę” (reguła 10 w `20-kurs-na-ldek/CLAUDE.md`) |

@@ -76,3 +76,20 @@ Do weryfikacji przez redakcję. To uwagi agenta niesprawdzone w źródłach, tre
 - Propozycja kolejności (bez decyzji): zachowawcza, endodoncja, błona śluzowa, razem ok. 1,08 mln kredytów.
 - Łączenia kont ani kluczy innych osób nie robimy: zasady ElevenLabs zakazują skoordynowanego obchodzenia limitów.
 - Legalna opcja za darmo: ElevenLabs Startup Grants (33 mln znaków na 12 miesięcy, elevenlabs.io/startup-grants). Wniosek niezłożony. Do potwierdzenia: status startupu, limity miesięczne i zasada o odbiorcach do 18 lat.
+
+## Aktualizacja 30.11.2026: weryfikacja i poprawki BCH-08
+
+Wynik sprawdzenia czterech uwag agenta w książkach. Dwie z czterech stron internetowych się nie otworzyły, a pozostałe znamy tylko z automatycznych streszczeń, więc były pomocnicze.
+
+1. **ADP i fosfataza PDH:** tekst był zgodny z Bańkowskim (s. 101). Lippincott (s. 127) jako aktywator fosfatazy podaje tylko Ca²⁺, a Harper (s. 174) Mg²⁺, Ca²⁺ i insulinę (z tekstu podpisów ryciny, samej ryciny nie oglądano). Spornej części już nie ma, zostaje hamowanie kinazy. Wśród 5 znalezionych pytań nie było widać klucza opartego na tej tezie.
+2. **Bursztynylo-CoA i pirogronian:** to nie był błąd (Lippincott s. 129). Dopisana droga przez szczawiooctan i PEP (Lippincott s. 130 i 136; na s. 136 opisana dla α-ketoglutaranu).
+3. **Węgle acetylo-CoA:** zmienione na bilans (Lippincott s. 130). W BCH-08 dopisane też, że CO₂ w danym obrocie pochodzi ze szczawiooctanu (Harper s. 162–163). Sam bilans także w BCH-13, hasłach `bch-acetylo-coa`, `bch-amfiboliczny-charakter-cyklu`, `bch-szczawiooctan`, `bch-beta-oksydacja` i w wyjaśnieniu bchl-0281.
+4. **Karboksylaza pirogronianowa:** dopisany dawca HCO₃⁻ (Lippincott s. 136, Harper s. 185). Klucze bch-09-015 i bchl-1050 („CO₂, ATP i biotyna”) bez zmian.
+
+Wdrożenie:
+
+- PR #354 zmergowany, BCH-08 1.1.5 i BCH-13 1.1.8 zaimportowane i zgodne z plikami. `solver_score` = 1 przywrócony po imporcie: to wynik sprzed poprawek, solvera nie uruchamiano ponownie.
+- 4 hasła zaktualizowane punktowo, bez zmiany powiązań. `content_hash` haseł nie był zmieniany.
+- bchl-0281: w `explanation` i `explanation_blocks.takeaway` było „w cyklu Krebsa jego dwa węgle odchodzą jako CO₂”, jest „w cyklu Krebsa dwa węgle wchodzą i dwa odchodzą jako CO₂”. Klucz i opcje bez zmian.
+- Nagrane od nowa: `kompleks-pdh`, `anaplerotyczne`, `powiazania-szlakow` (eleven_v4). Całość: 10/10 części aktualnych, 41 min, 433 zdania, 0 złych czasów. Licznik ElevenLabs: 122 467 z 248 302.
+- Niesprawdzone: wygląd rozdziału i odsłuch w przeglądarce.
