@@ -2,7 +2,7 @@
 
 Kto: Miłosz z Claude Code (konto 2). Podstawa: `2026-11-30-audyt-czytnika-podrecznika.md`. Decyzje w repo aplikacji: `DECYZJE.md` 81–85.
 
-**Stan (noc 30.11.2026):** #349 i #355 (`aac4b1214`) są w `main` i na produkcji. #350 i #353 były najpierw zmergowane tylko do branchy poprzednich PR-ów; weszły do `main` razem z #355. #355 zmergowany po 16/16 zielonych kontroli, drzewo `main` identyczne ze sprawdzonym commitem. **#356 otwarty**, branch docelowy `main`, czeka na komplet zielonego CI. Miłosz dał zgodę na autonomiczne poprawki i merge tych PR-ów po zielonym CI. Stos:
+**Stan (noc 30.11.2026):** #349 i #355 (`aac4b1214`) są w `main` i na produkcji. #350 i #353 były najpierw zmergowane tylko do branchy poprzednich PR-ów; weszły do `main` razem z #355. #355 zmergowany po 16/16 zielonych kontroli, drzewo `main` identyczne ze sprawdzonym commitem. **#356** (`d701e141b`) też jest w `main` i na produkcji: 16/16 zielonych kontroli dla `a79d571a8`, pliki w `main` identyczne ze sprawdzoną wersją. Cały stos jest scalony; #358 zamknięty, bo jego poprawka weszła z #355. Miłosz dał zgodę na autonomiczne poprawki i merge tych PR-ów po zielonym CI. Stos:
 
 | PR | Branch | Zakres |
 |---|---|---|
@@ -50,6 +50,15 @@ Szczyt stosu: 1594 testy zaliczone, 3 pominięte, 0 błędów; testy treści, ty
 - **Telefon 375×812 (emulacja), BCH-08 (eleven_v4):** odtwarzacz 64 px, z paskiem 120 px, panele się nie nakładają, strona nie przewija się w bok.
 - W logach wdrożenia #355 nie było błędów (sprawdzone tuż po wdrożeniu).
 - Nadal niesprawdzone na prawdziwych urządzeniach: przeskoki przez „Sprawdź się” w ZAC-13 (też przy zgaszonym ekranie), Safari, iPad.
+
+## Sprawdzone na produkcji po #356 (BCH-09, prawdziwe nagranie, głośność 0)
+
+- **Panel „Aa”** (okno 1024 px): tekst 17 → 19 → 17 px, zapis na urządzeniu, panel się zamyka. Odstępów i szerokości na produkcji nie przełączano.
+- **Odtwarzacz:** dźwięk przeskoczył we wszystkich 7 kliknięciach (4 × następne zdanie, 2 × następny akapit, 1 × poprzednie zdanie); „×” zamyka.
+- **Miejsce odsłuchu** po odświeżeniu: „Wróć do odsłuchu” wznowiło od 42,7 s (zapisane zdanie), w widoku telefonu. Przycisk pojawia się chwilę po załadowaniu strony, bo zapis jest tylko na urządzeniu.
+- **Telefon 375×812 (emulacja):** tekst rozdziału zaczyna się na 486 px, odtwarzacz ma 64 px, strona nie przewija się w bok.
+- Brak błędów w konsoli i w logach wdrożenia (sprawdzone tuż po wdrożeniu). Zapisy z testu usunięte z przeglądarki.
+- Niesprawdzone: udane odświeżenie wygasłego linku do nagrania (przetestowana tylko odmowa).
 
 ## Poprawki po obejrzeniu przez Miłosza
 
