@@ -46,7 +46,7 @@
 - Trwa ujednolicenie post factum wszystkich podręczników i komponentów na bazie pełnego audytu (poprawiamy istniejące, nie piszemy od nowa).
 
 ### Platforma
-- Czytnik i lektor (30.11.2026): naprawa i ulepszenia w 5 PR-ach w stosie (#349 → #350 → #353 → #355 → #356), #349 w `main`, reszta w trakcie merge (#355 wnosi też #350 i #353). Raport: `raporty/2026-11-30-naprawa-czytnika-i-lektora.md`.
+- Czytnik i lektor (30.11.2026): naprawa i ulepszenia w 5 PR-ach w stosie (#349 → #350 → #353 → #355 → #356), #349 i #355 (z #350 i #353) na produkcji, #356 czeka na zielone CI. Raport: `raporty/2026-11-30-naprawa-czytnika-i-lektora.md`.
 - Stripe, Resend (SPF/DKIM/DMARC), Supabase Auth, Vercel. Dokumenty prawne + checkbox odstąpienia (art. 38 pkt 13), zgoda logowana przed sesją Stripe.
 - Nowy premium landing w budowie (H1: "Nauka zaczyna się od dobrego pytania").
 - Skrzynka admina: zgłoszenia błędów, dyskusje i nowa poczta (info@zenitlabs.pl, Zimbra/OVH → zakładka Poczta) idą mailem do adminów; przekierowanie na iCloud Miłosza.

@@ -2,7 +2,7 @@
 
 Kto: Miłosz z Claude Code (konto 2). Podstawa: `2026-11-30-audyt-czytnika-podrecznika.md`. Decyzje w repo aplikacji: `DECYZJE.md` 81–85.
 
-**Stan (noc 30.11.2026, w trakcie):** #349 jest w `main` i na produkcji. #350 i #353 zostały zmergowane do branchy poprzednich PR-ów, **nie do `main`**; wchodzą do `main` z #355 (branch docelowy zmieniony na `main`). Potem #356. Miłosz dał zgodę na autonomiczne poprawki i merge tych PR-ów po zielonym CI. Stos:
+**Stan (noc 30.11.2026):** #349 i #355 (`aac4b1214`) są w `main` i na produkcji. #350 i #353 były najpierw zmergowane tylko do branchy poprzednich PR-ów; weszły do `main` razem z #355. #355 zmergowany po 16/16 zielonych kontroli, drzewo `main` identyczne ze sprawdzonym commitem. **#356 otwarty**, branch docelowy `main`, czeka na komplet zielonego CI. Miłosz dał zgodę na autonomiczne poprawki i merge tych PR-ów po zielonym CI. Stos:
 
 | PR | Branch | Zakres |
 |---|---|---|
@@ -43,6 +43,14 @@ Kto: Miłosz z Claude Code (konto 2). Podstawa: `2026-11-30-audyt-czytnika-podre
 
 Szczyt stosu: 1594 testy zaliczone, 3 pominięte, 0 błędów; testy treści, typy, ESLint, marka i i18n zielone. Build produkcyjny i testy w 3 strefach czasowych przeszły przed scaleniem z #351, #352 i #354. CI przed tym scaleniem: #349, #350 i #353 zielone; w #355 niestabilny test LCP strony wyników wyszukiwania (1524 ms przy limicie 1500, powtórka przeszła), część kontroli jeszcze trwała. Po scaleniu CI ruszyło od nowa i jego wynik nie był znany przy pisaniu raportu.
 
+## Sprawdzone na produkcji po #355 (prawdziwe nagrania, głośność 0)
+
+- **Odtwarzacz, BCH-09, komputer:** „następne zdanie” 4/4, „następny akapit” 3/3 i „poprzednie zdanie” 2/2 zgodne z czasem nagrania. Przed poprawką „następne zdanie” było zgodne w 1 z 4 kliknięć, a dźwięk szedł tylko swoim tempem. „×” zamyka odtwarzacz.
+- **Czytnik, BCH-09, komputer:** skupienie trzyma akapit co do piksela, spis w Esencji 12/12 (Esencja podmieniona tylko w DOM), postęp, zakończenie z prawdziwymi słabymi sekcjami i następnym rozdziałem, nowe układy tabel.
+- **Telefon 375×812 (emulacja), BCH-08 (eleven_v4):** odtwarzacz 64 px, z paskiem 120 px, panele się nie nakładają, strona nie przewija się w bok.
+- W logach wdrożenia #355 nie było błędów (sprawdzone tuż po wdrożeniu).
+- Nadal niesprawdzone na prawdziwych urządzeniach: przeskoki przez „Sprawdź się” w ZAC-13 (też przy zgaszonym ekranie), Safari, iPad.
+
 ## Poprawki po obejrzeniu przez Miłosza
 
 - **Przycisk „dalej” w odtwarzaczu** ruszał samo podświetlenie, a dźwięk zostawał (cofanie działało). `recordingSource` pomijał przewijanie, gdy następne zdanie było tuż po bieżącym, także po kliknięciu. Błąd sprzed #349, odtworzony na produkcji na BCH-09. Teraz bez przewijania przechodzi tylko lektor czytający sam. Test na atrapie nagrania (ZAC-13, komputer i telefon): 34 z 34 kliknięć zgodnych z czasem nagrania, 0 przewinięć przy samodzielnym czytaniu. PR #358 zamknięty, poprawka jest w #355. Lekcja: test odtwarzacza musi sprawdzać `currentTime`, a nie tylko podświetlenie.
@@ -64,6 +72,9 @@ Szczyt stosu: 1594 testy zaliczone, 3 pominięte, 0 błędów; testy treści, ty
 - Udane odświeżenie wygasłych adresów nagrań (lokalnie sprawdzona tylko odmowa).
 
 ## Otwarte
+
+- Długie wzory KaTeX na telefonie (np. BCH-12): nie da się ich przewinąć klawiaturą (axe `scrollable-region-focusable`). Starsza reguła `.katex-display` w `app/globals.css`, nie z tych PR-ów.
+- Sesja pytań: `[dropDuplicatesOfCem] permission denied for table questions` na produkcji (494 razy, 252 osoby, od 6.11.2026). Nie ma związku z czytnikiem, karta nowej sesji czeka u Miłosza.
 
 - Skan celów zdań jako stała kontrola po nagraniu (był jednorazowym skryptem).
 - Reguła „nie nagrywać Sprawdź się” dla nowych rozdziałów.
