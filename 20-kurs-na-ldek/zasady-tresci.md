@@ -8,7 +8,7 @@
 - Ramka treści spoza książki bazowej `[!POZA]` nazywa się **"Uzupełnienie"**.
 - Bez nazwisk prowadzących w materiałach. Częste pytania oznaczamy markerem high-yield (złota kropka), nie nazwiskiem.
 - Bez plakietki "Nowa".
-- TTS (odtwarzanie audio rozdziałów) ukryte, bo polski głos czyta źle.
+- ~~TTS (odtwarzanie audio rozdziałów) ukryte, bo polski głos czyta źle.~~ (zastąpione 29.11.2026: nagrania lektora, niżej; synteza przeglądarki nadal wyłączona)
 - Zero AI dla studenta: brak "Zapytaj podręcznik", brak embeddingów. Wyszukiwanie leksykalne (wpisujesz "GI" → hasło z dobrą notatką).
 
 ## Podręcznik
@@ -17,6 +17,8 @@
 - Zrobione raz, porządnie, na lata. Najnowocześniejsze funkcje.
 - Mapy i atlasy wchłaniane do standardowego Podręcznika bez usuwania treści.
 - Ujednolicenie post factum wszystkich podręczników (audyt → poprawa istniejącego, nie przepisywanie).
+- Lektor a „Sprawdź się” (po merge PR #349): odtwarzacz pomija pytanie z odpowiedzią, gdy odpowiedź stoi zaraz po pytaniu (`[!SPRAWDZ]`, potem `[!ODPOWIEDZ]`, bez treści pomiędzy). Trzymaj ten układ. Nie podbijaj `SPOKEN_VERSION`: ukryłoby wszystkie nagrania.
+- Tabele w rozdziale (po merge PR #355): na telefonie 3+ kolumny z długimi opisami stają się kartami, więc każda kolumna poza pierwszą ma mieć nazwę, bez wzorów w nagłówku.
 - Odsłuch: nagrania lektora per sekcja (ElevenLabs, głos „Piotr”), robione skryptem `npm run podrecznik:audio -- <TEMAT>`. Przed nagraniem nowego rozdziału: wersje mówione wszystkich tabel i zamiany wymowy w `content/<przedmiot>/podrecznik/.audio/<TEMAT>.json` (`--dry` pokazuje braki). Po zmianie treści sekcji nagraj ją ponownie, inaczej znika z odtwarzacza.
 
 ## Hasła (Atlas)
