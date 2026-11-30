@@ -20,6 +20,7 @@
 - Lektor a „Sprawdź się” (na produkcji od 30.11.2026): odtwarzacz pomija pytanie z odpowiedzią, gdy odpowiedź stoi zaraz po pytaniu (`[!SPRAWDZ]`, potem `[!ODPOWIEDZ]`, bez treści pomiędzy). Trzymaj ten układ. Nie podbijaj `SPOKEN_VERSION`: ukryłoby wszystkie nagrania.
 - Tabele w rozdziale (na produkcji od 30.11.2026): na telefonie 3+ kolumny z długimi opisami stają się kartami, więc każda kolumna poza pierwszą ma mieć nazwę, bez wzorów w nagłówku.
 - Odsłuch: nagrania lektora per sekcja (ElevenLabs, głos „Piotr”), robione skryptem `npm run podrecznik:audio -- <TEMAT>`. Przed nagraniem nowego rozdziału: przegląd merytoryczny z książkami i wdrożone poprawki, potem wersje mówione wszystkich tabel i równań (`tables`, `formulas`) oraz zamiany wymowy (`replace`) w `content/<przedmiot>/podrecznik/.audio/<TEMAT>.json` (`--dry` pokazuje braki). Po zmianie treści sekcji nagraj ją ponownie, inaczej znika z odtwarzacza.
+- Gdy świeżego nagrania nie widać na stronie: odśwież tag rozdziału na produkcji (`vercel cache invalidate --tag chapter:<id rozdziału> --project kurs-na-ldek --scope milosz-krysiaks-projects --yes`), potem wejdź na stronę dwa razy, bo pierwsze wejście może pokazać starą wersję. Od PR #361 `podrecznik:audio` robi to sam po nagraniu.
 
 ## Hasła (Atlas)
 

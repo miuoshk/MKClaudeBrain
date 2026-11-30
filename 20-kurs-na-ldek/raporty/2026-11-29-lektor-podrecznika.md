@@ -128,3 +128,9 @@ Bez zmian, uproszczone, ale według agenta w zasadzie zgodne z książkami: most
 Wdrożenie: PR #359 i #360 zmergowane. Import rozdziałów z przywróconym `solver_score` (0,95 i 1, wyniki sprzed poprawek). Hasła i fiszki zapisane punktowo, bez zmiany `content_hash` haseł i powiązań. Fiszka bch-07-k044 przyjmuje „cytochrom c” zamiast „c₁”. Przeszukano 2024 aktywne pytania, znalezione fragmenty nie wymagały zmian.
 
 Niesprawdzone: wygląd i odsłuch rozdziału w przeglądarce oraz brzmienie całego nagrania.
+
+### Widoczność na produkcji (30.11.2026)
+
+- Po nagraniu BCH-07 odtwarzacz nie pojawił się na stronie, choć manifest i pliki były w Supabase. `unstable_cache` trzymał manifest (także jego brak) do godziny, a bez `REVALIDATE_*` skrypt nie odświeżał cache.
+- Pomogło odświeżenie tagu `chapter:bch-bch-07` na produkcji (Vercel). Miłosz potwierdził, że odtwarzacz jest widoczny.
+- PR [#361](https://github.com/miuoshk/KursNaLDEK/pull/361): `podrecznik:audio` sam odświeża tag (`REVALIDATE_*` albo zalogowane Vercel CLI, także po przerwaniu), a manifest jest w cache 5 minut. Odświeżenie po prawdziwym nagraniu do sprawdzenia przy następnym rozdziale.
