@@ -2,7 +2,7 @@
 
 Kto: Miłosz z Claude Code (konto 2). Podstawa: `2026-11-30-audyt-czytnika-podrecznika.md`. Decyzje w repo aplikacji: `DECYZJE.md` 81–85.
 
-**Stan: 5 PR-ów otwartych, niezmergowanych.** Każdy stoi na poprzednim, więc merge w tej kolejności:
+**Stan (noc 30.11.2026, w trakcie):** #349 jest w `main` i na produkcji. #350 i #353 zostały zmergowane do branchy poprzednich PR-ów, **nie do `main`**; wchodzą do `main` z #355 (branch docelowy zmieniony na `main`). Potem #356. Miłosz dał zgodę na autonomiczne poprawki i merge tych PR-ów po zielonym CI. Stos:
 
 | PR | Branch | Zakres |
 |---|---|---|
@@ -12,7 +12,13 @@ Kto: Miłosz z Claude Code (konto 2). Podstawa: `2026-11-30-audyt-czytnika-podre
 | [#355](https://github.com/miuoshk/KursNaLDEK/pull/355) | `podrecznik/reader-tabele` | tabele na telefonie, przyklejony nagłówek, pełny ekran |
 | [#356](https://github.com/miuoshk/KursNaLDEK/pull/356) | `podrecznik/reader-wygoda` | panel „Aa”, zapamiętany odsłuch, zwarty start na telefonie |
 
-Zgoda na autonomiczny merge PR-ów z nagraniami nie obejmuje tych PR-ów: to kod czytnika, Miłosz najpierw ogląda zmianę.
+~~Zgoda na autonomiczny merge PR-ów z nagraniami nie obejmuje tych PR-ów: to kod czytnika, Miłosz najpierw ogląda zmianę.~~ (dla tych PR-ów zastąpione zgodą Miłosza z nocy 30.11.2026, jednorazowo)
+
+## Lekcja: PR-y w stosie i squash
+
+- **Merge PR-a ze stosu idzie do jego brancha docelowego, a nie do `main`.** Po zmergowaniu dolnego PR-a trzeba najpierw zmienić branch docelowy następnego na `main` (`gh pr edit <nr> --base main`). GitHub sam tego nie zrobił, bo repo nie usuwa branchy po merge.
+- Po squashu git nie wie, że zmiany są już w wyższym branchu. Gdy drzewo `main` po squashu jest identyczne z drzewem (branch dolnego PR-a + reszta `main`), można bezpiecznie zrobić `git merge -s ours <squash>`. Zawsze najpierw porównaj drzewa (`git merge-tree --write-tree` i `git rev-parse <commit>^{tree}`).
+- `main` nie ma obowiązkowych kontroli, a auto-merge jest wyłączony. GitHub pozwala zmergować PR z czerwonym CI, więc komplet kontroli dla dokładnego commita sprawdza ten, kto merguje.
 
 ## Co pokazała praca (poza audytem)
 
@@ -36,6 +42,13 @@ Zgoda na autonomiczny merge PR-ów z nagraniami nie obejmuje tych PR-ów: to kod
 | Początek Esencji na telefonie | ZAC-10: 598 px | ZAC-13: 314 px (podgląd bez wiersza z czasem czytania i przycisku pobierania) |
 
 Szczyt stosu: 1594 testy zaliczone, 3 pominięte, 0 błędów; testy treści, typy, ESLint, marka i i18n zielone. Build produkcyjny i testy w 3 strefach czasowych przeszły przed scaleniem z #351, #352 i #354. CI przed tym scaleniem: #349, #350 i #353 zielone; w #355 niestabilny test LCP strony wyników wyszukiwania (1524 ms przy limicie 1500, powtórka przeszła), część kontroli jeszcze trwała. Po scaleniu CI ruszyło od nowa i jego wynik nie był znany przy pisaniu raportu.
+
+## Poprawki po obejrzeniu przez Miłosza
+
+- **Przycisk „dalej” w odtwarzaczu** ruszał samo podświetlenie, a dźwięk zostawał (cofanie działało). `recordingSource` pomijał przewijanie, gdy następne zdanie było tuż po bieżącym, także po kliknięciu. Błąd sprzed #349, odtworzony na produkcji na BCH-09. Teraz bez przewijania przechodzi tylko lektor czytający sam. Test na atrapie nagrania (ZAC-13, komputer i telefon): 34 z 34 kliknięć zgodnych z czasem nagrania, 0 przewinięć przy samodzielnym czytaniu. PR #358 zamknięty, poprawka jest w #355. Lekcja: test odtwarzacza musi sprawdzać `currentTime`, a nie tylko podświetlenie.
+- **Czerwone CI:** niestabilny test LCP strony wyników wyszukiwania (#355: 2212, 1952, 940 ms; #358: 1076, 1960, 1536 ms; powtórki przeszły). Teraz mediana z 5 wejść zamiast 3, próg 1500 ms bez zmian.
+- **Karty na telefonie** gubiły `role="table"` (722 karty); naprawione. Stary test tabel był sprzeczny z DECYZJE 84; poprawiony.
+- **Wszystkie rozdziały na wersji z #355 i #356:** 236 rozdziałów, 4703 tabele, 375 px, bez błędów w konsoli. Tabele 1–2-kolumnowe i karty nie wystają, wszystkie 1283 przewijane mają nieruchomą pierwszą kolumnę.
 
 ## Nagrania
 
