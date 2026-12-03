@@ -10,5 +10,5 @@
 
 ## Stan (03.12.2026)
 
-- Na prod: przedmiot, 25 tematów, 25 bloków, 25 rozdziałów opublikowanych (209 sekcji, ok. 147 tys. słów), 209 kart ustnych (198 z listy + 11 poszerzeń). PR [#379](https://github.com/miuoshk/KursNaLDEK/pull/379) (odpytka, czytnik, walidator).
+- Na prod: przedmiot, 25 tematów, 25 bloków, 25 rozdziałów opublikowanych (209 sekcji, ok. 147 tys. słów), 209 kart ustnych (198 z listy + 11 poszerzeń). PR [#379](https://github.com/miuoshk/KursNaLDEK/pull/379) (odpytka, czytnik, walidator, rycina `onk-splot`) zmergowany 03.12.
 - Do zrobienia: przegląd merytoryczny człowieka (recenzja auto, bez eksperta); odświeżenie epidemiologii w rozdziałach narządowych pisanych przed researchem (część ma dane Kordka 2016, ONK-13 podaje „KRN 2024”, do sprawdzenia); postęp odpytki w bazie zamiast localStorage; hasła i ryciny (brak); lektor.
