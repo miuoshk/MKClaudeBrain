@@ -1,0 +1,14 @@
+# Onkologia (stomatologia, rok 3)
+
+- Start 03.12.2026. Przedmiot `stoma-onkologia` (track stomatologia, rok 3, knnp, display_order 15, ikona `ribbon`), tematy ONK-01…ONK-25, bloki `study_blocks` = kody tematów.
+- **Egzamin ustny**: losuje się 2 pytania z listy 198 pytań katedry (`PYTANIA IIILEKDENT.docx`, na Macu `~/Downloads/onko/`). Bez pytań testowych: przedmiot ma flagę `bezPytan` w `scripts/podrecznik/lib/subjects.ts` (KONTRAKT ZENIT-MD v2 1.1, §13).
+- Wymagania katedry (mail szefowej zakładu): szersze spojrzenie, nie szczegóły jak do testu („lubię poszerzyć temat”); największy nacisk na nowotwory głowy i szyi oraz rolę stomatologa w trakcie i po leczeniu. Nie wymaga dawek i liczby kursów chemioterapii. Ustalenie merytoryczne: narząd krytyczny = dawka tolerancji, której nie wolno przekroczyć; odczyn ostry (skóra, śluzówka) odwracalny, późny w narządzie krytycznym nieodwracalny; odczyn popromienny to nie oparzenie. Nazwisk prowadzących w treści nie podajemy.
+- Źródła: Kordek R. (red.), *Onkologia*, wyd. 5, 2019 (strona druku = PDF − 9) i Lorek A. (red.), *Chirurgia onkologiczna* (skrypt ŚUM); research z sieci w repo aplikacji `content/onkologia/_zrodla/` (KRN 2023 z biuletynu 2025; rola stomatologa: ISOO-MASCC-ASCO ORN 2024, MASCC/ISOO mucositis 2020, AAOMS MRONJ 2022, RCS England 2026).
+- Podręcznik: 1 sekcja = 1 pytanie z listy (`karta="onk-N"`, H2 `N. dosłowne pytanie`), na końcu sekcji „Jak to opowiedzieć” (ogniwa = karta ustna) i dopytki `[!SPRAWDZ]`/`[!ODPOWIEDZ]`. ONK-05 ma 3 sekcje poszerzające (radioterapia, narządy krytyczne, chirurgia i leczenie systemowe), ONK-07 „Stomatolog a pacjent onkologiczny” to 8 sekcji spoza listy. Brief autora: `content/onkologia/_brief-autor.md`.
+- Odpytka (nowa część przedmiotu): karty w `content/onkologia/ustne/ONK-XX.json` → `npm run odpytka:build` → `features/odpytka/data/stoma-onkologia.json`. Głos przez Web Speech (przeglądarka, bez naszego AI), ocena pokrycia pojęć silnikiem leksykalnym `features/odpytka/lib/score.ts`. Postęp na razie w localStorage (do przeniesienia na tabelę/FSRS).
+- Kontrole: `npx tsx scripts/odpytka/check-onkologia.ts` (struktura, karty, samotest wzoru ≥ 90%, zbieżność 8-gramów z książkami < 1,5%), `python3 scripts/odpytka/check-przypisy.py` (DOI przez Crossref).
+
+## Stan (03.12.2026)
+
+- Na prod: przedmiot, 25 tematów, 25 bloków, 25 rozdziałów opublikowanych (209 sekcji, ok. 147 tys. słów), 209 kart ustnych (198 z listy + 11 poszerzeń). PR [#379](https://github.com/miuoshk/KursNaLDEK/pull/379) (odpytka, czytnik, walidator).
+- Do zrobienia: przegląd merytoryczny człowieka (recenzja auto, bez eksperta); odświeżenie epidemiologii w rozdziałach narządowych pisanych przed researchem (część ma dane Kordka 2016, ONK-13 podaje „KRN 2024”, do sprawdzenia); postęp odpytki w bazie zamiast localStorage; hasła i ryciny (brak); lektor.
