@@ -212,7 +212,9 @@ def waliduj(katalog, strony=None):
         if not re.match(r'^[a-z]{2,4}-[a-z0-9-]{1,56}$', hid): E.append((n, 'id niezgodne ze wzorem'))
         if re.search(r'-\d\d-\d\d\d$', hid) or re.search(r'-k\d+$', hid): E.append((n, 'id wygląda jak pytanie albo karta'))
         t = str(fm.get('temat', ''))
-        if t and not hid.startswith(t.split('-')[0].lower() + '-'): E.append((n, 'prefiks id niezgodny z tematem'))
+        # fizjologia lekarska (03.12.2026): tematy FIZLEK-* mają hasła phys-lek-* (prefiks przedmiotu phys- w aplikacji)
+        pref = 'phys-lek-' if t.startswith('FIZLEK-') else t.split('-')[0].lower() + '-'
+        if t and not hid.startswith(pref): E.append((n, 'prefiks id niezgodny z tematem'))
         if fm.get('temat') != temat: E.append((n, 'inny temat niż reszta katalogu'))
         if fm.get('typ') not in TYPY: E.append((n, 'typ spoza listy: %s' % fm.get('typ')))
         for b in ['B', 'poza_podrecznikiem']:
