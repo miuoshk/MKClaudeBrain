@@ -26,7 +26,7 @@ Nowy schemat w przedmiocie klinicznym: zawsze jako nowy slajd `schemat` (graf na
 
 Wyjątki przedmiotowe:
 - anatomia: ryciny topograficzne wycinamy z polskiego Nettera (wyd. 7, główne źródło), z Bochenka tylko wtedy, gdy Netter nie ma czytelnej ryciny; cała tablica bez przeróbek, licencja `quote` (decyzja 29.11.2026). Do tego nasze schematy SVG (`zsvg` v2) tam, gdzie schemat tłumaczy lepiej niż tablica: rozgałęzienia i składowe (splot ramienny, lędźwiowy, krzyżowy), drzewa gałęzi nerwów (V, VII) i naczyń, unerwienie mięśni, połączenia i drogi. Schemat to własny układ logiczny, nigdy przerysowana tablica (decyzja 29.11.2026, wieczór);
-- fizjologia: wycinamy z Traczyka albo Górskiego;
+- fizjologia: stomatologia wycina z Traczyka albo Górskiego, lekarski z Konturka (wyd. 3, Edra 2019; wycinarka `scripts/ryciny/fizjologia/wytnij.py`, podgląd strony z siatką `strona.py`); cytat z błędem druku widocznym na obrazie wycofujemy (03.12.2026);
 - immunologia: wycinamy z Gołąba (wyd. 8, licencja `quote`, limit startowy 120), a `zsvg` v2 tam, gdzie Gołąb nie ma ryciny (głównie immunodiagnostyka); eikozanoidy jako `::szlak` (29.11.2026);
 - kliniczne: najpierw schematy i skany z prezentacji Miłosza, brakujący schemat jako slajd `schemat` (wyżej).
 
