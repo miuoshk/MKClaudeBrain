@@ -5,6 +5,9 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-03 | LDEK/histologia | Źródła rozstrzygające histologii: Junqueira (główna) i Zabel (główna dla HIST-14 pokarmowy, HIST-15 oddechowy, HIST-21 rozwój zęba); embriologia częściowo na wiedzy ogólnej. UFO 3.0 ze źródłem, najwyższy standard, ślepa recenzja każdego pytania (Sonnet) | |
+| 2026-12-03 | LDEK/histologia | Spory klucza rozstrzyga Claude według książek (zmiana klucza/opcji/trzonu z wpisem w question_edits); pytania z 4 opcjami dostają mocny piąty dystraktor; pary prawie identyczne HIST-06-007 i HIST-21-080 wyłączone jako duplikaty | |
+| 2026-12-03 | LDEK/meta | Agenci fabryki łączą się z bazą wyłącznie przez MCP execute_sql; zakaz używania kluczy z .env (service role, REST, psql) | |
 | 2026-12-03 | LDEK/anatomia | Ryciny z Nettera bierzemy z wydania łacińskiego (Atlas of Human Anatomy: Latin Terminology, wyd. 7, Elsevier 2019), a łacińskie napisy przykrywamy estetycznymi kontenerkami z polskimi nazwami (Hanken Grotesk, styl marki; narzędzie i zasady: `25-ryciny-i-schematy-svg/kontenerki/`). Na rycinach Bochenka przykrywamy tylko łacinę, reszta bez zmian. Podpis źródła: „…; polskie nazwy: opracowanie własne” | wycinki z polskiego wydania Nettera (29.11.2026) |
 | 2026-11-30 | LDEK/podręcznik | BCH-07 czyta testowo „Olusia” (ID `oj58D8aicnaDFgiaxJFW`, eleven_v4): klon głosu konkretnej osoby. Jej zgodę na klonowanie i użycie w płatnym kursie potwierdził Miłosz 30.11.2026 (była obok niego; pisemnej zgody nie ma w repo, warto ją zebrać razem z zasadami wycofania). Pozostałe rozdziały: „Piotr”. Nagrany rozdział zostaje przy głosie z manifestu. Klon innej osoby tylko po potwierdzeniu jej zgody | |
 | 2026-11-30 | LDEK/podręcznik | Przed nagraniem rozdziału: przegląd merytoryczny sprawdzony w książkach bazowych, poprawki na produkcję, dopiero potem lektor (poprawka po nagraniu = ponowne nagranie sekcji) | |
