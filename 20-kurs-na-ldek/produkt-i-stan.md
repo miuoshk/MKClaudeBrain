@@ -46,6 +46,7 @@
 - Trwa ujednolicenie post factum wszystkich podręczników i komponentów na bazie pełnego audytu (poprawiamy istniejące, nie piszemy od nowa).
 
 ### Platforma
+- Sesje (03.12.2026, PR #366/#374/#375, raport `raporty/2026-12-03-sesje-kolos-rundy-start.md`): kolokwium zbiorcze startuje przez okno sesji (inteligentna/klasyczna/katalog, liczba pytań); duże sesje i katalog dociągają pytania porcjami (60 na start, potem po 100); „Zacznij od nowa” = miękki reset tematu i kolosa (tabela `user_progress_rounds`); start sesji z równoległymi zapytaniami i pomiarem `[startSession:timing]` w logach Vercela. Niezrobione: start sesji prosto z okna wyboru (bez `/sesja/new`) i wcześniejsze pobranie kodu widoku sesji.
 - Czytnik i lektor (30.11.2026): naprawa i ulepszenia w 5 PR-ach w stosie (#349 → #350 → #353 → #355 → #356), wszystko na produkcji od 30.11.2026 (#350 i #353 weszły z #355). Raport: `raporty/2026-11-30-naprawa-czytnika-i-lektora.md`.
 - Stripe, Resend (SPF/DKIM/DMARC), Supabase Auth, Vercel. Dokumenty prawne + checkbox odstąpienia (art. 38 pkt 13), zgoda logowana przed sesją Stripe.
 - Nowy premium landing w budowie (H1: "Nauka zaczyna się od dobrego pytania").

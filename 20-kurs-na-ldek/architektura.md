@@ -23,6 +23,11 @@
 - `questions.difficulty` nie istnieje, nie wstawiaj.
 - `questions.content_hash` jest kolumną generowaną, nigdy jej nie przypisuj.
 - `topics.question_count` jest statyczny, synchronizuj ręcznie.
+- Nowa migracja i jej wycofanie (`supabase/migrations`, `supabase/rollbacks`) muszą być dopisane do zestawu w `scripts/db/sql-smoke.mjs`, inaczej CI „Baza” jest czerwone.
+- `messages/pl.json`: po jednoliterowych słowach (a, i, o, u, w, z) twarda spacja, inaczej strażnik marki (`orphanPl`) blokuje PR.
+- Sesje: odpowiedź akcji serwera ma limit 4,5 MB (Vercel), `sessionStorage` ok. 5 MB. Treści pytań nie wysyłamy hurtem: start i wznowienie dają 60 pytań + `pendingQuestionIds`, resztę dociąga `loadSessionQuestionBatch` / `loadCatalogQuestionBatch`.
+- Czasy startu sesji: Vercel → Logs, filtr `startSession:timing` (Observability Plus wyłączone, panel czasów funkcji nie działa).
+- Id pytań bywają z polskimi znakami (np. `zaksto-baza_zajęcia-301`): nie waliduj ich regexem ASCII.
 
 ## Dostępy i narzędzia Claude
 
