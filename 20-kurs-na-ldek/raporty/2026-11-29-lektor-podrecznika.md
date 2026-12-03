@@ -134,3 +134,22 @@ Niesprawdzone: wygląd i odsłuch rozdziału w przeglądarce oraz brzmienie cał
 - Po nagraniu BCH-07 odtwarzacz nie pojawił się na stronie, choć manifest i pliki były w Supabase. `unstable_cache` trzymał manifest (także jego brak) do godziny, a bez `REVALIDATE_*` skrypt nie odświeżał cache.
 - Pomogło odświeżenie tagu `chapter:bch-bch-07` na produkcji (Vercel). Miłosz potwierdził, że odtwarzacz jest widoczny.
 - PR [#361](https://github.com/miuoshk/KursNaLDEK/pull/361): `podrecznik:audio` sam odświeża tag (`REVALIDATE_*` albo zalogowane Vercel CLI, także po przerwaniu), a manifest jest w cache 5 minut. Odświeżenie po prawdziwym nagraniu do sprawdzenia przy następnym rozdziale.
+
+## Aktualizacja 03.12.2026: FIZLEK-S4 (receptory i narządy zmysłów), głos „Olusia”
+
+### Nagranie
+
+- 13/13 części, 136 min, 1153 zdania, eleven_v4, nowy rozdział z `ELEVENLABS_VOICE_ID=oj58D8aicnaDFgiaxJFW`. Koszt ok. 46 tys. kredytów (licznik 190 951 z 248 302).
+- Manifest sprawdzony z bazą: hashe 13/13, czasy zdań rosnące, długości plików (ffprobe) zgodne z manifestem. 12 części miało po 2 fragmenty; ffmpeg zgłaszał przy łączeniu „non monotonically increasing dts”, długości i cue'y są poprawne, miejsc łączenia nie odsłuchano.
+- Odświeżenie cache po nagraniu (PR #361) zadziałało samo przez Vercel CLI: `chapter:phys-fizlek-s4`.
+- Sidecar `content/fizjologia/podrecznik/.audio/FIZLEK-S4.json`: 35 tabel, ok. 300 zamian. Ryzyka wymowy: spolszczone nazwiska (Paczini, Helmholc), „on/of”, długie literowane skróty kanałów TRP.
+
+### Poprawki przed nagraniem (FIZLEK-S4 1.1.1, sprawdzone w Ganongu i kluczach)
+
+1. Ból odniesiony: rozciągnięcie moczowodu daje ból jądra (Ganong s. 146); było odwrotnie („ból jądra w okolicy lędźwiowej”).
+2. Dwa „Dlatego” bez związku przyczynowego (kapsaicyna/kamfora/mentol, adaptacja ciałek Paciniego).
+3. Pułapka bramki: bocznice do motoneuronów α, nie γ.
+4. Kanały sodowe: brak czynności daje wrodzoną niewrażliwość na ból.
+5. Kubek smakowy: „w części opracowań” → „niekiedy”.
+
+Bez zmian: „kosteczki zwiększają siłę ponad 20 razy” (fizycznie głównie ciśnienie; Ganong podaje tylko 1,3 z dźwigni), bo tak brzmią klucze FIZLEK-e2019-2-345 i k-2023-1-52. Nierozstrzygnięte: zimno 10–38°C (receptor, Ganong) obok TRPM8 poniżej ok. 25°C (próg kanału, Konturek).
