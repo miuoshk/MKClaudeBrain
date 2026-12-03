@@ -7,7 +7,7 @@ OUTDIR = os.path.expanduser("~/ryciny-anatomia-pl")
 LATPDF = "Frank H. Netter - Atlas of Human Anatomy with Latin Terminology-Elsevier Inc. (2019).pdf"
 NOTE = "; polskie nazwy: opracowanie własne"
 man = [e for e in json.load(open(B + "/manifest.json"))
-       if not (e["src"] == "bochenek" and json.load(open(f"{B}/boch/{e['id']}.labels.json")) == [])]   # rycina bez łaciny zostaje bez zmian
+       if os.path.exists(f"{REPO}/content/ryciny/anatomia/{e['id']}.json") and not (e["src"] == "bochenek" and json.load(open(f"{B}/boch/{e['id']}.labels.json")) == [])]   # rycina bez łaciny zostaje bez zmian
 
 def render_all():
     rep = {}

@@ -17,7 +17,7 @@ def layout(lab,lines,art,page_w,scale,arr=None,compact=False,split=False):
     size=ls[0]["size"]*scale; bold=ls[0]["bold"]
     wt=650 if bold else 500; f=kont.font(size*Z,wt)
     cx=(r.x0+r.x1)/2; cy=(r.y0+r.y1)/2
-    side=None
+    side=None; led=False
     if arr is not None:                      # kierunek z linii wskaźnikowej: przy której krawędzi dochodzi ciemna linia
         import numpy as np
         def dark(x0,y0,x1,y1):
@@ -30,7 +30,7 @@ def layout(lab,lines,art,page_w,scale,arr=None,compact=False,split=False):
             hit2={"L":dark(r.x0-7,r.y0+1,r.x0-0.4,r.y1-1),"R":dark(r.x1+0.4,r.y0+1,r.x1+7,r.y1-1)}
             k2=max(hit2,key=hit2.get)
             if hit2[k2]>=8 and hit2[k2]>=3*max(1,min(hit2.values())): k,hit=k2,hit2
-        if hit[k]>=6: side={"L":"r","R":"l","T":"b","B":"t"}[k]
+        if hit[k]>=6: side={"L":"r","R":"l","T":"b","B":"t"}[k]; led=True
     inx = art.x0+8 < cx < art.x1-8
     if side: pass
     elif inx and cy < art.y0: side="t"          # nad rysunkiem: rośnie w górę
@@ -42,8 +42,10 @@ def layout(lab,lines,art,page_w,scale,arr=None,compact=False,split=False):
     avail = avail*Z-2*pad_x*Z
     words=lab["pl"].split(); rows=[]; cur=""
     full=f.getlength(lab["pl"])
+    if "|" in lab["pl"]: full=-1                     # jawne łamanie wiersza: „…|…”
     if split and len(words)>1: avail=min(avail,full/2*1.15)     # wymuś 2 wąskie linie (sąsiad w tym samym wierszu)
-    if full<=avail: rows=[lab["pl"]]
+    if full<0: rows=[x.strip() for x in lab["pl"].split("|") if x.strip()]
+    elif full<=avail: rows=[lab["pl"]]
     else:
         import math
         n=math.ceil(full/avail); avail=min(avail, full/n*1.12)   # równe linie
@@ -58,10 +60,10 @@ def layout(lab,lines,art,page_w,scale,arr=None,compact=False,split=False):
     elif side=="r": X0=r.x0; X1=X0+W
     else:
         X0=cx-W/2; X1=X0+W
-        if arr is not None and W<r.width:                # krótszy polski: przesuń tak, by przykryć miejsce, gdzie linia dotyka napisu
+        if arr is not None:                              # punkt styku linii z napisem: kropka tam; krótszy polski przesuwany, by go przykryć
             import numpy as np
             cols=[]
-            for ya,yb in ((r.y1+0.4,r.y1+3.5),(r.y0-3.5,r.y0-0.4)):
+            for ya,yb in (((r.y1+0.4,r.y1+3.5),(r.y0-3.5,r.y0-0.4)) if side!="b" else ((r.y0-3.5,r.y0-0.4),(r.y1+0.4,r.y1+3.5))):
                 st=arr[max(0,int(ya*Z)):int(yb*Z),max(0,int((r.x0-1)*Z)):int((r.x1+1)*Z)]
                 if st.size:
                     c=np.nonzero((st.max(axis=2)<120).any(axis=0))[0]
@@ -80,7 +82,7 @@ def layout(lab,lines,art,page_w,scale,arr=None,compact=False,split=False):
             ys=np.nonzero((st.max(axis=2)<120).any(axis=1))[0] if st.size else []
             if len(ys)>=2: cy=r.y0+float(np.median(ys))/Z
         Y0=cy-H/2; Y1=Y0+H
-    return dict(rect=fitz.Rect(X0,Y0,X1,Y1),rows=rows,side=side,px=size*Z,bold=bold,compact=compact,split=split,dotx=dotx)
+    return dict(rect=fitz.Rect(X0,Y0,X1,Y1),rows=rows,side=side,px=size*Z,bold=bold,compact=compact,split=split,dotx=dotx,led=led or dotx is not None)
 def render(pj,lj,out,region=None):
     d=json.load(open(pj)); labels=json.load(open(lj)); lines,_=group(d)
     L=fitz.open(os.path.expanduser("~/Downloads/Frank H. Netter - Atlas of Human Anatomy with Latin Terminology-Elsevier Inc. (2019).pdf"))
@@ -159,7 +161,7 @@ def render(pj,lj,out,region=None):
         rr=g["rect"]; box|=rr
     for g in placed:
         rr=g["rect"]
-        anc={"l":"R","r":"L","t":"B","b":"T"}.get(g["side"])
+        anc={"l":"R","r":"L","t":"B","b":"T"}.get(g["side"]) if g.get("led") else None   # kropka tylko przy wykrytej linii
         im=kont.draw(im,(rr.x0*Z,rr.y0*Z,rr.x1*Z,rr.y1*Z),g["rows"],g["px"],align=g["side"] if g["side"] in "lr" else "c",anchor=anc,heading=g["bold"],compact=g.get("compact",False),anchor_at=g["dotx"]*Z if g.get("dotx") is not None else None)
     m=5; box&=p.rect
     crop=im.crop((max(0,round((box.x0-m)*Z)),max(0,round((box.y0-m)*Z)),min(im.width,round((box.x1+m)*Z)),min(im.height,round((box.y1+m)*Z))))

@@ -19,8 +19,8 @@ def font(px, weight=500):
     return _cache[k]
 
 def measure(rows, px, weight=500):
-    f = font(px, weight)
-    return max(f.getlength(t) for t in rows)
+    f = font(px * SS, weight)                     # mierzone w rozdzielczości rysowania (bez błędu zaokrąglenia)
+    return max(f.getlength(t) for t in rows) / SS
 
 def wrap(text, px, avail, weight=500, rows_hint=None):
     """Jedna linia, jeśli się mieści; inaczej równe linie (albo tyle linii, ile miał oryginał)."""
@@ -84,8 +84,9 @@ def draw(im, rect, rows, px, align="c", anchor=None, heading=False, weight=None,
     asc, desc = f.getmetrics()
     for k, t in enumerate(rows):
         w = f.getlength(t)
-        if align == "l": tx = (m + p["padx"]) * SS
-        elif align == "r": tx = (m + W - p["padx"]) * SS - w
+        nudge = px * 0.12 if (anchor and not heading) else 0      # tekst odsunięty od kropki kotwicy
+        if align == "l": tx = (m + p["padx"] + (nudge if anchor == "L" else 0)) * SS
+        elif align == "r": tx = (m + W - p["padx"] - (nudge if anchor == "R" else 0)) * SS - w
         else: tx = (m + W / 2) * SS - w / 2
         cyl = (m + p["pady"] + k * p["lh"] + p["lh"] / 2) * SS     # środek linii
         d.text((tx, cyl), t, font=f, fill=col + (255,), anchor="lm")
