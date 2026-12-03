@@ -71,4 +71,4 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 | 2026-10 | LDEK | Wyjaśnienia bez "klucz mówi X, ale…": poprawiamy pytanie | "nigdy nie zmieniaj klucza katedry" |
 | 2026-10 | LDEK | Pliki na Drive w formatach natywnych Google, ~~baza wiedzy w "00_Baza Wiedzy"~~ (zastąpione 29.11.2026: baza wiedzy = repo) | |
 | 2026-10 | LDEK/farma | Nazwy leków wg Olszaneckiego, nie ChPL | |
-- 2026-12-03 | kurs-na-ldek | Link resetu hasła przez `token_hash` + `verifyOtp` (szablon `recovery`), nie PKCE `?code=`: działa w każdej przeglądarce (PR #378) | zastępuje reset przez PKCE
+| 2026-12-03 | LDEK/auth | Link resetu hasła przez `token_hash` + `verifyOtp` (szablon `recovery`), nie PKCE `?code=`: działa w każdej przeglądarce (PR #378) | reset przez PKCE |
