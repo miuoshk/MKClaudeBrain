@@ -24,6 +24,8 @@
 - Audyt 29.11.2026 (5 recenzentów): ok. 10 błędów krytycznych i ok. 40 ważnych, poprawiane na branchu `fizjologia/bez-odwolan-zrodel` w KursNaLDEK. Rozdziały były `published` bez ręcznej recenzji (`recenzja: auto`), a solver sprawdza tylko 20 pytań na rozdział.
 - Klucze w bazie poprawione pod nowy podręcznik (29.11.2026, 50 pytań, m.in. kolby Krausego/Ruffini i 4 smaki jako nieaktualne → fałsz). Hasła atlasu fizjologii mają jeszcze stare błędy i odwołania do książek.
 
+- **Nazewnictwo w UI (03.12.2026):** pula P/F to „Tryb prawda/fałsz”, zakresy „Blok N: …”, tematy „… (prawda/fałsz)”. Słowa „kolokwium” nie używamy w tekstach dla studenta. Karta zestawu ma wybór liczby pytań.
+
 ## Lekarski (stan 03.12.2026)
 
 - Na prod (ukryte): tematy FIZLEK-S1…S9 (egzamin), FIZLEK-SEM-S1…S9 (kolokwium P/F), FIZLEK-CX (małe teorie); 4141 pytań, źródła Konturek i Jochem (ustalenia Darka w `projekt-darek/dokumenty/claude/FIZJOLOGIA-LEK-*.md`).

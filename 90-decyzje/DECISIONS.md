@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-03 | LDEK/fizjologia | Pytania prawda/fałsz z fizjologii to w UI „Tryb prawda/fałsz”, zakresy „Blok N: …”, tematy „… (prawda/fałsz)”. W tekstach dla studenta nie piszemy „kolokwium” ani „kolokwium zbiorcze” (wewnętrznie dalej `kolos_scopes`). Biochemia (zestawy z pytań egzaminacyjnych) bez zmian | „Tryb kolosa” (fizjologia) |
 | 2026-12-03 | LDEK/histologia | Źródła rozstrzygające histologii: Junqueira (główna) i Zabel (główna dla HIST-14 pokarmowy, HIST-15 oddechowy, HIST-21 rozwój zęba); embriologia częściowo na wiedzy ogólnej. UFO 3.0 ze źródłem, najwyższy standard, ślepa recenzja każdego pytania (Sonnet) | |
 | 2026-12-03 | LDEK/histologia | Spory klucza rozstrzyga Claude według książek (zmiana klucza/opcji/trzonu z wpisem w question_edits); pytania z 4 opcjami dostają mocny piąty dystraktor; pary prawie identyczne HIST-06-007 i HIST-21-080 wyłączone jako duplikaty | |
 | 2026-12-03 | LDEK/meta | Agenci fabryki łączą się z bazą wyłącznie przez MCP execute_sql; zakaz używania kluczy z .env (service role, REST, psql) | |
