@@ -35,3 +35,4 @@
 - Ryciny LEK: wycinki z Konturka (`scripts/ryciny/fizjologia/wytnij.py`, `strona.py`), schematy zsvg v2 w `scripts/ryciny/fizjologia/fizlek-sN.py`.
 - Otwarte: rozdział FIZLEK-CX (brak Jochema na Macu), 606 pytań z hasłem bez sekcji (głównie S10).
 - Ganong W.F., „Fizjologia”, PZWL 2017 (`~/Downloads/Fizjologia_William_F_Ganong_2017.pdf`, skan bez warstwy tekstu; strona książki N = strona PDF N//2 + 9, rozkładówki): źródło uzupełniające dla LEK — dopisujemy z niego to, czego brak w rozdziale, nigdy wbrew kluczom/Konturkowi. OCR: Vision macOS (tesseract nie ma polskiego). Użyty 03.12.2026 dla FIZLEK-S4.
+- FIZLEK-S4 (receptory i zmysły): od 03.12.2026 źródło wiodące Ganong — rozdział, klucze i hasła według Ganonga; Konturek tylko jako „Według innych źródeł”, gdy Ganong nie rozstrzyga.
