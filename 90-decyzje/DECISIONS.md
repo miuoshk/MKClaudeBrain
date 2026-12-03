@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-04 | LDEK/odpytka | Wyjątek od „zero płatnego AI dla studenta”: tylko transkrypcja mowy w odpytce (OpenAI gpt-4o-mini-transcribe, prompt ze słownictwem karty). Limit 20 min/dzień na konto, przedpłacony kredyt bez auto-doładowania (ok. 50 USD), po wyczerpaniu powrót do Web Speech. Ocena zostaje bez AI | reguła 8 bez wyjątków |
 | 2026-12-03 | LDEK/onkologia | Przedmiot bez pytań testowych (egzamin ustny): flaga `bezPytan`, sekcja = pytanie z listy z kartą ustną, bramka solvera nie dotyczy (kontrakt ZENIT-MD v2 1.1 §13) | |
 | 2026-12-03 | LDEK/odpytka | Odpytka ustna: rozpoznawanie mowy w przeglądarce (Web Speech), ocena deterministyczna (pokrycie pojęć, odmiana, zaprzeczenia, kolejność); zgodne z regułą zero płatnego AI dla studenta | |
 | 2026-12-03 | LDEK/meta | Merge PR-ów platformy może zatwierdzić Miłosz albo Darek (Darek odciąża Miłosza). Claude merguje po zielonych testach tylko na wyraźne polecenie jednego z nich | merge dopiero, gdy Miłosz zobaczy zmianę (reguła 10) |
