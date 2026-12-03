@@ -6,7 +6,7 @@ Zlecenie Miłosza: wszystkie ryciny z polskiego Nettera zastąpić tablicami z *
 - 106 tablic Nettera (115 rycin w katalogu; tabl. 114 obsługuje dwie ryciny) i 9 rycin Bochenka z kontenerkami. `lit-ana-rdz-droga-bolu` nie ma łaciny, zostaje. `lit-ana-jam-zeby` był tylko w wycinkach (nie ma go w katalogu ani w rozdziałach), wyrenderowany, nie wgrany.
 - Repo: PR [#362](https://github.com/miuoshk/KursNaLDEK/pull/362): JSON-y rycin (źródło → wydanie łacińskie, strona, kadr 300 dpi), reguła `quoteSources` + testy, etykiety w `docs/anatomia/ryciny/kontenerki/`.
 - Kontrole: `podrecznik:check` 0 błędów, `test:content` 19/19, spec `quoteSources` 6/6, wgranie na sucho: 115.
-- **Nie zrobione:** wgranie na prod (`npm run podrecznik:figures -- --subject anatomia --literatura ~/ryciny-anatomia-pl --opublikuj --prod`) zablokował klasyfikator trybu Auto. Czeka na zgodę Miłosza; merge PR razem z wgraniem.
+- **Wgrane na prod 03.12** po zgodzie Miłosza (pierwsza próba zablokowana przez tryb Auto). Kontrola w bazie: 106 podpisów „Latin Terminology…; polskie nazwy”, 9 Bochenka z dopiskiem, 0 starych z polskiego wydania, 116 published. Komenda: wgranie na prod (`npm run podrecznik:figures -- --subject anatomia --literatura ~/ryciny-anatomia-pl --opublikuj --prod`). W PR dodatkowo `ws` 8.22.0 → 8.23.1 w lockfile (nowe ostrzeżenie npm audit GHSA-37g9-w4hg-h9qr blokowało CI).
 
 ## Jak
 1. Ekstrakcja: łacińskie napisy to warstwa tekstu PDF (Optima), rysunek to raster; dla każdej tablicy OCR polskiego wydania jako słownik nazw.
@@ -35,7 +35,6 @@ Zlecenie Miłosza: wszystkie ryciny z polskiego Nettera zastąpić tablicami z *
 - 43: Concha/Meatus medius w widoku przez wziernik → dolne.
 
 ## Do decyzji Miłosza
-- Wgranie na prod + merge #362.
 - Formy skrócone w kilku miejscach, wymuszone przez miejsce:
   - „m. tarczowo-nalewkowy” (tabl. 91);
   - „m. prosty przyśrodkowy” (96);
