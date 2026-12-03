@@ -62,6 +62,10 @@ Sesji inteligentnej e2e nie uruchamia, a w chwili raportu w logach nie było jes
 - Start sesji prosto z okna wyboru, bez strony `/sesja/new` i drugiego przejścia (szacunek ok. 1 s).
 - Wcześniejsze pobranie kodu widoku sesji przy otwarciu okna wyboru.
 
+## Zasady pracy
+
+- Reguła 10 (`20-kurs-na-ldek/CLAUDE.md`) zmieniona na prośbę Darka: merge PR-ów platformy może zatwierdzić Miłosz albo Darek. Claude merguje tylko na wyraźne polecenie jednego z nich. #374 i #375 zmergowane właśnie tak, na polecenie Darka.
+
 ## Inne obserwacje
 
 - Timeouty bazy 02–03.12 (1571 w 24 h) na `study_sessions`, `session_answers`, `pulpit_answer_totals`, `pulpit_subject_accuracy`. Miłosz poprawił zapytania pulpitu w #369 tego samego dnia.

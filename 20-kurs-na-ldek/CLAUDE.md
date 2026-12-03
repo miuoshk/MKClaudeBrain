@@ -34,5 +34,5 @@ Czytaj przed każdą pracą przy kursnaldek.pl, pytaniach, podręczniku, hasłac
 7. "Podręcznik" w tekstach dla studenta = wyłącznie nasz podręcznik. Książki zewnętrzne nazywamy po autorze.
 8. Zero płatnych funkcji AI dla studentów. Wyszukiwanie leksykalne, AI tylko po stronie redakcji.
 9. Zero emoji, Lucide 1.5 px, UI po polsku.
-10. Przy poprawkach platformy: pracuj bezpośrednio na repo (branch + PR), nie przez patche ani prompty do Cursora. Merge dopiero po zielonych testach i po tym, jak Miłosz zobaczy zmianę (wyjątki z autonomicznym mergem po zielonych testach: P3 ujednolicenia oraz, od 30.11.2026, PR-y z nagraniami lektora).
+10. Przy poprawkach platformy: pracuj bezpośrednio na repo (branch + PR), nie przez patche ani prompty do Cursora. Merge dopiero po zielonych testach i po akceptacji Miłosza **albo Darka** (od 03.12.2026: Darek odciąża Miłosza i może sam zatwierdzać merge). Claude merguje tylko na wyraźne polecenie jednego z nich w danej rozmowie, nigdy z własnej inicjatywy (wyjątki z autonomicznym mergem po zielonych testach: P3 ujednolicenia oraz, od 30.11.2026, PR-y z nagraniami lektora).
 11. Rozdział podręcznika = format ZENIT-MD v2 z `KursNaLDEK/docs/podrecznik/KONTRAKT-ZENIT-MD-v2.md`; kończy się `npm run podrecznik:check` bez błędów. Hasła = fabryka z `skills/hasla-fabryka/fabryka-hasel/ORKIESTRACJA.md` (ten mózg), nigdy z pamięci.

@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-03 | LDEK/meta | Merge PR-ów platformy może zatwierdzić Miłosz albo Darek (Darek odciąża Miłosza). Claude merguje po zielonych testach tylko na wyraźne polecenie jednego z nich | merge dopiero, gdy Miłosz zobaczy zmianę (reguła 10) |
 | 2026-12-03 | LDEK/sesje | Start sesji: niezależne zapytania równolegle, pomiar etapów w logach (`[startSession:timing]`); katalog wczytuje na serwerze treść tylko pierwszej porcji | |
 | 2026-12-03 | LDEK/sesje | Treść pytań sesji nigdy hurtem: start/wznowienie = 60 pytań + id reszty, dociąganie porcjami po 100 (katalog po 3 porcje naraz). Kolokwium zbiorcze startuje przez okno sesji (tryb + liczba pytań), nie całym zakresem naraz | „Rozwiąż wszystkie” = cały zakres kolosa w jednej sesji |
 | 2026-12-03 | LDEK/postęp | Reset postępu zakresu (temat, kolokwium zbiorcze) jest miękki: runda postępu (`user_progress_rounds`), licznik i dobór pytań od startu rundy, nic nie kasujemy. Twardy reset zostaje tylko dla całego przedmiotu | |
