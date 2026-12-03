@@ -23,3 +23,9 @@
 - Bez odwołań do Traczyka i Górskiego w prozie (decyzja w `90-decyzje/DECISIONS.md`). Spory: aktualna fizjologia, „Starsze ujęcie: …” najwyżej jednym zdaniem.
 - Audyt 29.11.2026 (5 recenzentów): ok. 10 błędów krytycznych i ok. 40 ważnych, poprawiane na branchu `fizjologia/bez-odwolan-zrodel` w KursNaLDEK. Rozdziały były `published` bez ręcznej recenzji (`recenzja: auto`), a solver sprawdza tylko 20 pytań na rozdział.
 - Klucze w bazie poprawione pod nowy podręcznik (29.11.2026, 50 pytań, m.in. kolby Krausego/Ruffini i 4 smaki jako nieaktualne → fałsz). Hasła atlasu fizjologii mają jeszcze stare błędy i odwołania do książek.
+
+## Lekarski (stan 03.12.2026)
+
+- Na prod (ukryte): tematy FIZLEK-S1…S9 (egzamin), FIZLEK-SEM-S1…S9 (kolokwium P/F), FIZLEK-CX (małe teorie); 4141 pytań, źródła Konturek i Jochem (ustalenia Darka w `projekt-darek/dokumenty/claude/FIZJOLOGIA-LEK-*.md`).
+- Kolokwia lekarskie: 9 osobnych (pobudliwość, krew, nerwowy, receptory, oddechowy, krążenie, wydalniczy, pokarmowy z metabolizmem i termoregulacją, hormony z rozrodczym), format jak stoma (5 zdań, zaznacz prawdziwe). Zakresy `kolos_scopes` `fizjologia-lek-k1…k9`, `is_active = false`.
+- Publikacja = `is_active = true` dla pytań FIZLEK-* i zakresów + zdjęcie `lek-fizjologia` z `HIDDEN_CATALOG_SUBJECT_IDS` (PR). Przedtem: listy w `FIZJOLOGIA-LEK-DECYZJE.md` (340 zmian klucza, 775 sporów, 106 do weryfikacji, 136 norm) i decyzja o 193 pytaniach `cx_fizlek_*` w PHYS-CX (duplikaty FIZLEK-CX).
