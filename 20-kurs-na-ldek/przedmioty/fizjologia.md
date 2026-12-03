@@ -26,9 +26,11 @@
 
 - **Nazewnictwo w UI (03.12.2026):** pula P/F to „Tryb prawda/fałsz”, zakresy „Blok N: …”, tematy „… (prawda/fałsz)”. Słowa „kolokwium” nie używamy w tekstach dla studenta. Karta zestawu ma wybór liczby pytań.
 
-## Lekarski (stan 03.12.2026)
+## Lekarski (stan 03.12.2026, wieczór: NA PRODUKCJI)
 
-- Na prod (ukryte): tematy FIZLEK-S1…S9 (egzamin), FIZLEK-SEM-S1…S9 (kolokwium P/F), FIZLEK-CX (małe teorie); 4141 pytań, źródła Konturek i Jochem (ustalenia Darka w `projekt-darek/dokumenty/claude/FIZJOLOGIA-LEK-*.md`).
-- Kolokwia lekarskie: 9 osobnych (pobudliwość, krew, nerwowy, receptory, oddechowy, krążenie, wydalniczy, pokarmowy z metabolizmem i termoregulacją, hormony z rozrodczym), format jak stoma (5 zdań, zaznacz prawdziwe). Zakresy `kolos_scopes` `fizjologia-lek-k1…k9`, `is_active = false`.
-- Publikacja = `is_active = true` dla pytań FIZLEK-* i zakresów + zdjęcie `lek-fizjologia` z `HIDDEN_CATALOG_SUBJECT_IDS` (PR). Przedtem: listy w `FIZJOLOGIA-LEK-DECYZJE.md` (340 zmian klucza, 775 sporów, 106 do weryfikacji, 136 norm) i decyzja o 193 pytaniach `cx_fizlek_*` w PHYS-CX (duplikaty FIZLEK-CX).
-- Hormony i układ rozrodczy (LEK) to osobne tematy: FIZLEK-S9/SEM-S9 „Hormony”, FIZLEK-S10/SEM-S10 „Układ rozrodczy” (03.12.2026). Regulacja prolaktyny i oksytocyny = hormony; laktacja, poród, ciąża = rozrodczy. Kolokwium 9 (jedna seria w źródle) obejmuje oba.
+- Opublikowane: kafel `lek-fizjologia`, 4141 pytań FIZLEK-* (egzamin S1…S10, prawda/fałsz SEM-S1…S10, ćwiczenia CX), 9 bloków P/F (`fizjologia-lek-k1…k9`), podręcznik 10 rozdziałów z Konturka (wyd. 3) z rycinami, 787 haseł `phys-lek-*` z kartami `fizlek-sN-kNNN`. Raport: `raporty/2026-12-03-fizjologia-lekarska-wydanie.md`.
+- Źródło LEK: wyłącznie Konturek (egzamin, kolokwia), Jochem (małe teorie). Klucze wg Konturka, zmiana tylko przy sprzeczności także z Konturkiem / w banku, dwóch albo żadnej dobrej odpowiedzi, rażącym błędzie. Rozdział nie przeczy kluczowi: wersja Konturka główna + „Nowsze ujęcie: …”.
+- Tematy: FIZLEK-S9 „Hormony”, FIZLEK-S10 „Układ rozrodczy” osobno (blok 8 P/F obejmuje oba). Kolejność działów: krew i homeostaza, pobudliwość, receptory i zmysły, nerwowy, krążenie, oddechowy, wydalniczy, hormony, rozrodczy, pokarmowy.
+- Karta przedmiotu nie pokazuje tematów z puli kolokwium (P/F) — są w trybie prawda/fałsz; każde P/F ma odpowiednik ABCDE `-m1` w egzaminie.
+- Ryciny LEK: wycinki z Konturka (`scripts/ryciny/fizjologia/wytnij.py`, `strona.py`), schematy zsvg v2 w `scripts/ryciny/fizjologia/fizlek-sN.py`.
+- Otwarte: rozdział FIZLEK-CX (brak Jochema na Macu), 606 pytań z hasłem bez sekcji (głównie S10).
