@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-03 | LDEK/postęp | Reset postępu zakresu (temat, kolokwium zbiorcze) jest miękki: runda postępu (`user_progress_rounds`), licznik i dobór pytań od startu rundy, nic nie kasujemy. Twardy reset zostaje tylko dla całego przedmiotu | |
 | 2026-12-03 | LDEK/CI | CI sprząta po sobie: sesje konta testowego (lista `e2e_accounts`) kasowane po każdym przeglądzie ekranów, starsze niż 30 min. Kasowanie danych testowych bota nie podlega zakazowi DELETE (ten dotyczy treści i pytań) | |
 | 2026-12-03 | LDEK/platforma | Zapytania o odpowiedzi użytkownika (session_answers) zawsze od jego sesji (study_sessions po user_id) przez LATERAL z agregatem albo OFFSET 0; nigdy złączenie, w którym planer może skanować odpowiedzi wszystkich z okna czasu. Bez zapasowych zapytań PostgREST po timeoucie funkcji | |
 | 2026-12-03 | LDEK/FSRS | Prawda/fałsz: ≥ 75% trafnie ocenionych stwierdzeń bez kompletu = Hard (nie Again); is_correct bez zmian | P/F zero-jedynkowo (komplet = Good, reszta = Again) |
