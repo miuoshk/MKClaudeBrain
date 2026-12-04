@@ -153,3 +153,15 @@ Niesprawdzone: wygląd i odsłuch rozdziału w przeglądarce oraz brzmienie cał
 5. Kubek smakowy: „w części opracowań” → „niekiedy”.
 
 Bez zmian: „kosteczki zwiększają siłę ponad 20 razy” (fizycznie głównie ciśnienie; Ganong podaje tylko 1,3 z dźwigni), bo tak brzmią klucze FIZLEK-e2019-2-345 i k-2023-1-52. Nierozstrzygnięte: zimno 10–38°C (receptor, Ganong) obok TRPM8 poniżej ok. 25°C (próg kanału, Konturek).
+
+## Aktualizacja 04.12.2026: onkologia, przygotowanie (bez nagrania)
+
+- Zlecenie przyszło z innej sesji Miłosza: skrypty dla 25 rozdziałów, start lektora tylko po jego zgodzie. PR #383.
+- `--dry` (bez dopytek): 874 951 znaków. Wycena ok. 387 tys. kredytów (FIZLEK-S4: 0,442 kredytu/znak). „Jak to opowiedzieć” to ok. 160 tys. znaków (ok. 70 tys. kredytów).
+- Nowe w skrypcie:
+  - `skipQuiz`: nowe rozdziały nagrywają się bez „Sprawdź się”/„Odpowiedź” (DECYZJE 81), manifest `quiz: false`; nagrane wcześniej zostają przy dopytkach. `--dry --dopytki` pokazuje stary wariant.
+  - `.audio/_wspolne.json` w folderze przedmiotu: wspólny słownik wymowy (zamiany rozdziału mają pierwszeństwo). Dopisanie klucza zmienia tekst nagranych rozdziałów tego przedmiotu.
+  - Reguły skrótów z `\p{L}` zamiast `\b` („wgłobienie” dawało „wedługłobienie”). Tekst 7 nagranych rozdziałów sprawdzony: identyczny.
+- Pułapki przy zamianach: krótki klucz wchodzi w dłuższy zapis („T4” w „T4a”, „TNM” w „pTNM”), stąd warianty TNM w słowniku; zdanie dzieli się po „70.” i „§ 187.”; „r.” na końcu zdania zjada kropkę.
+- Moja wczorajsza wycena „parser czyta tylko 182 tys.” była błędna (błąd w moim skrypcie liczącym), parser obsługiwał onkologię od początku.
+- Uwagi do treści (niepoprawione, treść po recenzji): słowo „podręcznik” jako źródło czytane ok. 25 razy (ONK-04, 08, 09, 10, 13, 16, 18, 20, 22), „Kordek” w ONK-06 i ONK-24, „(przypisy wyżej)” ONK-06; odmiana: ONK-02 „Rak płuca przeżywa około jedna piąta”, ONK-18:166 i :403 „rak … można wyciąć”, ONK-20:185 „zawierać chemiooporny potworniak”, ONK-21 „wysoką aktywność” w wyliczeniu i brak kropki przed „W pierwszej linii”, ONK-11 „Rak przełyku ma dwie odrębne choroby”; ONK-02 trzon macicy 76–80% w „Jak to opowiedzieć” wobec 76–81% w tabeli; ONK-09:323 „(T3, s. 150)”; ONK-07:576 „tys.” przed przypisem.
