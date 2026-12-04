@@ -5,6 +5,8 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-04 | LDEK/onkologia | Epidemiologia w podręczniku onkologii: KRN 2023 (pełny biuletyn z odsetkami i rankingami); arkusze KRN 2024 tylko uzupełniająco, dopóki nie ma biuletynu 2024 | |
+| 2026-12-04 | LDEK/treści | Przed nagraniem lektora: dwie niezależne recenzje agentów (druga krzyżowa: przepakowanie, wierność źródłom, czytanie na głos) i rozpisanie skrótów (ok., np., m.in.) | |
 | 2026-12-04 | LDEK/odpytka | Wyjątek od „zero płatnego AI dla studenta”: tylko transkrypcja mowy w odpytce (OpenAI gpt-4o-mini-transcribe, prompt ze słownictwem karty). Limit 20 min/dzień na konto, przedpłacony kredyt bez auto-doładowania (ok. 50 USD), po wyczerpaniu powrót do Web Speech. Ocena zostaje bez AI | reguła 8 bez wyjątków |
 | 2026-12-03 | LDEK/onkologia | Przedmiot bez pytań testowych (egzamin ustny): flaga `bezPytan`, sekcja = pytanie z listy z kartą ustną, bramka solvera nie dotyczy (kontrakt ZENIT-MD v2 1.1 §13) | |
 | 2026-12-03 | LDEK/odpytka | Odpytka ustna: rozpoznawanie mowy w przeglądarce (Web Speech), ocena deterministyczna (pokrycie pojęć, odmiana, zaprzeczenia, kolejność); zgodne z regułą zero płatnego AI dla studenta | |
