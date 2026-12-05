@@ -78,3 +78,6 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 | 2026-10 | LDEK | Pliki na Drive w formatach natywnych Google, ~~baza wiedzy w "00_Baza Wiedzy"~~ (zastąpione 29.11.2026: baza wiedzy = repo) | |
 | 2026-10 | LDEK/farma | Nazwy leków wg Olszaneckiego, nie ChPL | |
 | 2026-12-03 | LDEK/auth | Link resetu hasła przez `token_hash` + `verifyOtp` (szablon `recovery`), nie PKCE `?code=`: działa w każdej przeglądarce (PR #378) | reset przez PKCE |
+| 2026-12-05 | LDEK/fizjologia STO | Klucz pytań: Górski + Traczyk; gdy książka jawnie przestarzała → wiedza aktualna (np. podtypy M, CCK hamuje wydzielanie żołądkowe); przy sprzeczności książek decyduje wiedza aktualna | klucze katedralne bez weryfikacji |
+| 2026-12-05 | LDEK/fizjologia | Klasyfikacja ciśnienia tętniczego w pytaniach i wyjaśnieniach wyłącznie wg ESC 2024 (niepodwyższone < 120/70, podwyższone 120–139/70–89, nadciśnienie ≥ 140/90); bez „optymalnego” i „wysokiego prawidłowego” | klasyfikacja ESH/ESC 2018 |
+| 2026-12-05 | LDEK/podręcznik | Każde pytanie przedmiotu po nowemu ma hasła (`question_concepts` transfer 0.15) i sekcje rozdziału mają `concept_ids`; zmiany w bazie zawsze z lustrem w repo aplikacji (frontmatter haseł + `hasla=`), inaczej import je nadpisze | brak |

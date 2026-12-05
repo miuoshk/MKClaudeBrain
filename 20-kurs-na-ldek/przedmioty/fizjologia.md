@@ -44,3 +44,9 @@
 - Wystąpienia: batch_label = nazwa pliku z folderu `Fizjologia (STO)` (`FIZSTO-e2025-1`, `FIZSTO-k6-uklad_krazenia-2025-1`), serie `FIZSTO-k<n>-<slug>`, `FIZSTO-egzamin`, `FIZSTO-rozboje`, `FIZSTO-male_teorie`.
 - Bloki P/F stomy: 9 osobnych `fizjologia-sto-k1…k9` (jak kolokwia), stare 5 łączonych wyłączone.
 - Raport: `raporty/2026-12-05-fizjologia-sto-audyt-i-wsad.md`, decyzje: `raporty/2026-12-05-fizjologia-sto-decyzje.md`.
+
+## Stomatologia: klucze i Doczytaj (05.12.2026, wieczór)
+
+- Klucze: Górski + Traczyk, jawnie przestarzałe → wiedza aktualna; ciśnienie tętnicze tylko wg ESC 2024. Poprawione 34 pytania (lista i log `question_edits` w raporcie `raporty/2026-12-05-fizjologia-sto-klucze-i-doczytaj.md`).
+- Doczytaj w podręczniku działa dla wszystkich pytań PHYS-* (2788). Sekcje PHYS mają `concept_ids`, nowe pytania mają 1–4 hasła (transfer 0.15). Lustro w repo: PR KursNaLDEK#384 (do merge).
+- Do zrobienia fabryką haseł: 23 brakujące hasła (serotonina, cytokiny, immunoglobuliny, istota szara i biała i in.; lista w raporcie). Do poprawy: sedno `phys-uklady-buforowe-krwi` / `phys-bufor-wodoroweglanowy` (największa pojemność = hemoglobinowy wg Górskiego).
