@@ -173,4 +173,4 @@ Bez zmian: „kosteczki zwiększają siłę ponad 20 razy” (fizycznie główni
 - Koszt 387 131 kredytów (licznik 578 082 z 633 302, zostaje ok. 55 tys. do resetu 21.12). Realnie ok. 0,45 kredytu/znak.
 - Sprawdzone skryptem na prod (ta sama logika co `loadChapterAudio`): 234/234 sekcji z aktualnym hashem, wszystkie pliki podpisują się, głos i `quiz: false` w każdym manifeście. Bez odsłuchu i bez klikania w czytniku.
 - Uwagi do treści z 04.12 weszły do nagrania tak, jak są (poza miejscami załatanymi zamianami). Poprawka sekcji w treści = sekcja znika z odtwarzacza do ponownego nagrania (`npm run podrecznik:audio -- ONK-XX`, nagrywa tylko zmienione).
-- Do zrobienia: merge PR #383 (kod skryptu + sidecary; potrzebny OK Miłosza), odsłuch próbek (spolszczone nazwiska, angielskie wtrącenia).
+- PR #383 zmergowany 05.12 (e70813d68) za OK Miłosza, CI zielone po ponowieniu „audit (ciemny, tablet)”. Do zrobienia: odsłuch próbek (spolszczone nazwiska, angielskie wtrącenia).
