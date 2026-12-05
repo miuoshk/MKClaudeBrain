@@ -165,3 +165,12 @@ Bez zmian: „kosteczki zwiększają siłę ponad 20 razy” (fizycznie główni
 - Pułapki przy zamianach: krótki klucz wchodzi w dłuższy zapis („T4” w „T4a”, „TNM” w „pTNM”), stąd warianty TNM w słowniku; zdanie dzieli się po „70.” i „§ 187.”; „r.” na końcu zdania zjada kropkę.
 - Moja wczorajsza wycena „parser czyta tylko 182 tys.” była błędna (błąd w moim skrypcie liczącym), parser obsługiwał onkologię od początku.
 - Uwagi do treści (niepoprawione, treść po recenzji): słowo „podręcznik” jako źródło czytane ok. 25 razy (ONK-04, 08, 09, 10, 13, 16, 18, 20, 22), „Kordek” w ONK-06 i ONK-24, „(przypisy wyżej)” ONK-06; odmiana: ONK-02 „Rak płuca przeżywa około jedna piąta”, ONK-18:166 i :403 „rak … można wyciąć”, ONK-20:185 „zawierać chemiooporny potworniak”, ONK-21 „wysoką aktywność” w wyliczeniu i brak kropki przed „W pierwszej linii”, ONK-11 „Rak przełyku ma dwie odrębne choroby”; ONK-02 trzon macicy 76–80% w „Jak to opowiedzieć” wobec 76–81% w tabeli; ONK-09:323 „(T3, s. 150)”; ONK-07:576 „tys.” przed przypisem.
+
+## Aktualizacja 05.12.2026: onkologia nagrana (25/25)
+
+- Start po zgodzie Miłosza w tej sesji („doładowałem. można działać?”); Miłosz doładował konto (Pay As You Go: ok. 330 tys. kredytów, potem +10 USD ≈ 55 tys.), zostaje na darmowym Creatorze.
+- Nagrane z gałęzi `podrecznik/lektor-onkologia` (PR #383, jeszcze niezmergowany): 25 rozdziałów, 234 sekcje, 17,3 h, głos „Piotr”, eleven_v4, bez dopytek (`quiz: false`), zero błędów API.
+- Koszt 387 131 kredytów (licznik 578 082 z 633 302, zostaje ok. 55 tys. do resetu 21.12). Realnie ok. 0,45 kredytu/znak.
+- Sprawdzone skryptem na prod (ta sama logika co `loadChapterAudio`): 234/234 sekcji z aktualnym hashem, wszystkie pliki podpisują się, głos i `quiz: false` w każdym manifeście. Bez odsłuchu i bez klikania w czytniku.
+- Uwagi do treści z 04.12 weszły do nagrania tak, jak są (poza miejscami załatanymi zamianami). Poprawka sekcji w treści = sekcja znika z odtwarzacza do ponownego nagrania (`npm run podrecznik:audio -- ONK-XX`, nagrywa tylko zmienione).
+- Do zrobienia: merge PR #383 (kod skryptu + sidecary; potrzebny OK Miłosza), odsłuch próbek (spolszczone nazwiska, angielskie wtrącenia).
