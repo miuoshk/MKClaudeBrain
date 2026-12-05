@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-05 | LDEK/fizjo-STO | Stomatologia: braki z folderu `Fizjologia (STO)` dopisujemy do PHYS-* (nie od nowa); 9 osobnych bloków P/F `fizjologia-sto-k1…k9`; każdy zestaw P/F ma MCQ `-m1`; kanon Traczyk + Górski; folder Inne tylko do kluczy; nowe pytania od razu aktywne po audycie (Darek) | 5 łączonych bloków `fizjologia-stoma-k1…k5` |
 | 2026-12-04 | LDEK/onkologia | Epidemiologia w podręczniku onkologii: KRN 2023 (pełny biuletyn z odsetkami i rankingami); arkusze KRN 2024 tylko uzupełniająco, dopóki nie ma biuletynu 2024 | |
 | 2026-12-04 | LDEK/treści | Przed nagraniem lektora: dwie niezależne recenzje agentów (druga krzyżowa: przepakowanie, wierność źródłom, czytanie na głos) i rozpisanie skrótów (ok., np., m.in.) | |
 | 2026-12-04 | LDEK/odpytka | Wyjątek od „zero płatnego AI dla studenta”: tylko transkrypcja mowy w odpytce (OpenAI gpt-4o-mini-transcribe, prompt ze słownictwem karty). Limit 20 min/dzień na konto, przedpłacony kredyt bez auto-doładowania (ok. 50 USD), po wyczerpaniu powrót do Web Speech. Ocena zostaje bez AI | reguła 8 bez wyjątków |

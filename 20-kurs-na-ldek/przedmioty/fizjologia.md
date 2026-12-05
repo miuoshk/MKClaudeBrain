@@ -36,3 +36,11 @@
 - Otwarte: rozdział FIZLEK-CX (brak Jochema na Macu), 606 pytań z hasłem bez sekcji (głównie S10).
 - Ganong W.F., „Fizjologia”, PZWL 2017 (`~/Downloads/Fizjologia_William_F_Ganong_2017.pdf`, skan bez warstwy tekstu; strona książki N = strona PDF N//2 + 9, rozkładówki): źródło uzupełniające dla LEK — dopisujemy z niego to, czego brak w rozdziale, nigdy wbrew kluczom/Konturkowi. OCR: Vision macOS (tesseract nie ma polskiego). Użyty 03.12.2026 dla FIZLEK-S4.
 - FIZLEK-S4 (receptory i zmysły): od 03.12.2026 źródło wiodące Ganong — rozdział, klucze i hasła według Ganonga; Konturek tylko jako „Według innych źródeł”, gdy Ganong nie rozstrzyga.
+
+## Stomatologia: wsad z folderu Darka (05.12.2026)
+
+- Kanon stomy: Traczyk i Górski (równorzędne, klucz wg książki, z której pochodzi zdanie; spory w PROJEKT). Nie Konturek.
+- Nowe ID: SBA `physio-exam-608+`, CX `physio-cx-366+`, P/F `physio-kol-387+`, MCQ `physio-kol-NNN-m1` (każdy zestaw P/F stomy ma `-m1` w PHYS-Sx). Batche `FIZSTO-2026-12`, `FIZSTO-KOL-2026-12`, `FIZSTO-M1-2026-12`.
+- Wystąpienia: batch_label = nazwa pliku z folderu `Fizjologia (STO)` (`FIZSTO-e2025-1`, `FIZSTO-k6-uklad_krazenia-2025-1`), serie `FIZSTO-k<n>-<slug>`, `FIZSTO-egzamin`, `FIZSTO-rozboje`, `FIZSTO-male_teorie`.
+- Bloki P/F stomy: 9 osobnych `fizjologia-sto-k1…k9` (jak kolokwia), stare 5 łączonych wyłączone.
+- Raport: `raporty/2026-12-05-fizjologia-sto-audyt-i-wsad.md`, decyzje: `raporty/2026-12-05-fizjologia-sto-decyzje.md`.
