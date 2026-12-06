@@ -32,3 +32,10 @@ Darek / czat projektu. Zakres: tematy 1–7 (wstęp i parazytologia); genetyka (
 **Pliki robocze:** chmura sesji `/home/claude/bio/fab/` (briefy, `_weryfikacja-*`, `_audyt-pokrycia.md`, `_kontrola-koncowa.md`, `_raport.md` per temat, `_TODO-hasla.md` z decyzjami).
 
 **Stan:** PR KursNaLDEK#389 (hasła + rozdziały) czeka na merge. Import na prod po zgodzie Darka: hasła jako `reviewed` (niewidoczne do `hasla:publish`), karty, rozdziały jako szkic, metadane ryciny lit-bio-01-01. Pełne `podrecznik:check` na prawdziwej bazie po imporcie. #388 (źródła cytatu rycin) nadal otwarty – nie blokuje podglądu.
+
+## Część 3 (06.12, 16:04–16:45): merge i publikacja
+- Merge: #388 (squash 0902958), #389 (squash 85886e4) po zielonym CI 15/15; w #389 dodatkowo rozdziały `status: published` i reguła źródła cytatu dla lit-bio-01-01 (z testem).
+- Prod, runda 1: `farma_import_apply` (481 kart) + 8× `entries_import_apply` (166 haseł). Weryfikacja: 166 wpisów, md5(slug:content_hash) = payload, 526 powiązań kart, 1039 relacji.
+- Prod, runda 2: indeks haseł (karty odpowiedzi, search, liczniki), `chapters_import_apply` + części, 61 rycin `published`, `hasla:publish` (166 → published). Weryfikacja: md5 rozdziałów = repo, 43 sekcje, figury 61/61 published, 3 pliki lit-bio-01-01 w Storage (rozmiary zgodne).
+- Uwaga: pinezki z JSON rycin z literatury nie trafiają do bazy (importer literatury ustawia `pins: []`, katalog nie nadpisuje istniejących) – tak jest w całym projekcie; zdjęcie mikroskopu ma własne podpisy.
+- Pełny `podrecznik:check` z kluczem serwisowym nie był możliwy; zrobiony na atrapie z danymi odczytanymi z prod (0 błędów).
