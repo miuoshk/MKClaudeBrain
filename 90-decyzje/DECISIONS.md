@@ -5,6 +5,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 
 | Data | Domena | Decyzja | Zastępuje |
 |---|---|---|---|
+| 2026-12-06 | LDEK/biologia-STO | Biologia z genetyką stomy: rozdział = zajęcia (seminarium + pasożyty ćwiczenia); gatunek [1] wg Zarysu parazytologii medycznej (2017), [2] wg Deryły (2002); BIO-01 tylko z materiału zajęć; bez leczenia; ryciny = wycinki z książek (quote); import na prod dopiero po „tak” Darka, publikacja po jego podglądzie | — |
 | 2026-12-05 | LDEK/fizjo-STO | Stomatologia: braki z folderu `Fizjologia (STO)` dopisujemy do PHYS-* (nie od nowa); 9 osobnych bloków P/F `fizjologia-sto-k1…k9`; każdy zestaw P/F ma MCQ `-m1`; kanon Traczyk + Górski; folder Inne tylko do kluczy; nowe pytania od razu aktywne po audycie (Darek) | 5 łączonych bloków `fizjologia-stoma-k1…k5` |
 | 2026-12-04 | LDEK/onkologia | Epidemiologia w podręczniku onkologii: KRN 2023 (pełny biuletyn z odsetkami i rankingami); arkusze KRN 2024 tylko uzupełniająco, dopóki nie ma biuletynu 2024 | |
 | 2026-12-04 | LDEK/treści | Przed nagraniem lektora: dwie niezależne recenzje agentów (druga krzyżowa: przepakowanie, wierność źródłom, czytanie na głos) i rozpisanie skrótów (ok., np., m.in.) | |
