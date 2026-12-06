@@ -18,3 +18,17 @@ Darek / czat projektu. Zakres: tematy 1–7 (wstęp i parazytologia); genetyka (
 - Importery repo (`hasla:cards`, `hasla:import`, `podrecznik:import`, `podrecznik:figures --literatura`) uruchomione z atrapą klienta Supabase (selekty z bazy przez konektor jako fixtures, zapisy jako SQL, pliki rycin na dysk). Atrapa: `/home/claude/bio/mockdb/mock.ts` (sesja, nie w repo).
 - Małe porcje (karty, pojęcia) przez konektor SQL. Duże (hasła, rozdziały, wiersze rycin) przez edytor SQL panelu Supabase w przeglądarce Darka: plik JSON zapisany na jego dysk mostem urządzenia, Darek wybiera go w doklejonym polu pliku, skrypt strony wkłada SQL do edytora i klika Run. Ryciny: pliki przekazane do pola „upload” w Storage (folder `biologia`). Treść nie przechodzi przez kontekst Claude.
 - Pułapki: panel ostrzega „UPDATE bez WHERE” przy UPDATE z podzapytaniem (fałszywy alarm, sprawdzone 146/146 z WHERE); pliki wysyłane przez outputs sesji dostają chunk C2PA (w Storage są oryginały bez niego); szkicowe ryciny nie pokazują się nawet w podglądzie redakcji (KONTRAKT §5.1).
+
+## Część 2 (06.12, po uwadze Darka): fabryka haseł i audyt rozdziałów
+
+**Dlaczego:** pierwsza wersja haseł (PR #387) powstała poza fabryką haseł – odstępstwo od reguły 11 (`20-kurs-na-ldek/CLAUDE.md`). Naprawione w całości.
+
+**Wynik:** 166 haseł (93 nowe, 73 przerobione), 481 kart, wszystkie `zatwierdzone`. Kroki ORKIESTRACJI 0–8 dla każdego tematu: lista z decyzjami → pisanie (agenci, grupy) → niezależna recenzja (PDF, piśmiennictwo) → audyt pokrycia źródła → bramka repo (`hasla:check`: bez numerów rycin cudzych książek, bez „podręcznik” o cudzych książkach, długości kart) → niezależna kontrola końcowa → decyzje prowadzącego → `fabryka.py zatwierdz` → `_raport.md`. Rozdziały BIO-01…07 porównane zdanie po zdaniu ze źródłem; ok. 120 niezgodności poprawionych.
+
+**Najważniejsze błędy wykryte przez recenzje (przykłady):** furkocerkaria – czas odpadania ogona z gatunku ptasiego; celofan w metodzie Kato przypisany złym autorom; „4 jądra dojrzałej cysty E. histolytica” jako fakt Zarysu (Zarys: 1–4); trichrom „nie do oocyst” (Zarys pokazuje oocysty w trichromie); łańcuch „z jaja wychodzi L1” u nicieni (Zarys: L2 u glisty); wektory W. bancrofti z błędnymi epitetami z druku (zostały rodzaje); rozdziały: 4 zamiast 5 sposobów szkodliwości roztoczy (D 290), reguła 24 h przypisana KZM, „roztocze kurzu nie pasożytują”, odwrócone zdanie o enzymach antyoksydacyjnych, węgorek wśród geohelmintów, gametocyty jako postać inwazyjna.
+
+**Błędy druku potwierdzone w PDF (korekty w ramkach POZA):** P. malariae „6–2” merozoitów, Leishmania „200–400 mln”, „samica i samiec” ssą krew (D 81), równanie katalazy, „Rhodinius”, „gruczoł korkowy”, „Wcinland/Katsudara”.
+
+**Pliki robocze:** chmura sesji `/home/claude/bio/fab/` (briefy, `_weryfikacja-*`, `_audyt-pokrycia.md`, `_kontrola-koncowa.md`, `_raport.md` per temat, `_TODO-hasla.md` z decyzjami).
+
+**Stan:** PR KursNaLDEK#389 (hasła + rozdziały) czeka na merge. Import na prod po zgodzie Darka: hasła jako `reviewed` (niewidoczne do `hasla:publish`), karty, rozdziały jako szkic, metadane ryciny lit-bio-01-01. Pełne `podrecznik:check` na prawdziwej bazie po imporcie. #388 (źródła cytatu rycin) nadal otwarty – nie blokuje podglądu.
