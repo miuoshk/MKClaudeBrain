@@ -66,3 +66,4 @@ Format wpisu: `| data | kto (konto / czat) | zadanie | wynik | raport |`
 | 2026-11-29 | Darek / czat projektu | Przeniesienie 00_Baza Wiedzy i wiedzy projektu Darka do repo; repo = miejsce raportów | 43 pliki z Dysku w `drive-00-baza-wiedzy/`, 44 dokumenty projektu w `projekt-darek/dokumenty/`, historia 15 czatów, protokół sesji w `CLAUDE.md` | `raporty/2026-11-29-migracja-do-repo.md` |
 
 - 2026-12-07 (popołudnie): prezentacja onkologii przebudowana na keynote w stylu Apple (15 slajdów: problem, hero, funkcje podręcznika, Odpowiedź na głos, lektor, liczby, CTA). Ten sam link artefaktu. Screeny desktop 2x z trybu skupienia (bez danych konta).
+- 2026-12-07 (popołudnie, 2): prezentacja onkologii v5: 6 slajdów w brandingu Kursu na LDEK (okładka, pytania, podręcznik, lektor, tryb głosowy z wyrenderowanym feedbackiem, CTA).
