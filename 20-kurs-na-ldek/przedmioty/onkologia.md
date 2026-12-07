@@ -19,3 +19,4 @@
 
 - Prezentacja dla roku: https://claude.ai/artifact/FTnxwYbGdQuxYGkwwS6c8y (Slides, system marki „Kurs na LDEK”, Hanken Grotesk, ryciny `onk-splot`). Ton koleżeński, bez ID, migracji, cen i danych użytkowników. Pokazane liczby: 198 pytań, 25 rozdziałów, 11 poszerzeń, 17 h lektora.
 - Screeny z prod robi się przez przeglądarkę wbudowaną w aplikację Claude na Macu Miłosza, po jego własnym zalogowaniu (Claude nie wpisuje haseł). W tej przeglądarce siedziało konto innej osoby (LDEW), więc do screenów trzeba konta z dostępem do `stoma-onkologia` i bez cudzego imienia w menu.
+- Lekcja z 07.12: Miłosz chce plansz zbudowanych wokół prawdziwych screenów, nie slajdów tekstowych z makietami UI. Dobre screeny bez logowania z dostępem: darmowy rozdział ONK-01 w trybie skupienia (chowa menu z nazwą konta), zbliżenia 2x, widok telefonu 390 px.
