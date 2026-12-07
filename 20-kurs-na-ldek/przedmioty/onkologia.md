@@ -14,3 +14,8 @@
 - Na prod: przedmiot, 25 tematów, 25 bloków, 25 rozdziałów opublikowanych (209 sekcji, ok. 147 tys. słów), 209 kart ustnych (198 z listy + 11 poszerzeń). PR [#379](https://github.com/miuoshk/KursNaLDEK/pull/379) (odpytka, czytnik, walidator, rycina `onk-splot`) zmergowany 03.12.
 - Recenzja (04.12.2026): 2 niezależne recenzje agentów każdego rozdziału + domknięcia, 25/25 GOTOWE DO NAGRANIA (rejestry `content/onkologia/_recenzja/`, briefy `_brief-recenzent.md`, `_brief-krzyzowa.md`). Epidemiologia: KRN 2023 (pełny biuletyn); arkusze 2024 tylko jednym zdaniem w ONK-02 (decyzja: brak biuletynu 2024 z odsetkami i rankingami). Lektor: skróty rozpisane skryptem `scripts/odpytka/lektor-skroty.py`. Wniosek procesowy: pierwszy recenzent łapie błędy, ale dopisuje szczegóły (przepakowanie) i bywa niewierny źródłom; druga, krzyżowa recenzja jest potrzebna.
 - Do zrobienia: przegląd merytoryczny człowieka (opcjonalnie, choćby ONK-05/06/07); hasła i ryciny (brak); lektor.
+
+## Materiał promocyjny (07.12.2026)
+
+- Prezentacja dla roku: https://claude.ai/artifact/FTnxwYbGdQuxYGkwwS6c8y (Slides, system marki „Kurs na LDEK”, Hanken Grotesk, ryciny `onk-splot`). Ton koleżeński, bez ID, migracji, cen i danych użytkowników. Pokazane liczby: 198 pytań, 25 rozdziałów, 11 poszerzeń, 17 h lektora.
+- Screeny z prod robi się przez przeglądarkę wbudowaną w aplikację Claude na Macu Miłosza, po jego własnym zalogowaniu (Claude nie wpisuje haseł). W tej przeglądarce siedziało konto innej osoby (LDEW), więc do screenów trzeba konta z dostępem do `stoma-onkologia` i bez cudzego imienia w menu.
