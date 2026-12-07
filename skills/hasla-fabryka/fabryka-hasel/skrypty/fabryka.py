@@ -213,7 +213,8 @@ def waliduj(katalog, strony=None):
         if re.search(r'-\d\d-\d\d\d$', hid) or re.search(r'-k\d+$', hid): E.append((n, 'id wygląda jak pytanie albo karta'))
         t = str(fm.get('temat', ''))
         # fizjologia lekarska (03.12.2026): tematy FIZLEK-* mają hasła phys-lek-* (prefiks przedmiotu phys- w aplikacji)
-        pref = 'phys-lek-' if t.startswith('FIZLEK-') else t.split('-')[0].lower() + '-'
+        # biofizyka (07.12.2026): tematy BIOF-* mają hasła bfz-* (entryPrefix w scripts/hasla/lib/subjects.ts)
+        pref = 'phys-lek-' if t.startswith('FIZLEK-') else ('bfz-' if t.startswith('BIOF-') else t.split('-')[0].lower() + '-')
         if t and not hid.startswith(pref): E.append((n, 'prefiks id niezgodny z tematem'))
         if fm.get('temat') != temat: E.append((n, 'inny temat niż reszta katalogu'))
         if fm.get('typ') not in TYPY: E.append((n, 'typ spoza listy: %s' % fm.get('typ')))
