@@ -25,3 +25,8 @@ Wzorce zaakceptowane przez Miłosza: `pilot-netter-tablica59.jpg`, `pilot-bochen
 4. Wgranie: `npm run podrecznik:figures -- --subject anatomia --literatura ~/ryciny-anatomia-pl --opublikuj --prod`.
 
 Ścieżki w skryptach wskazują katalog roboczy sesji (scratchpad); przy ponownym użyciu ustaw je na nowo.
+
+## Partia 07.12.2026 (dopełnienie, 56 rycin)
+- Polskiego Nettera w PDF już nie ma, jest EPUB (te same JPEG). `lat_extract.py` czyta stronę z listy `pl_pages.txt` (obrazy w kolejności spine z `content.opf`, strona N = wiersz N). Numer polskiej strony dla tablicy: `plfoot.py` (OCR stopki „Tablica N”, offset nie jest stały).
+- `render_one2.py`: ryciny = całe tablice (`region` w manifeście, domyślnie null). `finalize2.py`: render + katalog `lit-*.json` + etykiety + PLAN.csv dla partii.
+- Wgranie tylko nowych: `--tylko "^(id1|id2|…)$"`. Import rozdziałów nadpisuje status z frontmattera: przed importem ustaw `status: published`, importuj per `--topic`.

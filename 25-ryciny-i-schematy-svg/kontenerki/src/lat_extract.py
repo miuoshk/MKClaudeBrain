@@ -21,8 +21,8 @@ for b in p.get_text("dict")["blocks"]:
         for x in lines[1:]: r|=fitz.Rect(x["bbox"])
         blocks.append(dict(lines=lines, bbox=[round(v,1) for v in r], lat=" ".join(x["t"] for x in lines)))
 # polski OCR
-P=fitz.open(os.path.expanduser("~/Downloads/Anatomia/dokumen.pub_netter-atlas-anatomii-czowieka-polskie-mian-7.pdf"))
-im=Image.open(io.BytesIO(P.extract_image(P[plpage-1].get_images()[0][0])["image"])).convert("L")
+_pages=open(os.path.join(S,"..","pl_pages.txt")).read().split("\n")  # polski Netter z EPUB (te same JPEG co w PDF), kolejność stron = spine
+im=Image.open(_pages[plpage-1]).convert("L")
 W,H=im.size; k=3
 im.resize((W*k,H*k),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,120,2)).save(S+f"/b/log/_pl_{plate}.png")
 ocr=json.loads(subprocess.run(["swift",S+"/ocr.swift",S+f"/b/log/_pl_{plate}.png"],capture_output=True,text=True).stdout)
