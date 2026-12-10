@@ -5,3 +5,12 @@
 - Embriologia (HIST-22 i pytania rozwojowe w innych tematach): książki pokrywają ją słabo, wyjaśnienia stoją częściowo na liniach `wiedza-ogólna`.
 - Stan banku po 03.12.2026: 1157 aktywnych pytań (cem ok. 846, uczelnia ok. 280, own ok. 58), 100% w UFO 3.0 ze źródłem (`blocks_source=converter`, `blocks_status=draft`). Raport: `raporty/2026-12-03-histologia-ufo3.md`.
 - Otwarte: ok. 339 pytań CEM i uczelnianych, w których poprawna odpowiedź jest najdłuższą opcją (brzmienie oryginalne) — czeka na decyzję Miłosza.
+
+## Nasz Podręcznik i hasła (wydanie 10–11.12.2026)
+- 22 rozdziały HIST-01…22 (248 sekcji, ok. 190 tys. słów), 4 części; Junqueira wiodący, Zabel główny dla HIST-14/15/21; embriologia spoza książek w ramkach „Uzupełnienie”.
+- Offsety stron PDF: Junqueira = druk + 18, Zabel = druk + 3.
+- 263 ryciny: 220 wycinków `lit-hist-*` (quote) + 43 schematy `hist-NN-schemat-*` (zsvg).
+- 1850 haseł `hist-` (fabryka haseł, komisja II z recenzją krzyżową), 2267 kart `hist-NN-kNNN`; każde z 1157 aktywnych pytań ma hasło główne.
+- Na prod published: HIST-05, 09–15, 17–22; draft do decyzji Miłosza: HIST-01–04, 06–08, 16 (za mało pytań niecytowanych w rozdziale dla G-SOLVER).
+- 89 pytań przepiętych 11.12 do tematów docelowych (`question_edits` source `hist-przypisanie-2026-12-11`). Stan techniczny: repo `docs/histologia/STAN-HISTOLOGIA.md`.
+- Otwarte: komisja koherencji całego przedmiotu; ujednolicenie numeracji stron Zabela w znacznikach `[Z s.N]`.
