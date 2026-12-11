@@ -21,10 +21,9 @@ Zlecenie: Miłosz, noc 07.12 (pełna zgoda na działanie, merge i publikację). 
 - 30 bloków `::roznicowanie` z nazwami pojęć zamiast slugów haseł: 26 poprawionych, 4 zamienione na tabele (brak dwóch haseł z relacją `roznicuj`).
 - `hasla:publish` gubił hasła przy > 1000 wierszy (stronicowanie bez `order`): 430 z 1850; poprawione w `scripts/hasla/publish-entries.ts` (dotyczy dużych przedmiotów).
 - G-SOLVER: pytania kontrolne HIST-02, 03, 16 i część HIST-05 były w bazie przypisane do złych tematów (np. embriologia w Cytoplazmie). Miłosz wybrał przepięcie: 89 pytań przeniesionych do tematów docelowych z wpisem w `question_edits` (`hist-przypisanie-2026-12-11`). Po przepięciu HIST-05 solver 1,0.
-- Pozostałe 8 rozdziałów ma 0–2 pytania niecytowane w treści, więc G-SOLVER nie dotyczy. Kontrola rozszerzona (ten sam prompt solvera, wszystkie aktywne pytania tematu): HIST-01, 02, 03, 04, 06, 07, 08 = 1,0; HIST-16 = 0,966. Publikacja tych 8 czeka na decyzję Miłosza (`recenzja: expert`). Wyniki: `~/fabryka-ldek-praca/hist-podr/solver-rozszerzony/`.
+- Pozostałe 8 rozdziałów ma 0–2 pytania niecytowane w treści, więc G-SOLVER nie dotyczy. Kontrola rozszerzona (ten sam prompt solvera, wszystkie aktywne pytania tematu): HIST-01, 02, 03, 04, 06, 07, 08 = 1,0; HIST-16 = 0,966. Miłosz wybrał zmianę bramki: przy „nie dotyczy” decyduje kontrola rozszerzona (`--rozszerzony`, ≥ 0,85); 8 rozdziałów opublikowanych 11.12, PR [#396](https://github.com/miuoshk/KursNaLDEK/pull/396). Na prod 22/22 published. Wyniki: `~/fabryka-ldek-praca/hist-podr/solver-rozszerzony/`.
 
 ## Otwarte
-- Decyzja o publikacji 8 rozdziałów w `draft`.
 - Komisja koherencji całego przedmiotu (spójność między rozdziałami, duplikaty pojęć).
 - Numeracja stron Zabela w znacznikach `[Z s.N]` (część raportów: strona PDF − 3).
 - Testy ekranowe „Przegląd ekranów” (a11y atlasu, e2e przedmiot-v2) czerwone także na `main`, niezależne od tej zmiany.
