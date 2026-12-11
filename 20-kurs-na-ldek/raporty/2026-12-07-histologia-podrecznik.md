@@ -23,7 +23,13 @@ Zlecenie: Miłosz, noc 07.12 (pełna zgoda na działanie, merge i publikację). 
 - G-SOLVER: pytania kontrolne HIST-02, 03, 16 i część HIST-05 były w bazie przypisane do złych tematów (np. embriologia w Cytoplazmie). Miłosz wybrał przepięcie: 89 pytań przeniesionych do tematów docelowych z wpisem w `question_edits` (`hist-przypisanie-2026-12-11`). Po przepięciu HIST-05 solver 1,0.
 - Pozostałe 8 rozdziałów ma 0–2 pytania niecytowane w treści, więc G-SOLVER nie dotyczy. Kontrola rozszerzona (ten sam prompt solvera, wszystkie aktywne pytania tematu): HIST-01, 02, 03, 04, 06, 07, 08 = 1,0; HIST-16 = 0,966. Miłosz wybrał zmianę bramki: przy „nie dotyczy” decyduje kontrola rozszerzona (`--rozszerzony`, ≥ 0,85); 8 rozdziałów opublikowanych 11.12, PR [#396](https://github.com/miuoshk/KursNaLDEK/pull/396). Na prod 22/22 published. Wyniki: `~/fabryka-ldek-praca/hist-podr/solver-rozszerzony/`.
 
+## Domknięcie 11.12.2026
+- Komisja koherencji przedmiotu (4 recenzentów globalnych + krzyżowa): 59 ustaleń (4 odrzucone), poprawki i walidacja w 21 tematach, kontrola końcowa 0 błędów; usunięty duplikat ryciny lit-hist-22-05 (= lit-hist-08-08).
+- 2 szkice HIST-09 zatwierdzone i wpięte; 1852 hasła published, 2269 kart.
+- Strony Zabela: znaczniki źródeł były stroną PDF − 3, a przesunięcie PDF − druk zmienia się od 8 do 0 (wstawki bez numeracji). Mapa z folio PDF (`katalog/zabel-znacznik-na-druk.json`), przeliczone strony w hasłach (treść, `strony`, Źródła) i schematach; znaczniki w `zrodla/Z*.txt` są numerami drukowanymi.
+- PR [#400](https://github.com/miuoshk/KursNaLDEK/pull/400).
+
 ## Otwarte
-- Komisja koherencji całego przedmiotu (spójność między rozdziałami, duplikaty pojęć).
-- Numeracja stron Zabela w znacznikach `[Z s.N]` (część raportów: strona PDF − 3).
+- Wiersz `figures` lit-hist-22-05 (duplikat) został w bazie, nieużywany.
+- Ramka POZA o nazewnictwie włókien (nagie, jedno-, dwuosłonkowe) wg Sawickiego i Malejczyka: brzmienia nikt nie widział w całości, warto sprawdzić w papierowym egzemplarzu.
 - Testy ekranowe „Przegląd ekranów” (a11y atlasu, e2e przedmiot-v2) czerwone także na `main`, niezależne od tej zmiany.

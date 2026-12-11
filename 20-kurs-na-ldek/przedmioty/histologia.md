@@ -8,9 +8,9 @@
 
 ## Nasz Podręcznik i hasła (wydanie 10–11.12.2026)
 - 22 rozdziały HIST-01…22 (248 sekcji, ok. 190 tys. słów), 4 części; Junqueira wiodący, Zabel główny dla HIST-14/15/21; embriologia spoza książek w ramkach „Uzupełnienie”.
-- Offsety stron PDF: Junqueira = druk + 18, Zabel = druk + 3.
+- Offsety stron PDF: Junqueira = druk + 18; Zabel bez stałego offsetu (PDF − druk od 8 do 0, wstawki bez numeracji).
 - 263 ryciny: 220 wycinków `lit-hist-*` (quote) + 43 schematy `hist-NN-schemat-*` (zsvg).
 - 1850 haseł `hist-` (fabryka haseł, komisja II z recenzją krzyżową), 2267 kart `hist-NN-kNNN`; każde z 1157 aktywnych pytań ma hasło główne.
 - Na prod: 22/22 rozdziałów published (HIST-01–04, 06–08, 16 przez kontrolę rozszerzoną solvera, 11.12).
 - 89 pytań przepiętych 11.12 do tematów docelowych (`question_edits` source `hist-przypisanie-2026-12-11`). Stan techniczny: repo `docs/histologia/STAN-HISTOLOGIA.md`.
-- Otwarte: komisja koherencji całego przedmiotu; ujednolicenie numeracji stron Zabela w znacznikach `[Z s.N]`.
+- Komisja koherencji przedmiotu zrobiona 11.12; strony Zabela w hasłach to numery drukowane (offset PDF zmienny 8→0, mapa `~/fabryka-ldek-praca/hist-podr/katalog/zabel-znacznik-na-druk.json`).
