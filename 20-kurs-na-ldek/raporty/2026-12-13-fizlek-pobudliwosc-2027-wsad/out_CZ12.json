@@ -1,0 +1,874 @@
+[
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-166",
+  "text": "Potencjał spoczynkowy neuronu jest utrzymywany, ponieważ:",
+  "options": [
+   {
+    "id": "a",
+    "text": "ruch jonów (Na+ i K+) odbywa się przez białka przenośnikowe",
+    "is_true": false,
+    "explanation": "Potencjał spoczynkowy wyznacza bierny przepływ jonów przez kanały, przede wszystkim stale otwarte kanały przeciekowe K+, a nie białka przenośnikowe; pompa Na+/K+ tworzy gradienty i dodaje tylko kilka mV. Prawidłowo: ruch jonów warunkujący potencjał spoczynkowy odbywa się głównie przez kanały jonowe."
+   },
+   {
+    "id": "b",
+    "text": "jony Na+ przemieszczają się zgodnie z gradientem elektrochemicznym na zewnątrz komórki",
+    "is_true": false,
+    "explanation": "Gradient chemiczny (145 wobec 12 mmol/l) i elektryczny (ujemne wnętrze) kierują Na+ do komórki, więc Na+ przecieka do wnętrza i nieco odsuwa potencjał od wartości dla K+. Prawidłowo: jony Na+ przemieszczają się zgodnie z gradientem elektrochemicznym do wnętrza komórki."
+   },
+   {
+    "id": "c",
+    "text": "jony K+ przemieszczają się zgodnie z gradientem chemicznym na zewnątrz komórki",
+    "is_true": true,
+    "explanation": "K+ jest w neuronie ok. 155 mmol/l, a na zewnątrz ok. 4 mmol/l, więc wypływa przez kanały przeciekowe zgodnie z gradientem chemicznym. Ubytek ładunku dodatniego czyni wnętrze ujemnym i tworzy potencjał spoczynkowy."
+   },
+   {
+    "id": "d",
+    "text": "jony K+ przemieszczają się zgodnie z gradientem elektrycznym na zewnątrz komórki",
+    "is_true": false,
+    "explanation": "Gradient elektryczny działa na K+ odwrotnie: ujemne wnętrze przyciąga kationy i hamuje wypływ K+, a równowaga ustala się przy ok. –97 mV. Prawidłowo: K+ wypływa wbrew gradientowi elektrycznemu, który ciągnie go z powrotem do komórki."
+   },
+   {
+    "id": "e",
+    "text": "pompa sodowo-potasowa czynnie usuwa 3 jony Na+ z komórki i wprowadza 2 jony K+ do wnętrza",
+    "is_true": true,
+    "explanation": "ATP-aza Na+/K+ w jednym cyklu wyprowadza 3 Na+ i wprowadza 2 K+ kosztem jednej cząsteczki ATP. Utrzymuje gradienty, bez których wypływ K+ by ustał, a jako pompa elektrogenna dokłada kilka mV ujemności."
+   }
+  ],
+  "correct_option_id": "c,e",
+  "explanation": "**Zasada:** Potencjał spoczynkowy neuronu (ok. –70 mV) powstaje głównie z wypływu K+ przez kanały przeciekowe zgodnie z gradientem chemicznym, a gradienty utrzymuje pompa Na+/K+.\n\nPompa Na+/K+ gromadzi K+ wewnątrz i Na+ na zewnątrz. Przez stale otwarte kanały przeciekowe K+ wychodzi z komórki zgodnie z gradientem chemicznym, a narastająca ujemność wnętrza (gradient elektryczny) coraz silniej go zatrzymuje. Na+ słabo przecieka do środka, zgodnie z oboma gradientami, dlatego potencjał (ok. –70 mV) leży powyżej potencjału równowagi K+ (ok. –97 mV).\n\n> **Co łatwo pomylić:** Dla K+ gradient chemiczny kieruje na zewnątrz, a elektryczny do wnętrza; dla Na+ oba gradienty kierują do wnętrza.",
+  "concept": "phys-lek-potencjal-spoczynkowy",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o mechanizmie utrzymania potencjału spoczynkowego neuronu jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "jony K+ wypływają przez kanały przeciekowe zgodnie z gradientem chemicznym, a ujemne wnętrze hamuje ich dalszy wypływ"
+    },
+    {
+     "id": "b",
+     "text": "jony Na+ wypływają z komórki zgodnie z gradientem elektrochemicznym"
+    },
+    {
+     "id": "c",
+     "text": "jony K+ wypływają z komórki zgodnie z gradientem elektrycznym"
+    },
+    {
+     "id": "d",
+     "text": "pompa sodowo-potasowa wprowadza 3 jony Na+ do komórki i usuwa 2 jony K+"
+    },
+    {
+     "id": "e",
+     "text": "prąd spoczynkowy płynie głównie przez transportery ułatwione, a nie przez kanały jonowe"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Potencjał spoczynkowy neuronu tworzy wypływ K+ przez kanały przeciekowe zgodnie z gradientem chemicznym, hamowany przez ujemne wnętrze komórki.",
+    "correctReason": "Pompa Na+/K+ gromadzi K+ w komórce (ok. 155 mmol/l wobec 4 mmol/l na zewnątrz). Przez stale otwarte **kanały przeciekowe K+** jony K+ wypływają **zgodnie z gradientem chemicznym**, a ubytek ładunku dodatniego czyni wnętrze ujemnym.\n\nNarastający **gradient elektryczny** przyciąga K+ z powrotem i hamuje dalszy wypływ. Wypadkowy potencjał ustala się przy ok. –70 mV, nieco powyżej potencjału równowagi K+ (ok. –97 mV), bo do komórki słabo przecieka Na+.",
+    "distractors": {
+     "b": "Oba gradienty, chemiczny i elektryczny, kierują Na+ do komórki. Na+ przecieka więc do wnętrza, a nie na zewnątrz, i nieco odsuwa potencjał od wartości dla K+.",
+     "c": "Gradient elektryczny (ujemne wnętrze) przyciąga K+ do komórki. Na zewnątrz wypycha go wyłącznie gradient chemiczny, a gradient elektryczny ten wypływ hamuje.",
+     "d": "Kierunki są odwrócone: pompa wyprowadza z komórki 3 Na+ i wprowadza 2 K+ na jedną cząsteczkę ATP, dlatego jest elektrogenna.",
+     "e": "Transportery ułatwione przenoszą głównie cząsteczki obojętne, np. glukozę (GLUT). Potencjał spoczynkowy zależy od biernego przepływu jonów przez kanały, zwłaszcza przeciekowe K+."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "dla K+ gradient elektryczny działa do wnętrza; na zewnątrz pcha go tylko gradient chemiczny"
+    },
+    "trap": "Mylenie kierunków gradientów: dla K+ chemiczny wypycha na zewnątrz, a elektryczny ciągnie do środka; dla Na+ oba ciągną do środka."
+   },
+   "concept": "phys-lek-potencjal-spoczynkowy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-167",
+  "text": "Jony wapniowe w komórce nerwowej:",
+  "options": [
+   {
+    "id": "a",
+    "text": "wspomagają depolaryzację błony i powstanie potencjału czynnościowego w wyniku napływu przez niskonapięciowe kanały T",
+    "is_true": true,
+    "explanation": "Niskonapięciowe kanały T otwierają się już przy depolaryzacji o kilka mV. Napływ Ca2+ daje niewielką depolaryzację, która ułatwia osiągnięcie progu i wyzwala serie iglic (rytm rozrusznikowy, odrzut po hiperpolaryzacji)."
+   },
+   {
+    "id": "b",
+    "text": "zmniejszają potencjał elektryczny błony komórkowej poprzez wapniozależne kanały Na+",
+    "is_true": false,
+    "explanation": "Głównym kanałem, przez który Ca2+ zmienia potencjał neuronu, są kanały K+ zależne od Ca2+ (BK, SK): hiperpolaryzują one błonę. Istnieją też kanały kationowe aktywowane przez Ca2+ (np. TRPM4), które przepuszczają Na+, ale błonę depolaryzują, a nie stabilizują. Prawidłowo: Ca2+ zmniejsza depolaryzację przez wapniozależne kanały K+."
+   },
+   {
+    "id": "c",
+    "text": "zwiększają pobudliwość neuronu poprzez wapniozależne kanały K+",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Obrona: hiperpolaryzacja następcza z kanałów BK szybko kończy iglicę i deinaktywuje kanały Na+, co pozwala neuronowi wytwarzać kolejne iglice z dużą częstością. Według aktualnej fizjologii kanały K+ zależne od Ca2+ zmniejszają depolaryzację: BK dają hiperpolaryzację następczą, a SK długotrwałą hiperpolaryzację chroniącą przed nadmiernym pobudzeniem, więc pobudliwość spada."
+   },
+   {
+    "id": "d",
+    "text": "hamują uwalnianie neuroprzekaźników w synapsach z udziałem kanałów P/Q i N",
+    "is_true": false,
+    "explanation": "Napływ Ca2+ przez kanały P/Q i N w strefie aktywnej kolbki jest warunkiem egzocytozy: Ca2+ wiąże synaptotagminę i wyzwala fuzję pęcherzyków. Prawidłowo: Ca2+ napływający przez kanały P/Q i N umożliwia uwalnianie neuroprzekaźników."
+   },
+   {
+    "id": "e",
+    "text": "pośrednio pobudzają ekspresję genów i syntezę białek z udziałem kanałów L",
+    "is_true": true,
+    "explanation": "Kanały L (wysokonapięciowe, w ciele neuronu i proksymalnych dendrytach) inaktywują się dopiero po ok. 500 ms. Wpływający przez nie Ca2+ uruchamia kaskady kinaz i czynniki transkrypcyjne, więc pośrednio włącza ekspresję genów i syntezę białek."
+   }
+  ],
+  "correct_option_id": "a,c,e",
+  "explanation": "**Zasada:** Ca2+ pełni w neuronie cztery role: depolaryzuje (kanały T), otwiera kanały K+ zależne od Ca2+, uwalnia przekaźnik (kanały P/Q i N) i włącza ekspresję genów (kanały L).\n\nKażdy typ kanału wapniowego ma swoje zadanie. Kanały T otwierają się przy małej depolaryzacji i wspierają powstawanie iglic, kanały P/Q i N w kolbce wyzwalają egzocytozę, a kanały L sterują transkrypcją. Wapń wpływający do komórki otwiera też kanały K+ (BK, SK), które hamują dalszą depolaryzację.\n\n> **Co łatwo pomylić:** Kanały P/Q i N umożliwiają uwalnianie przekaźnika, a nie je hamują.\n\n> **Uwaga do klucza:** Zdanie o zwiększaniu pobudliwości przez wapniozależne kanały K+ na zajęciach uznaje się za prawdziwe (ułatwienie szybkich serii iglic); według aktualnej fizjologii kanały te hiperpolaryzują błonę i zmniejszają pobudliwość neuronu.",
+  "concept": "phys-lek-kanaly-wapniowe",
+  "dispute": [
+   "c"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Który typ kanałów wapniowych neuronu jest prawidłowo powiązany ze swoją funkcją?",
+   "options": [
+    {
+     "id": "a",
+     "text": "kanały P/Q i N, które hamują uwalnianie neuroprzekaźnika z kolbki synaptycznej"
+    },
+    {
+     "id": "b",
+     "text": "kanały L, które pośrednio pobudzają ekspresję genów i syntezę białek"
+    },
+    {
+     "id": "c",
+     "text": "kanały T, które otwierają się dopiero przy silnej depolaryzacji, do ok. –20 mV"
+    },
+    {
+     "id": "d",
+     "text": "kanały L, które wyzwalają szybkie uwalnianie przekaźnika w strefie aktywnej typowej kolbki synaptycznej"
+    },
+    {
+     "id": "e",
+     "text": "kanały T, które inaktywują się dopiero po ok. 500 ms i sterują ekspresją genów"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Kanały L neuronu sterują ekspresją genów, kanały T depolaryzują błonę, a kanały P/Q i N wyzwalają uwalnianie przekaźnika.",
+    "correctReason": "**Kanały L** są wysokonapięciowe (otwierają się przy ok. –20 mV) i inaktywują się dopiero po ok. 500 ms. Leżą w ciele neuronu i proksymalnych dendrytach.\n\nWpływający przez nie Ca2+ aktywuje kinazy zależne od kalmoduliny i czynniki transkrypcyjne, więc **pośrednio włącza ekspresję genów i syntezę białek**. To podłoże długotrwałych zmian plastycznych neuronu.",
+    "distractors": {
+     "a": "Kanały P/Q i N w strefie aktywnej wpuszczają Ca2+, który wiąże synaptotagminę i wyzwala egzocytozę. Umożliwiają więc uwalnianie przekaźnika, a nie je hamują.",
+     "c": "Kanały T są niskonapięciowe: otwierają się już przy depolaryzacji o kilka mV. Próg ok. –20 mV mają wysokonapięciowe kanały L.",
+     "d": "W typowej kolbce synaptycznej egzocytozę wyzwalają kanały P/Q i N skupione w strefie aktywnej. Kanały L w ciele neuronu sterują głównie transkrypcją.",
+     "e": "Kanały T są niskonapięciowe i szybko się inaktywują; wspierają depolaryzację i serie iglic. Długą aktywację (inaktywacja po ok. 500 ms) i sterowanie ekspresją genów mają kanały L."
+    },
+    "pivot": {
+     "option": "d",
+     "criterion": "przekaźnik w kolbce uwalniają kanały P/Q i N; kanały L w ciele neuronu sterują transkrypcją"
+    },
+    "trap": "Kanały L to typowe kanały wysokonapięciowe, więc łatwo przypisać im egzocytozę; w kolbce synaptycznej tę rolę pełnią kanały P/Q i N."
+   },
+   "concept": "phys-lek-kanaly-wapniowe"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-168",
+  "text": "Postsynaptyczny potencjał pobudzający (EPSP):",
+  "options": [
+   {
+    "id": "a",
+    "text": "powstaje po przyłączeniu acetylocholiny do receptora",
+    "is_true": true,
+    "explanation": "Acetylocholina przez jonotropowe receptory nikotynowe otwiera kanały kationowe; napływ Na+ depolaryzuje błonę i powstaje potencjał pobudzający. Przez receptory M2 i M4 acetylocholina może też hamować, ale jej klasyczna odpowiedź jonotropowa to EPSP."
+   },
+   {
+    "id": "b",
+    "text": "powstaje po przyłączeniu GABA do receptora",
+    "is_true": false,
+    "explanation": "GABA jest głównym przekaźnikiem hamującym: przez GABAA otwiera kanały Cl–, a przez GABAB kanały K+, co hiperpolaryzuje błonę. Prawidłowo: po przyłączeniu GABA powstaje postsynaptyczny potencjał hamujący (IPSP)."
+   },
+   {
+    "id": "c",
+    "text": "powstaje po przyłączeniu glicyny do receptora",
+    "is_true": false,
+    "explanation": "Glicyna otwiera kanały chlorkowe, głównie w błonie motoneuronów rdzenia; napływ Cl– hiperpolaryzuje błonę. Glicyna jest też koagonistą receptora NMDA, ale sama nie wywołuje EPSP. Prawidłowo: po przyłączeniu glicyny powstaje postsynaptyczny potencjał hamujący (IPSP)."
+   },
+   {
+    "id": "d",
+    "text": "jest wstępną depolaryzacją, która ulega sumowaniu i przesuwa się w kierunku wzgórka aksonu",
+    "is_true": true,
+    "explanation": "EPSP to miejscowa, stopniowana depolaryzacja. Sumuje się przestrzennie i czasowo i płynie biernie, elektrotonicznie, przez dendryty i perykarion do wzgórka aksonu, gdzie przy ok. –55 mV wyzwala iglicę."
+   },
+   {
+    "id": "e",
+    "text": "duża liczba otwartych kanałów Na+ lub Ca2+ generuje dużą amplitudę EPSP",
+    "is_true": true,
+    "explanation": "Amplituda EPSP jest stopniowana i zależy od liczby jednocześnie otwartych kanałów kationowych: im więcej Na+ (czasem z Ca2+) wnika do komórki, tym większa depolaryzacja."
+   }
+  ],
+  "correct_option_id": "a,d,e",
+  "explanation": "**Zasada:** EPSP to stopniowana depolaryzacja z napływu kationów przez receptory jonotropowe przekaźników pobudzających, która sumuje się w drodze do wzgórka aksonu.\n\nPrzekaźnik pobudzający (glutaminian, acetylocholina przez receptory nikotynowe) otwiera na 1–5 ms kanały przepuszczające Na+, czasem Ca2+. Amplituda EPSP rośnie z liczbą otwartych kanałów, a pojedynczy EPSP jest za słaby, więc dopiero suma przestrzenna i czasowa doprowadza wzgórek do progu. GABA i glicyna otwierają kanały Cl– (GABA także K+) i dają IPSP.\n\n> **Co łatwo pomylić:** GABA i glicyna to przekaźniki hamujące: dają IPSP, a nie EPSP.",
+  "concept": "phys-lek-epsp",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Postsynaptyczny potencjał pobudzający (EPSP):",
+   "options": [
+    {
+     "id": "a",
+     "text": "powstaje po przyłączeniu GABA do receptora GABAA"
+    },
+    {
+     "id": "b",
+     "text": "ma stałą amplitudę, zgodnie z prawem „wszystko albo nic”"
+    },
+    {
+     "id": "c",
+     "text": "sumuje się przestrzennie i czasowo i biernie szerzy się w kierunku wzgórka aksonu"
+    },
+    {
+     "id": "d",
+     "text": "powstaje po przyłączeniu glicyny do receptora w błonie motoneuronu"
+    },
+    {
+     "id": "e",
+     "text": "szerzy się aktywnie wzdłuż dendrytów, bez osłabienia amplitudy"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "EPSP jest stopniowaną depolaryzacją, która sumuje się i biernie, z osłabieniem, dociera do wzgórka aksonu.",
+    "correctReason": "EPSP z jednej synapsy jest za słaby, by dotrzeć do progu. **Sumowanie przestrzenne** dodaje depolaryzacje z wielu synaps, a **sumowanie czasowe** nakłada kolejne pobudzenia tej samej synapsy.\n\nZsumowana depolaryzacja płynie **biernie, elektrotonicznie** przez dendryty i perykarion do wzgórka aksonu i po drodze słabnie. Gdy potencjał wzgórka osiągnie ok. –55 mV, otwierają się kanały Na+ i powstaje iglica.",
+    "distractors": {
+     "a": "Receptor GABAA jest kanałem Cl–; napływ Cl– hiperpolaryzuje błonę i daje IPSP, czyli potencjał hamujący.",
+     "b": "Amplituda EPSP jest stopniowana i zależy od liczby otwartych kanałów. Prawo „wszystko albo nic” dotyczy potencjału czynnościowego.",
+     "d": "Glicyna otwiera kanały Cl– na motoneuronach rdzenia i daje IPSP. Posługują się nią interneurony hamujące.",
+     "e": "EPSP szerzy się biernie i słabnie z odległością. Aktywnie, bez dekrementu, biegnie tylko potencjał czynnościowy w aksonie."
+    },
+    "pivot": {
+     "option": "e",
+     "criterion": "EPSP płynie elektrotonicznie i słabnie z odległością; bez osłabienia biegnie tylko iglica"
+    },
+    "trap": "Przypisanie EPSP cech potencjału czynnościowego: stałej amplitudy i przewodzenia bez osłabienia."
+   },
+   "concept": "phys-lek-epsp"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-169",
+  "text": "Niepobudliwość neuronu po rozwinięciu potencjału czynnościowego:",
+  "options": [
+   {
+    "id": "a",
+    "text": "wynika z tego, że kanały sodowe Nav1.1 są inaktywowane i nie przepuszczają jonów Na+",
+    "is_true": true,
+    "explanation": "Po szczycie iglicy kula inaktywująca (pętla między domeną III i IV) zatyka por kanałów Nav1.1. Kanał w stanie inaktywacji nie przepuszcza Na+, dopóki repolaryzacja nie przywróci deinaktywacji; to podstawa refrakcji bezwzględnej."
+   },
+   {
+    "id": "b",
+    "text": "to okres, w którym nie może być wytworzony potencjał czynnościowy",
+    "is_true": true,
+    "explanation": "Niepobudliwość odpowiada refrakcji bezwzględnej: przy inaktywowanych kanałach Na+ próg jest nieskończenie wysoki i żaden bodziec, nawet bardzo silny, nie wywoła nowego potencjału czynnościowego."
+   },
+   {
+    "id": "c",
+    "text": "to okres, w którym może być wytworzony potencjał czynnościowy, o ile bodziec jest silniejszy niż normalnie",
+    "is_true": false,
+    "explanation": "Wywołanie iglicy bodźcem silniejszym niż normalnie opisuje refrakcję względną, a nie niepobudliwość. Prawidłowo: w okresie niepobudliwości (refrakcji bezwzględnej) potencjału czynnościowego nie wywoła żaden bodziec."
+   },
+   {
+    "id": "d",
+    "text": "przypada na okres refrakcji względnej",
+    "is_true": false,
+    "explanation": "Refrakcja względna przypada na hiperpolaryzację następczą i włókno jest wtedy pobudliwe, tylko trudniej. Prawidłowo: niepobudliwość przypada na okres refrakcji bezwzględnej, który obejmuje iglicę."
+   },
+   {
+    "id": "e",
+    "text": "zapewnia jednokierunkowość przewodzenia impulsów nerwowych w aksonie",
+    "is_true": true,
+    "explanation": "Odcinek aksonu tuż za biegnącym impulsem jest w refrakcji bezwzględnej, więc prąd lokalny pobudza tylko odcinek leżący przed impulsem. Dlatego potencjał czynnościowy w aksonie nie zawraca."
+   }
+  ],
+  "correct_option_id": "a,b,e",
+  "explanation": "**Zasada:** Niepobudliwość po iglicy to refrakcja bezwzględna: kanały Na+ są inaktywowane, więc nowej iglicy nie wywoła żaden bodziec.\n\nPo szczycie iglicy kanały Na+ (Nav1.1) przechodzą w stan inaktywacji i nie przepuszczają jonów, choć bramka aktywacji jest otwarta. Dopiero repolaryzacja przywraca ich deinaktywację. Potem następuje refrakcja względna w czasie hiperpolaryzacji następczej, gdy iglicę wywoła tylko bodziec silniejszy niż normalnie. Niepobudliwość odcinka za impulsem sprawia, że impuls w aksonie biegnie w jedną stronę.\n\n> **Co łatwo pomylić:** Bodziec silniejszy niż normalnie działa tylko w refrakcji względnej; w bezwzględnej nie działa żaden.",
+  "concept": "phys-lek-refrakcja",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Okres niepobudliwości neuronu (refrakcja bezwzględna) po rozwinięciu potencjału czynnościowego:",
+   "options": [
+    {
+     "id": "a",
+     "text": "pozwala wywołać nową iglicę bodźcem silniejszym niż normalnie"
+    },
+    {
+     "id": "b",
+     "text": "przypada na hiperpolaryzację następczą"
+    },
+    {
+     "id": "c",
+     "text": "wynika z aktywacji kanałów wapniowych typu L"
+    },
+    {
+     "id": "d",
+     "text": "zapewnia jednokierunkowe przewodzenie impulsu w aksonie"
+    },
+    {
+     "id": "e",
+     "text": "wynika z inaktywacji kanałów K+ typu opóźnionego prostownika"
+    }
+   ],
+   "correct_option_id": "d",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Refrakcja bezwzględna wynika z inaktywacji kanałów Na+ i sprawia, że impuls w aksonie biegnie tylko do przodu.",
+    "correctReason": "W refrakcji bezwzględnej kanały Na+ są **inaktywowane**, więc próg jest nieskończenie wysoki. Odcinek aksonu tuż za biegnącym impulsem jest właśnie w tym stanie.\n\nPrąd lokalny wywołany iglicą może więc pobudzić tylko odcinek leżący przed impulsem, a nie ten, który dopiero co był pobudzony. Dlatego impuls w aksonie biegnie **w jednym kierunku**.",
+    "distractors": {
+     "a": "Bodziec silniejszy niż normalnie wywoła iglicę dopiero w refrakcji względnej. W refrakcji bezwzględnej żaden bodziec nie wystarczy, bo kanały Na+ są inaktywowane.",
+     "b": "Na hiperpolaryzację następczą przypada refrakcja względna. Refrakcja bezwzględna obejmuje iglicę i część repolaryzacji.",
+     "c": "Kanały L nie odpowiadają za refrakcję neuronu. Niepobudliwość wynika z inaktywacji szybkich kanałów Na+.",
+     "e": "Opóźnione prostowniki K+ są wtedy otwarte i repolaryzują błonę. Niepobudliwość daje inaktywacja kanałów Na+, a nie kanałów K+."
+    },
+    "pivot": {
+     "option": "a",
+     "criterion": "w refrakcji bezwzględnej nie działa żaden bodziec; silniejszy działa dopiero w refrakcji względnej"
+    },
+    "trap": "Mylenie refrakcji bezwzględnej z względną: tylko w względnej silniejszy bodziec wywoła nową iglicę."
+   },
+   "concept": "phys-lek-refrakcja"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-170",
+  "text": "Włókna nerwowe zmielinizowane:",
+  "options": [
+   {
+    "id": "a",
+    "text": "przewodzą impulsy nerwowe wolno",
+    "is_true": false,
+    "explanation": "Mielina ma duży opór, więc prąd płynie pod nią z małym upływem i impuls przeskakuje między przewężeniami; grube włókna Aα przewodzą 70–120 m/s. Prawidłowo: włókna zmielinizowane przewodzą impulsy szybko."
+   },
+   {
+    "id": "b",
+    "text": "przewodzą impulsy nerwowe skokowo",
+    "is_true": true,
+    "explanation": "Pod mieliną prąd płynie biernie do przewężenia Ranviera, gdzie skupione kanały Na+ odtwarzają potencjał czynnościowy. Impuls przeskakuje od przewężenia do przewężenia: to przewodzenie skokowe."
+   },
+   {
+    "id": "c",
+    "text": "przewodzą impulsy nerwowe szybko",
+    "is_true": true,
+    "explanation": "Przewodzenie skokowe jest wielokrotnie szybsze od ciągłego: grube włókna mielinowe Aα osiągają 70–120 m/s, a bezmielinowe włókna C tylko 0,5–2 m/s."
+   },
+   {
+    "id": "d",
+    "text": "przewodzenie w nich wynika z nierównomiernego rozmieszczenia napięciozależnych kanałów sodowych",
+    "is_true": true,
+    "explanation": "Kanały Na+ są skupione w przewężeniach Ranviera, a pod mieliną prawie ich nie ma. To nierównomierne rozmieszczenie razem z izolacją mieliny warunkuje skokowy charakter przewodzenia."
+   },
+   {
+    "id": "e",
+    "text": "długo utrzymują stan niepobudliwości po przejściu potencjału czynnościowego",
+    "is_true": false,
+    "explanation": "Refrakcja trwa tym dłużej, im cieńsze włókno; grube włókna mielinowe przekazują 1000 i więcej impulsów na sekundę. Prawidłowo: włókna zmielinizowane mają krótki okres niepobudliwości."
+   }
+  ],
+  "correct_option_id": "b,c,d",
+  "explanation": "**Zasada:** Włókna mielinowe przewodzą skokowo i szybko, bo kanały Na+ są skupione w przewężeniach Ranviera, a mielina izoluje odcinki między nimi.\n\nMielina zwiększa opór błony i zmniejsza upływ prądu, więc depolaryzacja dociera biernie pod osłonką do kolejnego przewężenia. Tam skupiska napięciozależnych kanałów Na+ odtwarzają iglicę i impuls przeskakuje dalej. Grube włókna mielinowe mają też krótką refrakcję i przenoszą wysokie częstotliwości impulsów.\n\n> **Co łatwo pomylić:** Długa refrakcja cechuje cienkie włókna bezmielinowe, a nie grube mielinowe.",
+  "concept": "phys-lek-przewodzenie-skokowe",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o włóknach nerwowych zmielinizowanych jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "kanały Na+ są w nich rozmieszczone równomiernie wzdłuż całego aksonu"
+    },
+    {
+     "id": "b",
+     "text": "przewodzą impulsy wolniej niż włókna bezmielinowe o tej samej średnicy"
+    },
+    {
+     "id": "c",
+     "text": "długo pozostają niepobudliwe po przejściu potencjału czynnościowego"
+    },
+    {
+     "id": "d",
+     "text": "potencjał czynnościowy powstaje w nich głównie w odcinkach pokrytych mieliną"
+    },
+    {
+     "id": "e",
+     "text": "przewodzą impulsy skokowo, od jednego przewężenia Ranviera do kolejnego"
+    }
+   ],
+   "correct_option_id": "e",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "We włóknach mielinowych impuls przeskakuje między przewężeniami Ranviera, w których skupione są kanały Na+.",
+    "correctReason": "Mielina ma duży opór elektryczny, więc prąd płynie pod nią **biernie i z małym upływem** do najbliższego przewężenia Ranviera. Tam napotyka **skupiska napięciozależnych kanałów Na+**, które odtwarzają iglicę.\n\nImpuls przeskakuje od przewężenia do przewężenia, czyli przewodzenie jest **skokowe**. Dzięki temu grube włókna mielinowe przewodzą nawet 70–120 m/s.",
+    "distractors": {
+     "a": "Równomierne rozmieszczenie kanałów Na+ cechuje włókna bezmielinowe z przewodzeniem ciągłym. We włóknach mielinowych kanały są skupione w przewężeniach Ranviera.",
+     "b": "Mielina przyspiesza przewodzenie: zmniejsza upływ prądu i pozwala impulsowi przeskakiwać. Włókna mielinowe przewodzą szybciej niż bezmielinowe o tej samej średnicy.",
+     "c": "Refrakcja jest najdłuższa w cienkich włóknach bezmielinowych. Grube włókna mielinowe mają krótką refrakcję i przekazują 1000 i więcej impulsów na sekundę.",
+     "d": "Pod mieliną prawie nie ma kanałów Na+ i prąd płynie tam biernie. Iglica powstaje w przewężeniach Ranviera."
+    },
+    "pivot": {
+     "option": "d",
+     "criterion": "iglica powstaje w przewężeniach Ranviera ze skupiskami kanałów Na+; pod mieliną prąd płynie biernie"
+    },
+    "trap": "Wyobrażenie, że mielina sama przewodzi impuls; w rzeczywistości izoluje, a potencjał czynnościowy powstaje tylko w przewężeniach Ranviera."
+   },
+   "concept": "phys-lek-przewodzenie-skokowe"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-171",
+  "text": "„Regulacja w dół” ilości receptorów na błonie postsynaptycznej:",
+  "options": [
+   {
+    "id": "a",
+    "text": "polega na sekwestracji receptorów drogą endocytozy",
+    "is_true": false,
+    "explanation": "Sekwestracja to odrębny, odwracalny proces: receptor zostaje wciągnięty do cytoplazmy na drodze endocytozy, ale może wrócić do błony. Prawidłowo: sekwestracja jest odwracalna, a regulacja w dół polega na degradacji receptora."
+   },
+   {
+    "id": "b",
+    "text": "polega na internalizacji receptorów drogą endocytozy",
+    "is_true": false,
+    "explanation": "Internalizacja przez endocytozę to sekwestracja, po której receptor może wrócić do błony. W regulacji w dół bywa ona pierwszym krokiem, ale o istocie zjawiska decyduje rozkład białka receptora w lizosomach. Prawidłowo: regulacja w dół polega na degradacji receptorów."
+   },
+   {
+    "id": "c",
+    "text": "jest odwracalna",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: zdegradowane białko receptora nie wraca do błony, więc w odróżnieniu od sekwestracji proces nie cofa się sam i receptor trzeba zsyntetyzować od nowa. Według aktualnej fizjologii regulacja w dół jest odwracalna na poziomie komórki: po odstawieniu agonisty nowa synteza w ciągu godzin lub dni odbudowuje liczbę receptorów, co tłumaczy np. ustępowanie tolerancji na leki."
+   },
+   {
+    "id": "d",
+    "text": "polega na degradacji białka receptora",
+    "is_true": true,
+    "explanation": "Regulacja w dół to zmniejszenie liczby receptorów przez degradację ich białka, najczęściej w lizosomach po przewlekłym pobudzaniu agonistą. Liczbę receptorów odbudowuje dopiero nowa synteza."
+   },
+   {
+    "id": "e",
+    "text": "jest nieodwracalna",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Obrona: zdegradowanych cząsteczek receptora nie da się przywrócić, a ich liczba wraca tylko dzięki nowej syntezie, czym regulacja w dół różni się od sekwestracji. Według aktualnej fizjologii to zmiana przejściowa: po ustaniu nadmiernego pobudzenia komórka odbudowuje pulę receptorów, więc nieodwracalna jest degradacja konkretnych cząsteczek, a nie sam stan obniżonej liczby receptorów."
+   }
+  ],
+  "correct_option_id": "d,e",
+  "explanation": "**Zasada:** Sekwestracja to odwracalne wciągnięcie receptora do wnętrza komórki, a regulacja w dół to degradacja białka receptora, które trzeba zsyntetyzować od nowa.\n\nPrzewlekłe pobudzanie receptora agonistą uruchamia kolejne etapy obrony komórki. Najpierw receptor ulega internalizacji przez endocytozę (sekwestracja) i może wrócić do błony. Przy dłuższym pobudzaniu receptory trafiają do lizosomów i są rozkładane, więc ich liczba spada: to regulacja w dół. Odwrotne zjawisko, regulacja w górę, pojawia się np. przy przewlekłym stosowaniu antagonisty.\n\n> **Co łatwo pomylić:** Internalizacja przez endocytozę to sekwestracja; regulację w dół wyróżnia degradacja receptora.\n\n> **Uwaga do klucza:** Zdania o odwracalności na zajęciach rozstrzyga się na korzyść nieodwracalności, bo zdegradowane receptory nie wracają do błony; według aktualnej fizjologii obniżona liczba receptorów wraca do normy po odstawieniu agonisty dzięki nowej syntezie.",
+  "concept": "phys-lek-receptory-blonowe",
+  "dispute": [
+   "c",
+   "e"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Regulacja „w dół” liczby receptorów na błonie postsynaptycznej polega na:",
+   "options": [
+    {
+     "id": "a",
+     "text": "degradacji białka receptora, które komórka musi następnie zsyntetyzować od nowa"
+    },
+    {
+     "id": "b",
+     "text": "przejściowym wciągnięciu receptora do endosomu, z którego wraca on do błony"
+    },
+    {
+     "id": "c",
+     "text": "zwiększeniu syntezy receptorów w odpowiedzi na przewlekłe stosowanie antagonisty"
+    },
+    {
+     "id": "d",
+     "text": "fosforylacji receptora, która osłabia jego odpowiedź bez zmiany liczby receptorów"
+    },
+    {
+     "id": "e",
+     "text": "przemieszczeniu receptorów z błony postsynaptycznej do błony presynaptycznej"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Regulacja w dół zmniejsza liczbę receptorów przez degradację ich białka, a sekwestracja tylko przejściowo je internalizuje.",
+    "correctReason": "Przy przewlekłym pobudzaniu agonistą receptory po internalizacji trafiają do lizosomów i ulegają **degradacji**. Liczba receptorów na błonie spada, a odbudować ją może tylko **nowa synteza** białka.\n\nTym regulacja w dół różni się od **sekwestracji**, w której receptor jest jedynie wciągany do wnętrza komórki przez endocytozę i może wrócić do błony.",
+    "distractors": {
+     "b": "Przejściowe wciągnięcie receptora z powrotem do błony to sekwestracja, proces odwracalny. W regulacji w dół receptor ulega degradacji.",
+     "c": "Zwiększenie syntezy receptorów przy przewlekłym stosowaniu antagonisty to regulacja w górę, zjawisko odwrotne.",
+     "d": "Fosforylacja receptora bez zmiany ich liczby to odczulanie (desensytyzacja). Regulacja w dół zmniejsza liczbę receptorów.",
+     "e": "Receptory postsynaptyczne nie przechodzą do błony presynaptycznej. Regulacja w dół zmniejsza ich liczbę przez degradację białka."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "sekwestracja jest odwracalna i receptor wraca do błony; w regulacji w dół receptor ulega degradacji"
+    },
+    "trap": "Utożsamienie regulacji w dół z samą internalizacją przez endocytozę; to sekwestracja, a regulację w dół wyróżnia rozkład receptora."
+   },
+   "concept": "phys-lek-receptory-blonowe"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-172",
+  "text": "Skurcz auksotoniczny:",
+  "options": [
+   {
+    "id": "a",
+    "text": "to zmiana długości mięśnia z jednoczesnym przeciwstawianiem się oporowi obciążenia",
+    "is_true": true,
+    "explanation": "Skurcz auksotoniczny to skurcz przeciw oporowi ze zmianą długości: mięsień najpierw wytwarza siłę równą obciążeniu, a potem skraca się, pokonując je. Tak przebiega większość płynnych ruchów w stawach."
+   },
+   {
+    "id": "b",
+    "text": "zaczyna się fazą skurczu izotonicznego",
+    "is_true": false,
+    "explanation": "Pierwsza jest faza izometryczna: elementy kurczliwe rozciągają elementy sprężyste, napięcie rośnie, a przyczepy stoją w miejscu, aż siła zrówna się z obciążeniem. Prawidłowo: skurcz auksotoniczny zaczyna się fazą izometryczną."
+   },
+   {
+    "id": "c",
+    "text": "kończy się fazą izometryczną",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Jeśli skurczem nazywamy tylko fazę czynną, kończy go faza izotoniczna: po zrównaniu napięcia z obciążeniem wtórnym mięsień skraca się przy stałej sile. Według aktualnej fizjologii pełny cykl skurczu z obciążeniem następczym kończy się jednak izometrycznym spadkiem napięcia, gdy obciążenie wróci na podporę (podobnie jak rozkurcz izowolumetryczny komory)."
+   },
+   {
+    "id": "d",
+    "text": "zwiększenie obciążenia wtórnego powoduje zmniejszenie szybkości skracania",
+    "is_true": true,
+    "explanation": "Prędkość skracania jest największa bez obciążenia i maleje wraz z nim (zależność siła–prędkość). Większe obciążenie wtórne wydłuża fazę izometryczną i spowalnia skracanie w fazie izotonicznej."
+   },
+   {
+    "id": "e",
+    "text": "zwiększenie obciążenia wtórnego powoduje zwiększenie zakresu skracania mięśnia",
+    "is_true": false,
+    "explanation": "Przy większym obciążeniu wtórnym większa część skurczu przypada na narastanie napięcia w fazie izometrycznej, więc na skracanie zostaje mniej. Prawidłowo: zwiększenie obciążenia wtórnego zmniejsza zakres skracania mięśnia."
+   }
+  ],
+  "correct_option_id": "a,d",
+  "explanation": "**Zasada:** Skurcz auksotoniczny jest dwufazowy: najpierw izometryczny wzrost napięcia do poziomu obciążenia, potem izotoniczne skracanie, tym wolniejsze i mniejsze, im większe obciążenie.\n\nW pierwszej fazie elementy kurczliwe skracają się kosztem rozciągania elementów sprężystych, a długość mięśnia się nie zmienia. Gdy siła zrówna się z obciążeniem wtórnym, mięsień zaczyna się skracać przy stałym napięciu. Większe obciążenie wydłuża fazę izometryczną i zmniejsza prędkość oraz zakres skracania.\n\n> **Co łatwo pomylić:** Kolejność faz: najpierw izometryczna, potem izotoniczna, a nie odwrotnie.\n\n> **Uwaga do klucza:** Zdanie o zakończeniu fazą izometryczną na zajęciach uznaje się za fałszywe, bo fazę czynną zamyka skracanie izotoniczne; według aktualnej fizjologii pełny cykl kończy izometryczny rozkurcz.",
+  "concept": "phys-lek-skurcz-izometryczny-izotoniczny-auksotoniczny",
+  "dispute": [
+   "c"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o skurczu auksotonicznym jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "zaczyna się fazą izotoniczną, po której następuje faza izometryczna"
+    },
+    {
+     "id": "b",
+     "text": "zwiększenie obciążenia wtórnego zmniejsza szybkość skracania mięśnia"
+    },
+    {
+     "id": "c",
+     "text": "zwiększenie obciążenia wtórnego zwiększa zakres skracania mięśnia"
+    },
+    {
+     "id": "d",
+     "text": "przez cały czas jego trwania długość mięśnia pozostaje stała, a rośnie tylko napięcie"
+    },
+    {
+     "id": "e",
+     "text": "skracanie mięśnia zaczyna się, zanim napięcie zrówna się z obciążeniem wtórnym"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "W skurczu auksotonicznym większe obciążenie wtórne wydłuża fazę izometryczną i zmniejsza prędkość oraz zakres skracania.",
+    "correctReason": "Prędkość skracania mięśnia jest **największa bez obciążenia i maleje wraz z nim** (zależność siła–prędkość). W skurczu auksotonicznym większe obciążenie wtórne wymaga wytworzenia większej siły przed ruchem.\n\nFaza izometryczna trwa więc dłużej, a w fazie izotonicznej mięsień skraca się **wolniej i na mniejszym odcinku**.",
+    "distractors": {
+     "a": "Skurcz auksotoniczny zaczyna się fazą izometryczną, w której napięcie rośnie do poziomu obciążenia; skracanie izotoniczne następuje dopiero potem.",
+     "c": "Większe obciążenie wydłuża fazę izometryczną i zmniejsza zakres skracania. Największy zakres skracania mięsień osiąga przy małym obciążeniu.",
+     "d": "Stała długość przy rosnącym napięciu to skurcz izometryczny. W skurczu auksotonicznym po fazie izometrycznej mięsień się skraca.",
+     "e": "Przyczepy stoją w miejscu, dopóki napięcie nie zrówna się z obciążeniem wtórnym. Dopiero potem rusza faza izotoniczna ze skracaniem."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "większe obciążenie zmniejsza i prędkość, i zakres skracania; wydłuża tylko fazę izometryczną"
+    },
+    "trap": "Myślenie, że cięższe obciążenie zwiększa zakres ruchu, bo wymaga większej siły; w rzeczywistości mięsień skraca się wtedy mniej i wolniej."
+   },
+   "concept": "phys-lek-skurcz-izometryczny-izotoniczny-auksotoniczny"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-173",
+  "text": "Odnerwienie mięśnia powoduje:",
+  "options": [
+   {
+    "id": "a",
+    "text": "atrofię tkanki mięśnia po 1–2 miesiącach",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: wyraźny zanik masy odnerwionego mięśnia opisuje się zwykle po 3–4 miesiącach, a zastąpienie włókien tkanką tłuszczową i łączną po kolejnym roku. W ujęciu fizjologicznym zmniejszanie średnicy włókien zaczyna się już w pierwszych tygodniach po odnerwieniu, a po 1–2 miesiącach masa mięśnia jest zwykle wyraźnie mniejsza, więc zdanie trudno uznać za jednoznacznie fałszywe."
+   },
+   {
+    "id": "b",
+    "text": "ubytek masy mięśniowej i zastąpienie jej tkanką tłuszczową i łączną",
+    "is_true": true,
+    "explanation": "Przy przedłużającym się odnerwieniu, zwykle ok. roku po początku zaniku, włókna mięśniowe giną i zastępuje je tkanka tłuszczowa i łączna. Mięśnia nie da się już wtedy przywrócić reinerwacją."
+   },
+   {
+    "id": "c",
+    "text": "relokację receptorów acetylocholiny ze złącza nerwowo-mięśniowego na całą błonę miocytu",
+    "is_true": true,
+    "explanation": "Bez troficznego wpływu nerwu ruchowego receptory nikotynowe przestają się skupiać w płytce i pojawiają się w całej sarkolemie. Mięsień staje się nadwrażliwy na acetylocholinę, co sprzyja spontanicznym skurczom włókienkowym."
+   },
+   {
+    "id": "d",
+    "text": "relokację kanałów Na+ ze złącza nerwowo-mięśniowego na całą błonę miocytu",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Obrona: po odnerwieniu w całej sarkolemie pojawiają się kanały Na+ oporne na tetrodotoksynę (izoforma płodowa Nav1.5), co obok rozproszenia receptorów acetylocholiny zwiększa pobudliwość i sprzyja fibrylacjom. Według aktualnej fizjologii nie jest to jednak przeniesienie kanałów ze złącza, tylko synteza innej izoformy w całej błonie, a zagęszczenie kanałów Nav1.4 przy płytce stopniowo zanika."
+   },
+   {
+    "id": "e",
+    "text": "całkowity zanik aktywności skurczowej",
+    "is_true": false,
+    "explanation": "Odnerwiony mięsień nie wykonuje skurczów zależnych od woli, ale pojawiają się w nim spontaniczne skurcze włókienkowe pojedynczych miocytów, a później większych grup włókien. Prawidłowo: odnerwienie znosi skurcze wywoływane przez nerw, ale wywołuje spontaniczne fibrylacje."
+   }
+  ],
+  "correct_option_id": "b,c,d",
+  "explanation": "**Zasada:** Odnerwienie znosi troficzny wpływ nerwu: receptory acetylocholiny rozprzestrzeniają się na całą sarkolemę, pojawiają się fibrylacje, a potem zanik mięśnia i zastąpienie go tkanką tłuszczową i łączną.\n\nPo przecięciu nerwu ruchowego złącza degenerują, a mięsień staje się nadwrażliwy na acetylocholinę, bo receptory nikotynowe pojawiają się poza płytką. Skutkiem są niewidoczne skurcze włókienkowe pojedynczych miocytów, później spontaniczne skurcze większych grup włókien. Masa mięśnia stopniowo maleje, a po ok. roku od początku zaniku włókna zastępuje tkanka tłuszczowa i łączna.\n\n> **Co łatwo pomylić:** Odnerwiony mięsień nie jest elektrycznie martwy: wykazuje spontaniczne fibrylacje.\n\n> **Uwaga do klucza:** Na zajęciach zdanie o relokacji kanałów Na+ uznaje się za prawdziwe, a o atrofii po 1–2 miesiącach za fałszywe; według aktualnej fizjologii kanały Na+ w sarkolemie to nowo syntetyzowana izoforma, a nie przeniesione kanały złącza, a zanik włókien widać już w pierwszych tygodniach.",
+  "concept": "phys-lek-odnerwienie-miesnia",
+  "dispute": [
+   "a",
+   "d"
+  ],
+  "text_fixes": [
+   "zdanie o atrofii: „1-2 miesiącach” → „1–2 miesiącach” (półpauza w zakresie)",
+   "zdanie o kanałach Na+: „relokację receptorów kanałów Na+” → „relokację kanałów Na+” (zbędne słowo „receptorów”)"
+  ],
+  "m1": {
+   "text": "Odnerwienie mięśnia szkieletowego powoduje:",
+   "options": [
+    {
+     "id": "a",
+     "text": "całkowite zniesienie wszelkiej aktywności skurczowej włókien"
+    },
+    {
+     "id": "b",
+     "text": "zmniejszenie wrażliwości mięśnia na acetylocholinę"
+    },
+    {
+     "id": "c",
+     "text": "rozprzestrzenienie receptorów acetylocholiny ze złącza nerwowo-mięśniowego na całą błonę miocytu"
+    },
+    {
+     "id": "d",
+     "text": "zastąpienie włókien mięśniowych tkanką łączną już w ciągu kilku dni"
+    },
+    {
+     "id": "e",
+     "text": "zagęszczenie receptorów acetylocholiny wyłącznie w obrębie dawnej płytki motorycznej"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Po odnerwieniu receptory acetylocholiny pojawiają się w całej sarkolemie, więc mięsień staje się nadwrażliwy na acetylocholinę.",
+    "correctReason": "Nerw ruchowy działa na mięsień **troficznie** i utrzymuje skupienie receptorów nikotynowych w płytce. Po jego przecięciu złącza degenerują, a receptory acetylocholiny **pojawiają się w całej sarkolemie**.\n\nMięsień staje się **nadwrażliwy na acetylocholinę**, co sprzyja spontanicznym skurczom włókienkowym pojedynczych miocytów, a później większych grup włókien.",
+    "distractors": {
+     "a": "Odnerwiony mięsień traci skurcze wywoływane przez nerw, ale wykazuje spontaniczne skurcze włókienkowe pojedynczych miocytów, a później większych grup włókien.",
+     "b": "Wrażliwość rośnie, a nie maleje: receptory acetylocholiny rozprzestrzeniają się na całą sarkolemę i mięsień staje się nadwrażliwy.",
+     "d": "Zastąpienie włókien tkanką tłuszczową i łączną to późny skutek, rozwijający się w ciągu wielu miesięcy, zwykle ok. roku po początku zaniku.",
+     "e": "Po odnerwieniu receptory nie skupiają się w płytce, tylko rozprzestrzeniają na całą sarkolemę, bo zanika troficzny wpływ nerwu."
+    },
+    "pivot": {
+     "option": "e",
+     "criterion": "po odnerwieniu receptory nie zagęszczają się w płytce, tylko pojawiają się w całej sarkolemie"
+    },
+    "trap": "Przekonanie, że odnerwiony mięsień jest mniej wrażliwy na acetylocholinę; w rzeczywistości rozproszenie receptorów daje nadwrażliwość."
+   },
+   "concept": "phys-lek-odnerwienie-miesnia"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-174",
+  "text": "Rozkurcz mięśni gładkich:",
+  "options": [
+   {
+    "id": "a",
+    "text": "prowadzi do defosforylacji miozyny z udziałem kinazy łańcuchów lekkich miozyny (MLCK)",
+    "is_true": false,
+    "explanation": "Kinaza łańcuchów lekkich (MLCK) fosforyluje miozynę i wywołuje skurcz; defosforylację, a więc rozkurcz, przeprowadza fosfataza łańcuchów lekkich miozyny (MLCP). Prawidłowo: rozkurcz wynika z defosforylacji miozyny przez MLCP."
+   },
+   {
+    "id": "b",
+    "text": "zaczyna się, gdy stężenie jonów Ca2+ obniży się < 0,1 µmol/l",
+    "is_true": true,
+    "explanation": "Gdy stężenie Ca2+ w cytozolu spada do poziomu spoczynkowego (ok. 0,1 µmol/l), kompleks kalmodulina-Ca2+ się rozpada, MLCK przestaje działać, a MLCP defosforyluje łańcuchy lekkie miozyny i mięsień się rozkurcza."
+   },
+   {
+    "id": "c",
+    "text": "jony Ca2+ są czynnie transportowane do wnętrza siateczki sarkoplazmatycznej na zasadzie antyportu 3Na+/Ca2+",
+    "is_true": false,
+    "explanation": "Do siateczki Ca2+ wpompowuje SERCA, ATP-aza zasilana bezpośrednio ATP. Wymiennik 3Na+/Ca2+ leży w błonie komórkowej i wyprowadza Ca2+ na zewnątrz komórki. Prawidłowo: Ca2+ wraca do siateczki przez SERCA, czyli transportem aktywnym pierwotnym."
+   },
+   {
+    "id": "d",
+    "text": "jony Ca2+ są transportowane aktywnie na zewnątrz komórki przez pompę wapniową Ca2+/ATP",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: w opisie rozkurczu akcent pada na wychwyt Ca2+ do siateczki przez SERCA, a zapis „pompa wapniowa Ca2+/ATP” mógł zostać uznany za nieprecyzyjny. Według aktualnej fizjologii zdanie jest prawdziwe: siateczka mięśnia gładkiego jest słabo rozwinięta, więc dużą część Ca2+ usuwa na zewnątrz komórki błonowa ATP-aza Ca2+ (PMCA) razem z wymiennikiem 3Na+/Ca2+."
+   },
+   {
+    "id": "e",
+    "text": "szybsze usuwanie jonów Ca2+ z cytoplazmy powoduje krótszy czas skurczu komórek",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: czas skurczu mięśnia gładkiego zależy głównie od aktywności MLCP i mechanizmu zatrzasku, w którym mostki utrzymują się mimo spadku Ca2+. Według aktualnej fizjologii szybszy spadek Ca2+ szybciej wyłącza MLCK, więc skraca skurcz; powolne usuwanie Ca2+ jest jednym z powodów, dla których mięsień gładki kurczy się dłużej niż szkieletowy."
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "**Zasada:** Rozkurcz mięśnia gładkiego następuje, gdy Ca2+ w cytozolu spada do poziomu spoczynkowego (ok. 0,1 µmol/l), a MLCP defosforyluje łańcuchy lekkie miozyny.\n\nCa2+ znika z cytoplazmy wolniej niż w mięśniu szkieletowym. SERCA wpompowuje go do słabo rozwiniętej siateczki, a dużą część usuwa błona komórkowa: pompa wapniowa i wymiennik 3Na+/Ca2+. Bez Ca2+ kalmodulina nie aktywuje MLCK, przeważa fosfataza i mostki poprzeczne przestają powstawać.\n\n> **Co łatwo pomylić:** MLCK fosforyluje miozynę i wywołuje skurcz; rozkurcz daje MLCP przez defosforylację.\n\n> **Uwaga do klucza:** Zdania o pompie wapniowej usuwającej Ca2+ na zewnątrz komórki i o krótszym skurczu przy szybszym usuwaniu Ca2+ na zajęciach uznaje się za fałszywe; według aktualnej fizjologii oba są prawdziwe.",
+  "concept": "phys-lek-skurcz-miesnia-gladkiego",
+  "dispute": [
+   "d",
+   "e"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o rozkurczu mięśnia gładkiego jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "wymaga defosforylacji miozyny przez kinazę łańcuchów lekkich miozyny (MLCK)"
+    },
+    {
+     "id": "b",
+     "text": "zaczyna się, gdy Ca2+ odłączy się od troponiny C"
+    },
+    {
+     "id": "c",
+     "text": "Ca2+ wraca do siateczki sarkoplazmatycznej przez wymiennik 3Na+/Ca2+"
+    },
+    {
+     "id": "d",
+     "text": "następuje, gdy stężenie Ca2+ w cytozolu wraca do poziomu spoczynkowego, ok. 0,1 µmol/l"
+    },
+    {
+     "id": "e",
+     "text": "Ca2+ jest usuwany z cytoplazmy szybciej niż w mięśniu szkieletowym"
+    }
+   ],
+   "correct_option_id": "d",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Rozkurcz mięśnia gładkiego następuje, gdy Ca2+ w cytozolu wraca do poziomu spoczynkowego (ok. 0,1 µmol/l), a MLCP defosforyluje miozynę.",
+    "correctReason": "Skurcz mięśnia gładkiego trwa, dopóki kompleks **kalmodulina-Ca2+** aktywuje MLCK. Gdy stężenie Ca2+ w cytozolu spada do **poziomu spoczynkowego (ok. 0,1 µmol/l)**, kompleks się rozpada i MLCK przestaje fosforylować miozynę.\n\nPrzeważa wtedy **fosfataza łańcuchów lekkich miozyny (MLCP)**, która defosforyluje głowy miozyny, mostki poprzeczne przestają powstawać i mięsień się rozkurcza.",
+    "distractors": {
+     "a": "MLCK fosforyluje łańcuchy lekkie i wywołuje skurcz. Defosforylację, która daje rozkurcz, przeprowadza fosfataza łańcuchów lekkich miozyny (MLCP).",
+     "b": "Mięsień gładki nie ma troponiny. Ca2+ wiąże tam kalmodulina, a rozkurcz zależy od spadku Ca2+ i działania MLCP.",
+     "c": "Wymiennik 3Na+/Ca2+ leży w błonie komórkowej i wyprowadza Ca2+ na zewnątrz. Do siateczki Ca2+ wpompowuje SERCA, ATP-aza zasilana bezpośrednio ATP.",
+     "e": "Ca2+ znika z cytoplazmy mięśnia gładkiego wolniej niż w szkieletowym, bo siateczka jest słabo rozwinięta i dużą część Ca2+ musi usunąć błona komórkowa."
+    },
+    "pivot": {
+     "option": "a",
+     "criterion": "MLCK fosforyluje miozynę i daje skurcz; defosforylację w rozkurczu przeprowadza MLCP"
+    },
+    "trap": "Pomylenie kinazy z fosfatazą: obie działają na łańcuchy lekkie miozyny, ale kinaza (MLCK) włącza skurcz, a fosfataza (MLCP) go kończy."
+   },
+   "concept": "phys-lek-skurcz-miesnia-gladkiego"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-175",
+  "text": "Potencjał spoczynkowy kardiomiocytów komorowych:",
+  "options": [
+   {
+    "id": "a",
+    "text": "wynosi ok. –80 mV",
+    "is_true": false,
+    "explanation": "Potencjał spoczynkowy kardiomiocytów komorowych wynosi ok. –90 mV; ok. –80 mV ma kardiomiocyt przedsionkowy. Prawidłowo: potencjał spoczynkowy kardiomiocytów komorowych wynosi ok. –90 mV."
+   },
+   {
+    "id": "b",
+    "text": "jest zbliżony do wartości potencjału równowagi dla jonów K+",
+    "is_true": true,
+    "explanation": "W spoczynku sarkolema przepuszcza K+ ok. 100 razy łatwiej niż Na+, głównie przez kanały odwróconego prostownika (IK1). Dlatego potencjał spoczynkowy komór (ok. –90 mV) leży blisko potencjału równowagi K+ (ok. –95 mV)."
+   },
+   {
+    "id": "c",
+    "text": "hiperkaliemia (K+ powyżej normy 3,5–5 mmol/l) obniża wartość potencjału spoczynkowego",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Chodzi o wartość bezwzględną: wzrost K+ na zewnątrz zmniejsza gradient K+, więc potencjał staje się mniej ujemny, np. z –90 do –80 mV, i jego amplituda maleje. Według aktualnej fizjologii hiperkaliemia depolaryzuje kardiomiocyt: liczbowo potencjał rośnie w stronę zera, więc słowo „obniża” jest poprawne tylko jako zmniejszenie wartości bezwzględnej."
+   },
+   {
+    "id": "d",
+    "text": "hiperkaliemia (K+ powyżej normy 3,5–5 mmol/l) wydłuża czas trwania potencjału czynnościowego",
+    "is_true": false,
+    "explanation": "Hiperkaliemia zwiększa przewodność kanałów K+ (IKr, IK1), więc repolaryzacja przyspiesza i potencjał czynnościowy się skraca; w EKG widać wysokie, spiczaste załamki T. Prawidłowo: hiperkaliemia skraca czas trwania potencjału czynnościowego."
+   },
+   {
+    "id": "e",
+    "text": "hiperkaliemia (K+ powyżej normy 3,5–5 mmol/l) zwiększa prędkość przewodzenia potencjałów czynnościowych",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Obrona: w łagodnej hiperkaliemii błona leży bliżej progu, a większość kanałów Na+ jest jeszcze dostępna, więc przewodzenie może przejściowo nieco przyspieszyć. Według aktualnej fizjologii przy wyraźnej hiperkaliemii dominuje inaktywacja kanałów Na+: faza 0 narasta wolniej i ma mniejszą amplitudę, a przewodzenie zwalnia (wydłużenie PQ, poszerzenie QRS)."
+   }
+  ],
+  "correct_option_id": "b,c,e",
+  "explanation": "**Zasada:** Potencjał spoczynkowy komór (ok. –90 mV) leży blisko potencjału równowagi K+, a hiperkaliemia go depolaryzuje, skraca potencjał czynnościowy i spowalnia przewodzenie.\n\nSarkolema w spoczynku przepuszcza głównie K+, dlatego zmiana K+ na zewnątrz działa wprost na potencjał spoczynkowy. Hiperkaliemia zmniejsza gradient K+, przesuwa potencjał w stronę zera i inaktywuje część kanałów Na+, więc faza 0 zwalnia i maleje. Jednocześnie rośnie przewodność kanałów K+, przez co repolaryzacja przyspiesza.\n\n> **Co łatwo pomylić:** Ok. –90 mV ma kardiomiocyt komorowy, a ok. –80 mV przedsionkowy.\n\n> **Uwaga do klucza:** Na zajęciach hiperkaliemia „obniża” potencjał spoczynkowy (w sensie wartości bezwzględnej) i „zwiększa prędkość przewodzenia”; według aktualnej fizjologii depolaryzuje ona komórkę i spowalnia przewodzenie przez inaktywację kanałów Na+.",
+  "concept": "phys-lek-potencjal-spoczynkowy-kardiomiocytu",
+  "dispute": [
+   "c",
+   "e"
+  ],
+  "text_fixes": [
+   "zdanie o wartości potencjału: „-80 mV” → „–80 mV” (półpauza przy wartości ujemnej)",
+   "zdania o hiperkaliemii: „([K+] > 3,5-5 mmol/l)” → „(K+ powyżej normy 3,5–5 mmol/l)” (zakres normy podany jako próg)"
+  ],
+  "m1": {
+   "text": "Które zdanie o potencjale spoczynkowym kardiomiocytów komorowych i skutkach jego zaburzeń jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "wynosi ok. –70 mV, podobnie jak w neuronie"
+    },
+    {
+     "id": "b",
+     "text": "hiperkaliemia wydłuża czas trwania potencjału czynnościowego"
+    },
+    {
+     "id": "c",
+     "text": "wynika głównie z dużej przepuszczalności sarkolemy dla Na+"
+    },
+    {
+     "id": "d",
+     "text": "hiperkaliemia przyspiesza narastanie fazy 0 potencjału czynnościowego"
+    },
+    {
+     "id": "e",
+     "text": "jest zbliżony do potencjału równowagi dla jonów K+"
+    }
+   ],
+   "correct_option_id": "e",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Potencjał spoczynkowy komór (ok. –90 mV) leży blisko potencjału równowagi K+, bo sarkolema w spoczynku przepuszcza głównie K+.",
+    "correctReason": "W spoczynku sarkolema kardiomiocytu komorowego przepuszcza **K+ ok. 100 razy łatwiej niż Na+**, głównie przez kanały odwróconego prostownika (IK1).\n\nDlatego potencjał spoczynkowy komór (**ok. –90 mV**) leży blisko **potencjału równowagi K+ (ok. –95 mV)**, a zmiany stężenia K+ na zewnątrz przesuwają go wprost.",
+    "distractors": {
+     "a": "Ok. –70 mV ma neuron. Kardiomiocyt komorowy ma ok. –90 mV, przedsionkowy ok. –80 mV.",
+     "b": "Hiperkaliemia zwiększa przewodność kanałów K+, przyspiesza repolaryzację i skraca potencjał czynnościowy; w EKG daje wysokie, spiczaste załamki T.",
+     "c": "Przepuszczalność sarkolemy dla Na+ jest w spoczynku ok. 100 razy mniejsza niż dla K+. Gdyby dominował Na+, potencjał byłby dodatni.",
+     "d": "Depolaryzacja w hiperkaliemii inaktywuje część kanałów Na+, więc faza 0 narasta wolniej i ma mniejszą amplitudę."
+    },
+    "pivot": {
+     "option": "d",
+     "criterion": "depolaryzacja w hiperkaliemii inaktywuje kanały Na+, więc faza 0 zwalnia, a nie przyspiesza"
+    },
+    "trap": "Rozumowanie, że hiperkaliemia przybliża błonę do progu, więc wszystko przyspiesza; inaktywacja kanałów Na+ spowalnia fazę 0 i przewodzenie."
+   },
+   "concept": "phys-lek-potencjal-spoczynkowy-kardiomiocytu"
+  }
+ }
+]

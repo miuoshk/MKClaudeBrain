@@ -1,0 +1,870 @@
+[
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-146",
+  "text": "Depolaryzacja błony komórkowej neuronu:",
+  "options": [
+   {
+    "id": "a",
+    "text": "może być stopniowana, gdy zależy od liczby otwartych kanałów jonowych",
+    "is_true": true,
+    "explanation": "Potencjał miejscowy (np. EPSP) ma amplitudę stopniowaną: im więcej kanałów bramkowanych przekaźnikiem otworzy się jednocześnie, tym więcej Na+ wnika i tym większa depolaryzacja."
+   },
+   {
+    "id": "b",
+    "text": "w synapsach ośrodkowego układu nerwowego może mieć charakter stopniowany",
+    "is_true": true,
+    "explanation": "EPSP w synapsach OUN zależy od liczby pobudzonych synaps i ilości przekaźnika, więc jest stopniowany i podlega sumowaniu przestrzennemu oraz czasowemu."
+   },
+   {
+    "id": "c",
+    "text": "może powstawać według zasady wszystko albo nic",
+    "is_true": true,
+    "explanation": "Potencjał czynnościowy rusza dopiero po przekroczeniu progu (ok. –55 mV we wzgórku aksonowym) i wtedy zawsze ma tę samą amplitudę, niezależnie od siły bodźca."
+   },
+   {
+    "id": "d",
+    "text": "może mieć wartość stałą, niepodlegającą stopniowaniu",
+    "is_true": true,
+    "explanation": "Tak zachowuje się iglica: lawinowe otwarcie kanałów Na+ na zasadzie dodatniego sprzężenia zwrotnego daje stałą amplitudę ok. 100 mV ponad spoczynek, bez stopniowania."
+   },
+   {
+    "id": "e",
+    "text": "gdy ma wartość stałą, jest potencjałem czynnościowym",
+    "is_true": true,
+    "explanation": "Stała, niestopniowana amplituda to cecha odróżniająca potencjał czynnościowy od potencjału miejscowego, którego wielkość zależy od siły bodźca."
+   }
+  ],
+  "correct_option_id": "a,b,c,d,e",
+  "explanation": "**Zasada:** Depolaryzacja neuronu ma dwie formy: stopniowany potencjał miejscowy i potencjał czynnościowy o stałej amplitudzie według zasady wszystko albo nic.\n\nPotencjał miejscowy (EPSP) powstaje przez kanały bramkowane przekaźnikiem, jego amplituda zależy od liczby otwartych kanałów, sumuje się i szerzy biernie z osłabieniem. Potencjał czynnościowy powstaje we wzgórku aksonowym po osiągnięciu progu, przez kanały bramkowane napięciem, ma stałą amplitudę i przewodzi się bez osłabienia.\n\n> **Co łatwo pomylić:** Zasada wszystko albo nic dotyczy tylko potencjału czynnościowego, a EPSP jest stopniowany i może się sumować.",
+  "concept": "phys-lek-depolaryzacja-i-hiperpolaryzacja",
+  "dispute": [],
+  "text_fixes": [
+   "„wg zasady” → „według zasady”"
+  ],
+  "m1": {
+   "text": "Które zdanie o depolaryzacji błony neuronu jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "potencjał czynnościowy ma stałą amplitudę i powstaje według zasady wszystko albo nic"
+    },
+    {
+     "id": "b",
+     "text": "EPSP powstaje według zasady wszystko albo nic, a jego amplituda nie zależy od liczby otwartych kanałów"
+    },
+    {
+     "id": "c",
+     "text": "amplituda potencjału czynnościowego rośnie wraz z siłą bodźca nadprogowego"
+    },
+    {
+     "id": "d",
+     "text": "potencjał miejscowy szerzy się aktywnie, bez osłabienia, aż do zakończeń aksonu"
+    },
+    {
+     "id": "e",
+     "text": "potencjały czynnościowe sumują się przestrzennie i czasowo, podobnie jak EPSP"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Potencjał czynnościowy ma stałą amplitudę (wszystko albo nic), a potencjał miejscowy jest stopniowany i sumuje się.",
+    "correctReason": "Po przekroczeniu progu (ok. –55 mV we wzgórku aksonowym) kanały Na+ otwierają się lawinowo na zasadzie dodatniego sprzężenia zwrotnego, więc iglica ma **zawsze tę samą amplitudę**, niezależnie od siły bodźca: to **zasada wszystko albo nic**.\n\nPotencjał miejscowy (EPSP) jest jego przeciwieństwem: stopniowany, sumujący się i szerzący się biernie z osłabieniem.",
+    "distractors": {
+     "b": "EPSP jest stopniowany: jego amplituda zależy od liczby jednocześnie otwartych kanałów bramkowanych przekaźnikiem, a więc od liczby synaps i ilości przekaźnika.",
+     "c": "Bodziec silniejszy od progowego nie powiększa iglicy; siłę bodźca neuron koduje częstotliwością potencjałów czynnościowych, a nie ich amplitudą.",
+     "d": "Potencjał miejscowy szerzy się biernie, elektrotonicznie i słabnie z odległością; bez osłabienia przewodzi się dopiero potencjał czynnościowy.",
+     "e": "Sumowanie przestrzenne i czasowe dotyczy potencjałów miejscowych; potencjały czynnościowe się nie sumują, bo kolejną iglicę blokuje refrakcja."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "Siła bodźca nadprogowego zmienia częstotliwość iglic, a nie ich amplitudę."
+    },
+    "trap": "Zasada wszystko albo nic nie oznacza, że każda depolaryzacja neuronu jest stała; dotyczy tylko iglicy, a EPSP jest stopniowany."
+   },
+   "concept": "phys-lek-potencjal-czynnosciowy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-147",
+  "text": "Wysokonapięciowe kanały wapniowe typu L:",
+  "options": [
+   {
+    "id": "a",
+    "text": "znajdują się w błonie ciała neuronu i proksymalnej części dendrytów",
+    "is_true": true,
+    "explanation": "Kanały L leżą w ciele neuronu i proksymalnych dendrytach, a także w mięśniach; w kolbkach synaptycznych dominują kanały P/Q i N."
+   },
+   {
+    "id": "b",
+    "text": "biorą udział w regulacji skurczu mięśni szkieletowych i serca",
+    "is_true": true,
+    "explanation": "W mięśniu szkieletowym kanał L kanalika T (receptor dihydropirydynowy) jest czujnikiem napięcia otwierającym receptor rianodynowy siateczki, a w sercu napływ Ca2+ przez kanały L tworzy plateau i wyzwala uwalnianie Ca2+ z siateczki."
+   },
+   {
+    "id": "c",
+    "text": "otwierają się po 500 ms",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Liczba 500 ms charakteryzuje kanały L jako długo działające, wolno inaktywujące się, i zdanie najpewniej skrótowo opisuje ich czas pracy. Według aktualnej fizjologii kanały L otwierają się szybko, gdy depolaryzacja sięga ok. –20 mV, a dopiero po ok. 500 ms ulegają inaktywacji; 500 ms to czas otwarcia, a nie opóźnienie otwarcia."
+   },
+   {
+    "id": "d",
+    "text": "ulegają inaktywacji, gdy potencjał błonowy wynosi –20 mV",
+    "is_true": false,
+    "explanation": "Ok. –20 mV to próg otwarcia kanałów L przy silnej depolaryzacji, a nie potencjał ich inaktywacji; inaktywują się powoli, po ok. 500 ms. Prawidłowo: otwierają się, gdy potencjał błonowy osiąga ok. –20 mV."
+   },
+   {
+    "id": "e",
+    "text": "umożliwiają sumowanie pobudzeniowych potencjałów drzewa dendrytycznego",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Kanały L w proksymalnych dendrytach i ciele neuronu wpuszczają Ca2+ przy silnej depolaryzacji i wzmacniają zsumowane EPSP w drodze do wzgórka aksonowego. W ujęciu fizjologicznym samo sumowanie EPSP (przestrzenne i czasowe) jest bierne i nie wymaga kanałów L; mogą je najwyżej wzmacniać, a ich główną rolą jest sprzęganie aktywności z ekspresją genów."
+   }
+  ],
+  "correct_option_id": "a,b,c,e",
+  "explanation": "**Zasada:** Kanały L to wysokonapięciowe kanały Ca2+ otwierane silną depolaryzacją (ok. –20 mV) i wolno inaktywowane (ok. 500 ms), obecne w ciele neuronu, proksymalnych dendrytach i mięśniach.\n\nW neuronie kanały L sterują ekspresją genów i syntezą białek, a w mięśniach uczestniczą w sprzężeniu elektromechanicznym: w szkieletowym jako czujnik napięcia kanalika T, w sercu jako źródło Ca2+ plateau. Uwalnianie przekaźnika należy do kanałów P/Q i N, a rytm rozrusznikowy neuronów do kanałów T.\n\n> **Co łatwo pomylić:** –20 mV to próg otwarcia kanałów L, a 500 ms to czas do ich inaktywacji, nie odwrotnie.\n\n> **Uwaga do klucza:** Na zajęciach przyjmuje się, że kanały L „otwierają się po 500 ms” i umożliwiają sumowanie potencjałów dendrytów. Według aktualnej fizjologii otwierają się szybko przy ok. –20 mV, a inaktywują po ok. 500 ms; sumowanie EPSP jest bierne, kanały L mogą je jedynie wzmacniać.",
+  "concept": "phys-lek-kanaly-wapniowe",
+  "dispute": [
+   "c",
+   "e"
+  ],
+  "text_fixes": [
+   "„-20 mV” → „–20 mV” (półpauza)"
+  ],
+  "m1": {
+   "text": "Wysokonapięciowe kanały wapniowe typu L:",
+   "options": [
+    {
+     "id": "a",
+     "text": "otwierają się już przy depolaryzacji o kilka mV ponad potencjał spoczynkowy"
+    },
+    {
+     "id": "b",
+     "text": "występują w błonie ciała neuronu i proksymalnych dendrytów oraz w mięśniach"
+    },
+    {
+     "id": "c",
+     "text": "ulegają inaktywacji w ciągu 1–2 ms od otwarcia"
+    },
+    {
+     "id": "d",
+     "text": "skupiają się w strefie aktywnej kolbki i bezpośrednio wyzwalają uwalnianie przekaźnika"
+    },
+    {
+     "id": "e",
+     "text": "odpowiadają za rytm rozrusznikowy neuronów wzgórza w czasie snu NREM"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Kanały L leżą w ciele neuronu, proksymalnych dendrytach i mięśniach; otwiera je silna depolaryzacja, a inaktywują się wolno.",
+    "correctReason": "Kanały L są **wysokonapięciowe**: otwiera je silna depolaryzacja, ok. –20 mV, a inaktywują się dopiero po ok. 500 ms. Występują w **ciele neuronu i proksymalnych dendrytach**, gdzie sterują ekspresją genów, oraz w mięśniach szkieletowych, sercu i mięśniach gładkich.\n\nUwalnianie przekaźnika w kolbkach należy do kanałów P/Q i N, a rytm rozrusznikowy wzgórza do niskonapięciowych kanałów T.",
+    "distractors": {
+     "a": "Otwarcie przy depolaryzacji o kilka mV cechuje niskonapięciowe kanały T; kanały L wymagają silnej depolaryzacji, do ok. –20 mV.",
+     "c": "Szybka inaktywacja w ciągu milisekund to cecha kanałów Nav1.1; kanały L inaktywują się powoli, po ok. 500 ms, co umożliwia np. plateau w sercu.",
+     "d": "W strefie aktywnej kolbki uwalnianie przekaźnika wyzwalają kanały P/Q i N; kanały L leżą głównie w ciele neuronu i proksymalnych dendrytach.",
+     "e": "Rytm rozrusznikowy wzgórza w śnie NREM i wyładowania z odrzutu tworzą niskonapięciowe kanały T, a nie kanały L."
+    },
+    "pivot": {
+     "option": "d",
+     "criterion": "Uwalnianie przekaźnika w kolbce to kanały P/Q i N, kanały L leżą w ciele neuronu i dendrytach."
+    },
+    "trap": "Wysokonapięciowe są nie tylko kanały L, ale też P/Q, N i R; od kanałów presynaptycznych odróżnia je miejsce występowania i rola."
+   },
+   "concept": "phys-lek-kanaly-wapniowe"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-148",
+  "text": "W błonie postsynaptycznej mogą znajdować się:",
+  "options": [
+   {
+    "id": "a",
+    "text": "zagęszczenie postsynaptyczne",
+    "is_true": true,
+    "explanation": "Zagęszczenie postsynaptyczne to białkowe rusztowanie pod błoną postsynaptyczną, w którym skupione są receptory jonotropowe i białka sygnałowe."
+   },
+   {
+    "id": "b",
+    "text": "strefa aktywna",
+    "is_true": false,
+    "explanation": "Strefa aktywna to miejsce błony presynaptycznej, w którym skupiają się kanały Ca2+ P/Q i N i zachodzi egzocytoza pęcherzyków. Prawidłowo: strefa aktywna leży w błonie presynaptycznej."
+   },
+   {
+    "id": "c",
+    "text": "receptory jonotropowe",
+    "is_true": true,
+    "explanation": "Receptory jonotropowe (np. AMPA, NMDA, nikotynowe, GABAA) są jednocześnie kanałami i po związaniu przekaźnika dają EPSP albo IPSP w błonie postsynaptycznej."
+   },
+   {
+    "id": "d",
+    "text": "receptory metabotropowe",
+    "is_true": true,
+    "explanation": "Receptory metabotropowe sprzężone z białkiem G (np. muskarynowe, GABAB, adrenergiczne) występują w błonie postsynaptycznej i działają przez przekaźniki wtórne."
+   },
+   {
+    "id": "e",
+    "text": "ligandy receptorów",
+    "is_true": false,
+    "explanation": "Ligandy, czyli przekaźniki, są magazynowane w pęcherzykach kolbki i uwalniane do szczeliny; błona postsynaptyczna zawiera ich receptory, a nie same ligandy. Wyjątek stanowią przekaźniki wsteczne, np. endokannabinoidy, które powstają w błonie postsynaptycznej i działają na receptory CB1 zakończenia presynaptycznego. Prawidłowo: ligandy działają na receptory błony postsynaptycznej ze szczeliny."
+   }
+  ],
+  "correct_option_id": "a,c,d",
+  "explanation": "**Zasada:** Błona postsynaptyczna to strona odbiorcza synapsy: zagęszczenie postsynaptyczne z receptorami jonotropowymi i metabotropowymi.\n\nPo stronie presynaptycznej leżą pęcherzyki z przekaźnikiem, strefa aktywna z kanałami Ca2+ P/Q i N oraz białka SNARE cumujące pęcherzyki. Przekaźnik przechodzi przez szczelinę i wiąże się z receptorami błony postsynaptycznej: jonotropowymi (szybki EPSP lub IPSP) albo metabotropowymi (wolniejszy efekt przez białko G).\n\n> **Co łatwo pomylić:** Strefa aktywna i zagęszczenie postsynaptyczne leżą naprzeciw siebie, ale strefa aktywna należy do błony presynaptycznej.",
+  "concept": "phys-lek-synapsa-chemiczna",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "W błonie postsynaptycznej synapsy chemicznej znajduje się:",
+   "options": [
+    {
+     "id": "a",
+     "text": "strefa aktywna ze skupiskiem kanałów Ca2+ typu P/Q i N"
+    },
+    {
+     "id": "b",
+     "text": "kompleks t-SNARE (syntaksyna i SNAP-25) cumujący pęcherzyki"
+    },
+    {
+     "id": "c",
+     "text": "zagęszczenie postsynaptyczne z receptorami jonotropowymi"
+    },
+    {
+     "id": "d",
+     "text": "synapsyna wiążąca pęcherzyki zapasowe z aktyną"
+    },
+    {
+     "id": "e",
+     "text": "zapas małych pęcherzyków z acetylocholiną lub glutaminianem"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Błona postsynaptyczna zawiera zagęszczenie postsynaptyczne z receptorami jonotropowymi i metabotropowymi.",
+    "correctReason": "**Zagęszczenie postsynaptyczne** to białkowe rusztowanie pod błoną postsynaptyczną, które skupia **receptory jonotropowe** (np. AMPA, NMDA, nikotynowe) naprzeciw miejsca uwalniania przekaźnika. Obok nich w błonie postsynaptycznej leżą receptory metabotropowe.\n\nWszystkie pozostałe struktury należą do kolbki presynaptycznej: biorą udział w magazynowaniu i uwalnianiu przekaźnika.",
+    "distractors": {
+     "a": "Strefa aktywna z kanałami Ca2+ P/Q i N leży w błonie presynaptycznej; napływ Ca2+ w tym miejscu wyzwala egzocytozę pęcherzyków.",
+     "b": "Syntaksyna i SNAP-25 to t-SNARE błony presynaptycznej, które razem z synaptobrewiną pęcherzyka umożliwiają fuzję i uwolnienie przekaźnika.",
+     "d": "Synapsyna działa w kolbce presynaptycznej: trzyma pęcherzyki zapasowe przy aktynie, a po fosforylacji przez kinazę CaMKII je uwalnia.",
+     "e": "Pęcherzyki z przekaźnikiem są magazynowane w kolbce presynaptycznej; błona postsynaptyczna zawiera receptory dla tych przekaźników."
+    },
+    "pivot": {
+     "option": "a",
+     "criterion": "Strefa aktywna leży naprzeciw zagęszczenia, ale po stronie presynaptycznej."
+    },
+    "trap": "Strefa aktywna i zagęszczenie postsynaptyczne leżą dokładnie naprzeciw siebie, więc łatwo je przypisać do tej samej błony."
+   },
+   "concept": "phys-lek-synapsa-chemiczna"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-149",
+  "text": "Potencjał czynnościowy w neuronie:",
+  "options": [
+   {
+    "id": "a",
+    "text": "powstaje według zasady wszystko albo nic",
+    "is_true": true,
+    "explanation": "Po przekroczeniu progu (ok. –55 mV) kanały Na+ otwierają się lawinowo i iglica zawsze ma tę samą amplitudę; bodziec podprogowy daje tylko potencjał miejscowy."
+   },
+   {
+    "id": "b",
+    "text": "jego amplituda jest stopniowana",
+    "is_true": false,
+    "explanation": "Stopniowana amplituda to cecha potencjałów miejscowych (EPSP); amplituda iglicy nie zależy od siły bodźca. Prawidłowo: amplituda potencjału czynnościowego jest stała."
+   },
+   {
+    "id": "c",
+    "text": "osiąga dodatnią wartość potencjału błonowego, ok. 40 mV",
+    "is_true": true,
+    "explanation": "Szczyt iglicy wynosi ok. +30 do +40 mV, czyli ok. 100 mV ponad potencjał spoczynkowy; napływ Na+ zbliża potencjał do potencjału równowagi dla Na+."
+   },
+   {
+    "id": "d",
+    "text": "utrzymuje się długo",
+    "is_true": false,
+    "explanation": "Potencjał czynnościowy neuronu trwa ok. 1 ms dzięki szybkiej inaktywacji kanałów Na+ i repolaryzacji przez K+; długo, 250–300 ms, trwa potencjał kardiomiocytu. Prawidłowo: trwa krótko, ok. 1 ms."
+   },
+   {
+    "id": "e",
+    "text": "gdy potencjał osiągnie szczyt, kanały sodowe ulegają zamknięciu (deaktywacji)",
+    "is_true": false,
+    "explanation": "Na szczycie iglicy kanały Na+ ulegają inaktywacji (por zatyka kula inaktywująca), a deaktywacja i deinaktywacja następują dopiero w czasie repolaryzacji. Prawidłowo: na szczycie kanały sodowe ulegają inaktywacji."
+   }
+  ],
+  "correct_option_id": "a,c",
+  "explanation": "**Zasada:** Potencjał czynnościowy neuronu to krótka (ok. 1 ms) iglica o stałej amplitudzie, ze szczytem ok. +30 do +40 mV, kończona inaktywacją kanałów Na+.\n\nPo osiągnięciu progu kanały Nav1.1 otwierają się lawinowo, napływ Na+ podnosi potencjał do szczytu, a wtedy kanały Na+ się inaktywują. Wypływ K+ przez opóźnione prostowniki repolaryzuje błonę, a kanały Na+ przechodzą deaktywację i deinaktywację dopiero przy powrocie potencjału.\n\n> **Co łatwo pomylić:** Inaktywacja (zatkanie poru kulą) to coś innego niż deaktywacja (zamknięcie bramki aktywacji); na szczycie iglicy zachodzi inaktywacja.",
+  "concept": "phys-lek-potencjal-czynnosciowy",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o potencjale czynnościowym neuronu jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "jego amplituda rośnie proporcjonalnie do siły bodźca"
+    },
+    {
+     "id": "b",
+     "text": "trwa ok. 250–300 ms dzięki fazie plateau"
+    },
+    {
+     "id": "c",
+     "text": "repolaryzację wywołuje napływ Cl– do komórki"
+    },
+    {
+     "id": "d",
+     "text": "jego szczyt osiąga dodatnią wartość, ok. +30 do +40 mV"
+    },
+    {
+     "id": "e",
+     "text": "na szczycie kanały Na+ ulegają deaktywacji, a inaktywacja zachodzi dopiero w spoczynku"
+    }
+   ],
+   "correct_option_id": "d",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Iglica neuronu trwa ok. 1 ms, ma stałą amplitudę i szczyt ok. +30 do +40 mV, ok. 100 mV ponad spoczynek.",
+    "correctReason": "Lawinowy napływ Na+ przez kanały Nav1.1 przesuwa potencjał z ok. –55 mV aż do **ok. +30 do +40 mV**, czyli ok. 100 mV ponad potencjał spoczynkowy. Wtedy kanały Na+ ulegają **inaktywacji**, a wypływ K+ przez opóźnione prostowniki repolaryzuje błonę.\n\nCała iglica w neuronie trwa ok. 1 ms i ma stałą amplitudę według zasady wszystko albo nic.",
+    "distractors": {
+     "a": "Amplituda iglicy jest stała (wszystko albo nic); siła bodźca zmienia częstotliwość potencjałów, a stopniowane są tylko potencjały miejscowe.",
+     "b": "Plateau i czas 250–300 ms to cechy kardiomiocytu komorowego; potencjał czynnościowy neuronu trwa ok. 1 ms.",
+     "c": "Repolaryzację neuronu wywołuje wypływ K+ przez opóźnione prostowniki (KDR); napływ Cl– daje hiperpolaryzację w synapsach hamujących.",
+     "e": "Na szczycie kanały Na+ ulegają inaktywacji, a deaktywacja i deinaktywacja zachodzą w czasie repolaryzacji, po czym kanał znów może się otworzyć."
+    },
+    "pivot": {
+     "option": "e",
+     "criterion": "Na szczycie zachodzi inaktywacja kanałów Na+, a nie deaktywacja."
+    },
+    "trap": "Zamknięcie kanału na szczycie iglicy to inaktywacja (kula inaktywująca), a nie deaktywacja; mylenie tych pojęć to klasyczna pułapka."
+   },
+   "concept": "phys-lek-potencjal-czynnosciowy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-150",
+  "text": "Włókna przewodzące nieprecyzyjne czucie dotyku to włókna:",
+  "options": [
+   {
+    "id": "a",
+    "text": "typu B",
+    "is_true": false,
+    "explanation": "Włókna B to cienko zmielinizowane włókna autonomiczne przedzwojowe, nie przewodzą czucia dotyku. Prawidłowo: nieprecyzyjny dotyk przewodzą włókna C (IV)."
+   },
+   {
+    "id": "b",
+    "text": "typu A beta",
+    "is_true": false,
+    "explanation": "Włókna Aβ (grupa II) przewodzą precyzyjny dotyk i czucie głębokie. Prawidłowo: nieprecyzyjny dotyk przewodzą włókna C (IV)."
+   },
+   {
+    "id": "c",
+    "text": "typu III",
+    "is_true": false,
+    "explanation": "Grupa III według Lloyda odpowiada włóknom Aδ, które przewodzą ból szybki i zimno. Prawidłowo: nieprecyzyjny dotyk przewodzą włókna grupy IV."
+   },
+   {
+    "id": "d",
+    "text": "typu IV",
+    "is_true": true,
+    "explanation": "Grupa IV według Lloyda to bezmielinowe włókna C, które przewodzą ból wolny, ciepło i nieprecyzyjny dotyk."
+   },
+   {
+    "id": "e",
+    "text": "typu C",
+    "is_true": true,
+    "explanation": "Włókna C (bezmielinowe, poniżej 1,5 µm, 0,5–2 m/s) przewodzą ból wolny, ciepło, nieprecyzyjny dotyk i tworzą włókna autonomiczne zazwojowe."
+   }
+  ],
+  "correct_option_id": "d,e",
+  "explanation": "**Zasada:** Nieprecyzyjny dotyk przewodzą bezmielinowe włókna C, które w klasyfikacji Lloyda odpowiadają grupie IV.\n\nW klasyfikacji Erlangera-Gassera precyzyjny dotyk przewodzą włókna Aβ (grupa II), ból szybki i zimno Aδ (grupa III), a ból wolny, ciepło i nieprecyzyjny dotyk włókna C (grupa IV). Włókna B to autonomiczne przedzwojowe, bez funkcji czuciowej.\n\n> **Co łatwo pomylić:** Grupa III to Aδ, a nie C; włóknom C odpowiada grupa IV.",
+  "concept": "phys-lek-klasyfikacja-wlokien-nerwowych",
+  "dispute": [],
+  "text_fixes": [
+   "„Typu A beta” → „typu A beta” (mała litera, jak w pozostałych zdaniach)"
+  ],
+  "m1": {
+   "text": "Nieprecyzyjne czucie dotyku przewodzą włókna:",
+   "options": [
+    {
+     "id": "a",
+     "text": "typu Aα"
+    },
+    {
+     "id": "b",
+     "text": "typu Aβ"
+    },
+    {
+     "id": "c",
+     "text": "typu Aγ"
+    },
+    {
+     "id": "d",
+     "text": "typu B"
+    },
+    {
+     "id": "e",
+     "text": "typu C"
+    }
+   ],
+   "correct_option_id": "e",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Nieprecyzyjny dotyk przewodzą bezmielinowe włókna C (grupa IV), a precyzyjny dotyk mielinowe włókna Aβ (grupa II).",
+    "correctReason": "Włókna **C** są bezmielinowe, mają średnicę poniżej 1,5 µm i przewodzą najwolniej, 0,5–2 m/s. Przewodzą **ból wolny, ciepło i nieprecyzyjny dotyk** oraz tworzą włókna autonomiczne zazwojowe. W klasyfikacji Lloyda odpowiada im grupa IV.",
+    "distractors": {
+     "a": "Włókna Aα (Ia, Ib) to najgrubsze włókna ruchowe oraz aferentne z wrzecion mięśniowych i narządów ścięgnistych, nie włókna dotyku.",
+     "b": "Włókna Aβ (grupa II) przewodzą precyzyjny dotyk i czucie głębokie; nieprecyzyjny dotyk należy do włókien C.",
+     "c": "Włókna Aγ to włókna ruchowe unerwiające włókna intrafuzalne wrzecion mięśniowych, bez funkcji czuciowej.",
+     "d": "Włókna B to cienko zmielinizowane włókna autonomiczne przedzwojowe; nie przewodzą czucia dotyku."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "Aβ przewodzą dotyk precyzyjny, włókna C nieprecyzyjny."
+    },
+    "trap": "Słowo „dotyk” kieruje odruchowo ku włóknom Aβ, ale one przewodzą dotyk precyzyjny; dotyk nieprecyzyjny biegnie włóknami C."
+   },
+   "concept": "phys-lek-klasyfikacja-wlokien-nerwowych"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-151",
+  "text": "Receptory adrenergiczne:",
+  "options": [
+   {
+    "id": "a",
+    "text": "alfa 1 i alfa 2 to receptory pobudzające OUN",
+    "is_true": false,
+    "explanation": "W OUN występują oba podtypy α, ale tylko α1 pobudza komórkę; α2 działa przez białko Gi i hamuje. Prawidłowo: α1 pobudzają, α2 hamują."
+   },
+   {
+    "id": "b",
+    "text": "beta 2 to receptory hamujące",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. W podziale opartym na mechanizmie wszystkie receptory β działają przez białko Gs i wzrost cAMP, więc zalicza się je do pobudzających, a hamujący jest α2 (Gi). W ujęciu czynnościowym β2 bywa jednak nazywany receptorem hamującym, bo w mięśniach gładkich wywołuje rozkurcz (oskrzela, naczynia, macica)."
+   },
+   {
+    "id": "c",
+    "text": "beta 1 i 3 to receptory pobudzające",
+    "is_true": true,
+    "explanation": "Receptory β1 (serce) i β3 (brunatna tkanka tłuszczowa) są sprzężone z białkiem Gs i pobudzają komórkę przez wzrost cAMP."
+   },
+   {
+    "id": "d",
+    "text": "autoreceptory alfa 2 w kontakcie z noradrenaliną hamują jej uwalnianie",
+    "is_true": true,
+    "explanation": "Presynaptyczne receptory α2 działają jak hamulec: noradrenalina w szczelinie pobudza je i zmniejsza uwalnianie własnych dalszych porcji (ujemne sprzężenie zwrotne)."
+   },
+   {
+    "id": "e",
+    "text": "autoreceptory beta w kontakcie z noradrenaliną nasilają jej uwalnianie",
+    "is_true": true,
+    "explanation": "Presynaptyczne receptory β, w przeciwieństwie do α2, nasilają uwalnianie noradrenaliny (dodatnie sprzężenie zwrotne)."
+   }
+  ],
+  "correct_option_id": "c,d,e",
+  "explanation": "**Zasada:** Receptory adrenergiczne są metabotropowe: α1 i wszystkie β pobudzają komórkę, α2 hamuje; presynaptyczne α2 hamują, a presynaptyczne β nasilają uwalnianie noradrenaliny.\n\nβ1 leżą w sercu, β2 w płucach, β3 w brunatnej tkance tłuszczowej; w OUN są oba podtypy α oraz β1 i β2. Autoreceptory α2 tworzą ujemne sprzężenie zwrotne i ograniczają uwalnianie noradrenaliny, presynaptyczne β działają odwrotnie.\n\n> **Co łatwo pomylić:** W podziale według białka G hamujący jest receptor α2 (Gi), a nie β2 (Gs).\n\n> **Uwaga do klucza:** Zdanie, że β2 to receptory hamujące, na zajęciach uznaje się za fałszywe, bo wszystkie β działają przez Gs i cAMP. W ujęciu czynnościowym β2 bywa jednak nazywany hamującym, bo rozkurcza mięśnie gładkie oskrzeli, naczyń i macicy.",
+  "concept": "phys-lek-katecholaminy",
+  "dispute": [
+   "b"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o receptorach adrenergicznych jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "presynaptyczne autoreceptory α2 pobudzone przez noradrenalinę hamują jej dalsze uwalnianie"
+    },
+    {
+     "id": "b",
+     "text": "presynaptyczne autoreceptory α2 nasilają uwalnianie noradrenaliny"
+    },
+    {
+     "id": "c",
+     "text": "receptory adrenergiczne są jonotropowe i przepuszczają Na+"
+    },
+    {
+     "id": "d",
+     "text": "receptory α1 hamują komórkę, a α2 ją pobudzają"
+    },
+    {
+     "id": "e",
+     "text": "receptory β3 występują głównie w mięśniu sercowym"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Autoreceptory α2 hamują uwalnianie noradrenaliny, a presynaptyczne β je nasilają; α1 i β pobudzają, α2 hamuje.",
+    "correctReason": "Noradrenalina uwolniona do szczeliny pobudza **presynaptyczne receptory α2**, które przez białko Gi **hamują dalsze uwalnianie** przekaźnika. To ujemne sprzężenie zwrotne ogranicza sygnał.\n\nPresynaptyczne receptory β działają przeciwnie i nasilają uwalnianie noradrenaliny. Postsynaptycznie α1 i β pobudzają komórkę, a α2 ją hamuje.",
+    "distractors": {
+     "b": "Autoreceptory α2 hamują uwalnianie noradrenaliny; nasilają je presynaptyczne receptory β.",
+     "c": "Wszystkie receptory adrenergiczne są metabotropowe, sprzężone z białkami G; nie są kanałami jonowymi.",
+     "d": "Jest odwrotnie: α1 pobudzają komórkę (Gq), a α2 hamują (Gi).",
+     "e": "Receptory β3 występują w brunatnej tkance tłuszczowej i uczestniczą w wytwarzaniu ciepła; w sercu dominują β1."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "α2 presynaptyczne hamują uwalnianie noradrenaliny, nasilają je presynaptyczne β."
+    },
+    "trap": "Autoreceptory α2 i presynaptyczne β mają przeciwne działanie; łatwo je zamienić miejscami."
+   },
+   "concept": "phys-lek-katecholaminy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-152",
+  "text": "Miniaturowy potencjał płytki motorycznej (MEPP):",
+  "options": [
+   {
+    "id": "a",
+    "text": "powoduje miejscową depolaryzację o wartości ok. 4 mV",
+    "is_true": false,
+    "explanation": "MEPP po spontanicznym uwolnieniu jednego pęcherzyka jest rzędu ułamka miliwolta, ok. 0,4 mV, czyli dziesięciokrotnie mniej. Prawidłowo: depolaryzacja ok. 0,4 mV."
+   },
+   {
+    "id": "b",
+    "text": "ma znaczenie w troficznym oddziaływaniu zakończenia nerwowego na komórkę mięśniową",
+    "is_true": true,
+    "explanation": "MEPP nigdy nie osiąga progu, ale spontaniczne uwalnianie acetylocholiny prawdopodobnie przenosi wpływ troficzny nerwu na mięsień; po odnerwieniu mięsień zanika."
+   },
+   {
+    "id": "c",
+    "text": "wywołując potencjał czynnościowy, rozpoczyna proces sprzężenia elektromechanicznego",
+    "is_true": false,
+    "explanation": "MEPP jest zawsze podprogowy i nie wywołuje potencjału czynnościowego; robi to dopiero potencjał płytki motorycznej (EPP) po impulsie nerwowym, który zawsze przekracza próg. Prawidłowo: sprzężenie rozpoczyna EPP."
+   },
+   {
+    "id": "d",
+    "text": "powstaje w wyniku spontanicznego połączenia się 1 pęcherzyka synaptycznego z błoną presynaptyczną",
+    "is_true": true,
+    "explanation": "MEPP to odpowiedź na spontaniczną fuzję pojedynczego pęcherzyka z błoną presynaptyczną, bez potencjału czynnościowego w aksonie."
+   },
+   {
+    "id": "e",
+    "text": "odpowiada uwolnieniu kwantu acetylocholiny do szczeliny synaptycznej",
+    "is_true": true,
+    "explanation": "Zawartość jednego pęcherzyka to kwant acetylocholiny; EPP po impulsie nerwowym jest sumą wielu takich kwantów."
+   }
+  ],
+  "correct_option_id": "b,d,e",
+  "explanation": "**Zasada:** MEPP to podprogowa depolaryzacja płytki (ok. 0,4 mV) po spontanicznym uwolnieniu jednego kwantu acetylocholiny.\n\nKażdy pęcherzyk zawiera kwant acetylocholiny. Spontaniczna fuzja jednego pęcherzyka daje MEPP, który nigdy nie osiąga progu, ale prawdopodobnie przenosi wpływ troficzny nerwu. Impuls nerwowy uwalnia naraz wiele kwantów i powstaje EPP, zawsze nadprogowy, który wywołuje potencjał czynnościowy sarkolemy.\n\n> **Co łatwo pomylić:** MEPP i EPP to różne zjawiska: MEPP jest pojedynczym kwantem i zawsze podprogowy, EPP jest sumą wielu kwantów i zawsze nadprogowy.",
+  "concept": "phys-lek-potencjal-plytki-motorycznej",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Miniaturowy potencjał płytki motorycznej (MEPP):",
+   "options": [
+    {
+     "id": "a",
+     "text": "powstaje po każdym impulsie nerwowym, który uwalnia setki pęcherzyków"
+    },
+    {
+     "id": "b",
+     "text": "odpowiada uwolnieniu jednego kwantu acetylocholiny do szczeliny synaptycznej"
+    },
+    {
+     "id": "c",
+     "text": "zawsze przekracza próg i wywołuje potencjał czynnościowy sarkolemy"
+    },
+    {
+     "id": "d",
+     "text": "ma amplitudę ok. 4 mV"
+    },
+    {
+     "id": "e",
+     "text": "powstaje przez pobudzenie receptorów muskarynowych płytki"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "MEPP to podprogowa depolaryzacja ok. 0,4 mV po spontanicznym uwolnieniu jednego kwantu acetylocholiny.",
+    "correctReason": "Spontaniczna fuzja **jednego pęcherzyka** z błoną presynaptyczną uwalnia **jeden kwant acetylocholiny**. Pobudzenie receptorów N1 daje miniaturowy potencjał płytki o wielkości ok. 0,4 mV.\n\nMEPP nigdy nie osiąga progu, ale prawdopodobnie przenosi troficzny wpływ nerwu na mięsień. Potencjał czynnościowy sarkolemy wywołuje dopiero EPP, suma wielu kwantów po impulsie nerwowym.",
+    "distractors": {
+     "a": "Impuls nerwowy uwalniający naraz wiele pęcherzyków daje potencjał płytki motorycznej (EPP); MEPP powstaje spontanicznie, z jednego pęcherzyka.",
+     "c": "MEPP jest zawsze podprogowy; próg zawsze przekracza EPP wywołany impulsem nerwowym.",
+     "d": "MEPP ma wielkość ok. 0,4 mV, dziesięciokrotnie mniej; dlatego nie osiąga progu.",
+     "e": "W płytce motorycznej acetylocholina działa na jonotropowe receptory nikotynowe N1; receptory muskarynowe nie uczestniczą w przekaźnictwie nerwowo-mięśniowym."
+    },
+    "pivot": {
+     "option": "a",
+     "criterion": "MEPP to jeden spontaniczny pęcherzyk, EPP to wiele pęcherzyków uwolnionych impulsem."
+    },
+    "trap": "Nazwa „miniaturowy potencjał płytki” sugeruje mniejszą wersję EPP, która też wywołuje skurcz; w rzeczywistości MEPP zawsze pozostaje podprogowy."
+   },
+   "concept": "phys-lek-potencjal-plytki-motorycznej"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-153",
+  "text": "Włókna mięśniowe typu I charakteryzują się:",
+  "options": [
+   {
+    "id": "a",
+    "text": "dużą szybkością skracania",
+    "is_true": false,
+    "explanation": "Włókna typu I to włókna wolno kurczące się; dużą szybkość skracania mają włókna IIA i IIX. Prawidłowo: małą szybkością skracania."
+   },
+   {
+    "id": "b",
+    "text": "wysoką odpornością na zmęczenie",
+    "is_true": true,
+    "explanation": "Metabolizm tlenowy, dużo mioglobiny, mitochondriów i kapilar dają włóknom typu I bardzo wysoką odporność na zmęczenie."
+   },
+   {
+    "id": "c",
+    "text": "niską siłą skurczu",
+    "is_true": true,
+    "explanation": "Włókna typu I mają małą średnicę i niewiele miofibryli, więc rozwijają najmniejszą siłę; najsilniejsze są IIX."
+   },
+   {
+    "id": "d",
+    "text": "niewystępowaniem wzmocnienia siły",
+    "is_true": true,
+    "explanation": "Wzmocnienie siły występuje we włóknach typu II (IIA i IIX), a we włóknach typu I nie występuje."
+   },
+   {
+    "id": "e",
+    "text": "małą liczbą miofibryli i małą średnicą włókien",
+    "is_true": true,
+    "explanation": "Włókna typu I są cienkie i mają mało miofibryli, co tłumaczy ich niską siłę skurczu przy wysokiej wytrzymałości."
+   }
+  ],
+  "correct_option_id": "b,c,d,e",
+  "explanation": "**Zasada:** Włókna typu I są wolne, tlenowe, cienkie i słabe, ale bardzo odporne na zmęczenie i bez wzmocnienia siły.\n\nWłókna typu I mają mało miofibryli i małą średnicę, dużo mioglobiny i kapilar, mało glikogenu, a energię czerpią z przemian tlenowych. Należą do małych jednostek motorycznych o niskim progu, rekrutowanych jako pierwsze i pracujących długo, np. w mięśniach posturalnych.\n\n> **Co łatwo pomylić:** Wysoka odporność na zmęczenie idzie w parze z małą szybkością i małą siłą skurczu, a nie z dużą.",
+  "concept": "phys-lek-typy-wlokien-miesni-szkieletowych",
+  "dispute": [],
+  "text_fixes": [
+   "„małą liczbą miofibryli o małej średnicy włókien” → „małą liczbą miofibryli i małą średnicą włókien” (poprawa składni)"
+  ],
+  "m1": {
+   "text": "Włókna mięśniowe typu I charakteryzują się:",
+   "options": [
+    {
+     "id": "a",
+     "text": "dużą szybkością skracania"
+    },
+    {
+     "id": "b",
+     "text": "metabolizmem prawie wyłącznie beztlenowym"
+    },
+    {
+     "id": "c",
+     "text": "bardzo wysoką odpornością na zmęczenie"
+    },
+    {
+     "id": "d",
+     "text": "niską zawartością mioglobiny i słabą kapilaryzacją"
+    },
+    {
+     "id": "e",
+     "text": "najwyższą siłą skurczu spośród wszystkich typów włókien"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Włókna typu I są wolne, tlenowe, słabe i bardzo odporne na zmęczenie; najsilniejsze i najszybciej męczące się są IIX.",
+    "correctReason": "Włókna typu I mają **metabolizm tlenowy**, dużo mioglobiny, mitochondriów i kapilar oraz dużo tłuszczu obojętnego. Dzięki temu mają **bardzo wysoką odporność na zmęczenie** i pracują długo, np. w mięśniach posturalnych.\n\nCeną jest mała szybkość skracania i niska siła skurczu, wynikająca z małej średnicy i niewielkiej liczby miofibryli.",
+    "distractors": {
+     "a": "Włókna typu I kurczą się wolno; dużą szybkość skracania mają włókna typu IIA i IIX.",
+     "b": "Metabolizm prawie wyłącznie beztlenowy cechuje włókna IIX; włókna typu I są tlenowe.",
+     "d": "Włókna typu I mają wysoką zawartość mioglobiny i bogatą kapilaryzację; niskie wartości cechują włókna IIX.",
+     "e": "Najwyższą siłę skurczu mają włókna IIX o dużej średnicy; włókna typu I rozwijają siłę najniższą."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "Typ I ma metabolizm tlenowy, a IIX prawie wyłącznie beztlenowy."
+    },
+    "trap": "Łatwo przypisać włóknom typu I cechy IIX; pomaga skojarzenie: typ I to maratończyk (wolny, tlenowy, wytrwały)."
+   },
+   "concept": "phys-lek-typy-wlokien-miesni-szkieletowych"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-154",
+  "text": "Sprzężenie elektromechaniczne w komórkach mięśni gładkich:",
+  "options": [
+   {
+    "id": "a",
+    "text": "sprzężenie potencjału czynnościowego ze skurczem odbywa się dzięki jonom Ca2+",
+    "is_true": true,
+    "explanation": "Wzrost stężenia Ca2+ w cytoplazmie co najmniej pięciokrotnie pozwala kalmodulinie aktywować MLCK, która fosforyluje łańcuchy lekkie miozyny i uruchamia mostki."
+   },
+   {
+    "id": "b",
+    "text": "jony Ca2+ są uwalniane z siateczki wewnątrzplazmatycznej",
+    "is_true": true,
+    "explanation": "Część Ca2+ pochodzi z siateczki sarkoplazmatycznej, której kanały otwiera IP3 (sprzężenie farmakomechaniczne); siateczka jest jednak słabo rozwinięta."
+   },
+   {
+    "id": "c",
+    "text": "jony Ca2+ wpływają do cytoplazmy z przestrzeni zewnątrzkomórkowej",
+    "is_true": true,
+    "explanation": "Duża część Ca2+ wnika z zewnątrz przez bramkowane napięciem kanały L, dlatego blokery kanałów wapniowych rozkurczają mięśniówkę naczyń."
+   },
+   {
+    "id": "d",
+    "text": "kanały Ca2+ typu T biorą udział w generowaniu potencjału czynnościowego i spoczynkowej depolaryzacji",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. W klasycznym opisie iglica mięśnia gładkiego zależy od kanałów L (w części komórek także od szybkich kanałów Na+), a kanały T kojarzy się z neuronami wzgórza i sercem. Według aktualnej fizjologii niskonapięciowe kanały T (Cav3) występują w wielu mięśniach gładkich, np. naczyń i w komórkach śródmiąższowych Cajala, i współtworzą powolną depolaryzację oraz próg iglicy, więc zdanie ma solidne podstawy."
+   },
+   {
+    "id": "e",
+    "text": "w mniejszym stopniu zależy od dokomórkowego prądu jonów wapnia",
+    "is_true": false,
+    "explanation": "Siateczka mięśnia gładkiego jest słaba, więc skurcz w dużym stopniu zależy od napływu Ca2+ z zewnątrz przez kanały L, w większym niż w mięśniu szkieletowym. Prawidłowo: w dużym stopniu zależy od dokomórkowego prądu Ca2+."
+   }
+  ],
+  "correct_option_id": "a,b,c",
+  "explanation": "**Zasada:** W mięśniu gładkim pobudzenie sprzęga ze skurczem Ca2+ pochodzący zarówno z przestrzeni zewnątrzkomórkowej (kanały L), jak i z siateczki (IP3), wiązany przez kalmodulinę.\n\nMiocyt gładki nie ma kanalików T i ma słabo rozwiniętą siateczkę, dlatego mocno zależy od napływu Ca2+ z zewnątrz. Ca2+ wiąże kalmodulina, kompleks aktywuje MLCK, a fosforylacja łańcuchów lekkich miozyny uruchamia cykl mostków.\n\n> **Co łatwo pomylić:** Mięsień gładki zależy od zewnątrzkomórkowego Ca2+ bardziej, a nie mniej niż szkieletowy.\n\n> **Uwaga do klucza:** Zdanie o kanałach T w potencjale czynnościowym i spoczynkowej depolaryzacji na zajęciach przyjmuje się jako fałszywe. Według aktualnej fizjologii kanały T występują w wielu mięśniach gładkich i współtworzą ich aktywność rozrusznikową.",
+  "concept": "phys-lek-sprzezenie-elektromechaniczne",
+  "dispute": [
+   "d"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Sprzężenie elektromechaniczne w komórkach mięśni gładkich:",
+   "options": [
+    {
+     "id": "a",
+     "text": "polega na związaniu Ca2+ przez troponinę C i odsunięciu tropomiozyny"
+    },
+    {
+     "id": "b",
+     "text": "zależy wyłącznie od uwalniania Ca2+ z siateczki przez receptory rianodynowe kanalików T"
+    },
+    {
+     "id": "c",
+     "text": "w mniejszym stopniu niż w mięśniu szkieletowym zależy od napływu Ca2+ z zewnątrz"
+    },
+    {
+     "id": "d",
+     "text": "wykorzystuje Ca2+ z przestrzeni zewnątrzkomórkowej i z siateczki, wiązany przez kalmodulinę"
+    },
+    {
+     "id": "e",
+     "text": "kończy się skurczem po fosforylacji łańcuchów ciężkich miozyny przez MLCP"
+    }
+   ],
+   "correct_option_id": "d",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "W mięśniu gładkim Ca2+ z zewnątrz (kanały L) i z siateczki (IP3) wiąże kalmodulina, która aktywuje MLCK.",
+    "correctReason": "Stężenie Ca2+ w miocycie gładkim rośnie dzięki **kanałom L błony** (napływ z zewnątrz) i **kanałom siateczki otwieranym przez IP3**. Ca2+ wiąże **kalmodulina**, a kompleks aktywuje kinazę łańcuchów lekkich miozyny (MLCK), która fosforyluje łańcuchy lekkie i uruchamia mostki.\n\nSiateczka jest słaba, a kanalików T brak, więc skurcz silnie zależy od Ca2+ zewnątrzkomórkowego.",
+    "distractors": {
+     "a": "Mięsień gładki nie ma troponiny; jej rolę pełni kalmodulina, która po związaniu Ca2+ aktywuje MLCK.",
+     "b": "Mięsień gładki nie ma kanalików T, a siateczka jest słaba; duża część Ca2+ wnika z zewnątrz przez kanały L.",
+     "c": "Jest odwrotnie: przez słabą siateczkę mięsień gładki zależy od napływu Ca2+ z zewnątrz bardziej niż szkieletowy, stąd skuteczność blokerów kanałów wapniowych.",
+     "e": "MLCK fosforyluje łańcuchy lekkie miozyny i wywołuje skurcz; fosfataza (MLCP) je defosforyluje i daje rozkurcz."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "Słaba siateczka sprawia, że mięsień gładki zależy od Ca2+ z zewnątrz bardziej, nie mniej."
+    },
+    "trap": "Schemat z mięśnia szkieletowego (troponina C, kanaliki T, siateczka jako główne źródło Ca2+) nie pasuje do mięśnia gładkiego."
+   },
+   "concept": "phys-lek-skurcz-miesnia-gladkiego"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-155",
+  "text": "Potencjał błonowy komórek tkanki bodźcoprzewodzącej serca (węzeł SA):",
+  "options": [
+   {
+    "id": "a",
+    "text": "potencjał spoczynkowy komórek węzła SA wynosi ok. –90 mV",
+    "is_true": false,
+    "explanation": "Ok. –90 mV to potencjał spoczynkowy kardiomiocytu roboczego komory; potencjał komórki SA zaczyna się od ok. –60 mV i nie jest stały. Prawidłowo: najniższy potencjał komórek węzła SA wynosi ok. –60 mV."
+   },
+   {
+    "id": "b",
+    "text": "komórki węzła SA generują spontaniczne potencjały czynnościowe",
+    "is_true": true,
+    "explanation": "Komórki węzła SA mają automatyzm: samoistna depolaryzacja fazy 4 doprowadza je do progu bez bodźca z zewnątrz."
+   },
+   {
+    "id": "c",
+    "text": "komórki węzła SA mają niestabilny potencjał spoczynkowy",
+    "is_true": true,
+    "explanation": "W fazie 4 prąd If przez kanały HCN, słabnący wypływ K+ i napływ Ca2+ powoli podnoszą potencjał aż do progu, więc stały potencjał spoczynkowy nie istnieje."
+   },
+   {
+    "id": "d",
+    "text": "potencjał progowy komórek węzła SA wynosi ok. –45 mV",
+    "is_true": true,
+    "explanation": "Próg komórek SA leży przy ok. –45 do –40 mV; po jego osiągnięciu napływ Ca2+ przez kanały L tworzy wolną fazę 0."
+   },
+   {
+    "id": "e",
+    "text": "potencjały czynnościowe węzła SA pojawiają się spontanicznie z częstotliwością 40–60/min",
+    "is_true": false,
+    "explanation": "Częstość 40–60/min odpowiada rozrusznikowi drugorzędowemu (węzeł AV, strefa węzłowo-pęczkowa ok. 40–55/min). Prawidłowo: węzeł SA wyładowuje się z częstością ok. 70–80/min (rytm zatokowy w spoczynku zwykle 50–100/min)."
+   }
+  ],
+  "correct_option_id": "b,c,d",
+  "explanation": "**Zasada:** Komórki węzła SA nie mają stałego potencjału spoczynkowego: z ok. –60 mV powolna depolaryzacja fazy 4 doprowadza je do progu ok. –45 do –40 mV, ok. 70–80 razy na minutę.\n\nFazę 4 napędza prąd If przez kanały HCN otwierane hiperpolaryzacją, a dalej napływ Ca2+. Faza 0 jest wapniowa (kanały L), a nie sodowa, więc narasta wolno; faz 1 i 2 brak. Węzeł SA wyładowuje się najszybciej i tłumi rozruszniki niższego rzędu.\n\n> **Co łatwo pomylić:** –90 mV to kardiomiocyt roboczy, a 40–60/min to węzeł AV; węzeł SA to ok. –60 mV i ok. 70–80/min.",
+  "concept": "phys-lek-wezel-zatokowo-przedsionkowy",
+  "dispute": [],
+  "text_fixes": [
+   "„-90 mV”, „-45 mV” → „–90 mV”, „–45 mV” (półpauza)",
+   "„40-60/min” → „40–60/min” (półpauza)"
+  ],
+  "m1": {
+   "text": "Które zdanie o potencjale błonowym komórek węzła zatokowo-przedsionkowego jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "ich stabilny potencjał spoczynkowy wynosi ok. –90 mV"
+    },
+    {
+     "id": "b",
+     "text": "fazę 0 tworzy szybki napływ Na+ przez kanały Nav1.5"
+    },
+    {
+     "id": "c",
+     "text": "kanały HCN prądu If otwiera depolaryzacja do progu"
+    },
+    {
+     "id": "d",
+     "text": "w spoczynku wyładowują się z częstością 40–60/min"
+    },
+    {
+     "id": "e",
+     "text": "mają niestabilny potencjał spoczynkowy z powolną spoczynkową depolaryzacją"
+    }
+   ],
+   "correct_option_id": "e",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Węzeł SA nie ma stałego potencjału spoczynkowego: powolna depolaryzacja fazy 4 samoistnie doprowadza go do progu.",
+    "correctReason": "Komórki węzła SA mają **niestabilny potencjał spoczynkowy**. Od ok. –60 mV prąd If przez kanały HCN, słabnący wypływ K+ i napływ Ca2+ powoli depolaryzują błonę (faza 4) do progu ok. –45 do –40 mV.\n\nWtedy napływ Ca2+ przez kanały L tworzy wolną fazę 0. Ta **powolna spoczynkowa depolaryzacja** jest podstawą automatyzmu z częstością ok. 70–80/min.",
+    "distractors": {
+     "a": "Stabilny potencjał ok. –90 mV ma kardiomiocyt roboczy komory; komórki SA nie mają stałego potencjału, a ich najniższa wartość to ok. –60 mV.",
+     "b": "Faza 0 w węźle SA jest wapniowa (kanały L) i dlatego narasta wolno; szybki prąd Na+ tworzy fazę 0 kardiomiocytu roboczego.",
+     "c": "Kanały HCN otwiera hiperpolaryzacja pod koniec fazy 3 (ok. –60 mV), a nie depolaryzacja; ich aktywność zwiększa cAMP.",
+     "d": "40–60/min to częstość rozrusznika drugorzędowego (węzeł AV); węzeł SA wyładowuje się z częstością ok. 70–80/min."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "Kanały HCN otwiera hiperpolaryzacja, a nie depolaryzacja."
+    },
+    "trap": "Prąd If nazywany jest prądem „dziwnym” właśnie dlatego, że kanały HCN otwiera hiperpolaryzacja, a nie depolaryzacja jak większość kanałów napięciowych."
+   },
+   "concept": "phys-lek-potencjal-rozrusznikowy"
+  }
+ }
+]

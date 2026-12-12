@@ -1,0 +1,871 @@
+[
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-156",
+  "text": "Hiperpolaryzacja błony komórkowej neuronu:",
+  "options": [
+   {
+    "id": "a",
+    "text": "to stan, w którym potencjał błonowy wzrasta",
+    "is_true": false,
+    "explanation": "Wzrost potencjału błonowego, w stronę zera lub wartości dodatnich, to depolaryzacja. W hiperpolaryzacji potencjał spada, czyli staje się bardziej ujemny. Prawidłowo: to stan, w którym potencjał błonowy się obniża."
+   },
+   {
+    "id": "b",
+    "text": "to stan, w którym potencjał błonowy staje się mniej ujemny",
+    "is_true": false,
+    "explanation": "Potencjał mniej ujemny oznacza depolaryzację. Hiperpolaryzacja odsuwa potencjał od progu, np. z –70 do –80 mV. Prawidłowo: potencjał błonowy staje się bardziej ujemny."
+   },
+   {
+    "id": "c",
+    "text": "zachodzi, gdy jony Na+, K+, Ca2+ wnikają do komórki",
+    "is_true": false,
+    "explanation": "Napływ kationów wnosi do cytoplazmy ładunek dodatni i depolaryzuje błonę. Hiperpolaryzację daje ubytek kationów z komórki albo napływ anionów. Prawidłowo: zachodzi, gdy kationy (np. K+) wypływają z komórki."
+   },
+   {
+    "id": "d",
+    "text": "zachodzi, gdy jony Cl– napływają do komórki",
+    "is_true": true,
+    "explanation": "Napływ Cl– wnosi do wnętrza ładunek ujemny i obniża potencjał. Tak działają receptor GABAA i receptor glicynowy, dając postsynaptyczny potencjał hamujący (IPSP)."
+   },
+   {
+    "id": "e",
+    "text": "hamuje pobudliwość neuronu",
+    "is_true": true,
+    "explanation": "Hiperpolaryzacja oddala potencjał błonowy od progu (ok. –55 mV), więc do wywołania iglicy potrzeba silniejszego pobudzenia. Dlatego wiąże się z hamowaniem."
+   }
+  ],
+  "correct_option_id": "d,e",
+  "explanation": "**Zasada:** Hiperpolaryzacja to spadek potencjału błonowego (bardziej ujemne wnętrze), który oddala błonę od progu i hamuje neuron.\n\nPowstaje, gdy ładunek dodatni ubywa z cytoplazmy (wypływ K+) albo gdy do komórki wnika ładunek ujemny (napływ Cl– przez receptory GABAA i glicynowe). Napływ kationów Na+, K+ czy Ca2+ działa odwrotnie i depolaryzuje błonę. Im dalej potencjał od progu, tym trudniej o potencjał czynnościowy, dlatego hiperpolaryzacja jest podstawą hamowania postsynaptycznego.\n\n> **Co łatwo pomylić:** Mniej ujemny potencjał to depolaryzacja; hiperpolaryzacja oznacza spadek potencjału, choć jego wartość bezwzględna rośnie.",
+  "concept": "phys-lek-depolaryzacja-i-hiperpolaryzacja",
+  "dispute": [],
+  "text_fixes": [
+   "zdanie o jonach chlorkowych: „Cl-” zapisane jako „Cl–”"
+  ],
+  "m1": {
+   "text": "Które zdanie o hiperpolaryzacji błony komórkowej neuronu jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "potencjał błonowy staje się mniej ujemny, np. z –70 do –60 mV"
+    },
+    {
+     "id": "b",
+     "text": "może ją wywołać napływ jonów Cl– do komórki"
+    },
+    {
+     "id": "c",
+     "text": "powstaje, gdy jony Na+ i Ca2+ wnikają do komórki"
+    },
+    {
+     "id": "d",
+     "text": "przybliża potencjał błonowy do progu i ułatwia powstanie iglicy"
+    },
+    {
+     "id": "e",
+     "text": "powstaje, gdy jony Cl– wypływają z komórki na zewnątrz"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Hiperpolaryzację wywołuje napływ Cl– albo wypływ K+, bo potencjał staje się bardziej ujemny i oddala się od progu.",
+    "correctReason": "Napływ **Cl–** wnosi do wnętrza komórki ładunek ujemny, więc potencjał błonowy staje się **bardziej ujemny**. Tak działają receptor GABAA i receptor glicynowy, dając postsynaptyczny potencjał hamujący (IPSP).\n\nHiperpolaryzacja oddala potencjał od progu (ok. –55 mV), dlatego hamuje pobudliwość neuronu. Ten sam efekt daje wypływ K+, np. przez kanały otwierane przez receptor GABAB.",
+    "distractors": {
+     "a": "Potencjał mniej ujemny, np. –60 mV zamiast –70 mV, to depolaryzacja. W hiperpolaryzacji potencjał spada, np. do –80 mV.",
+     "c": "Napływ kationów Na+ i Ca2+ wnosi ładunek dodatni i depolaryzuje błonę. Hiperpolaryzację daje wypływ kationów albo napływ anionów.",
+     "d": "Hiperpolaryzacja oddala potencjał od progu i utrudnia powstanie iglicy, więc hamuje neuron. Do progu przybliża błonę depolaryzacja.",
+     "e": "Wypływ Cl– wynosi z komórki ładunek ujemny i depolaryzuje błonę. Hiperpolaryzację daje odwrotny kierunek: napływ Cl– do komórki."
+    },
+    "pivot": {
+     "option": "e",
+     "criterion": "kierunek ruchu Cl–: napływ do komórki hiperpolaryzuje, wypływ depolaryzuje"
+    },
+    "trap": "Przy anionach kierunek działa odwrotnie niż przy kationach: napływ Cl– obniża potencjał, a napływ Na+ go podnosi."
+   },
+   "concept": "phys-lek-depolaryzacja-i-hiperpolaryzacja"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-157",
+  "text": "Kanały K2P:",
+  "options": [
+   {
+    "id": "a",
+    "text": "są wrażliwe na czynniki fizyczne",
+    "is_true": true,
+    "explanation": "Kanały K2P reagują na czynniki fizyczne: rozciąganie błony (siły mechaniczne) i temperaturę. Dzięki temu część z nich działa jak czujniki mechaniczne i termiczne."
+   },
+   {
+    "id": "b",
+    "text": "są wrażliwe na czynniki chemiczne",
+    "is_true": true,
+    "explanation": "Przepuszczalność kanałów K2P zmieniają czynniki chemiczne: pH, kwasy tłuszczowe i anestetyki wziewne. Zakwaszenie hamuje część z nich, np. kanały TASK."
+   },
+   {
+    "id": "c",
+    "text": "przepuszczają jony K+ łatwiej w kierunku z zewnątrz do komórki niż odwrotnie",
+    "is_true": false,
+    "explanation": "Kanały K2P łatwiej przepuszczają K+ na zewnątrz komórki niż do środka, zgodnie z gradientem stężeń K+. Prawidłowo: przepuszczają K+ łatwiej z komórki na zewnątrz niż odwrotnie."
+   },
+   {
+    "id": "d",
+    "text": "ich przepuszczalność częściowo zależy od potencjału błonowego",
+    "is_true": true,
+    "explanation": "Kanały K2P nie mają klasycznego czujnika napięcia, a mimo to przewodzą K+ mocniej w depolaryzacji niż w hiperpolaryzacji. Ich przepuszczalność zależy więc od napięcia tylko częściowo."
+   },
+   {
+    "id": "e",
+    "text": "ich przepuszczalność jest większa w warunkach hiperpolaryzacji niż depolaryzacji",
+    "is_true": false,
+    "explanation": "Jest odwrotnie: kanały K2P przewodzą słabiej w hiperpolaryzacji, a mocniej w depolaryzacji, co sprzyja powrotowi potencjału do wartości spoczynkowej. Prawidłowo: przepuszczalność jest większa w depolaryzacji niż w hiperpolaryzacji."
+   }
+  ],
+  "correct_option_id": "a,b,d",
+  "explanation": "**Zasada:** Kanały K2P to kanały tła o dwóch pętlach porowych w każdej domenie, które przewodzą K+ głównie na zewnątrz, mocniej w depolaryzacji, i reagują na bodźce mechaniczne, temperaturę oraz pH.\n\nKanały K2P są otwarte także w spoczynku i współtworzą potencjał spoczynkowy. Nie mają klasycznego czujnika napięcia, więc zależność od potencjału jest tylko częściowa: przewodzą lepiej w depolaryzacji niż w hiperpolaryzacji i łatwiej na zewnątrz niż do środka. Ich przepuszczalność zmieniają rozciąganie błony, temperatura, pH i anestetyki wziewne.\n\n> **Co łatwo pomylić:** Przewodzenie K+ do komórki w hiperpolaryzacji to cecha odwróconych prostowników (KIR), a nie kanałów K2P.",
+  "concept": "phys-lek-kanaly-potasowe",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o kanałach potasowych K2P jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "łatwiej przepuszczają K+ do komórki niż z komórki na zewnątrz"
+    },
+    {
+     "id": "b",
+     "text": "przewodzą K+ silniej w hiperpolaryzacji niż w depolaryzacji"
+    },
+    {
+     "id": "c",
+     "text": "mają jedną pętlę porową, a ich jedynym czynnikiem otwierającym jest napięcie"
+    },
+    {
+     "id": "d",
+     "text": "reagują na rozciąganie błony i zmiany pH"
+    },
+    {
+     "id": "e",
+     "text": "zamykają się w spoczynku, więc nie wpływają na potencjał spoczynkowy"
+    }
+   ],
+   "correct_option_id": "d",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Kanały K2P to kanały tła wrażliwe na bodźce mechaniczne, temperaturę i pH, przewodzące K+ głównie na zewnątrz i mocniej w depolaryzacji.",
+    "correctReason": "Kanały K2P mają po **dwie pętle porowe** w każdej z dwóch domen i są otwarte także w spoczynku, więc współtworzą potencjał spoczynkowy. Ich przepuszczalność zmieniają czynniki fizyczne (**rozciąganie błony**, temperatura) i chemiczne (**pH**, anestetyki wziewne).\n\nNie mają klasycznego czujnika napięcia, a zależność od potencjału jest częściowa: przewodzą mocniej w depolaryzacji niż w hiperpolaryzacji i łatwiej na zewnątrz niż do środka.",
+    "distractors": {
+     "a": "Kanały K2P łatwiej przepuszczają K+ z komórki na zewnątrz, zgodnie z gradientem stężeń. Przewodzenie do komórki w hiperpolaryzacji to cecha kanałów KIR.",
+     "b": "Kanały K2P przewodzą mocniej w depolaryzacji niż w hiperpolaryzacji, co pomaga przywrócić potencjał spoczynkowy po pobudzeniu.",
+     "c": "Kanały K2P mają po dwie pętle porowe w każdej domenie (stąd nazwa) i nie mają klasycznego czujnika napięcia; otwierają je bodźce mechaniczne, cieplne i chemiczne.",
+     "e": "Kanały K2P są otwarte w spoczynku jako kanały tła; wypływ K+ przez część z nich utrzymuje potencjał spoczynkowy."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "kierunek zależności od napięcia: K2P przewodzą mocniej w depolaryzacji, nie w hiperpolaryzacji"
+    },
+    "trap": "Cechy kanałów K2P łatwo pomylić z kanałami KIR, które w hiperpolaryzacji przewodzą K+ do komórki; K2P zachowują się odwrotnie."
+   },
+   "concept": "phys-lek-kanaly-potasowe"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-158",
+  "text": "Depolaryzacja błony komórkowej neuronu i następujący potencjał czynnościowy:",
+  "options": [
+   {
+    "id": "a",
+    "text": "następuje, gdy EPSP dotrze do wzgórka aksonu",
+    "is_true": true,
+    "explanation": "Wzgórek aksonu ma najwięcej napięciozależnych kanałów Na+ i najniższy próg. Gdy zsumowane EPSP zdepolaryzują go do ok. –55 mV, rusza iglica; pojedynczy EPSP zwykle nie wystarcza."
+   },
+   {
+    "id": "b",
+    "text": "następuje, gdy EPSP dotrze do kanałów Na+ napięciozależnych",
+    "is_true": true,
+    "explanation": "Iglica powstaje, gdy depolaryzacja dotrze do napięciozależnych kanałów Na+ (Nav1.1, Nav1.2) i podniesie potencjał do progu. Czujniki napięcia otwierają kanał, a napływ Na+ nasila depolaryzację."
+   },
+   {
+    "id": "c",
+    "text": "jest powodowana przejściowym odkomórkowym prądem jonów Na+",
+    "is_true": false,
+    "explanation": "Prąd Na+ fazy depolaryzacji płynie do komórki, zgodnie z gradientem stężeń i elektrycznym. Odkomórkowy jest prąd K+ repolaryzacji. Prawidłowo: jest powodowana przejściowym dokomórkowym prądem Na+ (INa,t)."
+   },
+   {
+    "id": "d",
+    "text": "aktywują kanały potasowe odwrócone prostowniki (KIR)",
+    "is_true": false,
+    "explanation": "Kanały KIR zamykają się przy silnej depolaryzacji; przewodzą K+ głównie w hiperpolaryzacji i umiarkowanej depolaryzacji. Repolaryzację po iglicy dają opóźnione prostowniki. Prawidłowo: aktywują kanały potasowe opóźnione prostowniki (KDR)."
+   },
+   {
+    "id": "e",
+    "text": "po tym, jak aktywują kanały potasowe opóźnione prostowniki (KDR), prowadzą do hiperpolaryzacji następczej",
+    "is_true": true,
+    "explanation": "Depolaryzacja z opóźnieniem otwiera kanały KDR. Wypływ K+ repolaryzuje błonę, a ponieważ kanały zamykają się powoli, potencjał na chwilę spada poniżej spoczynkowego: to hiperpolaryzacja następcza."
+   }
+  ],
+  "correct_option_id": "a,b,e",
+  "explanation": "**Zasada:** Iglica rusza, gdy zsumowana depolaryzacja podniesie potencjał wzgórka aksonu do progu i otworzy napięciozależne kanały Na+; repolaryzację i hiperpolaryzację następczą dają kanały KDR.\n\nEPSP szerzą się biernie przez dendryty i ciało neuronu do wzgórka aksonu, gdzie leży najwięcej napięciozależnych kanałów Na+. Przy ok. –55 mV kanały się otwierają, Na+ wpływa do komórki lawinowo (dodatnie sprzężenie zwrotne) i potencjał sięga ok. +30 mV. Kanały Na+ ulegają inaktywacji, a otwarte z opóźnieniem kanały KDR wyprowadzają K+ i repolaryzują błonę, chwilowo nawet poniżej poziomu spoczynkowego.\n\n> **Co łatwo pomylić:** Prąd Na+ iglicy jest dokomórkowy, a kanały KIR przy silnej depolaryzacji się zamykają, więc nie repolaryzują błony po iglicy.",
+  "concept": "phys-lek-potencjal-czynnosciowy",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o powstawaniu i przebiegu potencjału czynnościowego neuronu jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "iglica rusza, gdy zsumowane EPSP zdepolaryzują wzgórek aksonu do ok. –55 mV"
+    },
+    {
+     "id": "b",
+     "text": "fazę depolaryzacji wywołuje odkomórkowy prąd jonów Na+"
+    },
+    {
+     "id": "c",
+     "text": "repolaryzację po iglicy wywołują kanały KIR, otwierane przez silną depolaryzację"
+    },
+    {
+     "id": "d",
+     "text": "pojedynczy EPSP z jednej synapsy zawsze wystarcza do wywołania iglicy"
+    },
+    {
+     "id": "e",
+     "text": "hiperpolaryzacja następcza wynika z utrzymującego się napływu Na+ do komórki"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Potencjał czynnościowy powstaje we wzgórku aksonu, gdy zsumowane EPSP osiągną próg ok. –55 mV i otworzą napięciozależne kanały Na+.",
+    "correctReason": "EPSP z jednej synapsy jest za słaby, by wywołać iglicę. Dopiero **sumowanie przestrzenne i czasowe** wielu EPSP podnosi potencjał **wzgórka aksonu**, gdzie leży najwięcej napięciozależnych kanałów Na+, do **ok. –55 mV**. Kanały się otwierają, Na+ wpływa do komórki lawinowo i potencjał sięga ok. +30 mV.\n\nPo inaktywacji kanałów Na+ otwarte z opóźnieniem kanały KDR wyprowadzają K+, repolaryzują błonę i dają hiperpolaryzację następczą.",
+    "distractors": {
+     "b": "Prąd Na+ w fazie depolaryzacji płynie do komórki, zgodnie z gradientem stężeń i elektrycznym. Odkomórkowo płynie prąd K+ repolaryzacji.",
+     "c": "Kanały KIR przy silnej depolaryzacji się zamykają. Repolaryzację po iglicy dają opóźnione prostowniki KDR.",
+     "d": "Pojedynczy EPSP słabnie w drodze do wzgórka i zwykle nie osiąga progu. Iglicę wywołuje dopiero sumowanie przestrzenne i czasowe wielu EPSP.",
+     "e": "Hiperpolaryzacja następcza wynika z przedłużonego wypływu K+ przez powoli zamykające się kanały KDR; kanały Na+ są wtedy inaktywowane."
+    },
+    "pivot": {
+     "option": "d",
+     "criterion": "iglicę wywołuje suma EPSP osiągająca próg we wzgórku, a nie każdy pojedynczy EPSP"
+    },
+    "trap": "Skrót „EPSP wywołuje iglicę” łatwo przenieść na pojedynczy EPSP, tymczasem do progu doprowadza dopiero sumowanie wielu potencjałów."
+   },
+   "concept": "phys-lek-potencjal-czynnosciowy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-159",
+  "text": "Hamowanie presynaptyczne:",
+  "options": [
+   {
+    "id": "a",
+    "text": "polega na nieuwalnianiu neuroprzekaźnika do szczeliny synaptycznej",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. To skrót myślowy: hamowane zakończenie uwalnia za mało przekaźnika, by wywołać skuteczną odpowiedź komórki postsynaptycznej, więc efekt przypomina brak uwolnienia. Według aktualnej fizjologii hamowanie presynaptyczne jest stopniowane: do kolbki wnika mniej Ca2+ i uwalnia się mniej pęcherzyków, zwykle jednak nie zero."
+   },
+   {
+    "id": "b",
+    "text": "obniża pobudliwość komórki",
+    "is_true": false,
+    "explanation": "Hamowanie presynaptyczne nie hiperpolaryzuje błony postsynaptycznej i nie podnosi jej progu; zmniejsza tylko dopływ przekaźnika z danego zakończenia. Mniejszy jest EPSP, a nie pobudliwość komórki. Prawidłowo: osłabia pobudzenie z hamowanego zakończenia bez zmiany pobudliwości komórki."
+   },
+   {
+    "id": "c",
+    "text": "nie zmienia pobudliwości komórki postsynaptycznej",
+    "is_true": true,
+    "explanation": "Hamowanie działa w synapsie akso-aksonalnej na zakończeniu presynaptycznym, więc potencjał błonowy i próg komórki postsynaptycznej pozostają bez zmian. Słabnie tylko sygnał z jednego wejścia, pozostałe synapsy działają normalnie."
+   },
+   {
+    "id": "d",
+    "text": "polega na uwolnieniu mniejszej ilości neuroprzekaźnika do szczeliny synaptycznej",
+    "is_true": true,
+    "explanation": "Do kolbki przez kanały napięciozależne wnika mniej Ca2+, więc egzocytozie ulega mniej pęcherzyków z przekaźnikiem, a EPSP w komórce postsynaptycznej jest mniejszy."
+   },
+   {
+    "id": "e",
+    "text": "polega na oddziaływaniu GABA na receptory GABAB w błonie zakończenia synaptycznego",
+    "is_true": true,
+    "explanation": "GABA z zakończenia akso-aksonalnego działa na receptory GABAB kolbki, a białko G zamyka kanały Ca2+. Na zakończeniach włókien aferentnych w rdzeniu udział mają też receptory GABAA (niewielka depolaryzacja zakończenia)."
+   }
+  ],
+  "correct_option_id": "a,c,d,e",
+  "explanation": "**Zasada:** Hamowanie presynaptyczne zmniejsza ilość przekaźnika uwalnianego z zakończenia, nie zmieniając pobudliwości komórki postsynaptycznej.\n\nZachodzi w synapsach akso-aksonalnych. GABA działa na receptory GABAB kolbki, białko G zamyka kanały Ca2+, więc do zakończenia wnika mniej Ca2+ i egzocytozie ulega mniej pęcherzyków. Komórka postsynaptyczna dostaje mniejszy EPSP z tego jednego wejścia, ale jej potencjał błonowy i próg się nie zmieniają, w przeciwieństwie do hamowania postsynaptycznego (IPSP, hiperpolaryzacja).\n\n> **Co łatwo pomylić:** Hiperpolaryzacja błony postsynaptycznej przez napływ Cl– to hamowanie postsynaptyczne, a nie presynaptyczne.\n\n> **Uwaga do klucza:** Zdanie o nieuwalnianiu neuroprzekaźnika na zajęciach uznaje się za prawdziwe jako skrót myślowy. Według aktualnej fizjologii hamowanie presynaptyczne zmniejsza ilość uwalnianego przekaźnika, a nie znosi jego uwalniania.",
+  "concept": "phys-lek-hamowanie-presynaptyczne",
+  "dispute": [
+   "a"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o hamowaniu presynaptycznym jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "polega na hiperpolaryzacji błony postsynaptycznej przez napływ Cl–"
+    },
+    {
+     "id": "b",
+     "text": "zachodzi głównie w synapsach akso-dendrytycznych"
+    },
+    {
+     "id": "c",
+     "text": "GABA działa w nim przez receptory GABAB, które otwierają kanały Ca2+ w kolbce"
+    },
+    {
+     "id": "d",
+     "text": "wywołuje w komórce postsynaptycznej IPSP i podnosi jej próg pobudliwości"
+    },
+    {
+     "id": "e",
+     "text": "zmniejsza ilość neuroprzekaźnika uwalnianego z zakończenia presynaptycznego"
+    }
+   ],
+   "correct_option_id": "e",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Hamowanie presynaptyczne w synapsie akso-aksonalnej zmniejsza napływ Ca2+ do kolbki i ilość uwalnianego przekaźnika, bez zmiany pobudliwości komórki postsynaptycznej.",
+    "correctReason": "Hamowanie presynaptyczne zachodzi w **synapsach akso-aksonalnych**. GABA działa na receptory **GABAB** w błonie kolbki, a białko G **zamyka kanały Ca2+**. Do zakończenia wnika mniej Ca2+, więc egzocytozie ulega mniej pęcherzyków i **uwalnia się mniej przekaźnika**.\n\nKomórka postsynaptyczna dostaje mniejszy EPSP z tego wejścia, ale jej potencjał błonowy i próg się nie zmieniają.",
+    "distractors": {
+     "a": "Hiperpolaryzacja błony postsynaptycznej przez napływ Cl– (receptor GABAA, glicyna) to hamowanie postsynaptyczne. Presynaptyczne działa na zakończenie przed synapsą.",
+     "b": "Hamowanie presynaptyczne zachodzi w synapsach akso-aksonalnych: zakończenie neuronu hamującego leży na kolbce innego aksonu.",
+     "c": "Receptory GABAB działają przez białko G, które kanały Ca2+ w kolbce zamyka, a nie otwiera. Dlatego uwalnia się mniej przekaźnika.",
+     "d": "IPSP i wzrost progu to cechy hamowania postsynaptycznego. Hamowanie presynaptyczne nie zmienia potencjału ani progu komórki postsynaptycznej."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "GABAB w kolbce zamyka kanały Ca2+, a nie je otwiera"
+    },
+    "trap": "Łatwo pomylić hamowanie presynaptyczne z postsynaptycznym: tylko postsynaptyczne daje IPSP i hiperpolaryzację komórki docelowej."
+   },
+   "concept": "phys-lek-hamowanie-presynaptyczne"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-160",
+  "text": "Włókna, które posiadają osłonkę mielinową:",
+  "options": [
+   {
+    "id": "a",
+    "text": "włókna A i B",
+    "is_true": true,
+    "explanation": "Włókna A (Aα, Aβ, Aγ, Aδ) mają osłonkę mielinową, a włókna B, autonomiczne przedzwojowe, cienką osłonkę. Dlatego przewodzą szybciej niż bezmielinowe włókna C."
+   },
+   {
+    "id": "b",
+    "text": "włókna C",
+    "is_true": false,
+    "explanation": "Włókna C, przewodzące ból wolny, ciepło i impulsy autonomiczne zazwojowe, jako jedyne nie mają mieliny i przewodzą najwolniej: 0,5–2 m/s. Prawidłowo: włókna C są bezmielinowe."
+   },
+   {
+    "id": "c",
+    "text": "włókna Ia, Ib",
+    "is_true": true,
+    "explanation": "Włókna Ia (od wrzecion mięśniowych) i Ib (od narządów ścięgnistych Golgiego) odpowiadają grupie Aα: są grube (12–20 µm), zmielinizowane i przewodzą 70–120 m/s."
+   },
+   {
+    "id": "d",
+    "text": "włókna IV",
+    "is_true": false,
+    "explanation": "Grupa IV w podziale Lloyda odpowiada włóknom C, czyli bezmielinowym włóknom aferentnym bólu wolnego i ciepła. Prawidłowo: włókna IV są bezmielinowe."
+   },
+   {
+    "id": "e",
+    "text": "włókna III",
+    "is_true": true,
+    "explanation": "Grupa III w podziale Lloyda odpowiada włóknom Aδ: cienkim (1–5 µm), zmielinizowanym, przewodzącym ból szybki i zimno z prędkością 5–30 m/s."
+   }
+  ],
+  "correct_option_id": "a,c,e",
+  "explanation": "**Zasada:** Mielinę mają wszystkie włókna A i B oraz grupy I, II i III według Lloyda; bezmielinowe są tylko włókna C, czyli grupa IV.\n\nW podziale Erlangera-Gassera Aα odpowiada grupom Ia i Ib, Aβ grupie II, a Aδ grupie III; wszystkie są zmielinizowane. Włókna B, autonomiczne przedzwojowe, mają cienką osłonkę mielinową. Włókna C (grupa IV) są bezmielinowe, najcieńsze i przewodzą najwolniej.\n\n> **Co łatwo pomylić:** Cienka osłonka włókien B to wciąż mielina; bezmielinowe są wyłącznie włókna C i odpowiadająca im grupa IV.",
+  "concept": "phys-lek-klasyfikacja-wlokien-nerwowych",
+  "dispute": [],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które włókna nerwowe nie mają osłonki mielinowej?",
+   "options": [
+    {
+     "id": "a",
+     "text": "włókna Aα (grupy Ia i Ib)"
+    },
+    {
+     "id": "b",
+     "text": "włókna B, autonomiczne przedzwojowe"
+    },
+    {
+     "id": "c",
+     "text": "włókna C (grupa IV)"
+    },
+    {
+     "id": "d",
+     "text": "włókna Aδ (grupa III)"
+    },
+    {
+     "id": "e",
+     "text": "włókna Aγ, ruchowe wrzecion mięśniowych"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Bezmielinowe są wyłącznie włókna C (grupa IV wg Lloyda); wszystkie włókna A i B mają mielinę.",
+    "correctReason": "Włókna **C**, w podziale Lloyda **grupa IV**, jako jedyne nie mają osłonki mielinowej. Są najcieńsze (poniżej 1,5 µm) i przewodzą najwolniej, 0,5–2 m/s; przewodzą ból wolny, ciepło i impulsy autonomiczne zazwojowe.\n\nWszystkie włókna A są zmielinizowane, a włókna B mają cienką osłonkę mielinową.",
+    "distractors": {
+     "a": "Włókna Aα (Ia od wrzecion, Ib od narządów ścięgnistych) to najgrubsze, zmielinizowane włókna, przewodzące 70–120 m/s.",
+     "b": "Włókna B, autonomiczne przedzwojowe, mają cienką osłonkę mielinową i przewodzą 3–15 m/s.",
+     "d": "Włókna Aδ (grupa III) są cienkie, ale zmielinizowane; przewodzą ból szybki i zimno z prędkością 5–30 m/s.",
+     "e": "Włókna Aγ, ruchowe dla wrzecion mięśniowych, są zmielinizowane i przewodzą 15–30 m/s."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "włókna B mają cienką, ale jednak mielinę; bezmielinowe są tylko C"
+    },
+    "trap": "Cienka osłonka włókien B kusi, by uznać je za bezmielinowe; tymczasem bez mieliny są wyłącznie włókna C."
+   },
+   "concept": "phys-lek-klasyfikacja-wlokien-nerwowych"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-161",
+  "text": "Peptydy będące kotransmiterami neuroprzekaźników to:",
+  "options": [
+   {
+    "id": "a",
+    "text": "peptyd uwalniający gastrynę (GRP)",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: GRP, ssaczy odpowiednik bombezyny, omawia się głównie jako peptyd regulacyjny przewodu pokarmowego, pobudzający wydzielanie gastryny, a nie jako typowy kotransmiter. Według aktualnej fizjologii GRP jest jednak uwalniany razem z acetylocholiną z neuronów ściany żołądka pobudzanych przez nerw błędny, czyli spełnia definicję kotransmitera."
+   },
+   {
+    "id": "b",
+    "text": "neuropeptyd Y",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: neuropeptyd Y bywa przedstawiany przede wszystkim jako samodzielny przekaźnik i neuromodulator ośrodkowy, np. podwzgórzowy regulator łaknienia. Według aktualnej fizjologii NPY to jednak klasyczny kotransmiter noradrenaliny we współczulnych włóknach zazwojowych, gdzie wzmacnia i przedłuża skurcz naczyń."
+   },
+   {
+    "id": "c",
+    "text": "naczynioaktywny peptyd jelitowy (VIP)",
+    "is_true": true,
+    "explanation": "VIP to klasyczny przykład kotransmisji: uwalnia się razem z acetylocholiną z zakończeń przywspółczulnych, np. w gruczołach ślinowych, gdzie rozszerza naczynia i nasila wydzielanie."
+   },
+   {
+    "id": "d",
+    "text": "peptyd związany z genem kalcytoniny (CGRP)",
+    "is_true": true,
+    "explanation": "CGRP współwystępuje z acetylocholiną w zakończeniach motoneuronów i z substancją P we włóknach czuciowych, gdzie silnie rozszerza naczynia (zapalenie neurogenne)."
+   },
+   {
+    "id": "e",
+    "text": "peptyd aktywujący przysadkową cyklazę adenylanową (PACAP)",
+    "is_true": true,
+    "explanation": "PACAP, peptyd spokrewniony z VIP, uwalnia się razem z klasycznymi przekaźnikami, np. z acetylocholiną we włóknach autonomicznych, i moduluje ich działanie przez receptory metabotropowe."
+   }
+  ],
+  "correct_option_id": "c,d,e",
+  "explanation": "**Zasada:** Kotransmiter to związek uwalniany przez ten sam neuron razem z klasycznym przekaźnikiem, najczęściej ATP albo neuropeptyd, np. VIP, CGRP czy PACAP.\n\nNeuropeptydy powstają z prekursorów w ciele neuronu, są magazynowane w dużych pęcherzykach i uwalniane przy mniejszym stężeniu Ca2+ niż małe pęcherzyki z przekaźnikiem klasycznym. Po uwolnieniu rozkładają je enzymy, nie wracają do kolbki. Działają przez receptory metabotropowe i modulują odpowiedź na przekaźnik główny, np. VIP towarzyszy acetylocholinie w zakończeniach przywspółczulnych.\n\n> **Co łatwo pomylić:** Kotransmisja to dwa związki z jednego neuronu, a nie przekaźniki z dwóch różnych neuronów działające na tę samą komórkę.\n\n> **Uwaga do klucza:** Na zajęciach GRP i neuropeptyd Y nie są uznawane za kotransmitery. Według aktualnej fizjologii oba nimi bywają: NPY towarzyszy noradrenalinie we włóknach współczulnych, a GRP acetylocholinie w neuronach ściany żołądka.",
+  "concept": "phys-lek-puryny-neuropeptydy-endokannabinoidy",
+  "dispute": [
+   "a",
+   "b"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o neuropeptydach jako kotransmiterach jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "po uwolnieniu wracają do kolbki przez wychwyt zwrotny, jak acetylocholina"
+    },
+    {
+     "id": "b",
+     "text": "VIP bywa uwalniany z tego samego neuronu razem z acetylocholiną"
+    },
+    {
+     "id": "c",
+     "text": "powstają w kolbce synaptycznej z prekursorów wychwyconych ze szczeliny"
+    },
+    {
+     "id": "d",
+     "text": "ich uwolnienie wymaga większego stężenia Ca2+ niż uwolnienie przekaźnika z małych pęcherzyków"
+    },
+    {
+     "id": "e",
+     "text": "kotransmisja oznacza działanie na jedną komórkę przekaźników z dwóch różnych neuronów"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Kotransmiter to związek uwalniany przez ten sam neuron co przekaźnik klasyczny; przykładem jest VIP uwalniany razem z acetylocholiną.",
+    "correctReason": "Kotransmisja to wspólne działanie w synapsie dwóch związków wytwarzanych przez **ten sam neuron**, zwykle przekaźnika klasycznego i ATP albo neuropeptydu. Klasyczny przykład to **VIP uwalniany razem z acetylocholiną** z zakończeń przywspółczulnych, np. w gruczołach ślinowych.\n\nNeuropeptydy powstają z prekursorów w ciele neuronu, uwalniają się przy mniejszym stężeniu Ca2+ niż małe pęcherzyki i są rozkładane przez enzymy.",
+    "distractors": {
+     "a": "Neuropeptydy po uwolnieniu rozkładają enzymy i nie wracają do kolbki. Wychwyt zwrotny dotyczy przekaźników drobnocząsteczkowych, a acetylocholinę rozkłada acetylocholinesteraza.",
+     "c": "Neuropeptydy powstają z prekursorów białkowych w ciele neuronu i transportem aksonalnym trafiają do zakończeń; nie są syntetyzowane w kolbce ze składników wychwyconych ze szczeliny.",
+     "d": "Jest odwrotnie: duże pęcherzyki z neuropeptydami uwalniają się przy mniejszym stężeniu Ca2+ niż małe pęcherzyki z przekaźnikiem klasycznym, choć zwykle przy częstszej impulsacji.",
+     "e": "Kotransmisja oznacza dwa związki uwalniane przez ten sam neuron. Przekaźniki z dwóch różnych neuronów działające na jedną komórkę to po prostu zbieżność wejść synaptycznych."
+    },
+    "pivot": {
+     "option": "d",
+     "criterion": "neuropeptydy uwalniają się przy mniejszym, a nie większym stężeniu Ca2+ niż małe pęcherzyki"
+    },
+    "trap": "Neuropeptydy często wymagają silniejszej impulsacji, co kusi, by przypisać im wyższy próg wapniowy; w rzeczywistości ich egzocytoza zachodzi przy mniejszym stężeniu Ca2+."
+   },
+   "concept": "phys-lek-puryny-neuropeptydy-endokannabinoidy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-162",
+  "text": "Potencjał spoczynkowy komórki mięśnia szkieletowego:",
+  "options": [
+   {
+    "id": "a",
+    "text": "wynosi od –90 do –85 mV",
+    "is_true": true,
+    "explanation": "Miocyt szkieletowy ma bardziej ujemny potencjał spoczynkowy niż neuron (ok. –70 mV): –90 do –85 mV, bo w spoczynku błona przepuszcza K+ dużo lepiej niż Na+."
+   },
+   {
+    "id": "b",
+    "text": "jest zbliżony wartością do potencjału równowagi jonów K+",
+    "is_true": true,
+    "explanation": "Potencjał równowagi K+ wynosi ok. –95 mV, a spoczynkowy miocytu –90 do –85 mV. Przewaga przepuszczalności dla K+ sprawia, że obie wartości leżą blisko siebie."
+   },
+   {
+    "id": "c",
+    "text": "zależy od prawidłowego działania napięciozależnych receptorów dihydropirydynowych (DHPR)",
+    "is_true": false,
+    "explanation": "Receptory DHPR w kanalikach T są czujnikami napięcia sprzężenia elektromechanicznego: po depolaryzacji odblokowują RyR. Nie tworzą potencjału spoczynkowego. Prawidłowo: zależy od kanałów przeciekowych K+ i pompy Na+/K+, a nie od DHPR."
+   },
+   {
+    "id": "d",
+    "text": "zależy od prawidłowego działania receptorów rianodynowych (RyR)",
+    "is_true": false,
+    "explanation": "Receptory rianodynowe leżą w błonie cystern brzeżnych siateczki i uwalniają Ca2+ do sarkoplazmy w czasie skurczu. Nie wpływają na potencjał sarkolemy w spoczynku. Prawidłowo: zależy od gradientu K+ i przepuszczalności błony dla K+, a nie od RyR."
+   },
+   {
+    "id": "e",
+    "text": "zależy od prawidłowego działania pompy Na+/K+",
+    "is_true": true,
+    "explanation": "Pompa Na+/K+ utrzymuje gradienty Na+ i K+, bez których potencjał z czasem by zanikł. Jest też elektrogenna (3 Na+ na zewnątrz, 2 K+ do środka) i dodatkowo obniża potencjał o kilka mV."
+   }
+  ],
+  "correct_option_id": "a,b,e",
+  "explanation": "**Zasada:** Potencjał spoczynkowy miocytu szkieletowego (–90 do –85 mV) leży blisko potencjału równowagi K+, bo wyznacza go przepuszczalność błony dla K+ i gradienty utrzymywane przez pompę Na+/K+.\n\nKanały przeciekowe K+ są w spoczynku otwarte, więc K+ wypływa, aż gradient elektryczny zrównoważy chemiczny; niewielki przeciek Na+ odsuwa potencjał od wartości dla K+ (ok. –95 mV) o kilka mV. Pompa Na+/K+ odtwarza gradienty i jako elektrogenna dodaje kilka mV ujemności. Receptory DHPR i RyR należą do sprzężenia elektromechanicznego i włączają się dopiero po depolaryzacji.\n\n> **Co łatwo pomylić:** Neuron ma ok. –70 mV, a miocyt szkieletowy jest bardziej ujemny: –90 do –85 mV.",
+  "concept": "phys-lek-potencjal-spoczynkowy",
+  "dispute": [],
+  "text_fixes": [
+   "zdanie o wartości potencjału: „-90 do -85 mV” zapisane z półpauzą jako „–90 do –85 mV”",
+   "zdanie o pompie: „pompy Na+-K+” → „pompy Na+/K+” (standardowy zapis jonów)"
+  ],
+  "m1": {
+   "text": "Które zdanie o potencjale spoczynkowym komórki mięśnia szkieletowego jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "wynosi ok. –70 mV, tak jak w neuronie"
+    },
+    {
+     "id": "b",
+     "text": "leży blisko potencjału równowagi dla Na+"
+    },
+    {
+     "id": "c",
+     "text": "zależy od otwarcia receptorów DHPR w błonie kanalików T"
+    },
+    {
+     "id": "d",
+     "text": "utrzymuje go głównie napływ Ca2+ przez receptory rianodynowe"
+    },
+    {
+     "id": "e",
+     "text": "zależy od pompy Na+/K+, która utrzymuje gradienty jonów"
+    }
+   ],
+   "correct_option_id": "e",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Potencjał spoczynkowy miocytu szkieletowego (–90 do –85 mV) tworzy przepuszczalność dla K+ przy gradientach utrzymywanych przez pompę Na+/K+.",
+    "correctReason": "Pompa **Na+/K+** wyrzuca 3 Na+ i wprowadza 2 K+, więc utrzymuje **gradienty jonów**, bez których potencjał z czasem by zanikł, a jako elektrogenna dodaje kilka mV ujemności.\n\nW spoczynku błona przepuszcza głównie K+, dlatego potencjał miocytu szkieletowego (**–90 do –85 mV**) leży blisko potencjału równowagi K+ (ok. –95 mV). Receptory DHPR i RyR działają dopiero w sprzężeniu elektromechanicznym.",
+    "distractors": {
+     "a": "Około –70 mV to potencjał spoczynkowy neuronu. Miocyt szkieletowy jest bardziej ujemny: –90 do –85 mV.",
+     "b": "Potencjał równowagi Na+ wynosi ok. +66 mV. Spoczynkowy potencjał miocytu leży blisko potencjału równowagi K+ (ok. –95 mV).",
+     "c": "Receptory DHPR są czujnikami napięcia sprzężenia elektromechanicznego i reagują dopiero na depolaryzację kanalika T; nie tworzą potencjału spoczynkowego.",
+     "d": "Receptory rianodynowe uwalniają Ca2+ z siateczki do sarkoplazmy w czasie skurczu; potencjał spoczynkowy tworzy wypływ K+ przez kanały przeciekowe."
+    },
+    "pivot": {
+     "option": "c",
+     "criterion": "DHPR to czujnik napięcia uruchamiający skurcz, a nie składnik tworzący potencjał spoczynkowy"
+    },
+    "trap": "Napięciozależne receptory DHPR leżą w sarkolemie, co kusi, by wiązać je z potencjałem spoczynkowym; działają jednak dopiero po depolaryzacji."
+   },
+   "concept": "phys-lek-potencjal-spoczynkowy"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-163",
+  "text": "Siła rozwijana przez mięśnie zależy od:",
+  "options": [
+   {
+    "id": "a",
+    "text": "wstępnego skrócenia mięśnia",
+    "is_true": false,
+    "explanation": "Na zajęciach przyjmuje się: fałsz. Obrona: jako czynnik siły omawia się wstępne rozciągnięcie, a skrócenie nie jest mechanizmem, którym ustrój stopniuje siłę. Według aktualnej fizjologii siła zależy jednak od długości wyjściowej: mięsień wstępnie skrócony poniżej długości optymalnej rozwija mniejsze napięcie, bo filamenty aktyny zachodzą na siebie i część mostków nie powstaje."
+   },
+   {
+    "id": "b",
+    "text": "rekrutacji jednostek motorycznych",
+    "is_true": true,
+    "explanation": "Pobudzenie kolejnych jednostek motorycznych zwiększa liczbę kurczących się włókien. Najpierw włączają się małe jednostki wolne o niskim progu, przy silniejszym pobudzeniu duże jednostki szybkie."
+   },
+   {
+    "id": "c",
+    "text": "częstotliwości pobudzeń",
+    "is_true": true,
+    "explanation": "Wyższa częstotliwość pobudzeń utrzymuje podwyższone stężenie Ca2+ w sarkoplazmie i daje skurcz tężcowy niezupełny, a potem zupełny, silniejszy od pojedynczego."
+   },
+   {
+    "id": "d",
+    "text": "impulsacji z motoneuronów ruchowych gamma, receptorów wrzecionka mięśniowego i motoneuronów alfa",
+    "is_true": true,
+    "explanation": "Pętla γ: motoneurony γ napinają włókna intrafuzalne, a wrzeciono przez włókna Ia pobudza motoneurony α i zwiększa napięcie mięśnia. Pobudzenie wrzecion zwiększa siłę skurczu."
+   },
+   {
+    "id": "e",
+    "text": "odruchu z receptorów ścięgnistych",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Odruch z narządów ścięgnistych Golgiego wpływa na siłę: przy silnym skurczu przez włókna Ib i interneuron hamujący ogranicza ją, chroniąc przyczepy. Według aktualnej fizjologii ten odruch w typowych warunkach siłę zmniejsza (hamowanie autogenne), czyli reguluje ją głównie hamująco, a nie jest mechanizmem jej zwiększania."
+   }
+  ],
+  "correct_option_id": "b,c,d,e",
+  "explanation": "**Zasada:** Siłę mięśnia szkieletowego stopniują rekrutacja jednostek motorycznych i częstotliwość pobudzeń, a modulują ją długość wyjściowa oraz odruchy rdzeniowe z wrzecion i narządów ścięgnistych.\n\nWięcej pobudzonych jednostek oznacza więcej kurczących się włókien, a wyższa częstotliwość utrzymuje wysokie stężenie Ca2+ i daje skurcz tężcowy. Pętla γ-wrzeciono-α podtrzymuje napięcie i zwiększa siłę, a narząd ścięgnisty Golgiego przez włókna Ib hamuje własny mięsień przy nadmiernym napięciu. Długość wyjściowa decyduje o liczbie mostków poprzecznych: najwięcej powstaje przy długości optymalnej.\n\n> **Co łatwo pomylić:** Narząd ścięgnisty Golgiego hamuje własny mięsień, a wrzeciono mięśniowe go pobudza.\n\n> **Uwaga do klucza:** Na zajęciach wstępne skrócenie nie jest uznawane za czynnik siły, a odruch ze ścięgien jest. Według aktualnej fizjologii skrócenie poniżej długości optymalnej zmniejsza siłę, a odruch z narządów ścięgnistych siłę ogranicza, nie zwiększa.",
+  "concept": "phys-lek-rekrutacja-jednostek-motorycznych",
+  "dispute": [
+   "a",
+   "e"
+  ],
+  "text_fixes": [
+   "zdanie o pętli gamma: „receptorami wrzecionka mięśniowego i motoneuronami alfa” → „receptorów wrzecionka mięśniowego i motoneuronów alfa” (zgodność przypadka)"
+  ],
+  "m1": {
+   "text": "Siłę skurczu mięśnia szkieletowego zwiększa:",
+   "options": [
+    {
+     "id": "a",
+     "text": "zmniejszenie częstotliwości pobudzeń motoneuronu α"
+    },
+    {
+     "id": "b",
+     "text": "pobudzenie narządów ścięgnistych Golgiego, które przez włókna Ib pobudzają własny mięsień"
+    },
+    {
+     "id": "c",
+     "text": "rekrutacja kolejnych jednostek motorycznych"
+    },
+    {
+     "id": "d",
+     "text": "rozciągnięcie mięśnia daleko poza długość optymalną"
+    },
+    {
+     "id": "e",
+     "text": "rekrutacja jednostek w kolejności od dużych szybkich do małych wolnych"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Siłę mięśnia zwiększa rekrutacja kolejnych jednostek motorycznych, od małych wolnych do dużych szybkich, oraz wyższa częstotliwość pobudzeń.",
+    "correctReason": "Każda pobudzona **jednostka motoryczna** dokłada swoje włókna do skurczu, więc **rekrutacja** kolejnych jednostek zwiększa siłę. Jednostki małe i wolne mają niższy próg i włączają się jako pierwsze, a silniejsze pobudzenie dołącza duże jednostki szybkie.\n\nSiłę zwiększa też wyższa częstotliwość pobudzeń (skurcz tężcowy) i długość wyjściowa zbliżona do optymalnej.",
+    "distractors": {
+     "a": "Mniejsza częstotliwość pobudzeń pozwala na pełny rozkurcz między bodźcami i daje słabsze skurcze pojedyncze. Siłę zwiększa wyższa częstotliwość, prowadząca do skurczu tężcowego.",
+     "b": "Narząd ścięgnisty Golgiego przez włókna Ib i interneuron hamujący hamuje własny mięsień przy silnym skurczu, więc siłę ogranicza. Pobudza mięsień wrzeciono mięśniowe.",
+     "d": "Przy długości znacznie większej od optymalnej filamenty zachodzą na siebie słabiej, powstaje mniej mostków i siła maleje. Największą siłę daje długość optymalna.",
+     "e": "Rekrutacja przebiega odwrotnie: najpierw włączają się małe jednostki wolne o niskim progu, a duże szybkie dopiero przy silnym pobudzeniu (zasada wielkości)."
+    },
+    "pivot": {
+     "option": "e",
+     "criterion": "kolejność rekrutacji: od małych wolnych jednostek do dużych szybkich, nie odwrotnie"
+    },
+    "trap": "Duże jednostki szybkie dają najwięcej siły, co kusi, by uznać, że włączają się pierwsze; zasada wielkości mówi, że rekrutacja zaczyna się od małych."
+   },
+   "concept": "phys-lek-rekrutacja-jednostek-motorycznych"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-164",
+  "text": "Mięśnie gładkie jednostkowe (miogenne):",
+  "options": [
+   {
+    "id": "a",
+    "text": "powoli spontanicznie depolaryzują, przez co charakteryzują się znacznym automatyzmem",
+    "is_true": true,
+    "explanation": "Komórki rozrusznikowe mięśni jednostkowych powoli depolaryzują się spontanicznie (fale wolne, napływ Ca2+) do progu, po czym powstaje iglica. Dzięki temu mięsień kurczy się bez udziału nerwów."
+   },
+   {
+    "id": "b",
+    "text": "są skąpo unerwione",
+    "is_true": true,
+    "explanation": "Mięśnie jednostkowe mają skąpe unerwienie, a pobudzenie szerzy się między komórkami przez liczne połączenia szczelinowe (syncytium czynnościowe). Gęstą sieć żylakowatości mają mięśnie wielojednostkowe."
+   },
+   {
+    "id": "c",
+    "text": "kontrola skurczu jest precyzyjna i kontrolowana",
+    "is_true": false,
+    "explanation": "Pobudzenie szerzy się elektrotonicznie przez połączenia szczelinowe, więc odpowiedź jest rozlana i długotrwała, a precyzja mała. Precyzyjną kontrolę mają mięśnie wielojednostkowe, np. zwieracz źrenicy. Prawidłowo: kontrola skurczu jest mało precyzyjna."
+   },
+   {
+    "id": "d",
+    "text": "w niewielkim stopniu są regulowane przez autonomiczny układ nerwowy",
+    "is_true": true,
+    "explanation": "Na zajęciach przyjmuje się: prawda. Mięsień jednostkowy kurczy się samodzielnie dzięki rozrusznikom i jest skąpo unerwiony, więc skurcz nie zależy od impulsacji autonomicznej. Według aktualnej fizjologii układ autonomiczny wyraźnie moduluje częstość i siłę tych skurczów, np. współczulne napięcie naczyń czy perystaltykę jelit; skurczów nie inicjuje, ale reguluje je znacząco."
+   },
+   {
+    "id": "e",
+    "text": "są mniej wrażliwe na katecholaminy krążące we krwi",
+    "is_true": false,
+    "explanation": "Mięśnie jednostkowe są bardziej wrażliwe na katecholaminy krążące, bo mają mniejszy wychwyt zwrotny; w wielojednostkowych szybki wychwyt zwrotny osłabia działanie amin z krwi. Prawidłowo: są bardziej wrażliwe na katecholaminy krążące we krwi."
+   }
+  ],
+  "correct_option_id": "a,b,d",
+  "explanation": "**Zasada:** Mięśnie gładkie jednostkowe mają rozruszniki i syncytium połączeń szczelinowych, są skąpo unerwione, kurczą się w sposób rozlany i silnie reagują na związki krążące we krwi.\n\nPowolna spontaniczna depolaryzacja komórek rozrusznikowych prowadzi do iglic zależnych od kanałów Ca2+ typu L, a pobudzenie szerzy się przez połączenia szczelinowe. Unerwienie jest skąpe, więc skurcz powstaje miogennie, a nerwy autonomiczne go modulują. Z powodu małego wychwytu zwrotnego mięśnie te są wrażliwe na katecholaminy krążące; należą do nich ściany jelit, dużych naczyń i macica.\n\n> **Co łatwo pomylić:** Precyzja i obfite unerwienie to cechy mięśni wielojednostkowych (zwieracz źrenicy, nasieniowód), a nie jednostkowych.\n\n> **Uwaga do klucza:** Na zajęciach przyjmuje się, że mięśnie jednostkowe są w niewielkim stopniu regulowane przez układ autonomiczny. Według aktualnej fizjologii układ autonomiczny ich skurczów nie inicjuje, ale wyraźnie moduluje ich częstość i siłę.",
+  "concept": "phys-lek-typy-miesni-gladkich",
+  "dispute": [
+   "d"
+  ],
+  "text_fixes": [],
+  "m1": {
+   "text": "Które zdanie o mięśniach gładkich jednostkowych (miogennych) jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "mają komórki rozrusznikowe z powolną spontaniczną depolaryzacją"
+    },
+    {
+     "id": "b",
+     "text": "mają obfite unerwienie z gęstą siecią żylakowatości"
+    },
+    {
+     "id": "c",
+     "text": "kurczą się precyzyjnie i w sposób zlokalizowany, jak zwieracz źrenicy"
+    },
+    {
+     "id": "d",
+     "text": "są słabo wrażliwe na katecholaminy krążące z powodu szybkiego wychwytu zwrotnego"
+    },
+    {
+     "id": "e",
+     "text": "nie mają połączeń szczelinowych, więc każda komórka kurczy się niezależnie"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Mięśnie gładkie jednostkowe mają automatyzm: komórki rozrusznikowe spontanicznie depolaryzują się, a pobudzenie szerzy się przez połączenia szczelinowe.",
+    "correctReason": "W mięśniach jednostkowych **komórki rozrusznikowe** powoli depolaryzują się spontanicznie (**fale wolne**, napływ Ca2+) do progu, po czym powstaje iglica zależna od kanałów Ca2+ typu L. Pobudzenie szerzy się przez liczne **połączenia szczelinowe**, więc mięsień działa jak syncytium i kurczy się bez udziału nerwów.\n\nUnerwienie jest skąpe, odpowiedź rozlana i mało precyzyjna, a wrażliwość na katecholaminy krążące duża.",
+    "distractors": {
+     "b": "Mięśnie jednostkowe są skąpo unerwione. Obfite unerwienie z gęstą siecią żylakowatości mają mięśnie wielojednostkowe, np. zwieracz źrenicy.",
+     "c": "Precyzyjny, zlokalizowany skurcz to cecha mięśni wielojednostkowych. W jednostkowych pobudzenie szerzy się przez połączenia szczelinowe i odpowiedź jest rozlana.",
+     "d": "Mięśnie jednostkowe mają mały wychwyt zwrotny i są bardzo wrażliwe na katecholaminy z krwi. Słaba wrażliwość z szybkim wychwytem dotyczy mięśni wielojednostkowych.",
+     "e": "Mięśnie jednostkowe mają liczne połączenia szczelinowe i działają jak syncytium. Nieliczne połączenia mają mięśnie wielojednostkowe."
+    },
+    "pivot": {
+     "option": "b",
+     "criterion": "jednostkowe są unerwione skąpo; obfite unerwienie ma typ wielojednostkowy"
+    },
+    "trap": "Cechy obu typów łatwo zamienić miejscami; mięśnie jednostkowe kojarz z automatyzmem i syncytium, wielojednostkowe z obfitym unerwieniem i precyzją."
+   },
+   "concept": "phys-lek-typy-miesni-gladkich"
+  }
+ },
+ {
+  "id": "FIZLEK-k_pobudliwosc_i_miesnie-2027-2-165",
+  "text": "Refrakcja względna w kardiomiocytach:",
+  "options": [
+   {
+    "id": "a",
+    "text": "trwa do momentu, aż potencjał błonowy osiągnie wartość spoczynkową",
+    "is_true": true,
+    "explanation": "Refrakcja względna kończy się wraz z końcem fazy 3, gdy repolaryzacja przywróci potencjał spoczynkowy (ok. –90 mV) i kanały Na+ wrócą do stanu gotowości."
+   },
+   {
+    "id": "b",
+    "text": "zaczyna się po okresie refrakcji bezwzględnej, gdy potencjał błonowy osiągnie ok. –50 mV",
+    "is_true": true,
+    "explanation": "Refrakcja bezwzględna trwa, aż repolaryzacja obniży potencjał do ok. –50 mV. Od tego momentu część kanałów Na+ jest deinaktywowana i bodziec silniejszy niż progowy może wywołać nowy potencjał."
+   },
+   {
+    "id": "c",
+    "text": "trwa 250 ms",
+    "is_true": false,
+    "explanation": "Ok. 250 ms trwa refrakcja bezwzględna, obejmująca fazy 0, 1, 2 i dużą część fazy 3. Refrakcja względna jest znacznie krótsza, rzędu kilkudziesięciu ms. Prawidłowo: 250 ms trwa refrakcja bezwzględna."
+   },
+   {
+    "id": "d",
+    "text": "zapobiega nakładaniu się skurczów pojedynczych",
+    "is_true": false,
+    "explanation": "Nakładaniu się skurczów i skurczowi tężcowemu zapobiega długa refrakcja bezwzględna, trwająca mniej więcej tyle co skurcz. W refrakcji względnej silny bodziec może wywołać pobudzenie, np. ekstrasystolę. Prawidłowo: nakładaniu się skurczów zapobiega refrakcja bezwzględna."
+   },
+   {
+    "id": "e",
+    "text": "przypada na okres wzrostu napięcia w kardiomiocytach serca",
+    "is_true": false,
+    "explanation": "Narastanie napięcia przypada na fazy 0–2, czyli na refrakcję bezwzględną. Refrakcja względna, pod koniec fazy 3, zbiega się z początkiem rozkurczu. Prawidłowo: przypada na okres spadku napięcia, czyli rozkurczu."
+   }
+  ],
+  "correct_option_id": "a,b",
+  "explanation": "**Zasada:** Refrakcja względna kardiomiocytu trwa od ok. –50 mV do końca fazy 3; w tym czasie nowy potencjał wywoła tylko bodziec silniejszy niż progowy.\n\nPo fazie 0 większość szybkich kanałów Na+ ulega inaktywacji, więc przez fazy 0, 1, 2 i większość fazy 3 (ok. 250 ms) trwa refrakcja bezwzględna. Gdy repolaryzacja obniży potencjał do ok. –50 mV, część kanałów wraca do stanu gotowości i zaczyna się refrakcja względna, zakończona osiągnięciem potencjału spoczynkowego. Refrakcja bezwzględna trwa mniej więcej tyle co skurcz, dlatego serce nie wchodzi w skurcz tężcowy.\n\n> **Co łatwo pomylić:** 250 ms i ochrona przed skurczem tężcowym dotyczą refrakcji bezwzględnej, a nie względnej.",
+  "concept": "phys-lek-refrakcja-miesnia-sercowego",
+  "dispute": [],
+  "text_fixes": [
+   "zdanie o progu refrakcji: „-50 mV” zapisane z półpauzą jako „–50 mV”"
+  ],
+  "m1": {
+   "text": "Które zdanie o refrakcji względnej kardiomiocytu komorowego jest prawdziwe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "trwa ok. 250 ms i obejmuje fazę plateau"
+    },
+    {
+     "id": "b",
+     "text": "w tym okresie żaden bodziec, niezależnie od siły, nie wywoła potencjału czynnościowego"
+    },
+    {
+     "id": "c",
+     "text": "to ona zapobiega skurczowi tężcowemu serca"
+    },
+    {
+     "id": "d",
+     "text": "trwa od ok. –50 mV do końca fazy 3, czyli do powrotu potencjału spoczynkowego"
+    },
+    {
+     "id": "e",
+     "text": "przypada na fazę narastania napięcia kardiomiocytu"
+    }
+   ],
+   "correct_option_id": "d",
+   "explanation_blocks": {
+    "version": 3,
+    "questionType": "single_best_answer",
+    "takeaway": "Refrakcja względna kardiomiocytu trwa od ok. –50 mV do końca fazy 3; nowy potencjał wywoła wtedy tylko bodziec silniejszy niż progowy.",
+    "correctReason": "Refrakcja bezwzględna trwa przez fazy 0, 1, 2 i dużą część fazy 3, aż repolaryzacja obniży potencjał do **ok. –50 mV**. Wtedy część szybkich kanałów Na+ wraca do stanu gotowości i zaczyna się **refrakcja względna**, trwająca **do końca fazy 3**, czyli do powrotu potencjału spoczynkowego.\n\nW tym czasie nowy potencjał wywoła tylko bodziec silniejszy niż progowy, np. z ośrodka ektopowego (ekstrasystola).",
+    "distractors": {
+     "a": "Ok. 250 ms i obejmowanie plateau to cechy refrakcji bezwzględnej. Refrakcja względna jest krótka i przypada na końcową część fazy 3.",
+     "b": "Całkowita niepobudliwość to refrakcja bezwzględna. W refrakcji względnej bodziec silniejszy niż progowy może wywołać potencjał czynnościowy.",
+     "c": "Skurczowi tężcowemu zapobiega długa refrakcja bezwzględna, trwająca mniej więcej tyle co skurcz. W refrakcji względnej możliwe jest przedwczesne pobudzenie.",
+     "e": "Narastanie napięcia przypada na fazy 0–2, w refrakcji bezwzględnej. Refrakcja względna zbiega się z początkiem rozkurczu."
+    },
+    "pivot": {
+     "option": "a",
+     "criterion": "250 ms i plateau to refrakcja bezwzględna; względna to krótki koniec fazy 3"
+    },
+    "trap": "Liczba 250 ms tak mocno kojarzy się z refrakcją kardiomiocytu, że łatwo przypisać ją refrakcji względnej; dotyczy jednak refrakcji bezwzględnej."
+   },
+   "concept": "phys-lek-refrakcja-miesnia-sercowego"
+  }
+ }
+]
