@@ -50,3 +50,6 @@
 - Klucze: Górski + Traczyk, jawnie przestarzałe → wiedza aktualna; ciśnienie tętnicze tylko wg ESC 2024. Poprawione 34 pytania (lista i log `question_edits` w raporcie `raporty/2026-12-05-fizjologia-sto-klucze-i-doczytaj.md`).
 - Doczytaj w podręczniku działa dla wszystkich pytań PHYS-* (2788). Sekcje PHYS mają `concept_ids`, nowe pytania mają 1–4 hasła (transfer 0.15). Lustro w repo: PR KursNaLDEK#384 (do merge).
 - Do zrobienia fabryką haseł: 23 brakujące hasła (serotonina, cytokiny, immunoglobuliny, istota szara i biała i in.; lista w raporcie). Do poprawy: sedno `phys-uklady-buforowe-krwi` / `phys-bufor-wodoroweglanowy` (największa pojemność = hemoglobinowy wg Górskiego).
+
+- **Klucz prowadzących (13.12.2026):** zestawy P/F z kolokwiów z kartkami prowadzących mają ich klucz; rozbieżność z nauką opisana w wyjaśnieniu („Na zajęciach przyjmuje się…” / „Według aktualnej fizjologii…”, akapit „Uwaga do klucza”); `-m1` tylko ze zdań bezspornych. Blok 1 (pobudliwość): 2027-1 (20) + 2027-2 (40).
+- **Filtr lat w trybie P/F (13.12.2026):** `kolos_scopes.year_filters` daje na karcie przełącznik „Wszystkie lata / Tylko N”; włączony dla `fizjologia-lek-k1` = {2027}.
