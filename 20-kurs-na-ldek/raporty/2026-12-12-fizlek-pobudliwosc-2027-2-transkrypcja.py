@@ -216,3 +216,105 @@ KLUCZ_SR = {
  "ŚR 08:00": ["abce", "abd", "ae", "cde", "ad", "abe", "c", "bde", "abc", "bde"],
  "ŚR 12:00": ["bce", "bd", "acde", "acde", "ce", "abc", "bcd", "bde", "abe", "abde"],
 }
+
+# Grupy ŚR (te same pytania co 2027-1), brzmienie jak na kartkach
+G_SR = {}
+G_SR["ŚR 08:00"] = [
+ ("Jony Na+ przyczyniają się do powstania potencjału spoczynkowego komórki neuronu, dzięki:", [
+  "Obecności kanałów przeciekowych wprowadzających jony Na+ do wnętrza komórki",
+  "Obecności gradientu chemicznego skierowanego do wnętrza komórki",
+  "Obecności gradientu elektrycznego skierowanego do wnętrza komórki",
+  "Obecności kanałów przeciekowych wyprowadzających jony Na+ na zewnątrz komórki",
+  "Jest naładowana dodatnio [tak w oryginale]"], "abce"),
+ ("Niskonapięciowe kanały wapniowe typu T:", [
+  "Charakteryzują się krótkim czasem otwarcia (10-50 ms), gdy potencjał wynosi > -50 mV",
+  "Między -70 a -50 mV część z nich jest stale otwarta, powodując… [zdanie urwane w oryginale]",
+  "Otwierają się, gdy potencjał błonowy wynosi -20 mV, i ulegają inaktywacji po 500 ms",
+  "Występują w komórkach rozrusznikowych ośrodków wzgórza",
+  "Znajdują się w błonie ciała neuronu i proksymalnej części dendrytów"], "abd"),
+ ("Duże pęcherzyki synaptyczne mogą zawierać:", [
+  "neuropeptydy", "neuroprzekaźniki o małych cząsteczkach", "aminy biogenne",
+  "substancje przekazujące stan czynnościowy", "substancje regulujące czynności neuronów"], "ae"),
+ ("Obniżona pobudliwość neuronu:", [
+  "wynika z tego, że kanały sodowe Nav1.1 są inaktywowane i nie przepuszczają jonów Na+",
+  "przypada na okres refrakcji bezwzględnej",
+  "to okres, w którym może być wytworzony potencjał czynnościowy, o ile bodziec jest silniejszy niż normalnie",
+  "przypada na okres refrakcji względnej",
+  "zapewnia jednokierunkowość przewodzenia impulsów nerwowych w aksonie"], "cde"),
+ ("Włókna przewodzące czucie bólu szybkiego i zimna to:", [
+  "Typu A delta", "Typu A gamma", "Typu C", "Typu III", "Typu IV"], "ad"),
+ ("Histamina jako neurotransmiter:", [
+  "Może być kotransmitowana z galaniną", "Pobudza receptory H1 i H2, a hamuje receptory H3 i H4",
+  "Pobudza własne receptory H3", "Może osłabiać hamujące działanie GABA i glicyny",
+  "Nasila działanie glutaminianu, wiążąc się z receptorem NMDA"], "abe"),
+ ("Przekaźnictwo w złączu nerwowo-mięśniowym:", [
+  "Acetylocholina jest uwalniana z pęcherzyków synaptycznych dzięki endocytozie",
+  "Acetylocholina łączy się z receptorem nikotynowym N2",
+  "Receptory nikotynowe są kanałami jonowymi bramkowanymi chemicznie",
+  "Połączenie receptorów z acetylocholiną zmniejsza przepuszczalność błony postsynaptycznej dla jonów Na+ i K+",
+  "Dokomórkowy napływ jonów Na+ powoduje powstanie potencjału płytki motorycznej (EPP)"], "c"),
+ ("Częstotliwość pobudzeń a siła rozwijana przez mięśnie gładkie:", [
+  "Niska częstotliwość pobudzeń utrzymuje wysokie stężenie jonów Ca2+ w cytoplazmie",
+  "Stale podwyższone stężenie jonów Ca2+ warunkuje tworzenie mostków poprzecznych",
+  "Dodatkowe zwiększenie stężenia jonów Ca2+ warunkuje tworzenie nowych mostków poprzecznych",
+  "Pobudzenie co najmniej progowe o zwiększającej się częstotliwości zwiększa siłę skurczu",
+  "Zwiększenie siły skurczu pojedynczego prowadzi do skurczu tężcowego zupełnego"], "bde"),
+ ("Mięśnie gładkie wielojednostkowe (neurogenne):", [
+  "Są obficie unerwione", "Są dobrze kontrolowane przez autonomiczny układ nerwowy",
+  "Gęsta sieć żylakowatości zapewnia szybki zwrotny wychwyt neuroprzekaźników",
+  "Są bardzo wrażliwe na katecholaminy krążące we krwi",
+  "Odpowiedź na pobudzenie jest rozległa i utrzymuje się długo"], "abc"),
+ ("Potencjał spoczynkowy kardiomiocytów przedsionkowych:", [
+  "Wynosi ok. -90 mV", "Wynika z większej przepuszczalności sarkolemy dla jonów K+ niż dla Na+",
+  "Hiperkaliemia ([K+] > 3,5-5 mmol/l) zmniejsza pobudliwość kardiomiocytów",
+  "Hiperkaliemia ([K+] > 3,5-5 mmol/l) osłabia kurczliwość kardiomiocytów",
+  "Hipokaliemia ([K+] < 3,5-5 mmol/l) prowadzi do hiperpolaryzacji kardiomiocytów"], "bde"),
+]
+G_SR["ŚR 12:00"] = [
+ ("Zewnętrzna strona błony komórkowej neuronu:", [
+  "Gromadzi aniony białkowe, które mają na celu zrównoważyć dodatnio naładowaną warstwę wewnętrzną",
+  "Gromadzi jony Cl-", "Gromadzi jony Na+", "Gromadzi jony K+", "Jest naładowana dodatnio"], "bce"),
+ ("Kanały sodowe występujące w błonie neuronu:", [
+  "Nav1.1 i Nav1.2 to kanały niskonapięciowe",
+  "Kanały niskonapięciowe Nav1.8 i Nav1.9 otwierają się, gdy potencjał błonowy wzrośnie o 5 mV powyżej potencjału spoczynkowego",
+  "Kanały wysokonapięciowe Nav1.1 i Nav1.2 występują w komórkach rozrusznikowych",
+  "Kanały Nav1.1 i Nav1.2 mają bramki aktywacji/deaktywacji",
+  "Kanały Nav1.8 i Nav1.9 mają bramki inaktywacji/deinaktywacji"], "bd"),
+ ("Pobudzenie neuronu:", [
+  "Etap 1 – neuroprzekaźnik zostaje uwolniony do szczeliny synaptycznej",
+  "Etap 1 – neuroprzekaźnik łączy się z receptorem metabotropowym na błonie postsynaptycznej",
+  "Etap 2 – otwarcie kanałów, napływ Na+ do cytoplazmy i powstanie EPSP",
+  "Etap 3 – sumowanie powstałych w dendrytach EPSP i przeniesienie ich do wzgórka aksonu",
+  "Etap 4 – otwarcie kanałów Na+ we wzgórku aksonowym, napływ jonów Na+ i powstanie potencjału czynnościowego"], "acde"),
+ ("Hiperpolaryzacja następcza to stan, w którym:", [
+  "potencjał staje się bardziej ujemny niż potencjał spoczynkowy",
+  "kanały Nav1.1 stają się znowu niewrażliwe na depolaryzację",
+  "stężenie jonów K+ w cytoplazmie jest przejściowo niższe niż na zewnątrz komórki",
+  "kanały potasowe ulegają zamknięciu (deaktywacji)",
+  "kanały sodowe Nav1.1 ulegają deaktywacji i deinaktywacji"], "acde"),
+ ("Włókna C to:", [
+  "Włókna mielinowe", "Włókna o średnicy 1-5 µm",
+  "Włókna o prędkości przewodzenia impulsów nerwowych 0,5-2 m/s",
+  "Włókna precyzyjnego czucia dotyku", "Włókna autonomiczne zazwojowe"], "ce"),
+ ("Muskarynowe receptory acetylocholiny występują:", [
+  "M1 w hipokampie i korze nowej", "M2 w pniu mózgu i móżdżku", "M3 w mięśniach gładkich i gruczołach",
+  "M4 w mięśniu sercowym", "M5 w ciele prążkowanym"], "abc"),
+ ("Skurcz tężcowy:", [
+  "Siła włókna mięśniowego w skurczu tężcowym jest mniejsza niż w skurczu tężcowym niezupełnym",
+  "Siła włókna mięśniowego w skurczu tężcowym jest większa niż w skurczu pojedynczym",
+  "Powstaje, gdy kolejne pobudzenia docierają do mięśnia w stanie skurczu",
+  "Powstaje, gdy dochodzi do sumowania odpowiedzi skurczowych",
+  "Siła rozwijana przez włókno mięśniowe podczas skurczu tężcowego jest maksymalna"], "bcd"),
+ ("Włókna mięśniowe typu IIX charakteryzują się:", [
+  "Dużą szybkością skracania", "Niską odpornością na zmęczenie", "Niską siłą skurczu",
+  "Występowaniem wzmocnienia siły", "Dużą liczbą miofibryli o dużej średnicy włókien"], "bde"),
+ ("Molekularny mechanizm skurczu mięśni gładkich:", [
+  "Skurcz początkuje wzrost stężenia jonów Ca2+", "Jony Ca2+ są wychwytywane przez kalmodulinę",
+  "Jony Ca2+ aktywują kinazę łańcuchów lekkich miozyny (MLCK)", "MLCK ulega defosforylacji",
+  "Kompleks kalmodulina-Ca2+ inaktywuje białka blokujące aktywność ATP-azową miozyny"], "abe"),
+ ("Refrakcja bezwzględna w kardiomiocytach:", [
+  "Wynika z inaktywacji większości szybkich kanałów Na+",
+  "Trwa 250 ms i zapobiega nakładaniu się skurczów pojedynczych",
+  "Trwa do czasu aktywacji szybkich kanałów Na+", "Obejmuje nadstrzał",
+  "Kończy się, gdy podczas repolaryzacji potencjał błonowy osiągnie ok. -40 mV"], "abde"),
+]
