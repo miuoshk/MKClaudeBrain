@@ -52,4 +52,4 @@
 - Do zrobienia fabryką haseł: 23 brakujące hasła (serotonina, cytokiny, immunoglobuliny, istota szara i biała i in.; lista w raporcie). Do poprawy: sedno `phys-uklady-buforowe-krwi` / `phys-bufor-wodoroweglanowy` (największa pojemność = hemoglobinowy wg Górskiego).
 
 - **Klucz prowadzących (13.12.2026):** zestawy P/F z kolokwiów z kartkami prowadzących mają ich klucz; rozbieżność z nauką opisana w wyjaśnieniu („Na zajęciach przyjmuje się…” / „Według aktualnej fizjologii…”, akapit „Uwaga do klucza”); `-m1` tylko ze zdań bezspornych. Blok 1 (pobudliwość): 2027-1 (20) + 2027-2 (40).
-- **Filtr lat w trybie P/F (13.12.2026):** `kolos_scopes.year_filters` daje na karcie przełącznik „Wszystkie lata / Tylko N”; włączony dla `fizjologia-lek-k1` = {2027}.
+- **Filtr lat w trybie P/F (13.12.2026):** `kolos_scopes.year_filters` daje na karcie przełącznik „Wszystkie lata / Tylko N-1/N” (rok akademicki; w bazie rok sesji); włączony dla `fizjologia-lek-k1` = {2027}.
