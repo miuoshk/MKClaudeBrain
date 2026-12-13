@@ -14,7 +14,7 @@
 
 - `Egzaminy/`: IMMLEK 2016–2026 (klucz = podświetlenie zielone/niebieskie; e2024-1 skan; e2026-1 docx), `wielka baza do 2024.pdf`, mediclearn.
 - `Zbiorcze/`: wspominki z kolokwiów 2018–2027 (klucz czasem pogrubieniem).
-- Pliki cięte (13.12.2026): egzaminy `IMMLEK-e<rok>-<termin>` (rok = rok sesji; e2016-2 = 2015/16, terminy nieznane = -1, `IMMLEK-mediclearn`), kolokwia `Zbiorcze/IMMLEK-k_<seria>-<rok>-<nr>`; 4 serie w kolejności kolokwiów: `wprowadzenie_odpornosc_wrodzona` (wprowadzenie, odporność wrodzona), `odpornosc_nabyta_regulacja` (odporność nabyta, regulacja), `nadwrazliwosc_rozrod_transplantacja` (nadwrażliwość, immunologia rozrodu, transplantacyjna), `autoimmunizacja_niedobory_nowotwory` (autoimmunizacja, niedobory, nowotwory). 2017/18 (seminaria I–IV) = 2018 wg numeru seminarium, choć zakres wtedy był inny (szczepionki/immunosupresja w sem. 3).
+- Pliki cięte (13.12.2026): egzaminy `IMMLEK-e<rok>-<termin>` (rok = rok sesji; e2016-2 = 2015/16, terminy nieznane = -1, `IMMLEK-mediclearn`), kolokwia `Zbiorcze/IMMLEK-k<nr kolokwium 1–4>_<seria>-<rok>-<nr>`; 4 serie w kolejności kolokwiów: `wprowadzenie_odpornosc_wrodzona` (wprowadzenie, odporność wrodzona), `odpornosc_nabyta_regulacja` (odporność nabyta, regulacja), `nadwrazliwosc_rozrod_transplantacja` (nadwrażliwość, immunologia rozrodu, transplantacyjna), `autoimmunizacja_niedobory_nowotwory` (autoimmunizacja, niedobory, nowotwory). 2017/18 (seminaria I–IV) = 2018, pocięte pytanie po pytaniu na obecne tematy (szczepionki → k2, transplantacja/immunosupresja → k3, immunostymulatory i cytostatyki roślinne → k4).
 - Praca robocza i narzędzia: `~/Downloads/Immunologia/_claude_praca/` (czyszczenie → tematy → dedup → UFO).
 
 ## Stan (29.11.2026, wieczór)
