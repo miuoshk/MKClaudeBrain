@@ -60,7 +60,7 @@ Najnowsze na górze. Dopisuj przy każdej trwałej decyzji.
 | 2026-11-28 | LDEK/anatomia | ANA-OGL zlikwidowany → ANA-KON; podręcznik tylko z Bochenka, bez "Uzupełnień"; ryciny wycinane, nic od zera | |
 | 2026-11-28 | LDEK | Dedup: wyłączamy tylko duplikaty toczka w toczkę | |
 | 2026-11-28 | LDEK | Karty haseł bez cytatów/bibliografii | |
-| 2026-11-28 | LDEK/fizjo | Spory rozstrzygane wg wiedzy medycznej; duplikaty usuwamy | |
+| 2026-11-28 | LDEK/fizjo | Spory rozstrzygane wg wiedzy medycznej; duplikaty usuwamy (dla zestawów P/F z kluczem prowadzących zastąpione 13.12.2026) | |
 | 2026-11-27 | LDEK | Głos autorów ("X podaje") → wiedza wprost | |
 | 2026-11-27 | LDEW | Hero "Przygotowania do LDEW i nostryfikacji"; zero em dashy w copy | |
 | 2026-11-26 | ZENIT | Kurs na LDEK = wzór wdrożenia marki na webie; stara paleta i brandbook usunięte | stary BRANDBOOK / GRAFIKA.md |
