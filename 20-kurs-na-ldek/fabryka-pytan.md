@@ -47,6 +47,8 @@ generate → `audit_batch.py` (rozkład klucza, najdłuższa-poprawna, 16 rodzin
 - Arkusze CEM per sesja → baza CEM z dedupem i adnotacją sesji. Nie propagują się do przedmiotów uczelnianych.
 - LDEW = de facto ten sam egzamin co LDEK; liczy się poprawna propagacja.
 - Dedup: wyłączamy tylko duplikaty "toczka w toczkę" (ta sama treść i te same odpowiedzi). Warianty z innymi dystraktorami zostają.
+- **ID nowych pytań KNNP z plików uczelnianych (Miłosz, 15.12.2026, kluczowe):** `<PREFIKS>-<kod pliku>-<X>`, gdzie X = numer pytania w pliku źródłowym (nie licznik w temacie). Kod pliku: `e<rok sesji>-<termin>` dla egzaminów, rozbojów i plików „Inne” traktowanych jak egzaminy (np. `MIKSTO-e2026-1-75`, `MIKSTO-r2026-1-12`), bazy `b1`, `mediclearn`. Pytania autorskie ze wspominek dostają ID wspominki. Self-numbering CTE dotyczy tylko starych banków z numeracją w temacie.
+- Stary bank przedmiotu przy wgraniu nowego z plików katedry (mikrobiologia, 15.12.2026): duble nowych pytań wyłączamy (`is_active=false`, `duplicate_of` = nowe ID, wpis w `question_edits`), pytania odpowiadające pozycjom odrzuconym w nowym banku też wyłączamy, reszta idzie na UFO 3.0. Przed zmianą kopia w `private.questions_backup_<przedmiot>_<data>`.
 
 ## SQL / Supabase
 
