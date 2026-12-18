@@ -11,4 +11,11 @@
 - **Stary bank 560 (micro-exam/micro-lecture):** kopia `private.questions_backup_mikrobiologia_20261215`, decyzje w `private.mik_old_dedup_20261215` (544 duble, 8 wadliwych, 8 na UFO). 8 na UFO 3.0 wgrane (tracks stoma, recenzja 8/8). 552 wyłączone 15.12 za zgodą Miłosza (544 z `duplicate_of`); aktywne w MICRO-C*: 1189 (1181 MIKSTO + 8 starych).
 - Wsady i backupy pracy: `/mnt/project-files/mikrobiologia/` (wsad2/, praca/); wycofanie nowych pytań: `wsad/99-down.sql`.
 - Otwarte do decyzji Miłosza: 160 pytań katedry z kluczem najdłuższym (zostawione jak w histologii), przejście `blocks_status` draft → reviewed.
-- Następne: podręcznik (rejestry przedmiotu, rozdziały ZENIT-MD v2 wg rozpiski, ryciny), hasła przez hasla-fabryka.
+- ~~Następne: podręcznik…~~ (zrobione 17–18.12, niżej).
+
+## Stan (18.12.2026)
+
+- **Podręcznik na produkcji:** 12/12 rozdziałów MICRO-C1…C12 published (5 części), 140 rycin (109 wycinków z Mazura/Murraya przez wycinarkę z redakcją znaku wodnego + 31 schematów SVG). PR KursNaLDEK#407, solver 0,97–1.
+- **Hasła na produkcji:** 716 haseł `mik-` published, 738 kart (pisanie + niezależna recenzja agentami per temat). PR #408 (+ poprawka schematu kart MICRO-Cn i CHANGELOG rozdziałów w #409).
+- Import przez Remote Control na Macu (worktree `~/Documents/Cursor/knl-mik`, klucz serwisowy tylko tam). Sesja RC zapisuje na prod tylko na własną wiadomość Miłosza w wątku.
+- Otwarte do decyzji: anty-D 48 vs 72 h, C. difficile metronidazol vs wankomycyna, odsyłacz „patrz ryc. II.3” w lit-mik-c8-01, pytania wymagające treści spoza rozdziałów (Abbe, Ascoli, Maloney, auksanografia, Serratia ESBL, toksyna pirogenna); szczegóły w repo `docs/mikrobiologia/STAN-MIKROBIOLOGIA.md`.
