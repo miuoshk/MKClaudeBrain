@@ -4,7 +4,7 @@ Konto: Darek / Claude Code (Opus 5.5 pisze, Sonnet recenzuje). Gałąź `biofizy
 
 ## Wynik
 - 634 hasła `bfz-*` w 14 tematach (C1–C4, S1–S3, W1, W3, W4, W5, PET, CSM, TERMO), 887 kart `biof-<t>-kNNN`. Wszystkie hasła napisane (Opus), zrecenzowane niezależnie (Sonnet), zatwierdzone w fabryce 18.12.
-- Audyty pokrycia (brief 4): S1, S2, S3, C1, C2, C3, C4, PET, W4, W5 – braki dopisane. W1, W3, CSM, TERMO bez audytu (oszczędność limitu).
+- Audyty pokrycia (brief 4): wszystkie 14 tematów – braki dopisane (m.in. s. 380 zastosowania USG, MKG, dozymetria, pole widzenia, oświetlenie Köhlera, tony serca; błąd Kubisza 71→51 kJ w ΔG opisany).
 - Bramki: `fabryka.py waliduj` 0 błędów we wszystkich tematach; `hasla:check` 0 błędów w biofizyce (immunologia z main ma ~540 błędów odwołań do rycin – poza zakresem); walidator rozdziałów ✔ 14/14; testy scripts/hasla, scripts/farma, lib/content: 63 pass.
 - Rozdziały: atrybuty `hasla=` w sekcjach (przypisanie skryptem: nazwa + aliasy + słownictwo), poprawki merytoryczne po recenzjach (W3 znak f_d i Tyndall, W4 Z_eff i film, PET TOF/HMPAO/3D, TERMO Ca/Na i ciśnienia filtracyjne, S2 przypis Tyndalla, S3 tab. 7.2). Solver bez ponownego uruchomienia (zmiany to noty; usunięte zdanie o podwzgórzu nie dotyczy pytań odłożonych).
 
@@ -28,3 +28,8 @@ SQL zbudowany oficjalnym kodem importu na atrapie klienta (`/home/claude/bf/impo
 - Ryc. 13.5 Kubisza (zamienione podpisy FSWT/RSWT): nie używana w rozdziałach; opis w uwagach hasła litotrypsji.
 - Sekcja 11.6 (plazmonika) i MTF/NPS/DQE: poza hasłami (decyzje 5 i 13 scalenia).
 - Z_eff w W4: zostaje 13,8/7,4 (Kubisz s. 301, ten fragment), nota o 12/7 z innego miejsca Kubisza.
+
+## Import na prod – wykonany 18.12.2026 ok. 01:10
+- flashcards biofizyka: 888 aktywnych (887 nowych + 1 wcześniejsza), concepts source=entry: 634, concept_entries: 634 published, wszystkie z mini-kartą i search_tokens; concept_cards 833, question_concepts 1979, concept_links 3113.
+- Rozdziały: 14/14 published, content_hash = repo, concept_ids w sekcjach: 634 (każde hasło raz).
+- Pułapki edytora SQL: limit rozmiaru zapytania (~0,5–0,6 MB – tnij payloady do ≤250 KB), `entries_import_apply` tylko jedno na zapytanie (temp table inc_concepts), fałszywe ostrzeżenie „UPDATE without WHERE” przy podzapytaniach w SET (potwierdzane po sprawdzeniu każdej linii). Status HTTP 201 nie gwarantuje, że wszystkie porcje weszły – zawsze liczyć w bazie po imporcie (tu 87 haseł W1/W3/W4 trzeba było puścić drugi raz).
